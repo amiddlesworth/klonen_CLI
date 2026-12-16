@@ -111,82 +111,137 @@
   "notes": "Program header lists Baylor as NCAA Division III, but the bio describes Big 12/power-4 football; Baylor stints coded FBS. Named interim head coach Oct. 25. Hometown Hammond, Wis."
  },
  {
-  "name": "Khenon Hall",
+  "name": "Khenon  Hall",
   "program_id": "ncaa-51",
   "current_title": "Associate Head Coach (Running Backs)",
   "bio_url": "https://baylorbears.com:443/sports/football/roster/coaches/khenon-hall/2924",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "Illinois State",
+  "alma_mater": "Illinois State University",
   "stints": [
    {
-    "org": "Illinois State University",
-    "level": "NCAA D-I FCS",
-    "role": "student assistant",
-    "sport": "football",
-    "start_year": 2009,
-    "end_year": 2010,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "as a student assistant at Illinois State (2009-10)"
-   },
-   {
-    "org": "University of New Mexico",
+    "org": "Baylor University",
     "level": "NCAA D-I FBS",
-    "role": "graduate assistant",
+    "role": "Associate Head Coach/Running Backs",
     "sport": "football",
-    "start_year": 2011,
-    "end_year": 2012,
+    "start_year": 2024,
+    "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "as a graduate assistant at New Mexico (2011-12)"
+    "evidence": "2024-26: Associate Head Coach/Running Backs – Baylor"
    },
    {
-    "org": "Illinois State University",
-    "level": "NCAA D-I FCS",
-    "role": "defensive assistant coach; later running backs coach",
+    "org": "Southern Methodist University (SMU)",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach/Running Backs/Run-Game Coordinator",
     "sport": "football",
-    "start_year": 2014,
-    "end_year": 2020,
+    "start_year": 2023,
+    "end_year": 2023,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "seven years at his alma mater, Illinois State (2014-20)"
+    "evidence": "2023: Assistant Coach/Running Backs/Run-Game Coordinator – SMU"
+   },
+   {
+    "org": "Southern Methodist University (SMU)",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach/Running Backs",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022: Assistant Coach/Running Backs – SMU"
    },
    {
     "org": "Texas Southern University",
     "level": "NCAA D-I FCS",
-    "role": "running backs coach",
+    "role": "Assistant Coach/Running Backs",
     "sport": "football",
     "start_year": 2021,
     "end_year": 2021,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Hall served as the running backs coach at Texas Southern in 2021"
+    "evidence": "2021: Assistant Coach/Running Backs – Texas Southern"
    },
    {
-    "org": "Southern Methodist University",
-    "level": "NCAA D-I FBS",
-    "role": "assistant coach/running backs (run-game coordinator in 2023)",
+    "org": "Illinois State University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach/Running Backs/Recruiting Coordinator",
     "sport": "football",
-    "start_year": 2022,
-    "end_year": 2023,
+    "start_year": 2018,
+    "end_year": 2020,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "spent the 2022 and 2023 seasons on the staff at SMU as the assistant coach working with running backs"
+    "evidence": "2018-20: Assistant Coach/Running Backs/Recruiting Coordinator – Illinois State"
    },
    {
-    "org": "Baylor University",
-    "level": "NCAA D-I FBS",
-    "role": "associate head coach/running backs coach",
+    "org": "Illinois State University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach/Defense",
     "sport": "football",
-    "start_year": 2024,
-    "end_year": null,
+    "start_year": 2014,
+    "end_year": 2017,
     "as_player": false,
+    "years_explicit": true,
+    "evidence": "2014-17: Assistant Coach/Defense – Illinois State"
+   },
+   {
+    "org": "University of New Mexico",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2011-12: Graduate Assistant – New Mexico"
+   },
+   {
+    "org": "Illinois State University",
+    "level": "NCAA D-I FCS",
+    "role": "Student Assistant",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2009-10: Student Assistant – Illinois State"
+   },
+   {
+    "org": "Illinois State University",
+    "level": "NCAA D-I FCS",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He signed with Illinois State in 2008 and would start six games before a career-ending injury"
+   },
+   {
+    "org": "Trinity Valley Community College",
+    "level": "NJCAA/JUCO",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2007,
+    "as_player": true,
     "years_explicit": false,
-    "evidence": "is in his third year as Baylor's associate head coach/running backs coach in 2026"
+    "evidence": "Hall's collegiate playing career began at Trinity Valley Community College"
+   },
+   {
+    "org": "South Oak Cliff High School",
+    "level": "high school",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "after a solid high school career at South Oak Cliff in Dallas"
    }
   ],
-  "notes": "Program header lists Baylor as NCAA Division III, but the bio describes Big 12/power-4 football; Baylor stints coded FBS. Baylor start derived from 'third year ... in 2026'. Also served as Illinois State recruiting coordinator (bio truncated). Product of South Oak Cliff High School, Dallas."
+  "notes": "Trinity Valley years from 2006 all-conference mention and 2007 stats. Illinois State playing end year not stated."
  },
  {
   "name": "Jarrett Anderson",
@@ -195,109 +250,32 @@
   "bio_url": "https://baylorbears.com:443/sports/football/roster/coaches/jarrett-anderson/2927",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "New Mexico",
+  "alma_mater": "University of New Mexico",
   "stints": [
    {
-    "org": "Tulane University",
+    "org": "Baylor University",
     "level": "NCAA D-I FBS",
-    "role": "player",
+    "role": "Tight Ends Coach",
     "sport": "football",
-    "start_year": null,
+    "start_year": 2024,
     "end_year": null,
-    "as_player": true,
-    "years_explicit": true,
-    "evidence": "He began his collegiate playing career at Tulane"
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Jarrett Anderson is in his second year in 2025 as Baylor's tight ends coach"
    },
    {
-    "org": "Tyler Junior College",
-    "level": "NJCAA/JUCO",
-    "role": "player",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": true,
-    "years_explicit": true,
-    "evidence": "before transferring to Tyler JC and then New Mexico"
-   },
-   {
-    "org": "University of New Mexico",
+    "org": "University of Texas at San Antonio (UTSA)",
     "level": "NCAA D-I FBS",
-    "role": "player",
+    "role": "Assistant Offensive Line Coach",
     "sport": "football",
-    "start_year": 1992,
-    "end_year": 1993,
-    "as_player": true,
-    "years_explicit": true,
-    "evidence": "He lettered for the Lobos in both 1992 and 1993."
-   },
-   {
-    "org": "Tyler Junior College",
-    "level": "NJCAA/JUCO",
-    "role": "assistant coach (running backs and receivers)",
-    "sport": "football",
-    "start_year": 1997,
-    "end_year": 1997,
+    "start_year": 2023,
+    "end_year": 2023,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Anderson spent the 1997 season as an assistant coach at Tyler Junior College"
+    "evidence": "serving as the assistant offensive line coach at UTSA in 2023"
    },
    {
-    "org": "Texas Christian University",
-    "level": "NCAA D-I FBS",
-    "role": "Graduate Assistant/Offensive Line",
-    "sport": "football",
-    "start_year": 1998,
-    "end_year": 2000,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "1998-00: Graduate Assistant/Offensive Line - TCU"
-   },
-   {
-    "org": "Texas Christian University",
-    "level": "NCAA D-I FBS",
-    "role": "Assistant Coach/Wide Receivers",
-    "sport": "football",
-    "start_year": 2001,
-    "end_year": 2008,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "2001-08: Assistant Coach/Wide Receivers - TCU"
-   },
-   {
-    "org": "Texas Christian University",
-    "level": "NCAA D-I FBS",
-    "role": "Co-Offensive Coordinator/Running Backs",
-    "sport": "football",
-    "start_year": 2009,
-    "end_year": 2013,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "2009-13: Co-Offensive Coordinator/Running Backs - TCU"
-   },
-   {
-    "org": "Texas Christian University",
-    "level": "NCAA D-I FBS",
-    "role": "Assistant Coach/Offensive Line",
-    "sport": "football",
-    "start_year": 2014,
-    "end_year": 2016,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "2014-16: Assistant Coach/Offensive Line - TCU"
-   },
-   {
-    "org": "Texas Christian University",
-    "level": "NCAA D-I FBS",
-    "role": "Assistant Coach/Inside Receivers/Tight Ends",
-    "sport": "football",
-    "start_year": 2017,
-    "end_year": 2019,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "2017-19: Assistant Coach/Inside Receivers/Tight Ends - TCU"
-   },
-   {
-    "org": "Texas Christian University",
+    "org": "Texas Christian University (TCU)",
     "level": "NCAA D-I FBS",
     "role": "Assistant Coach/Offensive Line",
     "sport": "football",
@@ -308,29 +286,117 @@
     "evidence": "2020-21: Assistant Coach/Offensive Line - TCU"
    },
    {
-    "org": "University of Texas at San Antonio",
+    "org": "Texas Christian University (TCU)",
     "level": "NCAA D-I FBS",
-    "role": "assistant offensive line coach",
+    "role": "Assistant Coach/Inside Receivers/Tight Ends",
     "sport": "football",
-    "start_year": 2023,
-    "end_year": 2023,
+    "start_year": 2017,
+    "end_year": 2019,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "serving as the assistant offensive line coach at UTSA in 2023"
+    "evidence": "2017-19: Assistant Coach/Inside Receivers/Tight Ends - TCU"
    },
    {
-    "org": "Baylor University",
+    "org": "Texas Christian University (TCU)",
     "level": "NCAA D-I FBS",
-    "role": "tight ends coach",
+    "role": "Assistant Coach/Offensive Line",
     "sport": "football",
-    "start_year": 2024,
-    "end_year": null,
+    "start_year": 2014,
+    "end_year": 2016,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "brings over 25 years of collegiate coaching experience in the state of Texas to the Bears in 2024"
+    "evidence": "2014-16: Assistant Coach/Offensive Line - TCU"
+   },
+   {
+    "org": "Texas Christian University (TCU)",
+    "level": "NCAA D-I FBS",
+    "role": "Co-Offensive Coordinator/Running Backs",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2009-13: Co-Offensive Coordinator/Running Backs - TCU"
+   },
+   {
+    "org": "Texas Christian University (TCU)",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach/Wide Receivers",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2001-08: Assistant Coach/Wide Receivers - TCU"
+   },
+   {
+    "org": "Texas Christian University (TCU)",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant/Offensive Line",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1998-00: Graduate Assistant/Offensive Line - TCU"
+   },
+   {
+    "org": "Tyler Junior College",
+    "level": "NJCAA/JUCO",
+    "role": "Assistant Coach/Running Backs/Wide Receivers",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1997: Assistant Coach/Running Backs/Wide Receivers - Tyler Junior College"
+   },
+   {
+    "org": "University of New Mexico",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1994,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1994: Graduate Assistant - New Mexico"
+   },
+   {
+    "org": "University of New Mexico",
+    "level": "NCAA D-I FBS",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 1992,
+    "end_year": 1993,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He lettered for the Lobos in both 1992 and 1993"
+   },
+   {
+    "org": "Tyler Junior College",
+    "level": "NJCAA/JUCO",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "began his collegiate playing career at Tulane before transferring to Tyler JC"
+   },
+   {
+    "org": "Tulane University",
+    "level": "NCAA D-I FBS",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He began his collegiate playing career at Tulane"
    }
   ],
-  "notes": "Program header lists Baylor as NCAA Division III, but the bio describes Big 12/power-4 football; Baylor stints coded FBS. Career file lists UTSA as 2023-25, conflicting with bio text (UTSA 2023, Baylor from 2024); used bio text. Bio text is stale ('second year in 2025'). Tulane/Tyler JC playing years not stated."
+  "notes": "Bio header text says second year in 2025 (likely stale page); Baylor start 2024 also stated ('to the Bears in 2024'). Anderson File lists UTSA 2023-25, conflicting with prose (UTSA in 2023 only, Baylor from 2024); used 2023."
  },
  {
   "name": "Jacori Greer",

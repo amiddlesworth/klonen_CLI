@@ -17,7 +17,7 @@
     "end_year": null,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "Todd Knight completed his 17th and most successful season as the head coach of the Newberry College program."
+    "evidence": "Todd Knight completed his 17th and most successful season as the head coach of the Newberry College program"
    },
    {
     "org": "Newberry College",
@@ -28,10 +28,21 @@
     "end_year": null,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "leading the Wolves to the NCAA postseason five times as head coach and once as defensive coordinator"
+    "evidence": "previous SAC titles coming in 2006 and 2008 as Newberry's defensive coordinator"
+   },
+   {
+    "org": "Gardner-Webb University",
+    "level": "unknown",
+    "role": "Outside Linebacker",
+    "sport": "football",
+    "start_year": 1987,
+    "end_year": 1987,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "as an outside linebacker on Gardner-Webb's 1987 team"
    }
   ],
-  "notes": "Start year derived: 17th season completed in 2025 -> 2009. Bundle header says NCAA Division III but bio describes NCAA Division 2 / SAC; level set to NCAA D-II. Stephen Flynn's bio says Knight was defensive coordinator at Lees-McRae College in 1992 (not in Knight's own bio)."
+  "notes": "Bio is truncated (ends mid-sentence at 'In 2013, the'). Head coach start 2009 derived from 17th season completed in 2025 (also '11 seasons' as of 2019). Defensive coordinator years at Newberry not stated beyond 2006 and 2008 titles. Flynn's bio mentions Knight as Lees-McRae defensive coordinator in 1992, not included since not in Knight's own bio. Alma mater not stated."
  },
  {
   "name": "Stephen Flynn",
@@ -45,18 +56,18 @@
    {
     "org": "Newberry College",
     "level": "NCAA D-II",
-    "role": "Defensive Coordinator / Outside Linebackers Coach (Assistant Head Coach from 2017)",
+    "role": "Defensive Coordinator/Outside Linebackers Coach; Assistant Head Coach since 2017",
     "sport": "football",
     "start_year": 2010,
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2010-Present Defensive Coordinator/Outside Linebackers Coach."
+    "evidence": "2010-Present Defensive Coordinator/Outside Linebackers Coach"
    },
    {
     "org": "Newberry College",
     "level": "NCAA D-II",
-    "role": "Assistant Coach / Outside Linebackers",
+    "role": "Assistant Coach/Outside Linebackers",
     "sport": "football",
     "start_year": 2002,
     "end_year": 2009,
@@ -67,7 +78,7 @@
    {
     "org": "Keenan High School",
     "level": "high school",
-    "role": "Offensive Coordinator / Quarterbacks / Running Backs / Defensive Secondary",
+    "role": "Offensive Coordinator/QB's RB's and DB's",
     "sport": "football",
     "start_year": 2002,
     "end_year": 2002,
@@ -78,7 +89,7 @@
    {
     "org": "Lugoff-Elgin High School",
     "level": "high school",
-    "role": "Receivers / Quarterbacks / Running Backs / Secondary / Outside Linebackers Coach",
+    "role": "Assistant Coach/QB's, RB's, OLB's, and DB's",
     "sport": "football",
     "start_year": 1997,
     "end_year": 2001,
@@ -89,7 +100,7 @@
    {
     "org": "Buford High School",
     "level": "high school",
-    "role": "Quarterbacks/Running Backs Coach",
+    "role": "Assistant Coach/QB's and RB's",
     "sport": "football",
     "start_year": 1996,
     "end_year": 1996,
@@ -100,7 +111,7 @@
    {
     "org": "Socastee High School",
     "level": "high school",
-    "role": "Volunteer Coach",
+    "role": "Volunteer Assistant Coach",
     "sport": "football",
     "start_year": 1994,
     "end_year": 1994,
@@ -111,7 +122,7 @@
    {
     "org": "Buford High School",
     "level": "high school",
-    "role": "Volunteer Coach",
+    "role": "Volunteer Assistant Coach",
     "sport": "football",
     "start_year": 1993,
     "end_year": 1993,
@@ -133,16 +144,16 @@
    {
     "org": "Buford High School",
     "level": "high school",
-    "role": "Quarterback / Free Safety",
+    "role": "Quarterback/Free Safety",
     "sport": "football",
     "start_year": null,
     "end_year": null,
     "as_player": true,
     "years_explicit": true,
-    "evidence": "Coach Flynn played quarterback and free safety on the gridiron at Buford High School"
+    "evidence": "Coach Flynn played quarterback and free safety on the gridiron at Buford High School where he earned four varsity letters."
    }
   ],
-  "notes": "Bio written for 2023 season. Alma mater listed as Newberry '06/'12M and USC-Lancaster '94. Played at Lees-McRae under DC Todd Knight."
+  "notes": "Alma mater listed as Newberry '06/'12M and USC-Lancaster '94. Bio says 'enters his 14th season ... in 2023' (stale). Elevated to Assistant Head Coach prior to 2017 season. Also has fundraising/liaison duties."
  },
  {
   "name": "Cole Watson",
@@ -312,7 +323,7 @@
    {
     "org": "Newberry College",
     "level": "NCAA D-II",
-    "role": "Assistant Coach / Special Teams / Defensive Backs",
+    "role": "Assistant Coach/Special Teams/Defensive Backs",
     "sport": "football",
     "start_year": 2013,
     "end_year": null,
@@ -322,30 +333,30 @@
    },
    {
     "org": "Presbyterian College",
-    "level": "unknown",
-    "role": "Defensive Coordinator",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Coordinator/Secondary Coach",
     "sport": "football",
-    "start_year": null,
-    "end_year": null,
+    "start_year": 2012,
+    "end_year": 2012,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Watson returned to his alma mater after being a Defensive Coordinator at Presbyterian."
+    "evidence": "2012 Defensive Coordinator/Secondary Coach"
    },
    {
     "org": "Coastal Carolina University",
     "level": "NCAA D-I FCS",
-    "role": "Safeties Coach / Recruiting Coordinator (2002-07) / Outside Linebackers (2010)",
+    "role": "Assistant Coach/Safeties",
     "sport": "football",
-    "start_year": 2002,
+    "start_year": 2003,
     "end_year": 2011,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "Watson was at Coastal Carolina for 10 seasons coaching the safeties."
+    "years_explicit": true,
+    "evidence": "2003-2011 Assistant Coach/Safeties"
    },
    {
     "org": "Wofford College",
     "level": "unknown",
-    "role": "Assistant Coach (running backs, offensive line)",
+    "role": "Assistant Coach/Running Backs/Offensive Line",
     "sport": "football",
     "start_year": 1990,
     "end_year": 2002,
@@ -366,17 +377,17 @@
    },
    {
     "org": "Newberry College",
-    "level": "NAIA",
+    "level": "unknown",
     "role": "Cornerback",
     "sport": "football",
     "start_year": null,
-    "end_year": 1988,
+    "end_year": null,
     "as_player": true,
-    "years_explicit": false,
-    "evidence": "He was a four-year letterwinner and three year starter at cornerback and earned Second Team NAIA All-American honors"
+    "years_explicit": true,
+    "evidence": "He was a four-year letterwinner and three year starter at cornerback"
    }
   ],
-  "notes": "Coastal Carolina 10 seasons from inaugural 2002 -> 2011 (derived). Wofford moved from D-II to D-I in 1995. Hall of Fame 2023. Player end year from 'Newberry 88' alma mater; graduated 1989."
+  "notes": "Wofford transitioned from D-II to D-I in 1995 during his tenure, so level left unknown. Narrative says Coastal Carolina for 10 seasons incl. recruiting coordinator 2002-07 from inaugural 2002 year; table lists 2003-2011. Graduated Newberry 1989 (alma mater listed Newberry '88); playing years not stated. Newberry Hall of Fame 2023."
  },
  {
   "name": "Deke Herrin",

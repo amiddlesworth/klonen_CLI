@@ -9,6 +9,116 @@
   "alma_mater": null,
   "stints": [
    {
+    "org": "Gilmer High School (TX)",
+    "level": "high school",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "In high school, Kinne played for Jeff Traylor, the current head coach at UTSA, at Gilmer High School (TX)."
+   },
+   {
+    "org": "University of Texas",
+    "level": "NCAA D-I FBS",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2007,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "2007: Holiday Bowl (Texas)"
+   },
+   {
+    "org": "University of Tulsa",
+    "level": "NCAA D-I FBS",
+    "role": "Quarterback (three-year starter)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2011,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "went on to be a three-year starter at Tulsa"
+   },
+   {
+    "org": "NFL and CFL",
+    "level": "pro/semi-pro",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "then embarked on a five-year professional career in the NFL and CFL"
+   },
+   {
+    "org": "Southern Methodist University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017: Graduate Assistant, SMU"
+   },
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Analyst",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018: Offensive Analyst, Arkansas"
+   },
+   {
+    "org": "Philadelphia Eagles",
+    "level": "pro/semi-pro",
+    "role": "Offensive Special Projects",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2019: Offensive Special Projects, Philadelphia Eagles"
+   },
+   {
+    "org": "University of Hawaii",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Coordinator & Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2020: Offensive Coordinator & Quarterbacks Coach, Hawaii"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Co-Offensive Coordinator & Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2021: Co-Offensive Coordinator & Quarterbacks Coach, UCF"
+   },
+   {
+    "org": "University of the Incarnate Word",
+    "level": "NCAA D-I FCS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022: Head Coach, UIW"
+   },
+   {
     "org": "Texas State University",
     "level": "NCAA D-I FBS",
     "role": "Head Coach",
@@ -16,22 +126,11 @@
     "start_year": 2023,
     "end_year": null,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "GJ Kinne was named the head coach of Texas State football on December 2, 2022"
-   },
-   {
-    "org": "University of the Incarnate Word",
-    "level": "NCAA D-I FCS",
-    "role": "Coach (offense under Kinne)",
-    "sport": "football",
-    "start_year": 2022,
-    "end_year": 2022,
-    "as_player": false,
     "years_explicit": true,
-    "evidence": "helping lead Incarnate Word to a Southland Conference championship"
+    "evidence": "2023-Current: Head Coach, Texas State"
    }
   ],
-  "notes": "Hired Dec 2022; first season 2023. Bio truncated; mentions he is a former NFL and collegiate quarterback but schools/teams not given. Head coach role at UIW implied, not stated."
+  "notes": "Named Texas State head coach Dec 2, 2022. Played at Texas in 2007 (bowl list) then Tulsa (bowls 2010, 2011); Tulsa end year from bowl list. Alma mater not explicitly stated."
  },
  {
   "name": "Will Windham",

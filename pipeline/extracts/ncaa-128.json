@@ -9,64 +9,9 @@
   "alma_mater": "Nebraska",
   "stints": [
    {
-    "org": "University of Central Florida",
-    "level": "NCAA D-I FBS",
-    "role": "Head Coach",
-    "sport": "football",
-    "start_year": 2025,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "looked to bring that Charge On spirit back to the program in 2025"
-   },
-   {
-    "org": "University of Central Florida",
-    "level": "NCAA D-I FBS",
-    "role": "Head Coach",
-    "sport": "football",
-    "start_year": 2016,
-    "end_year": 2017,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Frost originally served as UCF's head coach from 2016 to 2017"
-   },
-   {
-    "org": "University of Nebraska",
-    "level": "NCAA D-I FBS",
-    "role": "Head Coach",
-    "sport": "football",
-    "start_year": 2018,
-    "end_year": 2022,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "head football coach at the University of Nebraska for four-plus seasons from 2018 to 2022"
-   },
-   {
-    "org": "University of Oregon",
-    "level": "NCAA D-I FBS",
-    "role": "Wide Receivers Coach",
-    "sport": "football",
-    "start_year": 2009,
-    "end_year": 2012,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "In 2009, Frost joined the Oregon coaching staff as the wide receivers coach"
-   },
-   {
-    "org": "University of Oregon",
-    "level": "NCAA D-I FBS",
-    "role": "Offensive Coordinator/Quarterbacks Coach",
-    "sport": "football",
-    "start_year": 2013,
-    "end_year": 2015,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "Frost was promoted to offensive coordinator in 2013"
-   },
-   {
     "org": "University of Northern Iowa",
     "level": "NCAA D-I FCS",
-    "role": "Linebackers Coach",
+    "role": "linebackers coach",
     "sport": "football",
     "start_year": 2007,
     "end_year": 2007,
@@ -77,16 +22,82 @@
    {
     "org": "University of Northern Iowa",
     "level": "NCAA D-I FCS",
-    "role": "Co-Defensive Coordinator",
+    "role": "co-defensive coordinator",
     "sport": "football",
     "start_year": 2008,
     "end_year": 2008,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "was promoted to co-defensive coordinator in 2008"
+    "evidence": "promoted to co-defensive coordinator in 2008"
+   },
+   {
+    "org": "University of Oregon",
+    "level": "NCAA D-I FBS",
+    "role": "wide receivers coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2009, Frost joined the Oregon coaching staff as the wide receivers coach"
+   },
+   {
+    "org": "University of Oregon",
+    "level": "NCAA D-I FBS",
+    "role": "offensive coordinator / quarterbacks coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "named Frost offensive coordinator and quarterbacks coach in 2013"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Frost originally served as UCF’s head coach from 2016 to 2017"
+   },
+   {
+    "org": "University of Nebraska",
+    "level": "NCAA D-I FBS",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "head football coach at the University of Nebraska for four-plus seasons from 2018 to 2022"
+   },
+   {
+    "org": "Los Angeles Rams",
+    "level": "pro/semi-pro",
+    "role": "coaching consultant",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "coaching consultant for Sean McVay and the Los Angeles Rams in 2024"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Prior to returning to UCF in 2025"
    }
   ],
-  "notes": "Oregon end year 2015 derived from 'seven seasons' starting 2009. Playing career not described (mentions Belichick as mentor from playing days). Bio text truncated. BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+  "notes": "BIO header title empty; current_title taken from bio text ('Head Coach'). Alma mater Nebraska, 1997; playing career only alluded to ('his mentor from his playing days, Bill Belichick'), no team named, so no playing stint."
  },
  {
   "name": "Pete Alamar",
@@ -1051,97 +1062,119 @@
   "alma_mater": "UMass Amherst",
   "stints": [
    {
-    "org": "University of Central Florida",
-    "level": "NCAA D-I FBS",
-    "role": "Defensive Run Game Coordinator/Edge Coach",
+    "org": "North Middlesex Regional High School",
+    "level": "high school",
+    "role": "player (captain)",
     "sport": "football",
-    "start_year": 2025,
-    "end_year": null,
-    "as_player": false,
+    "start_year": 1992,
+    "end_year": 1992,
+    "as_player": true,
     "years_explicit": true,
-    "evidence": "returned to Orlando as the Knights' defensive run game coordinator and edge coach in 2025"
+    "evidence": "Dawson served as a football captain when it went undefeated in 1992"
    },
    {
-    "org": "University of Kansas",
-    "level": "NCAA D-I FBS",
-    "role": "Senior Defensive Analyst",
+    "org": "University of Massachusetts Amherst",
+    "level": "NCAA D-I FCS",
+    "role": "linebacker / defensive end (player)",
     "sport": "football",
-    "start_year": 2024,
-    "end_year": 2024,
-    "as_player": false,
+    "start_year": 1994,
+    "end_year": 1996,
+    "as_player": true,
     "years_explicit": true,
-    "evidence": "a year as a senior defensive analyst for Kansas in 2024"
+    "evidence": "three-year starter at linebacker and defensive end from 1994-96 at UMass-Amherst"
    },
    {
-    "org": "Ohio State University",
-    "level": "NCAA D-I FBS",
-    "role": "Defensive Analyst",
+    "org": "University of Massachusetts Lowell",
+    "level": "unknown",
+    "role": "defensive line coach",
     "sport": "football",
-    "start_year": 2023,
-    "end_year": 2023,
+    "start_year": 1998,
+    "end_year": 1998,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "a season at Ohio State in a similar capacity in 2023"
+    "evidence": "defensive line coach in the spring of 1998 for UMass-Lowell"
    },
    {
-    "org": "University of Nebraska",
-    "level": "NCAA D-I FBS",
-    "role": "Defensive Line Coach",
+    "org": "University of Maine",
+    "level": "NCAA D-I FCS",
+    "role": "defensive assistant",
     "sport": "football",
-    "start_year": 2018,
-    "end_year": 2018,
+    "start_year": 1998,
+    "end_year": 1999,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Dawson coached Nebraska's defensive line in 2018"
+    "evidence": "joined Maine as a defensive assistant (1998-99)"
    },
    {
-    "org": "New York Giants",
-    "level": "pro/semi-pro",
-    "role": "Outside Linebackers Coach",
+    "org": "University of Pittsburgh",
+    "level": "NCAA D-I FBS",
+    "role": "graduate assistant",
     "sport": "football",
-    "start_year": 2019,
-    "end_year": 2019,
+    "start_year": 1999,
+    "end_year": 1999,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "spending the 2019 season as the outside linebackers coach for the New York Giants"
+    "evidence": "Pittsburgh as a graduate assistant (fall 1999)"
    },
    {
-    "org": "University of Nebraska",
-    "level": "NCAA D-I FBS",
-    "role": "Outside Linebackers Coach",
+    "org": "University of New Hampshire",
+    "level": "NCAA D-I FCS",
+    "role": "linebackers coach",
     "sport": "football",
-    "start_year": 2020,
-    "end_year": 2021,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "returned to Lincoln to coach the outside linebackers in 2020 and 2021"
+    "start_year": 2000,
+    "end_year": 2003,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "six-year stint at New Hampshire as a linebackers coach in 2000"
    },
    {
-    "org": "University of Nebraska",
-    "level": "NCAA D-I FBS",
-    "role": "Defensive Line/Edge Rushers Coach",
+    "org": "University of New Hampshire",
+    "level": "NCAA D-I FCS",
+    "role": "defensive coordinator",
     "sport": "football",
-    "start_year": 2022,
-    "end_year": 2022,
+    "start_year": 2004,
+    "end_year": 2005,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "the defensive line/edge rushers in 2022"
+    "evidence": "climbing to be the defensive coordinator from 2004-05"
    },
    {
-    "org": "University of Central Florida",
+    "org": "University of Akron",
     "level": "NCAA D-I FBS",
-    "role": "Defensive Line",
+    "role": "linebackers coach",
     "sport": "football",
-    "start_year": 2016,
-    "end_year": 2017,
+    "start_year": 2006,
+    "end_year": 2008,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "After spending the 2016 and 2017 seasons at UCF"
+    "evidence": "in charge of the linebackers at Akron from 2006-08"
+   },
+   {
+    "org": "Boston College",
+    "level": "NCAA D-I FBS",
+    "role": "special teams coordinator",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2009-11, Dawson worked as Boston College's special teams coordinator"
+   },
+   {
+    "org": "North Middlesex Regional High School",
+    "level": "high school",
+    "role": "athletic director",
+    "sport": "athletics",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "athletic director at North Middlesex High School in Massachusetts in January 2012"
    },
    {
     "org": "Philadelphia Eagles",
     "level": "pro/semi-pro",
-    "role": "Defensive Quality Control Coach",
+    "role": "defensive quality control coach",
     "sport": "football",
     "start_year": 2013,
     "end_year": 2013,
@@ -1152,7 +1185,7 @@
    {
     "org": "Philadelphia Eagles",
     "level": "pro/semi-pro",
-    "role": "Assistant Defensive Line Coach",
+    "role": "assistant defensive line coach",
     "sport": "football",
     "start_year": 2014,
     "end_year": 2015,
@@ -1161,73 +1194,95 @@
     "evidence": "Dawson served as assistant defensive line coach from 2014-15"
    },
    {
-    "org": "North Middlesex High School",
-    "level": "high school",
-    "role": "Athletic Director",
-    "sport": "athletics",
-    "start_year": 2012,
-    "end_year": 2012,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "athletic director at North Middlesex High School in Massachusetts in January 2012"
-   },
-   {
-    "org": "Boston College",
+    "org": "University of Central Florida",
     "level": "NCAA D-I FBS",
-    "role": "Special Teams Coordinator",
+    "role": "defensive line coach",
     "sport": "football",
-    "start_year": 2009,
-    "end_year": 2011,
+    "start_year": 2016,
+    "end_year": 2017,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "From 2009-11, Dawson worked as Boston College's special teams coordinator"
+    "evidence": "After spending the 2016 and 2017 seasons at UCF"
    },
    {
-    "org": "University of Akron",
+    "org": "University of Nebraska",
     "level": "NCAA D-I FBS",
-    "role": "Linebackers Coach",
+    "role": "defensive line coach",
     "sport": "football",
-    "start_year": 2006,
-    "end_year": 2008,
+    "start_year": 2018,
+    "end_year": 2018,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Dawson was in charge of the linebackers at Akron from 2006-08"
+    "evidence": "Dawson coached Nebraska’s defensive line in 2018"
    },
    {
-    "org": "University of New Hampshire",
-    "level": "NCAA D-I FCS",
-    "role": "Linebackers Coach",
+    "org": "New York Giants",
+    "level": "pro/semi-pro",
+    "role": "outside linebackers coach",
     "sport": "football",
-    "start_year": 2000,
-    "end_year": 2003,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "six-year stint at New Hampshire as a linebackers coach in 2000"
-   },
-   {
-    "org": "University of New Hampshire",
-    "level": "NCAA D-I FCS",
-    "role": "Defensive Coordinator",
-    "sport": "football",
-    "start_year": 2004,
-    "end_year": 2005,
+    "start_year": 2019,
+    "end_year": 2019,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "climbing to be the defensive coordinator from 2004-05"
+    "evidence": "spending the 2019 season as the outside linebackers coach for the New York Giants"
    },
    {
-    "org": "North Middlesex High School",
-    "level": "high school",
-    "role": "Player (captain)",
+    "org": "University of Nebraska",
+    "level": "NCAA D-I FBS",
+    "role": "outside linebackers coach",
     "sport": "football",
-    "start_year": 1992,
-    "end_year": 1992,
-    "as_player": true,
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
     "years_explicit": true,
-    "evidence": "Dawson served as a football captain when it went undefeated in 1992"
+    "evidence": "returned to Lincoln to coach the outside linebackers in 2020 and 2021"
+   },
+   {
+    "org": "University of Nebraska",
+    "level": "NCAA D-I FBS",
+    "role": "defensive line/edge rushers coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the defensive line/edge rushers in 2022"
+   },
+   {
+    "org": "Ohio State University",
+    "level": "NCAA D-I FBS",
+    "role": "senior defensive analyst",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "a season at Ohio State in a similar capacity in 2023"
+   },
+   {
+    "org": "University of Kansas",
+    "level": "NCAA D-I FBS",
+    "role": "senior defensive analyst",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "a year as a senior defensive analyst for Kansas in 2024"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Run Game Coordinator/Edge",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "returned to Orlando as the Knights’ defensive run game coordinator and edge coach in 2025"
    }
   ],
-  "notes": "UCF 2016-17 role inferred as defensive line from text ('his defensive line'). Also played hockey in high school. Bio truncated at start of earliest coaching history. BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+  "notes": "BIO header title empty; current_title from bio text. New Hampshire LB coach years 2000-03 derived (six-year stint starting 2000, DC 2004-05). Also played hockey at North Middlesex. UMass-Lowell level left unknown."
  },
  {
   "name": "Mark D'Onofrio",
@@ -1336,8 +1391,74 @@
   "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/kenny-martin",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "Western Kentucky",
+  "alma_mater": "Western Kentucky University",
   "stints": [
+   {
+    "org": "Western Kentucky University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive lineman (player)",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2012,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Martin started 42 games from 2009-12"
+   },
+   {
+    "org": "Ocoee High School",
+    "level": "high school",
+    "role": "co-defensive coordinator / defensive line",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2013 Ocoee (Florida) High School Co-Defensive Coordinator/Defensive Line"
+   },
+   {
+    "org": "Warren Central High School",
+    "level": "high school",
+    "role": "defensive coordinator / defensive line",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2014 Warren Central (Kentucky) High School Defensive Coordinator/Defensive Line"
+   },
+   {
+    "org": "University of Virginia's College at Wise",
+    "level": "NCAA D-II",
+    "role": "defensive line coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2015 Virginia-Wise Defensive Line"
+   },
+   {
+    "org": "Western Kentucky University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive graduate assistant",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016-17 Western Kentucky Defensive Graduate Assistant"
+   },
+   {
+    "org": "Western Kentucky University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive line / defensive tackles coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018-20 Western Kentucky Defensive Line"
+   },
    {
     "org": "University of Central Florida",
     "level": "NCAA D-I FBS",
@@ -1348,75 +1469,9 @@
     "as_player": false,
     "years_explicit": true,
     "evidence": "2021-pres. UCF Defensive Tackles"
-   },
-   {
-    "org": "Western Kentucky University",
-    "level": "NCAA D-I FBS",
-    "role": "Defensive Line",
-    "sport": "football",
-    "start_year": 2018,
-    "end_year": 2020,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "2018-20 Western Kentucky Defensive Line"
-   },
-   {
-    "org": "Western Kentucky University",
-    "level": "NCAA D-I FBS",
-    "role": "Defensive Graduate Assistant",
-    "sport": "football",
-    "start_year": 2016,
-    "end_year": 2017,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "2016-17 Western Kentucky Defensive Graduate Assistant"
-   },
-   {
-    "org": "University of Virginia's College at Wise",
-    "level": "NCAA D-II",
-    "role": "Defensive Line",
-    "sport": "football",
-    "start_year": 2015,
-    "end_year": 2015,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "2015 Virginia-Wise Defensive Line"
-   },
-   {
-    "org": "Warren Central High School (KY)",
-    "level": "high school",
-    "role": "Defensive Coordinator/Defensive Line",
-    "sport": "football",
-    "start_year": 2014,
-    "end_year": 2014,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "2014 Warren Central (Kentucky) High School Defensive Coordinator/Defensive Line"
-   },
-   {
-    "org": "Ocoee High School (FL)",
-    "level": "high school",
-    "role": "Co-Defensive Coordinator/Defensive Line",
-    "sport": "football",
-    "start_year": 2013,
-    "end_year": 2013,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "2013 Ocoee (Florida) High School Co-Defensive Coordinator/Defensive Line"
-   },
-   {
-    "org": "Western Kentucky University",
-    "level": "NCAA D-I FBS",
-    "role": "Defensive Lineman",
-    "sport": "football",
-    "start_year": 2009,
-    "end_year": 2012,
-    "as_player": true,
-    "years_explicit": true,
-    "evidence": "Martin started 42 games from 2009-12"
    }
   ],
-  "notes": "Degree from Western Kentucky 2012. BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+  "notes": "BIO header title empty; current_title from bio text. Ocoee High School was his former high school (no explicit playing stint stated)."
  },
  {
   "name": "McKenzie Milton",

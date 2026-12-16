@@ -6,7 +6,7 @@
   "bio_url": "https://texaslonghorns.com:443/sports/football/roster/coaches/steve-sarkisian/3738",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "BYU",
   "stints": [
    {
     "org": "University of Texas at Austin",
@@ -18,9 +18,75 @@
     "as_player": false,
     "years_explicit": true,
     "evidence": "Texas had 32 players in the NFL when Sarkisian arrived in 2021"
+   },
+   {
+    "org": "University of Alabama",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Coordinator and Quarterbacks Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Sarkisian served as the offensive coordinator and quarterbacks coach at Alabama"
+   },
+   {
+    "org": "University of Southern California",
+    "level": "NCAA D-I FBS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He guided the Southern California program in 2014-15"
+   },
+   {
+    "org": "University of Washington",
+    "level": "NCAA D-I FBS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the Washington Huskies from 2009-13"
+   },
+   {
+    "org": "El Camino College",
+    "level": "NJCAA/JUCO",
+    "role": "Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "his start in coaching as quarterbacks coach at El Camino College in 2000"
+   },
+   {
+    "org": "Saskatchewan Roughriders",
+    "level": "pro/semi-pro",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 1999,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He spent time with the Saskatchewan Roughriders of the Canadian Football League for three seasons (1997-99)"
+   },
+   {
+    "org": "Brigham Young University",
+    "level": "NCAA D-I FBS",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1996,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "While with the Cougars from 1995-96, he completed 549-of-824 passes"
    }
   ],
-  "notes": "Bundle header lists Texas as NCAA Division III; Texas is an FBS (SEC) program, level set accordingly. Bio truncated; mentions 26th year coaching and 13th as head coach (94-55 in 12 seasons) but prior stints not named in the scraped text."
+  "notes": "Alabama OC end year inferred from 2020 national championship; start year not stated. El Camino end year not stated. Gap 2001-2008 and 2016-2018 roles not described in bio."
  },
  {
   "name": "Jeff Banks",
@@ -29,12 +95,12 @@
   "bio_url": "https://texaslonghorns.com:443/sports/football/roster/coaches/jeff-banks/3740",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Washington State",
   "stints": [
    {
     "org": "University of Texas at Austin",
     "level": "NCAA D-I FBS",
-    "role": "Assistant head coach, special teams coordinator and tight ends coach",
+    "role": "Assistant Head Coach, Special Teams Coordinator and Tight Ends Coach",
     "sport": "football",
     "start_year": 2021,
     "end_year": null,
@@ -45,18 +111,18 @@
    {
     "org": "University of Alabama",
     "level": "NCAA D-I FBS",
-    "role": "Special teams coordinator and tight ends coach",
+    "role": "Special Teams Coordinator and Tight Ends Coach",
     "sport": "football",
     "start_year": 2018,
     "end_year": 2020,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "three seasons on Nick Saban’s staff at Alabama working alongside Steve Sarkisian as the special teams coordinator"
+    "evidence": "completing three seasons on Nick Saban’s staff at Alabama"
    },
    {
     "org": "Texas A&M University",
     "level": "NCAA D-I FBS",
-    "role": "Special teams coordinator and tight ends coach",
+    "role": "Tight Ends Coach and Special Teams Coordinator",
     "sport": "football",
     "start_year": 2013,
     "end_year": 2017,
@@ -65,18 +131,62 @@
     "evidence": "He spent the previous five years in the same role at Texas A&M (2013-17)"
    },
    {
+    "org": "University of Virginia",
+    "level": "NCAA D-I FBS",
+    "role": "Running Backs Coach and Special Teams Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "a brief stint as the running backs coach and special teams coordinator at Virginia"
+   },
+   {
     "org": "University of Texas at El Paso",
     "level": "NCAA D-I FBS",
-    "role": "Special teams coordinator and running backs coach",
+    "role": "Special Teams Coordinator and Running Backs Coach",
     "sport": "football",
     "start_year": 2004,
     "end_year": 2012,
     "as_player": false,
     "years_explicit": true,
     "evidence": "nine years as special teams coordinator and running backs coach at UTEP prior to that (2004-12)"
+   },
+   {
+    "org": "Idaho State University",
+    "level": "NCAA D-I FCS",
+    "role": "Special Teams Coordinator, Recruiting Coordinator and Running Backs Coach",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Banks served as an assistant coach at Idaho State from 2000-03"
+   },
+   {
+    "org": "Washington State University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "graduate assistant under Mike Price at Washington State from 1998-2000"
+   },
+   {
+    "org": "Washington State University",
+    "level": "NCAA D-I FBS",
+    "role": "Punter",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "As a player, Banks was a two-time all-conference punter for Washington State"
    }
   ],
-  "notes": "Bundle header lists Texas as NCAA Division III; Texas is an FBS (SEC) program, level set accordingly. Alabama years derived (three seasons ending with 2020 title). Bio truncated."
+  "notes": "Alabama years derived from three seasons ending with 2020 title; first season 2018 per bio. Virginia stint years not stated (between UTEP 2012 and A&M 2013)."
  },
  {
   "name": "Jabbar Juluke",
@@ -85,142 +195,175 @@
   "bio_url": "https://texaslonghorns.com:443/sports/football/roster/coaches/jabbar-juluke/3746",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Southern University",
   "stints": [
    {
     "org": "University of Texas at Austin",
     "level": "NCAA D-I FBS",
-    "role": "Associate head coach (offense)/running backs coach",
+    "role": "Associate Head Coach (Offense)/Running Backs Coach",
     "sport": "football",
     "start_year": 2025,
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "named Texas Football’s associate head coach (offense)/running backs coach on December 12, 2025"
+    "evidence": "2025-current: Texas, Associate Head Coach (Offense)/Running Backs Coach"
    },
    {
     "org": "University of Florida",
     "level": "NCAA D-I FBS",
-    "role": "Associate head coach/running backs coach",
+    "role": "Associate Head Coach/Running Backs Coach",
     "sport": "football",
     "start_year": 2022,
     "end_year": 2025,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "spending the last four seasons as Florida’s associate head coach/running backs coach"
+    "years_explicit": true,
+    "evidence": "2022-25: Florida, Associate Head Coach/Running Backs Coach"
    },
    {
     "org": "University of Louisiana at Lafayette",
     "level": "NCAA D-I FBS",
-    "role": "Running backs coach",
+    "role": "Assistant Head Coach/Running Backs Coach",
     "sport": "football",
     "start_year": 2018,
     "end_year": 2021,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "spent the four previous years (2018-21) on Billy Napier's staff at Louisiana"
+    "evidence": "2018-21: Louisiana, Assistant Head Coach/Running Backs Coach"
    },
    {
     "org": "Texas Tech University",
     "level": "NCAA D-I FBS",
-    "role": "Running backs coach",
+    "role": "Associate Head Coach/Running Backs Coach",
     "sport": "football",
     "start_year": 2017,
     "end_year": 2017,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Prior to a season at Texas Tech (2017)"
+    "evidence": "2017: Texas Tech, Associate Head Coach/Running Backs Coach"
    },
    {
     "org": "Louisiana State University",
     "level": "NCAA D-I FBS",
-    "role": "Running backs coach",
+    "role": "Running Backs Coach",
     "sport": "football",
     "start_year": 2016,
     "end_year": 2016,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "he was the running backs coach at LSU in 2016"
+    "evidence": "2016: LSU, Running Backs Coach"
    },
    {
     "org": "Louisiana Tech University",
     "level": "NCAA D-I FBS",
-    "role": "Running backs coach",
+    "role": "Running Backs Coach",
     "sport": "football",
     "start_year": 2013,
     "end_year": 2015,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "he spent three seasons (2013-15) as the running backs coach"
+    "evidence": "2013-15: Louisiana Tech, Running Backs Coach"
    },
    {
     "org": "Edna Karr High School",
     "level": "high school",
-    "role": "Head coach",
+    "role": "Head Coach",
     "sport": "football",
-    "start_year": null,
+    "start_year": 2006,
     "end_year": 2012,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "nine years as the head coach at Edna Karr High School in New Orleans"
+    "years_explicit": true,
+    "evidence": "2006-12: Edna Karr High School, Head Coach"
+   },
+   {
+    "org": "McKinley High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2005: McKinley High School, Assistant Coach"
+   },
+   {
+    "org": "Edna Karr High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2003-04: Edna Karr High School, Head Coach"
    },
    {
     "org": "O.P. Walker High School",
     "level": "high school",
-    "role": "Defensive backs coach and special teams coordinator",
+    "role": "Defensive Backs Coach/Special Teams Coordinator",
     "sport": "football",
     "start_year": 2002,
     "end_year": 2002,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "defensive backs coach and special teams coordinator at O.P. Walker High School for one season (2002)"
+    "evidence": "2002: O.P. Walker High School, Defensive Backs Coach/Special Teams Coordinator"
    },
    {
     "org": "St. Augustine High School",
     "level": "high school",
-    "role": "Linebackers coach",
+    "role": "Linebackers",
     "sport": "football",
     "start_year": 2000,
     "end_year": 2001,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Juluke coached linebackers at St. Augustine High School in 2000 and 2001"
+    "evidence": "2000-01: St. Augustine High School, Linebackers"
    },
    {
     "org": "Brother Martin High School",
     "level": "high school",
-    "role": "Wide receivers coach",
+    "role": "Wide Receivers",
     "sport": "football",
     "start_year": 1999,
     "end_year": 1999,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "wide receivers coach for Brother Martin High School in 1999"
+    "evidence": "1999: Brother Martin High School, Wide Receivers"
    },
    {
-    "org": "Frederick Douglass High School",
+    "org": "Frederick Douglas High School",
     "level": "high school",
-    "role": "Defensive coordinator",
+    "role": "Defensive Coordinator",
     "sport": "football",
     "start_year": 1996,
     "end_year": 1998,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "defensive coordinator for Frederick Douglas High School from 1996-98"
+    "evidence": "1996-98: Frederick Douglas High School, Defensive Coordinator"
    },
    {
     "org": "Southern University",
     "level": "NCAA D-I FCS",
-    "role": "Player",
+    "role": "Safety",
     "sport": "football",
     "start_year": null,
     "end_year": null,
     "as_player": true,
     "years_explicit": false,
-    "evidence": "As a player, Juluke helped guide Southern University to an 11-1 record"
+    "evidence": "As a player, Juluke helped guide Southern University to an 11-1 record and a Black National Championship in 1993."
+   },
+   {
+    "org": "Southern University",
+    "level": "NCAA D-I FCS",
+    "role": "Basketball player",
+    "sport": "basketball",
+    "start_year": 1994,
+    "end_year": 1994,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Juluke also lettered one season with the men’s basketball program during the 1994-95 campaign"
    }
   ],
-  "notes": "Bundle header lists Texas as NCAA Division III; Texas is an FBS (SEC) program, level set accordingly. Florida years derived (four seasons before Dec 2025; 2022 first year). Edna Karr end year from 2012 state title; start not derivable cleanly. Bio truncated at playing career; alma mater not stated."
+  "notes": "Football playing years at Southern not stated beyond 1993 season. Narrative says nine years as Edna Karr head coach; history list splits Edna Karr into 2003-04 and 2006-12."
  },
  {
   "name": "Will Muschamp",
@@ -229,120 +372,197 @@
   "bio_url": "https://texaslonghorns.com:443/sports/football/roster/coaches/will-muschamp/3755",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Georgia",
   "stints": [
    {
     "org": "University of Texas at Austin",
     "level": "NCAA D-I FBS",
-    "role": "Defensive coordinator",
+    "role": "Defensive Coordinator",
     "sport": "football",
     "start_year": 2025,
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "returned to the Texas Football program for his second stint as defensive coordinator on December 18, 2025"
+    "evidence": "2025-present: Texas (Defensive Coordinator)"
    },
    {
     "org": "University of Georgia",
     "level": "NCAA D-I FBS",
-    "role": "Analyst",
+    "role": "Defensive Analyst",
     "sport": "football",
     "start_year": 2024,
     "end_year": 2024,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "he stepped back into an analyst position for 2024"
+    "evidence": "2024: Georgia (Defensive Analyst)"
    },
    {
     "org": "University of Georgia",
     "level": "NCAA D-I FBS",
-    "role": "Co-defensive coordinator",
+    "role": "Co-Defensive Coordinator",
     "sport": "football",
     "start_year": 2022,
     "end_year": 2023,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "following two seasons in that role in 2022-23"
+    "evidence": "2022-23: Georgia (Co-Defensive Coordinator)"
    },
    {
     "org": "University of Georgia",
     "level": "NCAA D-I FBS",
-    "role": "Senior analyst; special teams and defensive backs",
+    "role": "Defensive Analyst/Special Teams Coord.",
     "sport": "football",
     "start_year": 2021,
     "end_year": 2021,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "joined Georgia’s staff in January 2021 as a senior analyst with the defense"
+    "evidence": "2021: Georgia (Defensive Analyst/Special Teams Coord.)"
    },
    {
     "org": "University of South Carolina",
     "level": "NCAA D-I FBS",
-    "role": "Head coach",
+    "role": "Head Coach",
     "sport": "football",
     "start_year": 2016,
     "end_year": 2020,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "head coach at Florida (2011-14) and South Carolina (2016-20)"
+    "evidence": "2016-20: South Carolina (Head Coach)"
+   },
+   {
+    "org": "Auburn University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2015: Auburn (Defensive Coordinator)"
    },
    {
     "org": "University of Florida",
     "level": "NCAA D-I FBS",
-    "role": "Head coach",
+    "role": "Head Coach",
     "sport": "football",
     "start_year": 2011,
     "end_year": 2014,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "head coach at Florida (2011-14) and South Carolina (2016-20)"
+    "evidence": "2011-14: Florida (Head Coach)"
    },
    {
     "org": "University of Texas at Austin",
     "level": "NCAA D-I FBS",
-    "role": "Defensive coordinator",
+    "role": "Defensive Coordinator/Linebackers",
     "sport": "football",
     "start_year": 2008,
     "end_year": 2010,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "his previous tenure in Austin from 2008-10"
+    "evidence": "2008-10: Texas (Defensive Coordinator/Linebackers)"
    },
    {
     "org": "Auburn University",
     "level": "NCAA D-I FBS",
-    "role": "Defensive coordinator",
+    "role": "Defensive Coordinator/Linebackers",
     "sport": "football",
-    "start_year": null,
-    "end_year": null,
+    "start_year": 2006,
+    "end_year": 2007,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "in his five years as a coordinator at Auburn and LSU"
-   },
-   {
-    "org": "Louisiana State University",
-    "level": "NCAA D-I FBS",
-    "role": "Defensive coordinator",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "in his five years as a coordinator at Auburn and LSU"
+    "years_explicit": true,
+    "evidence": "2006-07: Auburn (Defensive Coordinator/Linebackers)"
    },
    {
     "org": "Miami Dolphins",
     "level": "pro/semi-pro",
-    "role": "Assistant head coach for defense",
+    "role": "Assistant Head Coach",
     "sport": "football",
     "start_year": 2005,
     "end_year": 2005,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Muschamp spent the 2005 season in the NFL, serving as the Miami Dolphins assistant head coach for defense"
+    "evidence": "2005: Miami Dolphins (Assistant Head Coach)"
+   },
+   {
+    "org": "Louisiana State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2002-04: LSU (Defensive Coordinator)"
+   },
+   {
+    "org": "Louisiana State University",
+    "level": "NCAA D-I FBS",
+    "role": "Linebackers",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2001,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2001: LSU (Linebackers)"
+   },
+   {
+    "org": "Valdosta State University",
+    "level": "NCAA D-II",
+    "role": "Defensive Coordinator/Defensive Backs",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2000: Valdosta State (Defensive Coordinator/Defensive Backs)"
+   },
+   {
+    "org": "Eastern Kentucky University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Backs",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1999: Eastern Kentucky (Defensive Backs)"
+   },
+   {
+    "org": "West Georgia College",
+    "level": "NCAA D-II",
+    "role": "Defensive Backs",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 1998,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1998: West Georgia College (Defensive Backs)"
+   },
+   {
+    "org": "University of Georgia",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1996,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1995-96: Georgia (Graduate Assistant)"
+   },
+   {
+    "org": "University of Georgia",
+    "level": "NCAA D-I FBS",
+    "role": "Safety",
+    "sport": "football",
+    "start_year": 1991,
+    "end_year": 1994,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "a four-year lettermen at safety for the Bulldogs (1991-94)"
    }
   ],
-  "notes": "Bundle header lists Texas as NCAA Division III; Texas is an FBS (SEC) program, level set accordingly. Bio truncated. Auburn/LSU coordinator years not given."
+  "notes": ""
  },
  {
   "name": "Johnny Nansen",

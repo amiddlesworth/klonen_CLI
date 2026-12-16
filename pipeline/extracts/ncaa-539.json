@@ -2,11 +2,11 @@
  {
   "name": "Matt Campbell",
   "program_id": "ncaa-539",
-  "current_title": "Head Coach",
+  "current_title": "",
   "bio_url": "https://gopsusports.com/sports/football/roster/season/2026/staff/matt-campbell",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "Mount Union",
+  "alma_mater": "University of Mount Union",
   "stints": [
    {
     "org": "Pennsylvania State University",
@@ -28,39 +28,39 @@
     "end_year": 2025,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "Campbell joins Penn State after a decade as Iowa State’s head coach"
+    "evidence": "Campbell joins Penn State after a decade as Iowa State's head coach"
    },
    {
     "org": "University of Toledo",
     "level": "NCAA D-I FBS",
-    "role": "coach (role not stated)",
+    "role": "coach",
     "sport": "football",
     "start_year": null,
     "end_year": null,
     "as_player": false,
-    "years_explicit": true,
+    "years_explicit": false,
     "evidence": "which also includes stops at Toledo, Bowling Green and Mount Union"
    },
    {
     "org": "Bowling Green State University",
     "level": "NCAA D-I FBS",
-    "role": "coach (role not stated)",
+    "role": "coach",
     "sport": "football",
     "start_year": null,
     "end_year": null,
     "as_player": false,
-    "years_explicit": true,
+    "years_explicit": false,
     "evidence": "which also includes stops at Toledo, Bowling Green and Mount Union"
    },
    {
     "org": "University of Mount Union",
     "level": "NCAA D-III",
-    "role": "coach (role not stated)",
+    "role": "coach",
     "sport": "football",
     "start_year": null,
     "end_year": null,
     "as_player": false,
-    "years_explicit": true,
+    "years_explicit": false,
     "evidence": "which also includes stops at Toledo, Bowling Green and Mount Union"
    },
    {
@@ -72,19 +72,19 @@
     "end_year": 2002,
     "as_player": true,
     "years_explicit": true,
-    "evidence": "As a player, Campbell was a defensive end at Mount Union (1999-2002)"
+    "evidence": "Campbell was a defensive end at Mount Union (1999-2002)"
    }
   ],
-  "notes": "Hired Dec 8, 2025; first season 2026 assumed. Toledo/Bowling Green/Mount Union coaching years and roles not stated. Header title empty; current_title taken from bio page. Bundle header says NCAA Division III but this is Penn State (FBS)."
+  "notes": "Header title empty; page lists title 'Head Coach'. Iowa State tenure 2016-2025 derived from 'a decade' ending with 2025 season and 'since 2016' stats. Hired by Penn State Dec 8, 2025; first season 2026. Years/roles at Toledo, Bowling Green and Mount Union not given. Bio text truncated."
  },
  {
   "name": "Terry M. Smith",
   "program_id": "ncaa-539",
-  "current_title": "Associate Head Coach/Cornerbacks",
+  "current_title": "",
   "bio_url": "https://gopsusports.com/sports/football/roster/season/2026/staff/terry-m-smith",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "Penn State",
+  "alma_mater": "Pennsylvania State University",
   "stints": [
    {
     "org": "Pennsylvania State University",
@@ -205,7 +205,7 @@
     "end_year": 1991,
     "as_player": true,
     "years_explicit": true,
-    "evidence": "four as a standout wide receiver (1987–91)"
+    "evidence": "Penn State University (1987-91)"
    },
    {
     "org": "Washington Redskins",
@@ -252,16 +252,16 @@
     "evidence": "AFL Albany Firebirds (1996)"
    }
   ],
-  "notes": "Header title empty; current_title taken from bio page. Bundle header says NCAA Division III but this is Penn State (FBS)."
+  "notes": "Header title empty; page lists 'Associate Head Coach/Cornerbacks'. Penn State 2014-16 and 2016-20 ranges overlap as stated. Interim head coach late 2025 season."
  },
  {
   "name": "D'Anton Lynn",
   "program_id": "ncaa-539",
-  "current_title": "Defensive Coordinator",
+  "current_title": "",
   "bio_url": "https://gopsusports.com/sports/football/roster/season/2026/staff/danton-lynn",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "Penn State",
+  "alma_mater": "Pennsylvania State University",
   "stints": [
    {
     "org": "Pennsylvania State University",
@@ -365,7 +365,7 @@
    {
     "org": "New York Jets",
     "level": "pro/semi-pro",
-    "role": "scouting department",
+    "role": "Scouting department",
     "sport": "football",
     "start_year": 2013,
     "end_year": 2013,
@@ -404,19 +404,19 @@
     "end_year": 2013,
     "as_player": true,
     "years_explicit": true,
-    "evidence": "finishing his playing career with the Hamilton Tiger-Cats of the Canadian Football League in 2013"
+    "evidence": "Hamilton Tiger-Cats of the Canadian Football League in 2013"
    }
   ],
-  "notes": "File lists Penn State playing years as 2009-12; prose says 2008-11 (used). Header title empty; current_title taken from bio page. Bundle header says NCAA Division III but this is Penn State (FBS)."
+  "notes": "Header title empty; page lists 'Defensive Coordinator'. Playing years at Penn State given as 2008-11 in narrative and 2009-12 in file; used narrative."
  },
  {
   "name": "Justin Lustig",
   "program_id": "ncaa-539",
-  "current_title": "Special Teams Coordinator",
+  "current_title": "",
   "bio_url": "https://gopsusports.com/sports/football/roster/season/2026/staff/justin-lustig",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "Bucknell",
+  "alma_mater": "Bucknell University",
   "stints": [
    {
     "org": "Pennsylvania State University",
@@ -533,8 +533,8 @@
     "level": "NCAA D-I FCS",
     "role": "coach (role not stated)",
     "sport": "football",
-    "start_year": 2006,
-    "end_year": 2007,
+    "start_year": null,
+    "end_year": null,
     "as_player": false,
     "years_explicit": false,
     "evidence": "2007 FCS Playoffs – Eastern Illinois"
@@ -544,11 +544,11 @@
     "level": "NCAA D-III",
     "role": "coach (role not stated)",
     "sport": "football",
-    "start_year": 2001,
-    "end_year": 2004,
+    "start_year": null,
+    "end_year": null,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "2001 Division III Playoffs – Christopher Newport"
+    "evidence": "2004 Division III Playoffs – Christopher Newport"
    },
    {
     "org": "Bucknell University",
@@ -562,16 +562,16 @@
     "evidence": "Bucknell (1997-00)"
    }
   ],
-  "notes": "Eastern Illinois and Christopher Newport stints inferred only from 'Postseason as a Coach' list (2006-07 FCS playoffs; 2001, 2002, 2004 D-III playoffs); exact years/roles not stated. Bio inconsistent on years at PSU. Header title empty; current_title taken from bio page. Bundle header says NCAA Division III but this is Penn State (FBS)."
+  "notes": "Header title empty; page lists 'Special Teams Coordinator'. Eastern Illinois (2006-07 FCS playoffs) and Christopher Newport (2001, 2002, 2004 D-III playoffs) appear only in postseason list; years/roles not stated. Bio inconsistently says 'third season' vs 'Year at Penn State: Second'. M.A. George Washington 2005."
  },
  {
   "name": "Taylor Mouser",
   "program_id": "ncaa-539",
-  "current_title": "Offensive Coordinator/Tight Ends",
+  "current_title": "",
   "bio_url": "https://gopsusports.com/sports/football/roster/season/2026/staff/taylor-mouser-oc",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "Adams State",
+  "alma_mater": "Adams State University",
   "stints": [
    {
     "org": "Pennsylvania State University",
@@ -673,16 +673,16 @@
     "evidence": "Mouser was a defensive lineman at Adams State (2009-13)"
    }
   ],
-  "notes": "Header title empty; current_title taken from bio page. Bundle header says NCAA Division III but this is Penn State (FBS)."
+  "notes": "Header title empty; page lists 'Offensive Coordinator/Tight Ends'."
  },
  {
   "name": "Deon Broomfield",
   "program_id": "ncaa-539",
-  "current_title": "Safeties/Pass Game Coordinator",
+  "current_title": "",
   "bio_url": "https://gopsusports.com/sports/football/roster/season/2026/staff/deon-broomfield-secondary",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "Iowa State",
+  "alma_mater": "Iowa State University",
   "stints": [
    {
     "org": "Pennsylvania State University",
@@ -759,7 +759,7 @@
     "end_year": 2015,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "the safeties coach at Carthage College (Wis.) in 2015"
+    "evidence": "safeties coach at Carthage College (Wis.) in 2015"
    },
    {
     "org": "Iowa State University",
@@ -770,12 +770,12 @@
     "end_year": 2013,
     "as_player": true,
     "years_explicit": true,
-    "evidence": "Broomfield was a standout defensive back for the Cyclones from 2010-13"
+    "evidence": "standout defensive back for the Cyclones from 2010-13"
    },
    {
     "org": "Buffalo Bills",
     "level": "pro/semi-pro",
-    "role": "practice squad",
+    "role": "Safety (practice squad)",
     "sport": "football",
     "start_year": 2014,
     "end_year": 2014,
@@ -784,16 +784,16 @@
     "evidence": "He spent the 2014 season as a member of the Buffalo Bills practice squad"
    }
   ],
-  "notes": "File lists Iowa State playing years 2009-13; prose 2010-13 used. Header title empty; current_title taken from bio page. Bundle header says NCAA Division III but this is Penn State (FBS)."
+  "notes": "Header title empty; page lists 'Safeties/Pass Game Coordinator'. Iowa State playing years 2010-13 in narrative, 2009-13 in file."
  },
  {
   "name": "Ryan Clanton",
   "program_id": "ncaa-539",
-  "current_title": "Offensive Line",
+  "current_title": "",
   "bio_url": "https://gopsusports.com/sports/football/roster/season/2026/staff/ryan-clanton",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "Oregon",
+  "alma_mater": "University of Oregon",
   "stints": [
    {
     "org": "Pennsylvania State University",
@@ -875,7 +875,7 @@
    {
     "org": "City College of San Francisco",
     "level": "NJCAA/JUCO",
-    "role": "Offensive Line",
+    "role": "Offensive Lineman",
     "sport": "football",
     "start_year": 2008,
     "end_year": 2009,
@@ -886,7 +886,7 @@
    {
     "org": "University of Oregon",
     "level": "NCAA D-I FBS",
-    "role": "Offensive Line",
+    "role": "Offensive Lineman",
     "sport": "football",
     "start_year": 2010,
     "end_year": 2013,
@@ -895,38 +895,27 @@
     "evidence": "2010-13: University of Oregon"
    },
    {
-    "org": "Tampa Bay Buccaneers",
+    "org": "Tampa Bay Buccaneers / Green Bay Packers",
     "level": "pro/semi-pro",
     "role": "training camp invitee",
     "sport": "football",
     "start_year": null,
     "end_year": null,
     "as_player": true,
-    "years_explicit": true,
-    "evidence": "Clanton was invited to NFL training camps with the Tampa Bay Buccaneers and Green Bay Packers"
-   },
-   {
-    "org": "Green Bay Packers",
-    "level": "pro/semi-pro",
-    "role": "training camp invitee",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": true,
-    "years_explicit": true,
-    "evidence": "Clanton was invited to NFL training camps with the Tampa Bay Buccaneers and Green Bay Packers"
+    "years_explicit": false,
+    "evidence": "invited to NFL training camps with the Tampa Bay Buccaneers and Green Bay Packers"
    }
   ],
-  "notes": "Header title empty; current_title taken from bio page. Bundle header says NCAA Division III but this is Penn State (FBS)."
+  "notes": "Header title empty; page lists 'Offensive Line'. M.S. LSU 2018."
  },
  {
   "name": "Savon Huggins",
   "program_id": "ncaa-539",
-  "current_title": "Running Backs",
+  "current_title": "",
   "bio_url": "https://gopsusports.com/sports/football/roster/season/2026/staff/savon-huggins",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "Rutgers",
+  "alma_mater": "Rutgers University",
   "stints": [
    {
     "org": "Pennsylvania State University",
@@ -1028,16 +1017,16 @@
     "evidence": "during the 2015 season at Northern Iowa"
    }
   ],
-  "notes": "Header title empty; current_title taken from bio page. Bundle header says NCAA Division III but this is Penn State (FBS)."
+  "notes": "Header title empty; page lists 'Running Backs'. M.S. Northern Iowa 2016."
  },
  {
   "name": "Ikaika Malloe",
   "program_id": "ncaa-539",
-  "current_title": "Defensive Line/Run Game Coordinator",
+  "current_title": "",
   "bio_url": "https://gopsusports.com/sports/football/roster/season/2026/staff/ikaika-malloe",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "Washington",
+  "alma_mater": "University of Washington",
   "stints": [
    {
     "org": "Pennsylvania State University",
@@ -1047,8 +1036,8 @@
     "start_year": 2026,
     "end_year": null,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "Year at Penn State: 1st"
+    "years_explicit": true,
+    "evidence": "2026-: Penn State [Defensive Line/Run Game Coordinator]"
    },
    {
     "org": "University of California, Los Angeles",
@@ -1059,7 +1048,7 @@
     "end_year": 2025,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Malloe spent the 2024 and 2025 seasons as UCLA’s defensive coordinator and inside linebackers coach"
+    "evidence": "2024-25: UCLA [Defensive Coordinator/Inside Linebackers]"
    },
    {
     "org": "University of California, Los Angeles",
@@ -1070,18 +1059,40 @@
     "end_year": 2023,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "serving as the defensive line coach in 2023"
+    "evidence": "2023: UCLA [Defensive Line]"
    },
    {
     "org": "University of California, Los Angeles",
     "level": "NCAA D-I FBS",
-    "role": "Outside Linebackers/Special Teams Coordinator",
+    "role": "Special Teams Coordinator/Outside Linebackers",
     "sport": "football",
     "start_year": 2022,
     "end_year": 2022,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "outside linebackers and special teams coordinator in 2022"
+    "evidence": "2022: UCLA [Special Teams Coordinator/Outside Linebackers]"
+   },
+   {
+    "org": "University of Washington",
+    "level": "NCAA D-I FBS",
+    "role": "Co-Defensive Coordinator/Outside Linebackers",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2021: Washington [Co-Defensive Coordinator/Outside Linebackers]"
+   },
+   {
+    "org": "University of Washington",
+    "level": "NCAA D-I FBS",
+    "role": "Co-Defensive Coordinator/Defensive Line",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2020: Washington [Co-Defensive Coordinator/Defensive Line]"
    },
    {
     "org": "University of Washington",
@@ -1089,32 +1100,10 @@
     "role": "Defensive Line",
     "sport": "football",
     "start_year": 2016,
-    "end_year": 2020,
+    "end_year": 2019,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "guided his alma mater's defensive line from 2016-2020"
-   },
-   {
-    "org": "University of Washington",
-    "level": "NCAA D-I FBS",
-    "role": "Outside Linebackers",
-    "sport": "football",
-    "start_year": 2021,
-    "end_year": 2021,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "before shifting to outside linebackers in 2021"
-   },
-   {
-    "org": "University of Washington",
-    "level": "NCAA D-I FBS",
-    "role": "Co-Defensive Coordinator",
-    "sport": "football",
-    "start_year": 2020,
-    "end_year": 2021,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "served as UW's co-defensive coordinator for the 2020 and 2021 seasons"
+    "evidence": "2016-19: Washington [Defensive Line]"
    },
    {
     "org": "Utah State University",
@@ -1124,8 +1113,8 @@
     "start_year": 2014,
     "end_year": 2015,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "having spent two seasons guiding the defensive line at Utah State"
+    "years_explicit": true,
+    "evidence": "2014-15: Utah State [Defensive Line]"
    },
    {
     "org": "Portland State University",
@@ -1135,8 +1124,8 @@
     "start_year": 2012,
     "end_year": 2013,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "Malloe went to Utah State after two seasons at Portland State"
+    "years_explicit": true,
+    "evidence": "2012-13: Portland State [Special Teams Coordinator/Defensive Tackles]"
    },
    {
     "org": "Yale University",
@@ -1147,10 +1136,10 @@
     "end_year": 2011,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "From 2009-2011, Malloe spent three seasons as the defensive coordinator at Yale"
+    "evidence": "2009-11: Yale [Defensive Coordinator]"
    },
    {
-    "org": "University of Hawai'i",
+    "org": "University of Hawaii",
     "level": "NCAA D-I FBS",
     "role": "Special Teams Coordinator/Defensive Tackles",
     "sport": "football",
@@ -1158,7 +1147,7 @@
     "end_year": 2008,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "In 2008, he was special teams coordinator and defensive tackles coach at Hawai'i"
+    "evidence": "2008: Hawaii [Special Teams Coordinator/Defensive Tackles]"
    },
    {
     "org": "University of Texas at El Paso",
@@ -1169,43 +1158,43 @@
     "end_year": 2007,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "From 2004-07, he was defensive line coach at Texas-El Paso"
+    "evidence": "2004-07: UTEP [Defensive Line]"
    },
    {
     "org": "Western Illinois University",
     "level": "NCAA D-I FCS",
     "role": "Special Teams Coordinator/Defensive Line",
     "sport": "football",
-    "start_year": null,
-    "end_year": null,
+    "start_year": 2001,
+    "end_year": 2003,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "special teams coordinator and defensive line coach at Western Illinois"
+    "evidence": "2001-03: Western Illinois [Special Teams Coordinator/Defensive Line]"
    },
    {
     "org": "University of Washington",
     "level": "NCAA D-I FBS",
-    "role": "Student Assistant/Program Coordinator/Graduate Assistant",
+    "role": "Graduate Assistant",
     "sport": "football",
-    "start_year": null,
-    "end_year": null,
+    "start_year": 1997,
+    "end_year": 2001,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "began his career as a student assistant, program coordinator and, eventually, a graduate assistant, at Washington"
+    "evidence": "1997-01: Washington [Graduate Assistant]"
    },
    {
     "org": "University of Washington",
     "level": "NCAA D-I FBS",
     "role": "Safety/Outside Linebacker",
     "sport": "football",
-    "start_year": null,
-    "end_year": null,
+    "start_year": 1992,
+    "end_year": 1996,
     "as_player": true,
     "years_explicit": true,
-    "evidence": "Malloe was a four-year letterwinner as a safety and outside linebacker at Washington"
+    "evidence": "1992-96: Washington"
    }
   ],
-  "notes": "Bio truncated. Utah State/Portland State years derived from 'two seasons' before 2016. Western Illinois years not stated (Gateway title 2002 mentioned). Played at UW in the 1990s (1992-1995 mentioned). Header title empty; current_title taken from bio page. Bundle header says NCAA Division III but this is Penn State (FBS)."
+  "notes": "Header title empty; page lists 'Defensive Line/Run Game Coordinator'. Washington GA period also included student assistant and program coordinator roles."
  },
  {
   "name": "Kashif Moore",
@@ -1310,11 +1299,11 @@
  {
   "name": "Christian Smith",
   "program_id": "ncaa-539",
-  "current_title": "Edge Rushers",
+  "current_title": "",
   "bio_url": "https://gopsusports.com/sports/football/roster/season/2026/staff/christian-smith",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "Toledo",
+  "alma_mater": "University of Toledo",
   "stints": [
    {
     "org": "Pennsylvania State University",
@@ -1332,11 +1321,11 @@
     "level": "NCAA D-I FBS",
     "role": "Defensive Line",
     "sport": "football",
-    "start_year": 2023,
+    "start_year": 2022,
     "end_year": 2025,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "Smith joins the Nittany Lions after a three-year stint at Northwestern coaching the defensive line"
+    "years_explicit": true,
+    "evidence": "2022-25: Northwestern [Defensive Line]"
    },
    {
     "org": "South Dakota State University",
@@ -1391,19 +1380,19 @@
     "end_year": 2013,
     "as_player": true,
     "years_explicit": true,
-    "evidence": "Smith was a standout defensive end for Toledo from 2010-13"
+    "evidence": "2010-13: Toledo [Defensive End]"
    }
   ],
-  "notes": "File lists Northwestern 2022-25; prose says three-year stint and SDSU through 2022 title, so 2023-25 used. Header title empty; current_title taken from bio page. Bundle header says NCAA Division III but this is Penn State (FBS)."
+  "notes": "Header title empty; page lists 'Edge Rushers'. File years overlap (SDSU 2016-22, Northwestern 2022-25); narrative says three-year stint at Northwestern after six seasons at SDSU."
  },
  {
   "name": "Tyson Veidt",
   "program_id": "ncaa-539",
-  "current_title": "Linebackers",
+  "current_title": "",
   "bio_url": "https://gopsusports.com/sports/football/roster/season/2026/staff/tyson-veidt",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "Muskingum",
+  "alma_mater": "Muskingum University",
   "stints": [
    {
     "org": "Pennsylvania State University",
@@ -1520,23 +1509,23 @@
     "level": "NCAA D-III",
     "role": "player",
     "sport": "football",
-    "start_year": 1994,
-    "end_year": 1996,
+    "start_year": 1992,
+    "end_year": 1995,
     "as_player": true,
     "years_explicit": true,
-    "evidence": "earning three letters from 1994-96"
+    "evidence": "1992-95: Muskingum"
    }
   ],
-  "notes": "File lists Muskingum playing years 1992-95; prose 1994-96 used. Header title empty; current_title taken from bio page. Bundle header says NCAA Division III but this is Penn State (FBS)."
+  "notes": "Header title empty; page lists 'Linebackers'. Playing years conflict: file 1992-95 vs narrative 'three letters from 1994-96'; used file."
  },
  {
   "name": "Jake Waters",
   "program_id": "ncaa-539",
-  "current_title": "Quarterbacks",
+  "current_title": "",
   "bio_url": "https://gopsusports.com/sports/football/roster/season/2026/staff/jake-waters",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "Kansas State",
+  "alma_mater": "Kansas State University",
   "stints": [
    {
     "org": "Pennsylvania State University",
@@ -1574,7 +1563,7 @@
    {
     "org": "University of Texas at El Paso",
     "level": "NCAA D-I FBS",
-    "role": "Offensive Assistant (Wide Receivers/Tight Ends/Fullbacks)",
+    "role": "Wide Receivers",
     "sport": "football",
     "start_year": 2018,
     "end_year": 2020,
@@ -1613,7 +1602,7 @@
     "end_year": 2014,
     "as_player": true,
     "years_explicit": true,
-    "evidence": "2013-14: Kansas State"
+    "evidence": "quarterback at Kansas State (2013-14)"
    },
    {
     "org": "Iowa Western Community College",
@@ -1627,7 +1616,7 @@
     "evidence": "2011-12: Iowa Western"
    }
   ],
-  "notes": "Header title empty; current_title taken from bio page. Bundle header says NCAA Division III but this is Penn State (FBS)."
+  "notes": "Header title empty; page lists 'Quarterbacks'. UTEP role described in narrative as offensive assistant (TE/FB/WR)."
  },
  {
   "name": "Chase Allen",
@@ -1724,11 +1713,11 @@
  {
   "name": "Dan Connor",
   "program_id": "ncaa-539",
-  "current_title": "Assistant Linebackers Coach",
+  "current_title": "",
   "bio_url": "https://gopsusports.com/sports/football/roster/season/2026/staff/dan-connor",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "Penn State",
+  "alma_mater": "Pennsylvania State University",
   "stints": [
    {
     "org": "Pennsylvania State University",
@@ -1764,17 +1753,6 @@
     "evidence": "2018-21 - Widener (Defensive Coordinator)"
    },
    {
-    "org": "Tennessee Titans",
-    "level": "pro/semi-pro",
-    "role": "Nunn-Wooten NFL Scouting Fellowship",
-    "sport": "football",
-    "start_year": 2017,
-    "end_year": 2017,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Nunn-Wooten NFL Scouting Fellowship with the Tennessee Titans"
-   },
-   {
     "org": "Archbishop John Carroll High School",
     "level": "high school",
     "role": "Head Coach",
@@ -1784,6 +1762,17 @@
     "as_player": false,
     "years_explicit": true,
     "evidence": "2016-17 - Archbishop John Carroll High School (Head Coach)"
+   },
+   {
+    "org": "Tennessee Titans",
+    "level": "pro/semi-pro",
+    "role": "Nunn-Wooten NFL Scouting Fellowship",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Nunn-Wooten NFL Scouting Fellowship with the Tennessee Titans"
    },
    {
     "org": "West Chester University",
@@ -1852,7 +1841,7 @@
     "evidence": "Carolina Panthers (2013) - Linebacker"
    }
   ],
-  "notes": "Header title empty; current_title taken from bio page. Bundle header says NCAA Division III but this is Penn State (FBS)."
+  "notes": "Header title empty; page lists 'Assistant Linebackers Coach'; bio says first season officially as linebackers coach. Titans fellowship during 2017 training camp."
  },
  {
   "name": "Sheldon Croney",

@@ -9,97 +9,42 @@
   "alma_mater": "Appalachian State University",
   "stints": [
    {
-    "org": "University of Cincinnati",
-    "level": "NCAA D-I FBS",
-    "role": "Interim Head Coach",
+    "org": "Appalachian State University",
+    "level": "NCAA D-I FCS",
+    "role": "tight end",
     "sport": "football",
-    "start_year": 2026,
-    "end_year": null,
-    "as_player": false,
+    "start_year": 2004,
+    "end_year": 2007,
+    "as_player": true,
     "years_explicit": true,
-    "evidence": "named Cincinnati’s interim head football coach on Nov"
-   },
-   {
-    "org": "University of Cincinnati",
-    "level": "NCAA D-I FBS",
-    "role": "Co-Offensive Coordinator",
-    "sport": "football",
-    "start_year": 2026,
-    "end_year": 2026,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "his first as co-offensive coordinator"
-   },
-   {
-    "org": "University of Cincinnati",
-    "level": "NCAA D-I FBS",
-    "role": "Offensive Line Coach",
-    "sport": "football",
-    "start_year": 2023,
-    "end_year": 2026,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "fourth season on the UC staff as offensive line coach"
-   },
-   {
-    "org": "University of Louisville",
-    "level": "NCAA D-I FBS",
-    "role": "Offensive Line Coach",
-    "sport": "football",
-    "start_year": 2022,
-    "end_year": 2022,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Cardwell coached the offensive line at Louisville in 2022"
+    "evidence": "Cardwell played for the Mountaineers from 2004-07"
    },
    {
     "org": "Appalachian State University",
     "level": "NCAA D-I FBS",
-    "role": "Offensive Line Coach",
+    "role": "tight ends coach",
     "sport": "football",
-    "start_year": 2020,
-    "end_year": 2021,
+    "start_year": 2012,
+    "end_year": 2012,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "after two seasons as the offensive line coach at Appalachian State"
-   },
-   {
-    "org": "University of Louisville",
-    "level": "NCAA D-I FBS",
-    "role": "Quality Control Coach",
-    "sport": "football",
-    "start_year": 2019,
-    "end_year": 2019,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "one season as a quality control coach in 2019"
+    "evidence": "Cardwell also served as the Mountaineers tight ends coach in 2012"
    },
    {
     "org": "Appalachian State University",
     "level": "NCAA D-I FBS",
-    "role": "Tight Ends Coach",
+    "role": "graduate assistant",
     "sport": "football",
-    "start_year": 2018,
-    "end_year": 2018,
+    "start_year": 2013,
+    "end_year": 2014,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "including the 2018 season as the tight ends coach"
-   },
-   {
-    "org": "Appalachian State University",
-    "level": "NCAA D-I FBS",
-    "role": "Quality Control",
-    "sport": "football",
-    "start_year": 2017,
-    "end_year": 2017,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "worked in a quality control role in 2017"
+    "evidence": "was a graduate assistant from 2013 to 2014"
    },
    {
     "org": "North Greeneville High School",
     "level": "high school",
-    "role": "Offensive Line Coach",
+    "role": "offensive line coach",
     "sport": "football",
     "start_year": 2015,
     "end_year": 2016,
@@ -109,39 +54,83 @@
    },
    {
     "org": "Appalachian State University",
-    "level": "unknown",
-    "role": "Graduate Assistant",
+    "level": "NCAA D-I FBS",
+    "role": "quality control",
     "sport": "football",
-    "start_year": 2013,
-    "end_year": 2014,
+    "start_year": 2017,
+    "end_year": 2017,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "was a graduate assistant from 2013 to 2014"
+    "evidence": "worked in a quality control role in 2017"
    },
    {
     "org": "Appalachian State University",
-    "level": "NCAA D-I FCS",
-    "role": "Tight Ends Coach",
+    "level": "NCAA D-I FBS",
+    "role": "tight ends coach",
     "sport": "football",
-    "start_year": 2012,
-    "end_year": 2012,
+    "start_year": 2018,
+    "end_year": 2018,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "served as the Mountaineers tight ends coach in 2012"
+    "evidence": "including the 2018 season as the tight ends coach"
+   },
+   {
+    "org": "University of Louisville",
+    "level": "NCAA D-I FBS",
+    "role": "quality control coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "to Louisville for one season as a quality control coach in 2019"
    },
    {
     "org": "Appalachian State University",
-    "level": "NCAA D-I FCS",
-    "role": "Tight End (player)",
+    "level": "NCAA D-I FBS",
+    "role": "offensive line coach",
     "sport": "football",
-    "start_year": 2004,
-    "end_year": 2007,
-    "as_player": true,
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "after two seasons as the offensive line coach at Appalachian State"
+   },
+   {
+    "org": "University of Louisville",
+    "level": "NCAA D-I FBS",
+    "role": "offensive line coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
     "years_explicit": true,
-    "evidence": "play in all 56 games for the Mountaineers from 2004-07"
+    "evidence": "Cardwell coached the offensive line at Louisville in 2022"
+   },
+   {
+    "org": "University of Cincinnati",
+    "level": "NCAA D-I FBS",
+    "role": "offensive line coach; co-offensive coordinator (2026)",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "his fourth season on the UC staff as offensive line coach and his first as co-offensive coordinator"
+   },
+   {
+    "org": "University of Cincinnati",
+    "level": "NCAA D-I FBS",
+    "role": "interim head coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Nic Cardwell was named Cincinnati’s interim head football coach on Nov."
    }
   ],
-  "notes": "Bundle header lists Cincinnati as NCAA Division III, but the bios place it in the Big 12 (FBS); FBS used. App State 2013-14 GA level unknown (FCS-to-FBS transition). Arrived at App State in 2003 as walk-on."
+  "notes": "Header title field repeats the name; actual title is Interim Head Coach. App State was FCS during playing career (2004-07) and moved to FBS in 2014; 2012 coaching level set to FBS by current classification (2012-13 were FCS era). Announced to return in 2027 under new head coach Jay Hill."
  },
  {
   "name": "Nate Woody",
@@ -1140,86 +1129,42 @@
   "alma_mater": "Newberry College",
   "stints": [
    {
-    "org": "University of Cincinnati",
-    "level": "NCAA D-I FBS",
-    "role": "Tight Ends Coach",
+    "org": "Furman University",
+    "level": "NCAA D-I FCS",
+    "role": "player",
     "sport": "football",
-    "start_year": 2023,
+    "start_year": null,
     "end_year": null,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Josh Stepp joined the Cincinnati staff as the tight ends coach"
-   },
-   {
-    "org": "University of Louisville",
-    "level": "NCAA D-I FBS",
-    "role": "Tight Ends Coach / Recruiting Coordinator",
-    "sport": "football",
-    "start_year": 2022,
-    "end_year": 2022,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "coached tight ends and served as the recruiting coordinator for Louisville in 2022"
-   },
-   {
-    "org": "Georgia State University",
-    "level": "NCAA D-I FBS",
-    "role": "Offensive Coordinator / Quarterbacks Coach",
-    "sport": "football",
-    "start_year": 2022,
-    "end_year": 2022,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "promoted to offensive coordinator and quarterbacks coach in January 2022"
-   },
-   {
-    "org": "Georgia State University",
-    "level": "NCAA D-I FBS",
-    "role": "Tight Ends / Running Backs Coach",
-    "sport": "football",
-    "start_year": 2017,
-    "end_year": 2021,
-    "as_player": false,
+    "as_player": true,
     "years_explicit": false,
-    "evidence": "Stepp joined the Georgia State staff in 2017"
+    "evidence": "Stepp began his college career at Furman"
    },
    {
-    "org": "Lexington High School",
-    "level": "high school",
-    "role": "Head Coach / Athletic Director",
+    "org": "Newberry College",
+    "level": "NCAA D-II",
+    "role": "quarterback",
     "sport": "football",
-    "start_year": 2013,
-    "end_year": 2016,
-    "as_player": false,
+    "start_year": 2004,
+    "end_year": 2006,
+    "as_player": true,
     "years_explicit": true,
-    "evidence": "Stepp posted a 36-17 record from 2013-16"
+    "evidence": "record-setting three-year career at quarterback (2004-06)"
    },
    {
-    "org": "Dreher High School",
+    "org": "Pelion High School",
     "level": "high school",
-    "role": "Head Coach",
+    "role": "assistant coach",
     "sport": "football",
-    "start_year": 2010,
-    "end_year": 2012,
+    "start_year": 2007,
+    "end_year": 2007,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "he coached three seasons (2010-12)"
-   },
-   {
-    "org": "Spring Valley High School",
-    "level": "high school",
-    "role": "Offensive Coordinator",
-    "sport": "football",
-    "start_year": 2009,
-    "end_year": 2009,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Spring Valley High, where he served as offensive coordinator in 2009"
+    "evidence": "began his coaching career as an assistant at Pelion (S.C.) High School, his alma mater, in 2007"
    },
    {
     "org": "Blythewood High School",
     "level": "high school",
-    "role": "Assistant Coach",
+    "role": "assistant coach",
     "sport": "football",
     "start_year": 2008,
     "end_year": 2008,
@@ -1228,40 +1173,73 @@
     "evidence": "Blythewood High (2008)"
    },
    {
-    "org": "Pelion High School",
+    "org": "Spring Valley High School",
     "level": "high school",
-    "role": "Assistant Coach",
+    "role": "offensive coordinator",
     "sport": "football",
-    "start_year": 2007,
-    "end_year": 2007,
+    "start_year": 2009,
+    "end_year": 2009,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "an assistant at Pelion (S.C.) High School, his alma mater, in 2007"
+    "evidence": "Spring Valley High, where he served as offensive coordinator in 2009"
    },
    {
-    "org": "Furman University",
-    "level": "NCAA D-I FCS",
-    "role": "Player",
+    "org": "Dreher High School",
+    "level": "high school",
+    "role": "head coach",
     "sport": "football",
-    "start_year": null,
+    "start_year": 2010,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Dreher High School, where he coached three seasons (2010-12)"
+   },
+   {
+    "org": "Lexington High School",
+    "level": "high school",
+    "role": "head coach and athletic director",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Stepp posted a 36-17 record from 2013-16"
+   },
+   {
+    "org": "Georgia State University",
+    "level": "NCAA D-I FBS",
+    "role": "tight ends/running backs coach; recruiting coordinator (2020); OC/QB coach (promoted Jan. 2022)",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Stepp joined the Georgia State staff in 2017"
+   },
+   {
+    "org": "University of Louisville",
+    "level": "NCAA D-I FBS",
+    "role": "tight ends coach and recruiting coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Stepp coached tight ends and served as the recruiting coordinator for Louisville in 2022"
+   },
+   {
+    "org": "University of Cincinnati",
+    "level": "NCAA D-I FBS",
+    "role": "tight ends coach",
+    "sport": "football",
+    "start_year": 2023,
     "end_year": null,
-    "as_player": true,
+    "as_player": false,
     "years_explicit": true,
-    "evidence": "Stepp began his college career at Furman"
-   },
-   {
-    "org": "Newberry College",
-    "level": "NCAA D-II",
-    "role": "Quarterback (player)",
-    "sport": "football",
-    "start_year": 2004,
-    "end_year": 2006,
-    "as_player": true,
-    "years_explicit": true,
-    "evidence": "three-year career at quarterback (2004-06)"
+    "evidence": "Josh Stepp joined the Cincinnati staff as the tight ends coach for head coach Scott Satterfield in 2023"
    }
   ],
-  "notes": "Bundle header lists Cincinnati as NCAA Division III, but the bios place it in the Big 12 (FBS); FBS used. Georgia State end year 2021 derived (promoted Jan 2022 before moving to Louisville for 2022)."
+  "notes": "Header title field repeats the name; actual title is Assistant Coach / Tight Ends. Georgia State end year inferred (left for Louisville 2022 season; promoted to OC Jan 2022). Also master's from University of Phoenix."
  },
  {
   "name": "Walter Stewart",

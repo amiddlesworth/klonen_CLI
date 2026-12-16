@@ -11,6 +11,28 @@
    {
     "org": "Indiana University of Pennsylvania",
     "level": "NCAA D-II",
+    "role": "Defensive Coordinator / Safeties Coach",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spending the last 22 seasons as IUP’s defensive coordinator"
+   },
+   {
+    "org": "Indiana University of Pennsylvania",
+    "level": "NCAA D-II",
+    "role": "Associate Head Coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he also served as the associate head coach from 2011-16"
+   },
+   {
+    "org": "Indiana University of Pennsylvania",
+    "level": "NCAA D-II",
     "role": "Head Coach",
     "sport": "football",
     "start_year": 2017,
@@ -18,20 +40,9 @@
     "as_player": false,
     "years_explicit": true,
     "evidence": "Paul Tortorella stepped into the head coaching role in 2017"
-   },
-   {
-    "org": "Indiana University of Pennsylvania",
-    "level": "NCAA D-II",
-    "role": "Assistant Coach",
-    "sport": "football",
-    "start_year": null,
-    "end_year": 2016,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "A longtime IUP assistant coach"
    }
   ],
-  "notes": "Bio text truncated. IUP is NCAA D-II (PSAC) though bundle header says D-III."
+  "notes": "DC start year derived from 22 seasons before 2017 hire. Bio text truncated; no education info."
  },
  {
   "name": "Jim Smith",
@@ -40,34 +51,67 @@
   "bio_url": "https://iupathletics.com/sports/football/roster/coaches/jim-smith/1385",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Indiana University of Pennsylvania",
   "stints": [
    {
     "org": "Indiana University of Pennsylvania",
     "level": "NCAA D-II",
-    "role": "Assoc. Head Coach / Defensive Coordinator / Linebackers / Academic Coordinator (various offense, defense, special teams roles)",
+    "role": "wide receiver",
     "sport": "football",
-    "start_year": 2000,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "Jim Smith enters his 27th season at IUP in 2026"
+    "start_year": 1994,
+    "end_year": 1996,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Smith was a three-year letterman (1994-96) at wide receiver for IUP."
    },
    {
     "org": "Indiana University of Pennsylvania",
     "level": "NCAA D-II",
-    "role": "Defensive Coordinator",
+    "role": "staff (role not stated)",
     "sport": "football",
-    "start_year": 2017,
-    "end_year": null,
+    "start_year": 1998,
+    "end_year": 1998,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Smith helped IUP to one of the best seasons in program history in 2017 in his first year as the defensive coordinator"
+    "evidence": "first year on the IUP staff came in 1998"
    },
    {
     "org": "Indiana University of Pennsylvania",
     "level": "NCAA D-II",
-    "role": "Passing Game Coordinator / Quarterbacks Coach",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "returned to the sideline in 2000 as the wide receivers coach"
+   },
+   {
+    "org": "Indiana University of Pennsylvania",
+    "level": "NCAA D-II",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2001,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He coached the running backs and aided in the team’s passing game in 2001"
+   },
+   {
+    "org": "Indiana University of Pennsylvania",
+    "level": "NCAA D-II",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "moving over to be the linebackers coach from 2002-05"
+   },
+   {
+    "org": "Indiana University of Pennsylvania",
+    "level": "NCAA D-II",
+    "role": "Passing Game Coordinator / Quarterbacks Coach / Offensive Coordinator",
     "sport": "football",
     "start_year": 2006,
     "end_year": 2010,
@@ -85,9 +129,20 @@
     "as_player": false,
     "years_explicit": true,
     "evidence": "Smith coached linebackers and was the special teams coordinator for the Crimson Hawks in 2012"
+   },
+   {
+    "org": "Indiana University of Pennsylvania",
+    "level": "NCAA D-II",
+    "role": "Associate Head Coach / Defensive Coordinator / Linebackers Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "in 2017 in his first year as the defensive coordinator"
    }
   ],
-  "notes": "Bio text truncated. Whole career at IUP per bio."
+  "notes": "Enters 27th season at IUP in 2026. Exact years of LB/ST role between 2011-2016 not stated beyond 2012. B.S. health and physical education, IUP 1998."
  },
  {
   "name": "Marco Pecora",

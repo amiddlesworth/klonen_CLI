@@ -17,7 +17,7 @@
     "end_year": 2008,
     "as_player": true,
     "years_explicit": true,
-    "evidence": "2004-08 Ohio State Linebacker"
+    "evidence": "A four-year letter winner for the Buckeyes from 2004 to 2008"
    },
    {
     "org": "Chicago Bears",
@@ -28,29 +28,29 @@
     "end_year": 2009,
     "as_player": true,
     "years_explicit": true,
-    "evidence": "2009 Chicago Bears Linebacker"
+    "evidence": "was a fifth-round draft pick of the Chicago Bears"
    },
    {
     "org": "Buffalo Bills",
     "level": "pro/semi-pro",
     "role": "Linebacker",
     "sport": "football",
-    "start_year": null,
-    "end_year": null,
+    "start_year": 2009,
+    "end_year": 2009,
     "as_player": true,
     "years_explicit": false,
-    "evidence": "Buffalo Bills Linebacker"
+    "evidence": "spending time with the Bears, Buffalo Bills and Houston Texans"
    },
    {
     "org": "Houston Texans",
     "level": "pro/semi-pro",
     "role": "Linebacker",
     "sport": "football",
-    "start_year": null,
-    "end_year": null,
+    "start_year": 2009,
+    "end_year": 2009,
     "as_player": true,
     "years_explicit": false,
-    "evidence": "Houston Texans Linebacker"
+    "evidence": "spending time with the Bears, Buffalo Bills and Houston Texans"
    },
    {
     "org": "Ohio State University",
@@ -61,7 +61,7 @@
     "end_year": 2010,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2010 Ohio State Graduate Assistant"
+    "evidence": "started his coaching career as a graduate assistant coach at his alma mater, Ohio State, in 2010"
    },
    {
     "org": "Kent State University",
@@ -72,7 +72,7 @@
     "end_year": 2012,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2011-12 Kent State Linebackers"
+    "evidence": "Freeman coached linebackers at Kent State from 2011-12"
    },
    {
     "org": "Purdue University",
@@ -130,7 +130,7 @@
     "evidence": "2021- Notre Dame Dick Corbett Head Football Coach"
    }
   ],
-  "notes": "Bundle header lists Notre Dame as NCAA Division III; Notre Dame football is FBS, so FBS used. Bills and Texans stints follow the 2009 Bears entry with no years given. Bio text truncated."
+  "notes": "Prose says he was Purdue co-defensive coordinator in 2015; career table lists 2016. Named head coach Dec 3, 2021."
  },
  {
   "name": "Chris Ash",
@@ -143,7 +143,7 @@
   "stints": [
    {
     "org": "Drake University",
-    "level": "unknown",
+    "level": "NCAA D-I FCS",
     "role": "Safety",
     "sport": "football",
     "start_year": 1992,
@@ -351,7 +351,7 @@
     "evidence": "join the Notre Dame Football coaching staff for the 2025 season as Bob Hinton Defensive Coordinator"
    }
   ],
-  "notes": "Bundle header lists Notre Dame as NCAA Division III; Notre Dame football is FBS, so FBS used. Drake playing-era level left unknown (division changed in early 1990s). Bio text truncated."
+  "notes": "Master's degree from Iowa State (2005)."
  },
  {
   "name": "Mike Denbrock",
@@ -432,7 +432,7 @@
     "org": "Buffalo (AFL)",
     "level": "pro/semi-pro",
     "role": "Assistant Head Coach/Defensive Coordinator/Offensive and Defensive Line",
-    "sport": "football",
+    "sport": "arena football",
     "start_year": 1999,
     "end_year": 2000,
     "as_player": false,
@@ -561,7 +561,7 @@
     "evidence": "2024- Notre Dame John and Bobbie Arlotta Family Offensive Coordinator/Tight Ends Coach"
    }
   ],
-  "notes": "Bundle header lists Notre Dame as NCAA Division III; Notre Dame football is FBS, so FBS used. Bio text truncated."
+  "notes": "Buffalo (AFL) is an Arena Football League team; hired at Notre Dame December 2023."
  },
  {
   "name": "Marty Biagi",
@@ -582,6 +582,17 @@
     "as_player": true,
     "years_explicit": true,
     "evidence": "2004-08 Marshall (Punter and Placekicker)"
+   },
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Biagi got his start in collegiate coaching as a graduate assistant at Arkansas"
    },
    {
     "org": "University of Arkansas at Pine Bluff",
@@ -683,7 +694,7 @@
     "evidence": "2024- Notre Dame Special Teams Coordinator/Assistant Defensive Backs Coach"
    }
   ],
-  "notes": "Bundle header lists Notre Dame as NCAA Division III; Notre Dame football is FBS, so FBS used. Bio text truncated."
+  "notes": "Arkansas graduate assistant years not stated (before 2011)."
  },
  {
   "name": "Mike Brown",
@@ -828,10 +839,10 @@
     "evidence": "2005 Tennessee Titans (Quarterback)"
    },
    {
-    "org": "BC Lions (CFL)",
+    "org": "British Columbia Lions (CFL)",
     "level": "pro/semi-pro",
     "role": "Quarterback",
-    "sport": "football",
+    "sport": "Canadian football",
     "start_year": 2007,
     "end_year": 2008,
     "as_player": true,
@@ -842,18 +853,18 @@
     "org": "Green Bay Blizzard (AFL2)",
     "level": "pro/semi-pro",
     "role": "Quarterback",
-    "sport": "football",
+    "sport": "arena football",
     "start_year": 2007,
-    "end_year": 2007,
+    "end_year": 2009,
     "as_player": true,
     "years_explicit": true,
-    "evidence": "2007 British Columbia Lions (CFL), Green Bay Blizzard (AFL2) (Quarterback)"
+    "evidence": "2009 Green Bay Blizzard (AFL2) (Quarterback)"
    },
    {
     "org": "New York Dragons (AFL)",
     "level": "pro/semi-pro",
     "role": "Quarterback",
-    "sport": "football",
+    "sport": "arena football",
     "start_year": 2008,
     "end_year": 2008,
     "as_player": true,
@@ -861,21 +872,10 @@
     "evidence": "2008 British Columbia Lions (CFL), New York Dragons (AFL) (Quarterback)"
    },
    {
-    "org": "Green Bay Blizzard (AFL2)",
-    "level": "pro/semi-pro",
-    "role": "Quarterback",
-    "sport": "football",
-    "start_year": 2009,
-    "end_year": 2009,
-    "as_player": true,
-    "years_explicit": true,
-    "evidence": "2009 Green Bay Blizzard (AFL2) (Quarterback)"
-   },
-   {
     "org": "Milwaukee Mustangs (AFL)",
     "level": "pro/semi-pro",
     "role": "Quarterback",
-    "sport": "football",
+    "sport": "arena football",
     "start_year": 2012,
     "end_year": 2012,
     "as_player": true,
@@ -982,7 +982,7 @@
     "evidence": "2024- Notre Dame Bob and Leslie Mohr Family Quarterbacks Coach/Pass Game Coordinator"
    }
   ],
-  "notes": "Bundle header lists Notre Dame as NCAA Division III; Notre Dame football is FBS, so FBS used. Prose says CMU graduate assistant 2009-11 while list says 2010-12; list used. Bio text truncated."
+  "notes": "Green Bay Blizzard listed in 2007 and 2009 (not 2008). Prose says Central Michigan GA 2009-11; table says 2010-12. Master's from Central Michigan (2012). Interim OC for 2023 Sun Bowl."
  },
  {
   "name": "Aaron Henry",
@@ -1580,7 +1580,7 @@
     "evidence": "2023- Notre Dame Joe Moore Offensive Line Coach"
    }
   ],
-  "notes": "Bundle header lists Notre Dame as NCAA Division III; Notre Dame football is FBS, so FBS used. Bio text truncated."
+  "notes": "Also degree from Carnegie-Mellon (2004)."
  },
  {
   "name": "Ja'Juan Seider",
@@ -1691,7 +1691,7 @@
     "evidence": "2017 Florida Running Backs Coach Recruiting Coordinator"
    },
    {
-    "org": "Penn State University",
+    "org": "Pennsylvania State University",
     "level": "NCAA D-I FBS",
     "role": "Running Backs Coach",
     "sport": "football",
@@ -1702,7 +1702,7 @@
     "evidence": "2018-19 Penn State Running Backs Coach"
    },
    {
-    "org": "Penn State University",
+    "org": "Pennsylvania State University",
     "level": "NCAA D-I FBS",
     "role": "Run Game Coordinator and Running Backs Coach",
     "sport": "football",
@@ -1713,7 +1713,7 @@
     "evidence": "2020-21 Penn State Run Game Coordinator and Running Backs Coach"
    },
    {
-    "org": "Penn State University",
+    "org": "Pennsylvania State University",
     "level": "NCAA D-I FBS",
     "role": "Co-Offensive Coordinator and Running Backs Coach",
     "sport": "football",
@@ -1724,7 +1724,7 @@
     "evidence": "2022-23 Penn State Co-Offensive Coordinator and Running Backs Coach"
    },
    {
-    "org": "Penn State University",
+    "org": "Pennsylvania State University",
     "level": "NCAA D-I FBS",
     "role": "Assistant Head Coach, Co-Offensive Coordinator and Running Backs Coach",
     "sport": "football",
@@ -1746,6 +1746,6 @@
     "evidence": "2025 Notre Dame Associate Head Coach and Running Backs Coach"
    }
   ],
-  "notes": "Bundle header lists Notre Dame as NCAA Division III; Notre Dame football is FBS, so FBS used. Bio text truncated."
+  "notes": "Drafted in 6th round of 2000 NFL Draft by San Diego Chargers (no playing stint stated). Prose says assistant head coach from 2023; table says 2024."
  }
 ]

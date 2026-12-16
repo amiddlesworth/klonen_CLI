@@ -6,7 +6,7 @@
   "bio_url": "https://byucougars.com/sports/football/roster/season/2026/staff/kalani-sitake",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "Brigham Young University",
+  "alma_mater": "BYU",
   "stints": [
    {
     "org": "Brigham Young University",
@@ -17,7 +17,7 @@
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "BYU, Head Coach (2016-present)"
+    "evidence": "Head Coach (2016-present)"
    },
    {
     "org": "Oregon State University",
@@ -28,7 +28,7 @@
     "end_year": 2015,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Oregon State, Assistant Head Coach & Defensive Coordinator (2015)"
+    "evidence": "Assistant Head Coach & Defensive Coordinator (2015)"
    },
    {
     "org": "University of Utah",
@@ -94,7 +94,7 @@
     "end_year": 2002,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "BYU, Graduate Assistant-Defense (2002)"
+    "evidence": "Graduate Assistant-Defense (2002)"
    },
    {
     "org": "Eastern Arizona College",
@@ -105,12 +105,12 @@
     "end_year": 2001,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Eastern Arizona, Defensive Backs & Special Teams (2001)"
+    "evidence": "Defensive Backs & Special Teams (2001)"
    },
    {
     "org": "Brigham Young University",
     "level": "NCAA D-I FBS",
-    "role": "running back",
+    "role": "Running back (player)",
     "sport": "football",
     "start_year": 1994,
     "end_year": 1994,
@@ -121,7 +121,7 @@
    {
     "org": "Brigham Young University",
     "level": "NCAA D-I FBS",
-    "role": "running back",
+    "role": "Running back (player)",
     "sport": "football",
     "start_year": 1997,
     "end_year": 2000,
@@ -130,7 +130,7 @@
     "evidence": "A former Cougar running back (1994, 1997-2000)"
    }
   ],
-  "notes": "Bio truncated. Bundle header lists program as NCAA Division III, but bio describes BYU as FBS/Big 12; BYU stints coded FBS."
+  "notes": "Bio text truncated. Alma mater inferred from playing career at BYU (no degree stated)."
  },
  {
   "name": "Sione Po'uha",
@@ -144,7 +144,7 @@
    {
     "org": "Brigham Young University",
     "level": "NCAA D-I FBS",
-    "role": "associate head coach",
+    "role": "Associate head coach",
     "sport": "football",
     "start_year": 2026,
     "end_year": null,
@@ -155,7 +155,7 @@
    {
     "org": "Brigham Young University",
     "level": "NCAA D-I FBS",
-    "role": "defensive tackles coach",
+    "role": "Defensive tackles coach",
     "sport": "football",
     "start_year": 2022,
     "end_year": null,
@@ -166,7 +166,7 @@
    {
     "org": "University of Utah",
     "level": "NCAA D-I FBS",
-    "role": "defensive tackles coach",
+    "role": "Defensive tackles coach",
     "sport": "football",
     "start_year": 2018,
     "end_year": 2021,
@@ -175,9 +175,9 @@
     "evidence": "2018-21, Utah defensive tackles coach"
    },
    {
-    "org": "U.S. Naval Academy",
+    "org": "U.S. Naval Academy (Navy)",
     "level": "NCAA D-I FBS",
-    "role": "defensive tackles coach",
+    "role": "Defensive tackles coach",
     "sport": "football",
     "start_year": 2018,
     "end_year": 2018,
@@ -188,7 +188,7 @@
    {
     "org": "University of Utah",
     "level": "NCAA D-I FBS",
-    "role": "director of player development",
+    "role": "Director of player development",
     "sport": "football",
     "start_year": 2017,
     "end_year": 2017,
@@ -199,7 +199,7 @@
    {
     "org": "University of Utah",
     "level": "NCAA D-I FBS",
-    "role": "student assistant coach",
+    "role": "Student assistant coach",
     "sport": "football",
     "start_year": 2015,
     "end_year": 2016,
@@ -210,9 +210,9 @@
    {
     "org": "University of Utah",
     "level": "NCAA D-I FBS",
-    "role": "defensive lineman",
+    "role": "Defensive lineman (player)",
     "sport": "football",
-    "start_year": null,
+    "start_year": 2001,
     "end_year": 2004,
     "as_player": true,
     "years_explicit": false,
@@ -221,16 +221,16 @@
    {
     "org": "New York Jets",
     "level": "pro/semi-pro",
-    "role": "defensive tackle",
+    "role": "Defensive tackle (player)",
     "sport": "football",
     "start_year": 2005,
     "end_year": 2012,
     "as_player": true,
     "years_explicit": true,
-    "evidence": "played in 106 games with 55 starts from 2005-12"
+    "evidence": "Selected in the third round of the 2005 NFL draft by the New York Jets"
    }
   ],
-  "notes": "Mission service omitted."
+  "notes": "Playing years at Utah derived from four-year career ending with 2004 season. Bachelor's degree from Utah in 2016. LDS mission in Pittsburgh."
  },
  {
   "name": "Aaron Roderick",
@@ -327,7 +327,7 @@
     "end_year": 2004,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Southern Utah, Offensive coordinator, quarterbacks, recruiting coordinator (2003-04)"
+    "evidence": "Offensive coordinator, quarterbacks, recruiting coordinator (2003-04)"
    },
    {
     "org": "Snow College",
@@ -338,34 +338,23 @@
     "end_year": 2002,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Snow College, Running backs (2002)"
+    "evidence": "Running backs (2002)"
    },
    {
     "org": "Brigham Young University",
     "level": "NCAA D-I FBS",
-    "role": "Graduate assistant - linebackers",
+    "role": "Graduate Assistant - Linebackers (1999), Receivers (2000-01)",
     "sport": "football",
     "start_year": 1999,
-    "end_year": 1999,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Graduate assistant – linebackers (1999), receivers (2000-01)"
-   },
-   {
-    "org": "Brigham Young University",
-    "level": "NCAA D-I FBS",
-    "role": "Graduate assistant - receivers",
-    "sport": "football",
-    "start_year": 2000,
     "end_year": 2001,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Graduate assistant – linebackers (1999), receivers (2000-01)"
+    "evidence": "Graduate Assistant – Linebackers (1999), Receivers (2000-01)"
    },
    {
     "org": "Ricks College",
     "level": "NJCAA/JUCO",
-    "role": "receiver/return specialist",
+    "role": "Receiver/return specialist (player)",
     "sport": "football",
     "start_year": 1994,
     "end_year": 1995,
@@ -376,7 +365,7 @@
    {
     "org": "Brigham Young University",
     "level": "NCAA D-I FBS",
-    "role": "Wide Receiver",
+    "role": "Wide Receiver (player)",
     "sport": "football",
     "start_year": 1996,
     "end_year": 1998,
@@ -385,7 +374,7 @@
     "evidence": "Player: Wide Receiver (1996-98)"
    }
   ],
-  "notes": "Coaching list also says BYU Offensive Coordinator (2018-present) but other sections say named OC January 2021; used 2021."
+  "notes": "BYU B.S. 1998 and M.S. 2002 in Sociology. Redshirted at BYU in 1996. LDS mission in Bogota, Colombia."
  },
  {
   "name": "Kelly Poppinga",
@@ -399,7 +388,7 @@
    {
     "org": "Brigham Young University",
     "level": "NCAA D-I FBS",
-    "role": "defensive coordinator",
+    "role": "Defensive coordinator",
     "sport": "football",
     "start_year": 2026,
     "end_year": null,
@@ -410,7 +399,7 @@
    {
     "org": "Brigham Young University",
     "level": "NCAA D-I FBS",
-    "role": "special teams coordinator and defensive ends coach",
+    "role": "Special teams coordinator and defensive ends coach",
     "sport": "football",
     "start_year": 2022,
     "end_year": 2025,
@@ -421,7 +410,7 @@
    {
     "org": "Boise State University",
     "level": "NCAA D-I FBS",
-    "role": "co-special teams coordinator and edge position coach",
+    "role": "Co-special teams coordinator and edge position coach",
     "sport": "football",
     "start_year": 2022,
     "end_year": 2022,
@@ -432,7 +421,7 @@
    {
     "org": "University of Virginia",
     "level": "NCAA D-I FBS",
-    "role": "co-defensive coordinator and edge position coach",
+    "role": "Co-defensive coordinator and edge position coach",
     "sport": "football",
     "start_year": 2018,
     "end_year": 2021,
@@ -443,7 +432,7 @@
    {
     "org": "University of Virginia",
     "level": "NCAA D-I FBS",
-    "role": "special teams coordinator coach",
+    "role": "Special teams coordinator",
     "sport": "football",
     "start_year": 2016,
     "end_year": 2017,
@@ -454,29 +443,29 @@
    {
     "org": "University of Virginia",
     "level": "NCAA D-I FBS",
-    "role": "outside linebacker coach",
+    "role": "Outside linebacker coach",
     "sport": "football",
     "start_year": 2016,
     "end_year": 2020,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2016-20 Virginia outside linebacker coach"
+    "evidence": "2016-20 Virginia outside linebacker coach; 2021 linebacker coach"
    },
    {
     "org": "University of Virginia",
     "level": "NCAA D-I FBS",
-    "role": "linebacker coach",
+    "role": "Linebacker coach",
     "sport": "football",
     "start_year": 2021,
     "end_year": 2021,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2021 linebacker coach"
+    "evidence": "2016-20 Virginia outside linebacker coach; 2021 linebacker coach"
    },
    {
     "org": "Brigham Young University",
     "level": "NCAA D-I FBS",
-    "role": "special teams coordinator and outside linebackers coach",
+    "role": "Special teams coordinator and outside linebackers coach",
     "sport": "football",
     "start_year": 2013,
     "end_year": 2015,
@@ -487,7 +476,7 @@
    {
     "org": "Brigham Young University",
     "level": "NCAA D-I FBS",
-    "role": "outside linebackers coach",
+    "role": "Outside linebackers coach",
     "sport": "football",
     "start_year": 2011,
     "end_year": 2012,
@@ -498,7 +487,7 @@
    {
     "org": "Brigham Young University",
     "level": "NCAA D-I FBS",
-    "role": "defensive graduate assistant and interim outside linebacker coach",
+    "role": "Defensive graduate assistant and interim outside linebacker coach",
     "sport": "football",
     "start_year": 2010,
     "end_year": 2010,
@@ -509,7 +498,7 @@
    {
     "org": "Brigham Young University",
     "level": "NCAA D-I FBS",
-    "role": "defensive intern",
+    "role": "Defensive intern",
     "sport": "football",
     "start_year": 2009,
     "end_year": 2009,
@@ -520,7 +509,7 @@
    {
     "org": "Brigham Young University",
     "level": "NCAA D-I FBS",
-    "role": "linebacker",
+    "role": "Linebacker (player)",
     "sport": "football",
     "start_year": 2006,
     "end_year": 2007,
@@ -529,18 +518,18 @@
     "evidence": "An All-MWC and Academic All-MWC as a linebacker at BYU from 2006-07"
    },
    {
-    "org": "Arizona Cardinals (NFL)",
+    "org": "NFL (three teams, incl. Arizona Cardinals)",
     "level": "pro/semi-pro",
-    "role": "player",
+    "role": "Player",
     "sport": "football",
     "start_year": 2008,
     "end_year": 2008,
     "as_player": true,
     "years_explicit": true,
-    "evidence": "seeing time on three teams before going to the Super Bowl XLIII with the Arizona Cardinals"
+    "evidence": "Played in the NFL in 2008, seeing time on three teams"
    }
   ],
-  "notes": "Played on three NFL teams in 2008; only Arizona Cardinals named."
+  "notes": "BYU B.A. 2007 and M.A. 2010 in Exercise Science. LDS mission in Ecuador. NFL teams other than Arizona Cardinals not named."
  },
  {
   "name": "Fesi Sitake",
@@ -631,16 +620,16 @@
    {
     "org": "Southern Utah University",
     "level": "NCAA D-I FCS",
-    "role": "wide receiver",
+    "role": "Wide receiver (player)",
     "sport": "football",
     "start_year": null,
     "end_year": 2010,
     "as_player": true,
-    "years_explicit": false,
+    "years_explicit": true,
     "evidence": "As a senior in 2010, he had 877 receiving yards"
    }
   ],
-  "notes": "Mission service omitted."
+  "notes": "Graduated Southern Utah 2011. LDS mission to Riverside, California."
  },
  {
   "name": "TJ Woods",
@@ -964,7 +953,7 @@
    {
     "org": "Brigham Young University",
     "level": "NCAA D-I FBS",
-    "role": "special teams coordinator",
+    "role": "Special teams coordinator",
     "sport": "football",
     "start_year": 2026,
     "end_year": null,
@@ -975,7 +964,7 @@
    {
     "org": "Brigham Young University",
     "level": "NCAA D-I FBS",
-    "role": "linebackers coach",
+    "role": "Linebackers coach",
     "sport": "football",
     "start_year": 2023,
     "end_year": 2025,
@@ -986,7 +975,7 @@
    {
     "org": "San Diego State University",
     "level": "NCAA D-I FBS",
-    "role": "defensive line coach",
+    "role": "Defensive line coach",
     "sport": "football",
     "start_year": 2022,
     "end_year": 2022,
@@ -997,7 +986,7 @@
    {
     "org": "Utah Tech University (Dixie State)",
     "level": "NCAA D-I FCS",
-    "role": "defensive coordinator and safeties coach",
+    "role": "Defensive coordinator and safeties coach",
     "sport": "football",
     "start_year": 2021,
     "end_year": 2021,
@@ -1008,7 +997,7 @@
    {
     "org": "Eastern Washington University",
     "level": "NCAA D-I FCS",
-    "role": "linebackers coach",
+    "role": "Linebackers coach",
     "sport": "football",
     "start_year": 2021,
     "end_year": 2021,
@@ -1019,7 +1008,7 @@
    {
     "org": "Utah State University",
     "level": "NCAA D-I FBS",
-    "role": "inside linebackers coach",
+    "role": "Inside linebackers coach (2019-20) and defensive coordinator (2019)",
     "sport": "football",
     "start_year": 2019,
     "end_year": 2020,
@@ -1028,42 +1017,20 @@
     "evidence": "2019-20, Utah State, inside linebackers coach (2019-20) and defensive coordinator (2019)"
    },
    {
-    "org": "Utah State University",
-    "level": "NCAA D-I FBS",
-    "role": "defensive coordinator",
-    "sport": "football",
-    "start_year": 2019,
-    "end_year": 2019,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "inside linebackers coach (2019-20) and defensive coordinator (2019)"
-   },
-   {
     "org": "University of Utah",
     "level": "NCAA D-I FBS",
-    "role": "co-special teams coordinator",
+    "role": "Co-special teams coordinator (2016-18) and linebackers (2015-18)",
     "sport": "football",
-    "start_year": 2016,
+    "start_year": 2015,
     "end_year": 2018,
     "as_player": false,
     "years_explicit": true,
     "evidence": "2015-18, Utah, co-special teams coordinator (2016-18) and linebackers (2015-18)"
    },
    {
-    "org": "University of Utah",
-    "level": "NCAA D-I FBS",
-    "role": "linebackers",
-    "sport": "football",
-    "start_year": 2015,
-    "end_year": 2018,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "co-special teams coordinator (2016-18) and linebackers (2015-18)"
-   },
-   {
     "org": "Weber State University",
     "level": "NCAA D-I FCS",
-    "role": "defensive coordinator and linebackers coach",
+    "role": "Defensive coordinator and linebackers coach",
     "sport": "football",
     "start_year": 2014,
     "end_year": 2014,
@@ -1074,29 +1041,18 @@
    {
     "org": "Southern Utah University",
     "level": "NCAA D-I FCS",
-    "role": "defensive coordinator",
+    "role": "Defensive coordinator (2010-13) and special teams coordinator (2008-09)",
     "sport": "football",
-    "start_year": 2010,
+    "start_year": 2008,
     "end_year": 2013,
     "as_player": false,
     "years_explicit": true,
     "evidence": "2008-13, Southern Utah, defensive coordinator (2010-13) and special teams coordinator (2008-09)"
    },
    {
-    "org": "Southern Utah University",
-    "level": "NCAA D-I FCS",
-    "role": "special teams coordinator",
-    "sport": "football",
-    "start_year": 2008,
-    "end_year": 2009,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "defensive coordinator (2010-13) and special teams coordinator (2008-09)"
-   },
-   {
     "org": "Brigham Young University",
     "level": "NCAA D-I FBS",
-    "role": "linebacker",
+    "role": "Linebacker (player)",
     "sport": "football",
     "start_year": 1997,
     "end_year": 2001,
@@ -1107,38 +1063,38 @@
    {
     "org": "Philadelphia Eagles",
     "level": "pro/semi-pro",
-    "role": "linebacker",
+    "role": "Linebacker (player)",
     "sport": "football",
     "start_year": 2002,
     "end_year": 2003,
     "as_player": true,
     "years_explicit": false,
-    "evidence": "Played in 25 regular season games and four playoff games over his first two years in Philadelphia"
+    "evidence": "starting his NFL career as an undrafted free agent with the Philadelphia Eagles in 2002"
    },
    {
     "org": "Tennessee Titans",
     "level": "pro/semi-pro",
-    "role": "linebacker",
+    "role": "Linebacker (player)",
     "sport": "football",
     "start_year": 2004,
     "end_year": 2004,
     "as_player": true,
     "years_explicit": true,
-    "evidence": "Signed with Tennessee for the 2004 campaign, where he played in all 16 games"
+    "evidence": "Signed with Tennessee for the 2004 campaign"
    },
    {
     "org": "Philadelphia Eagles",
     "level": "pro/semi-pro",
-    "role": "linebacker",
+    "role": "Linebacker (player)",
     "sport": "football",
     "start_year": 2005,
     "end_year": 2005,
     "as_player": true,
     "years_explicit": true,
-    "evidence": "returning to the Eagles for six games in his final season in 2005"
+    "evidence": "before returning to the Eagles for six games in his final season in 2005"
    }
   ],
-  "notes": ""
+  "notes": "BYU bachelor's in history 2001. Eagles 2002-03 derived from 'first two years in Philadelphia'."
  },
  {
   "name": "Kevin Gilbride",

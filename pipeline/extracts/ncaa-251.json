@@ -119,8 +119,129 @@
   "bio_url": "https://guhoyas.com/staff-directory/kevin-doherty/136",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Tufts University",
   "stints": [
+   {
+    "org": "Syracuse University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant Football Coach",
+    "sport": "football",
+    "start_year": 1987,
+    "end_year": 1989,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Doherty began his coaching career at Syracuse University under Dick MacPherson from 1987-1989 as a Graduate Assistant"
+   },
+   {
+    "org": "Northeastern University",
+    "level": "NCAA D-I FCS",
+    "role": "outside linebackers coach (spring)",
+    "sport": "football",
+    "start_year": 1989,
+    "end_year": 1989,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He also spent the spring of 1989 coaching outside linebackers at Northeastern University"
+   },
+   {
+    "org": "Tufts University",
+    "level": "NCAA D-III",
+    "role": "defensive backfield coach and special teams coordinator",
+    "sport": "football",
+    "start_year": 1989,
+    "end_year": 1992,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 1989-1992, Doherty was the defensive backfield coach and special teams coordinator at Tufts University"
+   },
+   {
+    "org": "Marist College",
+    "level": "NCAA D-I FCS",
+    "role": "defensive coordinator and special teams coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "a successful six-year run as the defensive coordinator and special teams coordinator at Marist College"
+   },
+   {
+    "org": "Saint Francis University (Pa.)",
+    "level": "NCAA D-I FCS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Doherty spent one season as the Head Coach at St. Francis (Pa.)"
+   },
+   {
+    "org": "University of Connecticut",
+    "level": "unknown",
+    "role": "defensive backfield coach",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Prior to Harvard, Doherty spent two seasons at University of Connecticut as the defensive backfield coach"
+   },
+   {
+    "org": "Harvard University",
+    "level": "NCAA D-I FCS",
+    "role": "defensive backfield coach",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2001,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was the defensive backfield coach in 2001 before becoming co-defensive coordinator in 2002"
+   },
+   {
+    "org": "Harvard University",
+    "level": "NCAA D-I FCS",
+    "role": "co-defensive coordinator",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "before becoming co-defensive coordinator in 2002"
+   },
+   {
+    "org": "Harvard University",
+    "level": "NCAA D-I FCS",
+    "role": "assistant head coach and defensive coordinator",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2003, he was named assistant head coach and defensive coordinator."
+   },
+   {
+    "org": "Saint Anselm College",
+    "level": "NCAA D-II",
+    "role": "Assistant Head Coach and defensive backfield coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "last serving as the Assistant Head Coach and defensive backfield coach at St. Anselm College"
+   },
+   {
+    "org": "Georgetown University",
+    "level": "NCAA D-I FCS",
+    "role": "special teams coordinator",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "after serving as the special teams coordinator from 2012-16"
+   },
    {
     "org": "Georgetown University",
     "level": "NCAA D-I FCS",
@@ -131,130 +252,9 @@
     "as_player": false,
     "years_explicit": true,
     "evidence": "Kevin Doherty was named Georgetown's defensive coordinator in January 2017"
-   },
-   {
-    "org": "Georgetown University",
-    "level": "NCAA D-I FCS",
-    "role": "Special Teams Coordinator (also defensive backfield)",
-    "sport": "football",
-    "start_year": 2012,
-    "end_year": 2016,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "after serving as the special teams coordinator from 2012-16"
-   },
-   {
-    "org": "Saint Anselm College",
-    "level": "NCAA D-II",
-    "role": "Assistant Head Coach / Defensive Backfield Coach",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "last serving as the Assistant Head Coach and defensive backfield coach at St. Anselm College"
-   },
-   {
-    "org": "Harvard University",
-    "level": "NCAA D-I FCS",
-    "role": "Assistant Head Coach / Defensive Coordinator",
-    "sport": "football",
-    "start_year": 2003,
-    "end_year": 2009,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "In 2003, he was named assistant head coach and defensive coordinator"
-   },
-   {
-    "org": "Harvard University",
-    "level": "NCAA D-I FCS",
-    "role": "Co-Defensive Coordinator",
-    "sport": "football",
-    "start_year": 2002,
-    "end_year": 2002,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "becoming co-defensive coordinator in 2002"
-   },
-   {
-    "org": "Harvard University",
-    "level": "NCAA D-I FCS",
-    "role": "Defensive Backfield Coach",
-    "sport": "football",
-    "start_year": 2001,
-    "end_year": 2001,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "He was the defensive backfield coach in 2001"
-   },
-   {
-    "org": "University of Connecticut",
-    "level": "unknown",
-    "role": "Defensive Backfield Coach",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "Doherty spent two seasons at University of Connecticut as the defensive backfield coach"
-   },
-   {
-    "org": "Saint Francis University (PA)",
-    "level": "NCAA D-I FCS",
-    "role": "Head Coach",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "Doherty spent one season as the Head Coach at St. Francis (Pa.)"
-   },
-   {
-    "org": "Marist College",
-    "level": "NCAA D-I FCS",
-    "role": "Defensive Coordinator / Special Teams Coordinator",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "a successful six-year run as the defensive coordinator and special teams coordinator at Marist College"
-   },
-   {
-    "org": "Tufts University",
-    "level": "NCAA D-III",
-    "role": "Defensive Backfield Coach / Special Teams Coordinator",
-    "sport": "football",
-    "start_year": 1989,
-    "end_year": 1992,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "From 1989-1992, Doherty was the defensive backfield coach and special teams coordinator at Tufts University"
-   },
-   {
-    "org": "Northeastern University",
-    "level": "NCAA D-I FCS",
-    "role": "Outside Linebackers Coach",
-    "sport": "football",
-    "start_year": 1989,
-    "end_year": 1989,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "He also spent the spring of 1989 coaching outside linebackers at Northeastern University"
-   },
-   {
-    "org": "Syracuse University",
-    "level": "NCAA D-I FBS",
-    "role": "Graduate Assistant",
-    "sport": "football",
-    "start_year": 1987,
-    "end_year": 1989,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Doherty began his coaching career at Syracuse University under Dick MacPherson from 1987-1989"
    }
   ],
-  "notes": "Bio text truncated. Marist (incl. 1997), St. Francis, UConn and St. Anselm years not given. UConn level left unknown (I-AA to I-A transition era)."
+  "notes": "Harvard stint 2001-09 explicit; Harvard 2003 role assumed to continue through 2009. UConn years derived (two seasons immediately prior to Harvard 2001). Marist (six years, incl. 1997) and St. Francis (one season) years not stated precisely; likely 1992-97 and 1998 but left null. St. Anselm years not stated (between Harvard 2009 and Georgetown 2012). BA Tufts 1987, MS Syracuse 1989."
  },
  {
   "name": "Nolan Givan",

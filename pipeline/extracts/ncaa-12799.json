@@ -6,7 +6,7 @@
   "bio_url": "https://wucardinals.com/sports/football/roster/coaches/zac-bruney/1083",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "University of Mount Union",
   "stints": [
    {
     "org": "Wheeling University",
@@ -22,7 +22,7 @@
    {
     "org": "Ohio Dominican University",
     "level": "NCAA D-II",
-    "role": "assistant coach (incl. assistant head coach / offensive coordinator)",
+    "role": "assistant coach; assistant head coach and offensive coordinator (two seasons)",
     "sport": "football",
     "start_year": 2013,
     "end_year": 2016,
@@ -31,18 +31,51 @@
     "evidence": "a four-year stint as an assistant coach at Ohio Dominican from 2013-16"
    },
    {
-    "org": "Martins Ferry High School",
-    "level": "high school",
-    "role": "player",
+    "org": "University of Mount Union",
+    "level": "NCAA D-III",
+    "role": "Offensive coordinator",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Bruney returned to Mount Union in 2009 to become the Purple Raiders offensive coordinator"
+   },
+   {
+    "org": "University of Toledo",
+    "level": "NCAA D-I FBS",
+    "role": "graduate assistant coach (quarterbacks and wide receivers)",
     "sport": "football",
     "start_year": null,
     "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "becoming a graduate assistant coach with the University of Toledo"
+   },
+   {
+    "org": "University of Mount Union",
+    "level": "NCAA D-III",
+    "role": "assistant coach (start of coaching career)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Bruney started his coaching career at his alma mater, Mount Union"
+   },
+   {
+    "org": "University of Mount Union",
+    "level": "NCAA D-III",
+    "role": "quarterback",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2004,
     "as_player": true,
     "years_explicit": false,
-    "evidence": "Martins Ferry native and former Purple Rider football standout Zac Bruney"
+    "evidence": "Bruney was a member of the Purple Raider teams that captured the 2001 and 2002"
    }
   ],
-  "notes": "Bio text truncated mid-sentence. Bundle header lists D-III but Wheeling plays in the NCAA D-II Mountain East Conference; coded D-II. Hired 2017, first season 2018."
+  "notes": "2004 graduate of Mount Union; playing years inferred from 2001-2004 team references. Program began play in 2018 after hiring in July 2017."
  },
  {
   "name": "Steve McNeely",

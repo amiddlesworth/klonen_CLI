@@ -13,14 +13,80 @@
     "level": "NCAA D-I FCS",
     "role": "Head Coach",
     "sport": "football",
-    "start_year": 2017,
+    "start_year": 2022,
     "end_year": null,
     "as_player": false,
     "years_explicit": false,
+    "evidence": "In its first NCAA Division I season, Stugart guided the Lions to a 7-3 record"
+   },
+   {
+    "org": "Lindenwood University",
+    "level": "NCAA D-II",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
     "evidence": "Jed Stugart is in his 10th season as the Lindenwood football head coach in 2026."
+   },
+   {
+    "org": "University of Sioux Falls",
+    "level": "unknown",
+    "role": "Head Football Coach",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Stugart was the head football coach at Sioux Falls from 2010-16"
+   },
+   {
+    "org": "University of Nevada, Las Vegas",
+    "level": "NCAA D-I FBS",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2009, he was the linebackers coach for UNLV."
+   },
+   {
+    "org": "MidAmerica Nazarene University",
+    "level": "NAIA",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was the head coach at former Lindenwood rival MidAmerica Nazarene from 2006 to 2008."
+   },
+   {
+    "org": "University of Northern Colorado",
+    "level": "unknown",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "before being promoted to defensive coordinator in 2003"
+   },
+   {
+    "org": "University of Northern Colorado",
+    "level": "unknown",
+    "role": "Defensive Line and Linebackers Coach",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "From 1999 to 2005, he was a coach at Northern Colorado. He started by coaching the defensive line and linebackers"
    }
   ],
-  "notes": "Bundle header lists Lindenwood as NCAA Division III, but bio describes first NCAA Division I season (2022) in OVC/Big South-OVC; previously NCAA D-II (GLVC, MIAA). Current stint level set to FCS though tenure spans D-II years. Bio says head coach for 20 seasons with 138-68 record, but prior head coaching stops are not named (bio text truncated)."
+  "notes": "Lindenwood split by classification (D-II through 2021, FCS from 2022); start 2017 derived from 10th season in 2026. Sioux Falls transitioned from NAIA (2010) to NCAA D-II during his tenure, so level unknown. Northern Colorado level left unknown (bio calls it NCAA Division I; it was transitioning in that era). DL/LB end year 2002 derived from promotion to DC in 2003. Bio text truncated at end."
  },
  {
   "name": "Dusty Hovorka",
@@ -29,21 +95,76 @@
   "bio_url": "https://lindenwoodlions.com/sports/football/roster/coaches/dusty-hovorka/4211",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "University of Sioux Falls",
   "stints": [
    {
     "org": "Lindenwood University",
     "level": "NCAA D-I FCS",
-    "role": "Offensive Coordinator",
+    "role": "Offensive Coordinator/Quarterbacks Coach",
     "sport": "football",
-    "start_year": 2017,
+    "start_year": 2022,
     "end_year": null,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "Dusty Hovorka is in his 10th season in 2026 as Lindenwood’s offensive coordinator."
+    "evidence": "Dusty Hovorka is in his 10th season in 2026 as Lindenwood's offensive coordinator."
+   },
+   {
+    "org": "Lindenwood University",
+    "level": "NCAA D-II",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In his first season at Lindenwood, Hovorka had a new quarterback under center"
+   },
+   {
+    "org": "University of Sioux Falls",
+    "level": "NCAA D-II",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2014-2016, he was Sioux Falls' offensive coordinator."
+   },
+   {
+    "org": "University of Sioux Falls",
+    "level": "unknown",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2010-2013, Hovorka was in charge of the team's wide receivers."
+   },
+   {
+    "org": "Sioux Falls Storm (IFL)",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "indoor football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "After his collegiate career, Hovorka played six seasons for the Sioux Falls Storm in the IFL."
+   },
+   {
+    "org": "University of Sioux Falls",
+    "level": "NAIA",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2006,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Hovorka was one of the top players in Sioux Falls history from 2003-2006."
    }
   ],
-  "notes": "Bundle header lists Lindenwood as NCAA Division III, but bio describes first NCAA Division I season (2022) in OVC/Big South-OVC; previously NCAA D-II (GLVC, MIAA). Current stint level set to FCS though tenure spans D-II years. Bio text truncated; no prior stops listed."
+  "notes": "Lindenwood split by classification (D-II through 2021, FCS from 2022); start 2017 derived from 10th season in 2026. Sioux Falls 2010-2013 spans NAIA-to-NCAA D-II transition, level unknown. Alma mater inferred from playing career at Sioux Falls."
  },
  {
   "name": "Eric Inama",
@@ -52,12 +173,34 @@
   "bio_url": "https://lindenwoodlions.com/sports/football/roster/coaches/eric-inama/4212",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Delaware Valley College",
   "stints": [
    {
     "org": "Lindenwood University",
     "level": "NCAA D-I FCS",
-    "role": "coaching staff",
+    "role": "Defensive Coordinator/Safeties Coach/NFL Liaison",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In its first NCAA Division I season, the Lions went 7-3 record"
+   },
+   {
+    "org": "Lindenwood University",
+    "level": "NCAA D-II",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was promoted to defensive coordinator prior to the 2019 season."
+   },
+   {
+    "org": "Lindenwood University",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach (special teams coordinator)",
     "sport": "football",
     "start_year": 2017,
     "end_year": 2018,
@@ -66,18 +209,62 @@
     "evidence": "Eric Inama is in his 10th season on the Lindenwood football coaching in 2026."
    },
    {
-    "org": "Lindenwood University",
-    "level": "NCAA D-I FCS",
-    "role": "Defensive Coordinator",
+    "org": "University of Sioux Falls",
+    "level": "NCAA D-II",
+    "role": "Defensive Backs/Special Teams Coordinator",
     "sport": "football",
-    "start_year": 2019,
-    "end_year": null,
+    "start_year": 2014,
+    "end_year": 2016,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "He was promoted to defensive coordinator prior to the 2019 season."
+    "evidence": "where he served as the defensive backs/special teams coordinator from 2014-2016"
+   },
+   {
+    "org": "Midland University",
+    "level": "NAIA",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2010-2012, Inama was the defensive coordinator at Midland University."
+   },
+   {
+    "org": "University of Sioux Falls",
+    "level": "NAIA",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Inama was also an assistant coach at Sioux Falls from 2007-2009."
+   },
+   {
+    "org": "King's College",
+    "level": "unknown",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Inama started his coaching career at Kings College as a defensive backs coach."
+   },
+   {
+    "org": "Delaware Valley College",
+    "level": "NCAA D-III",
+    "role": "Player (three-time letterwinner)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Inama was a three-time letterwinner at Delaware Valley College."
    }
   ],
-  "notes": "Bundle header lists Lindenwood as NCAA Division III, but bio describes first NCAA Division I season (2022) in OVC/Big South-OVC; previously NCAA D-II (GLVC, MIAA). Current stint level set to FCS though tenure spans D-II years. Role in 2017-2018 not stated (bio mentions safeties). Bio truncated; no prior stops listed."
+  "notes": "Lindenwood start 2017 derived from 10th season in 2026; 2017-2018 role not explicitly named (coached safeties and was special teams coordinator). Lindenwood D-I from 2022. Graduated Delaware Valley 2005 (business administration); MBA from Sioux Falls 2010. Served as assistant coach for the 2012 All-American Bowl (not recorded as stint)."
  },
  {
   "name": "Bryan Baldwin",
@@ -86,54 +273,109 @@
   "bio_url": "https://lindenwoodlions.com/sports/football/roster/coaches/bryan-baldwin/4214",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Kansas State University",
   "stints": [
    {
     "org": "Lindenwood University",
     "level": "NCAA D-I FCS",
-    "role": "coaching staff",
+    "role": "Special Teams Coordinator/Cornerbacks Coach",
     "sport": "football",
-    "start_year": 2016,
+    "start_year": 2022,
     "end_year": null,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "Bryan Baldwin is in his 11th season on the Lindenwood football coaching staff in 2026."
+    "evidence": "In its first NCAA Division I season, the Lions went 7-3 record"
    },
    {
     "org": "Lindenwood University",
-    "level": "NCAA D-I FCS",
-    "role": "Running Backs Coach",
-    "sport": "football",
-    "start_year": null,
-    "end_year": 2018,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "In 2018, Baldwin coached a trio of running backs that averaged 5.61 yards per carry."
-   },
-   {
-    "org": "Lindenwood University",
-    "level": "NCAA D-I FCS",
-    "role": "Defensive Backs Coach",
-    "sport": "football",
-    "start_year": 2019,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "In 2019, Baldwin helped Lindenwood to one of its best seasons in the NCAA era"
-   },
-   {
-    "org": "Lindenwood University",
-    "level": "NCAA D-I FCS",
-    "role": "Special Teams Coordinator",
+    "level": "NCAA D-II",
+    "role": "Special Teams Coordinator/Defensive Backs Coach",
     "sport": "football",
     "start_year": 2020,
-    "end_year": null,
+    "end_year": 2021,
     "as_player": false,
     "years_explicit": false,
     "evidence": "After a successful 2019 campaign, Baldwin was promoted to special teams coordinator."
+   },
+   {
+    "org": "Lindenwood University",
+    "level": "NCAA D-II",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Baldwin and his defensive backfield boasted two All-GLVC players"
+   },
+   {
+    "org": "Lindenwood University",
+    "level": "NCAA D-II",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2017, Baldwin helped the team's running backs average 4.4 yards per carry"
+   },
+   {
+    "org": "Lindenwood University",
+    "level": "NCAA D-II",
+    "role": "Cornerbacks Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "As the cornerbacks coach in 2016, Baldwin helped in the development of Bakari Triggs"
+   },
+   {
+    "org": "Fort Zumwalt West High School",
+    "level": "high school",
+    "role": "Safeties Coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He coached the safeties in 2015 at Fort Zumwalt West."
+   },
+   {
+    "org": "Normandy High School",
+    "level": "high school",
+    "role": "Defensive Coordinator/Assistant Head Coach/Defensive Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "including three years each at Normandy and Chaminade"
+   },
+   {
+    "org": "Chaminade College Preparatory School",
+    "level": "high school",
+    "role": "Defensive Coordinator/Assistant Head Coach/Defensive Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He was the defensive coordinator and assistant head coach at both Normandy and Chaminade"
+   },
+   {
+    "org": "Kansas State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Back",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2007,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Baldwin was a four-year player at Kansas State University from 2003-2007."
    }
   ],
-  "notes": "Bundle header lists Lindenwood as NCAA Division III, but bio describes first NCAA Division I season (2022) in OVC/Big South-OVC; previously NCAA D-II (GLVC, MIAA). Current stint level set to FCS though tenure spans D-II years. Bio says seventh season as DB coach in 2026 (implies 2020 start) but also describes coaching the defensive backfield in 2019; spent two years as RB coach. Bio truncated."
+  "notes": "Lindenwood start 2016 consistent with 11th season in 2026; STC start 2020 derived from promotion after 2019. Bio says seventh season as DB coach in 2026, slightly inconsistent with DB duties in 2019. Normandy and Chaminade each three years within 2008-2015 prep span; exact years not given. Graduated Kansas State 2008."
  },
  {
   "name": "Jarrett Grabbe",
@@ -142,21 +384,54 @@
   "bio_url": "https://lindenwoodlions.com/sports/football/roster/coaches/jarrett-grabbe/4213",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "University of Sioux Falls",
   "stints": [
    {
     "org": "Lindenwood University",
     "level": "NCAA D-I FCS",
     "role": "Defensive Ends Coach",
     "sport": "football",
-    "start_year": 2017,
+    "start_year": 2022,
     "end_year": null,
     "as_player": false,
     "years_explicit": false,
     "evidence": "Jarrett Grabbe is in his 10th season on the Lindenwood football coaching staff in 2026."
+   },
+   {
+    "org": "Lindenwood University",
+    "level": "NCAA D-II",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In his first year at Lindenwood, Grabbe coached the team's top player."
+   },
+   {
+    "org": "University of Sioux Falls",
+    "level": "NCAA D-II",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "where he served as the defensive line coach in 2015 and 2016"
+   },
+   {
+    "org": "University of Sioux Falls",
+    "level": "NCAA D-II",
+    "role": "Player (defensive lineman)",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2014,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Grabbe was a four-year letterwinner for the Cougars from 2011-2014."
    }
   ],
-  "notes": "Bundle header lists Lindenwood as NCAA Division III, but bio describes first NCAA Division I season (2022) in OVC/Big South-OVC; previously NCAA D-II (GLVC, MIAA). Current stint level set to FCS though tenure spans D-II years. Bio truncated; no prior stops listed."
+  "notes": "Lindenwood start 2017 derived from 10th season in 2026; split by classification (D-I from 2022). Sioux Falls was transitioning from NAIA to NCAA D-II in 2011. Alma mater inferred from playing career."
  },
  {
   "name": "Lane Lawson",

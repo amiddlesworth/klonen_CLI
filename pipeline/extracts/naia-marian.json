@@ -6,62 +6,95 @@
   "bio_url": "https://muknights.com/sports/football/roster/coaches/ted-karras-jr-/1400",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Northwestern University",
   "stints": [
    {
-    "org": "Marian University",
-    "level": "NAIA",
-    "role": "Head Coach",
+    "org": "Hobart High School",
+    "level": "high school",
+    "role": "lineman",
     "sport": "football",
-    "start_year": 2023,
+    "start_year": null,
     "end_year": null,
-    "as_player": false,
+    "as_player": true,
     "years_explicit": true,
-    "evidence": "In Karras' first season back at Marian in 2023, he guided the Knights to a 9-2 overall record."
+    "evidence": "Karras played high school football at Hobart High School"
    },
    {
-    "org": "University of Saint Francis (Indiana)",
-    "level": "NAIA",
-    "role": "Defensive Analyst/Defensive Line Coach",
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "four-year starter, team captain",
     "sport": "football",
-    "start_year": 2022,
-    "end_year": 2022,
-    "as_player": false,
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
     "years_explicit": true,
-    "evidence": "spending the 2022 season as a defensive analyst and the defensive line coach at St. Francis (Ind.) University"
+    "evidence": "play collegiately for Northwestern University where he was a four-year starter and a team captain"
    },
    {
-    "org": "Walsh University",
-    "level": "NCAA D-II",
-    "role": "Head Coach",
+    "org": "Washington Football Team",
+    "level": "pro/semi-pro",
+    "role": "free agent signee",
     "sport": "football",
-    "start_year": 2013,
-    "end_year": 2016,
-    "as_player": false,
+    "start_year": 1987,
+    "end_year": 1987,
+    "as_player": true,
     "years_explicit": true,
-    "evidence": "Karras was the head football coach at Walsh University from 2013-2016"
+    "evidence": "In 1987 he signed as a free agent as a member of the eventual Super Bowl Champion"
    },
    {
-    "org": "Marian University",
-    "level": "NAIA",
-    "role": "Head Coach",
+    "org": "University of Minnesota",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
     "sport": "football",
-    "start_year": 2006,
-    "end_year": 2012,
+    "start_year": 1991,
+    "end_year": 1991,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "leading the program serving as head coach from 2006 through 2012"
+    "evidence": "a graduate assistant for the University of Minnesota in 1991"
    },
    {
-    "org": "Rose-Hulman Institute of Technology",
+    "org": "Northern Illinois University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant (defensive line)",
+    "sport": "football",
+    "start_year": 1992,
+    "end_year": 1992,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "in 1992 moved to Northern Illinois as the graduate assistant on the defensive line"
+   },
+   {
+    "org": "Lake Forest College",
     "level": "NCAA D-III",
-    "role": "Head Coach",
+    "role": "Defensive Coordinator / Strength and Conditioning Coach",
     "sport": "football",
-    "start_year": 2003,
-    "end_year": 2005,
+    "start_year": 1993,
+    "end_year": 1994,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "In 2003, the veteran coach earned his first collegiate head coach role"
+    "evidence": "In 1993 Karras took the role of defensive coordinator at Lake Forest College"
+   },
+   {
+    "org": "University of St. Francis (Ill.)",
+    "level": "NAIA",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1995,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "After a stint in 1995 as the defensive line coach at St. Francis (Ill.)"
+   },
+   {
+    "org": "Andrean High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 1998,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "leading the 59ers from 1996-98"
    },
    {
     "org": "Saint Xavier University",
@@ -75,95 +108,62 @@
     "evidence": "taking on the offensive coordinator role at St. Xavier for four seasons"
    },
    {
-    "org": "Andrean High School (Indiana)",
-    "level": "high school",
+    "org": "Rose-Hulman Institute of Technology",
+    "level": "NCAA D-III",
     "role": "Head Coach",
     "sport": "football",
-    "start_year": 1996,
-    "end_year": 1998,
+    "start_year": 2003,
+    "end_year": 2005,
     "as_player": false,
-    "years_explicit": true,
-    "evidence": "leading the 59ers from 1996-98"
+    "years_explicit": false,
+    "evidence": "earned his first collegiate head coach role, taking the honor as the head coach at Rose-Hulman"
    },
    {
-    "org": "University of St. Francis (Illinois)",
+    "org": "Marian University",
     "level": "NAIA",
-    "role": "Defensive Line Coach",
+    "role": "Head Coach",
     "sport": "football",
-    "start_year": 1995,
-    "end_year": 1995,
+    "start_year": 2006,
+    "end_year": 2012,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "After a stint in 1995 as the defensive line coach at St. Francis (Ill.)"
+    "evidence": "serving as head coach from 2006 through 2012"
    },
    {
-    "org": "Lake Forest College",
-    "level": "NCAA D-III",
-    "role": "Defensive Coordinator; Strength and Conditioning Coach",
+    "org": "Walsh University",
+    "level": "NCAA D-II",
+    "role": "Head Coach",
     "sport": "football",
-    "start_year": 1993,
+    "start_year": 2013,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Karras was the head football coach at Walsh University from 2013-2016"
+   },
+   {
+    "org": "University of Saint Francis (Ind.)",
+    "level": "NAIA",
+    "role": "Defensive Analyst / Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spending the 2022 season as a defensive analyst and the defensive line coach at St. Francis (Ind.) University"
+   },
+   {
+    "org": "Marian University",
+    "level": "NAIA",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2023,
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "In 1993 Karras took the role of defensive coordinator at Lake Forest College"
-   },
-   {
-    "org": "Northern Illinois University",
-    "level": "NCAA D-I FBS",
-    "role": "Graduate Assistant (Defensive Line)",
-    "sport": "football",
-    "start_year": 1992,
-    "end_year": 1992,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "in 1992 moved to Northern Illinois as the graduate assistant on the defensive line"
-   },
-   {
-    "org": "University of Minnesota",
-    "level": "NCAA D-I FBS",
-    "role": "Graduate Assistant",
-    "sport": "football",
-    "start_year": 1991,
-    "end_year": 1991,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "as a graduate assistant for the University of Minnesota in 1991"
-   },
-   {
-    "org": "Washington (NFL)",
-    "level": "pro/semi-pro",
-    "role": "Player (free agent)",
-    "sport": "football",
-    "start_year": 1987,
-    "end_year": 1987,
-    "as_player": true,
-    "years_explicit": true,
-    "evidence": "In 1987 he signed as a free agent as a member of the eventual Super Bowl Champion Washington Football Team."
-   },
-   {
-    "org": "Northwestern University",
-    "level": "NCAA D-I FBS",
-    "role": "Player (four-year starter, team captain)",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": true,
-    "years_explicit": true,
-    "evidence": "play collegiately for Northwestern University where he was a four-year starter and a team captain"
-   },
-   {
-    "org": "Hobart High School (Indiana)",
-    "level": "high school",
-    "role": "Lineman",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": true,
-    "years_explicit": true,
-    "evidence": "Karras played high school football at Hobart High School"
+    "evidence": "Karras was named the head coach for the second time at Marian on December 22, 2022."
    }
   ],
-  "notes": "Rose-Hulman end year derived from 'three seasons'; St. Xavier end derived from four seasons; Lake Forest end not given (strength coach two seasons). Walsh transitioned NAIA to NCAA D-II during his tenure. Bio text truncated. College degree not stated. Bundle header lists Marian as NCAA Division III, but bios reference NAIA/MSFA; level recorded as NAIA."
+  "notes": "Lake Forest end year derived from two seasons as S&C coach; St. Xavier end derived from four seasons from 1999; Rose-Hulman end derived from three seasons from 2003. Walsh transitioned from NAIA to NCAA D-II during his tenure. Marian 2025 games forfeited."
  },
  {
   "name": "Rodney Deckard",

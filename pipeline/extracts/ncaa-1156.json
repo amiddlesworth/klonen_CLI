@@ -6,139 +6,18 @@
   "bio_url": "https://lopers.com/sports/football/roster/coaches/ryan-held/1675",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "University of Nebraska",
+  "alma_mater": "University of Nebraska-Lincoln",
   "stints": [
    {
-    "org": "University of Nebraska at Kearney",
-    "level": "NCAA D-II",
-    "role": "Head Football Coach/Quarterbacks",
+    "org": "Blue Valley North High School",
+    "level": "high school",
+    "role": "wide receiver, kicker and defensive back",
     "sport": "football",
-    "start_year": 2023,
+    "start_year": null,
     "end_year": null,
-    "as_player": false,
+    "as_player": true,
     "years_explicit": false,
-    "evidence": "named the 19th head football coach in Nebraska Kearney school-history on Dec. 20, 2022"
-   },
-   {
-    "org": "University of North Alabama",
-    "level": "NCAA D-I FCS",
-    "role": "interim head coach and offensive coordinator",
-    "sport": "football",
-    "start_year": 2022,
-    "end_year": 2022,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Held spent 2022 as interim head coach and OC at FCS-member North Alabama"
-   },
-   {
-    "org": "University of Nebraska",
-    "level": "NCAA D-I FBS",
-    "role": "assistant coach / running backs and recruiting coordinator",
-    "sport": "football",
-    "start_year": 2018,
-    "end_year": 2021,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "University of Nebraska, assistant coach / running backs and recruiting coordinator (2018-21)"
-   },
-   {
-    "org": "University of Central Florida",
-    "level": "NCAA D-I FBS",
-    "role": "assistant coach / running backs",
-    "sport": "football",
-    "start_year": 2016,
-    "end_year": 2017,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "University of Central Florida, assistant coach / running backs (2016-17)"
-   },
-   {
-    "org": "Northeastern Oklahoma A&M College",
-    "level": "NJCAA/JUCO",
-    "role": "head coach",
-    "sport": "football",
-    "start_year": 2014,
-    "end_year": 2015,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Northeastern Oklahoma A&M, head coach (2014-15)"
-   },
-   {
-    "org": "Highland Community College (Kan.)",
-    "level": "NJCAA/JUCO",
-    "role": "head coach",
-    "sport": "football",
-    "start_year": 2012,
-    "end_year": 2013,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Highland (Kan.) Community College, head coach (2012-13)"
-   },
-   {
-    "org": "Butler Community College (Kan.)",
-    "level": "NJCAA/JUCO",
-    "role": "offensive coordinator",
-    "sport": "football",
-    "start_year": 2011,
-    "end_year": 2011,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Butler (Kan.) Community College, offensive coordinator (2011)"
-   },
-   {
-    "org": "Southwestern Oklahoma State University",
-    "level": "NCAA D-II",
-    "role": "head coach",
-    "sport": "football",
-    "start_year": 2005,
-    "end_year": 2008,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Southwestern Oklahoma State, head coach (2005-08)"
-   },
-   {
-    "org": "Oklahoma Panhandle State University",
-    "level": "NCAA D-II",
-    "role": "head coach",
-    "sport": "football",
-    "start_year": 2002,
-    "end_year": 2004,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Oklahoma Panhandle State, head coach (2002-04)"
-   },
-   {
-    "org": "Peru State College",
-    "level": "NAIA",
-    "role": "head coach",
-    "sport": "football",
-    "start_year": 2001,
-    "end_year": 2001,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Peru State College, head coach (2001)"
-   },
-   {
-    "org": "University of Tennessee",
-    "level": "NCAA D-I FBS",
-    "role": "defensive graduate assistant",
-    "sport": "football",
-    "start_year": 1998,
-    "end_year": 1999,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "University of Tennessee, where he was a defensive graduate assistant in 1998-99"
-   },
-   {
-    "org": "University of Nebraska",
-    "level": "NCAA D-I FBS",
-    "role": "undergraduate assistant",
-    "sport": "football",
-    "start_year": 1997,
-    "end_year": 1997,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "University of Nebraska, undergraduate assistant (1997)"
+    "evidence": "All-state wide receiver, kicker and defensive back his senior year at Blue Valley North High School in Kansas."
    },
    {
     "org": "University of Nebraska",
@@ -152,18 +31,139 @@
     "evidence": "Held was a reserve quarterback and split end at Nebraska from 1993-96"
    },
    {
-    "org": "Blue Valley North High School (Kan.)",
-    "level": "high school",
-    "role": "wide receiver, kicker and defensive back",
+    "org": "University of Nebraska",
+    "level": "NCAA D-I FBS",
+    "role": "undergraduate assistant",
     "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": true,
+    "start_year": 1997,
+    "end_year": 1997,
+    "as_player": false,
     "years_explicit": true,
-    "evidence": "All-state wide receiver, kicker and defensive back his senior year at Blue Valley North High School"
+    "evidence": "University of Nebraska, undergraduate assistant (1997)"
+   },
+   {
+    "org": "University of Tennessee",
+    "level": "NCAA D-I FBS",
+    "role": "defensive graduate assistant",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "University of Tennessee, where he was a defensive graduate assistant in 1998-99"
+   },
+   {
+    "org": "Peru State College",
+    "level": "NAIA",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2001,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Peru State College, head coach (2001)"
+   },
+   {
+    "org": "Oklahoma Panhandle State University",
+    "level": "NCAA D-II",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Oklahoma Panhandle State, head coach (2002-04)"
+   },
+   {
+    "org": "Southwestern Oklahoma State University",
+    "level": "NCAA D-II",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Southwestern Oklahoma State, head coach (2005-08)"
+   },
+   {
+    "org": "Butler Community College",
+    "level": "NJCAA/JUCO",
+    "role": "offensive coordinator",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Butler (Kan.) Community College, offensive coordinator (2011)"
+   },
+   {
+    "org": "Highland Community College",
+    "level": "NJCAA/JUCO",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Highland (Kan.) Community College, head coach (2012-13)"
+   },
+   {
+    "org": "Northeastern Oklahoma A&M College",
+    "level": "NJCAA/JUCO",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Northeastern Oklahoma A&M, head coach (2014-15)"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "assistant coach / running backs",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "University of Central Florida, assistant coach / running backs (2016-17)"
+   },
+   {
+    "org": "University of Nebraska",
+    "level": "NCAA D-I FBS",
+    "role": "assistant coach / running backs and recruiting coordinator",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "University of Nebraska, assistant coach / running backs and recruiting coordinator (2018-21)"
+   },
+   {
+    "org": "University of North Alabama",
+    "level": "NCAA D-I FCS",
+    "role": "offensive coordinator / interim head coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Held spent 2022 as interim head coach and OC at FCS-member North Alabama."
+   },
+   {
+    "org": "University of Nebraska at Kearney",
+    "level": "NCAA D-II",
+    "role": "head coach / quarterbacks",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Ryan Held was named the 19th head football coach in Nebraska Kearney school-history on Dec. 20, 2022."
    }
   ],
-  "notes": "North Alabama years conflict: narrative says 2022, list says 2021-23; used 2022. UNK start: named Dec 20, 2022, first season 2023. Master's from Tennessee (2001). Bundle header lists D-III but bio and MIAA membership indicate Division II."
+  "notes": "North Alabama: narrative says 2022, coaching list says 2021-23; narrative year used. UNK hired Dec. 20, 2022; first season 2023. Oklahoma Panhandle State described as Division II in bio."
  },
  {
   "name": "Tim Schaffner",

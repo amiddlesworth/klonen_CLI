@@ -2,27 +2,27 @@
  {
   "name": "Sean Lewis",
   "program_id": "ncaa-626",
-  "current_title": "Head Coach",
+  "current_title": "Sean Lewis",
   "bio_url": "https://goaztecs.com/sports/football/roster/season/2026/staff/sean-lewis",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "University of Wisconsin",
   "stints": [
    {
     "org": "San Diego State University",
     "level": "NCAA D-I FBS",
-    "role": "Head Coach",
+    "role": "head coach",
     "sport": "football",
     "start_year": 2024,
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "named the 19th head coach in the history of the San Diego State football program"
+    "evidence": "San Diego State (head coach)"
    },
    {
     "org": "University of Colorado",
     "level": "NCAA D-I FBS",
-    "role": "Offensive Coordinator/Quarterbacks Coach",
+    "role": "offensive coordinator/quarterbacks coach",
     "sport": "football",
     "start_year": 2023,
     "end_year": 2023,
@@ -33,7 +33,7 @@
    {
     "org": "Kent State University",
     "level": "NCAA D-I FBS",
-    "role": "Head Coach",
+    "role": "head coach",
     "sport": "football",
     "start_year": 2018,
     "end_year": 2022,
@@ -44,43 +44,98 @@
    {
     "org": "Syracuse University",
     "level": "NCAA D-I FBS",
-    "role": "coordinator/assistant coach",
+    "role": "co-offensive coordinator and quarterbacks coach",
     "sport": "football",
     "start_year": 2016,
     "end_year": 2017,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "stops at Syracuse (2016-17), Bowling Green (2014-15) and Eastern Illinois (2012-13)"
+    "evidence": "Syracuse (co-offensive coordinator, quarterbacks)"
    },
    {
     "org": "Bowling Green State University",
     "level": "NCAA D-I FBS",
-    "role": "coordinator/assistant coach",
+    "role": "co-offensive coordinator, quarterbacks",
     "sport": "football",
-    "start_year": 2014,
+    "start_year": 2015,
     "end_year": 2015,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "stops at Syracuse (2016-17), Bowling Green (2014-15) and Eastern Illinois (2012-13)"
+    "evidence": "Bowling Green (co-offensive coordinator, quarterbacks)"
+   },
+   {
+    "org": "Bowling Green State University",
+    "level": "NCAA D-I FBS",
+    "role": "wide receivers",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Bowling Green (wide receivers)"
    },
    {
     "org": "Eastern Illinois University",
     "level": "NCAA D-I FCS",
-    "role": "coordinator/assistant coach",
+    "role": "tight ends and inside receivers",
     "sport": "football",
     "start_year": 2012,
     "end_year": 2013,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "stops at Syracuse (2016-17), Bowling Green (2014-15) and Eastern Illinois (2012-13)"
+    "evidence": "Eastern Illinois (inside wide receivers, tight ends)"
+   },
+   {
+    "org": "University of Akron",
+    "level": "NCAA D-I FBS",
+    "role": "graduate assistant",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as a graduate assistant at Akron during the 2011 campaign"
+   },
+   {
+    "org": "University of Nebraska Omaha",
+    "level": "NCAA D-II",
+    "role": "tight ends",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "working with the Mavericks' tight ends in 2010"
+   },
+   {
+    "org": "Richards High School (Oak Lawn, Ill.)",
+    "level": "high school",
+    "role": "offensive coordinator",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Richards (Ill.) High School (offensive coordinator)"
+   },
+   {
+    "org": "University of Wisconsin",
+    "level": "NCAA D-I FBS",
+    "role": "quarterback/tight end",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2007,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Lewis played collegiately at Wisconsin under legendary head coach Barry Alvarez, competing at quarterback and tight end."
    }
   ],
-  "notes": "Header title field repeated the name; current_title taken from the title line in the bio body. Bundle header lists SDSU as D-III, but SDSU is FBS (Mountain West) per bio text. Bio text truncated; specific coordinator roles at Syracuse/BGSU/EIU not stated. Named SDSU head coach Nov. 29, 2023; first season 2024."
+  "notes": "Bachelor's in agricultural sciences, Wisconsin 2007. Richards HS is also his alma mater (high school). Years from CAREER IN FOOTBALL list."
  },
  {
   "name": "Zac Barton",
   "program_id": "ncaa-626",
-  "current_title": "Associate Head Coach (special teams coordinator)",
+  "current_title": "Zac Barton",
   "bio_url": "https://goaztecs.com/sports/football/roster/season/2026/staff/zac-barton",
   "exclude": false,
   "bio_quality": "full",
@@ -89,29 +144,29 @@
    {
     "org": "San Diego State University",
     "level": "NCAA D-I FBS",
-    "role": "Associate Head Coach, Special Teams Coordinator",
+    "role": "associate head coach, special teams coordinator",
     "sport": "football",
     "start_year": 2024,
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2024-present: San Diego State (associate head coach, special teams coordinator)"
+    "evidence": "San Diego State (associate head coach, special teams coordinator)"
    },
    {
     "org": "University of Kansas",
     "level": "NCAA D-I FBS",
-    "role": "Special Teams Analyst",
+    "role": "special teams analyst",
     "sport": "football",
     "start_year": 2023,
     "end_year": 2023,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "one season at Kansas University where he served as the Jayhawks’ special team analyst"
+    "evidence": "Kansas (special teams coordinator)"
    },
    {
     "org": "Kent State University",
     "level": "NCAA D-I FBS",
-    "role": "Special Teams Coordinator",
+    "role": "special teams coordinator",
     "sport": "football",
     "start_year": 2018,
     "end_year": 2022,
@@ -122,65 +177,65 @@
    {
     "org": "Winona State University",
     "level": "NCAA D-II",
-    "role": "Co-Defensive Coordinator, Defensive Line Coach, Recruiting Coordinator",
+    "role": "co-defensive coordinator, defensive line coach, recruiting coordinator (special teams coordinator)",
     "sport": "football",
     "start_year": 2012,
     "end_year": 2017,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "where he served as co-defensive coordinator and defensive line coach"
+    "evidence": "Winona State (special teams coordinator)"
    },
    {
     "org": "University of Memphis",
     "level": "NCAA D-I FBS",
-    "role": "Offensive Line",
+    "role": "offensive line",
     "sport": "football",
     "start_year": 2011,
     "end_year": 2011,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2011: Memphis (offensive line)"
+    "evidence": "Memphis (offensive line)"
    },
    {
     "org": "University of Nebraska Omaha",
     "level": "NCAA D-II",
-    "role": "Defensive Line Coach",
+    "role": "defensive line coach",
     "sport": "football",
     "start_year": 2010,
     "end_year": 2010,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "In 2010, Barton was on staff with Sean Lewis at Nebraska Omaha, serving as defensive line coach"
+    "evidence": "In 2010, Barton was on staff with Sean Lewis at Nebraska Omaha, serving as defensive line coach."
    },
    {
     "org": "Winona State University",
     "level": "NCAA D-II",
-    "role": "Defensive Line, Special Teams",
+    "role": "defensive line, special teams",
     "sport": "football",
     "start_year": 2007,
     "end_year": 2009,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2007-09: Winona State (defensive line, special teams)"
+    "evidence": "Winona State (defensive line, special teams)"
    },
    {
     "org": "Bloomsburg University",
     "level": "NCAA D-II",
-    "role": "Player",
+    "role": "player",
     "sport": "football",
     "start_year": 2003,
     "end_year": 2006,
     "as_player": true,
     "years_explicit": true,
-    "evidence": "2003-06: Bloomsburg University"
+    "evidence": "Bloomsburg University"
    }
   ],
-  "notes": "Header title field repeated the name; current_title taken from the title line in the bio body. Bundle header lists SDSU as D-III, but SDSU is FBS (Mountain West) per bio text. Career list labels Kansas 2023 and Winona State 2012-17 as special teams coordinator; narrative says special teams analyst at Kansas and co-DC/DL coach at Winona State. M.S. Winona State 2009."
+  "notes": "Bio text calls Kansas role special teams analyst; career list says special teams coordinator. Master's from Winona State 2009."
  },
  {
   "name": "Matt Johnson",
   "program_id": "ncaa-626",
-  "current_title": "Offensive Coordinator (quarterbacks)",
+  "current_title": "Matt Johnson",
   "bio_url": "https://goaztecs.com/sports/football/roster/season/2026/staff/matt-johnson",
   "exclude": false,
   "bio_quality": "full",
@@ -189,160 +244,193 @@
    {
     "org": "San Diego State University",
     "level": "NCAA D-I FBS",
-    "role": "Offensive Coordinator, Quarterbacks",
+    "role": "offensive coordinator, quarterbacks",
     "sport": "football",
     "start_year": 2025,
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2025-present: San Diego State (offensive coordinator, quarterbacks)"
+    "evidence": "San Diego State (offensive coordinator, quarterbacks)"
    },
    {
     "org": "San Diego State University",
     "level": "NCAA D-I FBS",
-    "role": "Quarterbacks",
+    "role": "quarterbacks coach",
     "sport": "football",
     "start_year": 2024,
     "end_year": 2024,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2024: San Diego State (quarterbacks)"
+    "evidence": "San Diego State (quarterbacks)"
    },
    {
     "org": "Kent State University",
     "level": "NCAA D-I FBS",
-    "role": "Offensive Coordinator, Quarterbacks",
+    "role": "offensive coordinator and quarterbacks coach",
     "sport": "football",
     "start_year": 2023,
     "end_year": 2023,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2023: Kent State (offensive coordinator, quarterbacks)"
+    "evidence": "Kent State (offensive coordinator, quarterbacks)"
    },
    {
     "org": "Kent State University",
     "level": "NCAA D-I FBS",
-    "role": "Running Backs",
+    "role": "running backs coach",
     "sport": "football",
     "start_year": 2020,
     "end_year": 2022,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2020-22: Kent State (running backs)"
+    "evidence": "Kent State (running backs)"
    },
    {
     "org": "Kent State University",
     "level": "NCAA D-I FBS",
-    "role": "Offensive Quality Control",
+    "role": "quality control coach (offense, quarterbacks)",
     "sport": "football",
     "start_year": 2018,
     "end_year": 2019,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2018-19: Kent State (offensive quality control)"
+    "evidence": "Kent State (offensive quality control)"
    },
    {
     "org": "Syracuse University",
     "level": "NCAA D-I FBS",
-    "role": "Offensive Quality Control",
+    "role": "offensive quality control",
     "sport": "football",
     "start_year": 2017,
     "end_year": 2017,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2017: Syracuse (offensive quality control)"
+    "evidence": "Syracuse (offensive quality control)"
    },
    {
     "org": "Hamilton Tiger-Cats (CFL)",
     "level": "pro/semi-pro",
-    "role": "Player",
+    "role": "player",
     "sport": "football",
     "start_year": 2017,
     "end_year": 2017,
     "as_player": true,
     "years_explicit": true,
-    "evidence": "2017: Hamilton Tiger-Cats (CFL)"
+    "evidence": "Hamilton Tiger-Cats (CFL)"
    },
    {
-    "org": "Cincinnati Bengals (NFL)",
+    "org": "Cincinnati Bengals",
     "level": "pro/semi-pro",
-    "role": "Player (undrafted free agent)",
+    "role": "undrafted free agent",
     "sport": "football",
     "start_year": 2016,
     "end_year": 2016,
     "as_player": true,
     "years_explicit": true,
-    "evidence": "2016: Cincinnati Bengals"
+    "evidence": "he signed with the Cincinnati Bengals as an undrafted free agent"
    },
    {
     "org": "Bowling Green State University",
     "level": "NCAA D-I FBS",
-    "role": "Player (quarterback)",
+    "role": "quarterback",
     "sport": "football",
     "start_year": 2013,
     "end_year": 2015,
     "as_player": true,
     "years_explicit": true,
-    "evidence": "2013-15: Bowling Green"
+    "evidence": "Johnson set numerous records as the Falcons’ quarterback"
    }
   ],
-  "notes": "Header title field repeated the name; current_title taken from the title line in the bio body. Bundle header lists SDSU as D-III, but SDSU is FBS (Mountain West) per bio text."
+  "notes": "Player years for Bowling Green and pros from CAREER IN FOOTBALL list."
  },
  {
   "name": "Demetrius Sumler",
   "program_id": "ncaa-626",
-  "current_title": "Defensive Coordinator",
+  "current_title": "Demetrius Sumler",
   "bio_url": "https://goaztecs.com/sports/football/roster/season/2026/staff/demetrius-sumler",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "University of Colorado",
   "stints": [
    {
     "org": "San Diego State University",
     "level": "NCAA D-I FBS",
-    "role": "Defensive Coordinator",
+    "role": "defensive coordinator/cornerbacks",
     "sport": "football",
     "start_year": 2026,
     "end_year": null,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "He was named the defensive coordinator on Dec. 20, 2025"
+    "years_explicit": true,
+    "evidence": "San Diego State (defensive coordinator/cornerbacks)"
    },
    {
     "org": "San Diego State University",
     "level": "NCAA D-I FBS",
-    "role": "Cornerbacks Coach (pass game coordinator from 2025)",
+    "role": "pass game coordinator/cornerbacks",
     "sport": "football",
-    "start_year": 2018,
+    "start_year": 2025,
     "end_year": 2025,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "he was elevated to a full-time assistant coach on May 3, 2018"
+    "years_explicit": true,
+    "evidence": "San Diego State (pass game coordinator/cornerbacks)"
    },
    {
     "org": "San Diego State University",
     "level": "NCAA D-I FBS",
-    "role": "Graduate Assistant",
+    "role": "cornerbacks",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "San Diego State (cornerbacks)"
+   },
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "graduate assistant",
     "sport": "football",
     "start_year": 2016,
     "end_year": 2017,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "After spending two seasons as a graduate assistant"
+    "years_explicit": true,
+    "evidence": "San Diego State (graduate assistant)"
    },
    {
     "org": "Central Washington University",
     "level": "NCAA D-II",
-    "role": "Player",
+    "role": "player (offense)",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "completed his final season of eligibility at Central Washington in 2012"
+   },
+   {
+    "org": "University of Colorado",
+    "level": "NCAA D-I FBS",
+    "role": "running back",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2009,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "A three-year letterwinner at Colorado where he played in 36 games for the Buffaloes from 2007-09"
+   },
+   {
+    "org": "Cathedral Catholic High School (San Diego)",
+    "level": "high school",
+    "role": "running back",
     "sport": "football",
     "start_year": null,
     "end_year": null,
     "as_player": true,
     "years_explicit": false,
-    "evidence": "As a player, completed his final season of eligibility at Central Washin"
+    "evidence": "A four-year letterwinner at San Diego’s Cathedral Catholic High School in football"
    }
   ],
-  "notes": "Header title field repeated the name; current_title taken from the title line in the bio body. Bundle header lists SDSU as D-III, but SDSU is FBS (Mountain West) per bio text. GA years derived from '10th year overall' through 2025. Bio text truncated at playing career ('Central Washin...')."
+  "notes": "Colorado playing years: career list says 2006-09, bio text says played 2007-09. Graduated Colorado 2011 (economics)."
  },
  {
   "name": "Matthew Middleton",
@@ -1001,7 +1089,7 @@
  {
   "name": "Darian Hagan",
   "program_id": "ncaa-626",
-  "current_title": "Assistant Coach (running backs)",
+  "current_title": "Darian Hagan",
   "bio_url": "https://goaztecs.com/sports/football/roster/season/2026/staff/darian-hagan",
   "exclude": false,
   "bio_quality": "full",
@@ -1010,62 +1098,84 @@
    {
     "org": "San Diego State University",
     "level": "NCAA D-I FBS",
-    "role": "Running Backs Coach",
+    "role": "running backs coach",
     "sport": "football",
     "start_year": 2024,
     "end_year": null,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "Darian Hagan enters his first year on The Mesa as San Diego State’s running backs coach"
+    "years_explicit": true,
+    "evidence": "San Diego State (running backs coach)"
    },
    {
     "org": "University of Colorado",
     "level": "NCAA D-I FBS",
-    "role": "Running Backs Coach",
+    "role": "running backs coach",
     "sport": "football",
-    "start_year": 2006,
+    "start_year": 2016,
     "end_year": 2023,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "13 non-consecutive seasons as the school’s running back coach"
+    "years_explicit": true,
+    "evidence": "Colorado (running backs coach)"
    },
    {
     "org": "University of Colorado",
     "level": "NCAA D-I FBS",
-    "role": "Director of Player Development / Director of Player Personnel",
+    "role": "director of player development",
     "sport": "football",
-    "start_year": null,
-    "end_year": null,
+    "start_year": 2013,
+    "end_year": 2015,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Hagan has also served as the director of player development, director of player personnel"
+    "evidence": "Colorado (director of player development)"
    },
    {
     "org": "University of Colorado",
     "level": "NCAA D-I FBS",
-    "role": "Offensive Assistant Coach",
+    "role": "director of player personnel",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Colorado (director of player personnel)"
+   },
+   {
+    "org": "University of Colorado",
+    "level": "NCAA D-I FBS",
+    "role": "running backs coach",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hagan made a difference in his first season (2006) mentoring the running backs"
+   },
+   {
+    "org": "University of Colorado",
+    "level": "NCAA D-I FBS",
+    "role": "offensive assistant coach",
     "sport": "football",
     "start_year": 2005,
     "end_year": 2005,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "He was named an offensive assistant coach on Gary Barnett’s staff on February 9, 2005"
+    "evidence": "Colorado (offensive assistant coach)"
    },
    {
     "org": "University of Colorado",
     "level": "NCAA D-I FBS",
-    "role": "Defensive Technical Intern",
+    "role": "defensive technical intern",
     "sport": "football",
     "start_year": 2004,
     "end_year": 2004,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "he was the defensive technical intern for the ‘04 season"
+    "years_explicit": true,
+    "evidence": "Colorado (defensive technical intern)"
    },
    {
     "org": "Team USA (IFAF World Championship)",
     "level": "other",
-    "role": "Assistant Coach",
+    "role": "assistant coach",
     "sport": "football",
     "start_year": 2015,
     "end_year": 2015,
@@ -1074,73 +1184,62 @@
     "evidence": "he served as an assistant under former CU head coach Dan Hawkins for the champion Team USA"
    },
    {
+    "org": "Edmonton Eskimos (CFL)",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1996,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Edmonton Eskimos (CFL)"
+   },
+   {
+    "org": "Las Vegas Posse (CFL)",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1994,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Las Vegas Posse (CFL)"
+   },
+   {
+    "org": "Toronto Argonauts (CFL)",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": 1993,
+    "end_year": 1993,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Toronto Argonauts (CFL)"
+   },
+   {
+    "org": "San Francisco 49ers",
+    "level": "pro/semi-pro",
+    "role": "practice squad",
+    "sport": "football",
+    "start_year": 1992,
+    "end_year": 1992,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Drafted by San Francisco 49ers, practice squad"
+   },
+   {
     "org": "University of Colorado",
     "level": "NCAA D-I FBS",
-    "role": "Alumni C Club Director",
-    "sport": "athletics administration",
-    "start_year": 1996,
-    "end_year": 1998,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "He was hired later that year (December 1) as the Alumni C Club Director"
-   },
-   {
-    "org": "Toronto (CFL)",
-    "level": "pro/semi-pro",
-    "role": "Player (defensive back)",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": true,
-    "years_explicit": false,
-    "evidence": "Hagan played for Toronto, Las Vegas and Edmonton over the course of five seasons in the Canadian Football League"
-   },
-   {
-    "org": "Las Vegas (CFL)",
-    "level": "pro/semi-pro",
-    "role": "Player (defensive back)",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": true,
-    "years_explicit": false,
-    "evidence": "Hagan played for Toronto, Las Vegas and Edmonton over the course of five seasons in the Canadian Football League"
-   },
-   {
-    "org": "Edmonton (CFL)",
-    "level": "pro/semi-pro",
-    "role": "Player (defensive back)",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": true,
-    "years_explicit": false,
-    "evidence": "Hagan played for Toronto, Las Vegas and Edmonton over the course of five seasons in the Canadian Football League"
-   },
-   {
-    "org": "University of Colorado",
-    "level": "NCAA D-I FBS",
-    "role": "Player (quarterback)",
+    "role": "quarterback",
     "sport": "football",
     "start_year": 1988,
     "end_year": 1991,
     "as_player": true,
     "years_explicit": true,
     "evidence": "He starred at quarterback for the Buffaloes between 1988 and 1991"
-   },
-   {
-    "org": "Locke High School",
-    "level": "high school",
-    "role": "Player",
-    "sport": "football",
-    "start_year": null,
-    "end_year": 1987,
-    "as_player": true,
-    "years_explicit": false,
-    "evidence": "graduated from Los Angeles’ Locke High School in 1988, where he lettered in football"
    }
   ],
-  "notes": "Header title field repeated the name; current_title taken from the title line in the bio body. Bundle header lists SDSU as D-III, but SDSU is FBS (Mountain West) per bio text. Colorado RB coach years are an approximate span (first season 2006, 20th CU staff season finished 2023); 13 seasons non-consecutive. Non-sports job: area/regional sales manager, Transit Marketing Group (1998-c.2003). Drafted by San Francisco (NFL, 1992) and in baseball by Seattle and Toronto; no stints recorded for drafts."
+  "notes": "Non-sports jobs excluded: CU Alumni C Club Director (1996-98), Transit Marketing Group sales manager (1998-~2003). Also played at Locke High School (graduated 1988). Drafted in baseball by Seattle and Toronto."
  },
  {
   "name": "David Lose",

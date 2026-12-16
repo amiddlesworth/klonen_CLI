@@ -9,95 +9,106 @@
   "alma_mater": "Boise State University",
   "stints": [
    {
-    "org": "Washington State University",
-    "level": "NCAA D-I FBS",
-    "role": "Head Football Coach",
+    "org": "Prosser High School",
+    "level": "high school",
+    "role": "player",
     "sport": "football",
-    "start_year": 2026,
+    "start_year": null,
     "end_year": null,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "Kirby Moore has been named the Cougars' Head Football Coach"
-   },
-   {
-    "org": "University of Missouri",
-    "level": "NCAA D-I FBS",
-    "role": "Offensive Coordinator/Quarterbacks Coach",
-    "sport": "football",
-    "start_year": 2023,
-    "end_year": 2025,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "past three seasons serving as the offensive coordinator/quarterbacks coach at the University of Missouri"
-   },
-   {
-    "org": "Fresno State University",
-    "level": "NCAA D-I FBS",
-    "role": "Offensive Coordinator and Quarterbacks Coach",
-    "sport": "football",
-    "start_year": 2022,
-    "end_year": 2022,
-    "as_player": false,
+    "as_player": true,
     "years_explicit": true,
-    "evidence": "one-year (2022) stint as the offensive coordinator and quarterbacks coach at California State University, Fresno"
-   },
-   {
-    "org": "Fresno State University",
-    "level": "NCAA D-I FBS",
-    "role": "Wide Receivers Coach and Passing Game Coordinator",
-    "sport": "football",
-    "start_year": 2020,
-    "end_year": 2021,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "wide receivers coach and passing game coordinator (2020-21)"
-   },
-   {
-    "org": "Fresno State University",
-    "level": "NCAA D-I FBS",
-    "role": "Wide Receivers Coach",
-    "sport": "football",
-    "start_year": 2017,
-    "end_year": 2019,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "wide receivers coach (2017-19)"
-   },
-   {
-    "org": "University of Washington",
-    "level": "NCAA D-I FBS",
-    "role": "Offensive Graduate Assistant",
-    "sport": "football",
-    "start_year": 2015,
-    "end_year": 2016,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "offensive graduate assistant at the University of Washington (2015-16)"
-   },
-   {
-    "org": "College of Idaho",
-    "level": "NAIA",
-    "role": "Wide Receivers Coach",
-    "sport": "football",
-    "start_year": 2014,
-    "end_year": 2014,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Moore started his career as the wide receivers coach at the College of Idaho in 2014."
+    "evidence": "He played for his father, Tom, at Prosser High School"
    },
    {
     "org": "Boise State University",
     "level": "NCAA D-I FBS",
-    "role": "Player (letterwinner)",
+    "role": "wide receiver",
     "sport": "football",
     "start_year": 2009,
     "end_year": 2013,
     "as_player": true,
     "years_explicit": true,
     "evidence": "four-year letterwinner, two-year starter, at the Boise State University (2009; 2010-13)"
+   },
+   {
+    "org": "College of Idaho",
+    "level": "NAIA",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2014 – College of Idaho (Wide Receivers)"
+   },
+   {
+    "org": "University of Washington",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant/Offense",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2015-16 – Washington (Graduate Assistant/Offense)"
+   },
+   {
+    "org": "Fresno State University",
+    "level": "NCAA D-I FBS",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017-19 – Fresno State (Wide Receivers)"
+   },
+   {
+    "org": "Fresno State University",
+    "level": "NCAA D-I FBS",
+    "role": "Wide Receivers/Passing Game Coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2020-21 – Fresno State (Wide Receivers/Passing Game Coordinator)"
+   },
+   {
+    "org": "Fresno State University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Coordinator/Quarterbacks",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022 – Fresno State (Offensive Coordinator/Quarterbacks)"
+   },
+   {
+    "org": "University of Missouri",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Coordinator/Quarterbacks",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023-2025 – Missouri (Offensive Coordinator/Quarterbacks)"
+   },
+   {
+    "org": "Washington State University",
+    "level": "NCAA D-I FBS",
+    "role": "Head Football Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2025-pres. – Washington State (Head Coach)"
    }
   ],
-  "notes": "BIO header title slot repeats the name; current_title taken from the bio's own title line. Bundle header lists the program as NCAA Division III, but Washington State is FBS."
+  "notes": "BIO header title field repeats the name; current_title taken from bio text ('Head Football Coach'). Named WSU head coach Dec. 12, 2025 (first full season 2026). Redshirted 2009 at Boise State per '(2009; 2010-13)'."
  },
  {
   "name": "Brad Larrondo",

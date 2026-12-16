@@ -9,119 +9,20 @@
   "alma_mater": "Bowie State University",
   "stints": [
    {
-    "org": "Virginia State University",
-    "level": "NCAA D-II",
-    "role": "Head Football Coach",
+    "org": "Fairmont Heights High School",
+    "level": "high school",
+    "role": "student-athlete",
     "sport": "football",
-    "start_year": 2022,
+    "start_year": null,
     "end_year": null,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Head Football Coach for the Virginia State University Trojans on May 10, 2022"
-   },
-   {
-    "org": "University of Maryland",
-    "level": "NCAA D-I FBS",
-    "role": "Director of Leadership and Character Development",
-    "sport": "football",
-    "start_year": 2021,
-    "end_year": 2022,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Director of Leadership and Character Development at the University of Maryland/College Park for its football program"
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "a four-sport student-athlete at Fairmont Heights High School in Capitol Heights, MD."
    },
    {
     "org": "Bowie State University",
     "level": "NCAA D-II",
-    "role": "Special Assistant to the Head Football Coach",
-    "sport": "football",
-    "start_year": 2018,
-    "end_year": 2021,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "returned to Bowie State University as Special Assistant to the Head Football Coach from 2018-2021"
-   },
-   {
-    "org": "Paul Laurence Dunbar High School (Washington, DC)",
-    "level": "high school",
-    "role": "Athletic Director and Activities Coordinator",
-    "sport": "athletics",
-    "start_year": 2016,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "Athletic Director and Activities Coordinator at The Historic Paul Laurence Dunbar High School, Washington, DC"
-   },
-   {
-    "org": "Bladensburg High School",
-    "level": "high school",
-    "role": "Athletic Director",
-    "sport": "athletics",
-    "start_year": 2014,
-    "end_year": 2016,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "serving as Athletic Director at Bladensburg HS until summer 2016"
-   },
-   {
-    "org": "North Carolina Central University",
-    "level": "NCAA D-I FCS",
-    "role": "Head Football Coach",
-    "sport": "football",
-    "start_year": 2010,
-    "end_year": 2013,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Frazier became head football coach at North Carolina Central University 2010 -2013"
-   },
-   {
-    "org": "Prairie View A&M University",
-    "level": "NCAA D-I FCS",
-    "role": "Head Football Coach",
-    "sport": "football",
-    "start_year": 2003,
-    "end_year": 2010,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Frazier spent the next 7 years (2003 – 2010) as head football coach at Prairie View A&M University"
-   },
-   {
-    "org": "Bowie State University",
-    "level": "NCAA D-II",
-    "role": "Head Football Coach",
-    "sport": "football",
-    "start_year": 1999,
-    "end_year": 2003,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "was named the head football coach at Bowie State University in 1999"
-   },
-   {
-    "org": "Central High School (Capitol Heights, MD)",
-    "level": "high school",
-    "role": "Head Football Coach (also teacher)",
-    "sport": "football",
-    "start_year": 1993,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "Central HS in Capitol Heights, MD where he was a teacher and head football and baseball coach"
-   },
-   {
-    "org": "Central High School (Capitol Heights, MD)",
-    "level": "high school",
-    "role": "Head Baseball Coach",
-    "sport": "baseball",
-    "start_year": 1993,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "Central HS in Capitol Heights, MD where he was a teacher and head football and baseball coach"
-   },
-   {
-    "org": "Bowie State University",
-    "level": "NCAA D-II",
-    "role": "Quarterback",
+    "role": "quarterback",
     "sport": "football",
     "start_year": null,
     "end_year": null,
@@ -130,18 +31,117 @@
     "evidence": "Frazier played quarterback for BSU and went 18-3-1 as a starter."
    },
    {
-    "org": "Fairmont Heights High School",
+    "org": "Central High School (Capitol Heights, MD)",
     "level": "high school",
-    "role": "Student-athlete (football, basketball, baseball, golf)",
+    "role": "head football coach",
     "sport": "football",
     "start_year": null,
     "end_year": null,
-    "as_player": true,
+    "as_player": false,
     "years_explicit": false,
-    "evidence": "four-sport student-athlete at Fairmont Heights High School in Capitol Heights, MD."
+    "evidence": "Central HS in Capitol Heights, MD where he was a teacher and head football and baseball coach"
+   },
+   {
+    "org": "Central High School (Capitol Heights, MD)",
+    "level": "high school",
+    "role": "head baseball coach",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Central HS in Capitol Heights, MD where he was a teacher and head football and baseball coach"
+   },
+   {
+    "org": "Bowie State University",
+    "level": "NCAA D-II",
+    "role": "head football coach",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "was named the head football coach at Bowie State University in 1999."
+   },
+   {
+    "org": "Prairie View A&M University",
+    "level": "NCAA D-I FCS",
+    "role": "head football coach",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent the next 7 years (2003 – 2010) as head football coach at Prairie View A&M University"
+   },
+   {
+    "org": "North Carolina Central University",
+    "level": "NCAA D-I FCS",
+    "role": "head football coach",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "became head football coach at North Carolina Central University 2010 -2013"
+   },
+   {
+    "org": "Bladensburg High School",
+    "level": "high school",
+    "role": "athletic director",
+    "sport": "athletics",
+    "start_year": 2014,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as Athletic Director at Bladensburg HS until summer 2016"
+   },
+   {
+    "org": "Paul Laurence Dunbar High School",
+    "level": "high school",
+    "role": "athletic director and activities coordinator",
+    "sport": "athletics",
+    "start_year": 2016,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "took on a new assignment as the Athletic Director and Activities Coordinator at The Historic Paul Laurence Dunbar High School"
+   },
+   {
+    "org": "Bowie State University",
+    "level": "NCAA D-II",
+    "role": "special assistant to the head football coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "returned to Bowie State University as Special Assistant to the Head Football Coach from 2018-2021"
+   },
+   {
+    "org": "University of Maryland",
+    "level": "NCAA D-I FBS",
+    "role": "director of leadership and character development",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Director of Leadership and Character Development at the University of Maryland/College Park for its football program from 2021-2022"
+   },
+   {
+    "org": "Virginia State University",
+    "level": "NCAA D-II",
+    "role": "head football coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Head Football Coach for the Virginia State University Trojans on May 10, 2022"
    }
   ],
-  "notes": "Born in Washington, D.C. Also served as Vice Principal at Central HS; master's from Bowie State; Ed.D. from Prairie View A&M (2015). Non-coaching sports media: Heritage Sports Radio Network broadcaster 2014-2016 and ESPN3 color analyst 2019. Bowie State HOF 2014. Bundle header lists Virginia State as NCAA Division III; VSU is a CIAA (NCAA D-II) program, so D-II used for VSU stints."
+  "notes": "Playing years at Bowie State not given (NCAA playoffs 1988, CIAA title 1989; graduated 1993). Bowie State head coach end year 2003 inferred from text mentioning 2003 season. Also Vice Principal at Central HS, radio broadcaster for HSRN 2014-2016 and ESPN3 color analyst 2019 (non-coaching, excluded). Dunbar HS end year not stated."
  },
  {
   "name": "Carlos Fields",

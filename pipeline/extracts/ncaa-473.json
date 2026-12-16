@@ -106,40 +106,106 @@
   "bio_url": "https://golobos.com/sports/football/roster/season/2026-27/staff/spence-nowinsky",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Minnesota State",
   "stints": [
    {
-    "org": "University of New Mexico",
-    "level": "NCAA D-I FBS",
-    "role": "Defensive Coordinator",
+    "org": "Minnesota State University",
+    "level": "NCAA D-II",
+    "role": "defensive line",
     "sport": "football",
-    "start_year": 2025,
-    "end_year": null,
-    "as_player": false,
+    "start_year": 1991,
+    "end_year": 1994,
+    "as_player": true,
     "years_explicit": true,
-    "evidence": "joined the University of New Mexico football program as Defensive Coordinator in January 2025"
+    "evidence": "As a player, Nowinsky played defensive line from 1991-94 at Minnesota State."
    },
    {
-    "org": "University of Memphis",
-    "level": "NCAA D-I FBS",
-    "role": "Co-Defensive Coordinator/Defensive Line",
+    "org": "Lake Crystal-Welcome Memorial High School",
+    "level": "high school",
+    "role": "assistant coach",
     "sport": "football",
-    "start_year": 2024,
-    "end_year": 2024,
+    "start_year": 1995,
+    "end_year": 1997,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Nowinsky spent the 2024 season as the Co-Defensive Coordinator and Defensive Line Coach for the University of Memphis."
+    "evidence": "as an assistant at Lake Crystal-Welcome Memorial (Minn.) High School from 1995-97"
    },
    {
-    "org": "Ohio University",
-    "level": "NCAA D-I FBS",
-    "role": "Defensive Coordinator/Defensive Ends",
+    "org": "Wittenberg-Birnamwood High School",
+    "level": "high school",
+    "role": "assistant coach",
     "sport": "football",
-    "start_year": 2022,
-    "end_year": 2023,
+    "start_year": 1997,
+    "end_year": 1999,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "OHIO (2022-23): Nowinsky spent two seasons with the Ohio Bobcats as the defensive coordinator and defensive ends coach."
+    "evidence": "assistant coach at Wittenberg-Birnamwood (Wis.) High School from 1997-99"
+   },
+   {
+    "org": "University of Wisconsin",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant/Defense",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1999-2002 Wisconsin (Graduate Assistant/Defense)"
+   },
+   {
+    "org": "University of Idaho",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2003 Idaho (Defensive Line)"
+   },
+   {
+    "org": "Minnesota State University",
+    "level": "NCAA D-II",
+    "role": "Defensive Line (2004, 2006); Offensive Line (2005)",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he coached the defensive line during the 2004 and 2006 seasons. In 2005, Nowinsky coached the Mavericks' offensive line."
+   },
+   {
+    "org": "Emporia State University",
+    "level": "NCAA D-II",
+    "role": "Assistant Head Coach/Defensive Line",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2007-08 Emporia State (Assistant Head Coach/Defensive Line)"
+   },
+   {
+    "org": "Illinois State University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2009-13 Illinois State (Defensive Line)"
+   },
+   {
+    "org": "Illinois State University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Coordinator/Assistant Head Coach/Defensive Line",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2014-17 Illinois State (Defensive Coordinator/Assistant Head Coach/Defensive Line)"
    },
    {
     "org": "Miami University (Ohio)",
@@ -150,43 +216,43 @@
     "end_year": 2021,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "MIAMI (OH) (2018-21): Nowinsky was the co-defensive coordinator and linebackers coach at Miami University"
+    "evidence": "2018-21 Miami (OH) (Co-Defensive Coordinator/Linebackers)"
    },
    {
-    "org": "Illinois State University",
-    "level": "NCAA D-I FCS",
-    "role": "Defensive Coordinator/Assistant Head Coach/Defensive Line",
+    "org": "Ohio University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator/Defensive Ends",
     "sport": "football",
-    "start_year": 2009,
-    "end_year": 2017,
+    "start_year": 2022,
+    "end_year": 2023,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "ILLINOIS STATE (2009-17): Nowinsky spent nine seasons with the Illinois State Redbirds, including four as the Redbirds’ defensive coordinator."
+    "evidence": "2022-23 Ohio (Defensive Coordinator/Defensive Ends)"
    },
    {
-    "org": "Emporia State University",
-    "level": "NCAA D-II",
-    "role": "associate head coach (text truncated)",
+    "org": "University of Memphis",
+    "level": "NCAA D-I FBS",
+    "role": "Co-Defensive Coordinator/Defensive Line",
     "sport": "football",
-    "start_year": 2007,
-    "end_year": 2008,
+    "start_year": 2024,
+    "end_year": 2024,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "EMPORIA STATE (2007-08): Nowinsky spent two years as the associate he"
+    "evidence": "2024 Memphis (Co-Defensive Coordinator/Defensive Line)"
    },
    {
-    "org": "Wisconsin",
-    "level": "unknown",
-    "role": "unknown",
+    "org": "University of New Mexico",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator",
     "sport": "football",
-    "start_year": 1999,
+    "start_year": 2025,
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "In a career that began in coaching at Wisconsin in 1999"
+    "evidence": "joined the University of New Mexico football program as Defensive Coordinator in January 2025"
    }
   ],
-  "notes": "BIO header title field repeats the name; current_title taken from the title line in the bio text. Bundle header lists UNM as NCAA Division III, but UNM is an FBS (Mountain West) program per the bio text. Bio text is truncated in the Emporia State section; earlier career (Wisconsin 1999 to 2006) not detailed, Wisconsin end year unknown."
+  "notes": "BIO header title field repeats the name; current_title from bio text. Bio internally inconsistent: Wisconsin heading says 1999-2003 but text/table say 1999-2002; profile lists playing experience 2001-2004 vs text 1991-94 (used 1991-94). Alma mater Minnesota State 1995 (B.A.); M.S. Wisconsin 2002. Header labels this BIO 2."
  },
  {
   "name": "Carson Walch",

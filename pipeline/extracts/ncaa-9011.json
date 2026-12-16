@@ -6,12 +6,12 @@
   "bio_url": "https://fhsuathletics.com/sports/football/roster/coaches/chris-brown/1519",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Pittsburg State University",
   "stints": [
    {
     "org": "Fort Hays State University",
     "level": "NCAA D-II",
-    "role": "Head Coach",
+    "role": "Head Football Coach/Running Backs",
     "sport": "football",
     "start_year": 2011,
     "end_year": null,
@@ -22,7 +22,7 @@
    {
     "org": "Washburn University",
     "level": "NCAA D-II",
-    "role": "Defensive coordinator and defensive secondary coach",
+    "role": "Defensive Coordinator and Defensive Secondary Coach",
     "sport": "football",
     "start_year": 2002,
     "end_year": 2010,
@@ -33,16 +33,38 @@
    {
     "org": "Washburn University",
     "level": "NCAA D-II",
-    "role": "Assistant head coach",
+    "role": "Assistant Head Coach",
     "sport": "football",
     "start_year": 2010,
     "end_year": 2010,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "assistant head coach in 2010"
+    "evidence": "and assistant head coach in 2010"
+   },
+   {
+    "org": "Liberal High School",
+    "level": "high school",
+    "role": "Secondary Coach",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2001,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spending three years as the secondary coach at Liberal (Kan.) High School"
+   },
+   {
+    "org": "Pittsburg State University",
+    "level": "NCAA D-II",
+    "role": "Free Safety",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 1995,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "named the CNN Division II National Player of the Year in 1995"
    }
   ],
-  "notes": "Bundle header lists NCAA Division III, but bio text places FHSU in NCAA Division II (MIAA); level set to NCAA D-II. Bio says 'enters his 15th season ... in 2026' (implies 2012) but explicitly names 2011 as first year; used 2011. Pittsburg State Hall of Fame (2006) listed but no playing/coaching stint described there; bio text truncated."
+  "notes": "Liberal HS years derived from three years before joining Washburn in 2002. Pittsburg State playing end year inferred from senior-season honors in 1995; graduated 1996."
  },
  {
   "name": "Cooper Harris",
@@ -62,23 +84,12 @@
     "end_year": null,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "Cooper Harris enters his 14th season at Fort Hays State in 2026."
+    "evidence": "Cooper Harris enters his 14th season at Fort Hays State in 2026"
    },
    {
     "org": "Washburn University",
     "level": "NCAA D-II",
-    "role": "Assistant coach (linebackers, special teams, safeties)",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Harris spent 10 seasons as an assistant coach at Washburn University"
-   },
-   {
-    "org": "Washburn University",
-    "level": "NCAA D-II",
-    "role": "Defensive coordinator/safeties",
+    "role": "Defensive Coordinator/Safeties",
     "sport": "football",
     "start_year": 2011,
     "end_year": 2011,
@@ -87,9 +98,20 @@
     "evidence": "He was the defensive coordinator and coached safeties for the Ichabods in 2011"
    },
    {
+    "org": "Washburn University",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach (linebackers, special teams)",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Harris spent 10 seasons on the coaching staff at Washburn"
+   },
+   {
     "org": "University of North Dakota",
     "level": "NCAA D-II",
-    "role": "Graduate assistant (tight ends)",
+    "role": "Graduate Assistant (Tight Ends)",
     "sport": "football",
     "start_year": 2001,
     "end_year": 2001,
@@ -98,9 +120,9 @@
     "evidence": "one season as a graduate assistant for the 2001 NCAA Division II Champion North Dakota Fighting Sioux"
    },
    {
-    "org": "William Aberhart High School (Calgary, Alberta)",
+    "org": "William Aberhart High School",
     "level": "high school",
-    "role": "Defensive coordinator",
+    "role": "Defensive Coordinator",
     "sport": "football",
     "start_year": 2000,
     "end_year": 2000,
@@ -109,26 +131,15 @@
     "evidence": "In 2000, Harris was the defensive coordinator at William Aberhart High School in Calgary, Alberta"
    },
    {
-    "org": "Toronto Argonauts (CFL)",
+    "org": "Toronto Argonauts / Hamilton Tiger-Cats (CFL)",
     "level": "pro/semi-pro",
     "role": "Linebacker",
     "sport": "football",
-    "start_year": null,
-    "end_year": null,
+    "start_year": 1995,
+    "end_year": 2000,
     "as_player": true,
-    "years_explicit": false,
-    "evidence": "played in the Canadian Football League from 1995-2000 for the Toronto Argonauts and Hamilton Tiger-Cats"
-   },
-   {
-    "org": "Hamilton Tiger-Cats (CFL)",
-    "level": "pro/semi-pro",
-    "role": "Linebacker/special teams captain",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": true,
-    "years_explicit": false,
-    "evidence": "He was a linebacker, special teams captain and special teams MVP in 1998 for Hamilton"
+    "years_explicit": true,
+    "evidence": "Harris played in the Canadian Football League from 1995-2000 for the Toronto Argonauts and Hamilton Tiger-Cats"
    },
    {
     "org": "Pittsburg State University",
@@ -149,11 +160,11 @@
     "start_year": null,
     "end_year": null,
     "as_player": true,
-    "years_explicit": false,
+    "years_explicit": true,
     "evidence": "all-conference first team choice at Independence (Kan.) Community College"
    }
   ],
-  "notes": "Bundle header lists NCAA Division III, but bio text places FHSU in NCAA Division II (MIAA); level set to NCAA D-II. CFL career 1995-2000 split across Toronto and Hamilton without per-team years. Washburn 10 seasons, exact years not stated."
+  "notes": "FHSU start derived from 14th season in 2026. Washburn years derived from 10 seasons ending with 2011 DC season. Independence CC years not stated (before 1992)."
  },
  {
   "name": "Layton Hickel",

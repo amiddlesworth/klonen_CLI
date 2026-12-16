@@ -9,136 +9,15 @@
   "alma_mater": "University of Arkansas",
   "stints": [
    {
-    "org": "Appalachian State University",
-    "level": "NCAA D-I FBS",
-    "role": "Head coach",
-    "sport": "football",
-    "start_year": 2025,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Dowell Loggains was named the head coach of App State Football on Dec. 7, 2024"
-   },
-   {
-    "org": "University of South Carolina",
-    "level": "NCAA D-I FBS",
-    "role": "Offensive coordinator/quarterbacks coach",
-    "sport": "football",
-    "start_year": 2023,
-    "end_year": 2024,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "South Carolina's offensive coordinator and quarterbacks coach during the 2023 and 2024 seasons"
-   },
-   {
     "org": "University of Arkansas",
     "level": "NCAA D-I FBS",
-    "role": "Tight ends coach",
+    "role": "quarterback/holder",
     "sport": "football",
-    "start_year": 2021,
-    "end_year": 2022,
-    "as_player": false,
+    "start_year": 2000,
+    "end_year": 2004,
+    "as_player": true,
     "years_explicit": true,
-    "evidence": "Loggains spent the 2021 and 2022 seasons as the Arkansas Razorbacks' tight ends coach"
-   },
-   {
-    "org": "New York Jets",
-    "level": "pro/semi-pro",
-    "role": "Offensive coordinator/quarterbacks coach",
-    "sport": "football",
-    "start_year": 2019,
-    "end_year": 2020,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "New York Jets’ offensive coordinator and quarterbacks coach in 2019 and 2020"
-   },
-   {
-    "org": "Miami Dolphins",
-    "level": "pro/semi-pro",
-    "role": "Offensive coordinator or quarterbacks coach",
-    "sport": "football",
-    "start_year": 2018,
-    "end_year": 2018,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Miami Dolphins (2018)"
-   },
-   {
-    "org": "Chicago Bears",
-    "level": "pro/semi-pro",
-    "role": "Quarterbacks coach",
-    "sport": "football",
-    "start_year": 2015,
-    "end_year": 2015,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "began a three-year stint in Chicago in 2015 as the Bears’ quarterbacks coach"
-   },
-   {
-    "org": "Chicago Bears",
-    "level": "pro/semi-pro",
-    "role": "Offensive coordinator",
-    "sport": "football",
-    "start_year": 2016,
-    "end_year": 2017,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Loggains was promoted to the Bears’ offensive coordinator in 2016"
-   },
-   {
-    "org": "Cleveland Browns",
-    "level": "pro/semi-pro",
-    "role": "Quarterbacks coach",
-    "sport": "football",
-    "start_year": 2014,
-    "end_year": 2014,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Loggains worked as the Cleveland Browns quarterbacks coach in 2014"
-   },
-   {
-    "org": "Tennessee Titans",
-    "level": "pro/semi-pro",
-    "role": "Coaching administrative assistant",
-    "sport": "football",
-    "start_year": 2006,
-    "end_year": 2007,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Loggains joined the Titans as a coaching administrative assistant (2006-07)"
-   },
-   {
-    "org": "Tennessee Titans",
-    "level": "pro/semi-pro",
-    "role": "Quality control coach",
-    "sport": "football",
-    "start_year": 2008,
-    "end_year": 2009,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "quality control coach (2008-09)"
-   },
-   {
-    "org": "Tennessee Titans",
-    "level": "pro/semi-pro",
-    "role": "Quarterbacks/passing game coordinator",
-    "sport": "football",
-    "start_year": 2010,
-    "end_year": 2012,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "spending the next three seasons as the quarterbacks/passing game coordinator"
-   },
-   {
-    "org": "Tennessee Titans",
-    "level": "pro/semi-pro",
-    "role": "Offensive coordinator",
-    "sport": "football",
-    "start_year": 2012,
-    "end_year": 2013,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "serving as the offensive coordinator for part of 2012 and all of 2013"
+    "evidence": "He walked on to the Razorback football program in 2000 as a quarterback and holder"
    },
    {
     "org": "Dallas Cowboys",
@@ -149,21 +28,142 @@
     "end_year": 2005,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Dallas Cowboys as a scouting assistant for Bill Parcells in 2005"
+    "evidence": "2005: Dallas Cowboys (Scouting assistant)"
+   },
+   {
+    "org": "Tennessee Titans",
+    "level": "pro/semi-pro",
+    "role": "Coaching administrative assistant",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2006-07: Tennessee Titans (Coaching administrative assistant)"
+   },
+   {
+    "org": "Tennessee Titans",
+    "level": "pro/semi-pro",
+    "role": "Quality control",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2008-09: Tennessee Titans (Quality control)"
+   },
+   {
+    "org": "Tennessee Titans",
+    "level": "pro/semi-pro",
+    "role": "Passing game coordinator/QBs",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2010-12: Tennessee Titans (Passing game coordinator/QBs)"
+   },
+   {
+    "org": "Tennessee Titans",
+    "level": "pro/semi-pro",
+    "role": "Offensive coordinator",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2013: Tennessee Titans (Offensive coordinator)"
+   },
+   {
+    "org": "Cleveland Browns",
+    "level": "pro/semi-pro",
+    "role": "QBs",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2014: Cleveland Browns (QBs)"
+   },
+   {
+    "org": "Chicago Bears",
+    "level": "pro/semi-pro",
+    "role": "Offensive coordinator/QBs",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2015-17: Chicago Bears (Offensive coordinator/QBs)"
+   },
+   {
+    "org": "Miami Dolphins",
+    "level": "pro/semi-pro",
+    "role": "Offensive coordinator",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018: Miami Dolphins (Offensive coordinator)"
+   },
+   {
+    "org": "New York Jets",
+    "level": "pro/semi-pro",
+    "role": "Offensive coordinator/QBs",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2019-20: New York Jets (Offensive coordinator/QBs)"
+   },
+   {
+    "org": "Penn State University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive analyst, spring 2021",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2021: Penn State (Offensive analyst, spring 2021)"
    },
    {
     "org": "University of Arkansas",
     "level": "NCAA D-I FBS",
-    "role": "Quarterback/holder",
+    "role": "Tight ends",
     "sport": "football",
-    "start_year": 2000,
-    "end_year": null,
-    "as_player": true,
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
     "years_explicit": true,
-    "evidence": "He walked on to the Razorback football program in 2000 as a quarterback and holder"
+    "evidence": "2021-22: Arkansas (Tight ends)"
+   },
+   {
+    "org": "University of South Carolina",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive coordinator/QBs",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023-24: South Carolina (Offensive coordinator/QBs)"
+   },
+   {
+    "org": "Appalachian State University",
+    "level": "NCAA D-I FBS",
+    "role": "Head coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2025-: App State (Head coach)"
    }
   ],
-  "notes": "Bio text truncated at end. Four-year letterman at Arkansas (end year not stated). Program header says D-III but App State is FBS (Sun Belt)."
+  "notes": "Named App State head coach Dec. 7, 2024; first season 2025. Bachelor's (2003) and master's (2005) from Arkansas. Playing years listed as 2000-04 in glance section. Bears: QB coach 2015, promoted to OC 2016."
  },
  {
   "name": "Tyler Zielenske",

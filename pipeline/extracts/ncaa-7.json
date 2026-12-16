@@ -89,29 +89,18 @@
    {
     "org": "Alabama State University",
     "level": "NCAA D-I FCS",
-    "role": "Defensive Coordinator",
+    "role": "Defensive Coordinator / Inside Linebackers",
     "sport": "football",
     "start_year": 2025,
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Gresham took over as the Hornets' defensive coordinator for the 2025 season"
+    "evidence": "Gresham took over as the Hornets' defensive coordinator for the 2025 season and will coach inside linebackers"
    },
    {
     "org": "Alabama State University",
     "level": "NCAA D-I FCS",
-    "role": "inside linebackers coach",
-    "sport": "football",
-    "start_year": 2023,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "will coach inside linebackers for the fourth season"
-   },
-   {
-    "org": "Alabama State University",
-    "level": "NCAA D-I FCS",
-    "role": "special teams coordinator",
+    "role": "Special Teams Coordinator",
     "sport": "football",
     "start_year": 2022,
     "end_year": 2023,
@@ -122,60 +111,71 @@
    {
     "org": "Alabama State University",
     "level": "NCAA D-I FCS",
-    "role": "staff; high school relations director and recruiting coordinator",
+    "role": "Assistant coach; High School Relations Director and Recruiting Coordinator",
     "sport": "football",
-    "start_year": 2018,
+    "start_year": null,
     "end_year": null,
     "as_player": false,
-    "years_explicit": false,
+    "years_explicit": true,
     "evidence": "begins his ninth year on the Alabama State University football staff."
    },
    {
-    "org": "Carver High School (Montgomery, Ala.)",
+    "org": "Carver Senior High School (Montgomery, Ala.)",
     "level": "high school",
-    "role": "head football coach",
+    "role": "Head Coach",
     "sport": "football",
     "start_year": null,
     "end_year": 2016,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "served as the head football coach at Carver Senior High School in Montgomery"
+    "evidence": "Gresham served as the head football coach at Carver Senior High School in Montgomery"
    },
    {
     "org": "Carver High School (Montgomery, Ala.)",
     "level": "high school",
-    "role": "assistant coach; special teams coordinator and defensive coordinator",
+    "role": "Assistant Coach (Special Teams Coordinator/Defensive Coordinator)",
     "sport": "football",
     "start_year": 2008,
     "end_year": 2010,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "assistant coach at Carver High School in 2008-2010 where he was the special teams coordinator and defensive coordinator"
+    "evidence": "Gresham served as an assistant coach at Carver High School in 2008-2010"
    },
    {
     "org": "Kendrick High School (Columbus, Ga.)",
     "level": "high school",
-    "role": "linebackers coach",
+    "role": "Linebackers Coach",
     "sport": "football",
     "start_year": null,
     "end_year": null,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "assistant coach at Kendrick High School in Columbus, Ga., where he was the linebackers coach"
+    "years_explicit": true,
+    "evidence": "Gresham was an assistant coach at Kendrick High School in Columbus, Ga., where he was the linebackers coach."
    },
    {
     "org": "Alabama State University",
     "level": "NCAA D-I FCS",
-    "role": "linebacker",
+    "role": "Linebacker",
     "sport": "football",
     "start_year": 2001,
     "end_year": 2005,
     "as_player": true,
     "years_explicit": true,
     "evidence": "having played for the Hornets from 2001-2005"
+   },
+   {
+    "org": "Sidney Lanier High School",
+    "level": "high school",
+    "role": "Outside Linebacker/Safety",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Gresham played high school football at Sidney Lanier where he was a three-year letter winner"
    }
   ],
-  "notes": "ASU staff start 2018 derived from 'ninth year' (recruiting work on 2018 class incl. 2017 early signing suggests he may have started in 2017). Carver head coach seasons cited 2012, 2013, 2016; 'nine years at Carver'."
+  "notes": "Start year at Alabama State not given (ninth year; reference year unclear; recruiting work cited from 2017 early signing). Carver head coach seasons 2012, 2013, 2016 cited; nine years total at Carver. Assistant coach for Under Armour All-American game 2016 (not a stint)."
  },
  {
   "name": "Tony Hull",

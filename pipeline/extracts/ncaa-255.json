@@ -6,12 +6,12 @@
   "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/brent-key",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "Georgia Tech, 2001",
+  "alma_mater": "Georgia Tech",
   "stints": [
    {
     "org": "Georgia Institute of Technology",
     "level": "NCAA D-I FBS",
-    "role": "Offensive Line",
+    "role": "Offensive Line (player)",
     "sport": "football",
     "start_year": 1996,
     "end_year": 2000,
@@ -185,7 +185,7 @@
     "evidence": "2023- Georgia Tech Head Coach"
    }
   ],
-  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Narrative says four-year starter 1997-2000; table lists playing years 1996-2000."
+  "notes": "Header title blank; title taken from bio text. Playing years listed 1996-2000 in career file but narrative says 1997-2000. Bio text truncated mid-sentence."
  },
  {
   "name": "Cris Reisert",
@@ -493,12 +493,12 @@
   "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/tim-salem",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "Arizona State, 1985",
+  "alma_mater": "Arizona State",
   "stints": [
    {
     "org": "University of Minnesota",
     "level": "NCAA D-I FBS",
-    "role": "quarterback",
+    "role": "Quarterback (player)",
     "sport": "football",
     "start_year": 1980,
     "end_year": 1982,
@@ -509,7 +509,7 @@
    {
     "org": "Arizona State University",
     "level": "NCAA D-I FBS",
-    "role": "quarterback",
+    "role": "Quarterback (player)",
     "sport": "football",
     "start_year": 1983,
     "end_year": 1984,
@@ -573,7 +573,7 @@
     "evidence": "1994-96 Purdue Offensive coordinator"
    },
    {
-    "org": "The Ohio State University",
+    "org": "Ohio State University",
     "level": "NCAA D-I FBS",
     "role": "Quarterbacks",
     "sport": "football",
@@ -584,7 +584,7 @@
     "evidence": "1997-99 Ohio State Quarterbacks"
    },
    {
-    "org": "The Ohio State University",
+    "org": "Ohio State University",
     "level": "NCAA D-I FBS",
     "role": "Quarterbacks/wide receivers",
     "sport": "football",
@@ -669,7 +669,7 @@
     "end_year": 2014,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2012-13 Illinois Special teams coordinator"
+    "evidence": "Illinois (2012-14 – special teams/running backs)"
    },
    {
     "org": "University of Pittsburgh",
@@ -705,7 +705,7 @@
     "evidence": "2025- Georgia Tech Special teams coordinator"
    }
   ],
-  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Illinois rows 2012-13 and 2014 merged (narrative: special teams/running backs 2012-14)."
+  "notes": "Header title blank; title taken from bio text. Illinois 2012-14 listed as special teams coordinator in file; narrative says special teams/running backs."
  },
  {
   "name": "Jess Simpson",
@@ -714,12 +714,12 @@
   "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/jess-simpson",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "Auburn, 1993",
+  "alma_mater": "Auburn",
   "stints": [
    {
     "org": "Auburn University",
     "level": "NCAA D-I FBS",
-    "role": "tight end",
+    "role": "Tight end (player)",
     "sport": "football",
     "start_year": 1989,
     "end_year": 1991,
@@ -893,7 +893,7 @@
     "evidence": "2026- Georgia Tech Assistant head coach/defensive line"
    }
   ],
-  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program."
+  "notes": "Header title blank; title taken from bio text. Master's degrees from North Georgia (2002) and Alabama (2005). A Nov 2026 news headline mentions staff changes; current status not stated in bio."
  },
  {
   "name": "Jimmy Smith",

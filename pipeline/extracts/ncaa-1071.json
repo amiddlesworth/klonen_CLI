@@ -16,8 +16,8 @@
     "start_year": 2007,
     "end_year": null,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "Garin Higgins is in his 20th year and 19th season on the field as the Hornets head coach in 2026"
+    "years_explicit": true,
+    "evidence": "2007 Head Coach - Emporia State 3-8"
    },
    {
     "org": "Northeastern State University",
@@ -39,7 +39,7 @@
     "end_year": 2005,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "In 2005, Higgins served as the co-offensive coordinator at NCAA Division II member Minnesota State – Mankato"
+    "evidence": "Higgins served as the co-offensive coordinator at NCAA Division II member Minnesota State – Mankato in 2005"
    },
    {
     "org": "Northwestern Oklahoma State University",
@@ -50,7 +50,7 @@
     "end_year": 2004,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "From 2000 to 2004, Higgins compiled a 51-9 record as the head coach at Northwestern Oklahoma State University."
+    "evidence": "From 2000 to 2004, Higgins compiled a 51-9 record as the head coach at Northwestern Oklahoma State University"
    },
    {
     "org": "Northwestern Oklahoma State University",
@@ -61,7 +61,7 @@
     "end_year": 1999,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Higgins was the offensive coordinator at Northwestern Oklahoma State from 1997 to 1999"
+    "evidence": "offensive coordinator at Northwestern Oklahoma State from 1997 to 1999"
    },
    {
     "org": "Northwestern Oklahoma State University",
@@ -75,18 +75,29 @@
     "evidence": "the running backs and quarterbacks coach from 1994 to 1996"
    },
    {
-    "org": "Emporia State University",
+    "org": "Northeastern State University",
     "level": "unknown",
-    "role": "Quarterback",
+    "role": "Graduate Assistant",
     "sport": "football",
-    "start_year": 1989,
-    "end_year": 1989,
+    "start_year": 1992,
+    "end_year": 1993,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "graduate assistant at Northeastern State in Tahlequah, Oklahoma in 1992 and 1993"
+   },
+   {
+    "org": "Emporia State University",
+    "level": "NAIA",
+    "role": "Player (quarterback)",
+    "sport": "football",
+    "start_year": 1987,
+    "end_year": 1990,
     "as_player": true,
     "years_explicit": true,
-    "evidence": "since 1989, when Higgins suited up as a quarterback for the Hornets"
+    "evidence": "1987 Quarterback - Emporia State 7-4"
    }
   ],
-  "notes": "Hired December 14, 2006; first season derived as 2007 from '20th year' in 2026. Playing years beyond 1989 not stated. Bio truncated ('Higgins coached'). Bundle header lists D-III but bio states NCAA Division II/MIAA."
+  "notes": "Undergraduate degree from Emporia State (1992); master's from Northeastern State. All-state quarterback in high school in Blackwell, Oklahoma (school not named). Emporia State playing years per coaching file (1987-1990), team in NAIA playoffs/championship then."
  },
  {
   "name": "Vincent Cashdollar",
@@ -100,7 +111,7 @@
    {
     "org": "Emporia State University",
     "level": "NCAA D-II",
-    "role": "Assistant Head Coach/Offensive Coordinator/Offensive Line Coach/NFL-Pro Liaison",
+    "role": "Assistant Head Coach/Offensive Coordinator/Offensive Line",
     "sport": "football",
     "start_year": 2020,
     "end_year": null,
@@ -111,7 +122,7 @@
    {
     "org": "Manchester University",
     "level": "NCAA D-III",
-    "role": "Offensive Line Coach/Recruiting Coordinator/Offensive Coordinator (2016-)/Quarterbacks Coach (2019)",
+    "role": "Offensive Line Coach / Recruiting Coordinator / Offensive Coordinator (2016-) / Quarterbacks Coach (2019)",
     "sport": "football",
     "start_year": 2013,
     "end_year": 2019,
@@ -122,7 +133,7 @@
    {
     "org": "West Virginia University",
     "level": "NCAA D-I FBS",
-    "role": "Offensive Graduate Assistant (offensive line, tight ends)",
+    "role": "Offensive Graduate Assistant",
     "sport": "football",
     "start_year": 2010,
     "end_year": 2012,
@@ -133,13 +144,13 @@
    {
     "org": "Ohio University",
     "level": "NCAA D-I FBS",
-    "role": "Volunteer Graduate Assistant/Offensive Quality Control",
+    "role": "Volunteer Graduate Assistant / Offensive Quality Control",
     "sport": "football",
     "start_year": 2009,
     "end_year": 2009,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "first coaching stint came at Ohio University where he served as a volunteer graduate assistant and offensive quality control coach"
+    "evidence": "Coach Cashdollar’s first coaching stint came at Ohio University where he served as a volunteer graduate assistant"
    },
    {
     "org": "Ashland University",
@@ -150,10 +161,10 @@
     "end_year": 2007,
     "as_player": true,
     "years_explicit": false,
-    "evidence": "four-year standout and two-time captain for NCAA Division II Ashland University in Ohio"
+    "evidence": "Coach Cashdollar was a four-year standout and two-time captain for NCAA Division II Ashland University"
    }
   ],
-  "notes": "Years derived: ESU start from 'seventh year' in 2026; Manchester end 2019 from QB coach 2019; WVU three years between Ohio (2009) and Manchester; Ashland four years ending 2007. Tampa Bay Buccaneers coaching academy guest coach and NFL/NCAA Leadership Academy (2021) are professional development, not stints."
+  "notes": "Years derived: seventh year in 2026 -> 2020 start; Manchester seven seasons ending 2019 (QB coach in 2019); WVU three years ending with 2012 Orange Bowl staff; Ohio 2009 season referenced; Ashland four years ending 2007 honors. Graduated Ashland 2008; master's from West Virginia and Ohio. NFL/NCAA Leadership Academy 2021 and Tampa Bay Buccaneers National Coaching Academy (professional development, not stints)."
  },
  {
   "name": "Jace McDown",

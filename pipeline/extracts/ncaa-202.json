@@ -11,16 +11,126 @@
    {
     "org": "Eastern Kentucky University",
     "level": "NCAA D-I FCS",
-    "role": "Head Coach",
+    "role": "tight ends coach",
     "sport": "football",
-    "start_year": 2019,
+    "start_year": 1997,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Wells served as Kidd's tight ends coach from 1997 to 1999"
+   },
+   {
+    "org": "Eastern Kentucky University",
+    "level": "NCAA D-I FCS",
+    "role": "offensive line coach",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "as the offensive line coach from 2000 to 2002"
+   },
+   {
+    "org": "Cumberland University",
+    "level": "NAIA",
+    "role": "assistant coach (role not stated)",
+    "sport": "football",
+    "start_year": null,
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "took over the Eastern Kentucky University football program on Dec. 9, 2019"
+    "evidence": "Wells has also spent time at Cumberland University, Western Kentucky, South Florida and New Mexico State"
+   },
+   {
+    "org": "Western Kentucky University",
+    "level": "unknown",
+    "role": "assistant coach (role not stated)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Wells has also spent time at Cumberland University, Western Kentucky, South Florida and New Mexico State"
+   },
+   {
+    "org": "University of South Florida",
+    "level": "NCAA D-I FBS",
+    "role": "offensive coordinator / offensive line coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Wells spent the 2013 season at South Florida as the offensive coordinator and offensive line coach"
+   },
+   {
+    "org": "New Mexico State University",
+    "level": "NCAA D-I FBS",
+    "role": "offensive line coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "As the offensive line coach in 2014 at New Mexico State"
+   },
+   {
+    "org": "Eastern Kentucky University",
+    "level": "NCAA D-I FCS",
+    "role": "assistant head coach / offensive line coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "returned to the EKU coaching staff in the spring of 2015 as the assistant head coach and offensive line coach"
+   },
+   {
+    "org": "University of Tennessee",
+    "level": "NCAA D-I FBS",
+    "role": "offensive quality control coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was an offensive quality control coach, working primarily with the offensive line during the 2016 season"
+   },
+   {
+    "org": "University of Tennessee",
+    "level": "NCAA D-I FBS",
+    "role": "offensive line coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as the offensive line coach during the 2017 season"
+   },
+   {
+    "org": "University of Kentucky",
+    "level": "NCAA D-I FBS",
+    "role": "quality control assistant",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Wells served as a quality control assistant at the University of Kentucky during the 2018 and 2019 seasons"
+   },
+   {
+    "org": "Eastern Kentucky University",
+    "level": "NCAA D-I FCS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "The 2026 season will be his seventh as head coach"
    }
   ],
-  "notes": "Bio text truncated; no prior career history present in scraped text. Hired Dec. 2019 (first season 2020). 2026 is his seventh season."
+  "notes": "Hired as EKU head coach Dec. 9, 2019; first season 2020. Bio truncated mid-career (South Florida section); Cumberland and Western Kentucky years/roles not given. Alma mater not stated."
  },
  {
   "name": "Jake Johnson",
@@ -29,54 +139,87 @@
   "bio_url": "https://ekusports.com/sports/football/roster/coaches/jake-johnson/1920",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Eastern Kentucky University",
   "stints": [
    {
     "org": "Eastern Kentucky University",
     "level": "NCAA D-I FCS",
-    "role": "Defensive Coordinator",
+    "role": "offensive lineman (center)",
     "sport": "football",
-    "start_year": 2019,
+    "start_year": 1997,
+    "end_year": 2001,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Johnson earned four letters from 1997-2001"
+   },
+   {
+    "org": "Wingate University",
+    "level": "NCAA D-II",
+    "role": "assistant coach (tight ends / assistant offensive line)",
+    "sport": "football",
+    "start_year": null,
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "returned to EKU in December 2019 as the program's defensive coordinator"
+    "evidence": "Johnson spent a year at Wingate University as an assistant coach"
    },
    {
     "org": "Eastern Kentucky University",
     "level": "NCAA D-I FCS",
-    "role": "Assistant coach; defensive line coach (final 11 seasons)",
+    "role": "graduate assistant coach",
     "sport": "football",
     "start_year": 2004,
-    "end_year": 2015,
+    "end_year": 2004,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "previously spent 12 seasons (2004-15) on the Colonel coaching staff, including the final 11 as the defensive line coach"
+    "evidence": "Johnson then returned to Eastern Kentucky in 2004 as a graduate assistant coach"
+   },
+   {
+    "org": "Eastern Kentucky University",
+    "level": "NCAA D-I FCS",
+    "role": "defensive line coach",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "12 seasons (2004-15) on the Colonel coaching staff, including the final 11 as the defensive line coach"
    },
    {
     "org": "Murray State University",
     "level": "NCAA D-I FCS",
-    "role": "Linebackers Coach/Special Teams Coordinator",
+    "role": "linebackers coach / special teams coordinator",
     "sport": "football",
     "start_year": 2016,
     "end_year": 2017,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "first two seasons with the Racers as the linebackers coach and special teams coordinator"
+    "evidence": "After spending his first two seasons with the Racers as the linebackers coach and special teams coordinator"
    },
    {
     "org": "Murray State University",
     "level": "NCAA D-I FCS",
-    "role": "Defensive Coordinator/Linebackers Coach",
+    "role": "defensive coordinator / linebackers",
     "sport": "football",
     "start_year": 2018,
     "end_year": 2019,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "served as the defensive coordinator in 2018 and 2019 while still also coaching the linebacker"
+    "evidence": "Johnson served as the defensive coordinator in 2018 and 2019"
+   },
+   {
+    "org": "Eastern Kentucky University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Coordinator/Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "returned to EKU in December 2019 as the program's defensive coordinator"
    }
   ],
-  "notes": "Described as 'Former Colonel'; unclear whether he played at EKU. Bio truncated."
+  "notes": "Graduated EKU 2002 (B.S. geography); Wingate year not explicit (between 2002 graduation and 2004). Returned to EKU Dec 2019; first season 2020."
  },
  {
   "name": "Caleb Cox",

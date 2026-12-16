@@ -6,21 +6,98 @@
   "bio_url": "https://dsuathletics.com/sports/football/roster/coaches/josh-anderson/584",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "North Dakota State University",
   "stints": [
    {
     "org": "Dakota State University",
     "level": "NAIA",
-    "role": "Head Coach",
+    "role": "tight end",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1995,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Anderson played tight end for the Trojans from 1994-95"
+   },
+   {
+    "org": "North Dakota State University",
+    "level": "NCAA D-II",
+    "role": "tight end",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 1998,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Anderson then transferred to NDSU to play a similar position from 1996-1998"
+   },
+   {
+    "org": "North Dakota State University",
+    "level": "NCAA D-II",
+    "role": "assistant coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "five years of assistant college coaching experience at North Dakota State University"
+   },
+   {
+    "org": "South Dakota State University",
+    "level": "unknown",
+    "role": "assistant coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "South Dakota State University and Wayne State College (Neb.)"
+   },
+   {
+    "org": "Wayne State College",
+    "level": "NCAA D-II",
+    "role": "assistant coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "South Dakota State University and Wayne State College (Neb.)"
+   },
+   {
+    "org": "Chino Valley High School",
+    "level": "high school",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Anderson coached three seasons as head coach at Chino Valley High School in Chino Valley, Ariz."
+   },
+   {
+    "org": "Payson High School",
+    "level": "high school",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spending the previous three seasons as the head coach at Payson High School in Payson, Ariz."
+   },
+   {
+    "org": "Dakota State University",
+    "level": "NAIA",
+    "role": "Head Coach/Tight Ends",
     "sport": "football",
     "start_year": 2009,
     "end_year": null,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "is entering his 18 th season as Dakota State University Trojan football head coach"
+    "years_explicit": true,
+    "evidence": "Anderson was named head coach in February 2009"
    }
   ],
-  "notes": "Start year derived: 18th season assumed to be 2026 (bio recaps 2025 as the latest season) -> 2009. Bundle header says NCAA Division III but bio text places DSU in NAIA (NSAA, then Frontier Conference); used NAIA. Bio text truncated; no prior jobs or alma mater given."
+  "notes": "Entering 18th season (2026) at DSU. Assistant stints at NDSU, SDSU, Wayne State total five years, years and order not given. Payson (2006-08) and Chino Valley (2003-05) years derived by arithmetic from 'three seasons' before Feb 2009 hire."
  },
  {
   "name": "Logan Levy",

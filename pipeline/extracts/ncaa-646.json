@@ -11,7 +11,7 @@
    {
     "org": "University of Texas",
     "level": "NCAA D-I FBS",
-    "role": "Quarterback",
+    "role": "quarterback",
     "sport": "football",
     "start_year": null,
     "end_year": null,
@@ -33,90 +33,112 @@
    {
     "org": "Syracuse University",
     "level": "NCAA D-I FBS",
-    "role": "Quarterbacks Coach",
+    "role": "Quarterbacks",
     "sport": "football",
     "start_year": 2005,
     "end_year": 2005,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Applewhite went to Syracuse in 2005 as quarterbacks coach"
+    "evidence": "2005: Syracuse (Quarterbacks)"
    },
    {
     "org": "Rice University",
     "level": "NCAA D-I FBS",
-    "role": "Offensive Coordinator / Quarterbacks",
+    "role": "Offensive Coordinator/Quarterbacks",
     "sport": "football",
     "start_year": 2006,
     "end_year": 2006,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "offensive coordinator and quarterbacks coach at Rice for the 2006 season"
+    "evidence": "2006: Rice (Offensive Coordinator/Quarterbacks)"
    },
    {
     "org": "University of Alabama",
     "level": "NCAA D-I FBS",
-    "role": "Offensive Coordinator / Quarterbacks",
+    "role": "Offensive Coordinator/Quarterbacks",
     "sport": "football",
     "start_year": 2007,
     "end_year": 2007,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "his first coming in 2007 when he served as the program’s offensive coordinator and quarterbacks coach"
+    "evidence": "2007: Alabama (Offensive Cooridnator/Quarterbacks)"
    },
    {
     "org": "University of Texas",
     "level": "NCAA D-I FBS",
-    "role": "Assistant Head Coach / Running Backs",
+    "role": "Assistant Head Coach/Running Backs",
     "sport": "football",
     "start_year": 2008,
     "end_year": 2010,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "Starting as the program’s assistant head coach working with the running backs in 2008"
+    "years_explicit": true,
+    "evidence": "2008-10: Texas (Assistant Head Coach/Running Backs)"
    },
    {
     "org": "University of Texas",
     "level": "NCAA D-I FBS",
-    "role": "Offensive Coordinator",
+    "role": "Co-Offensive Coordinator/Running Backs",
     "sport": "football",
     "start_year": 2011,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2011-12: Texas (Co-Offensive Coordinator/Running Backs)"
+   },
+   {
+    "org": "University of Texas",
+    "level": "NCAA D-I FBS",
+    "role": "Co-Offensive Coordinator/Quarterbacks",
+    "sport": "football",
+    "start_year": 2013,
     "end_year": 2013,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Applewhite was eventually elevated to offensive coordinator in 2011 and served in that capacity for three seasons"
+    "evidence": "2013: Texas (Co-Offensive Coordinator/Quarterbacks)"
+   },
+   {
+    "org": "University of Houston",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Coordinator/Quarterbacks",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2015-16: Houston (Offensive Coordinator/Quarterbacks)"
    },
    {
     "org": "University of Houston",
     "level": "NCAA D-I FBS",
     "role": "Head Coach",
     "sport": "football",
-    "start_year": null,
-    "end_year": null,
+    "start_year": 2017,
+    "end_year": 2018,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "having already spent two seasons as the head coach at Houston"
+    "years_explicit": true,
+    "evidence": "2017-18: Houston (Head Coach)"
    },
    {
     "org": "University of Alabama",
     "level": "NCAA D-I FBS",
     "role": "Analyst",
     "sport": "football",
-    "start_year": null,
+    "start_year": 2019,
     "end_year": 2020,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "spent two seasons as an analyst on Nick Saban’s staff at Alabama. In 2020"
+    "years_explicit": true,
+    "evidence": "2019-20: Alabama (Analyst)"
    },
    {
     "org": "University of South Alabama",
     "level": "NCAA D-I FBS",
-    "role": "Offensive Coordinator / Quarterbacks",
+    "role": "Offensive Coordinator/Quarterbacks",
     "sport": "football",
     "start_year": 2021,
     "end_year": 2023,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "since Applewhite became offensive coordinator in 2021"
+    "years_explicit": true,
+    "evidence": "2021-23: South Alabama (Offensive Coordinator/Quarterbacks)"
    },
    {
     "org": "University of South Alabama",
@@ -127,10 +149,10 @@
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "named the fourth head coach in the history of South Alabama Football on Jan. 18, 2024"
+    "evidence": "2024-present: South Alabama (Head Coach)"
    }
   ],
-  "notes": "Houston head coach years not stated in bio text (career file truncated). Alabama analyst stint: two seasons ending 2020; start year not stated. Bundle header lists South Alabama as D-III but bio describes it as FBS/Sun Belt."
+  "notes": "Texas playing years not stated (four seasons; graduated 2002). Named South Alabama head coach Jan. 18, 2024."
  },
  {
   "name": "Todd Orlando",

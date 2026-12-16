@@ -6,24 +6,24 @@
   "bio_url": "https://tarletonsports.com/staff-directory/steve-uryasz/335",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "University of Nebraska",
   "stints": [
    {
     "org": "Tarleton State University",
     "level": "NCAA D-I FCS",
     "role": "Vice President and Director of Athletics",
-    "sport": "athletics (administration)",
+    "sport": "athletics administration",
     "start_year": 2024,
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "announced on Feb. 8, 2024, that Uryasz was chosen to lead Tarleton State's Athletic Department"
+    "evidence": "It was announced on Feb. 8, 2024, that Uryasz was chosen to lead Tarleton State's Athletic Department"
    },
    {
     "org": "West Virginia University",
     "level": "NCAA D-I FBS",
     "role": "Deputy Athletics Director",
-    "sport": "athletics (administration)",
+    "sport": "athletics administration",
     "start_year": 2021,
     "end_year": 2023,
     "as_player": false,
@@ -34,7 +34,7 @@
     "org": "West Virginia University",
     "level": "NCAA D-I FBS",
     "role": "Executive Senior Associate Athletics Director",
-    "sport": "athletics (administration)",
+    "sport": "athletics administration",
     "start_year": 2016,
     "end_year": 2021,
     "as_player": false,
@@ -44,38 +44,60 @@
    {
     "org": "Texas Tech University",
     "level": "NCAA D-I FBS",
-    "role": "athletics administrator",
-    "sport": "athletics (administration)",
+    "role": "Associate Athletics Director for Student Services",
+    "sport": "athletics administration",
     "start_year": 1997,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Uryasz began his time with the Red Raiders from 1997 to 2000 as associate athletics director for student services"
+   },
+   {
+    "org": "Texas Tech University",
+    "level": "NCAA D-I FBS",
+    "role": "Senior Associate Athletics Director and Executive Director of the Red Raider Club",
+    "sport": "athletics administration",
+    "start_year": 2000,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2000 to 2011, Uryasz took on senior associate athletics director and executive director of the Red Raider Club"
+   },
+   {
+    "org": "Texas Tech University",
+    "level": "NCAA D-I FBS",
+    "role": "Senior Associate Athletics Director for Development and External Operations",
+    "sport": "athletics administration",
+    "start_year": null,
     "end_year": 2015,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "spent the majority of his career from 1997 to 2015 at Texas Tech"
+    "evidence": "senior associate athletics director for development and external operations"
    },
    {
     "org": "Oklahoma State University",
     "level": "NCAA D-I FBS",
-    "role": "athletics administrator",
-    "sport": "athletics (administration)",
-    "start_year": null,
-    "end_year": null,
+    "role": "Assistant Athletics Director for Academic and Student Affairs",
+    "sport": "athletics administration",
+    "start_year": 1992,
+    "end_year": 1997,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "Oklahoma State University and the University of Nebraska"
+    "years_explicit": true,
+    "evidence": "assistant athletics director for academic and student affairs at Oklahoma State from 1992 to 1997"
    },
    {
     "org": "University of Nebraska",
     "level": "NCAA D-I FBS",
-    "role": "athletics administrator",
-    "sport": "athletics (administration)",
-    "start_year": null,
-    "end_year": null,
+    "role": "Assistant Director of Academic Programs",
+    "sport": "athletics administration",
+    "start_year": 1985,
+    "end_year": 1992,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "Oklahoma State University and the University of Nebraska"
+    "years_explicit": true,
+    "evidence": "started at Nebraska as the assistant director of academic programs from 1985 to 1992"
    }
   ],
-  "notes": "Athletics administrator, not a coach. Bio truncated during Texas Tech section."
+  "notes": "Athletics administrator, not a coach. Non-sports job excluded: First United Bank (Lubbock) VP of business development 2015-2016. Texas Tech overall span 1997-2015. Degrees from Nebraska (BS 1985, MS 1987)."
  },
  {
   "name": "Eric Heier, J.D.",
@@ -263,32 +285,131 @@
   "bio_url": "https://tarletonsports.com/staff-directory/todd-whitten/155",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Stephen F. Austin State University",
   "stints": [
    {
     "org": "Tarleton State University",
     "level": "NCAA D-I FCS",
     "role": "Head Football Coach",
     "sport": "football",
-    "start_year": 2010,
+    "start_year": 2016,
     "end_year": null,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "now entering his 17th season as the leader of the Texans in 2026"
+    "evidence": "Whitten made his return to the Tarleton State on Dec. 3, 2015"
+   },
+   {
+    "org": "Tarleton State University",
+    "level": "NCAA D-II",
+    "role": "Head Football Coach",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 1996,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Before taking over the program in 1996 for one season"
+   },
+   {
+    "org": "University of Wyoming",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "After a three-year hiatus as the offense coordinator for Wyoming and Sam Houston State"
    },
    {
     "org": "Sam Houston State University",
-    "level": "unknown",
-    "role": "Head Coach",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "After a three-year hiatus as the offense coordinator for Wyoming and Sam Houston State"
+   },
+   {
+    "org": "Tarleton State University",
+    "level": "NCAA D-II",
+    "role": "Head Football Coach",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Whitten came back in 2000 and turned Tarleton State around once again"
+   },
+   {
+    "org": "Sam Houston State University",
+    "level": "NCAA D-I FCS",
+    "role": "Head Football Coach",
     "sport": "football",
     "start_year": null,
     "end_year": null,
     "as_player": false,
     "years_explicit": false,
     "evidence": "other five seasons were at Sam Houston"
+   },
+   {
+    "org": "Texas Tech University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "went back to school as a graduate assistant coach at Texas Tech"
+   },
+   {
+    "org": "Dallas Kimball High School",
+    "level": "high school",
+    "role": "athlete",
+    "sport": "football/baseball",
+    "start_year": null,
+    "end_year": 1983,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "1983 Major League Baseball Draft by Philadelphia out of Kimball High School"
+   },
+   {
+    "org": "Stephen F. Austin State University",
+    "level": "NCAA D-I FCS",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He was a three-year starter at quarterback"
+   },
+   {
+    "org": "Stephen F. Austin State University",
+    "level": "NCAA D-I FCS",
+    "role": "Outfielder",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "a three-year starter in the outfield during baseball season"
+   },
+   {
+    "org": "New England Patriots",
+    "level": "pro/semi-pro",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": 1987,
+    "end_year": 1987,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Whitten signed a free agent contract to play quarterback for the New England Patriots in 1987"
    }
   ],
-  "notes": "39th season of coaching at any level in 2026 (career start ~1988). Bio truncated; earlier stints not shown."
+  "notes": "Bio text is truncated after the Texas Tech GA mention. Current Tarleton tenure started with Dec. 3, 2015 hire (first season 2016); covers D-II era 2016-2019 and FCS since 2020-21. Second Tarleton stint end 2004 derived from 17 total Tarleton seasons (2026 included). Wyoming/Sam Houston OC years 1997-1999 (three-year hiatus) not explicitly split. Five seasons as Sam Houston head coach, years not stated. Drafted by Philadelphia (MLB) 1983 but did not sign. SFA Hall of Fame 2001."
  },
  {
   "name": "Tyrone Nix",
@@ -297,18 +418,18 @@
   "bio_url": "https://tarletonsports.com/staff-directory/tyrone-nix/279",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "University of Southern Mississippi",
   "stints": [
    {
     "org": "Tarleton State University",
     "level": "NCAA D-I FCS",
-    "role": "Defensive Coordinator / Inside Linebackers (safeties in 2022)",
+    "role": "Defensive Coordinator / Inside Linebackers Coach",
     "sport": "football",
     "start_year": 2022,
     "end_year": null,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "Tyrone Nix will begin his fifth season at Tarleton State as the defensive coordinator"
+    "years_explicit": true,
+    "evidence": "holding that title at Tarleton State (2022-24)"
    },
    {
     "org": "Tarleton State University",
@@ -319,10 +440,120 @@
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "his third as Assistant Head Coach, with his promotion announced on July 26, 2024"
+    "evidence": "with his promotion announced on July 26, 2024"
+   },
+   {
+    "org": "University of Texas at San Antonio",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator / Linebackers Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he was most recently the defensive coordinator and linebackers coach at UTSA in 2020"
+   },
+   {
+    "org": "University of Mississippi",
+    "level": "NCAA D-I FBS",
+    "role": "Outside Linebackers Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "outside linebackers coach at Ole Miss (2019)"
+   },
+   {
+    "org": "Virginia Tech",
+    "level": "NCAA D-I FBS",
+    "role": "Safeties Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "safeties coach at Virginia Tech (2018)"
+   },
+   {
+    "org": "Texas A&M University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Analyst",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "defensive analyst at Texas A&M (2017)"
+   },
+   {
+    "org": "Middle Tennessee State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Middle Tennessee (2012-16)"
+   },
+   {
+    "org": "University of Mississippi",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Head Coach / Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ole Miss (2008-11)"
+   },
+   {
+    "org": "University of South Carolina",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Head Coach / Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "South Carolina (2005-07)"
+   },
+   {
+    "org": "University of Southern Mississippi",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive assistant (outside linebackers, defensive backs)",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "numerous defensive position titles among his full tenure at Southern Miss from 1995-2004"
+   },
+   {
+    "org": "University of Southern Mississippi",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Southern Miss (2001-04)"
+   },
+   {
+    "org": "University of Southern Mississippi",
+    "level": "NCAA D-I FBS",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": 1990,
+    "end_year": 1993,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "played four years at linebacker for Southern Miss from 1990-93"
    }
   ],
-  "notes": "Bio truncated; prior career not shown."
+  "notes": "No position listed for 2021. Broyles Award finalist. Bachelor's from Southern Miss 1995."
  },
  {
   "name": "Chris Ross",
@@ -463,8 +694,8 @@
     "start_year": 2018,
     "end_year": null,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "Scott Carey will begin his ninth season with Tarleton State Football as the offensive line coach"
+    "years_explicit": true,
+    "evidence": "Since returning to the Texan sidelines in 2018"
    },
    {
     "org": "Tarleton State University",
@@ -475,10 +706,87 @@
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "announced on April 5, 2024, that Carey had been promoted"
+    "evidence": "Head coach Todd Whitten announced on April 5, 2024, that Carey had been promoted"
+   },
+   {
+    "org": "McGregor High School",
+    "level": "high school",
+    "role": "coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He spent the 2017 season at McGregor High School."
+   },
+   {
+    "org": "Abilene Christian University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "three years as the offensive line coach for now-NCAA Division I Abilene Christian"
+   },
+   {
+    "org": "Colorado School of Mines",
+    "level": "NCAA D-II",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Carey returned to Colorado Mines for three seasons"
+   },
+   {
+    "org": "Tarleton State University",
+    "level": "NCAA D-II",
+    "role": "Offensive Line Coach / Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "return to his alma mater in 2006 when he joined Sam McElroy's coaching staff"
+   },
+   {
+    "org": "Colorado School of Mines",
+    "level": "NCAA D-II",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Carey's 2004 team at Colorado Mines"
+   },
+   {
+    "org": "Northeastern State University",
+    "level": "NCAA D-II",
+    "role": "assistant coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Carey ventured out to Northeastern State and Colorado Mines to begin his coaching career"
+   },
+   {
+    "org": "Tarleton State University",
+    "level": "NCAA D-II",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1997,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "four-year letterman on the offensive line from 1994 to 1997"
    }
   ],
-  "notes": "Tarleton State alumnus. Bio truncated."
+  "notes": "Tarleton current tenure spans D-II (2018-19) and FCS. First Colorado Mines stint included 2004-05 seasons (exact years not stated). Northeastern State likely ~2000 (LSC title 2000) but years not explicit; master's from NSU 2001. Abilene Christian 2014-2016 and Mines 2011-2013 derived."
  },
  {
   "name": "Michael Walton",
@@ -487,21 +795,109 @@
   "bio_url": "https://tarletonsports.com/staff-directory/michael-walton/224",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Eastern New Mexico University",
   "stints": [
    {
     "org": "Tarleton State University",
     "level": "NCAA D-I FCS",
-    "role": "Special Teams Coordinator / Safeties",
+    "role": "Special Teams Coordinator / Safeties Coach",
     "sport": "football",
     "start_year": 2020,
     "end_year": null,
     "as_player": false,
     "years_explicit": false,
     "evidence": "his seventh at Tarleton State as the special teams coordinator"
+   },
+   {
+    "org": "Eastern New Mexico University",
+    "level": "NCAA D-II",
+    "role": "Assistant Head Coach / Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "his second consecutive season as the assistant head coach and defensive coordinator for his alma mater, Eastern New Mexico"
+   },
+   {
+    "org": "Missouri Western State University",
+    "level": "NCAA D-II",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "take the defensive coordinator position at Missouri Western in 2017"
+   },
+   {
+    "org": "Stephen F. Austin State University",
+    "level": "NCAA D-I FCS",
+    "role": "Special Teams Coordinator / Safeties Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Stephen F. Austin staff in 2014 as the special teams coordinator and safeties coach"
+   },
+   {
+    "org": "Angelo State University",
+    "level": "NCAA D-II",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "being named the DC for Angelo State, where he stayed from 2011-13"
+   },
+   {
+    "org": "New Mexico Military Institute",
+    "level": "NJCAA/JUCO",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "defensive coordinator role with New Mexico Military Institute for the 2010 season"
+   },
+   {
+    "org": "Sam Houston State University",
+    "level": "NCAA D-I FCS",
+    "role": "Special Teams Coordinator / Cornerbacks Coach",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Walton and Whitten remained together with the Bearkats for three seasons"
+   },
+   {
+    "org": "Eastern New Mexico University",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach (safeties, offense, defensive coordinator 2006)",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "stayed for the next seven football seasons as an assistant coach over various positions"
+   },
+   {
+    "org": "Eastern New Mexico University",
+    "level": "NCAA D-II",
+    "role": "Defensive Lineman",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 1999,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "His career began as a four-year letterman for the Greyhounds from 1996-99"
    }
   ],
-  "notes": "26th season as a collegiate assistant in 2026 (career began ~2001); prior schools not shown, bio truncated."
+  "notes": "Tarleton start 2020 derived (seventh season in 2026); safeties since 2025. ENMU coaching 2000-2006 derived from seven seasons; DC in 2006. Sam Houston 2007-2009 derived. Degrees: BS and MS from Eastern New Mexico."
  },
  {
   "name": "Fred Tate",
@@ -510,7 +906,7 @@
   "bio_url": "https://tarletonsports.com/staff-directory/fred-tate/280",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "University of Southern Mississippi",
   "stints": [
    {
     "org": "Tarleton State University",
@@ -526,16 +922,181 @@
    {
     "org": "Navarro College",
     "level": "NJCAA/JUCO",
-    "role": "Defensive Coordinator and Linebackers Coach",
+    "role": "Defensive Coordinator / Linebackers Coach",
     "sport": "football",
     "start_year": null,
     "end_year": null,
     "as_player": false,
+    "years_explicit": false,
+    "evidence": "most recently serving as the defensive coordinator and linebackers coach for Navarro College"
+   },
+   {
+    "org": "Austin Peay State University",
+    "level": "NCAA D-I FCS",
+    "role": "assistant coach (mostly defensive line)",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
     "years_explicit": true,
-    "evidence": "defensive coordinator and linebackers coach for Navarro College"
+    "evidence": "Austin Peay (2018-19)"
+   },
+   {
+    "org": "University of Tennessee at Martin",
+    "level": "NCAA D-I FCS",
+    "role": "assistant coach (mostly defensive line)",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "UT Martin (2017)"
+   },
+   {
+    "org": "University of California",
+    "level": "NCAA D-I FBS",
+    "role": "assistant coach (mostly defensive line)",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "California (2014-16)"
+   },
+   {
+    "org": "University of Cincinnati",
+    "level": "NCAA D-I FBS",
+    "role": "assistant coach (mostly defensive line)",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Cincinnati (2013)"
+   },
+   {
+    "org": "Texas Tech University",
+    "level": "NCAA D-I FBS",
+    "role": "assistant coach (mostly defensive line)",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Texas Tech (2012)"
+   },
+   {
+    "org": "Marshall University",
+    "level": "NCAA D-I FBS",
+    "role": "assistant coach (mostly defensive line)",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Marshall (2010-11)"
+   },
+   {
+    "org": "University of Tennessee at Chattanooga",
+    "level": "NCAA D-I FCS",
+    "role": "assistant coach (mostly defensive line)",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Chattanooga (2008-09)"
+   },
+   {
+    "org": "University of Southern Mississippi",
+    "level": "NCAA D-I FBS",
+    "role": "assistant coach (mostly defensive line)",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Southern Miss (2005-06)"
+   },
+   {
+    "org": "East Carolina University",
+    "level": "NCAA D-I FBS",
+    "role": "assistant coach (mostly defensive line)",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "East Carolina (2003-04)"
+   },
+   {
+    "org": "Middle Tennessee State University",
+    "level": "NCAA D-I FBS",
+    "role": "assistant coach (mostly defensive line)",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Middle Tennessee (2002)"
+   },
+   {
+    "org": "Texas State University",
+    "level": "NCAA D-I FCS",
+    "role": "assistant coach (mostly defensive line)",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2001,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Texas State (2001)"
+   },
+   {
+    "org": "East Mississippi Community College",
+    "level": "NJCAA/JUCO",
+    "role": "assistant coach (mostly defensive line)",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "East Mississippi Community College (2000)"
+   },
+   {
+    "org": "Jacksonville State University",
+    "level": "NCAA D-I FCS",
+    "role": "assistant coach (mostly defensive line)",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jacksonville State (1998-99)"
+   },
+   {
+    "org": "East Central Community College",
+    "level": "NJCAA/JUCO",
+    "role": "assistant coach (mostly defensive line)",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "East Central Community College (1997)"
+   },
+   {
+    "org": "University of Southern Mississippi",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Lineman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "he played four years of college football, his last two at Southern Miss as a defensive lineman"
    }
   ],
-  "notes": "Over 25 years in college ranks. Bio truncated."
+  "notes": "Specific roles per stop not stated beyond 'mostly as a defensive line coach' (Cal/Cincinnati/Texas Tech/Marshall DL coaching described). Navarro years not stated (likely 2020-21). First two college playing years at an unnamed school. Non-sports: U.S. Army service (airborne, Fort Bragg). BS Southern Miss 1997."
  },
  {
   "name": "Tate Whitten",
@@ -544,21 +1105,43 @@
   "bio_url": "https://tarletonsports.com/staff-directory/tate-whitten/201",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Tarleton State University",
   "stints": [
    {
     "org": "Tarleton State University",
     "level": "NCAA D-I FCS",
     "role": "Wide Receivers Coach",
     "sport": "football",
-    "start_year": null,
+    "start_year": 2018,
     "end_year": null,
     "as_player": false,
     "years_explicit": false,
     "evidence": "Tate Whitten will begin his ninth year as a full-time wide receivers coach"
+   },
+   {
+    "org": "Tarleton State University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Whitten spent the previous two seasons as a graduate assistant coach with the athletic department"
+   },
+   {
+    "org": "Tarleton State University",
+    "level": "NCAA D-II",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "His transition to the sidelines came after a four-year playing career for the Texans as a receiver"
    }
   ],
-  "notes": "Ninth year as a full-time WR coach in 2026 (~2018 start) but bio does not say all at Tarleton. Bio truncated."
+  "notes": "Full-time start 2018 derived; GA 2016-2017 derived. Standout at Frisco Heritage High School (sport not specified). BS kinesiology Tarleton State 2016."
  },
  {
   "name": "Pepe Pearson",
@@ -577,8 +1160,8 @@
     "start_year": 2023,
     "end_year": null,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "Pepe Pearson is entering his fourth season at Tarleton State as the running backs coach in 2026."
+    "years_explicit": true,
+    "evidence": "Pearson's hiring, announced on June 23, 2023"
    },
    {
     "org": "Tennessee State University",
@@ -589,7 +1172,7 @@
     "end_year": 2022,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "stops at Tennessee State (2021-22), Marshall (2016-20), Youngstown State (2015) and Ohio Dominican (2001-14)"
+    "evidence": "Tennessee State (2021-22)"
    },
    {
     "org": "Marshall University",
@@ -600,40 +1183,29 @@
     "end_year": 2020,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Pearson spent five years as the running backs coach at Marshall prior to his stint at Tennessee State."
+    "evidence": "Marshall (2016-20)"
    },
    {
     "org": "Youngstown State University",
     "level": "NCAA D-I FCS",
-    "role": "Assistant Coach",
+    "role": "Running Backs Coach",
     "sport": "football",
     "start_year": 2015,
     "end_year": 2015,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "In his lone season at Youngstown State in 2015, Pearson guided the FCS Penguins to over 2,000 rushing yards."
+    "evidence": "Youngstown State (2015)"
    },
    {
     "org": "Ohio Dominican University",
     "level": "NCAA D-II",
-    "role": "Running Backs Coach",
+    "role": "Running Backs Coach / Special Teams Coordinator",
     "sport": "football",
     "start_year": 2001,
     "end_year": 2014,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Before the one season spent at Youngstown State, Pearson served 14 seasons at Ohio Dominican"
-   },
-   {
-    "org": "Ohio Dominican University",
-    "level": "NCAA D-II",
-    "role": "Special Teams Coordinator",
-    "sport": "football",
-    "start_year": 2011,
-    "end_year": 2014,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "added the title of special teams coordinator throughout his final four seasons"
+    "evidence": "Ohio Dominican (2001-14)"
    },
    {
     "org": "Ohio State University",
@@ -644,10 +1216,10 @@
     "end_year": 1996,
     "as_player": true,
     "years_explicit": false,
-    "evidence": "Across his four-year career at Ohio State, Pearson was twice All-Big Ten"
+    "evidence": "Across his four-year career at Ohio State"
    },
    {
-    "org": "Detroit Lions",
+    "org": "NFL (Detroit Lions, San Francisco 49ers, Chicago Bears, Pittsburgh Steelers, Cleveland Browns)",
     "level": "pro/semi-pro",
     "role": "Running Back",
     "sport": "football",
@@ -658,51 +1230,18 @@
     "evidence": "Pearson spent time with the Detroit Lions, San Francisco 49ers, Chicago Bears, Pittsburgh Steelers and Cleveland Browns"
    },
    {
-    "org": "San Francisco 49ers",
-    "level": "pro/semi-pro",
+    "org": "high school (Euclid, Ohio; name not stated)",
+    "level": "high school",
     "role": "Running Back",
     "sport": "football",
     "start_year": null,
     "end_year": null,
     "as_player": true,
     "years_explicit": false,
-    "evidence": "Pearson spent time with the Detroit Lions, San Francisco 49ers, Chicago Bears, Pittsburgh Steelers and Cleveland Browns"
-   },
-   {
-    "org": "Chicago Bears",
-    "level": "pro/semi-pro",
-    "role": "Running Back",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": true,
-    "years_explicit": false,
-    "evidence": "Pearson spent time with the Detroit Lions, San Francisco 49ers, Chicago Bears, Pittsburgh Steelers and Cleveland Browns"
-   },
-   {
-    "org": "Pittsburgh Steelers",
-    "level": "pro/semi-pro",
-    "role": "Running Back",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": true,
-    "years_explicit": false,
-    "evidence": "Pearson spent time with the Detroit Lions, San Francisco 49ers, Chicago Bears, Pittsburgh Steelers and Cleveland Browns"
-   },
-   {
-    "org": "Cleveland Browns",
-    "level": "pro/semi-pro",
-    "role": "Running Back",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": true,
-    "years_explicit": false,
-    "evidence": "Pearson spent time with the Detroit Lions, San Francisco 49ers, Chicago Bears, Pittsburgh Steelers and Cleveland Browns"
+    "evidence": "He rushed for nearly 4,500 yards and 49 touchdowns in high school"
    }
   ],
-  "notes": "Re-extracted from the full bio (the 7,000-character bundle cut had dropped the career summary). Hired June 23, 2023."
+  "notes": "Ohio Dominican joined D2 in 2010 per bio (level before not stated); ST coordinator added final four seasons. Ohio State playing years derived (1996 final season, four-year career). NFL years not stated."
  },
  {
   "name": "Devante Sims",
@@ -1117,7 +1656,7 @@
    {
     "org": "Tarleton State University",
     "level": "NCAA D-I FCS",
-    "role": "Strength and Conditioning Coach",
+    "role": "Strength and Conditioning Coach (football)",
     "sport": "football",
     "start_year": 2023,
     "end_year": null,
@@ -1149,28 +1688,28 @@
    },
    {
     "org": "Tarleton State University",
-    "level": "unknown",
-    "role": "Graduate Assistant (athletic performance)",
+    "level": "NCAA D-I FCS",
+    "role": "Graduate Assistant, Athletic Performance",
     "sport": "football",
     "start_year": 2020,
     "end_year": 2020,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Bailey spent the year as a graduate assistant coach in the athletic performance program"
+    "evidence": "During the unprecedented 2020-21 academic year, Bailey spent the year as a graduate assistant coach"
    },
    {
     "org": "Tarleton State University",
     "level": "NCAA D-II",
-    "role": "player",
+    "role": "Tight End",
     "sport": "football",
     "start_year": 2016,
     "end_year": 2019,
     "as_player": true,
     "years_explicit": false,
-    "evidence": "a standout, four-year football career at Tarleton State University"
+    "evidence": "one of Todd Whitten’s first recruiting class when he returned prior to the 2016 season"
    }
   ],
-  "notes": "Eastland native. Led back-to-back LSC titles 2018 and 2019."
+  "notes": "Played tight end (per Beasley bio); four-year career 2016-2019 derived. BS 2019, MS sports administration 2021."
  },
  {
   "name": "Jonathan Beasley",
@@ -1179,7 +1718,7 @@
   "bio_url": "https://tarletonsports.com/staff-directory/jonathan-beasley/88",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Kansas State University",
   "stints": [
    {
     "org": "Tarleton State University",
@@ -1190,21 +1729,164 @@
     "end_year": null,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "This will be Beasley's fifth season in the operations role"
+    "evidence": "This will be Beasley's fifth season in the operations role after spending 10 seasons on the coaching staff."
    },
    {
     "org": "Tarleton State University",
-    "level": "unknown",
-    "role": "Tight Ends / Wide Receivers / Running Backs Coach and Recruiting Coordinator",
+    "level": "NCAA D-II",
+    "role": "Running Backs / Tight Ends Coach and Recruiting Coordinator",
     "sport": "football",
-    "start_year": 2012,
+    "start_year": 2016,
     "end_year": 2021,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "after spending 10 seasons on the coaching staff"
+    "evidence": "Beasley took over coaching the running backs and tight ends in 2016"
+   },
+   {
+    "org": "Tarleton State University",
+    "level": "NCAA D-II",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In his first four seasons at Tarleton State, he was the primary wide receivers coach"
+   },
+   {
+    "org": "Kansas State University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Assistant / Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "came to Tarleton State after coaching three years at his alma mater as an offensive assistant coach"
+   },
+   {
+    "org": "Montana State University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "being an assistant coach at Montana State in 2007 and 2008"
+   },
+   {
+    "org": "Emporia State University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Beasley served as a graduate assistant at Emporia State"
+   },
+   {
+    "org": "Wichita North High School",
+    "level": "high school",
+    "role": "Quarterbacks and Running Backs Coach",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "quarterbacks and running backs coach at Wichita North High in 2006"
+   },
+   {
+    "org": "Cactus High School",
+    "level": "high school",
+    "role": "JV and Freshmen Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "JV and freshmen quarterbacks' coach at Cactus High in Glendale, Ariz. in 2003"
+   },
+   {
+    "org": "Wichita Aviators (APFL)",
+    "level": "pro/semi-pro",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2005,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Wichita Aviators in the APFL (2005)"
+   },
+   {
+    "org": "Wichita Stealth (Arena II)",
+    "level": "pro/semi-pro",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2004,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "the Wichita Stealth in Arena II (2004)"
+   },
+   {
+    "org": "Jacksonville Jaguars",
+    "level": "pro/semi-pro",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2003,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "the NFL Jacksonville Jaguars (2003)"
+   },
+   {
+    "org": "Detroit Lions",
+    "level": "pro/semi-pro",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2003,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "the NFL Detroit Lions (2003)"
+   },
+   {
+    "org": "Green Bay Packers",
+    "level": "pro/semi-pro",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2001,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "NFL Green Bay Packers (2001)"
+   },
+   {
+    "org": "Saskatchewan Roughriders (CFL)",
+    "level": "pro/semi-pro",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2002,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Saskatchewan Roughriders of the Canadian Football League (2001-02)"
+   },
+   {
+    "org": "Kansas State University",
+    "level": "NCAA D-I FBS",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2000,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Beasley was a two-year starter at Kansas State"
    }
   ],
-  "notes": "15th year at Tarleton in 2026. Bio truncated."
+  "notes": "Tarleton tenure began 2012 (15th year in 2026); coaching 2012-2021 and ops since 2022 derived. Tarleton was D-II through 2019, FCS from 2020. Kansas State coaching 2009-2011 derived (after Montana State 2007-08). Also Tarleton academic coordinator 2014."
  },
  {
   "name": "Dylan Wagner",

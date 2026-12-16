@@ -9,6 +9,105 @@
   "alma_mater": null,
   "stints": [
    {
+    "org": "Indiana University",
+    "level": "NCAA D-I FBS",
+    "role": "free safety/special teams captain",
+    "sport": "football",
+    "start_year": 1988,
+    "end_year": 1992,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "four-year letterwinner as a free safety and special teams captain at Indiana University from 1988-92"
+   },
+   {
+    "org": "Eastern Illinois University",
+    "level": "NCAA D-I FCS",
+    "role": "assistant coach",
+    "sport": "football",
+    "start_year": 1993,
+    "end_year": 1993,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent one year as an assistant coach at Eastern Illinois University in 1993"
+   },
+   {
+    "org": "Thiel College",
+    "level": "NCAA D-III",
+    "role": "special teams coordinator/defensive backs coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "special teams coordinator and defensive backs coach at Thiel College prior to his time at Columbus"
+   },
+   {
+    "org": "Christopher Columbus High School",
+    "level": "high school",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spending 18 years as the head coach at Christopher Columbus High School in Miami, Florida"
+   },
+   {
+    "org": "U.S. U-19 National Team (USA Football)",
+    "level": "other",
+    "role": "defensive backs coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "defensive backs coach on the gold-medal winning U.S. U-19 National Team at the IFAF World Championships in 2009"
+   },
+   {
+    "org": "USA Football Junior National Team",
+    "level": "other",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as the head coach of the Junior National Team in 2010"
+   },
+   {
+    "org": "USA Football Junior National Team",
+    "level": "other",
+    "role": "defensive coordinator",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "as the defensive and offensive coordinator in 2011 and 2012, respectively"
+   },
+   {
+    "org": "USA Football Junior National Team",
+    "level": "other",
+    "role": "offensive coordinator",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "as the defensive and offensive coordinator in 2011 and 2012, respectively"
+   },
+   {
+    "org": "Hamburg Blue Devils",
+    "level": "pro/semi-pro",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Merritt also served as the head coach of the Hamburg Blue Devils in the German Football League."
+   },
+   {
     "org": "Bryant University",
     "level": "NCAA D-I FCS",
     "role": "Head Coach",
@@ -20,7 +119,7 @@
     "evidence": "The 2019 season was Merritt's first as the head coach of the Bulldogs."
    }
   ],
-  "notes": "Named Bryant's fourth head coach Dec. 20, 2018. Bio text truncated ('Merritt comes to Smithfield after spending 18 yea'), so prior career is missing. Bundle header lists Bryant as NCAA Division III, but the bio places Bryant in the FCS (CAA, Eddie Robinson Award finalist); level set to FCS."
+  "notes": "Named Bryant head coach Dec. 20, 2018. Columbus HS years derived (18 seasons ending 2018). Thiel and Hamburg Blue Devils years not given. Alma mater not stated (played at Indiana)."
  },
  {
   "name": "Anthony Barese",

@@ -2,7 +2,7 @@
  {
   "name": "James Franklin",
   "program_id": "ncaa-742",
-  "current_title": "Head Coach",
+  "current_title": "James Franklin",
   "bio_url": "https://hokiesports.com/sports/football/roster/season/2026/staff/james-franklin",
   "exclude": false,
   "bio_quality": "full",
@@ -149,10 +149,10 @@
     "end_year": 1994,
     "as_player": true,
     "years_explicit": false,
-    "evidence": "a standout collegiate career as a quarterback, where he was a four-year letterman"
+    "evidence": "standout collegiate career as a quarterback, where he was a four-year letterman"
    }
   ],
-  "notes": "Current title taken from bio text (header title field repeats the name). VT start year inferred from 2026 recruiting class/Penn State tenure ending 2025. Playing years derived from four-year letterman ending senior season 1994. Master's from Washington State. Program header lists D-III but Virginia Tech is FBS."
+  "notes": "Current Virginia Tech head coach start year 2026 inferred from bio context (2026 recruiting class, news items). Playing start year 1991 derived from four-year letterman ending senior year 1994. Master's from Washington State."
  },
  {
   "name": "Scott Symons",
@@ -279,7 +279,7 @@
  {
   "name": "Ty Howle",
   "program_id": "ncaa-742",
-  "current_title": "Offensive Coordinator / Tight Ends Coach",
+  "current_title": "Ty Howle",
   "bio_url": "https://hokiesports.com/sports/football/roster/season/2026/staff/ty-howle",
   "exclude": false,
   "bio_quality": "full",
@@ -365,7 +365,7 @@
    {
     "org": "Penn State University",
     "level": "NCAA D-I FBS",
-    "role": "Offensive Lineman",
+    "role": "Offensive lineman",
     "sport": "football",
     "start_year": 2009,
     "end_year": 2013,
@@ -374,7 +374,7 @@
     "evidence": "Offensive lineman at Penn State (2009-13)"
    }
   ],
-  "notes": "Master's from NC State (2015)."
+  "notes": "Timeline lists 2021-22 Tight Ends and 2022-25 Co-OC/Tight Ends (overlapping 2022). Master's from NC State 2015."
  },
  {
   "name": "Doug Shearer",
@@ -468,7 +468,7 @@
  {
   "name": "Norval McKenzie",
   "program_id": "ncaa-742",
-  "current_title": "Assistant Head Coach / Run Game Coordinator / Running Backs Coach",
+  "current_title": "Norval McKenzie",
   "bio_url": "https://hokiesports.com/sports/football/roster/season/2026/staff/norval-mckenzie",
   "exclude": false,
   "bio_quality": "full",
@@ -486,7 +486,7 @@
     "evidence": "2026-pres. Virginia Tech Assistant Head Coach / Run Game Coordinator / Running Backs"
    },
    {
-    "org": "Georgia Institute of Technology",
+    "org": "Georgia Tech",
     "level": "NCAA D-I FBS",
     "role": "Run Game Coordinator / Running Backs",
     "sport": "football",
@@ -585,7 +585,7 @@
     "evidence": "2008-09 Vanderbilt Graduate Assistant"
    },
    {
-    "org": "Hiram High School",
+    "org": "Hiram High School (Ga.)",
     "level": "high school",
     "role": "Assistant Coach",
     "sport": "football",
@@ -598,7 +598,7 @@
    {
     "org": "Vanderbilt University",
     "level": "NCAA D-I FBS",
-    "role": "Running Back",
+    "role": "Running back",
     "sport": "football",
     "start_year": 2001,
     "end_year": 2004,
@@ -607,12 +607,12 @@
     "evidence": "Running back at Vanderbilt (2001-04)"
    }
   ],
-  "notes": "Master's in education from Vanderbilt (2010)."
+  "notes": "Bachelor's 2005 and master's 2010 from Vanderbilt."
  },
  {
   "name": "Fontel Mines",
   "program_id": "ncaa-742",
-  "current_title": "Offensive Recruiting Coordinator / Wide Receivers Coach",
+  "current_title": "Fontel Mines",
   "bio_url": "https://hokiesports.com/sports/football/roster/season/2026/staff/fontel-mines",
   "exclude": false,
   "bio_quality": "full",
@@ -729,6 +729,17 @@
     "evidence": "2012-13 Richmond Wide Receivers"
    },
    {
+    "org": "Washington Football Team",
+    "level": "pro/semi-pro",
+    "role": "Bill Walsh Minority Coaching Fellowship",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served a Bill Walsh Minority Coaching Fellowship during training camp with the Washington Football Team in 2014"
+   },
+   {
     "org": "Chowan University",
     "level": "NCAA D-II",
     "role": "Wide Receivers",
@@ -740,7 +751,7 @@
     "evidence": "2011 Chowan Wide Receivers"
    },
    {
-    "org": "Hermitage High School",
+    "org": "Hermitage High School (Va.)",
     "level": "high school",
     "role": "Assistant Coach",
     "sport": "football",
@@ -753,7 +764,7 @@
    {
     "org": "University of Virginia",
     "level": "NCAA D-I FBS",
-    "role": "Tight End",
+    "role": "Tight end",
     "sport": "football",
     "start_year": 2003,
     "end_year": 2006,
@@ -764,7 +775,7 @@
    {
     "org": "Chicago Bears",
     "level": "pro/semi-pro",
-    "role": "Tight End",
+    "role": "Player",
     "sport": "football",
     "start_year": 2007,
     "end_year": 2009,
@@ -773,7 +784,7 @@
     "evidence": "Chicago Bears (2007-09)"
    }
   ],
-  "notes": "Bio says he was promoted to associate head coach/tight ends coach at Old Dominion following the 2021 season before joining Virginia Tech; not recorded as a separate stint."
+  "notes": "Bio says he was promoted to associate head coach/tight ends coach at Old Dominion following 2021 season before joining Virginia Tech. Playing position listed as tight end in file and wide receiver in highlights. Washington fellowship was training-camp only."
  },
  {
   "name": "Matt Moore",
@@ -1044,7 +1055,7 @@
  {
   "name": "Sean Spencer",
   "program_id": "ncaa-742",
-  "current_title": "Run Game Coordinator / Defensive Line Coach",
+  "current_title": "Sean Spencer",
   "bio_url": "https://hokiesports.com/sports/football/roster/season/2026/staff/sean-spencer",
   "exclude": false,
   "bio_quality": "full",
@@ -1238,12 +1249,12 @@
     "evidence": "Safety at Clarion (1992-94)"
    }
   ],
-  "notes": "Bio text truncated."
+  "notes": ""
  },
  {
   "name": "Anthony Midget",
   "program_id": "ncaa-742",
-  "current_title": "Pass Game Coordinator / Safeties Coach",
+  "current_title": "Anthony Midget",
   "bio_url": "https://hokiesports.com/sports/football/roster/season/2026/staff/anthony-midget",
   "exclude": false,
   "bio_quality": "full",
@@ -1360,7 +1371,7 @@
     "evidence": "2007 Virginia Tech Graduate Assistant"
    },
    {
-    "org": "Lake Worth High School",
+    "org": "Lake Worth High School (Fla.)",
     "level": "high school",
     "role": "Assistant Head Coach / Defensive Coordinator",
     "sport": "football",
@@ -1373,16 +1384,38 @@
    {
     "org": "Virginia Tech",
     "level": "NCAA D-I FBS",
-    "role": "Defensive Back",
+    "role": "Defensive back",
     "sport": "football",
     "start_year": 1996,
     "end_year": 1999,
     "as_player": true,
     "years_explicit": true,
     "evidence": "Defensive back at Virginia Tech (1996-99)"
+   },
+   {
+    "org": "Atlanta Falcons",
+    "level": "pro/semi-pro",
+    "role": "Player (draft pick)",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "drafted in the fifth round of the 2000 NFL Draft by the Atlanta Falcons"
+   },
+   {
+    "org": "Tampa Bay Buccaneers",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "also spent two seasons with the Tampa Bay Buccaneers"
    }
   ],
-  "notes": "Bio text truncated."
+  "notes": "Falcons end year and Buccaneers years not stated. Georgia State listed as FCS (program was FCS through 2012)."
  },
  {
   "name": "Nick Perry",

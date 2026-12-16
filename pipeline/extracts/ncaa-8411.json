@@ -6,56 +6,100 @@
   "bio_url": "https://www.uamsports.com/sports/football/roster/coaches/gary-goff/705",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Valdosta State University",
   "stints": [
    {
-    "org": "University of Arkansas at Monticello",
-    "level": "NCAA D-II",
-    "role": "Head coach",
+    "org": "University of Mary",
+    "level": "unknown",
+    "role": "player",
     "sport": "football",
-    "start_year": 2025,
+    "start_year": null,
     "end_year": null,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "has been selected as the 26th head football coach in Arkansas-Monticello history"
-   },
-   {
-    "org": "McNeese State University",
-    "level": "NCAA D-I FCS",
-    "role": "Head coach",
-    "sport": "football",
-    "start_year": 2022,
-    "end_year": 2024,
-    "as_player": false,
+    "as_player": true,
     "years_explicit": true,
-    "evidence": "where he served as head coach of the Cowboys from 2022 to 2024"
+    "evidence": "after transferring to VSU from the University of Mary in Bismarck, N.D."
    },
    {
     "org": "Valdosta State University",
     "level": "NCAA D-II",
-    "role": "Head coach",
+    "role": "player (walk-on, team captain 1996)",
     "sport": "football",
-    "start_year": 2019,
-    "end_year": 2021,
-    "as_player": false,
+    "start_year": 1993,
+    "end_year": 1996,
+    "as_player": true,
     "years_explicit": true,
-    "evidence": "where he led the Blazers from 2019 to 2021"
+    "evidence": "Goff began as a walk-on for the Blazers in the spring of 1993"
    },
    {
-    "org": "Tiffin University",
-    "level": "NCAA D-II",
-    "role": "Head coach",
+    "org": "Woodstock High School",
+    "level": "high school",
+    "role": "coach",
     "sport": "football",
-    "start_year": 2011,
-    "end_year": 2018,
+    "start_year": null,
+    "end_year": null,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "Tiffin University in Tiffin, Ohio, where he served as the Dragons' head coach for eight seasons"
+    "years_explicit": true,
+    "evidence": "He also had coaching stints at Woodstock (Ga.) High School and Cherokee (Ga.) High School."
+   },
+   {
+    "org": "Cherokee High School",
+    "level": "high school",
+    "role": "coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He also had coaching stints at Woodstock (Ga.) High School and Cherokee (Ga.) High School."
+   },
+   {
+    "org": "Southeastern Louisiana University",
+    "level": "NCAA D-I FCS",
+    "role": "coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "coached at Southeastern Louisiana, helping it to lead the nation in total offense"
+   },
+   {
+    "org": "Iowa Wesleyan University",
+    "level": "unknown",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "offensive coordinator at Iowa Wesleyan University (2002-03)"
+   },
+   {
+    "org": "New Mexico State University",
+    "level": "NCAA D-I FBS",
+    "role": "Co-Offensive Coordinator / Receivers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "co-offensive coordinator and receivers coach at New Mexico State for four seasons"
+   },
+   {
+    "org": "Princeton University",
+    "level": "NCAA D-I FCS",
+    "role": "Pass Game Coordinator / Receivers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Goff coached Division I Princeton University, where he served as the pass game coordinator and receivers coach"
    },
    {
     "org": "West Virginia Wesleyan College",
     "level": "NCAA D-II",
-    "role": "Offensive coordinator / quarterbacks coach",
+    "role": "Offensive Coordinator / Quarterbacks Coach",
     "sport": "football",
     "start_year": 2010,
     "end_year": 2010,
@@ -64,40 +108,51 @@
     "evidence": "a highly successful 2010 season at West Virginia Wesleyan, where he was the offensive coordinator and quarterback coach"
    },
    {
-    "org": "Princeton University",
-    "level": "NCAA D-I FCS",
-    "role": "Pass game coordinator / receivers coach",
+    "org": "Tiffin University",
+    "level": "NCAA D-II",
+    "role": "Head Coach",
     "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "Goff coached Division I Princeton University, where he served as the pass game coordinator and receivers coach"
-   },
-   {
-    "org": "New Mexico State University",
-    "level": "NCAA D-I FBS",
-    "role": "Co-offensive coordinator / receivers coach",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "co-offensive coordinator and receivers coach at New Mexico State for four seasons"
-   },
-   {
-    "org": "Iowa Wesleyan University",
-    "level": "unknown",
-    "role": "Offensive coordinator",
-    "sport": "football",
-    "start_year": 2002,
-    "end_year": 2003,
+    "start_year": 2011,
+    "end_year": 2018,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "as well as offensive coordinator at Iowa Wesleyan University (2002-03)"
+    "evidence": "Prior to Goff's arrival in 2011, Tiffin was a combined 2-31 from 2008-2010."
+   },
+   {
+    "org": "Valdosta State University",
+    "level": "NCAA D-II",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he led the Blazers from 2019 to 2021"
+   },
+   {
+    "org": "McNeese State University",
+    "level": "NCAA D-I FCS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "where he served as head coach of the Cowboys from 2022 to 2024"
+   },
+   {
+    "org": "University of Arkansas at Monticello",
+    "level": "NCAA D-II",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "has been selected as the 26th head football coach in Arkansas-Monticello history"
    }
   ],
-  "notes": "UAM start year inferred as 2025 (hired after McNeese 2022-2024 tenure); hire date not given. Tiffin eight seasons from 2011 arrival through 2018. New Mexico State and Princeton years not given (between 2003 and 2010). Valdosta State 2020 season not played (COVID). Bundle header lists UAM as NCAA Division III; UAM is an NCAA D-II (Great American Conference) program, level set to NCAA D-II (bio text does not state UAM's division)."
+  "notes": "Played at Valdosta State 1993-96 (lettered 1995-96), graduated 1996; earlier at University of Mary. Years not given for high school, Southeastern Louisiana, New Mexico State (four seasons), Princeton, or start at UAM (after McNeese 2022-24)."
  },
  {
   "name": "Ty Hinson",

@@ -2,11 +2,11 @@
  {
   "name": "Barry Odom",
   "program_id": "ncaa-559",
-  "current_title": "Head Coach",
+  "current_title": "Barry Odom",
   "bio_url": "https://purduesports.com/sports/football/roster/season/2026/staff/barry-odom",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "Missouri",
+  "alma_mater": "University of Missouri",
   "stints": [
    {
     "org": "Purdue University",
@@ -17,10 +17,10 @@
     "end_year": null,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "Barry Odom is in his second season as the 38th head coach of Purdue Football"
+    "evidence": "Barry Odom is in his second season as the 38th head coach of Purdue Football."
    },
    {
-    "org": "University of Nevada, Las Vegas (UNLV)",
+    "org": "University of Nevada, Las Vegas",
     "level": "NCAA D-I FBS",
     "role": "Head Coach",
     "sport": "football",
@@ -33,13 +33,13 @@
    {
     "org": "University of Arkansas",
     "level": "NCAA D-I FBS",
-    "role": "Associate Head Coach / Defensive Coordinator / Safeties",
+    "role": "Associate Head Coach / Defensive Coordinator / Safeties Coach",
     "sport": "football",
     "start_year": 2020,
     "end_year": 2022,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "defensive coordinator at Memphis (2012-14), Missouri (2015) and Arkansas (2020-22)"
+    "evidence": "Memphis (2012-14), Missouri (2015) and Arkansas (2020-22)"
    },
    {
     "org": "University of Missouri",
@@ -50,12 +50,12 @@
     "end_year": 2019,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "head coach in both the Southeastern Conference with Missouri (2016-19)"
+    "evidence": "Southeastern Conference with Missouri (2016-19)"
    },
    {
     "org": "University of Missouri",
     "level": "NCAA D-I FBS",
-    "role": "Defensive Coordinator / Linebackers",
+    "role": "Defensive Coordinator / Linebackers Coach",
     "sport": "football",
     "start_year": 2015,
     "end_year": 2015,
@@ -72,12 +72,12 @@
     "end_year": 2014,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "defensive coordinator at Memphis (2012-14), Missouri (2015) and Arkansas (2020-22)"
+    "evidence": "highly regarded defensive coordinator at Memphis (2012-14)"
    },
    {
     "org": "University of Missouri",
     "level": "NCAA D-I FBS",
-    "role": "Graduate Assistant / Director of Recruiting / Director of Football Operations / Safeties",
+    "role": "Graduate Assistant / Director of Recruiting / Director of Football Operations / Safeties Coach",
     "sport": "football",
     "start_year": 2003,
     "end_year": 2011,
@@ -88,16 +88,16 @@
    {
     "org": "University of Missouri",
     "level": "NCAA D-I FBS",
-    "role": "Player (linebacker)",
+    "role": "Linebacker",
     "sport": "football",
     "start_year": 1996,
     "end_year": 1999,
     "as_player": true,
     "years_explicit": true,
-    "evidence": "four-year letterwinner at linebacker for Missouri from 1996-99"
+    "evidence": "He was a four-year letterwinner at linebacker for Missouri from 1996-99"
    }
   ],
-  "notes": "Bundle header lists Purdue as NCAA Division III, but Purdue is a Big Ten FBS program; level set to FBS. Header title field repeated the name; current_title taken from the title line on the bio page."
+  "notes": "Purdue start year derived from 'second season' in 2026 and hire on December 8, 2024."
  },
  {
   "name": "Cornell Ford",
@@ -224,11 +224,11 @@
  {
   "name": "Josh Henson",
   "program_id": "ncaa-559",
-  "current_title": "Offensive Coordinator / Tight Ends",
+  "current_title": "Josh Henson",
   "bio_url": "https://purduesports.com/sports/football/roster/season/2026/staff/josh-henson",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "Oklahoma State",
+  "alma_mater": "Oklahoma State University",
   "stints": [
    {
     "org": "Purdue University",
@@ -244,7 +244,7 @@
    {
     "org": "University of Southern California",
     "level": "NCAA D-I FBS",
-    "role": "Offensive Coordinator / Offensive Line",
+    "role": "Offensive Coordinator / Offensive Line Coach",
     "sport": "football",
     "start_year": 2022,
     "end_year": 2024,
@@ -255,51 +255,29 @@
    {
     "org": "Texas A&M University",
     "level": "NCAA D-I FBS",
-    "role": "Offensive Line",
+    "role": "Offensive Line Coach",
     "sport": "football",
     "start_year": 2019,
     "end_year": 2021,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "three seasons (2019-21) as the offensive line coach at Texas A&M"
+    "evidence": "Henson spent three seasons (2019-21) as the offensive line coach at Texas A&M."
    },
    {
     "org": "Oklahoma State University",
     "level": "NCAA D-I FBS",
-    "role": "Offensive Analyst",
+    "role": "Offensive Analyst (2016); Offensive Line Coach (2017-18)",
     "sport": "football",
     "start_year": 2016,
-    "end_year": 2016,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "He spent 2016 as an offensive analyst, then coached the offensive line in 2017 and 2018"
-   },
-   {
-    "org": "Oklahoma State University",
-    "level": "NCAA D-I FBS",
-    "role": "Offensive Line",
-    "sport": "football",
-    "start_year": 2017,
     "end_year": 2018,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "He spent 2016 as an offensive analyst, then coached the offensive line in 2017 and 2018"
+    "evidence": "returned to his alma mater, Oklahoma State, for three seasons (2016-18)"
    },
    {
     "org": "University of Missouri",
     "level": "NCAA D-I FBS",
-    "role": "Offensive Coordinator / Offensive Line",
-    "sport": "football",
-    "start_year": 2013,
-    "end_year": 2015,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "the last three (2013-15) as the offensive coordinator and offensive line coach"
-   },
-   {
-    "org": "University of Missouri",
-    "level": "NCAA D-I FBS",
-    "role": "Co-Offensive Line",
+    "role": "Co-Offensive Line Coach",
     "sport": "football",
     "start_year": 2009,
     "end_year": 2012,
@@ -308,26 +286,37 @@
     "evidence": "the first four (2009-12) as the co-offensive line coach"
    },
    {
+    "org": "University of Missouri",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Coordinator / Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the last three (2013-15) as the offensive coordinator and offensive line coach"
+   },
+   {
     "org": "Louisiana State University",
     "level": "NCAA D-I FBS",
-    "role": "Tight Ends / Recruiting Coordinator",
+    "role": "Tight Ends Coach / Recruiting Coordinator",
     "sport": "football",
     "start_year": 2005,
     "end_year": 2008,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "LSU's tight ends coach and recruiting coordinator for four seasons (2005-08)"
+    "evidence": "Henson was LSU's tight ends coach and recruiting coordinator for four seasons (2005-08)"
    },
    {
     "org": "Oklahoma State University",
     "level": "NCAA D-I FBS",
-    "role": "Tight Ends / Recruiting Coordinator",
+    "role": "Tight Ends Coach / Recruiting Coordinator",
     "sport": "football",
     "start_year": 2001,
     "end_year": 2004,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Cowboys' tight ends coach and recruiting coordinator for four years (2001-04)"
+    "evidence": "the Cowboys' tight ends coach and recruiting coordinator for four years (2001-04)"
    },
    {
     "org": "Oklahoma State University",
@@ -354,7 +343,7 @@
    {
     "org": "Oklahoma State University",
     "level": "NCAA D-I FBS",
-    "role": "Player (offensive line)",
+    "role": "Offensive Lineman",
     "sport": "football",
     "start_year": 1993,
     "end_year": 1997,
@@ -363,16 +352,16 @@
     "evidence": "started 37 games on the Oklahoma State offensive line during his career (1993-97)"
    }
   ],
-  "notes": "No stint stated for 2000. Bundle header lists Purdue as NCAA Division III, but Purdue is a Big Ten FBS program; level set to FBS. Header title field repeated the name; current_title taken from the title line on the bio page."
+  "notes": "USC years derived (three seasons before 2025 Purdue start; text references 2022-2024 seasons). Bio says seven years at Missouri (2009-15) but splits as 2009-12 and 2013-15. Prepped at Tuttle (Okla.) High (no playing years given)."
  },
  {
   "name": "Charles Clark",
   "program_id": "ncaa-559",
-  "current_title": "Defensive Passing Game Coordinator / Defensive Backs",
+  "current_title": "Charles Clark",
   "bio_url": "https://purduesports.com/sports/football/roster/season/2026/staff/charles-clark",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "Ole Miss",
+  "alma_mater": "University of Mississippi",
   "stints": [
    {
     "org": "Purdue University",
@@ -388,13 +377,13 @@
    {
     "org": "University of Memphis",
     "level": "NCAA D-I FBS",
-    "role": "Defensive Backs; Associate Head Coach (2024)",
+    "role": "Defensive Backs Coach; Associate Head Coach (2024)",
     "sport": "football",
     "start_year": 2020,
     "end_year": 2024,
     "as_player": false,
-    "years_explicit": true,
-    "evidence": "spending five seasons at Memphis, including the 2024 campaign as the Tigers' associate head coach"
+    "years_explicit": false,
+    "evidence": "after spending five seasons at Memphis, including the 2024 campaign as the Tigers' associate head coach."
    },
    {
     "org": "University of Mississippi",
@@ -410,7 +399,7 @@
    {
     "org": "University of Oregon",
     "level": "NCAA D-I FBS",
-    "role": "Cornerbacks",
+    "role": "Cornerbacks Coach",
     "sport": "football",
     "start_year": 2017,
     "end_year": null,
@@ -421,29 +410,18 @@
    {
     "org": "University of Colorado",
     "level": "NCAA D-I FBS",
-    "role": "Cornerbacks",
+    "role": "Safeties Coach (2013-14); Cornerbacks Coach (2015-16)",
     "sport": "football",
-    "start_year": 2015,
+    "start_year": 2013,
     "end_year": 2016,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "moved to cornerbacks coach in 2015 and 2016"
-   },
-   {
-    "org": "University of Colorado",
-    "level": "NCAA D-I FBS",
-    "role": "Safeties",
-    "sport": "football",
-    "start_year": 2013,
-    "end_year": 2014,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "He served as the safeties coach in 2013 and 2014"
+    "evidence": "He served as the safeties coach in 2013 and 2014 and moved to cornerbacks coach in 2015 and 2016."
    },
    {
     "org": "San Jose State University",
     "level": "NCAA D-I FBS",
-    "role": "Defensive Backs",
+    "role": "Defensive Backs Coach",
     "sport": "football",
     "start_year": 2010,
     "end_year": 2012,
@@ -454,38 +432,38 @@
    {
     "org": "Duke University",
     "level": "NCAA D-I FBS",
-    "role": "Graduate Assistant",
-    "sport": "football",
-    "start_year": 2009,
-    "end_year": 2009,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "promoted to a graduate assistant position in 2009"
-   },
-   {
-    "org": "Duke University",
-    "level": "NCAA D-I FBS",
     "role": "Defensive Quality Control Intern",
     "sport": "football",
     "start_year": 2008,
     "end_year": 2008,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "served as a defensive quality control intern in 2008"
+    "evidence": "he served as a defensive quality control intern in 2008"
+   },
+   {
+    "org": "Duke University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was promoted to a graduate assistant position in 2009 with those two units."
    },
    {
     "org": "University of Mississippi",
     "level": "NCAA D-I FBS",
-    "role": "Player (defensive back)",
+    "role": "Defensive Back",
     "sport": "football",
     "start_year": 2003,
     "end_year": 2006,
     "as_player": true,
     "years_explicit": true,
-    "evidence": "three-year starter for Ole Miss from 2003-06"
+    "evidence": "A four-year letterwinner and three-year starter for Ole Miss from 2003-06"
    }
   ],
-  "notes": "Worked briefly in private business before coaching (excluded). Oregon end year not stated. Bundle header lists Purdue as NCAA Division III, but Purdue is a Big Ten FBS program; level set to FBS. Header title field repeated the name; current_title taken from the title line on the bio page."
+  "notes": "Oregon end year not stated (bio gap 2017-2018). Briefly worked in private business before coaching (non-sports, excluded). Served as interim defensive coordinator for 2021 Hawai'i Bowl at Memphis."
  },
  {
   "name": "Zach Crabtree",
@@ -690,32 +668,32 @@
  {
   "name": "Darin Hinshaw",
   "program_id": "ncaa-559",
-  "current_title": "Quarterbacks",
+  "current_title": "Darin Hinshaw",
   "bio_url": "https://purduesports.com/sports/football/roster/season/2026/staff/darin-hinshaw",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "UCF",
+  "alma_mater": "University of Central Florida",
   "stints": [
    {
     "org": "Purdue University",
     "level": "NCAA D-I FBS",
-    "role": "Quarterbacks",
+    "role": "Quarterbacks Coach",
     "sport": "football",
     "start_year": 2025,
     "end_year": null,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "Darin Hinshaw is in his second season as Purdue's quarterback coach"
+    "evidence": "Darin Hinshaw is in his second season as Purdue's quarterback coach."
    },
    {
     "org": "University of Central Florida",
     "level": "NCAA D-I FBS",
-    "role": "Offensive Coordinator / Quarterbacks",
+    "role": "Offensive Coordinator / Quarterbacks Coach",
     "sport": "football",
     "start_year": 2023,
     "end_year": 2024,
     "as_player": false,
-    "years_explicit": true,
+    "years_explicit": false,
     "evidence": "spent two seasons as the offensive coordinator and quarterbacks coach at UCF"
    },
    {
@@ -743,7 +721,7 @@
    {
     "org": "University of Kentucky",
     "level": "NCAA D-I FBS",
-    "role": "Co-Offensive Coordinator / Quarterbacks",
+    "role": "Co-Offensive Coordinator / Quarterbacks Coach",
     "sport": "football",
     "start_year": 2016,
     "end_year": 2020,
@@ -760,23 +738,23 @@
     "end_year": 2015,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Cincinnati coaching staff (2013-15) as the passing game coordinator"
+    "evidence": "Hinshaw served on the Cincinnati coaching staff (2013-15) as the passing game coordinator."
    },
    {
     "org": "University of Tennessee",
     "level": "NCAA D-I FBS",
-    "role": "Wide Receivers / Recruiting Coordinator",
+    "role": "Wide Receivers Coach / Recruiting Coordinator",
     "sport": "football",
     "start_year": 2010,
     "end_year": 2012,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Hinshaw coached three seasons at Tennessee (2010-12)"
+    "evidence": "Hinshaw coached three seasons at Tennessee (2010-12), working as wide receivers coach and recruiting coordinator in 2012"
    },
    {
     "org": "University of Memphis",
     "level": "NCAA D-I FBS",
-    "role": "Wide Receivers",
+    "role": "Wide Receivers Coach",
     "sport": "football",
     "start_year": 2007,
     "end_year": 2009,
@@ -787,62 +765,40 @@
    {
     "org": "Georgia Southern University",
     "level": "NCAA D-I FCS",
-    "role": "Offensive Coordinator / Quarterbacks",
+    "role": "Offensive Coordinator / Quarterbacks Coach",
     "sport": "football",
     "start_year": 2006,
     "end_year": 2006,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "offensive coordinator and quarterbacks coach at Georgia Southern in 2006"
+    "evidence": "one season as offensive coordinator and quarterbacks coach at Georgia Southern in 2006."
    },
    {
     "org": "Middle Tennessee State University",
     "level": "NCAA D-I FBS",
-    "role": "Co-Offensive Coordinator",
+    "role": "Running Backs Coach; Co-Offensive Coordinator (from 2003)",
     "sport": "football",
-    "start_year": 2003,
+    "start_year": 2001,
     "end_year": 2005,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "before being elevated to co-offensive coordinator in February 2003"
-   },
-   {
-    "org": "Middle Tennessee State University",
-    "level": "NCAA D-I FBS",
-    "role": "Running Backs",
-    "sport": "football",
-    "start_year": 2001,
-    "end_year": 2002,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "He worked at Middle Tennessee for five seasons (2001-05), where he was the running backs coach"
+    "evidence": "He worked at Middle Tennessee for five seasons (2001-05)"
    },
    {
     "org": "University of Central Florida",
     "level": "NCAA D-I FBS",
-    "role": "Quarterbacks",
+    "role": "Graduate Assistant (1999); Quarterbacks Coach (2000)",
     "sport": "football",
-    "start_year": 2000,
+    "start_year": 1999,
     "end_year": 2000,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "named him quarterbacks coach in 2000"
-   },
-   {
-    "org": "University of Central Florida",
-    "level": "NCAA D-I FBS",
-    "role": "Graduate Assistant",
-    "sport": "football",
-    "start_year": 1999,
-    "end_year": 1999,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "hired him as a graduate assistant in 1999"
+    "evidence": "hired him as a graduate assistant in 1999 and named him quarterbacks coach in 2000."
    },
    {
     "org": "University of Central Florida",
     "level": "NCAA D-I FCS",
-    "role": "Player (quarterback)",
+    "role": "Quarterback",
     "sport": "football",
     "start_year": 1991,
     "end_year": 1994,
@@ -852,7 +808,7 @@
    },
    {
     "org": "University of Central Florida",
-    "level": "NCAA D-I FBS",
+    "level": "unknown",
     "role": "Player",
     "sport": "basketball",
     "start_year": 1993,
@@ -860,9 +816,31 @@
     "as_player": true,
     "years_explicit": true,
     "evidence": "Hinshaw also played for the UCF basketball team in 1993-94"
+   },
+   {
+    "org": "Cleveland Browns",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "After a brief stint with the Cleveland Browns"
+   },
+   {
+    "org": "Orlando Predators",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "arena football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "he spent two years with the Orlando Predators of the Arena Football League."
    }
   ],
-  "notes": "UCF was Division I-AA during his playing career per bio. Bundle header lists Purdue as NCAA Division III, but Purdue is a Big Ten FBS program; level set to FBS. Header title field repeated the name; current_title taken from the title line on the bio page."
+  "notes": "UCF and Purdue years derived from 'two seasons'/'second season'. UCF was Division I-AA during his playing career (1993 I-AA playoffs). Pro years not stated."
  },
  {
   "name": "Bilal Marshall",
@@ -967,11 +945,11 @@
  {
   "name": "James Shibest",
   "program_id": "ncaa-559",
-  "current_title": "Special Teams Coordinator",
+  "current_title": "James Shibest",
   "bio_url": "https://purduesports.com/sports/football/roster/season/2026/staff/james-shibest",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "Arkansas",
+  "alma_mater": "University of Arkansas",
   "stints": [
    {
     "org": "Purdue University",
@@ -982,10 +960,10 @@
     "end_year": null,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "is in his second season as special teams coordinator at Purdue"
+    "evidence": "is in his second season as special teams coordinator at Purdue."
    },
    {
-    "org": "University of Nevada, Las Vegas (UNLV)",
+    "org": "University of Nevada, Las Vegas",
     "level": "NCAA D-I FBS",
     "role": "Special Teams Coordinator",
     "sport": "football",
@@ -993,12 +971,12 @@
     "end_year": 2024,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "two seasons with Barry Odom at UNLV"
+    "evidence": "includes two seasons with Barry Odom at UNLV"
    },
    {
     "org": "Virginia Tech",
     "level": "NCAA D-I FBS",
-    "role": "Special Teams Coordinator / Tight Ends",
+    "role": "Special Teams Coordinator / Tight Ends Coach",
     "sport": "football",
     "start_year": 2016,
     "end_year": 2021,
@@ -1009,7 +987,7 @@
    {
     "org": "University of Memphis",
     "level": "NCAA D-I FBS",
-    "role": "Special Teams Coordinator / Tight Ends",
+    "role": "Special Teams Coordinator / Tight Ends Coach",
     "sport": "football",
     "start_year": 2012,
     "end_year": 2015,
@@ -1020,7 +998,7 @@
    {
     "org": "University of Mississippi",
     "level": "NCAA D-I FBS",
-    "role": "Special Teams / Tight Ends",
+    "role": "Special Teams / Tight Ends Coach",
     "sport": "football",
     "start_year": 2008,
     "end_year": 2011,
@@ -1048,65 +1026,65 @@
     "end_year": 1999,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "four-year stint as head coach at Butler County Community College"
+    "evidence": "a highly successful four-year stint as head coach at Butler County Community College"
    },
    {
     "org": "Garden City Community College",
     "level": "NJCAA/JUCO",
-    "role": "Offensive Coordinator / Quarterbacks / Receivers",
+    "role": "Offensive Coordinator / Quarterbacks / Receivers Coach",
     "sport": "football",
     "start_year": 1994,
     "end_year": 1995,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "two-year tenure as offensive coordinator and quarterbacks/receivers coach at Garden City (KS) CC"
+    "evidence": "a two-year tenure as offensive coordinator and quarterbacks/receivers coach at Garden City (KS) CC."
    },
    {
     "org": "Independence Community College",
     "level": "NJCAA/JUCO",
-    "role": "Defensive Secondary",
+    "role": "Offensive Coordinator (1992); Defensive Secondary (1993)",
     "sport": "football",
-    "start_year": 1993,
+    "start_year": 1992,
     "end_year": 1993,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "After coaching the Independence defensive secondary in 1993"
-   },
-   {
-    "org": "Independence Community College",
-    "level": "NJCAA/JUCO",
-    "role": "Offensive Coordinator",
-    "sport": "football",
-    "start_year": 1992,
-    "end_year": 1992,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "In 1992, he began his ascent through the junior college coaching ranks as offensive coordinator"
+    "evidence": "In 1992, he began his ascent through the junior college coaching ranks as offensive coordinator at Independence (KS) Community College."
    },
    {
     "org": "Oklahoma State University",
     "level": "NCAA D-I FBS",
-    "role": "Graduate Assistant (receivers, running backs)",
+    "role": "Graduate Assistant",
     "sport": "football",
     "start_year": 1990,
     "end_year": 1991,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "graduate assistant at Oklahoma State, coaching receivers in 1990 and running backs in 1991"
+    "evidence": "graduate assistant at Oklahoma State, coaching receivers in 1990 and running backs in 1991."
    },
    {
     "org": "University of Arkansas",
     "level": "NCAA D-I FBS",
-    "role": "Player (receiver)",
+    "role": "Receiver",
     "sport": "football",
     "start_year": null,
     "end_year": null,
     "as_player": true,
-    "years_explicit": true,
-    "evidence": "standout collegiate career as a receiver at Arkansas"
+    "years_explicit": false,
+    "evidence": "posting a standout collegiate career as a receiver at Arkansas"
+   },
+   {
+    "org": "MacArthur High School (Houston, Texas)",
+    "level": "high school",
+    "role": "Receiver",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Shibest was a prep All-America receiver at MacArthur High School"
    }
   ],
-  "notes": "Arkansas playing years not stated (All-SWC 1984, 1986). Prep at MacArthur High School. Bundle header lists Purdue as NCAA Division III, but Purdue is a Big Ten FBS program; level set to FBS. Header title field repeated the name; current_title taken from the title line on the bio page."
+  "notes": "UNLV, Butler County and Garden City years derived by arithmetic (Butler County four years before joining Arkansas in 2000; Garden City two years after 1993). Earned All-SWC honors at Arkansas in 1984 and 1986; graduated 1988."
  },
  {
   "name": "Jake Trump",

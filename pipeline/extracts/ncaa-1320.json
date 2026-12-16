@@ -13,27 +13,27 @@
     "level": "NCAA D-I FCS",
     "role": "Head Football Coach",
     "sport": "football",
-    "start_year": 2026,
+    "start_year": 2025,
     "end_year": null,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "appointed the 18 th head football coach in Presbyterian history on December 29, 2025"
+    "years_explicit": true,
+    "evidence": "head football coach in Presbyterian history on December 29, 2025."
    },
    {
     "org": "Presbyterian College",
     "level": "NCAA D-I FCS",
-    "role": "Offensive Line Coach / Run Game Coordinator / Offensive Recruiting Coordinator",
+    "role": "Offensive Line + Run Game Coordinator + Offensive Recruiting",
     "sport": "football",
     "start_year": 2024,
     "end_year": 2025,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "has served as PC's offensive line coach, run game coordinator, and offensive recruiting coordinator for the past two seasons"
+    "evidence": "2024-25: Presbyterian (Offensive Line + Run Game Coordinator + Offensive Recruiting)"
    },
    {
     "org": "Missouri Southern State University",
     "level": "NCAA D-II",
-    "role": "Associate Head Coach / Offensive Coordinator",
+    "role": "Associate Head Coach + Offensive Coordinator",
     "sport": "football",
     "start_year": 2020,
     "end_year": 2023,
@@ -44,18 +44,18 @@
    {
     "org": "University of Texas at El Paso",
     "level": "NCAA D-I FBS",
-    "role": "Recruiting Coordinator / Offensive Quality Control",
+    "role": "Recruiting Coordinator; Offensive Quality Control",
     "sport": "football",
     "start_year": 2018,
     "end_year": 2019,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "becoming the Recruiting Coordinator and later Offensive Quality Control at the University of Texas at El Paso"
+    "evidence": "UTEP (2018-19)"
    },
    {
     "org": "McKendree University",
     "level": "NCAA D-II",
-    "role": "Offensive Coordinator / Offensive Line Coach / Associate Head Coach",
+    "role": "Offensive Coordinator + Offensive Line; Associate Head Coach (2017)",
     "sport": "football",
     "start_year": 2014,
     "end_year": 2017,
@@ -66,7 +66,7 @@
    {
     "org": "University of Wyoming",
     "level": "NCAA D-I FBS",
-    "role": "Recruiting Coordinator / Defensive Line Coach",
+    "role": "Recruiting Coordinator; Defensive Line (2011-12)",
     "sport": "football",
     "start_year": 2009,
     "end_year": 2013,
@@ -77,16 +77,60 @@
    {
     "org": "University of Missouri",
     "level": "NCAA D-I FBS",
-    "role": "staff (role not stated; bio truncated)",
+    "role": "Graduate Assistant",
     "sport": "football",
     "start_year": 2007,
     "end_year": 2008,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Missouri (2007-08)"
+    "evidence": "2007-08: Missouri (Graduate Assistant)"
+   },
+   {
+    "org": "Winona State University",
+    "level": "NCAA D-II",
+    "role": "Offensive Line + Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2005-06: Winona State (Offensive Line + Special Teams Coordinator)"
+   },
+   {
+    "org": "Winona State University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2003-04: Winona State (Graduate Assistant)"
+   },
+   {
+    "org": "Missouri Southern State University",
+    "level": "NCAA D-II",
+    "role": "Student Assistant",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2002: Missouri Southern State (Student Assistant)"
+   },
+   {
+    "org": "Missouri Southern State University",
+    "level": "NCAA D-II",
+    "role": "Tight End",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2001,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "1999-01: Missouri Southern State (Tight End)"
    }
   ],
-  "notes": "Header lists Presbyterian as NCAA Division III, but bios place it in FCS/Division I (Pioneer Football League); level set to NCAA D-I FCS. Hired as head coach Dec 29, 2025; first season taken as 2026. Missouri role truncated in bio (Howard's bio says Rahl was a GA there)."
+  "notes": "Head coach appointment dated December 29, 2025 (first season would be 2026). Master's from Winona State 2005."
  },
  {
   "name": "Mike Babcock",
@@ -100,18 +144,18 @@
    {
     "org": "Presbyterian College",
     "level": "NCAA D-I FCS",
-    "role": "Associate Head Coach / Offensive Coordinator / Quarterbacks Coach",
+    "role": "Offensive Coordinator",
     "sport": "football",
     "start_year": 2026,
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "hired as Offensive Coordinator of the Blue Hose football team on January 14, 2026"
+    "evidence": "Mike Babcock was hired as Offensive Coordinator of the Blue Hose football team on January 14, 2026."
    },
    {
     "org": "University of Texas Permian Basin",
     "level": "NCAA D-II",
-    "role": "Assistant Head Coach / Offensive Line Coach",
+    "role": "Assistant Head Coach and Offensive Line Coach",
     "sport": "football",
     "start_year": 2025,
     "end_year": 2025,
@@ -122,18 +166,18 @@
    {
     "org": "UCLA",
     "level": "NCAA D-I FBS",
-    "role": "Special Assistant to the Head Coach",
+    "role": "Special Assistant to Head Coach",
     "sport": "football",
     "start_year": 2024,
     "end_year": 2024,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "served as the Special Assistant to Head Coach DeShaun Foster at UCLA in 2024"
+    "evidence": "Babcock served as the Special Assistant to Head Coach DeShaun Foster at UCLA in 2024"
    },
    {
     "org": "McKendree University",
     "level": "NCAA D-II",
-    "role": "Head Coach",
+    "role": "Head Football Coach",
     "sport": "football",
     "start_year": 2013,
     "end_year": 2023,
@@ -161,43 +205,76 @@
     "end_year": 2007,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "spent the 2007 campaign in the Pioneer Football League as the Tight Ends Coach at the University of San Diego"
+    "evidence": "Babcock spent the 2007 campaign in the Pioneer Football League as the Tight Ends Coach at the University of San Diego"
    },
    {
     "org": "University of Colorado",
     "level": "NCAA D-I FBS",
-    "role": "Offensive Line / Tight Ends / Special Teams Coach",
+    "role": "Offensive Line, Tight Ends, and Special Teams",
     "sport": "football",
     "start_year": 2005,
     "end_year": 2006,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "directed the offensive line, tight ends, and special teams units at the University of Colorado for two years"
+    "evidence": "Colorado & San Diego (2005-07)"
    },
    {
     "org": "UCLA",
     "level": "NCAA D-I FBS",
-    "role": "Linebacker (player)",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the offensive line in 2004"
+   },
+   {
+    "org": "UCLA",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the defensive line in 2003"
+   },
+   {
+    "org": "UCLA",
+    "level": "NCAA D-I FBS",
+    "role": "Linebackers",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "transitioning to coach the linebackers in 2001 and 2002"
+   },
+   {
+    "org": "UCLA",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was a Graduate Assistant in 2000"
+   },
+   {
+    "org": "UCLA",
+    "level": "NCAA D-I FBS",
+    "role": "Linebacker",
     "sport": "football",
     "start_year": 1997,
     "end_year": null,
     "as_player": true,
     "years_explicit": false,
     "evidence": "Having played linebacker for UCLA in the late 90's"
-   },
-   {
-    "org": "UCLA",
-    "level": "NCAA D-I FBS",
-    "role": "Graduate Assistant / Linebackers Coach / Defensive Line Coach",
-    "sport": "football",
-    "start_year": 2000,
-    "end_year": 2004,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "He was a Graduate Assistant in 2000, transitioning to coach the linebackers in 2001 and 2002"
    }
   ],
-  "notes": "Header lists Presbyterian as NCAA Division III, but bios place it in FCS/Division I (Pioneer Football League); level set to NCAA D-I FCS. Bio text truncated in UCLA section; UCLA 1997-04 combined player/coach range from section header; player years approximate."
+  "notes": "Current title in header is Associate Head Coach / OC / QB coach; bio mentions only OC hire. McKendree named head coach December 2013; 11 seasons, 58-52 record. Colorado years (2005-06) derived from two years before 2007 USD season. Playing years 'late 90's' (1997, 1998 seasons mentioned); end year not stated. Degrees from UCLA 2002 and 2005."
  },
  {
   "name": "Michael Bruno",
@@ -206,7 +283,7 @@
   "bio_url": "https://gobluehose.com/sports/football/roster/coaches/michael-bruno/1292",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "St. Lawrence University",
   "stints": [
    {
     "org": "Presbyterian College",
@@ -217,12 +294,12 @@
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Head coach Matt Rahl announced the hire on January 14, 2026"
+    "evidence": "Head coach Matt Rahl announced the hire on January 14, 2026."
    },
    {
     "org": "University of California, Berkeley",
     "level": "NCAA D-I FBS",
-    "role": "Defensive Analyst / Inside Linebackers Coach",
+    "role": "Defensive Analyst; Inside Linebackers Coach",
     "sport": "football",
     "start_year": 2024,
     "end_year": 2025,
@@ -242,7 +319,7 @@
     "evidence": "becoming the Defensive Coordinator for a single season at Division II Minot State in North Dakota"
    },
    {
-    "org": "University of Nevada, Las Vegas",
+    "org": "UNLV",
     "level": "NCAA D-I FBS",
     "role": "Inside Linebackers Coach",
     "sport": "football",
@@ -250,7 +327,7 @@
     "end_year": 2022,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "to direct the Inside Linebackers at UNLV in the 2022 campaign"
+    "evidence": "direct the Inside Linebackers at UNLV in the 2022 campaign"
    },
    {
     "org": "University of California, Berkeley",
@@ -272,7 +349,7 @@
     "end_year": 2017,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "at Louisville in the 2017 season as a Defensive Quality Control assistant"
+    "evidence": "Bruno was employed by head coach Bobby Petrino at Louisville in the 2017 season as a Defensive Quality Control assistant"
    },
    {
     "org": "Mississippi State University",
@@ -283,21 +360,32 @@
     "end_year": 2016,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "He served as a defensive Graduate Assistant under Head Coach Dan Mullen"
+    "evidence": "Bruno dipped into the Southeastern Conference at Mississippi State for the 2016 season"
    },
    {
     "org": "Dartmouth College",
     "level": "NCAA D-I FCS",
-    "role": "Nickelbacks / Special Teams / Secondary Coach",
+    "role": "Nickelbacks, Special Teams, Secondary",
     "sport": "football",
     "start_year": 2011,
     "end_year": 2015,
     "as_player": false,
     "years_explicit": true,
     "evidence": "Dartmouth (2011-15)"
+   },
+   {
+    "org": "Worcester Polytechnic Institute",
+    "level": "NCAA D-III",
+    "role": "Running Backs; Defensive Line and Special Teams",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Worcester Polytech (2009-10)"
    }
   ],
-  "notes": "Header lists Presbyterian as NCAA Division III, but bios place it in FCS/Division I (Pioneer Football League); level set to NCAA D-I FCS. Bio truncated at end."
+  "notes": "Bachelor's from Saint Lawrence University 2009; master's in teaching from Mississippi State 2017."
  },
  {
   "name": "Marcus Price",

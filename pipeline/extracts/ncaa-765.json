@@ -6,7 +6,7 @@
   "bio_url": "https://wcupagoldenrams.com/sports/football/roster/coaches/duke-greco/2397",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Delaware Valley University",
   "stints": [
    {
     "org": "West Chester University",
@@ -27,11 +27,44 @@
     "start_year": 2014,
     "end_year": 2023,
     "as_player": false,
-    "years_explicit": false,
+    "years_explicit": true,
     "evidence": "Greco's other NCAA appearance came in his first year as head coach as the 2014 edition"
+   },
+   {
+    "org": "Delaware Valley University",
+    "level": "NCAA D-III",
+    "role": "Assistant Head Coach / Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Greco began his coordinator stint in 2006"
+   },
+   {
+    "org": "Delaware Valley University",
+    "level": "NCAA D-III",
+    "role": "Assistant coach (various positions)",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Greco coached various positions with DelVal from 2002 to 2004"
+   },
+   {
+    "org": "Delaware Valley University",
+    "level": "NCAA D-III",
+    "role": "Quarterback / defensive back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Greco first joined the staff after finishing his playing days as one of DelVal's all-time leading passers"
    }
   ],
-  "notes": "Full name Charles 'Duke' Greco. WCU start derived from 'third season' (2026). DelVal head coach years: 2014 stated as first year; 2023 is last season described. Bio text truncated; alma mater not stated. Bundle header lists WCU as D-III but WCU competes in the PSAC (NCAA D-II)."
+  "notes": "Bio says 'begins his third season' with 8-13 record in two seasons; West Chester start 2024 derived. DelVal head coach years 2014-2023 from season recaps; OC tenure 2006-2013 derived from 'eight years' and start 2006. 11-year assistant stint at alma mater overall. Earned second-team all-MAC in 2001 as player; graduated 2003."
  },
  {
   "name": "Nick Brady",

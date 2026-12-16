@@ -6,7 +6,7 @@
   "bio_url": "https://monmouthhawks.com/sports/football/roster/coaches/jeff-gallo/8067",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Monmouth University",
   "stints": [
    {
     "org": "Monmouth University",
@@ -17,7 +17,7 @@
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "The 2026 season will be Gallo's 22nd on the Monmouth sidelines, and first as the Hawks’ head coach."
+    "evidence": "The 2026 season will be Gallo's 22nd on the Monmouth sidelines, and first as the Hawks' head coach"
    },
    {
     "org": "Monmouth University",
@@ -28,7 +28,7 @@
     "end_year": 2025,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "as the Offensive Coordinator (2019-2025), Tight Ends Coach (2007-2025)"
+    "evidence": "as the Offensive Coordinator (2019-2025)"
    },
    {
     "org": "Monmouth University",
@@ -44,16 +44,49 @@
    {
     "org": "Monmouth University",
     "level": "NCAA D-I FCS",
-    "role": "assistant",
+    "role": "Assistant",
     "sport": "football",
     "start_year": 2005,
     "end_year": 2007,
     "as_player": false,
     "years_explicit": true,
     "evidence": "and as an assistant (2005-2007)"
+   },
+   {
+    "org": "Monmouth University",
+    "level": "NCAA D-I FCS",
+    "role": "Director of Football Operations",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Gallo began his coaching career in 2005 when he served as Monmouth's Director of Football Operations"
+   },
+   {
+    "org": "Monmouth University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2003,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Gallo enjoyed a stellar four-year playing career as a Hawk from 2000-03"
+   },
+   {
+    "org": "Cherokee High School",
+    "level": "high school",
+    "role": "Defensive Lineman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "graduate of Cherokee High School, Gallo earned third-team All-State"
    }
   ],
-  "notes": "Named head coach December 11, 2025. Bio text truncated; alma mater not given. Level per bio (FCS/CAA) despite bundle header saying D-III."
+  "notes": "Named head coach December 11, 2025; first season as HC is 2026. Director of Football Operations end year not stated."
  },
  {
   "name": "Jimmy Robertson",
@@ -279,40 +312,40 @@
    {
     "org": "Monmouth University",
     "level": "NCAA D-I FCS",
-    "role": "Running Backs Coach",
+    "role": "Assistant Head Coach / Running Backs Coach",
     "sport": "football",
     "start_year": 2013,
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "joined the Monmouth football coaching staff prior to the 2013 season"
+    "evidence": "Sam Dorsett joined the Monmouth football coaching staff prior to the 2013 season"
    },
    {
     "org": "Monmouth University",
     "level": "NCAA D-I FCS",
-    "role": "special teams coach",
+    "role": "Special Teams Coach",
     "sport": "football",
     "start_year": 2013,
     "end_year": 2022,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Monmouth's special teams, a unit he mentored from 2013 through 2022"
+    "evidence": "a unit he mentored from 2013 through 2022"
    },
    {
     "org": "Saint Francis University",
     "level": "NCAA D-I FCS",
-    "role": "running backs coach",
+    "role": "Running Backs Coach",
     "sport": "football",
     "start_year": 2012,
     "end_year": 2012,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "spending 2012 year as a member of Chris Villarrial’s staff at Saint Francis University"
+    "evidence": "spending 2012 year as a member of Chris Villarrial's staff at Saint Francis University"
    },
    {
     "org": "Robert Morris University",
     "level": "NCAA D-I FCS",
-    "role": "running backs coach",
+    "role": "Running Backs Coach",
     "sport": "football",
     "start_year": 2007,
     "end_year": 2011,
@@ -323,16 +356,27 @@
    {
     "org": "Robert Morris University",
     "level": "NCAA D-I FCS",
-    "role": "running back",
+    "role": "Graduate Assistant",
     "sport": "football",
     "start_year": null,
     "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "after spending two seasons a graduate assistant with the Colonials"
+   },
+   {
+    "org": "Robert Morris University",
+    "level": "NCAA D-I FCS",
+    "role": "Running Back",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2001,
     "as_player": true,
     "years_explicit": false,
-    "evidence": "Dorsett, who left Robert Morris as the school’s all-time leading rusher"
+    "evidence": "he led the Colonials to back to back NEC Titles and Mid-Major National Championships in 1999 and 2000"
    }
   ],
-  "notes": "Robert Morris coaching years derived (five seasons before 2012)."
+  "notes": "Robert Morris coaching years derived from five seasons ending before 2012 Saint Francis stint. Graduate assistant years unclear (earned master's 2009). Playing years approximate from mentioned seasons 1999-2001; graduated 2003."
  },
  {
   "name": "Dennis Long",

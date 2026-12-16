@@ -11,7 +11,7 @@
    {
     "org": "Stanford University",
     "level": "NCAA D-I FBS",
-    "role": "Quarterback",
+    "role": "quarterback",
     "sport": "football",
     "start_year": 2006,
     "end_year": 2009,
@@ -22,7 +22,7 @@
    {
     "org": "Stanford University",
     "level": "NCAA D-I FBS",
-    "role": "Graduate assistant (listed as Volunteer Assistant in career table)",
+    "role": "graduate assistant / volunteer assistant",
     "sport": "football",
     "start_year": 2010,
     "end_year": 2010,
@@ -33,62 +33,51 @@
    {
     "org": "Stanford University",
     "level": "NCAA D-I FBS",
-    "role": "Defensive assistant",
+    "role": "defensive assistant",
     "sport": "football",
     "start_year": 2011,
     "end_year": 2012,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Pritchard served as defensive assistant (2011-12) and running backs coach (2013)"
+    "evidence": "Pritchard served as defensive assistant (2011-12)"
    },
    {
     "org": "Stanford University",
     "level": "NCAA D-I FBS",
-    "role": "Running backs coach",
+    "role": "running backs coach",
     "sport": "football",
     "start_year": 2013,
     "end_year": 2013,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Pritchard served as defensive assistant (2011-12) and running backs coach (2013)"
+    "evidence": "and running backs coach (2013)"
    },
    {
     "org": "Stanford University",
     "level": "NCAA D-I FBS",
-    "role": "Quarterbacks / wide receivers coach",
+    "role": "quarterbacks/wide receivers coach",
     "sport": "football",
     "start_year": 2014,
-    "end_year": 2015,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "2014-15 Stanford Quarterbacks • Wide Receivers"
-   },
-   {
-    "org": "Stanford University",
-    "level": "NCAA D-I FBS",
-    "role": "Kevin M. Hogan Quarterbacks Coach / wide receivers",
-    "sport": "football",
-    "start_year": 2016,
     "end_year": 2017,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2016-17 Stanford Kevin M. Hogan Quarterbacks Coach • Wide Receivers"
+    "evidence": "Pritchard was promoted to the role of quarterbacks/wide receivers coach in 2014-17"
    },
    {
     "org": "Stanford University",
     "level": "NCAA D-I FBS",
-    "role": "Andrew Luck Director of Offense / Kevin M. Hogan Quarterbacks Coach",
+    "role": "Andrew Luck Director of Offense and Kevin M. Hogan Quarterbacks Coach",
     "sport": "football",
     "start_year": 2018,
     "end_year": 2022,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2018-22 Stanford Andrew Luck Director of Offense • Kevin M. Hogan Quarterbacks Coach"
+    "evidence": "From 2018-22, Pritchard was elevated to serve as the"
    },
    {
     "org": "Washington Commanders",
     "level": "pro/semi-pro",
-    "role": "Quarterbacks coach",
+    "role": "quarterbacks coach",
     "sport": "football",
     "start_year": 2023,
     "end_year": 2025,
@@ -105,10 +94,10 @@
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Tavita Pritchard was named the Bradford M. Freeman Director of Football on Nov. 28, 2025."
+    "evidence": "Pritchard was named the Bradford M. Freeman Director of Football on Nov. 28, 2025"
    }
   ],
-  "notes": "Named head coach Nov. 28, 2025; 37th head coach in program history. Bundle header lists Stanford as NCAA Division III, but Stanford football is FBS (ACC)."
+  "notes": "Named 37th head coach Nov. 28, 2025. Bio includes news headlines unrelated to career."
  },
  {
   "name": "Terry Heffernan",
@@ -432,7 +421,7 @@
    {
     "org": "Oregon State University",
     "level": "NCAA D-I FBS",
-    "role": "Running back",
+    "role": "running back",
     "sport": "football",
     "start_year": 2011,
     "end_year": 2012,
@@ -443,7 +432,7 @@
    {
     "org": "Southern Illinois University",
     "level": "NCAA D-I FCS",
-    "role": "Running back",
+    "role": "running back",
     "sport": "football",
     "start_year": 2013,
     "end_year": 2014,
@@ -454,7 +443,7 @@
    {
     "org": "Green Bay Packers",
     "level": "pro/semi-pro",
-    "role": "Running back (free agent)",
+    "role": "free agent (player)",
     "sport": "football",
     "start_year": 2015,
     "end_year": 2015,
@@ -465,29 +454,29 @@
    {
     "org": "De Smet Jesuit High School",
     "level": "high school",
-    "role": "Running backs coach",
+    "role": "running backs coach",
     "sport": "football",
     "start_year": 2015,
     "end_year": 2015,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "running backs coach at his alma mater, De Smet Jesuit High School"
+    "evidence": "De Smet Jesuit High School, in St. Louis, Mo., in the fall of 2015"
    },
    {
     "org": "Los Angeles Rams",
     "level": "pro/semi-pro",
-    "role": "Volunteer scouting assistant",
+    "role": "volunteer scouting assistant",
     "sport": "football",
     "start_year": null,
     "end_year": null,
     "as_player": false,
-    "years_explicit": true,
-    "evidence": "He also spent time with the Los Angeles Rams as a volunteer scouting assistant."
+    "years_explicit": false,
+    "evidence": "He also spent time with the Los Angeles Rams as a volunteer scouting assistant"
    },
    {
     "org": "University of Nebraska",
     "level": "NCAA D-I FBS",
-    "role": "Personnel assistant (recruiting)",
+    "role": "personnel assistant",
     "sport": "football",
     "start_year": 2016,
     "end_year": 2016,
@@ -498,38 +487,38 @@
    {
     "org": "University of North Dakota",
     "level": "NCAA D-I FCS",
-    "role": "Running backs coach",
+    "role": "running backs coach",
     "sport": "football",
     "start_year": 2017,
     "end_year": 2019,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "after spending the previous three seasons at North Dakota in the same position"
+    "evidence": "spending the previous three seasons at North Dakota in the same position"
    },
    {
     "org": "Sacramento State University",
     "level": "NCAA D-I FCS",
-    "role": "Running backs coach",
+    "role": "running backs coach",
     "sport": "football",
     "start_year": 2020,
     "end_year": 2022,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "coaching Sacramento State's running backs since February 2020"
+    "evidence": "coaching Sacramento State’s running backs since February 2020"
    },
    {
     "org": "Stanford University",
     "level": "NCAA D-I FBS",
-    "role": "Running backs coach",
+    "role": "running backs coach",
     "sport": "football",
     "start_year": 2023,
     "end_year": null,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "Malcolm Agnew finished his third season as Stanford's running backs coach in 2025."
+    "evidence": "Malcolm Agnew finished his third season as Stanford’s running backs coach in 2025"
    }
   ],
-  "notes": "Nebraska year derived from 'the following year' after 2015."
+  "notes": "SIU playing years derived (final two seasons after 2011-12 at Oregon State). Nebraska year derived ('following year' after 2015). Rams scouting years not stated."
  },
  {
   "name": "Brian Bratton",

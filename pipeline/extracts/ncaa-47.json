@@ -11,46 +11,46 @@
    {
     "org": "Ball State University",
     "level": "NCAA D-I FBS",
-    "role": "Head Football Coach",
+    "role": "Head Coach",
     "sport": "football",
     "start_year": 2024,
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Mike Uremovich assumed football leadership duties at Ball State on Dec. 4, 2024"
+    "evidence": "Dec. 4, 2024 – Ball State; Head Coach"
    },
    {
     "org": "Butler University",
     "level": "NCAA D-I FCS",
     "role": "Head Coach",
     "sport": "football",
-    "start_year": 2021,
+    "start_year": 2022,
     "end_year": 2024,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "Named the head coach at Butler exactly three years earlier"
+    "years_explicit": true,
+    "evidence": "2022-24 – Butler; Head Coach"
    },
    {
     "org": "Temple University",
     "level": "NCAA D-I FBS",
-    "role": "Offensive Coordinator",
+    "role": "Assistant Head Coach/Offensive Coordinator",
     "sport": "football",
     "start_year": 2019,
     "end_year": 2021,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "serving as the offensive coordinator at Temple for three seasons (2019-21)"
+    "evidence": "2019-21 – Temple; Assistant Head Coach/Offensive Coordinator"
    },
    {
     "org": "Northern Illinois University",
     "level": "NCAA D-I FBS",
-    "role": "Assistant Head Coach and Offensive Coordinator",
+    "role": "Assistant Head Coach/Offensive Coordinator",
     "sport": "football",
     "start_year": 2016,
     "end_year": 2018,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "three seasons as assistant head coach and offensive coordinator at Northern Illinois (2016-18)"
+    "evidence": "2016-18 – Northern Illinois; Assistant Head Coach/Offensive Coordinator"
    },
    {
     "org": "North Carolina State University",
@@ -61,18 +61,18 @@
     "end_year": 2015,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Uremovich coached the offensive line at North Carolina State from 2013-15"
+    "evidence": "2013-15 – North Carolina State; Offensive Line Coach"
    },
    {
     "org": "Northern Illinois University",
     "level": "NCAA D-I FBS",
-    "role": "Running Backs Coach and Special Teams Coordinator",
+    "role": "Special Teams Coordinator/Running Backs Coach",
     "sport": "football",
     "start_year": 2012,
     "end_year": 2012,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "served as the Huskies' running backs coach and special teams coordinator in 2012 under Dave Doeren"
+    "evidence": "2012 – Northern Illinois; Special Teams Coordinator/Running Backs Coach"
    },
    {
     "org": "University of St. Francis (Ill.)",
@@ -83,7 +83,18 @@
     "end_year": 2011,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "seven-year tenure (2005-11) as head coach at the University of St. Francis, an NAIA program"
+    "evidence": "2005-11 – University of St. Francis (Ill.); Head Coach"
+   },
+   {
+    "org": "Waynesburg College (Pa.)",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2003-04 – Waynesburg College (Pa.); Offensive Coordinator"
    },
    {
     "org": "Northern Illinois University",
@@ -94,54 +105,43 @@
     "end_year": 2002,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "as a graduate assistant for Joe Novak from 2001-02"
+    "evidence": "2001-02 – Northern Illinois; Graduate Assistant"
    },
    {
-    "org": "Waynesburg College",
+    "org": "Benedictine University (Ill.)",
     "level": "NCAA D-III",
-    "role": "coach",
+    "role": "Special Teams Coordinator/Wide Receivers Coach",
     "sport": "football",
-    "start_year": null,
-    "end_year": null,
+    "start_year": 2000,
+    "end_year": 2000,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "early coaching career also included stints at Waynesburg College (Pa.)"
+    "evidence": "2000 – Benedictine University (Ill.); Special Teams Coordinator/Wide Receivers Coach"
    },
    {
-    "org": "Benedictine University",
-    "level": "NCAA D-III",
-    "role": "coach",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Benedictine University (Ill.), Providence Catholic (Ill.) High School and McCutcheon (Ind.) High School"
-   },
-   {
-    "org": "Providence Catholic High School",
+    "org": "Providence Catholic High School (Ill.)",
     "level": "high school",
-    "role": "coach",
+    "role": "Wide Receivers Coach",
     "sport": "football",
-    "start_year": null,
-    "end_year": null,
+    "start_year": 1998,
+    "end_year": 1999,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Benedictine University (Ill.), Providence Catholic (Ill.) High School and McCutcheon (Ind.) High School"
+    "evidence": "1998-99 - Providence Catholic High School (Ill.); Wide Receivers Coach"
    },
    {
-    "org": "McCutcheon High School",
+    "org": "McCutcheon High School (Ind.)",
     "level": "high school",
-    "role": "coach",
+    "role": "Special Teams Coordinator/Defensive Backs Coach",
     "sport": "football",
-    "start_year": null,
-    "end_year": null,
+    "start_year": 1996,
+    "end_year": 1997,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Providence Catholic (Ill.) High School and McCutcheon (Ind.) High School"
+    "evidence": "1996-97 – McCutcheon High School (Ind.); Special Teams Coordinator/Defensive Backs Coach"
    }
   ],
-  "notes": "2000 Purdue graduate; master's from Northern Illinois 2002. Butler start year derived from being named head coach three years before Dec. 2024 (seasons 2022-24). Order of Waynesburg/Benedictine/high school stints not given. Bundle header lists Ball State as NCAA Division III; Ball State is an FBS (MAC) program, and the bio references an FBS head coaching job, so FBS level used."
+  "notes": "2000 Purdue graduate; master's from Northern Illinois 2002. Hired at Ball State Dec. 4, 2024. No playing career stated. Levels use current classifications."
  },
  {
   "name": "Adam Siwicki",

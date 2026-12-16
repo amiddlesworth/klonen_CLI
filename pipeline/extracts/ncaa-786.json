@@ -6,21 +6,164 @@
   "bio_url": "https://tribeathletics.com/sports/football/roster/coaches/mike-london/4104",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "University of Richmond",
   "stints": [
    {
-    "org": "William & Mary",
+    "org": "University of Richmond",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive back (team captain)",
+    "sport": "football",
+    "start_year": 1979,
+    "end_year": 1982,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "A standout defensive back at Richmond (1979-82)"
+   },
+   {
+    "org": "Dallas Cowboys",
+    "level": "pro/semi-pro",
+    "role": "Free agent signee",
+    "sport": "football",
+    "start_year": 1983,
+    "end_year": 1983,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "was signed by the Dallas Cowboys as a free agent in 1983"
+   },
+   {
+    "org": "University of Richmond",
+    "level": "NCAA D-I FCS",
+    "role": "Outside Linebackers Coach",
+    "sport": "football",
+    "start_year": 1988,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "began his coaching career as the outside linebackers coach at Richmond in 1988"
+   },
+   {
+    "org": "College of William & Mary",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 1991,
+    "end_year": 1994,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "coaching the defensive line at William & Mary under Jimmye Laycock (1991-94)"
+   },
+   {
+    "org": "University of Richmond",
+    "level": "NCAA D-I FCS",
+    "role": "Outside Linebackers Coach and Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1996,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "returned to UR for two more years (1995-96) as the outside linebackers coach and recruiting coordinator"
+   },
+   {
+    "org": "Boston College",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "taking on the defensive line coaching duties at Boston College from 1997-00"
+   },
+   {
+    "org": "University of Virginia",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach / Recruiting Coordinator (2002-04)",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Before returning to UVA, where he was an assistant from 2001-04"
+   },
+   {
+    "org": "Houston Texans",
+    "level": "pro/semi-pro",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent the 2005 season in the NFL as the Houston Texans’ defensive line coach"
+   },
+   {
+    "org": "University of Virginia",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "exceptional two-year stint as UVA’s defensive coordinator (2006-07)"
+   },
+   {
+    "org": "University of Richmond",
+    "level": "NCAA D-I FCS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "guided the Spiders to the 2008 FCS national title during his initial campaign"
+   },
+   {
+    "org": "University of Virginia",
+    "level": "NCAA D-I FBS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "earning Atlantic Coast Conference Coach of the Year distinction at the University of Virginia (2011)"
+   },
+   {
+    "org": "University of Maryland",
+    "level": "NCAA D-I FBS",
+    "role": "Associate Head Coach / Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "associate head coach/defensive line coach at the University of Maryland in 2016"
+   },
+   {
+    "org": "Howard University",
+    "level": "NCAA D-I FCS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Howard University’s head coach from 2017-18"
+   },
+   {
+    "org": "College of William & Mary",
     "level": "NCAA D-I FCS",
     "role": "Head Coach",
     "sport": "football",
     "start_year": 2019,
     "end_year": null,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "Head Coach Mike London returns for his eighth season at the helm of the Tribe"
+    "years_explicit": true,
+    "evidence": "London’s first season leading the Tribe provided a glimpse"
    }
   ],
-  "notes": "Bio text truncated; prior head coaching jobs (2008 FCS title, 2011 ACC Coach of the Year) not tied to named schools in text. 105 career wins. Program header lists W&M as NCAA Division III, but bio text (CAA, FCS awards) indicates NCAA D-I FCS; FCS used."
+  "notes": "Richmond HC end year 2009 derived from 'the following season' after 2008. UVA head coach years not given (ACC COY 2011 at UVA). Non-sports: detective 1985-87; degree from Richmond Police Academy. Returns for 8th season at W&M (2026)."
  },
  {
   "name": "Winston October",

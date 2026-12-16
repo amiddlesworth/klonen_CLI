@@ -6,7 +6,7 @@
   "bio_url": "https://huskers.com/sports/football/roster/season/2026/staff/matt-rhule",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Penn State",
   "stints": [
    {
     "org": "University of Nebraska-Lincoln",
@@ -28,7 +28,7 @@
     "end_year": 2022,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Rhule moved on to the National Football League as the head coach of the Carolina Panthers"
+    "evidence": "Rhule coached the Panthers for two-plus seasons, posting an 11-27 record."
    },
    {
     "org": "Baylor University",
@@ -49,11 +49,143 @@
     "start_year": 2013,
     "end_year": 2016,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "Rhule led successful turnarounds of the programs at Baylor and Temple"
+    "years_explicit": true,
+    "evidence": "he led the Owl program to new heights in four seasons from 2013 to 2016"
+   },
+   {
+    "org": "New York Giants",
+    "level": "pro/semi-pro",
+    "role": "Assistant Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he was an assistant offensive line coach with the New York Giants in 2012"
+   },
+   {
+    "org": "Temple University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Rhule spent his first season at Temple coaching the Owls' defensive line."
+   },
+   {
+    "org": "Temple University",
+    "level": "NCAA D-I FBS",
+    "role": "Quarterbacks/Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Rhule served as Temple's recruiting coordinator in 2007 and 2011."
+   },
+   {
+    "org": "Temple University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Coordinator/Quarterbacks",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Rhule served as Temple's offensive coordinator and quarterbacks coach from 2008 to 2010"
+   },
+   {
+    "org": "Temple University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Offensive Coordinator/Tight Ends/Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he was the assistant offensive coordinator and tight ends coach for his final season on staff in 2011"
+   },
+   {
+    "org": "Western Carolina University",
+    "level": "NCAA D-I FCS",
+    "role": "Special Teams/Linebackers",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Rhule coached at FCS Western Carolina from 2002 to 2005, holding a variety of titles"
+   },
+   {
+    "org": "Western Carolina University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Head Coach/Linebackers/Special Teams",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was the assistant head coach for his final three seasons on staff"
+   },
+   {
+    "org": "Western Carolina University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Head Coach/Running Game Coordinator/Special Teams",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "while also serving as the running game coordinator in 2005"
+   },
+   {
+    "org": "UCLA",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2001,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Rhule was the assistant defensive line coach at UCLA in 2001"
+   },
+   {
+    "org": "University at Buffalo",
+    "level": "NCAA D-I FBS",
+    "role": "Linebackers",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Rhule coached the linebackers at the University of Buffalo for two seasons in 1999 and 2000"
+   },
+   {
+    "org": "Albright College",
+    "level": "NCAA D-III",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 1998,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "his first full-time coaching job as the linebackers coach at Albright College in Pennsylvania in 1998"
+   },
+   {
+    "org": "Penn State University",
+    "level": "NCAA D-I FBS",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1997,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Rhule was a linebacker at Penn State from 1994 to 1997."
    }
   ],
-  "notes": "Bio text truncated. Temple years derived: 10 college head-coaching seasons minus 3 Nebraska and 3 Baylor = 4 at Temple, ending before Baylor (2017). Panthers start 2020 per 'He led the Panthers to a 3-2 start in 2020'. Bundle header lists program as NCAA Division III, but bio describes Nebraska in the Big Ten/FBS."
+  "notes": "Buffalo listed as Linebackers in prose but Defensive Line (2000) / Assistant Defensive Line (1999) in career list. Master's from Buffalo."
  },
  {
   "name": "Rob Aurich",
@@ -62,7 +194,7 @@
   "bio_url": "https://huskers.com/sports/football/roster/season/2026/staff/rob-aurich",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "University of Minnesota Duluth",
   "stints": [
    {
     "org": "University of Nebraska-Lincoln",
@@ -73,18 +205,18 @@
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Rob Aurich is in his first season as Nebraska’s defensive coordinator in 2026"
+    "evidence": "Rob Aurich is in his first season as Nebraska's defensive coordinator in 2026."
    },
    {
     "org": "San Diego State University",
     "level": "NCAA D-I FBS",
-    "role": "Defensive Coordinator / Linebackers",
+    "role": "Defensive Coordinator/Linebackers",
     "sport": "football",
     "start_year": 2025,
     "end_year": 2025,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "He was the Aztecs’ defensive coordinator and linebackers coach in 2025"
+    "evidence": "He was the Aztecs' defensive coordinator and linebackers coach in 2025"
    },
    {
     "org": "San Diego State University",
@@ -100,18 +232,18 @@
    {
     "org": "University of Idaho",
     "level": "NCAA D-I FCS",
-    "role": "Defensive Coordinator / Linebackers",
+    "role": "Defensive Coordinator/Linebackers",
     "sport": "football",
     "start_year": 2022,
     "end_year": 2023,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Aurich was the defensive coordinator and linebackers coach at Idaho in 2022 and 2023"
+    "evidence": "Aurich was the defensive coordinator and linebackers coach at Idaho in 2022 and 2023."
    },
    {
     "org": "University of South Dakota",
     "level": "NCAA D-I FCS",
-    "role": "Special Teams Coordinator / Linebackers",
+    "role": "Special Teams Coordinator/Linebackers",
     "sport": "football",
     "start_year": 2018,
     "end_year": 2021,
@@ -122,7 +254,7 @@
    {
     "org": "Bemidji State University",
     "level": "NCAA D-II",
-    "role": "Defensive Coordinator / Linebackers",
+    "role": "Defensive Coordinator/Linebackers",
     "sport": "football",
     "start_year": 2015,
     "end_year": 2017,
@@ -133,16 +265,27 @@
    {
     "org": "Bemidji State University",
     "level": "NCAA D-II",
-    "role": "Linebackers / Special Teams",
+    "role": "Linebackers/Special Teams",
     "sport": "football",
     "start_year": 2014,
     "end_year": 2014,
     "as_player": false,
     "years_explicit": true,
     "evidence": "after joining the staff as the linebackers and special teams coach in 2014"
+   },
+   {
+    "org": "University of Minnesota Duluth",
+    "level": "NCAA D-II",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2010,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Aurich was a standout linebacker at Minnesota Duluth from 2006 to 2010"
    }
   ],
-  "notes": ""
+  "notes": "Bemidji State 2015-17 career list also lists Assistant Head Coach. MBA from Bemidji State 2015."
  },
  {
   "name": "Pryce Tracy",
@@ -151,18 +294,18 @@
   "bio_url": "https://huskers.com/sports/football/roster/season/2026/staff/pryce-tracy",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Indiana University South Bend",
   "stints": [
    {
     "org": "University of Nebraska-Lincoln",
     "level": "NCAA D-I FBS",
     "role": "Offensive Coordinator",
     "sport": "football",
-    "start_year": 2026,
+    "start_year": 2027,
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Pryce Tracy was hired as Nebraska’s offensive coordinator in December of 2026"
+    "evidence": "will serve in his first season as the Huskers' offensive coordinator in 2027"
    },
    {
     "org": "Colorado State University",
@@ -173,12 +316,12 @@
     "end_year": 2026,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Tracy spent the 2026 season as the offensive coordinator at Colorado State"
+    "evidence": "Tracy spent the 2026 season as the offensive coordinator at Colorado State."
    },
    {
     "org": "University of Connecticut",
     "level": "NCAA D-I FBS",
-    "role": "Pass Game Coordinator / Quarterbacks",
+    "role": "Pass Game Coordinator/Quarterbacks",
     "sport": "football",
     "start_year": 2025,
     "end_year": 2025,
@@ -189,7 +332,7 @@
    {
     "org": "University of Georgia",
     "level": "NCAA D-I FBS",
-    "role": "Assistant Tight Ends / Assistant to the Head Coach",
+    "role": "Assistant Tight Ends Coach/Assistant to the Head Coach",
     "sport": "football",
     "start_year": 2022,
     "end_year": 2024,
@@ -200,29 +343,29 @@
    {
     "org": "University of Idaho",
     "level": "NCAA D-I FCS",
-    "role": "Running Backs / Recruiting Coordinator",
-    "sport": "football",
-    "start_year": 2020,
-    "end_year": 2021,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "running backs coach and recruiting coordinator in each of his final two seasons on staff"
-   },
-   {
-    "org": "University of Idaho",
-    "level": "NCAA D-I FCS",
     "role": "Graduate Assistant",
     "sport": "football",
     "start_year": 2019,
     "end_year": 2019,
     "as_player": false,
-    "years_explicit": false,
+    "years_explicit": true,
     "evidence": "after joining the Vandals as a graduate assistant"
+   },
+   {
+    "org": "University of Idaho",
+    "level": "NCAA D-I FCS",
+    "role": "Running Backs/Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was the running backs coach and recruiting coordinator in each of his final two seasons on staff"
    },
    {
     "org": "Arkansas Tech University",
     "level": "NCAA D-II",
-    "role": "Quarterbacks / Recruiting Coordinator",
+    "role": "Quarterbacks/Recruiting Coordinator",
     "sport": "football",
     "start_year": 2018,
     "end_year": 2018,
@@ -239,15 +382,15 @@
     "end_year": 2015,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Tracy began his tenure as a special teams analyst from 2013 to 2015"
+    "evidence": "Tracy began his tenure as a special teams analyst from 2013 to 2015."
    },
    {
     "org": "University of Notre Dame",
     "level": "NCAA D-I FBS",
-    "role": "Graduate Assistant (Wide Receivers)",
+    "role": "Graduate Assistant - Wide Receivers",
     "sport": "football",
-    "start_year": null,
-    "end_year": null,
+    "start_year": 2016,
+    "end_year": 2016,
     "as_player": false,
     "years_explicit": true,
     "evidence": "He served as a graduate assist working with the wide receivers"
@@ -255,7 +398,7 @@
    {
     "org": "University of Notre Dame",
     "level": "NCAA D-I FBS",
-    "role": "Senior Offensive Analyst (Quarterbacks)",
+    "role": "Senior Offensive Analyst - Quarterbacks",
     "sport": "football",
     "start_year": 2017,
     "end_year": 2017,
@@ -272,21 +415,21 @@
     "end_year": 2011,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Tracy’s first job in college football came on Nick Saban’s Alabama staff in 2011"
+    "evidence": "Tracy's first job in college football came on Nick Saban's Alabama staff in 2011."
    },
    {
     "org": "Clay High School (South Bend, Ind.)",
     "level": "high school",
     "role": "Assistant Coach",
     "sport": "football",
-    "start_year": null,
-    "end_year": null,
+    "start_year": 2009,
+    "end_year": 2010,
     "as_player": false,
     "years_explicit": true,
     "evidence": "Tracy began his coaching career as an assistant coach for Clay High School"
    }
   ],
-  "notes": "Bio has internal date inconsistencies: Notre Dame GA year printed as '2026' (within a 2013-2017 tenure), left null; Idaho GA year 2019 derived from 2019-2021 tenure. Will be Nebraska OC for 2027 season; also one reference to 'Terry' appears to be a typo."
+  "notes": "Hired December 2026, first season as OC is 2027. Notre Dame GA year printed as 2026 in prose (typo); career list gives 2016. Clay HS years from career list."
  },
  {
   "name": "Glenn Thomas",
@@ -295,18 +438,18 @@
   "bio_url": "https://huskers.com/sports/football/roster/season/2026/staff/glenn-thomas",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "Texas Tech University",
+  "alma_mater": "Texas Tech",
   "stints": [
    {
     "org": "University of Nebraska-Lincoln",
     "level": "NCAA D-I FBS",
-    "role": "Co-Offensive Coordinator / Quarterbacks",
+    "role": "Co-Offensive Coordinator/Quarterbacks",
     "sport": "football",
     "start_year": 2024,
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2024-25: Nebraska (Co-Offensive Coordinator/Quarterbacks)"
+    "evidence": "Thomas helped true freshman quarterback Dylan Raiola have a productive first year in Lincoln in 2024."
    },
    {
     "org": "Pittsburgh Steelers",
@@ -317,45 +460,45 @@
     "end_year": 2023,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Thomas came to Lincoln after one season with the Pittsburgh Steelers in 2023"
+    "evidence": "Thomas came to Lincoln after one season with the Pittsburgh Steelers in 2023."
    },
    {
     "org": "Arizona State University",
     "level": "NCAA D-I FBS",
-    "role": "Offensive Coordinator / Quarterbacks",
+    "role": "Offensive Coordinator/Quarterbacks",
     "sport": "football",
     "start_year": 2022,
     "end_year": 2022,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Arizona State’s offensive coordinator and quarterbacks coach in 2022"
+    "evidence": "Thomas was Arizona State's offensive coordinator and quarterbacks coach in 2022."
    },
    {
-    "org": "University of Nevada, Las Vegas",
+    "org": "UNLV",
     "level": "NCAA D-I FBS",
-    "role": "Offensive Coordinator / Quarterbacks",
+    "role": "Offensive Coordinator/Quarterbacks",
     "sport": "football",
     "start_year": 2020,
     "end_year": 2021,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Thomas was the offensive coordinator and quarterbacks coach at UNLV in 2020 and 2021"
+    "evidence": "Thomas was the offensive coordinator and quarterbacks coach at UNLV in 2020 and 2021."
    },
    {
     "org": "Baylor University",
     "level": "NCAA D-I FBS",
-    "role": "Co-Offensive Coordinator / Quarterbacks",
+    "role": "Co-Offensive Coordinator/Quarterbacks",
     "sport": "football",
     "start_year": 2017,
     "end_year": 2019,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "co-offensive coordinator and quarterbacks coach at Baylor from 2017 to 2019"
+    "evidence": "Thomas was the co-offensive coordinator and quarterbacks coach at Baylor from 2017 to 2019"
    },
    {
     "org": "Temple University",
     "level": "NCAA D-I FBS",
-    "role": "Quarterbacks",
+    "role": "Quarterbacks Coach",
     "sport": "football",
     "start_year": 2015,
     "end_year": 2015,
@@ -372,23 +515,34 @@
     "end_year": 2016,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "The 2016 offense averaged 413.6 yards and 32.4 points per game under Thomas’ direction"
+    "evidence": "The 2016 offense averaged 413.6 yards and 32.4 points per game under Thomas' direction."
    },
    {
     "org": "Atlanta Falcons",
     "level": "pro/semi-pro",
-    "role": "Offensive Assistant / Quarterbacks",
+    "role": "Offensive Assistant",
     "sport": "football",
     "start_year": 2008,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Thomas spent seven seasons in the NFL from 2008 to 2014."
+   },
+   {
+    "org": "Atlanta Falcons",
+    "level": "pro/semi-pro",
+    "role": "Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2012,
     "end_year": 2014,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Thomas spent seven seasons in the NFL from 2008 to 2014"
+    "evidence": "He was the Atlanta Falcons quarterbacks coach for three seasons after being promoted from offensive assistant."
    },
    {
     "org": "Midwestern State University",
     "level": "NCAA D-II",
-    "role": "Graduate Assistant (Wide Receivers)",
+    "role": "Graduate Assistant/Wide Receivers",
     "sport": "football",
     "start_year": 2001,
     "end_year": 2004,
@@ -405,14 +559,25 @@
     "end_year": 2007,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "serving as coordinator from 2005-07"
+    "evidence": "while serving as coordinator from 2005-07"
    },
    {
     "org": "Baltimore Ravens",
     "level": "pro/semi-pro",
-    "role": "Offseason Assistant (Wide Receivers / Quarterbacks)",
+    "role": "Offseason Assistant (Wide Receivers/Quarterbacks)",
     "sport": "football",
     "start_year": 2002,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He assisted with wide receivers and quarterbacks (2002-03, 2005)"
+   },
+   {
+    "org": "Baltimore Ravens",
+    "level": "pro/semi-pro",
+    "role": "Offseason Assistant (Wide Receivers/Quarterbacks)",
+    "sport": "football",
+    "start_year": 2005,
     "end_year": 2005,
     "as_player": false,
     "years_explicit": true,
@@ -421,13 +586,13 @@
    {
     "org": "Jacksonville Jaguars",
     "level": "pro/semi-pro",
-    "role": "Assistant",
+    "role": "Offseason Assistant",
     "sport": "football",
     "start_year": 2004,
     "end_year": 2004,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Smith’s tenure with the Jacksonville Jaguars for one season in 2004"
+    "evidence": "Jacksonville Jaguars for one season in 2004"
    },
    {
     "org": "Texas Tech University",
@@ -438,10 +603,10 @@
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Thomas began his coaching career as a student assistant at Texas Tech"
+    "evidence": "Thomas began his coaching career as a student assistant at Texas Tech."
    }
   ],
-  "notes": "Bio says 'third season at Nebraska in 2025' but career list shows 2024-25 start; also 'elevated to offensive play caller after the first nine games of the 2026 season'. Ravens work was offseason only (2002-03, 2005). Master's from Midwestern State 2004."
+  "notes": "Bio says 'third season at Nebraska in 2025' though career list shows 2024 start. Ravens and Jaguars stints were offseason work while at Midwestern State. Master's from Midwestern State 2004."
  },
  {
   "name": "E.J. Barthel",
@@ -450,18 +615,18 @@
   "bio_url": "https://huskers.com/sports/football/roster/season/2026/staff/ej-barthel",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "UMass",
   "stints": [
    {
     "org": "University of Nebraska-Lincoln",
     "level": "NCAA D-I FBS",
-    "role": "Running Backs / Director of Football Evaluation",
+    "role": "Running Backs/Director of Football Evaluation",
     "sport": "football",
     "start_year": 2023,
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "E.J. Barthel is in his fourth season as Nebraska’s running backs coach in 2026"
+    "evidence": "Nebraska's running back room was hit hard by injuries during Barthel's first season in 2023."
    },
    {
     "org": "University of Connecticut",
@@ -472,29 +637,40 @@
     "end_year": 2022,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Barthel’s lone year as the running backs coach on Jim Mora’s staff in 2022"
+    "evidence": "Barthel's lone year as the running backs coach on Jim Mora's staff in 2022"
    },
    {
     "org": "Carolina Panthers",
     "level": "pro/semi-pro",
-    "role": "Coaching Staff Assistant",
+    "role": "Coaching Assistant",
     "sport": "football",
     "start_year": 2020,
     "end_year": 2021,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Barthel coached with Rhule for two seasons with the Carolina Panthers in 2020 and 2021"
+    "evidence": "Barthel coached with Rhule for two seasons with the Carolina Panthers in 2020 and 2021."
    },
    {
     "org": "College of William & Mary",
     "level": "NCAA D-I FCS",
-    "role": "Running Backs / Recruiting Coordinator",
+    "role": "Running Backs/Recruiting Coordinator",
     "sport": "football",
     "start_year": 2019,
     "end_year": 2019,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "one season at William & Mary as the running backs coach and recruiting coordinator in 2019"
+    "evidence": "Barthel spent one season at William & Mary as the running backs coach and recruiting coordinator in 2019."
+   },
+   {
+    "org": "University at Albany",
+    "level": "NCAA D-I FCS",
+    "role": "Unspecified (offseason)",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "After a short stint at Albany during the offseason"
    },
    {
     "org": "Howard University",
@@ -505,18 +681,7 @@
     "end_year": 2018,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "transitioned into a coaching role as the running backs coach at Howard in 2018"
-   },
-   {
-    "org": "University at Albany",
-    "level": "NCAA D-I FCS",
-    "role": "Staff (offseason)",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "After a short stint at Albany during the offseason"
+    "evidence": "Barthel transitioned into a coaching role as the running backs coach at Howard in 2018"
    },
    {
     "org": "Penn State University",
@@ -527,29 +692,29 @@
     "end_year": 2017,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Barthel served as recruiting coordinator for one season at Penn State in 2017"
+    "evidence": "Barthel served as recruiting coordinator for one season at Penn State in 2017."
    },
    {
     "org": "Temple University",
     "level": "NCAA D-I FBS",
-    "role": "Coordinator of On-Campus Recruiting / Director of Player Personnel",
+    "role": "Coordinator of On-Campus Recruiting/Director of Player Personnel",
     "sport": "football",
     "start_year": 2016,
     "end_year": 2016,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Barthel spent one season on Rhule’s staff at Temple in 2016"
+    "evidence": "Barthel spent one season on Rhule's staff at Temple in 2016"
    },
    {
     "org": "Rutgers University",
     "level": "NCAA D-I FBS",
-    "role": "Football Operations / Recruiting",
+    "role": "Football Operations & Recruiting",
     "sport": "football",
-    "start_year": null,
-    "end_year": null,
+    "start_year": 2014,
+    "end_year": 2015,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "working in football operations and recruiting at Rutgers"
+    "evidence": "Barthel began his career at the collegiate level working in football operations and recruiting at Rutgers"
    },
    {
     "org": "Rutgers University",
@@ -572,9 +737,20 @@
     "as_player": true,
     "years_explicit": true,
     "evidence": "before transferring to UMass for two seasons in 2006 and 2007"
+   },
+   {
+    "org": "Las Vegas Locomotives (UFL)",
+    "level": "pro/semi-pro",
+    "role": "Running Back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "later became a running back for the United Football League's Las Vegas Locomotives"
    }
   ],
-  "notes": "Non-sports job: ran Explosive Training Systems, a private training gym in New Jersey, 2009-2014. Albany offseason stint year not stated. Bio truncated."
+  "notes": "Ran Explosive Training Systems gym in New Jersey 2009-2014 (private business, excluded). Tryout with New York Giants in 2009. Rutgers ops years from career list."
  },
  {
   "name": "Corey Brown",
@@ -1205,7 +1381,7 @@
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Roy Manning is in his first season as defensive edges coach at Nebraska in 2026"
+    "evidence": "Roy Manning is in his first season as defensive edges coach at Nebraska in 2026."
    },
    {
     "org": "San Diego State University",
@@ -1221,13 +1397,13 @@
    {
     "org": "University of Southern California",
     "level": "NCAA D-I FBS",
-    "role": "Assistant Head Coach for Defense / Outside Linebackers",
+    "role": "Assistant Head Coach for Defense/Outside Linebackers",
     "sport": "football",
     "start_year": 2022,
     "end_year": 2023,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "assistant head coach for defense and coached the outside linebackers at USC in 2022 and 2023"
+    "evidence": "coached the outside linebackers at USC in 2022 and 2023"
    },
    {
     "org": "University of Oklahoma",
@@ -1238,18 +1414,18 @@
     "end_year": 2021,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "coaching the cornerbacks from 2019 to 2021"
+    "evidence": "Manning spent three seasons at Oklahoma, coaching the cornerbacks from 2019 to 2021."
    },
    {
     "org": "UCLA",
     "level": "NCAA D-I FBS",
-    "role": "Special Teams Coordinator / Outside Linebackers",
+    "role": "Special Teams Coordinator/Outside Linebackers",
     "sport": "football",
     "start_year": 2018,
     "end_year": 2018,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Manning was the special teams coordinator and outside linebackers coach at UCLA in 2018"
+    "evidence": "Manning was the special teams coordinator and outside linebackers coach at UCLA in 2018."
    },
    {
     "org": "Washington State University",
@@ -1260,7 +1436,7 @@
     "end_year": 2017,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "For three seasons from 2015 to 2017, Manning was the outside linebackers coach at Washington State"
+    "evidence": "For three seasons from 2015 to 2017, Manning was the outside linebackers coach at Washington State."
    },
    {
     "org": "University of Michigan",
@@ -1271,7 +1447,7 @@
     "end_year": 2014,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "He was the Wolverines’ cornerbacks coach in 2014"
+    "evidence": "He was the Wolverines' cornerbacks coach in 2014"
    },
    {
     "org": "University of Michigan",
@@ -1283,6 +1459,17 @@
     "as_player": false,
     "years_explicit": true,
     "evidence": "the outside linebackers coach in 2013"
+   },
+   {
+    "org": "University of Cincinnati",
+    "level": "NCAA D-I FBS",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He coached the Bearcat running backs in 2012"
    },
    {
     "org": "University of Michigan",
@@ -1298,24 +1485,13 @@
    {
     "org": "University of Cincinnati",
     "level": "NCAA D-I FBS",
-    "role": "Running Backs",
-    "sport": "football",
-    "start_year": 2012,
-    "end_year": 2012,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "He coached the Bearcat running backs in 2012"
-   },
-   {
-    "org": "University of Cincinnati",
-    "level": "NCAA D-I FBS",
     "role": "Defensive Graduate Assistant",
     "sport": "football",
     "start_year": 2010,
     "end_year": 2010,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Manning began his coaching career as a defensive graduate assistant at Cincinnati in 2010"
+    "evidence": "Manning began his coaching career as a defensive graduate assistant at Cincinnati in 2010."
    },
    {
     "org": "University of Michigan",
@@ -1326,7 +1502,7 @@
     "end_year": 2004,
     "as_player": true,
     "years_explicit": true,
-    "evidence": "Manning was an outside linebacker at Michigan from 2000 to 2004"
+    "evidence": "Manning was an outside linebacker at Michigan from 2000 to 2004."
    },
    {
     "org": "Green Bay Packers",
@@ -1351,7 +1527,7 @@
     "evidence": "five games with the Cincinnati Bengals in 2007"
    }
   ],
-  "notes": "Three NFL seasons total; only 2005 and 2007 teams named."
+  "notes": "Spent three seasons in the NFL (2005-2007); only Packers and Bengals named."
  },
  {
   "name": "Jamar Mozee",
@@ -1493,23 +1669,23 @@
   "bio_url": "https://huskers.com/sports/football/roster/season/2026/staff/marcus-satterfield",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "East Tennessee State",
   "stints": [
    {
     "org": "University of Nebraska-Lincoln",
     "level": "NCAA D-I FBS",
     "role": "Tight Ends",
     "sport": "football",
-    "start_year": 2024,
+    "start_year": 2025,
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "for the first nine games of the 2024 season before moving into the role of tight ends coach"
+    "evidence": "Satterfield Discusses New Position, Tight End Room"
    },
    {
     "org": "University of Nebraska-Lincoln",
     "level": "NCAA D-I FBS",
-    "role": "Offensive Coordinator",
+    "role": "Offensive Coordinator/Tight Ends",
     "sport": "football",
     "start_year": 2023,
     "end_year": 2024,
@@ -1520,24 +1696,35 @@
    {
     "org": "University of South Carolina",
     "level": "NCAA D-I FBS",
-    "role": "Offensive Coordinator / Quarterbacks",
+    "role": "Offensive Coordinator/Quarterbacks",
     "sport": "football",
     "start_year": 2021,
     "end_year": 2022,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Satterfield was the offensive coordinator and quarterbacks coach at South Carolina in 2021 and 2022"
+    "evidence": "Satterfield was the offensive coordinator and quarterbacks coach at South Carolina in 2021 and 2022."
    },
    {
     "org": "Carolina Panthers",
     "level": "pro/semi-pro",
-    "role": "Assistant Offensive Line",
+    "role": "Assistant Offensive Line Coach",
     "sport": "football",
     "start_year": 2020,
     "end_year": 2020,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "assistant offensive line coach on Rhule’s staff in 2020"
+    "evidence": "as an assistant offensive line coach on Rhule's staff in 2020"
+   },
+   {
+    "org": "Baylor University",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Recruiting",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He joined Rhule's staff as the director of recruiting in 2018"
    },
    {
     "org": "Baylor University",
@@ -1551,26 +1738,15 @@
     "evidence": "before joining the coaching staff as the tight ends coach for the 2019 season"
    },
    {
-    "org": "Baylor University",
-    "level": "NCAA D-I FBS",
-    "role": "Director of Recruiting",
-    "sport": "football",
-    "start_year": 2018,
-    "end_year": 2018,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "He joined Rhule’s staff as the director of recruiting in 2018"
-   },
-   {
     "org": "East Tennessee State University",
     "level": "NCAA D-I FCS",
-    "role": "Offensive Coordinator / Quarterbacks",
+    "role": "Offensive Coordinator/Quarterbacks",
     "sport": "football",
     "start_year": 2018,
     "end_year": 2018,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "briefly served as the offensive coordinator and quarterbacks coach at East Tennessee State in 2018"
+    "evidence": "Satterfield briefly served as the offensive coordinator and quarterbacks coach at East Tennessee State in 2018"
    },
    {
     "org": "Tennessee Tech University",
@@ -1581,7 +1757,7 @@
     "end_year": 2017,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Satterfield was the head coach at Tennessee Tech for two seasons in 2016 and 2017"
+    "evidence": "Satterfield was the head coach at Tennessee Tech for two seasons in 2016 and 2017."
    },
    {
     "org": "Temple University",
@@ -1603,10 +1779,98 @@
     "end_year": 2012,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "worked as an offensive coordinator for four seasons from 2009 to 2012"
+    "evidence": "Satterfield worked as an offensive coordinator for four seasons from 2009 to 2012."
+   },
+   {
+    "org": "University of Tennessee at Martin",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Satterfield coached for three years at UT Martin from 2006 to 2008, serving as the offensive coordinator"
+   },
+   {
+    "org": "University of Tennessee at Martin",
+    "level": "NCAA D-I FCS",
+    "role": "Associate Head Coach/Passing Game Coordinator",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "elevated to associate head coach and passing game coordinator in 2008"
+   },
+   {
+    "org": "Western Carolina University",
+    "level": "NCAA D-I FCS",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Satterfield spent one season as the wide receivers coach at Western Carolina in 2005"
+   },
+   {
+    "org": "University of Richmond",
+    "level": "NCAA D-I FCS",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2004, Satterfield coached the wide receivers at Richmond."
+   },
+   {
+    "org": "University of Tennessee",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Satterfield spent two seasons as a graduate assistant under Phillip Fulmer at Tennessee in 2002 and 2003."
+   },
+   {
+    "org": "University of Tennessee at Chattanooga",
+    "level": "NCAA D-I FCS",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2001,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Chattanooga (Wide Receivers)"
+   },
+   {
+    "org": "University of Tennessee at Chattanooga",
+    "level": "NCAA D-I FCS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was a graduate with the Mocs in 1999 and 2000."
+   },
+   {
+    "org": "East Tennessee State University",
+    "level": "NCAA D-I FCS",
+    "role": "Wide Receiver/Punter",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1998,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Satterfield was a wide receiver and punter at East Tennessee State from 1995 to 1998"
    }
   ],
-  "notes": "Bio says 'fourth season on Nebraska's staff in 2025' (likely stale). Chattanooga 2009-12 described as his second stint there; first stint not in truncated text. 28 seasons overall."
+  "notes": "Current TE stint start from career list '2025-present'; moved to TE role after first nine games of 2024. Chattanooga 2001 WR only in career list."
  },
  {
   "name": "Daikiel Shorts Jr.",
@@ -1804,7 +2068,7 @@
   "bio_url": "https://huskers.com/sports/football/roster/season/2026/staff/phil-snow",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "California State University, Hayward",
+  "alma_mater": "Cal State Hayward",
   "stints": [
    {
     "org": "University of Nebraska-Lincoln",
@@ -1815,7 +2079,7 @@
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2025-present: Nebraska (Associate Head Coach)"
+    "evidence": "Snow helped Nebraska to a winning season in 2025 in his first season as the Huskers' associate head coach."
    },
    {
     "org": "Chicago Bears",
@@ -1826,7 +2090,7 @@
     "end_year": 2023,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Snow spent the 2023 season as a senior defensive analyst with the Chicago Bears"
+    "evidence": "Snow spent the 2023 season as a senior defensive analyst with the Chicago Bears."
    },
    {
     "org": "Carolina Panthers",
@@ -1837,7 +2101,7 @@
     "end_year": 2022,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Rhule's defensive coordinator with the Carolina Panthers for three seasons from 2020 to 2022"
+    "evidence": "Snow was Rhule's defensive coordinator with the Carolina Panthers for three seasons from 2020 to 2022."
    },
    {
     "org": "Baylor University",
@@ -1848,40 +2112,51 @@
     "end_year": 2019,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Snow served as the defensive coordinator for each of Rhule's three seasons at Baylor from 2017 to 2019"
+    "evidence": "Snow served as the defensive coordinator for each of Rhule's three seasons at Baylor from 2017 to 2019."
    },
    {
     "org": "Temple University",
     "level": "NCAA D-I FBS",
-    "role": "Defensive Coordinator",
+    "role": "Defensive Coordinator/Safeties",
     "sport": "football",
     "start_year": 2013,
     "end_year": 2016,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "Prior to Baylor, Snow spent four seasons as Rhule's defensive coordinator at Temple"
+    "years_explicit": true,
+    "evidence": "Snow spent four seasons as Rhule's defensive coordinator at Temple."
    },
    {
     "org": "Eastern Michigan University",
     "level": "NCAA D-I FBS",
-    "role": "Defensive Coordinator",
+    "role": "Defensive Coordinator/Defensive Backs",
     "sport": "football",
     "start_year": 2010,
     "end_year": 2012,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Snow was the defensive coordinator at Eastern Michigan for three seasons from 2010 to 2012"
+    "evidence": "Snow was the defensive coordinator at Eastern Michigan for three seasons from 2010 to 2012."
    },
    {
     "org": "Detroit Lions",
     "level": "pro/semi-pro",
-    "role": "Defensive Assistant / Linebackers",
+    "role": "Defensive Assistant",
     "sport": "football",
     "start_year": 2005,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "after serving as a defensive assistant in 2005"
+   },
+   {
+    "org": "Detroit Lions",
+    "level": "pro/semi-pro",
+    "role": "Linebackers",
+    "sport": "football",
+    "start_year": 2006,
     "end_year": 2008,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Snow's first coaching stint in the NFL came with the Detroit Lions for four seasons from 2005 to 2008"
+    "evidence": "He was the linebackers coach for his final three seasons on staff"
    },
    {
     "org": "University of Washington",
@@ -1892,15 +2167,15 @@
     "end_year": 2004,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Snow coordinated the Washington defense for two seasons in 2003 and 2004"
+    "evidence": "Snow coordinated the Washington defense for two seasons in 2003 and 2004."
    },
    {
     "org": "UCLA",
     "level": "NCAA D-I FBS",
-    "role": "Defensive Coordinator",
+    "role": "Defensive Coordinator/Safeties",
     "sport": "football",
     "start_year": 2001,
-    "end_year": null,
+    "end_year": 2002,
     "as_player": false,
     "years_explicit": true,
     "evidence": "Snow first coached with Rhule at UCLA in 2001, where Snow was the defensive coordinator"
@@ -1908,16 +2183,27 @@
    {
     "org": "Arizona State University",
     "level": "NCAA D-I FBS",
-    "role": "Defensive Backs / Defensive Coordinator",
+    "role": "Defensive Backs",
     "sport": "football",
     "start_year": 1992,
-    "end_year": 2000,
+    "end_year": 1994,
     "as_player": false,
     "years_explicit": true,
     "evidence": "he was on staff for nine seasons from 1992 to 2000"
    },
    {
-    "org": "University of California, Berkeley",
+    "org": "Arizona State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He served as the defensive coordinator for his final five seasons"
+   },
+   {
+    "org": "University of California",
     "level": "NCAA D-I FBS",
     "role": "Defensive Backs",
     "sport": "football",
@@ -1925,12 +2211,12 @@
     "end_year": 1991,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Snow coached the defensive backs at Cal for five seasons from 1987 to 1991"
+    "evidence": "Snow coached the defensive backs at Cal for five seasons from 1987 to 1991."
    },
    {
     "org": "Boise State University",
     "level": "NCAA D-I FCS",
-    "role": "Assistant Coach",
+    "role": "Defensive Backs / Defensive Coordinator",
     "sport": "football",
     "start_year": 1982,
     "end_year": 1986,
@@ -1941,13 +2227,24 @@
    {
     "org": "Laney College",
     "level": "NJCAA/JUCO",
-    "role": "Defensive Backs / Defensive Coordinator",
+    "role": "Defensive Backs",
     "sport": "football",
-    "start_year": null,
-    "end_year": null,
+    "start_year": 1979,
+    "end_year": 1979,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Snow's first coaching job at the collegiate level came at Laney College in California"
+    "evidence": "serving as the defensive backs coach in his first season"
+   },
+   {
+    "org": "Laney College",
+    "level": "NJCAA/JUCO",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 1980,
+    "end_year": 1981,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "promoted to defensive coordinator for his final two seasons"
    },
    {
     "org": "Winters High School",
@@ -1969,7 +2266,7 @@
     "end_year": 1976,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "after beginning his coaching career as an assistant at Berkeley High in 1976"
+    "evidence": "beginning his coaching career as an assistant at Berkeley High in 1976"
    },
    {
     "org": "Sacramento City College",
@@ -1980,7 +2277,7 @@
     "end_year": null,
     "as_player": true,
     "years_explicit": true,
-    "evidence": "Snow was a quarterback at Sacramento City College"
+    "evidence": "Snow was a quarterback at Sacramento City College and then California State Hayward in the 1970s."
    },
    {
     "org": "California State University, Hayward",
@@ -1991,10 +2288,10 @@
     "end_year": null,
     "as_player": true,
     "years_explicit": true,
-    "evidence": "and then California State Hayward in the 1970s"
+    "evidence": "Snow was a quarterback at Sacramento City College and then California State Hayward in the 1970s."
    }
   ],
-  "notes": "Temple years derived (four seasons immediately before Baylor 2017). Also served as Nebraska interim defensive coordinator for the 2025 Las Vegas Bowl. UCLA end year not stated (only 2001 mentioned; at Washington by 2003). Arizona State: DBs first three years, DC final five."
+  "notes": "Interim defensive coordinator for 2025 Las Vegas Bowl. Laney years from career list (1979, 1980-81). UCLA end year 2002 from career list; Washington 2003 co-DC per list. Boise State: DB 1982, DC/Safeties 1983-86 per list."
  },
  {
   "name": "Lonnie Teasley",
@@ -2258,7 +2555,7 @@
   "bio_url": "https://huskers.com/sports/football/roster/season/2026/staff/geep-wade",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "University of Tennessee at Chattanooga",
+  "alma_mater": "Chattanooga",
   "stints": [
    {
     "org": "University of Nebraska-Lincoln",
@@ -2269,10 +2566,10 @@
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2025 Las Vegas Bowl-present: Nebraska (Offensive Line)"
+    "evidence": "joining the staff following the 2025 regular season and coaching in the Las Vegas Bowl"
    },
    {
-    "org": "Georgia Institute of Technology",
+    "org": "Georgia Tech",
     "level": "NCAA D-I FBS",
     "role": "Offensive Line",
     "sport": "football",
@@ -2280,7 +2577,7 @@
     "end_year": 2025,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Wade coached the offensive line at Georgia Tech for three seasons from 2023 to 2025"
+    "evidence": "Wade coached the offensive line at Georgia Tech for three seasons from 2023 to 2025."
    },
    {
     "org": "Appalachian State University",
@@ -2291,7 +2588,7 @@
     "end_year": 2022,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Wade spent the 2022 season as the offensive line coach at Appalachian State"
+    "evidence": "Wade spent the 2022 season as the offensive line coach at Appalachian State."
    },
    {
     "org": "Georgia Southern University",
@@ -2302,12 +2599,12 @@
     "end_year": 2021,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Wade coached the offensive line at Georgia Southern in 2021"
+    "evidence": "Wade coached the offensive line at Georgia Southern in 2021."
    },
    {
     "org": "University of Tennessee at Martin",
     "level": "NCAA D-I FCS",
-    "role": "Offensive Line / Offensive Coordinator",
+    "role": "Offensive Coordinator/Offensive Line",
     "sport": "football",
     "start_year": 2018,
     "end_year": 2018,
@@ -2324,7 +2621,7 @@
     "end_year": 2017,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Wade was the offensive line coach at East Carolina for two seasons in 2016 and 2017"
+    "evidence": "Wade was the offensive line coach at East Carolina for two seasons in 2016 and 2017."
    },
    {
     "org": "Middle Tennessee State University",
@@ -2335,7 +2632,7 @@
     "end_year": 2015,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "coaching the offensive line at Middle Tennessee from 2013 to 2015"
+    "evidence": "Wade spent three seasons coaching the offensive line at Middle Tennessee from 2013 to 2015."
    },
    {
     "org": "Marshall University",
@@ -2346,12 +2643,12 @@
     "end_year": 2012,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "first full-time season as an FBS offensive line coach was at Marshall in 2012"
+    "evidence": "Wade's first full-time season as an FBS offensive line coach was at Marshall in 2012."
    },
    {
     "org": "University of Tennessee at Chattanooga",
     "level": "NCAA D-I FCS",
-    "role": "Offensive Line / Recruiting Coordinator",
+    "role": "Offensive Line/Recruiting Coordinator",
     "sport": "football",
     "start_year": 2010,
     "end_year": 2011,
@@ -2362,13 +2659,24 @@
    {
     "org": "University of Tennessee at Martin",
     "level": "NCAA D-I FCS",
-    "role": "Offensive Line / Run Game Coordinator / Offensive Coordinator",
+    "role": "Run Game Coordinator/Offensive Line",
     "sport": "football",
     "start_year": 2006,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Wade was the run game coordinator from 2006 to 2008"
+   },
+   {
+    "org": "University of Tennessee at Martin",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Coordinator/Offensive Line",
+    "sport": "football",
+    "start_year": 2009,
     "end_year": 2009,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Wade also spent four seasons at UT Martin from 2006 to 2009"
+    "evidence": "Wade served as the offensive coordinator in 2009"
    },
    {
     "org": "Midwestern State University",
@@ -2384,7 +2692,7 @@
    {
     "org": "University of Tennessee",
     "level": "NCAA D-I FBS",
-    "role": "Graduate Assistant (Offensive Line)",
+    "role": "Graduate Assistant - Offensive Line",
     "sport": "football",
     "start_year": 2004,
     "end_year": 2004,
@@ -2395,7 +2703,7 @@
    {
     "org": "Mars Hill University",
     "level": "NCAA D-II",
-    "role": "Offensive Line / Recruiting Coordinator",
+    "role": "Offensive Line/Recruiting Coordinator",
     "sport": "football",
     "start_year": 2003,
     "end_year": 2003,
@@ -2412,7 +2720,7 @@
     "end_year": 2002,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Wade also began his coaching career as a restricted earnings coach at Chattanooga in 2002"
+    "evidence": "Wade also began his coaching career as a restricted earnings coach at Chattanooga in 2002."
    },
    {
     "org": "University of Tennessee at Chattanooga",
@@ -2426,7 +2734,7 @@
     "evidence": "Wade was an offensive lineman at Chattanooga from 1999 to 2001"
    }
   ],
-  "notes": "Joined Nebraska after 2025 regular season and coached Las Vegas Bowl. No position listed for 2019-2020."
+  "notes": "Joined Nebraska after 2025 regular season (Las Vegas Bowl); first full season 2026."
  },
  {
   "name": "Addison Williams",

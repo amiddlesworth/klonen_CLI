@@ -6,18 +6,139 @@
   "bio_url": "https://vucommodores.com/sports/football/roster/season/2026/staff/clark-lea",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "Vanderbilt",
+  "alma_mater": "Vanderbilt University",
   "stints": [
+   {
+    "org": "Birmingham-Southern College",
+    "level": "NAIA",
+    "role": "player",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Lea played baseball at Birmingham-Southern and helped the team win the 2001 NAIA national championship"
+   },
+   {
+    "org": "Belmont University",
+    "level": "unknown",
+    "role": "player",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Lea then transferred to Belmont play baseball"
+   },
    {
     "org": "Vanderbilt University",
     "level": "NCAA D-I FBS",
-    "role": "Head Coach (E. Bronson Ingram Chair in Football)",
+    "role": "fullback",
     "sport": "football",
-    "start_year": 2021,
+    "start_year": null,
     "end_year": null,
-    "as_player": false,
+    "as_player": true,
     "years_explicit": false,
-    "evidence": "named Vanderbilt's 29th head coach in December 2020"
+    "evidence": "finishing his career at Vanderbilt, playing fullback during his final two years of eligibility"
+   },
+   {
+    "org": "UCLA",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant - Defense",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "UCLA – 2006 (Graduate Assistant"
+   },
+   {
+    "org": "South Dakota State University",
+    "level": "NCAA D-I FCS",
+    "role": "Linebackers",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "South Dakota State – 2007 (Linebackers)"
+   },
+   {
+    "org": "South Dakota State University",
+    "level": "NCAA D-I FCS",
+    "role": "Linebackers / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "South Dakota State – 2008 (Linebackers"
+   },
+   {
+    "org": "UCLA",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant - Linebackers",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "UCLA – 2009 (Graduate Assistant"
+   },
+   {
+    "org": "UCLA",
+    "level": "NCAA D-I FBS",
+    "role": "Linebackers",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "UCLA – 2010-11 (Linebackers)"
+   },
+   {
+    "org": "Bowling Green State University",
+    "level": "NCAA D-I FBS",
+    "role": "Linebackers",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Bowling Green – 2012 (Linebackers)"
+   },
+   {
+    "org": "Syracuse University",
+    "level": "NCAA D-I FBS",
+    "role": "Linebackers",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Syracuse – 2013-15 (Linebackers)"
+   },
+   {
+    "org": "Wake Forest University",
+    "level": "NCAA D-I FBS",
+    "role": "Linebackers",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Wake Forest – 2016 (Linebackers)"
+   },
+   {
+    "org": "University of Notre Dame",
+    "level": "NCAA D-I FBS",
+    "role": "Linebackers",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Notre Dame – 2017 (Linebackers)"
    },
    {
     "org": "University of Notre Dame",
@@ -31,40 +152,18 @@
     "evidence": "Notre Dame – 2018-20 (Defensive Coordinator)"
    },
    {
-    "org": "Birmingham-Southern College",
-    "level": "NAIA",
-    "role": "Player",
-    "sport": "baseball",
-    "start_year": null,
-    "end_year": null,
-    "as_player": true,
-    "years_explicit": false,
-    "evidence": "played baseball at Birmingham-Southern and helped the team win the 2001 NAIA national championship"
-   },
-   {
-    "org": "Belmont University",
-    "level": "unknown",
-    "role": "Player",
-    "sport": "baseball",
-    "start_year": null,
-    "end_year": null,
-    "as_player": true,
-    "years_explicit": false,
-    "evidence": "transferred to Belmont play baseball"
-   },
-   {
     "org": "Vanderbilt University",
     "level": "NCAA D-I FBS",
-    "role": "Fullback (walk-on, later scholarship)",
+    "role": "Head Coach (E. Bronson Ingram Chair in Football)",
     "sport": "football",
-    "start_year": null,
+    "start_year": 2021,
     "end_year": null,
-    "as_player": true,
+    "as_player": false,
     "years_explicit": false,
-    "evidence": "finishing his career at Vanderbilt, playing fullback during his final two years of eligibility"
+    "evidence": "was named Vanderbilt’s 29th head coach in December 2020"
    }
   ],
-  "notes": "Bio truncated after Notre Dame section of coaching journey; earlier coaching stops not captured. Hired December 2020; first season 2021. Undergraduate (2004) and graduate (2007) degrees from Vanderbilt. Bundle header labels program NCAA Division III but Vanderbilt is an SEC/FBS program per bio text."
+  "notes": "Named head coach December 2020; first season 2021 (derived). Also assumed defensive coordinator duties in 2024. Attended Montgomery Bell Academy. Degrees from Vanderbilt 2004 and 2007. Birmingham-Southern 2001 NAIA baseball title."
  },
  {
   "name": "Jerry Kill",
@@ -76,81 +175,103 @@
   "alma_mater": "Southwestern College (Kan.)",
   "stints": [
    {
-    "org": "Vanderbilt University",
-    "level": "NCAA D-I FBS",
-    "role": "Chief Consultant to the Head Coach / Senior Offensive Advisor",
+    "org": "Southwestern College (Kan.)",
+    "level": "NAIA",
+    "role": "Linebacker",
     "sport": "football",
-    "start_year": 2024,
-    "end_year": null,
-    "as_player": false,
+    "start_year": 1979,
+    "end_year": 1982,
+    "as_player": true,
     "years_explicit": true,
-    "evidence": "joined Vanderbilt as chief consultant to the head coach and senior offensive advisor in January 2024"
+    "evidence": "1979-82 • Southwestern College (Linebacker)"
    },
    {
-    "org": "New Mexico State University",
-    "level": "NCAA D-I FBS",
+    "org": "Pittsburg State University",
+    "level": "NAIA",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 1985,
+    "end_year": 1987,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Pittsburg State in Kansas, where he served as defensive coordinator from 1985-87"
+   },
+   {
+    "org": "Webb City High School (Mo.)",
+    "level": "high school",
     "role": "Head Coach",
     "sport": "football",
-    "start_year": 2022,
-    "end_year": 2023,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "following two seasons at the head coach at New Mexico State"
-   },
-   {
-    "org": "Texas Christian University",
-    "level": "NCAA D-I FBS",
-    "role": "Assistant to the Head Coach",
-    "sport": "football",
-    "start_year": 2020,
-    "end_year": 2021,
+    "start_year": 1988,
+    "end_year": 1989,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "He was head coach Gary Patterson's assistant for 2020 and entered 2021 in the same role"
+    "evidence": "1989 • Webb City H.S. •  Head Coach"
    },
    {
-    "org": "Texas Christian University",
-    "level": "NCAA D-I FBS",
-    "role": "Interim Head Coach",
+    "org": "Pittsburg State University",
+    "level": "NCAA D-II",
+    "role": "Offensive Coordinator",
     "sport": "football",
-    "start_year": 2021,
-    "end_year": 2021,
+    "start_year": 1990,
+    "end_year": 1993,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "took over as interim head coach for four games in 2021"
+    "evidence": "1990 • Pittsburg State • Offensive Coordinator"
    },
    {
-    "org": "Virginia Tech",
-    "level": "NCAA D-I FBS",
-    "role": "Assistant to the Head Coach",
+    "org": "Saginaw Valley State University",
+    "level": "NCAA D-II",
+    "role": "Head Coach",
     "sport": "football",
-    "start_year": 2019,
-    "end_year": 2019,
+    "start_year": 1994,
+    "end_year": 1998,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "similar assistant to the head coach role at Virginia Tech in 2019"
+    "evidence": "1994 • Saginaw Valley State • Head Coach"
+   },
+   {
+    "org": "Emporia State University",
+    "level": "NCAA D-II",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1999 • Emporia State • Head Coach"
    },
    {
     "org": "Southern Illinois University",
     "level": "NCAA D-I FCS",
-    "role": "Special Assistant to the Chancellor and Athletics Director",
-    "sport": "athletics administration",
-    "start_year": 2018,
-    "end_year": 2018,
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2007,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "In 2018, he made a return engagement at Southern Illinois to serve as special assistant"
+    "evidence": "Kill was the head coach at Southern Illinois from 2001-07"
    },
    {
-    "org": "Rutgers University",
+    "org": "Northern Illinois University",
     "level": "NCAA D-I FBS",
-    "role": "Offensive Coordinator / Quarterbacks",
+    "role": "Head Coach",
     "sport": "football",
-    "start_year": 2017,
-    "end_year": 2017,
+    "start_year": 2008,
+    "end_year": 2010,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "offensive coordinator and quarterbacks coach at Rutgers in 2017"
+    "evidence": "spending 2008-10 as the head coach in DeKalb, Illinois"
+   },
+   {
+    "org": "University of Minnesota",
+    "level": "NCAA D-I FBS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2011 • Minnesota • Head Coach"
    },
    {
     "org": "Kansas State University",
@@ -164,106 +285,84 @@
     "evidence": "Kill spent the 2016 season as associate athletics director for administration and football administration at Kansas State"
    },
    {
-    "org": "University of Minnesota",
+    "org": "Rutgers University",
     "level": "NCAA D-I FBS",
-    "role": "Head Coach",
+    "role": "Offensive Coordinator/Quarterbacks",
     "sport": "football",
-    "start_year": 2011,
-    "end_year": 2015,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "five-season stint as head coach at Minnesota"
-   },
-   {
-    "org": "Northern Illinois University",
-    "level": "NCAA D-I FBS",
-    "role": "Head Coach",
-    "sport": "football",
-    "start_year": 2008,
-    "end_year": 2010,
+    "start_year": 2017,
+    "end_year": 2017,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "spending 2008-10 as the head coach in DeKalb"
+    "evidence": "2017 • Rutgers • Offensive Coordinator/Quarterbacks"
    },
    {
     "org": "Southern Illinois University",
     "level": "NCAA D-I FCS",
-    "role": "Head Coach",
-    "sport": "football",
-    "start_year": 2001,
-    "end_year": 2007,
+    "role": "Special Assistant to the Chancellor and Athletics Director",
+    "sport": "athletics administration",
+    "start_year": 2018,
+    "end_year": 2018,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "head coach at Southern Illinois from 2001-07"
+    "evidence": "In 2018, he made a return engagement at Southern Illinois to serve as special assistant to the chancellor"
    },
    {
-    "org": "Emporia State University",
-    "level": "NCAA D-II",
-    "role": "Head Coach",
+    "org": "Virginia Tech",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant to the Head Coach",
     "sport": "football",
-    "start_year": 1999,
-    "end_year": 2000,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "spent two seasons at Division II Emporia State"
-   },
-   {
-    "org": "Saginaw Valley State University",
-    "level": "NCAA D-II",
-    "role": "Head Coach",
-    "sport": "football",
-    "start_year": 1994,
-    "end_year": 1998,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "five-year run as head coach at Saginaw Valley (Mich.) State"
-   },
-   {
-    "org": "Pittsburg State University",
-    "level": "NCAA D-II",
-    "role": "Offensive Coordinator",
-    "sport": "football",
-    "start_year": 1991,
-    "end_year": 1993,
+    "start_year": 2019,
+    "end_year": 2019,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "offensive coordinator from 1991-93"
+    "evidence": "2019 • Virginia Tech • Assistant to the Head Coach"
    },
    {
-    "org": "Webb City High School (Mo.)",
-    "level": "high school",
+    "org": "TCU",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant to the Head Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was head coach Gary Patterson’s assistant for 2020 and entered 2021 in the same role"
+   },
+   {
+    "org": "TCU",
+    "level": "NCAA D-I FBS",
+    "role": "Interim Head Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "took over as interim head coach for four games in 2021"
+   },
+   {
+    "org": "New Mexico State University",
+    "level": "NCAA D-I FBS",
     "role": "Head Coach",
     "sport": "football",
-    "start_year": null,
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022 • New Mexico State • Head Coach"
+   },
+   {
+    "org": "Vanderbilt University",
+    "level": "NCAA D-I FBS",
+    "role": "Chief Consultant to the Head Coach / Senior Offensive Advisor",
+    "sport": "football",
+    "start_year": 2024,
     "end_year": null,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "head coach at Webb City High School in Missouri"
-   },
-   {
-    "org": "Pittsburg State University",
-    "level": "NAIA",
-    "role": "Defensive Coordinator",
-    "sport": "football",
-    "start_year": 1985,
-    "end_year": 1987,
-    "as_player": false,
     "years_explicit": true,
-    "evidence": "served as defensive coordinator from 1985-87"
-   },
-   {
-    "org": "Southwestern College (Kan.)",
-    "level": "NAIA",
-    "role": "Player",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": true,
-    "years_explicit": false,
-    "evidence": "Kill played at Southwestern College in Kansas"
+    "evidence": "joined Vanderbilt as chief consultant to the head coach and senior offensive advisor in January 2024"
    }
   ],
-  "notes": "Emporia State and Saginaw Valley years derived by counting back from Southern Illinois (2001); Minnesota 2011-15 derived. Undergraduate degree 1984 from Southwestern College. Bio truncated at end."
+  "notes": "Text says Pittsburg State OC 1991-93 but list shows 1990-93; list used. Southern Illinois 2018 role is athletics administration. Degree from Southwestern 1984 (prose) / 1983 (file)."
  },
  {
   "name": "Tim Beck",
@@ -272,62 +371,51 @@
   "bio_url": "https://vucommodores.com/sports/football/roster/season/2026/staff/tim-beck",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "Pittsburg State",
+  "alma_mater": "Pittsburg State University",
   "stints": [
    {
-    "org": "Vanderbilt University",
-    "level": "NCAA D-I FBS",
-    "role": "Offensive Coordinator",
+    "org": "Dodge City Community College",
+    "level": "NJCAA/JUCO",
+    "role": "Defensive Back",
     "sport": "football",
-    "start_year": 2024,
-    "end_year": null,
-    "as_player": false,
+    "start_year": 1983,
+    "end_year": 1984,
+    "as_player": true,
     "years_explicit": true,
-    "evidence": "2024 • Vanderbilt • Offensive Coordinator"
+    "evidence": "1983-84 • Dodge City CC (Defensive Back)"
    },
    {
-    "org": "New Mexico State University",
-    "level": "NCAA D-I FBS",
-    "role": "Offensive Coordinator",
+    "org": "Pittsburg State University",
+    "level": "NAIA",
+    "role": "Defensive Back",
     "sport": "football",
-    "start_year": 2022,
-    "end_year": 2023,
-    "as_player": false,
+    "start_year": 1985,
+    "end_year": 1986,
+    "as_player": true,
     "years_explicit": true,
-    "evidence": "2022 • New Mexico State • Offensive Coordinator"
+    "evidence": "1985-86 • Pittsburg State (Defensive Back)"
    },
    {
-    "org": "Texas Christian University",
-    "level": "NCAA D-I FBS",
-    "role": "Offensive Analyst",
+    "org": "Pittsburg State University",
+    "level": "NAIA",
+    "role": "Graduate Assistant",
     "sport": "football",
-    "start_year": 2021,
-    "end_year": 2021,
+    "start_year": 1988,
+    "end_year": 1988,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2021 • TCU • Offensive Analyst"
+    "evidence": "1988 • Pittsburg State • Graduate Assistant"
    },
    {
     "org": "Pittsburg State University",
     "level": "NCAA D-II",
-    "role": "Head Coach",
+    "role": "Assistant Coach",
     "sport": "football",
-    "start_year": 2010,
-    "end_year": 2019,
+    "start_year": 1989,
+    "end_year": 1991,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2010 • Pittsburg State • Head Coach"
-   },
-   {
-    "org": "Pittsburg State University",
-    "level": "NCAA D-II",
-    "role": "Offensive Coordinator",
-    "sport": "football",
-    "start_year": 1994,
-    "end_year": 2009,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Beck served as Pitt State's offensive coordinator from 1994-2009"
+    "evidence": "1989 • Pittsburg State • Assistant Coach"
    },
    {
     "org": "Pittsburg State University",
@@ -343,49 +431,60 @@
    {
     "org": "Pittsburg State University",
     "level": "NCAA D-II",
-    "role": "Assistant Coach",
+    "role": "Offensive Coordinator",
     "sport": "football",
-    "start_year": 1989,
-    "end_year": 1991,
+    "start_year": 1994,
+    "end_year": 2009,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "1989 • Pittsburg State • Assistant Coach"
+    "evidence": "Beck served as Pitt State’s offensive coordinator from 1994-2009"
    },
    {
     "org": "Pittsburg State University",
-    "level": "NAIA",
-    "role": "Graduate Assistant",
+    "level": "NCAA D-II",
+    "role": "Head Coach",
     "sport": "football",
-    "start_year": 1988,
-    "end_year": 1988,
+    "start_year": 2010,
+    "end_year": 2019,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "1988 • Pittsburg State • Graduate Assistant"
+    "evidence": "2010 • Pittsburg State • Head Coach"
    },
    {
-    "org": "Pittsburg State University",
-    "level": "NAIA",
-    "role": "Defensive Back",
+    "org": "TCU",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Analyst",
     "sport": "football",
-    "start_year": 1985,
-    "end_year": 1986,
-    "as_player": true,
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
     "years_explicit": true,
-    "evidence": "1985-86 • Pittsburg State (Defensive Back)"
+    "evidence": "2021 • TCU • Offensive Analyst"
    },
    {
-    "org": "Dodge City Community College",
-    "level": "NJCAA/JUCO",
-    "role": "Defensive Back",
+    "org": "New Mexico State University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Coordinator",
     "sport": "football",
-    "start_year": 1983,
-    "end_year": 1984,
-    "as_player": true,
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
     "years_explicit": true,
-    "evidence": "1983-84 • Dodge City CC (Defensive Back)"
+    "evidence": "2022 • New Mexico State • Offensive Coordinator"
+   },
+   {
+    "org": "Vanderbilt University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Vanderbilt football staff in December 2023 as the team’s offensive coordinator"
    }
   ],
-  "notes": "Pittsburg State NAIA in 1988 (NAIA semifinals) and D-II from 1989 per postseason list. Degrees from Pittsburg State (1988, 1989)."
+  "notes": "Joined Vanderbilt December 2023; coaching list shows 2024 as first season."
  },
  {
   "name": "Steve Gregory",
@@ -1171,18 +1270,95 @@
   "bio_url": "https://vucommodores.com/sports/football/roster/season/2026/staff/jovan-haye-2",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "Vanderbilt",
+  "alma_mater": "Vanderbilt University",
   "stints": [
+   {
+    "org": "Dillard High School (Fort Lauderdale, Fla.)",
+    "level": "high school",
+    "role": "lineman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Haye started as a lineman at Dillard High School in Fort Lauderdale, Florida"
+   },
    {
     "org": "Vanderbilt University",
     "level": "NCAA D-I FBS",
-    "role": "Defensive Ends / razor (current title Assistant Coach • Defensive Tackles)",
+    "role": "Defensive Lineman",
     "sport": "football",
-    "start_year": 2021,
-    "end_year": null,
+    "start_year": 2002,
+    "end_year": 2004,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2002-04 • Vanderbilt (Defensive Lineman)"
+   },
+   {
+    "org": "Carolina Panthers",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2005,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2005 • Carolina Panthers"
+   },
+   {
+    "org": "Cleveland Browns",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2006,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2006 • Cleveland Browns"
+   },
+   {
+    "org": "Tampa Bay Buccaneers",
+    "level": "pro/semi-pro",
+    "role": "defensive tackle",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2008,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Later in 2006, he joined the Tampa Bay Buccaneers, where he played three seasons"
+   },
+   {
+    "org": "Tennessee Titans",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2010,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "playing the 2009-10 seasons with the Titans"
+   },
+   {
+    "org": "Detroit Lions",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He played part of the 2011 season with the Detroit Lions"
+   },
+   {
+    "org": "Vanderbilt University",
+    "level": "NCAA D-I FBS",
+    "role": "Quality Control (Defense)",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "mentored the razor, a hybrid defensive end/linebacker, on Clark Lea's staff since 2021"
+    "evidence": "2018 • Vanderbilt • Quality Control (Defense)"
    },
    {
     "org": "Vanderbilt University",
@@ -1198,93 +1374,27 @@
    {
     "org": "Vanderbilt University",
     "level": "NCAA D-I FBS",
-    "role": "Quality Control (Defense)",
+    "role": "Defensive Ends (razor)",
     "sport": "football",
-    "start_year": 2018,
-    "end_year": 2018,
+    "start_year": 2021,
+    "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2018 • Vanderbilt • Quality Control (Defense)"
-   },
-   {
-    "org": "Detroit Lions",
-    "level": "pro/semi-pro",
-    "role": "Player",
-    "sport": "football",
-    "start_year": 2011,
-    "end_year": 2011,
-    "as_player": true,
-    "years_explicit": true,
-    "evidence": "2011 • Detroit Lions"
-   },
-   {
-    "org": "Tennessee Titans",
-    "level": "pro/semi-pro",
-    "role": "Player",
-    "sport": "football",
-    "start_year": 2009,
-    "end_year": 2010,
-    "as_player": true,
-    "years_explicit": true,
-    "evidence": "playing the 2009-10 seasons with the Titans"
-   },
-   {
-    "org": "Tampa Bay Buccaneers",
-    "level": "pro/semi-pro",
-    "role": "Defensive Tackle",
-    "sport": "football",
-    "start_year": 2006,
-    "end_year": 2008,
-    "as_player": true,
-    "years_explicit": true,
-    "evidence": "joined the Tampa Bay Buccaneers, where he played three seasons"
-   },
-   {
-    "org": "Cleveland Browns",
-    "level": "pro/semi-pro",
-    "role": "Player",
-    "sport": "football",
-    "start_year": 2006,
-    "end_year": 2006,
-    "as_player": true,
-    "years_explicit": true,
-    "evidence": "2006 • Cleveland Browns"
-   },
-   {
-    "org": "Carolina Panthers",
-    "level": "pro/semi-pro",
-    "role": "Player",
-    "sport": "football",
-    "start_year": 2005,
-    "end_year": 2005,
-    "as_player": true,
-    "years_explicit": true,
-    "evidence": "2005 • Carolina Panthers"
+    "evidence": "has mentored the razor, a hybrid defensive end/linebacker, on Clark Lea’s staff since 2021"
    },
    {
     "org": "Vanderbilt University",
     "level": "NCAA D-I FBS",
-    "role": "Defensive Lineman",
-    "sport": "football",
-    "start_year": 2002,
-    "end_year": 2004,
-    "as_player": true,
-    "years_explicit": true,
-    "evidence": "2002-04 • Vanderbilt (Defensive Lineman)"
-   },
-   {
-    "org": "Dillard High School (Fort Lauderdale, Fla.)",
-    "level": "high school",
-    "role": "Lineman",
+    "role": "Assistant Coach • Defensive Tackles",
     "sport": "football",
     "start_year": null,
     "end_year": null,
-    "as_player": true,
+    "as_player": false,
     "years_explicit": false,
-    "evidence": "started as a lineman at Dillard High School in Fort Lauderdale"
+    "evidence": "Assistant Coach • Defensive Tackles"
    }
   ],
-  "notes": ""
+  "notes": "Current defensive tackles role start year not stated; razor/defensive ends role since 2021 may have ended when he moved to defensive tackles."
  },
  {
   "name": "Melvin Rice",
@@ -1293,62 +1403,62 @@
   "bio_url": "https://vucommodores.com/sports/football/roster/season/2026/staff/melvin-rice",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "Northern Illinois",
+  "alma_mater": "Northern Illinois University",
   "stints": [
    {
-    "org": "Vanderbilt University",
-    "level": "NCAA D-I FBS",
-    "role": "Safeties",
+    "org": "Morgan Park High School",
+    "level": "high school",
+    "role": "player",
     "sport": "football",
-    "start_year": 2024,
+    "start_year": null,
     "end_year": null,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "2024 • Vanderbilt • Safeties"
-   },
-   {
-    "org": "New Mexico State University",
-    "level": "NCAA D-I FBS",
-    "role": "Co-Defensive Coordinator / Safeties",
-    "sport": "football",
-    "start_year": 2022,
-    "end_year": 2023,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "2022 • New Mexico State • Co-Defensive Coordinator • Safeties"
-   },
-   {
-    "org": "Temple University",
-    "level": "NCAA D-I FBS",
-    "role": "Cornerbacks",
-    "sport": "football",
-    "start_year": 2020,
-    "end_year": 2021,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Rice coached cornerbacks at Temple in 2020-21"
-   },
-   {
-    "org": "Temple University",
-    "level": "NCAA D-I FBS",
-    "role": "Safeties",
-    "sport": "football",
-    "start_year": 2019,
-    "end_year": 2019,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "coaching Owl safeties in 2019"
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "As a prep player at Morgan Park, Rice was a first-team All-Public League selection"
    },
    {
     "org": "Northern Illinois University",
     "level": "NCAA D-I FBS",
-    "role": "Cornerbacks",
+    "role": "cornerback",
     "sport": "football",
-    "start_year": 2016,
-    "end_year": 2018,
+    "start_year": 2005,
+    "end_year": 2008,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2005-08 • Northern Illinois (cornerback)"
+   },
+   {
+    "org": "Morgan Park High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2009,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Rice was at Northern Illinois from 2016-18"
+    "evidence": "2009 • Morgan Park High School • Assistant Coach"
+   },
+   {
+    "org": "Northern Illinois University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant (Defense)",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as a graduate assistant on the 2010 Northern Illinois team"
+   },
+   {
+    "org": "University of Minnesota",
+    "level": "NCAA D-I FBS",
+    "role": "Quality Control (Defense)",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2011 • Minnesota • Quality Control • Defense"
    },
    {
     "org": "Southeast Missouri State University",
@@ -1362,62 +1472,62 @@
     "evidence": "Rice spent the 2015 season as cornerbacks coach at Southeast Missouri State"
    },
    {
-    "org": "University of Minnesota",
-    "level": "NCAA D-I FBS",
-    "role": "Defensive Quality Control",
-    "sport": "football",
-    "start_year": 2011,
-    "end_year": 2014,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "2011 • Minnesota • Quality Control • Defense"
-   },
-   {
     "org": "Northern Illinois University",
     "level": "NCAA D-I FBS",
-    "role": "Graduate Assistant (defense)",
+    "role": "Assistant Coach (Cornerbacks)",
     "sport": "football",
-    "start_year": 2010,
-    "end_year": 2010,
+    "start_year": 2016,
+    "end_year": 2018,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2010 • Northern Illinois • Graduate Assistant • Defense"
+    "evidence": "Rice was at Northern Illinois from 2016-18"
    },
    {
-    "org": "Morgan Park High School (Chicago)",
-    "level": "high school",
-    "role": "Assistant Coach",
-    "sport": "football",
-    "start_year": 2009,
-    "end_year": 2009,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "2009 • Morgan Park High School • Assistant Coach"
-   },
-   {
-    "org": "Northern Illinois University",
+    "org": "Temple University",
     "level": "NCAA D-I FBS",
-    "role": "Cornerback",
+    "role": "Safeties",
     "sport": "football",
-    "start_year": 2005,
-    "end_year": 2008,
-    "as_player": true,
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
     "years_explicit": true,
-    "evidence": "2005-08 • Northern Illinois (cornerback)"
+    "evidence": "2019 • Temple • Assistant Coach • Safeties"
    },
    {
-    "org": "Morgan Park High School (Chicago)",
-    "level": "high school",
-    "role": "Player",
+    "org": "Temple University",
+    "level": "NCAA D-I FBS",
+    "role": "Cornerbacks",
     "sport": "football",
-    "start_year": null,
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Rice coached cornerbacks at Temple in 2020-21"
+   },
+   {
+    "org": "New Mexico State University",
+    "level": "NCAA D-I FBS",
+    "role": "Co-Defensive Coordinator / Safeties",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022 • New Mexico State • Co-Defensive Coordinator • Safeties"
+   },
+   {
+    "org": "Vanderbilt University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach (Safeties)",
+    "sport": "football",
+    "start_year": 2024,
     "end_year": null,
-    "as_player": true,
-    "years_explicit": false,
-    "evidence": "As a prep player at Morgan Park"
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Melvin Rice joined Vanderbilt’s staff as an assistant coach entering the 2024 season"
    }
   ],
-  "notes": "Text says three seasons at Minnesota; table lists 2011-2014."
+  "notes": "Prose says three seasons at Minnesota; coaching list shows 2011-14 (used list)."
  },
  {
   "name": "Jamaal Richardson",
@@ -1504,62 +1614,95 @@
   "bio_url": "https://vucommodores.com/sports/football/roster/season/2026/staff/chris-klenakis",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Carroll College",
   "stints": [
    {
-    "org": "Vanderbilt University",
-    "level": "NCAA D-I FBS",
-    "role": "Offensive Line",
+    "org": "Carroll College",
+    "level": "NAIA",
+    "role": "linebacker",
     "sport": "football",
-    "start_year": 2024,
+    "start_year": null,
     "end_year": null,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "addition of veteran coach Chris Klenakis as the team's offensive line coach in 2024"
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Klenakis was a four-year letterwinner as a linebacker at Caroll College"
    },
    {
-    "org": "Kennesaw State University",
-    "level": "NCAA D-I FCS",
+    "org": "Gabbs High School (Nev.)",
+    "level": "high school",
+    "role": "Head coach",
+    "sport": "football",
+    "start_year": 1986,
+    "end_year": 1986,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1986 • Gabbs (Nev.) HS • Head coach"
+   },
+   {
+    "org": "Churchill County High School (Nev.)",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 1987,
+    "end_year": 1989,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1987 • Churchill County (Nev.) HS • Head Coach"
+   },
+   {
+    "org": "University of Nevada",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 1990,
+    "end_year": 1996,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1990 • Nevada • Assistant Coach"
+   },
+   {
+    "org": "University of Nevada",
+    "level": "NCAA D-I FBS",
     "role": "Offensive Coordinator",
     "sport": "football",
-    "start_year": 2023,
-    "end_year": 2023,
+    "start_year": 1997,
+    "end_year": 1999,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "spent 2023 as the offensive coordinator at Kennesaw State"
+    "evidence": "1997 • Nevada • Offensive Coordinator"
    },
    {
-    "org": "University of Louisville",
+    "org": "University of Southern Mississippi",
     "level": "NCAA D-I FBS",
-    "role": "Co-Offensive Coordinator",
+    "role": "Offensive Coordinator",
     "sport": "football",
-    "start_year": 2016,
-    "end_year": 2016,
+    "start_year": 2000,
+    "end_year": 2002,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "His 2016 campaign as co-offensive coordinator"
+    "evidence": "2000 • Southern Miss • Offensive Coordinator"
    },
    {
-    "org": "University of Louisville",
-    "level": "NCAA D-I FBS",
-    "role": "Offensive Line / Tight Ends",
+    "org": "University of Central Missouri",
+    "level": "NCAA D-II",
+    "role": "Offensive Coordinator",
     "sport": "football",
-    "start_year": 2014,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "Klenakis coached the offensive line for four seasons, then tight ends for one"
-   },
-   {
-    "org": "Iowa State University",
-    "level": "NCAA D-I FBS",
-    "role": "Offensive Line",
-    "sport": "football",
-    "start_year": 2013,
-    "end_year": 2013,
+    "start_year": 2003,
+    "end_year": 2003,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "spent one season at Iowa State as offensive line coach"
+    "evidence": "2003 • Central Missouri • Offensive Coordinator"
+   },
+   {
+    "org": "University of Nevada",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Coordinator / Offensive Line",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Klenakis returned to the WolfPack 2004, serving as offensive coordinator and offensive line coach"
    },
    {
     "org": "University of Arkansas",
@@ -1573,62 +1716,95 @@
     "evidence": "spending 2010-12 as the offensive line coach at Arkansas"
    },
    {
-    "org": "University of Nevada",
+    "org": "Iowa State University",
     "level": "NCAA D-I FBS",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2013 • Iowa State • Offensive Line"
+   },
+   {
+    "org": "University of Louisville",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2014 • Louisville • Offensive Line"
+   },
+   {
+    "org": "University of Louisville",
+    "level": "NCAA D-I FBS",
+    "role": "Co-Offensive Coordinator / Offensive Line",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016 • Louisville • Co-Offensive Coordinator • Offensive Line"
+   },
+   {
+    "org": "University of Louisville",
+    "level": "NCAA D-I FBS",
+    "role": "Tight Ends",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017 • Louisville • Tight Ends"
+   },
+   {
+    "org": "University of South Alabama",
+    "level": "NCAA D-I FBS",
+    "role": "Quality Control Analyst",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2021 • South Alabama • Quality Control Analyst"
+   },
+   {
+    "org": "Liberty University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Klenakis spent the 2022 campaign at Liberty as offensive line coach"
+   },
+   {
+    "org": "Kennesaw State University",
+    "level": "NCAA D-I FCS",
     "role": "Offensive Coordinator / Offensive Line",
     "sport": "football",
-    "start_year": 2004,
-    "end_year": 2009,
+    "start_year": 2023,
+    "end_year": 2023,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "returned to the WolfPack 2004, serving as offensive coordinator and offensive line coach"
+    "years_explicit": true,
+    "evidence": "Klenakis spent 2023 as the offensive coordinator at Kennesaw State"
    },
    {
-    "org": "University of Central Missouri",
-    "level": "NCAA D-II",
-    "role": "Offensive Coordinator",
-    "sport": "football",
-    "start_year": 2003,
-    "end_year": 2003,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "the 2003 Central Missouri offense"
-   },
-   {
-    "org": "University of Southern Mississippi",
+    "org": "Vanderbilt University",
     "level": "NCAA D-I FBS",
-    "role": "Offensive Coordinator",
+    "role": "Assistant Coach (Offensive Line)",
     "sport": "football",
-    "start_year": 2000,
-    "end_year": 2002,
+    "start_year": 2024,
+    "end_year": null,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "three seasons as the offensive coordinator at Southern Miss"
-   },
-   {
-    "org": "University of Nevada",
-    "level": "NCAA D-I FBS",
-    "role": "Offensive Coordinator",
-    "sport": "football",
-    "start_year": 1997,
-    "end_year": 1999,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "with the last three seasons as offensive coordinator"
-   },
-   {
-    "org": "University of Nevada",
-    "level": "unknown",
-    "role": "Assistant Coach",
-    "sport": "football",
-    "start_year": 1990,
-    "end_year": 1996,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "He served as an assistant coach for the WolfPack from 1990-99"
+    "years_explicit": true,
+    "evidence": "the addition of veteran coach Chris Klenakis as the team’s offensive line coach in 2024"
    }
   ],
-  "notes": "Louisville years only partly stated (bio lists co-OC as 2012 and 2016); start 2014 derived from Iowa State 2013, end unknown. Nevada was I-AA in 1990-91 then I-A. Southern Miss/Central Missouri years derived. Bio truncated."
+  "notes": "Nevada was Division I-AA (Big Sky) early in 1990s; level given as current FBS. Prose says Louisville co-OC '(2012)', list shows 2016 (used list). Master's from Nevada 1992."
  },
  {
   "name": "Jeff Nady",
@@ -2509,216 +2685,51 @@
   "bio_url": "https://vucommodores.com/sports/football/roster/season/2026/staff/bob-shoop",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "Yale",
+  "alma_mater": "Yale University",
   "stints": [
    {
-    "org": "Vanderbilt University",
-    "level": "NCAA D-I FBS",
-    "role": "Senior Defensive Analyst",
-    "sport": "football",
-    "start_year": 2025,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "returned to Nashville in 2025 as senior defensive analyst"
-   },
-   {
-    "org": "Marshall University",
-    "level": "NCAA D-I FBS",
-    "role": "Safeties",
-    "sport": "football",
-    "start_year": 2024,
-    "end_year": 2024,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "served as safeties coach at Marshall in 2024"
-   },
-   {
-    "org": "Birmingham Stallions (USFL)",
-    "level": "pro/semi-pro",
-    "role": "Defensive Backs",
-    "sport": "football",
-    "start_year": 2023,
-    "end_year": 2023,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Shoop spent 2023 in the professional ranks"
-   },
-   {
-    "org": "University of South Florida",
-    "level": "NCAA D-I FBS",
-    "role": "Defensive Coordinator / Safeties",
-    "sport": "football",
+    "org": "Riverview High School (Pa.)",
+    "level": "high school",
+    "role": "athlete",
+    "sport": "multiple",
     "start_year": null,
     "end_year": null,
-    "as_player": false,
+    "as_player": true,
     "years_explicit": false,
-    "evidence": "South Florida (defensive coordinator and safeties)"
-   },
-   {
-    "org": "University of Miami",
-    "level": "NCAA D-I FBS",
-    "role": "Defensive Analyst",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "Miami (Fla.) (defensive analyst)"
-   },
-   {
-    "org": "University of Michigan",
-    "level": "NCAA D-I FBS",
-    "role": "Safeties",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "Michigan (safeties)"
-   },
-   {
-    "org": "Mississippi State University",
-    "level": "NCAA D-I FBS",
-    "role": "Defensive Coordinator",
-    "sport": "football",
-    "start_year": 2018,
-    "end_year": 2019,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "spending 2018-19 in Starkville"
-   },
-   {
-    "org": "University of Tennessee",
-    "level": "NCAA D-I FBS",
-    "role": "Defensive Coordinator",
-    "sport": "football",
-    "start_year": 2016,
-    "end_year": 2017,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "spent two years as defensive coordinator at Tennessee"
-   },
-   {
-    "org": "Penn State University",
-    "level": "NCAA D-I FBS",
-    "role": "Defensive Coordinator",
-    "sport": "football",
-    "start_year": 2014,
-    "end_year": 2015,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "two seasons (2014-15) as defensive coordinator"
-   },
-   {
-    "org": "Vanderbilt University",
-    "level": "NCAA D-I FBS",
-    "role": "Defensive Coordinator / Safeties",
-    "sport": "football",
-    "start_year": 2011,
-    "end_year": 2013,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "defensive coordinator at Vanderbilt from 2011-13"
-   },
-   {
-    "org": "College of William & Mary",
-    "level": "NCAA D-I FCS",
-    "role": "Defensive Coordinator / Defensive Backs",
-    "sport": "football",
-    "start_year": 2007,
-    "end_year": 2010,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "2007 • William & Mary • Defensive Coordinator (Defensive Backs)"
-   },
-   {
-    "org": "University of Massachusetts",
-    "level": "NCAA D-I FCS",
-    "role": "Assistant Coach (Defensive Backs)",
-    "sport": "football",
-    "start_year": 2006,
-    "end_year": 2006,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "assistant coach at Massachusetts in 2006"
-   },
-   {
-    "org": "Columbia University",
-    "level": "NCAA D-I FCS",
-    "role": "Head Coach",
-    "sport": "football",
-    "start_year": 2003,
-    "end_year": 2005,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "head coach came at Columbia from 2003-05"
-   },
-   {
-    "org": "Boston College",
-    "level": "NCAA D-I FBS",
-    "role": "Assistant Coach (Defensive Backs)",
-    "sport": "football",
-    "start_year": 1999,
-    "end_year": 2002,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "1999 • Boston College • Assistant Coach (Defensive Backs)"
-   },
-   {
-    "org": "United States Military Academy (Army)",
-    "level": "NCAA D-I FBS",
-    "role": "Assistant Coach (Defensive Backs)",
-    "sport": "football",
-    "start_year": 1998,
-    "end_year": 1998,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "1998 • Army • Assistant Coach (Defensive Backs)"
-   },
-   {
-    "org": "Villanova University",
-    "level": "NCAA D-I FCS",
-    "role": "Defensive Coordinator",
-    "sport": "football",
-    "start_year": 1997,
-    "end_year": 1997,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "1997 • Villanova • Defensive Coordinator"
+    "evidence": "was a three-sport star at Riverview High School"
    },
    {
     "org": "Yale University",
     "level": "NCAA D-I FCS",
-    "role": "Defensive Coordinator",
+    "role": "wide receiver",
     "sport": "football",
-    "start_year": 1994,
-    "end_year": 1996,
-    "as_player": false,
+    "start_year": 1985,
+    "end_year": 1987,
+    "as_player": true,
     "years_explicit": true,
-    "evidence": "1994 • Yale • Defensive Coordinator"
+    "evidence": "1985-87 • Yale (wide receiver)"
    },
    {
-    "org": "Northeastern University",
-    "level": "NCAA D-I FCS",
-    "role": "Assistant Coach (Defensive Backs)",
-    "sport": "football",
-    "start_year": 1991,
-    "end_year": 1993,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "1991 • Northeastern • Assistant Coach (Defensive Backs)"
+    "org": "Yale University",
+    "level": "unknown",
+    "role": "pitcher",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "was a four-year letterwinner on the baseball team at Yale"
    },
    {
-    "org": "University of Virginia",
-    "level": "NCAA D-I FBS",
-    "role": "Graduate Assistant",
+    "org": "Birmingham Bulls (British American Football Association)",
+    "level": "pro/semi-pro",
+    "role": "player",
     "sport": "football",
-    "start_year": 1990,
-    "end_year": 1990,
-    "as_player": false,
+    "start_year": 1988,
+    "end_year": 1989,
+    "as_player": true,
     "years_explicit": true,
-    "evidence": "1990 • Virginia • Graduate Assistant"
+    "evidence": "1988-89 • Birmingham Bulls (British American Football Association)"
    },
    {
     "org": "Yale University",
@@ -2732,40 +2743,216 @@
     "evidence": "1989 • Yale • Graduate Assistant"
    },
    {
-    "org": "Birmingham Bulls (British American Football Association)",
-    "level": "pro/semi-pro",
-    "role": "Player",
+    "org": "University of Virginia",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
     "sport": "football",
-    "start_year": 1988,
-    "end_year": 1989,
-    "as_player": true,
+    "start_year": 1990,
+    "end_year": 1990,
+    "as_player": false,
     "years_explicit": true,
-    "evidence": "1988-89 • Birmingham Bulls (British American Football Association)"
+    "evidence": "1990 • Virginia • Graduate Assistant"
+   },
+   {
+    "org": "Northeastern University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach (Defensive Backs)",
+    "sport": "football",
+    "start_year": 1991,
+    "end_year": 1993,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1991 • Northeastern • Assistant Coach (Defensive Backs)"
    },
    {
     "org": "Yale University",
     "level": "NCAA D-I FCS",
-    "role": "Wide Receiver",
+    "role": "Defensive Coordinator",
     "sport": "football",
-    "start_year": 1985,
-    "end_year": 1987,
-    "as_player": true,
+    "start_year": 1994,
+    "end_year": 1996,
+    "as_player": false,
     "years_explicit": true,
-    "evidence": "1985-87 • Yale (wide receiver)"
+    "evidence": "1994 • Yale • Defensive Coordinator"
    },
    {
-    "org": "Yale University",
-    "level": "unknown",
-    "role": "Pitcher",
-    "sport": "baseball",
-    "start_year": null,
+    "org": "Villanova University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1997 • Villanova • Defensive Coordinator"
+   },
+   {
+    "org": "United States Military Academy (Army)",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach (Defensive Backs)",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 1998,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1998 • Army • Assistant Coach (Defensive Backs)"
+   },
+   {
+    "org": "Boston College",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach (Defensive Backs)",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1999 • Boston College • Assistant Coach (Defensive Backs)"
+   },
+   {
+    "org": "Columbia University",
+    "level": "NCAA D-I FCS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "His lone stint as a head coach came at Columbia from 2003-05"
+   },
+   {
+    "org": "University of Massachusetts",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach (Defensive Backs)",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Shoop also served as an assistant coach at Massachusetts in 2006"
+   },
+   {
+    "org": "College of William & Mary",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Coordinator (Defensive Backs)",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2007 • William & Mary • Defensive Coordinator (Defensive Backs)"
+   },
+   {
+    "org": "Vanderbilt University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator (Safeties)",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Shoop spent three seasons as defensive coordinator at Vanderbilt from 2011-13"
+   },
+   {
+    "org": "Penn State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator (Safeties)",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "at Penn State for two seasons (2014-15) as defensive coordinator"
+   },
+   {
+    "org": "University of Tennessee",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016 • Tennessee • Defensive Coordinator"
+   },
+   {
+    "org": "Mississippi State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator (Safeties)",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "defensive coordinator at Mississippi State, spending 2018-19 in Starkville"
+   },
+   {
+    "org": "University of Michigan",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach (Safeties)",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2020 • Michigan • Assistant Coach (Safeties)"
+   },
+   {
+    "org": "University of Miami (Fla.)",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Analyst",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2021 • Miami (Fla.) • Defensive Analyst"
+   },
+   {
+    "org": "University of South Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator (Safeties)",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022 • South Florida • Defensive Coordinator (Safeties)"
+   },
+   {
+    "org": "Birmingham Stallions (USFL)",
+    "level": "pro/semi-pro",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "helping the Birmingham Stallions to the 2023 USFL championship as defensive backs coach"
+   },
+   {
+    "org": "Marshall University",
+    "level": "NCAA D-I FBS",
+    "role": "Safeties",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Shoop most recently served as safeties coach at Marshall in 2024"
+   },
+   {
+    "org": "Vanderbilt University",
+    "level": "NCAA D-I FBS",
+    "role": "Senior Defensive Analyst",
+    "sport": "football",
+    "start_year": 2025,
     "end_year": null,
-    "as_player": true,
-    "years_explicit": false,
-    "evidence": "a four-year letterwinner on the baseball team at Yale"
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "returned to Nashville in 2025 as senior defensive analyst on Clark Lea’s staff"
    }
   ],
-  "notes": "Years for South Florida, Miami and Michigan stops not stated (between 2019 and 2023). Bio text says degree 1998, file says 1988. Bio truncated at 2014 Penn State."
+  "notes": "Degree year conflicts: prose says 1998, file says 1988. Riverview HS sports unspecified."
  },
  {
   "name": "Terry Szucs",

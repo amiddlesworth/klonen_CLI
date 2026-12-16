@@ -6,29 +6,29 @@
   "bio_url": "https://carrollathletics.com/sports/football/roster/coaches/troy-purcell/806",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Carroll College",
   "stints": [
    {
     "org": "Carroll College",
     "level": "NAIA",
     "role": "Head Football Coach",
     "sport": "football",
-    "start_year": 2018,
+    "start_year": 2019,
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Troy Purcell became the 21st football coach at Carroll College on Dec. 7, 2018"
+    "evidence": "In his first season coaching the Fighting Saints, Purcell led the Purple and Gold to a 6-4 record."
    },
    {
     "org": "University of Idaho",
     "level": "NCAA D-I FBS",
-    "role": "Inside linebackers, tight ends, special teams coordinator",
+    "role": "Assistant coach (inside linebackers, tight ends, special teams coordinator)",
     "sport": "football",
     "start_year": null,
     "end_year": null,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "Purcell came to the helm with the Saints after being an assistant at the University of Idaho"
+    "evidence": "Purcell came to the helm with the Saints after being an assistant at the University of Idaho under Paul Petrino."
    },
    {
     "org": "Bozeman High School",
@@ -40,9 +40,53 @@
     "as_player": false,
     "years_explicit": true,
     "evidence": "As the head coach of the Bozeman Hawks from 2005-2016"
+   },
+   {
+    "org": "Havre High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Purcell coached the Blue Ponies of Havre High School to a run of success."
+   },
+   {
+    "org": "Lincoln County High School (Eureka, MT)",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He started his Montana coaching career in Eureka for Lincoln County High in 1994, serving as the Lions' head coach until 1999."
+   },
+   {
+    "org": "Regis High School (Stayton, OR)",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": 1991,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He cracked into coaching in 1991 at Regis High in Stayton, Oregon."
+   },
+   {
+    "org": "Capital High School",
+    "level": "high school",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 1984,
+    "end_year": 1985,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Purcell prepped at Capital High, playing football for the Bruins, becoming an All-State selection in 1985"
    }
   ],
-  "notes": "Hired Dec 2018; first season 2019. Idaho years not given (2016 bowl mentioned; Idaho moved to FCS in 2018). Bio truncated. Rick Wells's bio says he coached Purcell at Carroll, but alma mater not stated here. Header says D-III; Carroll is NAIA (Frontier Conference)."
+  "notes": "Hired Dec. 7, 2018 as 21st Carroll head coach; first season 2019. Idaho tenure years not stated (included 2016 Potato Bowl). Havre tenure years not stated (won title in 2004). Degree from Carroll College 1990; master's from Montana State-Northern 2010."
  },
  {
   "name": "Alex Pfannenstiel",

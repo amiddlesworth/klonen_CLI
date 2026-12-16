@@ -11,35 +11,156 @@
    {
     "org": "Fort Lewis College",
     "level": "NCAA D-II",
-    "role": "wide receiver",
+    "role": "Head Coach",
     "sport": "football",
-    "start_year": 1990,
-    "end_year": 1993,
-    "as_player": true,
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
     "years_explicit": true,
-    "evidence": "Cox was a four-year star for FLC at the wide receiver position from 1990-93"
+    "evidence": "2022-Present Fort Lewis, Head Coach"
    },
    {
-    "org": "Green Bay Packers",
-    "level": "pro/semi-pro",
-    "role": "training camp invitee",
+    "org": "UNC Pembroke",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach (Offensive Coordinator); later associate head coach",
     "sport": "football",
-    "start_year": 1994,
-    "end_year": 1994,
-    "as_player": true,
+    "start_year": 2014,
+    "end_year": 2021,
+    "as_player": false,
     "years_explicit": true,
-    "evidence": "invited to training camp with the Green Bay Packers in 1994"
+    "evidence": "2014-21 UNC Pembroke, Assistant Coach (Offensive Coordinator)"
    },
    {
-    "org": "Orlando Predators (Arena Football League)",
+    "org": "North Carolina A&T State University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach (Wide Receivers/Recruiting Coordinator)",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2012-13 North Carolina A&T, Assistant Coach (Wide Receivers/Recruiting Coordinator)"
+   },
+   {
+    "org": "Jacksonville Jaguars",
     "level": "pro/semi-pro",
-    "role": "player",
+    "role": "Assistant Coach (Wide Receivers)",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2011 Jacksonville Jaguars, Assistant Coach (Wide Receivers)"
+   },
+   {
+    "org": "Jacksonville Jaguars",
+    "level": "pro/semi-pro",
+    "role": "Assistant Coach (Quality Control-Offense)",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2009-11 Jacksonville Jaguars, Assistant Coach (Quality Control-Offense)"
+   },
+   {
+    "org": "Tampa Bay Buccaneers",
+    "level": "pro/semi-pro",
+    "role": "Assistant Coach (Quality Control-Defense)",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Tampa Bay Buccaneers for the 2008 season"
+   },
+   {
+    "org": "College of the Holy Cross",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach (Special Teams Coordinator/Wide Receivers)",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "wide receivers coach at Holy Cross for the 2007 season"
+   },
+   {
+    "org": "Rex Putnam High School (Ore.)",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2003-07 Rex Putnam High School (Ore.), Head Coach"
+   },
+   {
+    "org": "North Dakota State University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach (Wide Receivers/Kickoff Returns)",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2000-03 North Dakota State, Assistant Coach (Wide Receivers/Kickoff Returns)"
+   },
+   {
+    "org": "Fort Lewis College",
+    "level": "NCAA D-II",
+    "role": "Interim Head Coach",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2000 Fort Lewis, Interim Head Coach"
+   },
+   {
+    "org": "Fort Lewis College",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach (Offensive Coordinator)",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1999 Fort Lewis, Assistant Coach (Offensive Coordinator)"
+   },
+   {
+    "org": "University of Texas",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant (Wide Receivers/Offensive Line)",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1997-99 Texas, Graduate Assistant (Wide Receivers/Offensive Line)"
+   },
+   {
+    "org": "North Dakota State University",
+    "level": "NCAA D-I FCS",
+    "role": "Graduate Assistant (Wide Receivers/Running Backs)",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1996-97 North Dakota State, Graduate Assistant (Wide Receivers/Running Backs)"
+   },
+   {
+    "org": "Overland High School (Colo.)",
+    "level": "high school",
+    "role": "Assistant Coach (Wide Receivers/Defensive Backs)",
     "sport": "football",
     "start_year": 1995,
-    "end_year": 1995,
-    "as_player": true,
+    "end_year": 1996,
+    "as_player": false,
     "years_explicit": true,
-    "evidence": "played one season with the Orlando Predators of the Arena Football League in 1995"
+    "evidence": "1995-96 Overland High School (Colo.), Assistant Coach (Wide Receivers/Defensive Backs)"
    },
    {
     "org": "Fort Lewis College",
@@ -50,153 +171,43 @@
     "end_year": 1994,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Fort Lewis, Assistant Coach (Defensive Backs)"
+    "evidence": "1994 Fort Lewis, Assistant Coach (Defensive Backs)"
    },
    {
-    "org": "Overland High School (Colo.)",
-    "level": "high school",
-    "role": "Assistant Coach (Wide Receivers/Defensive Backs)",
+    "org": "Orlando Predators (Arena Football League)",
+    "level": "pro/semi-pro",
+    "role": "Player",
     "sport": "football",
     "start_year": 1995,
     "end_year": 1995,
-    "as_player": false,
+    "as_player": true,
     "years_explicit": true,
-    "evidence": "Overland High School (Colo.), Assistant Coach (Wide Receivers/Defensive Backs)"
+    "evidence": "Cox also played one season with the Orlando Predators of the Arena Football League in 1995."
    },
    {
-    "org": "North Dakota State University",
-    "level": "NCAA D-II",
-    "role": "Graduate Assistant (Wide Receivers/Running Backs)",
-    "sport": "football",
-    "start_year": 1996,
-    "end_year": 1996,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "North Dakota State, Graduate Assistant (Wide Receivers/Running Backs)"
-   },
-   {
-    "org": "University of Texas at Austin",
-    "level": "NCAA D-I FBS",
-    "role": "graduate assistant",
-    "sport": "football",
-    "start_year": 1997,
-    "end_year": 1999,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "serving as a graduate assistant at the University of Texas from 1997-99"
-   },
-   {
-    "org": "Fort Lewis College",
-    "level": "NCAA D-II",
-    "role": "offensive coordinator",
-    "sport": "football",
-    "start_year": 1999,
-    "end_year": 1999,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Cox returned to FLC to serve as the offensive coordinator in 1999"
-   },
-   {
-    "org": "Fort Lewis College",
-    "level": "NCAA D-II",
-    "role": "interim head coach",
-    "sport": "football",
-    "start_year": 2000,
-    "end_year": 2000,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "interim head coach in 2000"
-   },
-   {
-    "org": "North Dakota State University",
-    "level": "unknown",
-    "role": "assistant coach",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "Following a four-year stint as an assistant coach at North Dakota State"
-   },
-   {
-    "org": "Rex Putnam High School",
-    "level": "high school",
-    "role": "head coach",
-    "sport": "football",
-    "start_year": 2000,
-    "end_year": 2003,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Cox served four seasons (2000-03) as head coach at Rex Putnam High School"
-   },
-   {
-    "org": "College of the Holy Cross",
-    "level": "NCAA D-I FCS",
-    "role": "special teams coordinator and wide receivers coach",
-    "sport": "football",
-    "start_year": 2007,
-    "end_year": 2007,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "special teams coordinator and wide receivers coach at Holy Cross for the 2007 season"
-   },
-   {
-    "org": "Tampa Bay Buccaneers",
+    "org": "Green Bay Packers",
     "level": "pro/semi-pro",
-    "role": "defensive quality control",
+    "role": "Player (training camp invitee)",
     "sport": "football",
-    "start_year": 2008,
-    "end_year": 2008,
-    "as_player": false,
+    "start_year": 1994,
+    "end_year": 1994,
+    "as_player": true,
     "years_explicit": true,
-    "evidence": "defensive staff (quality control) with the Tampa Bay Buccaneers for the 2008 season"
-   },
-   {
-    "org": "Jacksonville Jaguars",
-    "level": "pro/semi-pro",
-    "role": "wide receivers and offensive quality control coach",
-    "sport": "football",
-    "start_year": 2009,
-    "end_year": 2011,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "wide receivers and offensive quality control coach for the Jacksonville Jaguars"
-   },
-   {
-    "org": "North Carolina A&T State University",
-    "level": "NCAA D-I FCS",
-    "role": "wide receivers coach and recruiting coordinator",
-    "sport": "football",
-    "start_year": 2012,
-    "end_year": 2013,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "Following a two-year stop at North Carolina A&T as the wide receivers coach and recruiting coordinator"
-   },
-   {
-    "org": "University of North Carolina at Pembroke",
-    "level": "NCAA D-II",
-    "role": "offensive coordinator; associate head coach",
-    "sport": "football",
-    "start_year": 2014,
-    "end_year": 2021,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "Cox began his time at UNC Pembroke in 2014 as the offensive coordinator"
+    "evidence": "invited to training camp with the Green Bay Packers in 1994"
    },
    {
     "org": "Fort Lewis College",
     "level": "NCAA D-II",
-    "role": "Head Football Coach – Wide Receivers",
+    "role": "Wide Receiver",
     "sport": "football",
-    "start_year": 2022,
-    "end_year": null,
-    "as_player": false,
+    "start_year": 1990,
+    "end_year": 1993,
+    "as_player": true,
     "years_explicit": true,
-    "evidence": "Cox returned to Durango on Jan. 10, 2022"
+    "evidence": "Cox was a four-year star for FLC at the wide receiver position from 1990-93."
    }
   ],
-  "notes": "Coaching-experience table truncated; Overland 1995-96 and NDSU 1996-97 mapped to fall years. Bio timeline inconsistent: prose 'four-year stint as an assistant at North Dakota State' (years unknown, separate stint kept with null years) and Rex Putnam 2000-03 overlaps FLC interim HC 2000. UNCP end year derived from eight seasons. MS Kinesiology Texas 2000. FLC Hall of Fame 1999."
+  "notes": "Prose and coaching list conflict in places (prose says Rex Putnam 2000-03 and NDSU four-year stint before it; list used). Holy Cross listed 2007-08 and Tampa Bay 2008-09 but prose confirms single 2007 and 2008 seasons. Master's from Texas 2000. NDSU/Holy Cross/NC A&T levels are current classifications. Class of 1994 grad, FLC Hall of Fame 1999."
  },
  {
   "name": "John Grinde",

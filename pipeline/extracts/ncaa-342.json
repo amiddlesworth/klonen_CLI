@@ -11,16 +11,16 @@
    {
     "org": "Lafayette College",
     "level": "NCAA D-I FCS",
-    "role": "Fred M. Kirby II '42 Head Football Coach",
+    "role": "Head Football Coach",
     "sport": "football",
     "start_year": 2022,
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "He is the 29th coach in the program’s history, third who is an alum, and took over prior to the 2022 season"
+    "evidence": "He is the 29th coach in the program’s history, third who is an alum, and took over prior to the 2022 season."
    },
    {
-    "org": "Franklin & Marshall College",
+    "org": "Franklin and Marshall College",
     "level": "NCAA D-III",
     "role": "Head Coach",
     "sport": "football",
@@ -33,27 +33,49 @@
    {
     "org": "Lafayette College",
     "level": "NCAA D-I FCS",
-    "role": "Running backs coach, recruiting coordinator and special teams coach",
+    "role": "Running Backs Coach/Recruiting Coordinator/Special Teams Coach",
     "sport": "football",
     "start_year": 2001,
     "end_year": 2005,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "He served various roles as the running backs coach, recruiting coordinator and special teams coach from 2001-05"
+    "evidence": "He served various roles as the running backs coach, recruiting coordinator and special teams coach from 2001-05."
+   },
+   {
+    "org": "Muhlenberg College",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator, QB/WR Coach, Offensive Coordinator",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Troxell was part of a dramatic reversal at Muhlenberg College from 1997-2000 under head coach Mike Donnelly."
+   },
+   {
+    "org": "Columbia University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1996,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as an assistant coach for three seasons (1994-96) at Columbia University under head coach Ray Tellier"
    },
    {
     "org": "Lafayette College",
     "level": "NCAA D-I FCS",
-    "role": "player",
+    "role": "Player (free safety)",
     "sport": "football",
-    "start_year": null,
-    "end_year": null,
+    "start_year": 1990,
+    "end_year": 1993,
     "as_player": true,
     "years_explicit": false,
-    "evidence": "John Troxell ’94 begins his fifth campaign"
+    "evidence": "His first extended stint on College Hill came as a student-athlete from 1990-94"
    }
   ],
-  "notes": "Bio text truncated ('Prior to Lafayette, Troxell was part of a dramatic'); earlier stints may be missing. Bundle header lists Lafayette as NCAA Division III, but Lafayette is Patriot League / NCAA FCS per the bio. F&M end year 2021 from '2017-21' span; player years unknown (class of '94)."
+  "notes": "Hired Dec. 14, 2021; begins fifth campaign in 2026. F&M start 2006 and 16 seasons -> 2006-2021. Playing career given as 1990-94 academic span; seasons set 1990-1993. Master's from Columbia 1997."
  },
  {
   "name": "Kevin Baumann",

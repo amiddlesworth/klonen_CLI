@@ -11,7 +11,7 @@
    {
     "org": "Brigham Young University",
     "level": "NCAA D-I FBS",
-    "role": "Player",
+    "role": "player",
     "sport": "football",
     "start_year": 1994,
     "end_year": 1996,
@@ -39,7 +39,7 @@
     "end_year": 2003,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "defensive coordinator at the University of Idaho from 2002-03"
+    "evidence": "the defensive coordinator at the University of Idaho from 2002-03"
    },
    {
     "org": "University of San Diego",
@@ -50,7 +50,7 @@
     "end_year": 2007,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "assistant coach on Jim Harbaugh's staff at the University of San Diego for three seasons"
+    "evidence": "an assistant coach on Jim Harbaugh's staff at the University of San Diego for three seasons"
    },
    {
     "org": "Southern Utah University",
@@ -66,7 +66,7 @@
    {
     "org": "Brigham Young University",
     "level": "NCAA D-I FBS",
-    "role": "Assistant Head Coach/Special Teams Coordinator",
+    "role": "Assistant Head Coach / Special Teams Coordinator",
     "sport": "football",
     "start_year": 2016,
     "end_year": 2022,
@@ -86,7 +86,7 @@
     "evidence": "Ed Lamb was introduced as the head coach at Northern Colorado on Dec. 7, 2022"
    }
   ],
-  "notes": "Years from bio's year-by-year table. Education also lists Ricks College ('94) and M.A. University of Redlands ('98); no football role stated there. Bundle header says D-III but UNC plays in the Big Sky (FCS); level set to FCS."
+  "notes": "Also attended Ricks College ('94); M.A. from University of Redlands ('98). Hired Dec. 7, 2022; first season 2023 per career table."
  },
  {
   "name": "Aaron Fernandez",
@@ -98,29 +98,95 @@
   "alma_mater": null,
   "stints": [
    {
+    "org": "Red Mountain High School",
+    "level": "high school",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Selected to the Arizona All-State Team three times at Red Mountain HS"
+   },
+   {
+    "org": "Mesa Community College",
+    "level": "NJCAA/JUCO",
+    "role": "player",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2005,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "one season at Mesa Community College, where in 2005 he earned first-team All-NJCAA Region I recognition"
+   },
+   {
+    "org": "Southern Utah University",
+    "level": "NCAA D-I FCS",
+    "role": "defensive tackle",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2008,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A first-team all-Great West Conference performer at defensive tackle for the Thunderbirds in 2008"
+   },
+   {
+    "org": "Southern Utah University",
+    "level": "NCAA D-I FCS",
+    "role": "Graduate Assistant (assistant DL coach)",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2009, Coach Fernandez begin his coaching career with the Thunderbirds."
+   },
+   {
+    "org": "Southern Utah University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Assistant",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive Assistant"
+   },
+   {
+    "org": "Southern Utah University",
+    "level": "NCAA D-I FCS",
+    "role": "Special Teams Coordinator/Tight Ends Coach/Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Special Teams Coordinator/Tight Ends Coach/Recruiting Coordinator"
+   },
+   {
     "org": "Southern Utah University",
     "level": "NCAA D-I FCS",
     "role": "Offensive Line Coach",
     "sport": "football",
-    "start_year": null,
+    "start_year": 2015,
     "end_year": 2022,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "The 2022 Southern Utah offensive line helped lead one of the top offensive attacks"
+    "years_explicit": true,
+    "evidence": "Offensive Line Coach/Recruiting Coordinator"
    },
    {
     "org": "University of Northern Colorado",
     "level": "NCAA D-I FCS",
-    "role": "Assistant Head Coach/Defensive Line Coach/NFL Liaison",
+    "role": "Assistant Head Coach / Defensive Line Coach / NFL Liaison",
     "sport": "football",
     "start_year": 2023,
     "end_year": null,
     "as_player": false,
-    "years_explicit": false,
+    "years_explicit": true,
     "evidence": "hired as the assistant head coach and defensive line coach at Northern Colorado in December 2022"
    }
   ],
-  "notes": "Bio truncated; SUU tenure covered at least 2018-2022 (and Larsen's four years ending 2019), start year not stated. UNC start derived from December 2022 hire."
+  "notes": "Three-year letterman at Southern Utah ending 2008; start year 2006 derived. No degree listed, alma mater left null. Hired Dec 2022; table shows 2023-current."
  },
  {
   "name": "Nick Nissen",

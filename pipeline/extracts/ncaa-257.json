@@ -1,6 +1,6 @@
 [
  {
-  "name": "Kirby  Smart",
+  "name": "Kirby Smart",
   "program_id": "ncaa-257",
   "current_title": "Head Coach",
   "bio_url": "https://georgiadogs.com:443/sports/football/roster/coaches/kirby-smart/3728",
@@ -8,6 +8,105 @@
   "bio_quality": "full",
   "alma_mater": "University of Georgia",
   "stints": [
+   {
+    "org": "University of Georgia",
+    "level": "NCAA D-I FBS",
+    "role": "defensive back (player)",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1998,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Smart was a four-year letterman at defensive back for Georgia"
+   },
+   {
+    "org": "University of Georgia",
+    "level": "NCAA D-I FBS",
+    "role": "administrative assistant",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "administrative assistant at Georgia (1999)"
+   },
+   {
+    "org": "Valdosta State University",
+    "level": "NCAA D-II",
+    "role": "defensive backs coach",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "defensive backs coach (2000) at Valdosta State"
+   },
+   {
+    "org": "Valdosta State University",
+    "level": "NCAA D-II",
+    "role": "defensive coordinator/linebackers coach",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2001,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "defensive coordinator/linebackers coach (2001)"
+   },
+   {
+    "org": "Florida State University",
+    "level": "NCAA D-I FBS",
+    "role": "graduate assistant",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "graduate assistant at Florida State (2002-03)"
+   },
+   {
+    "org": "Louisiana State University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive backs coach",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "defensive backs coach at LSU (2004)"
+   },
+   {
+    "org": "University of Georgia",
+    "level": "NCAA D-I FBS",
+    "role": "running backs coach",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "running backs coach at Georgia (2005)"
+   },
+   {
+    "org": "Miami Dolphins",
+    "level": "pro/semi-pro",
+    "role": "safeties coach",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Smart spent the 2006 season as safeties coach with the NFL’s Miami Dolphins"
+   },
+   {
+    "org": "University of Alabama",
+    "level": "NCAA D-I FBS",
+    "role": "assistant coach / defensive coordinator",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Smart had served on the Alabama staff the previous nine years, seven as defensive coordinator"
+   },
    {
     "org": "University of Georgia",
     "level": "NCAA D-I FBS",
@@ -20,7 +119,7 @@
     "evidence": "Smart returned to his alma mater in December of 2015"
    }
   ],
-  "notes": "Bundle header says NCAA Division III but Georgia is FBS (SEC). Bio text is truncated; no prior jobs appear in the captured text."
+  "notes": "Bachelor's in Finance from Georgia (1998); master's from Florida State (2003). Player years 1995-98 derived from four-year letterman ending 1998 (senior year interceptions 1998). Alabama: 9 years 2007-2015, seven as DC (exact DC years not stated). Hired Dec 2015; first season as head coach 2016."
  },
  {
   "name": "Josh Crawford",
@@ -475,172 +574,161 @@
   "alma_mater": "Auburn University",
   "stints": [
    {
-    "org": "University of Georgia",
-    "level": "NCAA D-I FBS",
-    "role": "Co-Defensive Coordinator / Safeties",
-    "sport": "football",
-    "start_year": 2024,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Travaris Robinson joined head coach Kirby Smart’s coaching staff in January 2024"
-   },
-   {
-    "org": "University of Alabama",
-    "level": "NCAA D-I FBS",
-    "role": "Cornerbacks",
-    "sport": "football",
-    "start_year": 2022,
-    "end_year": 2023,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Robinson had spent the two seasons (2022-23) before arriving in Athens coaching CBs at Alabama"
-   },
-   {
-    "org": "University of Miami",
-    "level": "NCAA D-I FBS",
-    "role": "Defensive Backs",
-    "sport": "football",
-    "start_year": 2021,
-    "end_year": 2021,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Robinson spent the 2021 season coaching defensive backs at Miami"
-   },
-   {
-    "org": "University of South Carolina",
-    "level": "NCAA D-I FBS",
-    "role": "Defensive Coordinator",
-    "sport": "football",
-    "start_year": 2016,
-    "end_year": 2020,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "five seasons as the defensive coordinator at South Carolina from 2016-19"
-   },
-   {
-    "org": "Auburn University",
-    "level": "NCAA D-I FBS",
-    "role": "Defensive Backs",
-    "sport": "football",
-    "start_year": 2015,
-    "end_year": 2015,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "first at Florida (2011-14), then at Auburn (2015)"
-   },
-   {
-    "org": "University of Florida",
-    "level": "NCAA D-I FBS",
-    "role": "Defensive Backs",
-    "sport": "football",
-    "start_year": 2011,
-    "end_year": 2014,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "first at Florida (2011-14), then at Auburn (2015)"
-   },
-   {
-    "org": "Texas Tech University",
-    "level": "NCAA D-I FBS",
-    "role": "Defensive Backs",
-    "sport": "football",
-    "start_year": 2010,
-    "end_year": 2010,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Western Kentucky (2008), Southern Miss (2009) and Texas Tech (2010)"
-   },
-   {
-    "org": "University of Southern Mississippi",
-    "level": "NCAA D-I FBS",
-    "role": "Defensive Backs",
-    "sport": "football",
-    "start_year": 2009,
-    "end_year": 2009,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Western Kentucky (2008), Southern Miss (2009) and Texas Tech (2010)"
-   },
-   {
-    "org": "Western Kentucky University",
-    "level": "NCAA D-I FBS",
-    "role": "Defensive Backs",
-    "sport": "football",
-    "start_year": 2008,
-    "end_year": 2008,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Western Kentucky (2008), Southern Miss (2009) and Texas Tech (2010)"
-   },
-   {
-    "org": "Auburn University",
-    "level": "NCAA D-I FBS",
-    "role": "Graduate Assistant",
-    "sport": "football",
-    "start_year": 2007,
-    "end_year": 2007,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "then as a GA in 2007"
-   },
-   {
-    "org": "Auburn University",
-    "level": "NCAA D-I FBS",
-    "role": "Staff Assistant",
-    "sport": "football",
-    "start_year": 2006,
-    "end_year": 2006,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "first as a staff assistant in 2006 while finishing up his degree"
-   },
-   {
-    "org": "Atlanta Falcons",
-    "level": "pro/semi-pro",
-    "role": "Player",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": true,
-    "years_explicit": false,
-    "evidence": "played two seasons in the NFL with the Atlanta Falcons and Tampa Bay Buccaneers"
-   },
-   {
-    "org": "Tampa Bay Buccaneers",
-    "level": "pro/semi-pro",
-    "role": "Player",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": true,
-    "years_explicit": false,
-    "evidence": "played two seasons in the NFL with the Atlanta Falcons and Tampa Bay Buccaneers"
-   },
-   {
-    "org": "Auburn University",
-    "level": "NCAA D-I FBS",
-    "role": "Defensive back",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": true,
-    "years_explicit": false,
-    "evidence": "As a player at Auburn, Robinson was a First Team All-SEC selection by the AP in 2002"
-   },
-   {
     "org": "Miami Coral Park High School",
     "level": "high school",
-    "role": "Defensive back / wide receiver",
+    "role": "defensive back / wide receiver (player)",
     "sport": "football",
     "start_year": null,
     "end_year": null,
     "as_player": true,
     "years_explicit": false,
     "evidence": "attended Coral Park High where he was a four-year letterman"
+   },
+   {
+    "org": "Auburn University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive back (player)",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2002,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "1999-02 | Auburn - Played in 48 games"
+   },
+   {
+    "org": "Atlanta Falcons",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2004,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2003-04 | Atlanta Falcons, Tampa Bay Buccaneers"
+   },
+   {
+    "org": "Tampa Bay Buccaneers",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2004,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "played two seasons in the NFL with the Atlanta Falcons and Tampa Bay Buccaneers"
+   },
+   {
+    "org": "Auburn University",
+    "level": "NCAA D-I FBS",
+    "role": "staff assistant / graduate assistant",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2006-07 | Auburn (Graduate Assistant)"
+   },
+   {
+    "org": "Western Kentucky University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive backs coach",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2008 | Western Kentucky (Defensive Backs)"
+   },
+   {
+    "org": "University of Southern Mississippi",
+    "level": "NCAA D-I FBS",
+    "role": "defensive backs coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2009 | Southern Miss (Defensive Backs)"
+   },
+   {
+    "org": "Texas Tech University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive backs coach",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2010 | Texas Tech (Defensive Backs)"
+   },
+   {
+    "org": "University of Florida",
+    "level": "NCAA D-I FBS",
+    "role": "defensive backs coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2011-14 | Florida (Defensive Backs)"
+   },
+   {
+    "org": "Auburn University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive backs coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2015 | Auburn (Defensive Backs)"
+   },
+   {
+    "org": "University of South Carolina",
+    "level": "NCAA D-I FBS",
+    "role": "defensive coordinator / defensive backs",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016-20 | South Carolina (Defensive Coord. / Defensive Backs)"
+   },
+   {
+    "org": "University of Miami",
+    "level": "NCAA D-I FBS",
+    "role": "defensive backs coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2021 | Miami (Fla.) (Defensive Backs)"
+   },
+   {
+    "org": "University of Alabama",
+    "level": "NCAA D-I FBS",
+    "role": "cornerbacks coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022-23 | Alabama (Cornerbacks)"
+   },
+   {
+    "org": "University of Georgia",
+    "level": "NCAA D-I FBS",
+    "role": "Co-Defensive Coordinator - Safeties Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024-present | Georgia (Co-Defensive Coord. / Safeties)"
    }
   ],
-  "notes": "South Carolina: bio says 2016-19 but also 'final season at South Carolina in 2020'; end_year set to 2020 (five seasons). Coaching table truncated."
+  "notes": "NFL years per playing table 2003-04; split between Falcons and Buccaneers not specified. Text says DC at South Carolina 2016-19, final season there 2020; table 2016-20."
  },
  {
   "name": "Andrew Thacker",
@@ -798,7 +886,7 @@
   "notes": "Table lists Georgia Tech DC 2019-23; prose says 2019-22 and table shows 2023 safeties, so DC ended 2022."
  },
  {
-  "name": "Donte  Williams",
+  "name": "Donte Williams",
   "program_id": "ncaa-257",
   "current_title": "Associate Head Coach - Defensive Backs",
   "bio_url": "https://georgiadogs.com:443/sports/football/roster/coaches/donte-williams/3734",
@@ -807,196 +895,31 @@
   "alma_mater": "Idaho State University",
   "stints": [
    {
-    "org": "University of Georgia",
-    "level": "NCAA D-I FBS",
-    "role": "Associate Head Coach / Defensive Backs",
+    "org": "Culver City High School",
+    "level": "high school",
+    "role": "player",
     "sport": "football",
-    "start_year": 2024,
+    "start_year": null,
     "end_year": null,
-    "as_player": false,
+    "as_player": true,
     "years_explicit": false,
-    "evidence": "was named the defensive backs coach at UGA in December of 2023"
+    "evidence": "Williams played high school football for Culver City High in California"
    },
    {
-    "org": "University of Southern California",
-    "level": "NCAA D-I FBS",
-    "role": "Defensive Backs / Defensive Passing Game Coordinator",
-    "sport": "football",
-    "start_year": 2022,
-    "end_year": 2023,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "He continued to serve on new head coach Lincoln Riley’s staff in 2022 and ’23 as defensive backs coach"
-   },
-   {
-    "org": "University of Southern California",
-    "level": "NCAA D-I FBS",
-    "role": "Assistant Head Coach / Interim Head Coach",
-    "sport": "football",
-    "start_year": 2021,
-    "end_year": 2021,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Williams was promoted to assistant head coach in 2021"
-   },
-   {
-    "org": "University of Southern California",
-    "level": "NCAA D-I FBS",
-    "role": "Defensive Passing Game Coordinator / Cornerbacks",
-    "sport": "football",
-    "start_year": 2020,
-    "end_year": 2020,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "defensive passing game coordinator and cornerbacks coach, serving in those roles in 2020"
-   },
-   {
-    "org": "University of Oregon",
-    "level": "NCAA D-I FBS",
-    "role": "Cornerbacks",
-    "sport": "football",
-    "start_year": 2018,
-    "end_year": 2019,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Williams spent the 2018 and ’19 seasons at Oregon as the Ducks’ cornerbacks coach"
-   },
-   {
-    "org": "University of Nebraska",
-    "level": "NCAA D-I FBS",
-    "role": "Cornerbacks / Nickelbacks / Dimebacks",
-    "sport": "football",
-    "start_year": 2017,
-    "end_year": 2017,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "He then coached cornerbacks, nickelbacks and dimebacks at Nebraska in 2017"
-   },
-   {
-    "org": "University of Arizona",
-    "level": "NCAA D-I FBS",
-    "role": "Cornerbacks",
-    "sport": "football",
-    "start_year": 2016,
-    "end_year": 2016,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Williams was hired to coach the cornerbacks for Arizona in 2016"
-   },
-   {
-    "org": "San Jose State University",
-    "level": "NCAA D-I FBS",
-    "role": "Defensive Backs / Recruiting Coordinator",
-    "sport": "football",
-    "start_year": 2014,
-    "end_year": 2015,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "a position he held for the 2014 and 2015 seasons"
-   },
-   {
-    "org": "San Jose State University",
-    "level": "NCAA D-I FBS",
-    "role": "Cornerbacks",
-    "sport": "football",
-    "start_year": 2013,
-    "end_year": 2013,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Williams was hired by San Jose State in 2013 as the program’s cornerbacks coach"
-   },
-   {
-    "org": "University of Washington",
-    "level": "NCAA D-I FBS",
-    "role": "Graduate Assistant",
-    "sport": "football",
-    "start_year": 2011,
-    "end_year": 2012,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "join the staff at Washington as a graduate assistant for the 2011 and 2012 seasons"
-   },
-   {
-    "org": "University of Nevada",
-    "level": "NCAA D-I FBS",
-    "role": "Defensive Quality Control",
-    "sport": "football",
-    "start_year": 2010,
-    "end_year": 2010,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Nevada in 2010 as a defensive quality control coach"
-   },
-   {
-    "org": "Mt. San Antonio College",
+    "org": "Pasadena City College",
     "level": "NJCAA/JUCO",
-    "role": "Cornerbacks",
+    "role": "defensive back (player)",
     "sport": "football",
-    "start_year": 2009,
-    "end_year": 2009,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "2009 | Mt. San Antonio JC"
-   },
-   {
-    "org": "El Camino College",
-    "level": "NJCAA/JUCO",
-    "role": "Cornerbacks",
-    "sport": "football",
-    "start_year": 2008,
-    "end_year": 2008,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "2008 | El Camino JC (Cornerbacks)"
-   },
-   {
-    "org": "Los Angeles Harbor College",
-    "level": "NJCAA/JUCO",
-    "role": "Cornerbacks",
-    "sport": "football",
-    "start_year": 2007,
-    "end_year": 2007,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "2007 | Los Angeles Harbor JC (Cornerbacks)"
-   },
-   {
-    "org": "Arkansas Twisters",
-    "level": "pro/semi-pro",
-    "role": "Player (Arena Football League 2)",
-    "sport": "football",
-    "start_year": 2008,
-    "end_year": 2008,
+    "start_year": 2002,
+    "end_year": 2002,
     "as_player": true,
     "years_explicit": true,
-    "evidence": "the Arkansas Twisters in 2008"
-   },
-   {
-    "org": "Rio Grande Valley Dorados",
-    "level": "pro/semi-pro",
-    "role": "Player (Arena Football League 2)",
-    "sport": "football",
-    "start_year": 2007,
-    "end_year": 2007,
-    "as_player": true,
-    "years_explicit": true,
-    "evidence": "for the Rio Grand Valley Dorados in 2007"
-   },
-   {
-    "org": "Idaho State University",
-    "level": "NCAA D-I FCS",
-    "role": "Defensive back",
-    "sport": "football",
-    "start_year": 2004,
-    "end_year": 2005,
-    "as_player": true,
-    "years_explicit": true,
-    "evidence": "ending his collegiate career at Idaho State in 2004 and 2005"
+    "evidence": "defensive back at Pasadena City College in California for the 2002 season"
    },
    {
     "org": "Syracuse University",
     "level": "NCAA D-I FBS",
-    "role": "Defensive back",
+    "role": "player",
     "sport": "football",
     "start_year": 2003,
     "end_year": 2003,
@@ -1005,28 +928,204 @@
     "evidence": "He then played at Syracuse in 2003"
    },
    {
-    "org": "Pasadena City College",
-    "level": "NJCAA/JUCO",
-    "role": "Defensive back",
+    "org": "Idaho State University",
+    "level": "NCAA D-I FCS",
+    "role": "player",
     "sport": "football",
-    "start_year": 2002,
-    "end_year": 2002,
+    "start_year": 2004,
+    "end_year": 2005,
     "as_player": true,
     "years_explicit": true,
-    "evidence": "as a defensive back at Pasadena City College in California for the 2002 season"
+    "evidence": "ending his collegiate career at Idaho State in 2004 and 2005"
    },
    {
-    "org": "Culver City High School",
-    "level": "high school",
-    "role": "Player",
+    "org": "Rio Grande Valley Dorados",
+    "level": "pro/semi-pro",
+    "role": "player",
     "sport": "football",
-    "start_year": null,
-    "end_year": null,
+    "start_year": 2007,
+    "end_year": 2007,
     "as_player": true,
-    "years_explicit": false,
-    "evidence": "Williams played high school football for Culver City High in California"
+    "years_explicit": true,
+    "evidence": "for the Rio Grand Valley Dorados in 2007"
+   },
+   {
+    "org": "Arkansas Twisters",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2008,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "then the Arkansas Twisters in 2008"
+   },
+   {
+    "org": "Los Angeles Harbor College",
+    "level": "NJCAA/JUCO",
+    "role": "cornerbacks coach",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2007 | Los Angeles Harbor JC (Cornerbacks)"
+   },
+   {
+    "org": "El Camino College",
+    "level": "NJCAA/JUCO",
+    "role": "cornerbacks coach",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2008 | El Camino JC (Cornerbacks)"
+   },
+   {
+    "org": "Mt. San Antonio College",
+    "level": "NJCAA/JUCO",
+    "role": "cornerbacks coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2009 | Mt. San Antonio JC (Cornerbacks)"
+   },
+   {
+    "org": "University of Nevada",
+    "level": "NCAA D-I FBS",
+    "role": "defensive quality control coach",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2010 | Nevada (Quality Control / LBs)"
+   },
+   {
+    "org": "University of Washington",
+    "level": "NCAA D-I FBS",
+    "role": "graduate assistant",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2011-12 | Washington (Grad. Assistant)"
+   },
+   {
+    "org": "San Jose State University",
+    "level": "NCAA D-I FBS",
+    "role": "cornerbacks coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2013 | San Jose State (Cornerbacks)"
+   },
+   {
+    "org": "San Jose State University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive backs coach / recruiting coordinator",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2014-15 | San Jose State (Secondary / Recruiting Coord.)"
+   },
+   {
+    "org": "University of Arizona",
+    "level": "NCAA D-I FBS",
+    "role": "cornerbacks coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016 | Arizona (Cornerbacks)"
+   },
+   {
+    "org": "University of Nebraska",
+    "level": "NCAA D-I FBS",
+    "role": "cornerbacks coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017 | Nebraska (Cornerbacks)"
+   },
+   {
+    "org": "University of Oregon",
+    "level": "NCAA D-I FBS",
+    "role": "cornerbacks coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018-19 | Oregon (Cornerbacks)"
+   },
+   {
+    "org": "University of Southern California",
+    "level": "NCAA D-I FBS",
+    "role": "defensive passing game coordinator / cornerbacks",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2020-21 | USC (Defensive Pass Game Coord. / CBs)"
+   },
+   {
+    "org": "University of Southern California",
+    "level": "NCAA D-I FBS",
+    "role": "interim head coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2021 | USC (Interim Head Coach)"
+   },
+   {
+    "org": "University of Southern California",
+    "level": "NCAA D-I FBS",
+    "role": "defensive passing game coordinator / defensive backs",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022-23 - USC (Defensive Pass Game Coord. / DBs)"
+   },
+   {
+    "org": "University of Georgia",
+    "level": "NCAA D-I FBS",
+    "role": "defensive backs coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024 | Georgia (Defensive Backs)"
+   },
+   {
+    "org": "University of Georgia",
+    "level": "NCAA D-I FBS",
+    "role": "Associate Head Coach - Defensive Backs",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2025 - present | Georgia (Assoc. HC / Defensive Backs)"
    }
   ],
-  "notes": "Named UGA DB coach in December 2023; first season 2024. Served as USC interim head coach for remainder of 2021."
+  "notes": "AF2 playing years conflict: text says Dorados 2007 and Twisters 2008; table says 2006-07. Text years used. Promoted to USC assistant head coach in 2021."
  }
 ]

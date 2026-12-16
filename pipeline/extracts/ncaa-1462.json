@@ -9,42 +9,64 @@
   "alma_mater": "Alfred University",
   "stints": [
    {
-    "org": "Wingate University",
-    "level": "NCAA D-II",
-    "role": "Head Football Coach",
-    "sport": "football",
-    "start_year": 2024,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Rashaan Jordan was named the Wingate head football coach prior to the 2024 season"
-   },
-   {
-    "org": "Wingate University",
-    "level": "NCAA D-II",
-    "role": "Defensive Coordinator",
-    "sport": "football",
-    "start_year": 2013,
-    "end_year": 2023,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "Jordan returned to the Bulldog family as the defensive coordinator in December of 2012"
-   },
-   {
-    "org": "SUNY Brockport",
+    "org": "Alfred University",
     "level": "NCAA D-III",
-    "role": "Assistant Coach",
+    "role": "tailback",
     "sport": "football",
     "start_year": null,
-    "end_year": null,
+    "end_year": 1994,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "A tailback at Alfred, Jordan was an honorable mention All-American"
+   },
+   {
+    "org": "Alfred University",
+    "level": "NCAA D-III",
+    "role": "running backs coach",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1995,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "before working on the football coaching staffs at Cornell and SUNY Brockport"
+    "evidence": "Jordan spent one year as running backs coach for the Saxons"
+   },
+   {
+    "org": "University at Buffalo",
+    "level": "NCAA D-I FBS",
+    "role": "restricted earnings assistant coach (defensive backs)",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spent four years as restricted earnings assistant coach (defensive backs) at the University of Buffalo"
+   },
+   {
+    "org": "University at Buffalo",
+    "level": "NCAA D-I FBS",
+    "role": "outside linebackers coach",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Jordan was a full-time outside linebackers coach at the University of Buffalo"
+   },
+   {
+    "org": "Wingate University",
+    "level": "NCAA D-II",
+    "role": "defensive coordinator, assistant head coach, linebacker coach",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jordan spent seven years as Wingate’s defensive coordinator (2001-08)"
    },
    {
     "org": "Cornell University",
     "level": "NCAA D-I FCS",
-    "role": "Linebackers Coach",
+    "role": "linebacker coach",
     "sport": "football",
     "start_year": 2008,
     "end_year": null,
@@ -53,62 +75,40 @@
     "evidence": "Jordan joined the Cornell football coaching staff in the spring of 2008"
    },
    {
+    "org": "SUNY Brockport",
+    "level": "NCAA D-III",
+    "role": "football coaching staff",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "before working on the football coaching staffs at Cornell and SUNY Brockport"
+   },
+   {
     "org": "Wingate University",
     "level": "NCAA D-II",
-    "role": "Defensive Coordinator / Assistant Head Coach / Linebackers Coach",
+    "role": "defensive coordinator",
     "sport": "football",
-    "start_year": 2001,
-    "end_year": 2007,
+    "start_year": 2012,
+    "end_year": 2023,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "Jordan spent seven years as Wingate’s defensive coordinator (2001-08)"
+    "years_explicit": true,
+    "evidence": "Jordan returned to the Bulldog family as the defensive coordinator in December of 2012"
    },
    {
-    "org": "University at Buffalo",
-    "level": "NCAA D-I FBS",
-    "role": "Outside Linebackers Coach",
+    "org": "Wingate University",
+    "level": "NCAA D-II",
+    "role": "head football coach",
     "sport": "football",
-    "start_year": null,
+    "start_year": 2024,
     "end_year": null,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "Jordan was a full-time outside linebackers coach at the University of Buffalo"
-   },
-   {
-    "org": "University at Buffalo",
-    "level": "NCAA D-I FBS",
-    "role": "Restricted Earnings Assistant Coach (Defensive Backs)",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "Jordan spent four years as restricted earnings assistant coach (defensive backs) at the University of Buffalo"
-   },
-   {
-    "org": "Alfred University",
-    "level": "NCAA D-III",
-    "role": "Running Backs Coach",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "after one year as the running backs coach at Alfred"
-   },
-   {
-    "org": "Alfred University",
-    "level": "NCAA D-III",
-    "role": "Tailback",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": true,
-    "years_explicit": false,
-    "evidence": "Jordan is the Saxons’ single-season rushing leader"
+    "years_explicit": true,
+    "evidence": "named the Wingate head football coach prior to the 2024 season"
    }
   ],
-  "notes": "Bundle header lists Wingate as NCAA D-III, but bio describes NCAA D2 playoffs/SAC (D-II). Bio text truncated at end. Second DC stint years derived from '18 seasons' total as DC (7 + 11). Years for Cornell end, SUNY Brockport, Buffalo and Alfred stints not given."
+  "notes": "Buffalo years derived: 1 year Alfred RB coach after 1994 playing career, 4 years restricted earnings, then full-time before joining Wingate in 2001; Buffalo was in transition from I-AA to I-A in that era. Cornell and Brockport end years unknown. Returned to Wingate Dec 2012, DC through 2023."
  },
  {
   "name": "Mike Long",
@@ -117,12 +117,34 @@
   "bio_url": "https://wingatebulldogs.com/sports/football/roster/coaches/mike-long/3830",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "James Madison University",
   "stints": [
+   {
+    "org": "James Madison University",
+    "level": "NCAA D-I FCS",
+    "role": "offensive guard",
+    "sport": "football",
+    "start_year": 1991,
+    "end_year": 1994,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Long earned four varsity letters as an offensive guard for the Dukes"
+   },
+   {
+    "org": "Lehigh University",
+    "level": "NCAA D-I FCS",
+    "role": "assistant offensive line coach, assistant recruiting coordinator, head JV coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Long served as assistant offensive line coach and assistant recruiting coordinator at Lehigh"
+   },
    {
     "org": "Wingate University",
     "level": "NCAA D-II",
-    "role": "Offensive Coordinator / Assistant Head Coach / Quarterbacks Coach",
+    "role": "offensive coordinator, assistant head coach, quarterbacks coach",
     "sport": "football",
     "start_year": 2001,
     "end_year": null,
@@ -131,7 +153,7 @@
     "evidence": "is entering his 20th season as Wingate’s offensive coordinator in 2020"
    }
   ],
-  "notes": "Bio is stale (written for 2020 season) and truncated; current header title is OC/TE Coach. Also assistant head coach, QB coach, community service coordinator and camp director per bio; coached offensive line in 2012."
+  "notes": "JMU playing years derived from four letters ending with 1994 senior season. Bio dated 2020; Wingate start derived (20th season in 2020). Lehigh start year not stated. Severn School Hall of Fame inductee (2011)."
  },
  {
   "name": "Travis Knight",

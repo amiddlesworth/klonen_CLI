@@ -1,6 +1,6 @@
 [
  {
-  "name": "Curt  Wiese",
+  "name": "Curt Wiese",
   "program_id": "ncaa-427",
   "current_title": "Head Coach",
   "bio_url": "https://umdbulldogs.com/sports/football/roster/coaches/curt-wiese/1406",
@@ -9,31 +9,42 @@
   "alma_mater": "Minnesota State University, Mankato",
   "stints": [
    {
-    "org": "University of Minnesota Duluth",
+    "org": "Minnesota State University, Mankato",
     "level": "NCAA D-II",
-    "role": "Head Coach",
+    "role": "player",
     "sport": "football",
-    "start_year": 2013,
+    "start_year": 1995,
+    "end_year": 1997,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "After three seasons at Minnesota State University-Mankato (1995-97)"
+   },
+   {
+    "org": "University of Wisconsin-Stevens Point",
+    "level": "NCAA D-III",
+    "role": "quarterback",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 1998,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "as a senior in 1998, he quarterbacked the Pointers"
+   },
+   {
+    "org": "University of Wisconsin-Eau Claire",
+    "level": "NCAA D-III",
+    "role": "graduate assistant (tight ends, offensive line)",
+    "sport": "football",
+    "start_year": null,
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Wiese's rookie-go-around (2013) included an 11-2 mark in all games"
-   },
-   {
-    "org": "University of Minnesota Duluth",
-    "level": "NCAA D-II",
-    "role": "Offensive Coordinator",
-    "sport": "football",
-    "start_year": 2008,
-    "end_year": 2012,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Since Wiese's arrival at UMD in February 2008"
+    "evidence": "Wiese worked as a graduate assistant at the University of Wisconsin-Eau Claire, tutoring the tight ends for two years"
    },
    {
     "org": "Marietta College",
     "level": "NCAA D-III",
-    "role": "Offensive Coordinator",
+    "role": "offensive coordinator",
     "sport": "football",
     "start_year": 2003,
     "end_year": 2007,
@@ -49,44 +60,33 @@
     "start_year": 2006,
     "end_year": 2007,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "two years of employment as the head coach at NCAA Division III member Marietta College (Ohio)"
+    "years_explicit": true,
+    "evidence": "2006 Marietta College 6-4"
    },
    {
-    "org": "University of Wisconsin-Eau Claire",
-    "level": "NCAA D-III",
-    "role": "Graduate assistant (tight ends, offensive line)",
+    "org": "University of Minnesota Duluth",
+    "level": "NCAA D-II",
+    "role": "offensive coordinator",
     "sport": "football",
-    "start_year": null,
+    "start_year": 2008,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Since Wiese's arrival at UMD in February 2008"
+   },
+   {
+    "org": "University of Minnesota Duluth",
+    "level": "NCAA D-II",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2013,
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Wiese worked as a graduate assistant at the University of Wisconsin-Eau Claire"
-   },
-   {
-    "org": "Minnesota State University, Mankato",
-    "level": "NCAA D-II",
-    "role": "Player",
-    "sport": "football",
-    "start_year": 1995,
-    "end_year": 1997,
-    "as_player": true,
-    "years_explicit": true,
-    "evidence": "After three seasons at Minnesota State University-Mankato (1995-97)"
-   },
-   {
-    "org": "University of Wisconsin-Stevens Point",
-    "level": "NCAA D-III",
-    "role": "Quarterback",
-    "sport": "football",
-    "start_year": 1998,
-    "end_year": 1998,
-    "as_player": true,
-    "years_explicit": true,
-    "evidence": "as a senior in 1998, he quarterbacked the Pointers"
+    "evidence": "taking over as UMD's sixth head coach on Dec. 21, 2012"
    }
   ],
-  "notes": "Named UMD head coach Dec. 21, 2012 (first season 2013). Marietta head coach years from coaching record table (2006, 2007). Header lists program as NCAA Division III but bio describes UMD as NCAA Division II (NSIC). Bio truncated in scrape."
+  "notes": "Marietta OC role (five years) continued while head coach 2006-07; OC end year 2007 from five-year span. Named UMD head coach Dec. 21, 2012; first season 2013. Eau Claire GA years not stated (master's 2002). B.A. Minnesota State-Mankato 2000."
  },
  {
   "name": "Chase Vogler",

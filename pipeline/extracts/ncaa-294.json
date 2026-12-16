@@ -9,37 +9,114 @@
   "alma_mater": null,
   "stints": [
    {
+    "org": "Bishop Kelly High School (Boise, Idaho)",
+    "level": "high school",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Hawkins compiled a 40-0 record as a starter at Bishop Kelly High School"
+   },
+   {
+    "org": "University of Colorado",
+    "level": "NCAA D-I FBS",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "before continuing his playing career at Colorado"
+   },
+   {
+    "org": "Stockholm Mean Machines",
+    "level": "other",
+    "role": "Player/coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Hawkins' coaching career began in 2011 as a player/coach for the Stockholm Mean Machines"
+   },
+   {
+    "org": "Bishop Kelly High School (Boise, Idaho)",
+    "level": "high school",
+    "role": "Coach (led offense)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "When he returned the U.S., he led Bishop Kelly High School (Boise, Idaho), to a 9-2 record"
+   },
+   {
+    "org": "Elite 11/The Opening",
+    "level": "other",
+    "role": "Quarterback coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "as the quarterback coach for Elite 11/The Opening"
+   },
+   {
+    "org": "Ohio State University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive staff (helped develop wide receivers, running backs and quarterbacks)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "helped develop Ohio State's wide receivers, running backs and quarterbacks"
+   },
+   {
+    "org": "Westview High School (Beaverton, Ore.)",
+    "level": "high school",
+    "role": "Offensive coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Hawkins led Westview High School's offense as its coordinator"
+   },
+   {
+    "org": "Team USA (National Team)",
+    "level": "other",
+    "role": "Quarterback coach and play caller",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "averaged 54 points a game throughout Hawkins' career as its quarterback coach and play caller"
+   },
+   {
+    "org": "Los Angeles Valley College",
+    "level": "NJCAA/JUCO",
+    "role": "Offensive coordinator and quarterbacks coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "leading Los Angeles Valley College to its best record in school history (11-0)"
+   },
+   {
     "org": "University of California, Davis",
     "level": "NCAA D-I FCS",
-    "role": "Volunteer Assistant",
+    "role": "Volunteer assistant; Assistant Director of Football Operations and Recruiting; offensive coordinator (three years)",
     "sport": "football",
     "start_year": 2017,
-    "end_year": null,
+    "end_year": 2022,
     "as_player": false,
-    "years_explicit": true,
-    "evidence": "prior to his arrival at UC Davis in 2017"
-   },
-   {
-    "org": "University of California, Davis",
-    "level": "NCAA D-I FCS",
-    "role": "Assistant Director of Football Operations and Recruiting",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "elevated to the position of Assistant Director of Football Operations and Recruiting"
-   },
-   {
-    "org": "University of California, Davis",
-    "level": "NCAA D-I FCS",
-    "role": "Offensive Coordinator",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "five seasons as a member of the UC Davis Aggie coaching staff, and three years as the offensive coordinator"
+    "years_explicit": false,
+    "evidence": "Hawkins came to the Bengals after serving five seasons as a member of the UC Davis Aggie coaching staff"
    },
    {
     "org": "Idaho State University",
@@ -53,7 +130,7 @@
     "evidence": "His first year at the helm of the Bengal program 2023"
    }
   ],
-  "notes": "Named Idaho State head coach in winter of 2022; first season 2023. UC Davis tenure 2017 through 2022 (five seasons, three as OC); exact years per role not stated. Mentions unspecified youth, high school, professional and international coaching before UC Davis. Bundle header lists program as D-III but bio places Idaho State in FCS Big Sky."
+  "notes": "Named ISU head coach in winter of 2022; first season 2023. Arrived at UC Davis in 2017 (five seasons, last three as OC); UC Davis end year inferred from hire. LAVC end year inferred from UC Davis arrival in 2017. Ordering of early stints (Ohio State, Westview, Team USA, Elite 11) approximate; no years given. Alma mater not explicitly stated (played at Colorado)."
  },
  {
   "name": "Buddy  Blevins",

@@ -9,6 +9,17 @@
   "alma_mater": "Bowie State University",
   "stints": [
    {
+    "org": "Pop Warner",
+    "level": "other",
+    "role": "youth coach (as a teen)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "his exposure to coaching Pop Warner as a teen alongside his father and uncle"
+   },
+   {
     "org": "Bowie State University",
     "level": "NCAA D-II",
     "role": "tight end",
@@ -16,18 +27,18 @@
     "start_year": null,
     "end_year": null,
     "as_player": true,
-    "years_explicit": false,
-    "evidence": "hanging up his cleats as an All-CIAA Conference tight end at Bowie State University"
+    "years_explicit": true,
+    "evidence": "an All-CIAA Conference tight end at Bowie State University"
    },
    {
     "org": "Bowie State University",
     "level": "NCAA D-II",
-    "role": "running back coach and special teams coordinator",
+    "role": "Running Backs Coach / Special Teams Coordinator",
     "sport": "football",
     "start_year": null,
     "end_year": null,
     "as_player": false,
-    "years_explicit": false,
+    "years_explicit": true,
     "evidence": "he started his collegiate coaching career as a running back coach and special teams coordinator"
    },
    {
@@ -39,29 +50,29 @@
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "In 2004, he had the opportunity to develop his career in Division I FCS football"
+    "evidence": "first at Texas Southern University and later at Prairie View A&M University"
    },
    {
     "org": "Prairie View A&M University",
     "level": "NCAA D-I FCS",
-    "role": "running backs coach",
+    "role": "Running Backs Coach",
     "sport": "football",
     "start_year": null,
     "end_year": 2008,
     "as_player": false,
-    "years_explicit": false,
+    "years_explicit": true,
     "evidence": "As the running backs coach, Wilson helped lead the Panthers' offense to their most successful season ever"
    },
    {
     "org": "Bowie State University",
     "level": "NCAA D-II",
-    "role": "head coach",
+    "role": "Head Coach",
     "sport": "football",
     "start_year": 2009,
     "end_year": 2021,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "In 2009, Wilson had the unique opportunity to begin his head coaching era at his Alma Mater, Bowie State University"
+    "evidence": "begin his head coaching era at his Alma Mater, Bowie State University"
    },
    {
     "org": "St. Louis Rams",
@@ -83,12 +94,12 @@
     "end_year": 2019,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Selected to the Bill Walsh Minority NFL Internship Program 2019 (New York Jets)"
+    "evidence": "Selected to the Bill Walsh Minority NFL Internship Program 2019 (New York Jets) and 2013 (St. Louis Rams)"
    },
    {
     "org": "HBCU Legacy Bowl",
     "level": "other",
-    "role": "co-head coach",
+    "role": "Co-Head Coach",
     "sport": "football",
     "start_year": 2022,
     "end_year": 2022,
@@ -99,7 +110,7 @@
    {
     "org": "Morgan State University",
     "level": "NCAA D-I FCS",
-    "role": "head coach",
+    "role": "Head Coach",
     "sport": "football",
     "start_year": 2022,
     "end_year": null,
@@ -108,7 +119,7 @@
     "evidence": "In June of 2022, Coach Wilson was named the 23rd head football coach at Morgan State University"
    }
   ],
-  "notes": "Coached Pop Warner as a teen with father and uncle (not included). Texas Southern role not stated; Texas Southern/Prairie View five years total from 2004. Bowie State end year derived from Morgan State hire in June 2022. Bio truncated."
+  "notes": "Bowie State playing/assistant years not given. Five years in SWAC from 2004 split between Texas Southern and Prairie View (2008 season at PVAMU); exact split unknown. Bowie State head coach end 2021 derived (last season before June 2022 Morgan State hire)."
  },
  {
   "name": "Antone' Sewell",

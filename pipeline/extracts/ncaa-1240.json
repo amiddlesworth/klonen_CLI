@@ -6,7 +6,7 @@
   "bio_url": "https://www.msumdragons.com/sports/football/roster/coaches/steve-laqua/1338",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "North Dakota State University",
   "stints": [
    {
     "org": "Minnesota State University Moorhead",
@@ -17,7 +17,7 @@
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "being named to the post in the spring of 2011"
+    "evidence": "Laqua is the 17th coach in Dragon history, being named to the post in the spring of 2011"
    },
    {
     "org": "Fargo Shanley High School",
@@ -29,9 +29,64 @@
     "as_player": false,
     "years_explicit": false,
     "evidence": "turning around the Fargo Shanley High School program as its head coach for four seasons"
+   },
+   {
+    "org": "North Dakota State University",
+    "level": "NCAA D-I FCS",
+    "role": "Running Backs, Tight Ends and Punt Team Coach; academic coordinator",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Running Backs, Tight Ends and Punt Team Coach at North Dakota State from January 2005-March 2007"
+   },
+   {
+    "org": "University of Minnesota Crookston",
+    "level": "NCAA D-II",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "For the 2004 season, Laqua was the Minnesota Crookston Golden Eagles' Offensive Coordinator"
+   },
+   {
+    "org": "St. Olaf College",
+    "level": "NCAA D-III",
+    "role": "Outside Linebackers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "one season at St. Olaf College, in Northfield, Minn., where he was the Outside Linebackers Coach"
+   },
+   {
+    "org": "North Dakota State University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant Coach (tight ends)",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "his first stint at NDSU as a Graduate Assistant Coach for tight ends in 2002-03"
+   },
+   {
+    "org": "North Dakota State University",
+    "level": "NCAA D-II",
+    "role": "Safety",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Laqua had a decorated career at North Dakota State as a Division II student-athlete, playing safety for the Bison"
    }
   ],
-  "notes": "Bio text is truncated mid-sentence. Shanley years derived from four seasons before 2011 hire. Alma mater not stated. Bundle header lists MSUM as NCAA Division III; it competes in NCAA Division II (NSIC), so NCAA D-II used."
+  "notes": "Shanley start 2007 derived from four seasons ending 2010 (state title in 'third year (2009)'). NDSU assistant Jan 2005-Mar 2007 mapped to 2005-2006 seasons; NDSU was transitioning to D-I then. St. Olaf year not stated. Master's from NDSU 2007."
  },
  {
   "name": "Chris Needham",

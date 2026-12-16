@@ -129,67 +129,56 @@
   "bio_url": "https://fightingfalcons.com/sports/football/roster/coaches/brandon-lemon/1001",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Salisbury University",
   "stints": [
    {
     "org": "Fairmont State University",
     "level": "NCAA D-II",
-    "role": "Offensive Coordinator / Wide Receivers",
+    "role": "Offensive Coordinator and Wide Receivers Coach",
     "sport": "football",
-    "start_year": 2024,
+    "start_year": null,
     "end_year": null,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "Brandon Lemon enters his third season at Fairmont State"
+    "years_explicit": true,
+    "evidence": "Brandon Lemon enters his third season at Fairmont State as the Falcons' Offensive Coordinator and Wide Receivers Coach."
    },
    {
     "org": "Utica University",
     "level": "NCAA D-III",
-    "role": "special teams coordinator, recruiting coordinator, cornerbacks coach",
+    "role": "Special Teams Coordinator, Recruiting Coordinator, Cornerbacks Coach",
     "sport": "football",
-    "start_year": 2023,
-    "end_year": 2023,
+    "start_year": null,
+    "end_year": null,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "At his most recent coaching stop at Utica University, Lemon served as the special teams coordinator"
+    "years_explicit": true,
+    "evidence": "At his most recent coaching stop at Utica University, Lemon served as the special teams coordinator, recruiting coordinator, cornerbacks Coach"
    },
    {
     "org": "Charleston Southern University",
     "level": "NCAA D-I FCS",
-    "role": "wide receivers coach",
+    "role": "Wide Receivers Coach; Pass Game Coordinator",
     "sport": "football",
     "start_year": 2021,
-    "end_year": 2021,
+    "end_year": 2022,
     "as_player": false,
     "years_explicit": true,
     "evidence": "Lemon joined Autry Denson’s coaching staff in 2021 as wide receivers coach for the Buccaneers"
    },
    {
-    "org": "Charleston Southern University",
-    "level": "NCAA D-I FCS",
-    "role": "pass game coordinator",
-    "sport": "football",
-    "start_year": 2022,
-    "end_year": 2022,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "before being promoted to pass game coordinator after the season"
-   },
-   {
     "org": "Lehigh University",
     "level": "NCAA D-I FCS",
-    "role": "wide receivers coach",
+    "role": "Wide Receivers Coach",
     "sport": "football",
     "start_year": 2019,
     "end_year": 2020,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "Lemon served as the wide receivers coach at Lehigh University"
+    "evidence": "Lemon served as the wide receivers coach at Lehigh University. During those two seasons"
    },
    {
     "org": "University of Notre Dame",
     "level": "NCAA D-I FBS",
-    "role": "offensive analyst; wide receiver graduate assistant",
+    "role": "Offensive Analyst; Wide Receiver Graduate Assistant",
     "sport": "football",
     "start_year": 2017,
     "end_year": 2018,
@@ -200,38 +189,60 @@
    {
     "org": "University of New Haven",
     "level": "NCAA D-II",
-    "role": "wide receivers coach",
+    "role": "Wide Receivers Coach",
     "sport": "football",
     "start_year": 2016,
     "end_year": 2016,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "spent the 2016 season as the wide receivers coach at the University of New Haven"
+    "evidence": "Lemon spent the 2016 season as the wide receivers coach at the University of New Haven"
    },
    {
     "org": "St. Lawrence University",
     "level": "NCAA D-III",
-    "role": "graduate assistant (wide receivers)",
+    "role": "Graduate Assistant (Wide Receivers)",
     "sport": "football",
     "start_year": 2014,
     "end_year": 2015,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "two seasons as a graduate assistant responsible for coaching the wide receivers at St. Lawrence University"
+    "evidence": "Lemon spent two seasons as a graduate assistant responsible for coaching the wide receivers at St. Lawrence University"
    },
    {
     "org": "Methodist University",
     "level": "NCAA D-III",
-    "role": "cornerbacks coach",
+    "role": "Cornerbacks Coach",
     "sport": "football",
     "start_year": 2013,
     "end_year": 2013,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "began his college coaching career at Methodist University in Fayetteville, N.C. in 2013"
+    "evidence": "Lemon began his college coaching career at Methodist University in Fayetteville, N.C. in 2013."
+   },
+   {
+    "org": "U.S. National Team (U-17)",
+    "level": "other",
+    "role": "Offensive Coordinator/Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Offensive Coordinator/Quarterbacks Coach for the U-17 team who beat Team Mexico 51-7 in the 2020 International Bowl"
+   },
+   {
+    "org": "Salisbury University",
+    "level": "NCAA D-III",
+    "role": "Player (four-year letter winner)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Lemon was a four-year letter winner at Salisbury University in Maryland under coach Sherman Wood"
    }
   ],
-  "notes": "Bio text truncated. Utica year inferred between Charleston Southern (2021-22) and Fairmont (2024); Lehigh, Notre Dame and St. Lawrence years derived from two-season counts. Non-coaching DEI committee role at Lehigh not recorded as a stint."
+  "notes": "No current year given, so Fairmont State and Utica years left null. Lehigh (two seasons incl. 2019, before 2021 Charleston Southern), Notre Dame (2017 and 2018 seasons) and St. Lawrence (two seasons incl. 2015) years derived. Graduated Salisbury 2012 (sociology); Arundel HS 2007. Lehigh DEI committee roles not stints."
  },
  {
   "name": "Justice Lucas",

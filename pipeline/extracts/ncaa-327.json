@@ -13,7 +13,7 @@
     "level": "NCAA D-I FBS",
     "role": "Quarterback",
     "sport": "football",
-    "start_year": 2010,
+    "start_year": null,
     "end_year": 2012,
     "as_player": true,
     "years_explicit": false,
@@ -28,7 +28,7 @@
     "end_year": 2014,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2014: K-State (Assistant Director of Recruiting/Defensive Quality Control)"
+    "evidence": "K-State (Assistant Director of Recruiting/Defensive Quality Control)"
    },
    {
     "org": "Kansas State University",
@@ -39,7 +39,7 @@
     "end_year": 2015,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2015: K-State (Offensive Graduate Assistant)"
+    "evidence": "K-State (Offensive Graduate Assistant)"
    },
    {
     "org": "University of Northern Iowa",
@@ -50,7 +50,7 @@
     "end_year": 2016,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2016: Northern Iowa (Quarterbacks)"
+    "evidence": "Northern Iowa (Quarterbacks)"
    },
    {
     "org": "Kansas State University",
@@ -61,7 +61,7 @@
     "end_year": 2017,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2017: K-State (Quarterbacks)"
+    "evidence": "He came back to Manhattan to serve as the quarterbacks coach in 2017 through 2021"
    },
    {
     "org": "Kansas State University",
@@ -72,7 +72,7 @@
     "end_year": 2018,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2018: K-State (Co-Offensive Coordinator/Quarterbacks)"
+    "evidence": "K-State (Co-Offensive Coordinator/Quarterbacks)"
    },
    {
     "org": "Kansas State University",
@@ -83,7 +83,7 @@
     "end_year": 2021,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2019-21: K-State (Quarterbacks)"
+    "evidence": "K-State (Quarterbacks)"
    },
    {
     "org": "Kansas State University",
@@ -94,7 +94,7 @@
     "end_year": 2023,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2022-23: K-State (Offensive Coordinator/Quarterbacks)"
+    "evidence": "K-State (Offensive Coordinator/Quarterbacks)"
    },
    {
     "org": "Texas A&M University",
@@ -105,7 +105,7 @@
     "end_year": 2025,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2024-25: Texas A&M (Offensive Coordinator/Quarterbacks)"
+    "evidence": "Texas A&M (Offensive Coordinator/Quarterbacks)"
    },
    {
     "org": "Kansas State University",
@@ -116,10 +116,10 @@
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2026: K-State (Head Coach)"
+    "evidence": "K-State (Head Coach)"
    }
   ],
-  "notes": "Program header lists NCAA Division III, but Kansas State is FBS (bio: 'sixth-youngest head coach in the FBS'). Playing start year 2010 inferred from bowl list marked as player. Bio text truncated."
+  "notes": "Played QB at K-State (2012 Johnny Unitas Award winner; started 2011-2012); playing start year not stated. Master's from K-State 2019."
  },
  {
   "name": "Thad Ward",
@@ -131,6 +131,28 @@
   "alma_mater": "University of Central Florida",
   "stints": [
    {
+    "org": "Coffeyville Community College",
+    "level": "NJCAA/JUCO",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He went to UCF after spending two seasons at Coffeyville Community College."
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2001,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Ward played three seasons at UCF from 1999 to 2001."
+   },
+   {
     "org": "Florida A&M University",
     "level": "NCAA D-I FCS",
     "role": "Graduate Assistant",
@@ -139,7 +161,7 @@
     "end_year": 2002,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2002: Florida A&M (Graduate Assistant)"
+    "evidence": "Florida A&M (Graduate Assistant)"
    },
    {
     "org": "Tallahassee Rickards High School",
@@ -150,7 +172,7 @@
     "end_year": 2004,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2003-04: Tallahassee Rickards High School (Wide Receivers/Defensive Backs/Interim Head Coach [2004])"
+    "evidence": "Tallahassee Rickards High School (Wide Receivers/Defensive Backs/Interim Head Coach [2004])"
    },
    {
     "org": "Western Illinois University",
@@ -161,7 +183,7 @@
     "end_year": 2010,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2005-10: Western Illinois (Running Backs)"
+    "evidence": "Western Illinois (Running Backs)"
    },
    {
     "org": "Gardner-Webb University",
@@ -172,7 +194,7 @@
     "end_year": 2011,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2011: Gardner-Webb (Wide Receivers/Passing Game Coordinator)"
+    "evidence": "Gardner-Webb (Wide Receivers/Passing Game Coordinator)"
    },
    {
     "org": "Western Michigan University",
@@ -183,7 +205,7 @@
     "end_year": 2012,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2012: Western Michigan (Wide Receivers)"
+    "evidence": "Western Michigan (Wide Receivers)"
    },
    {
     "org": "Northern Illinois University",
@@ -194,7 +216,7 @@
     "end_year": 2015,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2013-15: Northern Illinois (Wide Receivers)"
+    "evidence": "Northern Illinois (Wide Receivers)"
    },
    {
     "org": "University of Illinois",
@@ -205,7 +227,7 @@
     "end_year": 2018,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2016-18: Illinois (Running Backs)"
+    "evidence": "tutored the Illini running backs from 2016 through 2018"
    },
    {
     "org": "Temple University",
@@ -216,7 +238,7 @@
     "end_year": 2021,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2019-21: Temple (Passing Game Coordinator/Wide Receivers)"
+    "evidence": "Temple (Passing Game Coordinator/Wide Receivers)"
    },
    {
     "org": "Kansas State University",
@@ -227,7 +249,7 @@
     "end_year": 2022,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2022: K-State (Wide Receivers)"
+    "evidence": "K-State (Wide Receivers)"
    },
    {
     "org": "University of Illinois",
@@ -238,7 +260,7 @@
     "end_year": 2023,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2023: Illinois (Running Backs)"
+    "evidence": "during the first season of his second tenure in 2023"
    },
    {
     "org": "University of Illinois",
@@ -249,7 +271,7 @@
     "end_year": 2025,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2024-25: Illinois (Assistant Head Coach/Running Backs)"
+    "evidence": "Illinois (Assistant Head Coach/Running Backs)"
    },
    {
     "org": "Kansas State University",
@@ -260,10 +282,10 @@
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2026: K-State (Associate Head Coach/Wide Receivers)"
+    "evidence": "K-State (Associate Head Coach/Wide Receivers)"
    }
   ],
-  "notes": "No playing career mentioned. Bio text truncated."
+  "notes": "Coffeyville CC playing years not stated (two seasons before UCF)."
  },
  {
   "name": "Jordan Peterson",
@@ -516,7 +538,7 @@
     "end_year": 2002,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2002: Wyoming (Graduate Assistant/Video Coordinator)"
+    "evidence": "Wyoming (Graduate Assistant/Video Coordinator)"
    },
    {
     "org": "Loras College",
@@ -527,7 +549,7 @@
     "end_year": 2004,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2003-04: Loras College (Defensive Backs)"
+    "evidence": "Johnson worked with the Duhawk defensive backs in 2003, 2004 and 2006"
    },
    {
     "org": "Loras College",
@@ -538,7 +560,7 @@
     "end_year": 2005,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2005: Loras College (Wide Receivers)"
+    "evidence": "Loras College (Wide Receivers)"
    },
    {
     "org": "Loras College",
@@ -549,7 +571,7 @@
     "end_year": 2006,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2006: Loras College (Defensive Backs)"
+    "evidence": "Johnson worked with the Duhawk defensive backs in 2003, 2004 and 2006"
    },
    {
     "org": "University of Northern Iowa",
@@ -560,7 +582,7 @@
     "end_year": 2008,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2007-08: Northern Iowa (Video Coordinator/Assistant Defensive Backs)"
+    "evidence": "Northern Iowa (Video Coordinator/Assistant Defensive Backs)"
    },
    {
     "org": "University of Northern Iowa",
@@ -571,7 +593,7 @@
     "end_year": 2012,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2009-12: Northern Iowa (Defensive Backs/Recruiting Coordinator)"
+    "evidence": "Northern Iowa (Defensive Backs/Recruiting Coordinator)"
    },
    {
     "org": "University of Northern Iowa",
@@ -582,7 +604,7 @@
     "end_year": 2016,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2013-16: Northern Iowa (Defensive Coordinator/Linebackers)"
+    "evidence": "Northern Iowa (Defensive Coordinator/Linebackers)"
    },
    {
     "org": "University of Northern Iowa",
@@ -593,7 +615,7 @@
     "end_year": 2021,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2017-21: Northern Iowa (Defensive Coordinator/Defensive Backs)"
+    "evidence": "Northern Iowa (Defensive Coordinator/Defensive Backs)"
    },
    {
     "org": "Kent State University",
@@ -604,7 +626,7 @@
     "end_year": 2022,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2022: Kent State (Defensive Coordinator)"
+    "evidence": "Kent State (Defensive Coordinator)"
    },
    {
     "org": "University of Northern Iowa",
@@ -615,7 +637,7 @@
     "end_year": 2023,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2023: Northern Iowa (Defensive Coordinator)"
+    "evidence": "Northern Iowa (Defensive Coordinator)"
    },
    {
     "org": "Louisiana Tech University",
@@ -626,7 +648,7 @@
     "end_year": 2024,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2024: Louisiana Tech (Defensive Coordinator)"
+    "evidence": "Louisiana Tech (Defensive Coordinator)"
    },
    {
     "org": "Coastal Carolina University",
@@ -637,7 +659,7 @@
     "end_year": 2025,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2025: Coastal Carolina (Defensive Coordinator/Interim Head Coach)"
+    "evidence": "Coastal Carolina (Defensive Coordinator/Interim Head Coach)"
    },
    {
     "org": "Kansas State University",
@@ -648,10 +670,10 @@
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2026: K-State (Defensive Backs)"
+    "evidence": "K-State (Defensive Backs)"
    }
   ],
-  "notes": "Table lists UNI DC from 2013; narrative says DC at Northern Iowa 2014-2021. Master's from Loras College 2005. Bio text truncated."
+  "notes": "Bio text says DC at UNI 2014-2021 but also debut as DC in 2013; staff list shows DC from 2013. Master's from Loras 2005."
  },
  {
   "name": "Brian Lepak",
@@ -663,15 +685,26 @@
   "alma_mater": "University of Oklahoma",
   "stints": [
    {
+    "org": "Colorado State University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Lepak was an offensive lineman for two seasons at Colorado State"
+   },
+   {
     "org": "University of Oklahoma",
     "level": "NCAA D-I FBS",
-    "role": "Player",
+    "role": "Offensive Lineman",
     "sport": "football",
     "start_year": 2008,
     "end_year": 2010,
     "as_player": true,
     "years_explicit": false,
-    "evidence": "2008: BCS National Championship (Oklahoma)*"
+    "evidence": "transferring to Oklahoma where he spent three years, including the 2010 Big 12 Championship season"
    },
    {
     "org": "Indiana University",
@@ -682,7 +715,7 @@
     "end_year": 2016,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2014-16: Indiana (Offensive Graduate Assistant)"
+    "evidence": "Indiana (Offensive Graduate Assistant)"
    },
    {
     "org": "University of Oklahoma",
@@ -693,7 +726,7 @@
     "end_year": 2019,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2017-19: Oklahoma (Offensive Graduate Assistant)"
+    "evidence": "Oklahoma (Offensive Graduate Assistant)"
    },
    {
     "org": "Southern University",
@@ -704,7 +737,7 @@
     "end_year": 2020,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2020: Southern (Running Game Coordinator/Offensive Line)"
+    "evidence": "Southern (Running Game Coordinator/Offensive Line)"
    },
    {
     "org": "Kansas State University",
@@ -715,7 +748,7 @@
     "end_year": 2021,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2021: K-State (Senior Offensive Quality Control)"
+    "evidence": "K-State (Senior Offensive Quality Control)"
    },
    {
     "org": "Kansas State University",
@@ -726,7 +759,7 @@
     "end_year": 2024,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2022-24: K-State (Tight Ends)"
+    "evidence": "one he coached from 2022 through 2024"
    },
    {
     "org": "Kansas State University",
@@ -737,7 +770,7 @@
     "end_year": 2025,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2025: K-State (Offensive Line)"
+    "evidence": "K-State (Offensive Line)"
    },
    {
     "org": "Kansas State University",
@@ -748,10 +781,10 @@
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2026: K-State (Tight Ends)"
+    "evidence": "is in his sixth season overall at K-State in 2026 and fourth as the Wildcats' tight ends coach"
    }
   ],
-  "notes": "Playing years 2008-2010 inferred from postseason list marked 'As a Player'; position not stated. Law degree from Oklahoma 2014. Bio text truncated."
+  "notes": "Oklahoma playing years 2008-2010 derived from three years ending with 2010 season (postseason list marks 2008-2010 as player). Law degree OU 2014; admitted to Oklahoma Bar (non-sports)."
  },
  {
   "name": "Cory Patterson",
@@ -1066,11 +1099,11 @@
     "level": "NCAA D-I FBS",
     "role": "Player",
     "sport": "football",
-    "start_year": 1982,
+    "start_year": null,
     "end_year": 1984,
     "as_player": true,
     "years_explicit": false,
-    "evidence": "1982: Fall of Fame Bowl (Air Force)*"
+    "evidence": "A four-year letterwinner for the Falcons prior to earning his degree"
    },
    {
     "org": "United States Air Force Academy",
@@ -1081,7 +1114,7 @@
     "end_year": 1985,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "1985: Air Force (Defensive Graduate Assistant)"
+    "evidence": "Air Force (Defensive Graduate Assistant)"
    },
    {
     "org": "United States Air Force Academy",
@@ -1092,7 +1125,7 @@
     "end_year": 1989,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "1989: Air Force (Inside Linebackers)"
+    "evidence": "Air Force (Inside Linebackers)"
    },
    {
     "org": "United States Air Force Academy",
@@ -1103,7 +1136,7 @@
     "end_year": 1990,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "1990: Air Force (Outside Linebackers)"
+    "evidence": "Air Force (Outside Linebackers)"
    },
    {
     "org": "United States Air Force Academy",
@@ -1114,7 +1147,7 @@
     "end_year": 1992,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "1991-92: Air Force (Secondary)"
+    "evidence": "Air Force (Secondary)"
    },
    {
     "org": "Ohio University",
@@ -1125,7 +1158,7 @@
     "end_year": 1998,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "1995-98: Ohio (Defensive Coordinator/Defensive Backs)"
+    "evidence": "1995-98:"
    },
    {
     "org": "United States Naval Academy",
@@ -1136,7 +1169,7 @@
     "end_year": 2000,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "1999-00: Navy (Defensive Coordinator)"
+    "evidence": "Navy (Defensive Coordinator)"
    },
    {
     "org": "United States Naval Academy",
@@ -1147,7 +1180,7 @@
     "end_year": 2001,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2001: Navy (Defensive Backs)"
+    "evidence": "Navy (Defensive Backs)"
    },
    {
     "org": "Ohio University",
@@ -1158,7 +1191,7 @@
     "end_year": 2004,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2002-04: Ohio (Defensive Coordinator/Defensive Backs)"
+    "evidence": "serving as the coordinator at Ohio (2002-04)"
    },
    {
     "org": "University of Nevada",
@@ -1169,7 +1202,7 @@
     "end_year": 2006,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2005-06: Nevada (Co-Defensive Coordiantor/Safeties)"
+    "evidence": "Nevada (Co-Defensive Coordiantor/Safeties)"
    },
    {
     "org": "United States Air Force Academy",
@@ -1180,7 +1213,7 @@
     "end_year": 2007,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2007: Air Force (Defensive Coordinator/Safeties)"
+    "evidence": "Air Force (Defensive Coordinator/Safeties)"
    },
    {
     "org": "United States Air Force Academy",
@@ -1191,7 +1224,7 @@
     "end_year": 2009,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2008-09: Air Force (Defensive Coordinator/Assistant Head Coach)"
+    "evidence": "Air Force (Defensive Coordinator/Assistant Head Coach)"
    },
    {
     "org": "Texas A&M University",
@@ -1202,10 +1235,10 @@
     "end_year": 2011,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2010-11: Texas A&M (Defensive Coordinator/Assistant Head Coach)"
+    "evidence": "Texas A&M (Defensive Coordinator/Assistant Head Coach)"
    },
    {
-    "org": "Fresno State University",
+    "org": "California State University, Fresno",
     "level": "NCAA D-I FBS",
     "role": "Head Coach",
     "sport": "football",
@@ -1213,7 +1246,7 @@
     "end_year": 2016,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2012-16: Fresno State (Head Coach)"
+    "evidence": "Fresno State (Head Coach)"
    },
    {
     "org": "University of California, Berkeley",
@@ -1224,7 +1257,7 @@
     "end_year": 2017,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2017: California (Defensive Coordinator/Inside Linebackers)"
+    "evidence": "California (Defensive Coordinator/Inside Linebackers)"
    },
    {
     "org": "University of California, Berkeley",
@@ -1235,7 +1268,7 @@
     "end_year": 2019,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2018-19: California (Defensive Coordinator/Outside Linebackers)"
+    "evidence": "California (Defensive Coordinator/Outside Linebackers)"
    },
    {
     "org": "University of California, Berkeley",
@@ -1246,7 +1279,7 @@
     "end_year": 2020,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2020: California (Defensive Coordinator/Associate Head Coach/Inside Linebackers)"
+    "evidence": "California (Defensive Coordinator/Associate Head Coach/Inside Linebackers)"
    },
    {
     "org": "University of Oregon",
@@ -1257,7 +1290,7 @@
     "end_year": 2021,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2021: Oregon (Defensive Coordinator/Outside Linebackers)"
+    "evidence": "Oregon (Defensive Coordinator/Outside Linebackers)"
    },
    {
     "org": "Texas Tech University",
@@ -1268,7 +1301,7 @@
     "end_year": 2024,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2022-24: Texas Tech (Defensive Coordinator)"
+    "evidence": "Texas Tech (Defensive Coordinator)"
    },
    {
     "org": "Kansas State University",
@@ -1279,10 +1312,10 @@
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2026: K-State (Assistant Head Coach for Defense)"
+    "evidence": "K-State (Assistant Head Coach for Defense)"
    }
   ],
-  "notes": "Playing years 1982-84 inferred from postseason list marked 'As a Player'. Gaps 1986-88, 1993-94 and 2025 not explained. Bio text truncated."
+  "notes": "Air Force playing end year derived (graduated 1985; postseason 1982-84 marked as player). Seven-plus years active military duty and two years in private business (non-sports); says returned to coaching in 1994 though list starts Ohio in 1995. Interim head coach for 2011 Texas A&M bowl. MBA Regis 1992."
  },
  {
   "name": "Jordan Dove",

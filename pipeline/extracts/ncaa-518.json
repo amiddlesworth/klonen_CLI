@@ -6,18 +6,172 @@
   "bio_url": "https://ohiostatebuckeyes.com/sports/football/roster/coaches/tim-walton/2336",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "Ohio State University",
+  "alma_mater": "Ohio State",
   "stints": [
    {
-    "org": "Ohio State University",
+    "org": "The Ohio State University",
     "level": "NCAA D-I FBS",
-    "role": "co-defensive coordinator / assistant head coach / secondary coach",
+    "role": "cornerback",
     "sport": "football",
-    "start_year": 2022,
+    "start_year": null,
     "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A four-year letterwinner at Ohio State, Walton was a member of the 1993 Big Ten championship team"
+   },
+   {
+    "org": "Bowling Green State University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive graduate assistant",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1995,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "returned to Ohio State in January 2022 and currently serves as co-defensive coordinator"
+    "evidence": "Walton began his coaching career as a defensive graduate assistant at Bowling Green in 1995."
+   },
+   {
+    "org": "Bowling Green State University",
+    "level": "NCAA D-I FBS",
+    "role": "running backs coach",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He was promoted to running backs coach in 1996"
+   },
+   {
+    "org": "Chicago Bears",
+    "level": "pro/semi-pro",
+    "role": "defensive intern (summer internship)",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 1998,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "working as a defensive intern with the Chicago Bears in 1998"
+   },
+   {
+    "org": "Bowling Green State University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive backs coach",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "later moved to defensive backs coach in 1999"
+   },
+   {
+    "org": "University of Memphis",
+    "level": "NCAA D-I FBS",
+    "role": "defensive backs coach",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2001,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Walton coached the defensive backs for two seasons during his first stint at Memphis."
+   },
+   {
+    "org": "Green Bay Packers",
+    "level": "pro/semi-pro",
+    "role": "defensive intern (summer internship)",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2001,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "and the Green Bay Packers in 2001"
+   },
+   {
+    "org": "Syracuse University",
+    "level": "NCAA D-I FBS",
+    "role": "assistant coach (role not stated)",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Syracuse (2002) Walton's lone season up-state New York"
+   },
+   {
+    "org": "Louisiana State University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive backs coach",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Walton was at LSU in 2003, where his defensive backs helped the Tigers win the BCS National Championship"
+   },
+   {
+    "org": "University of Miami",
+    "level": "NCAA D-I FBS",
+    "role": "secondary coach",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Walton spent four seasons with the Miami Hurricanes and was promoted to defensive coordinator in February 2007."
+   },
+   {
+    "org": "University of Miami",
+    "level": "NCAA D-I FBS",
+    "role": "defensive coordinator",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was promoted to defensive coordinator in February 2007"
+   },
+   {
+    "org": "University of Memphis",
+    "level": "NCAA D-I FBS",
+    "role": "defensive coordinator",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Memphis (2008) In his lone season with the Tigers where he served as a defensive coordinator"
+   },
+   {
+    "org": "Detroit Lions",
+    "level": "pro/semi-pro",
+    "role": "secondary coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Detroit Lions (2009-12) Walton began his NFL coaching career with the Detroit Lions in 2009"
+   },
+   {
+    "org": "St. Louis Rams",
+    "level": "pro/semi-pro",
+    "role": "defensive coordinator",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Walton was previously the defensive coordinator for the St. Louis Rams in 2013"
+   },
+   {
+    "org": "New York Giants",
+    "level": "pro/semi-pro",
+    "role": "secondary/cornerbacks coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "three seasons with the New York Giants as secondary/cornerbacks coach from 2015-17"
    },
    {
     "org": "Jacksonville Jaguars",
@@ -31,106 +185,29 @@
     "evidence": "From 2019-21, he served as the cornerbacks coach for the Jacksonville Jaguars"
    },
    {
-    "org": "New York Giants",
-    "level": "pro/semi-pro",
-    "role": "secondary/cornerbacks coach",
+    "org": "The Ohio State University",
+    "level": "NCAA D-I FBS",
+    "role": "associate head coach / cornerbacks and secondary coach",
     "sport": "football",
-    "start_year": 2015,
-    "end_year": 2017,
+    "start_year": 2022,
+    "end_year": 2024,
     "as_player": false,
-    "years_explicit": true,
-    "evidence": "spent three seasons with the New York Giants as secondary/cornerbacks coach from 2015-17"
+    "years_explicit": false,
+    "evidence": "Walton's first season in Columbus was as associate head coach and the position coach for the cornerbacks and secondary"
    },
    {
-    "org": "St. Louis Rams",
-    "level": "pro/semi-pro",
-    "role": "defensive coordinator",
+    "org": "The Ohio State University",
+    "level": "NCAA D-I FBS",
+    "role": "Co-Defensive Coordinator / Asst. Head Coach / Secondary Coach",
     "sport": "football",
-    "start_year": 2013,
-    "end_year": 2013,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "defensive coordinator for the St. Louis Rams in 2013"
-   },
-   {
-    "org": "Detroit Lions",
-    "level": "pro/semi-pro",
-    "role": "coach (role not stated)",
-    "sport": "football",
-    "start_year": 2009,
+    "start_year": 2025,
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "beginning his NFL coaching career with the Detroit Lions in 2009"
-   },
-   {
-    "org": "University of Miami",
-    "level": "NCAA D-I FBS",
-    "role": "defensive backs coach (implied)",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "At Miami, he coached three All-Americans and two freshman All-Americans"
-   },
-   {
-    "org": "Louisiana State University",
-    "level": "NCAA D-I FBS",
-    "role": "coach (role not stated)",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "at LSU he helped the Tigers win the SEC title and BCS national championship in 2003"
-   },
-   {
-    "org": "University of Memphis",
-    "level": "NCAA D-I FBS",
-    "role": "coach (role not stated)",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "stops at Miami, LSU, Memphis, Syracuse and Bowling Green"
-   },
-   {
-    "org": "Syracuse University",
-    "level": "NCAA D-I FBS",
-    "role": "coach (role not stated)",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "stops at Miami, LSU, Memphis, Syracuse and Bowling Green"
-   },
-   {
-    "org": "Bowling Green State University",
-    "level": "NCAA D-I FBS",
-    "role": "assistant coach (both sides of the ball)",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "He began his coaching career at Bowling Green, where he worked on both sides of the ball"
-   },
-   {
-    "org": "Ohio State University",
-    "level": "NCAA D-I FBS",
-    "role": "cornerback",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": true,
-    "years_explicit": false,
-    "evidence": "A four-year letterwinner at Ohio State, Walton was a member of the 1993 Big Ten championship team"
+    "evidence": "Walton added co-defensive coordinator to his list of duties in 2025"
    }
   ],
-  "notes": "Bundle header lists Ohio State as NCAA Division III; Ohio State football is NCAA D-I FBS, used FBS. Graduate assistant in 1995 (school not explicitly stated, likely Bowling Green). LSU stint included 2003 season. Earned sociology degree 1994. Bio text truncated."
+  "notes": "Returned to Ohio State January 2022. Ohio State playing years not given as a range (1993 Big Ten title team, degree 1994). Syracuse role not stated. Miami split into secondary years and DC promotion (Feb 2007). No stint listed for 2014 or 2018."
  },
  {
   "name": "James Laurinaitis",
@@ -139,29 +216,40 @@
   "bio_url": "https://ohiostatebuckeyes.com/sports/football/roster/coaches/james-laurinaitis/2338",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "Ohio State University",
+  "alma_mater": "Ohio State",
   "stints": [
    {
-    "org": "Ohio State University",
+    "org": "The Ohio State University",
     "level": "NCAA D-I FBS",
-    "role": "linebackers coach",
+    "role": "linebacker",
     "sport": "football",
-    "start_year": 2024,
-    "end_year": null,
-    "as_player": false,
+    "start_year": 2005,
+    "end_year": 2008,
+    "as_player": true,
     "years_explicit": true,
-    "evidence": "was named OSU’s linebackers coach in February 2024 by head coach Ryan Day"
+    "evidence": "Ohio State Career Recap (2005-08)"
    },
    {
-    "org": "Ohio State University",
-    "level": "NCAA D-I FBS",
-    "role": "graduate student coach",
+    "org": "St. Louis Rams",
+    "level": "pro/semi-pro",
+    "role": "linebacker",
     "sport": "football",
-    "start_year": 2023,
-    "end_year": 2023,
-    "as_player": false,
+    "start_year": 2009,
+    "end_year": 2015,
+    "as_player": true,
     "years_explicit": true,
-    "evidence": "spent the 2023 season with the Buckeyes as a graduate student coach"
+    "evidence": "he spent seven seasons with the St. Louis Rams from 2009-15"
+   },
+   {
+    "org": "New Orleans Saints",
+    "level": "pro/semi-pro",
+    "role": "linebacker",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "before finishing with the New Orleans Saints in 2016"
    },
    {
     "org": "University of Notre Dame",
@@ -175,40 +263,29 @@
     "evidence": "He began his coaching career in 2022 as a graduate assistant at Notre Dame."
    },
    {
-    "org": "St. Louis Rams",
-    "level": "pro/semi-pro",
-    "role": "linebacker",
-    "sport": "football",
-    "start_year": 2009,
-    "end_year": 2015,
-    "as_player": true,
-    "years_explicit": true,
-    "evidence": "spent seven seasons with the St. Louis Rams from 2009-15"
-   },
-   {
-    "org": "New Orleans Saints",
-    "level": "pro/semi-pro",
-    "role": "linebacker",
-    "sport": "football",
-    "start_year": 2016,
-    "end_year": 2016,
-    "as_player": true,
-    "years_explicit": true,
-    "evidence": "finishing with the New Orleans Saints in 2016"
-   },
-   {
-    "org": "Ohio State University",
+    "org": "The Ohio State University",
     "level": "NCAA D-I FBS",
-    "role": "player",
+    "role": "graduate student coach (linebackers)",
     "sport": "football",
-    "start_year": null,
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Laurinaitis spent the 2023 season with the Buckeyes as a graduate student coach"
+   },
+   {
+    "org": "The Ohio State University",
+    "level": "NCAA D-I FBS",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2024,
     "end_year": null,
-    "as_player": true,
-    "years_explicit": false,
-    "evidence": "He played on four Big Ten championship teams"
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024-Present Ohio State Linebackers"
    }
   ],
-  "notes": "Bundle header lists Ohio State as NCAA Division III; Ohio State football is NCAA D-I FBS, used FBS. Three-time All-American at Ohio State; graduated 2009. College Football Hall of Fame 2025."
+  "notes": "Named linebackers coach February 2024. College Football Hall of Fame class announced January 2025."
  },
  {
   "name": "Billy Fessler",
@@ -217,62 +294,51 @@
   "bio_url": "https://ohiostatebuckeyes.com/sports/football/roster/coaches/billy-fessler/2342",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "Penn State University",
+  "alma_mater": "Penn State",
   "stints": [
    {
-    "org": "Ohio State University",
+    "org": "Pennsylvania State University",
     "level": "NCAA D-I FBS",
-    "role": "pass game coordinator / quarterbacks coach",
+    "role": "quarterback",
     "sport": "football",
-    "start_year": 2026,
-    "end_year": null,
-    "as_player": false,
+    "start_year": 2014,
+    "end_year": 2017,
+    "as_player": true,
     "years_explicit": true,
-    "evidence": "In 2026, he serves as Ohio State’s pass game coordinator and quarterbacks coach."
+    "evidence": "Fessler played quarterback at Penn State from 2014-17."
    },
    {
-    "org": "Ohio State University",
-    "level": "NCAA D-I FBS",
-    "role": "quarterbacks coach",
+    "org": "Slippery Rock University",
+    "level": "NCAA D-II",
+    "role": "graduate assistant and running backs coach",
     "sport": "football",
-    "start_year": 2025,
-    "end_year": 2025,
+    "start_year": 2018,
+    "end_year": 2018,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "hired by head coach Ryan Day as Ohio State’s quarterbacks coach in February 2025"
+    "evidence": "Fessler began his coaching career at Slippery Rock in 2018, where he worked as a graduate assistant and running backs coach."
    },
    {
-    "org": "Ohio State University",
+    "org": "Mississippi State University",
     "level": "NCAA D-I FBS",
-    "role": "quality control coach (quarterbacks)",
+    "role": "offensive graduate assistant",
     "sport": "football",
-    "start_year": 2024,
-    "end_year": 2024,
+    "start_year": 2019,
+    "end_year": 2019,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "spending the 2024 season on the Buckeyes’ staff as a quality control coach"
+    "evidence": "He then joined Mississippi State as a graduate assistant in 2019"
    },
    {
-    "org": "University of California, Los Angeles",
+    "org": "The Ohio State University",
     "level": "NCAA D-I FBS",
-    "role": "offensive quarterback/quarterbacks coach",
+    "role": "offensive graduate assistant",
     "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "a brief stint as offensive quarterback/quarterbacks coach at UCLA"
-   },
-   {
-    "org": "University of Akron",
-    "level": "NCAA D-I FBS",
-    "role": "offensive coordinator / quarterbacks coach",
-    "sport": "football",
-    "start_year": 2023,
-    "end_year": 2023,
+    "start_year": 2020,
+    "end_year": 2021,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "was promoted to offensive coordinator early in 2023"
+    "evidence": "2020-21 Ohio State Offensive Graduate Assistant"
    },
    {
     "org": "University of Akron",
@@ -286,51 +352,62 @@
     "evidence": "Fessler went onto serve as quarterbacks coach at Akron in 2022"
    },
    {
-    "org": "Ohio State University",
+    "org": "University of Akron",
     "level": "NCAA D-I FBS",
-    "role": "offensive graduate assistant",
+    "role": "offensive coordinator / quarterbacks coach",
     "sport": "football",
-    "start_year": 2020,
-    "end_year": 2021,
+    "start_year": 2023,
+    "end_year": 2023,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "also previously worked on Ohio State’s staff in 2020-21"
+    "evidence": "2023 Akron Offensive Coordinator / Quarterbacks"
    },
    {
-    "org": "Mississippi State University",
+    "org": "UCLA",
     "level": "NCAA D-I FBS",
-    "role": "graduate assistant",
+    "role": "offensive quarterback/quarterbacks coach",
     "sport": "football",
-    "start_year": 2019,
-    "end_year": 2019,
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "before a brief stint as offensive quarterback/quarterbacks coach at UCLA"
+   },
+   {
+    "org": "The Ohio State University",
+    "level": "NCAA D-I FBS",
+    "role": "quality control coach (quarterbacks)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "He then joined Mississippi State as a graduate assistant in 2019"
+    "evidence": "2024 Ohio State Quality Control / Quarterbacks"
    },
    {
-    "org": "Slippery Rock University",
-    "level": "NCAA D-II",
-    "role": "graduate assistant / running backs coach",
+    "org": "The Ohio State University",
+    "level": "NCAA D-I FBS",
+    "role": "quarterbacks coach",
     "sport": "football",
-    "start_year": 2018,
-    "end_year": 2018,
+    "start_year": 2025,
+    "end_year": 2025,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "began his coaching career at Slippery Rock in 2018, where he worked as a graduate assistant and running backs coach"
+    "evidence": "2025 Ohio State Quarterbacks"
    },
    {
-    "org": "Penn State University",
+    "org": "The Ohio State University",
     "level": "NCAA D-I FBS",
-    "role": "quarterback",
+    "role": "Pass Game Coordinator / Quarterbacks Coach",
     "sport": "football",
-    "start_year": 2014,
-    "end_year": 2017,
-    "as_player": true,
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
     "years_explicit": true,
-    "evidence": "Fessler played quarterback at Penn State from 2014-17"
+    "evidence": "In 2026, he serves as Ohio State's pass game coordinator and quarterbacks coach."
    }
   ],
-  "notes": "Bundle header lists Ohio State as NCAA Division III; Ohio State football is NCAA D-I FBS, used FBS. UCLA stint was brief, between Akron 2023 and return to Ohio State in 2024. Graduate of Erie Cathedral Prep. Bio text truncated."
+  "notes": "UCLA stint described as brief, after Akron OC promotion early 2023 and before returning to Ohio State in 2024; years not given. Master's degrees from Mississippi State (MBA) and Ohio State (sports coaching)."
  },
  {
   "name": "Billy Yates",

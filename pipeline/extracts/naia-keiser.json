@@ -9,15 +9,48 @@
   "alma_mater": "Robert Morris University",
   "stints": [
    {
-    "org": "Keiser University",
-    "level": "NAIA",
-    "role": "Head Coach",
+    "org": "Robert Morris University",
+    "level": "NCAA D-I FCS",
+    "role": "Running Back",
     "sport": "football",
-    "start_year": 2024,
+    "start_year": 2007,
+    "end_year": 2010,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2007-2010 – Robert Morris – Running Back"
+   },
+   {
+    "org": "Robert Morris University",
+    "level": "NCAA D-I FCS",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2012-2015 – Robert Morris – Running Backs"
+   },
+   {
+    "org": "Buffalo Bills",
+    "level": "pro/semi-pro",
+    "role": "Bill Walsh Minority Internship",
+    "sport": "football",
+    "start_year": null,
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2024-present – Keiser – Head Coach"
+    "evidence": "selected for the Bill Walsh Minority Internship for the NFL, working with the Buffalo Bills"
+   },
+   {
+    "org": "Keiser University",
+    "level": "NAIA",
+    "role": "Running Backs Coach, and Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017-2018 – Keiser – Running Backs Coach, and Recruiting Coordinator"
    },
    {
     "org": "Keiser University",
@@ -33,49 +66,16 @@
    {
     "org": "Keiser University",
     "level": "NAIA",
-    "role": "Running Backs Coach, and Recruiting Coordinator",
+    "role": "Head Coach",
     "sport": "football",
-    "start_year": 2017,
-    "end_year": 2018,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "2017-2018 – Keiser – Running Backs Coach, and Recruiting Coordinator"
-   },
-   {
-    "org": "Buffalo Bills",
-    "level": "pro/semi-pro",
-    "role": "Bill Walsh Minority Internship",
-    "sport": "football",
-    "start_year": null,
+    "start_year": 2024,
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "selected for the Bill Walsh Minority Internship for the NFL, working with the Buffalo Bills"
-   },
-   {
-    "org": "Robert Morris University",
-    "level": "NCAA D-I FCS",
-    "role": "Running Backs",
-    "sport": "football",
-    "start_year": 2012,
-    "end_year": 2015,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "2012-2015 – Robert Morris – Running Backs"
-   },
-   {
-    "org": "Robert Morris University",
-    "level": "NCAA D-I FCS",
-    "role": "Running Back",
-    "sport": "football",
-    "start_year": 2007,
-    "end_year": 2010,
-    "as_player": true,
-    "years_explicit": true,
-    "evidence": "2007-2010 – Robert Morris – Running Back"
+    "evidence": "2024-present – Keiser – Head Coach"
    }
   ],
-  "notes": "Narrative says staff tenure 'From the Beginning (2018-2023)' but coaching list gives 2017-2018 for first Keiser role; list used. Buffalo Bills internship year not stated. Program header says NCAA Division III but bio references NAIA championships; level NAIA used for Keiser."
+  "notes": "Career list says Keiser from 2017; narrative header says 'From the Beginning (2018-2023)' and six seasons. Narrative says five seasons as Robert Morris RB coach; list says 2012-2015. Named head coach January 29, 2024."
  },
  {
   "name": "Myles Notkin",

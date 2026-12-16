@@ -6,51 +6,51 @@
   "bio_url": "https://goeasternathletics.com/sports/football/roster/coaches/art-briles/1704",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Texas Tech University",
   "stints": [
    {
-    "org": "Eastern New Mexico University",
-    "level": "NCAA D-II",
-    "role": "Head Football Coach",
-    "sport": "football",
-    "start_year": 2025,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Art Briles joined Eastern New Mexico University as head football coach in November 2025"
-   },
-   {
-    "org": "Guelfi Firenze",
-    "level": "pro/semi-pro",
-    "role": "Head Coach",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "He most recently coached in Italy for Guelfi Firenze where he led them to the 2019 and 2022 Italian Bowl"
-   },
-   {
-    "org": "Mount Vernon High School (TX)",
+    "org": "Hamlin High School",
     "level": "high school",
     "role": "Head Coach",
     "sport": "football",
-    "start_year": 2019,
-    "end_year": 2020,
+    "start_year": 1984,
+    "end_year": 1985,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Mount Vernon (2019-20)"
+    "evidence": "head coaching stops at Hamlin (1984-85)"
    },
    {
-    "org": "Baylor University",
-    "level": "NCAA D-I FBS",
+    "org": "Georgetown High School",
+    "level": "high school",
     "role": "Head Coach",
     "sport": "football",
-    "start_year": 2008,
-    "end_year": 2015,
+    "start_year": 1986,
+    "end_year": 1987,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "led the University of Houston (2002-07) and Baylor (2008-15)"
+    "evidence": "Georgetown (1986-87)"
+   },
+   {
+    "org": "Stephenville High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 1988,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Stephenville (1988-99)"
+   },
+   {
+    "org": "Texas Tech University",
+    "level": "NCAA D-I FBS",
+    "role": "assistant coach",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2000-02, he was an assistant coach at Texas Tech."
    },
    {
     "org": "University of Houston",
@@ -64,40 +64,51 @@
     "evidence": "In his first season (2003) with UH"
    },
    {
-    "org": "Stephenville High School (TX)",
-    "level": "high school",
+    "org": "Baylor University",
+    "level": "NCAA D-I FBS",
     "role": "Head Coach",
     "sport": "football",
-    "start_year": 1988,
-    "end_year": 1999,
+    "start_year": 2008,
+    "end_year": 2015,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Stephenville (1988-99)"
+    "evidence": "The 2013 AP College Football Coach of the Year led the University of Houston (2002-07) and Baylor (2008-15)"
    },
    {
-    "org": "Georgetown High School (TX)",
-    "level": "high school",
+    "org": "Guelfi Firenze",
+    "level": "pro/semi-pro",
     "role": "Head Coach",
     "sport": "football",
-    "start_year": 1986,
-    "end_year": 1987,
+    "start_year": 2019,
+    "end_year": 2022,
     "as_player": false,
-    "years_explicit": true,
-    "evidence": "Georgetown (1986-87)"
+    "years_explicit": false,
+    "evidence": "He most recently coached in Italy for Guelfi Firenze where he led them to the 2019 and 2022 Italian Bowl"
    },
    {
-    "org": "Hamlin High School (TX)",
+    "org": "Mount Vernon High School",
     "level": "high school",
     "role": "Head Coach",
     "sport": "football",
-    "start_year": 1984,
-    "end_year": 1985,
+    "start_year": 2019,
+    "end_year": 2020,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "head coaching stops at Hamlin (1984-85)"
+    "evidence": "Mount Vernon (2019-20)"
+   },
+   {
+    "org": "Eastern New Mexico University",
+    "level": "NCAA D-II",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Art Briles joined Eastern New Mexico University as head football coach in November 2025."
    }
   ],
-  "notes": "Bio truncated. Houston listed as 2002-07 in one sentence but first season stated as 2003; used 2003. Guelfi Firenze years not stated (Italian Bowls 2019, 2022; 17-5 record). ENMU level set to NCAA D-II (Lone Star Conference per bios); bundle header says D-III."
+  "notes": "Bio lists Houston as 2002-07 but first season as 2003; used 2003. Did not coach Houston's 2007 bowl game. Guelfi Firenze years approximated from 2019 and 2022 Italian Bowl appearances; role described as leading the team. Master's from Abilene Christian (1984)."
  },
  {
   "name": "Jeff Hulme",

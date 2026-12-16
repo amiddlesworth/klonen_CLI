@@ -6,7 +6,7 @@
   "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/david-braun-1",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "Winona State University",
+  "alma_mater": "Winona State",
   "stints": [
    {
     "org": "Northwestern University",
@@ -17,7 +17,7 @@
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2023- Present Dan & Susan Jones Family Head Football Coach"
+    "evidence": "2023- Present Dan & Susan Jones Family Head Football Coach Northwestern"
    },
    {
     "org": "Northwestern University",
@@ -110,16 +110,16 @@
    {
     "org": "Winona State University",
     "level": "NCAA D-II",
-    "role": "defensive line (player), team captain",
+    "role": "Defensive Line (player), team captain",
     "sport": "football",
     "start_year": null,
     "end_year": null,
     "as_player": true,
-    "years_explicit": true,
+    "years_explicit": false,
     "evidence": "His career began at Winona State (Minn.), where he played on the defensive line, serving as team captain"
    }
   ],
-  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS."
+  "notes": "Born near Lake Forest, Ill. Graduated Winona State 2008 (social science education); playing years not stated. Named interim head coach July 14, 2023, full-time Nov 15, 2023."
  },
  {
   "name": "Tim McGarigle",
@@ -208,20 +208,20 @@
     "evidence": "2011 Graduate Assistant Northwestern"
    },
    {
-    "org": "Northwestern University",
-    "level": "NCAA D-I FBS",
-    "role": "linebacker (player)",
+    "org": "Florida Tuskers (UFL)",
+    "level": "pro/semi-pro",
+    "role": "Player",
     "sport": "football",
-    "start_year": 2002,
-    "end_year": 2005,
+    "start_year": null,
+    "end_year": null,
     "as_player": true,
     "years_explicit": false,
-    "evidence": "As a senior in 2005, he posted 156 tackles"
+    "evidence": "McGarigle also played two seasons in the United Football League for the Florida Tuskers."
    },
    {
     "org": "St. Louis Rams",
     "level": "pro/semi-pro",
-    "role": "player",
+    "role": "Player",
     "sport": "football",
     "start_year": 2006,
     "end_year": 2008,
@@ -230,18 +230,18 @@
     "evidence": "drafted in the seventh round of the 2006 NFL Draft by the St. Louis Rams and played three seasons"
    },
    {
-    "org": "Florida Tuskers (UFL)",
-    "level": "pro/semi-pro",
-    "role": "player",
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Linebacker (player)",
     "sport": "football",
-    "start_year": null,
-    "end_year": null,
+    "start_year": 2002,
+    "end_year": 2005,
     "as_player": true,
-    "years_explicit": true,
-    "evidence": "played two seasons in the United Football League for the Florida Tuskers"
+    "years_explicit": false,
+    "evidence": "As a senior in 2005, he posted 156 tackles"
    }
   ],
-  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS. 2018 news snippet says he was hired as safeties coach; career table says linebackers coach 2018-23. Playing start year derived from four seasons ending 2005."
+  "notes": "Northwestern class of 2006 (communication studies). Playing start 2002 derived from four seasons ending 2005; Rams years derived from 2006 draft + three seasons. A 2018 news item says he was hired as safeties coach; staff table lists linebackers coach 2018-23."
  },
  {
   "name": "Jerry Neuheisel",
@@ -597,7 +597,7 @@
    {
     "org": "Boston College",
     "level": "NCAA D-I FBS",
-    "role": "tight end (player)",
+    "role": "Tight End (player)",
     "sport": "football",
     "start_year": 1989,
     "end_year": 1991,
@@ -606,7 +606,7 @@
     "evidence": "Bicknell was a letterwinner at Boston College from 1989–91, playing tight end"
    }
   ],
-  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS. Narrative says he joined Frankfurt in 1998 as offensive line coach; career table lists 1998 as Defensive Line Coach."
+  "notes": "Joined Northwestern January 2026 as tight ends coach; named co-offensive coordinator Dec 2026. Prose says he joined Frankfurt in 1998 as offensive line coach; table lists 1998 as defensive line coach. BC degree 1992."
  },
  {
   "name": "Paul Creighton",
@@ -992,7 +992,7 @@
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "joined the Northwestern Football coaching staff as the team's offensive line coach in January of 2026"
+    "evidence": "Tim Drevno joined the Northwestern Football coaching staff as the team's offensive line coach in January of 2026."
    },
    {
     "org": "University of Texas",
@@ -1128,7 +1128,7 @@
    },
    {
     "org": "University of Idaho",
-    "level": "NCAA D-I FBS",
+    "level": "unknown",
     "role": "Offensive Line Coach",
     "sport": "football",
     "start_year": 2000,
@@ -1162,24 +1162,24 @@
    {
     "org": "Montana State University",
     "level": "NCAA D-I FCS",
-    "role": "Tight Ends Coach",
-    "sport": "football",
-    "start_year": 1993,
-    "end_year": 1995,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Montana State (tight ends, 1993-95, and running backs, 1996, 1997)"
-   },
-   {
-    "org": "Montana State University",
-    "level": "NCAA D-I FCS",
     "role": "Running Backs Coach",
     "sport": "football",
     "start_year": 1996,
     "end_year": 1997,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Montana State (tight ends, 1993-95, and running backs, 1996, 1997)"
+    "evidence": "1996-97 Running Backs Coach Montana State"
+   },
+   {
+    "org": "Montana State University",
+    "level": "NCAA D-I FCS",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": 1993,
+    "end_year": 1995,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1993-95 Tight Ends Coach Montana State"
    },
    {
     "org": "Cal State Fullerton",
@@ -1190,43 +1190,43 @@
     "end_year": 1992,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "as a student assistant at Cal State Fullerton, his alma mater, in 1991 and 1992"
+    "evidence": "1991-92 Student Assistant Cal State Fullerton"
+   },
+   {
+    "org": "Cal State Fullerton",
+    "level": "unknown",
+    "role": "Offensive Lineman (player)",
+    "sport": "football",
+    "start_year": 1989,
+    "end_year": 1991,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He went on to play three seasons at Cal State Fullerton and started on the Titan offensive line"
    },
    {
     "org": "El Camino College",
     "level": "NJCAA/JUCO",
-    "role": "offensive lineman (player)",
+    "role": "Offensive Lineman (player)",
     "sport": "football",
     "start_year": 1987,
     "end_year": 1988,
     "as_player": true,
     "years_explicit": true,
-    "evidence": "as an offensive lineman for two years (1987, 1988) at El Camino Junior College"
-   },
-   {
-    "org": "Cal State Fullerton",
-    "level": "unknown",
-    "role": "offensive lineman (player)",
-    "sport": "football",
-    "start_year": null,
-    "end_year": 1991,
-    "as_player": true,
-    "years_explicit": true,
-    "evidence": "started on the Titan offensive line for two seasons (1990, 1991)"
+    "evidence": "offensive lineman for two years (1987, 1988) at El Camino Junior College in Torrance, Calif."
    },
    {
     "org": "South Torrance High School",
     "level": "high school",
-    "role": "player",
+    "role": "Player",
     "sport": "football",
     "start_year": null,
     "end_year": null,
     "as_player": true,
-    "years_explicit": true,
+    "years_explicit": false,
     "evidence": "after being an all-league player at South Torrance (Calif.) HS"
    }
   ],
-  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS. Career table truncated after 1998 in bundle."
+  "notes": "Cal State Fullerton playing years derived (three seasons, started 1990-91). Degree in criminal justice, Cal State Fullerton 1992."
  },
  {
   "name": "Ross Kolodziej",

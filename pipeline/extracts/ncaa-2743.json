@@ -11,7 +11,7 @@
    {
     "org": "University of the Incarnate Word",
     "level": "NCAA D-I FCS",
-    "role": "player",
+    "role": "Player",
     "sport": "football",
     "start_year": 2013,
     "end_year": 2015,
@@ -20,9 +20,20 @@
     "evidence": "played for the Cardinals for three seasons (2013-2015)"
    },
    {
+    "org": "Bowling Green State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive backs/special teams graduate assistant; WRs graduate assistant",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Killough began his career in 2017 at Bowling Green State University under Head Coach Mike Jinks"
+   },
+   {
     "org": "University of the Incarnate Word",
     "level": "NCAA D-I FCS",
-    "role": "quality control coach (inside receivers)",
+    "role": "Quality control coach (inside receivers)",
     "sport": "football",
     "start_year": 2018,
     "end_year": 2021,
@@ -33,7 +44,7 @@
    {
     "org": "University of the Incarnate Word",
     "level": "NCAA D-I FCS",
-    "role": "associate head coach / wide receivers coach / recruiting coordinator",
+    "role": "Associate head coach/wide receivers coach/recruiting coordinator",
     "sport": "football",
     "start_year": 2022,
     "end_year": 2022,
@@ -44,16 +55,16 @@
    {
     "org": "University of the Incarnate Word",
     "level": "NCAA D-I FCS",
-    "role": "head football coach",
+    "role": "Head Football Coach",
     "sport": "football",
     "start_year": 2023,
     "end_year": null,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "promoted to the position of UIW head football coach in December of 2022"
+    "years_explicit": true,
+    "evidence": "During his inaugural season, the 2023 UIW football team finished with a 9-2"
    }
   ],
-  "notes": "Promoted to head coach Dec 2022; first season 2023."
+  "notes": "Promoted to head coach December 2022; first season 2023. Graduated UIW 2015 (BBA Finance). QC end year inferred from promotion in January 2022."
  },
  {
   "name": "Ben Olson",

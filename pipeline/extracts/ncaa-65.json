@@ -24,10 +24,10 @@
     "level": "NCAA D-III",
     "role": "Defensive Coordinator/Linebackers Coach",
     "sport": "football",
-    "start_year": 2018,
-    "end_year": 2018,
+    "start_year": null,
+    "end_year": null,
     "as_player": false,
-    "years_explicit": false,
+    "years_explicit": true,
     "evidence": "a one-year stint at Misericordia University, where he served as the defensive coordinator and linebackers coach"
    },
    {
@@ -55,6 +55,17 @@
    {
     "org": "Wilkes University",
     "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as head coach from 1996-2014"
+   },
+   {
+    "org": "Wilkes University",
+    "level": "NCAA D-III",
     "role": "Defensive Coordinator",
     "sport": "football",
     "start_year": 1990,
@@ -62,17 +73,6 @@
     "as_player": false,
     "years_explicit": true,
     "evidence": "Division III Wilkes University as the defensive coordinator from 1990-95"
-   },
-   {
-    "org": "Wilkes University",
-    "level": "NCAA D-III",
-    "role": "Head Coach",
-    "sport": "football",
-    "start_year": 1996,
-    "end_year": 2014,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "taking over the Colonels' program and serving as head coach from 1996-2014"
    },
    {
     "org": "Bloomsburg University",
@@ -86,7 +86,7 @@
     "evidence": "Sheptock played linebacker for head coach George Landis"
    }
   ],
-  "notes": "Bundle header lists Bloomsburg as D-III but bio references PSAC/NCAA Division II; level set to D-II. Berwick 2016-19 range overlaps the 2018 Misericordia year as stated. Bio text truncated at end."
+  "notes": "Bloomsburg graduate 1986; playing years not stated. Misericordia year not stated beyond a one-year stint before returning in 2019. First Bloomsburg season as head coach 2021 (2020 postponed). Hall of Fame inductions not stints."
  },
  {
   "name": "Tim Landis",

@@ -6,10 +6,10 @@
   "bio_url": "https://utpbfalcons.com/sports/football/roster/coaches/chris-softley/950",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Abilene Christian University; Nebraska Wesleyan University",
   "stints": [
    {
-    "org": "University of Texas Permian Basin",
+    "org": "The University of Texas Permian Basin",
     "level": "NCAA D-II",
     "role": "Head Football Coach",
     "sport": "football",
@@ -33,7 +33,7 @@
    {
     "org": "Sunnyvale High School",
     "level": "high school",
-    "role": "Head Football Coach",
+    "role": "Head Basketball, Football and Track Coach",
     "sport": "football",
     "start_year": 2013,
     "end_year": 2016,
@@ -42,29 +42,51 @@
     "evidence": "Softley was the Head Basketball, Football and Track Coach at Sunnyvale (2013-2-16)"
    },
    {
-    "org": "Sunnyvale High School",
+    "org": "Mount Vernon High School",
     "level": "high school",
-    "role": "Head Basketball Coach",
-    "sport": "basketball",
-    "start_year": 2013,
-    "end_year": 2016,
+    "role": "Head Basketball, Football and Track Coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2013,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "Softley was the Head Basketball, Football and Track Coach at Sunnyvale (2013-2-16)"
+    "years_explicit": true,
+    "evidence": "Softley was the Head Basketball, Football and Track Coach at Mount Vernon (2011-2013)"
    },
    {
-    "org": "Sunnyvale High School",
+    "org": "Rockwall-Heath High School",
     "level": "high school",
-    "role": "Head Track Coach",
-    "sport": "track",
-    "start_year": 2013,
-    "end_year": 2016,
+    "role": "football and basketball coach (running backs)",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2011,
     "as_player": false,
+    "years_explicit": true,
+    "evidence": "Softley was a football and basketball coach at Rockwall Heath (2010-2011)"
+   },
+   {
+    "org": "Abilene Christian University",
+    "level": "NCAA D-II",
+    "role": "Defensive Graduate Assistant Coach",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as a Defensive Graduate Assistant Coach at his alma mater, Abilene Christian University (2008-2010)"
+   },
+   {
+    "org": "Nebraska Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
     "years_explicit": false,
-    "evidence": "Softley was the Head Basketball, Football and Track Coach at Sunnyvale (2013-2-16)"
+    "evidence": "graduate of both Abilene Christian and Nebraska Wesleyan, where he played football"
    }
   ],
-  "notes": "Sunnyvale years given as '2013-2-16' (likely 2013-2016). Bio truncated. Program header says D-III but bio references NCAA Division II / Lone Star Conference; used D-II."
+  "notes": "Hired Dec 31, 2025; first season 2026. Sunnyvale years printed as '2013-2-16' (interpreted 2013-2016). High school roles also covered basketball and track; also Athletic Director at Lubbock Christian School. Teacher of the Year award noted (non-coaching)."
  },
  {
   "name": "Josh Bookbinder",

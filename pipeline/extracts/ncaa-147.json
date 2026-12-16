@@ -5,7 +5,7 @@
   "current_title": "Dabo Swinney",
   "bio_url": "https://clemsontigers.com/sports/football/roster/season/2026/staff/dabo",
   "exclude": false,
-  "bio_quality": "thin",
+  "bio_quality": "full",
   "alma_mater": null,
   "stints": [
    {
@@ -20,7 +20,7 @@
     "evidence": "Now entering his 19th season (and 18th full season) as Clemson’s head coach"
    }
   ],
-  "notes": "Bio text truncated; only Clemson head coaching tenure covered. Start year derived from 19th season in 2026. Bundle header lists Clemson as NCAA Division III but bio describes FBS; Clemson stints coded FBS."
+  "notes": "Bio text is truncated and covers only Clemson head-coaching tenure; start year derived from 19th season in 2026 (2008, partial/interim season). No prior jobs, playing career or alma mater stated in the scraped text."
  },
  {
   "name": "Nick Eason",
@@ -1353,104 +1353,104 @@
    {
     "org": "Clemson University",
     "level": "NCAA D-I FBS",
-    "role": "running back",
-    "sport": "football",
-    "start_year": 2006,
-    "end_year": 2009,
-    "as_player": true,
-    "years_explicit": true,
-    "evidence": "his four-year career as a running back for the Tigers from 2006-09."
-   },
-   {
-    "org": "Clemson University",
-    "level": "NCAA D-I FBS",
-    "role": "track athlete (All-American)",
-    "sport": "track and field",
-    "start_year": null,
-    "end_year": null,
-    "as_player": true,
-    "years_explicit": false,
-    "evidence": "Was also a three-time All-American in track"
-   },
-   {
-    "org": "Buffalo Bills",
-    "level": "pro/semi-pro",
-    "role": "player",
-    "sport": "football",
-    "start_year": 2010,
-    "end_year": null,
-    "as_player": true,
-    "years_explicit": true,
-    "evidence": "ninth overall selection in the 2010 NFL Draft by the Buffalo Bills."
-   },
-   {
-    "org": "New Orleans Saints",
-    "level": "pro/semi-pro",
-    "role": "player",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": true,
-    "years_explicit": false,
-    "evidence": "His NFL career included tenures with the Bills, New Orleans Saints, Seattle Seahawks, New York Jets and Kansas City Chiefs"
-   },
-   {
-    "org": "Seattle Seahawks",
-    "level": "pro/semi-pro",
-    "role": "player",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": true,
-    "years_explicit": false,
-    "evidence": "His NFL career included tenures with the Bills, New Orleans Saints, Seattle Seahawks, New York Jets and Kansas City Chiefs"
-   },
-   {
-    "org": "New York Jets",
-    "level": "pro/semi-pro",
-    "role": "player",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": true,
-    "years_explicit": false,
-    "evidence": "His NFL career included tenures with the Bills, New Orleans Saints, Seattle Seahawks, New York Jets and Kansas City Chiefs"
-   },
-   {
-    "org": "Kansas City Chiefs",
-    "level": "pro/semi-pro",
-    "role": "player",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": true,
-    "years_explicit": false,
-    "evidence": "His NFL career included tenures with the Bills, New Orleans Saints, Seattle Seahawks, New York Jets and Kansas City Chiefs"
-   },
-   {
-    "org": "Clemson University",
-    "level": "NCAA D-I FBS",
-    "role": "unpaid coaching intern",
-    "sport": "football",
-    "start_year": 2020,
-    "end_year": 2020,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "after serving as an unpaid coaching intern during the 2020 season."
-   },
-   {
-    "org": "Clemson University",
-    "level": "NCAA D-I FBS",
-    "role": "Offensive Run Game Coordinator, Running Backs",
+    "role": "Running Backs Coach; Offensive Run Game Coordinator (added 2025)",
     "sport": "football",
     "start_year": 2021,
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
     "evidence": "Named as Clemson’s running backs coach on Feb. 5, 2021"
+   },
+   {
+    "org": "Clemson University",
+    "level": "NCAA D-I FBS",
+    "role": "Unpaid Coaching Intern",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "after serving as an unpaid coaching intern during the 2020 season"
+   },
+   {
+    "org": "Buffalo Bills",
+    "level": "pro/semi-pro",
+    "role": "Running Back",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "ninth overall selection in the 2010 NFL Draft by the Buffalo Bills"
+   },
+   {
+    "org": "New Orleans Saints",
+    "level": "pro/semi-pro",
+    "role": "Running Back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "His NFL career included tenures with the Bills, New Orleans Saints, Seattle Seahawks, New York Jets"
+   },
+   {
+    "org": "Seattle Seahawks",
+    "level": "pro/semi-pro",
+    "role": "Running Back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "His NFL career included tenures with the Bills, New Orleans Saints, Seattle Seahawks, New York Jets"
+   },
+   {
+    "org": "New York Jets",
+    "level": "pro/semi-pro",
+    "role": "Running Back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "His NFL career included tenures with the Bills, New Orleans Saints, Seattle Seahawks, New York Jets"
+   },
+   {
+    "org": "Kansas City Chiefs",
+    "level": "pro/semi-pro",
+    "role": "Running Back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "New York Jets and Kansas City Chiefs, and he was a Pro Bowl selection in 2012"
+   },
+   {
+    "org": "Clemson University",
+    "level": "NCAA D-I FBS",
+    "role": "Running Back",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2009,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "four-year career as a running back for the Tigers from 2006-09"
+   },
+   {
+    "org": "Clemson University",
+    "level": "NCAA D-I FBS",
+    "role": "Track athlete",
+    "sport": "track and field",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Was also a three-time All-American in track"
    }
   ],
-  "notes": "NFL career 2010-17 overall; per-team years not stated (Bills end year unknown). Run game coordinator title added 2025."
+  "notes": "NFL career spanned 2010-17 overall; per-team years not given except Bills draft in 2010."
  },
  {
   "name": "Ben Boulware",

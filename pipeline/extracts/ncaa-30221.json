@@ -6,8 +6,107 @@
   "bio_url": "https://dupanthers.com/sports/football/roster/coaches/sparky-mcewen/6712",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Ferris State University",
   "stints": [
+   {
+    "org": "Ferris State University",
+    "level": "NCAA D-II",
+    "role": "Player (QB/WR/DB/PR)",
+    "sport": "football",
+    "start_year": 1987,
+    "end_year": 1990,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "From 1987 until 1990, McEwen was a four-year starter"
+   },
+   {
+    "org": "Creston High School (Grand Rapids, MI)",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "McEwen held the reins at Creston from 1996 until 2003."
+   },
+   {
+    "org": "Grand Rapids Rampage (Arena Football League)",
+    "level": "pro/semi-pro",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He began his Arena Football career as a quarterback with the Grand Rapids Rampage in 1998"
+   },
+   {
+    "org": "Grand Rapids Rampage (Arena Football League)",
+    "level": "pro/semi-pro",
+    "role": "Offensive Assistant and Pro Scout",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as the team's offensive assistant and pro scout in 2000"
+   },
+   {
+    "org": "Grand Rapids Rampage (Arena Football League)",
+    "level": "pro/semi-pro",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2001, McEwen was promoted to Rampage Offensive Coordinator."
+   },
+   {
+    "org": "Oklahoma City Yard Dawgz",
+    "level": "pro/semi-pro",
+    "role": "Assistant Head Coach and Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2004, McEwen became the Assistant Head Coach and Offensive Coordinator in Oklahoma City"
+   },
+   {
+    "org": "Grand Rapids Rampage (Arena Football League)",
+    "level": "pro/semi-pro",
+    "role": "Head Coach and Director of Football Operations",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "McEwen held that position for three seasons from 2005-2008"
+   },
+   {
+    "org": "Oklahoma City Yard Dawgz",
+    "level": "pro/semi-pro",
+    "role": "Head Coach and President of Football Operations",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "McEwen went back to Oklahoma City as Head Coach and President of Football Operations"
+   },
+   {
+    "org": "Ferris State University",
+    "level": "NCAA D-II",
+    "role": "Passing Game Coordinator / Receivers Coach / Pro Liaison",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "McEwen spent five seasons at his alma mater Ferris State University"
+   },
    {
     "org": "Davenport University",
     "level": "NCAA D-II",
@@ -20,7 +119,7 @@
     "evidence": "since being named Head Football Coach in February of 2017"
    }
   ],
-  "notes": "Bio says over thirty years of coaching experience with 28 as head coach, but prior schools are not named in the scraped text (bio truncated). Bundle header lists Davenport as NCAA Division III, but bios state the program competes in NCAA Division II (GLIAC); D-II used."
+  "notes": "Creston High School is also his alma mater ('returned to his struggling alma mater'). Second OKC Yard Dawgz stint undated (team in playoff hunt in 2009). Ferris State coaching years derived: five seasons ending 2016 (2016 semifinal, then Davenport Feb 2017). Yard Dawgz league not stated in bio. In 10th season at Davenport."
  },
  {
   "name": "Lavelle Walker",

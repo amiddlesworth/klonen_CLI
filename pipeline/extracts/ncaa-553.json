@@ -6,43 +6,32 @@
   "bio_url": "https://pvpanthers.com/sports/football/roster/coaches/tremaine-jackson/1475",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "University of Houston",
   "stints": [
    {
-    "org": "Prairie View A&M University",
+    "org": "Texas Southern University",
     "level": "NCAA D-I FCS",
-    "role": "Head Football Coach",
-    "sport": "football",
-    "start_year": 2025,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "appointed to lead the Panthers on January 1, 2025"
-   },
-   {
-    "org": "Valdosta State University",
-    "level": "NCAA D-II",
-    "role": "Head Coach",
-    "sport": "football",
-    "start_year": 2022,
-    "end_year": 2024,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "In his second year leading the Blazers"
-   },
-   {
-    "org": "Colorado Mesa University",
-    "level": "NCAA D-II",
-    "role": "Head Coach",
+    "role": "Defensive lineman",
     "sport": "football",
     "start_year": null,
-    "end_year": 2021,
-    "as_player": false,
+    "end_year": null,
+    "as_player": true,
     "years_explicit": false,
-    "evidence": "guided the Mavericks to a 10-3 record during the 2021 season"
+    "evidence": "Jackson began his collegiate playing career at Texas Southern University"
    },
    {
-    "org": "Texas State University",
+    "org": "University of Louisiana at Monroe",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive lineman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "before transferring to the University of Louisiana at Monroe"
+   },
+   {
+    "org": "University of Sioux Falls",
     "level": "unknown",
     "role": "Assistant coach",
     "sport": "football",
@@ -64,7 +53,7 @@
     "evidence": "stops at Texas State University, Abilene Christian University, and the University of Sioux Falls"
    },
    {
-    "org": "University of Sioux Falls",
+    "org": "Texas State University",
     "level": "unknown",
     "role": "Assistant coach",
     "sport": "football",
@@ -72,54 +61,65 @@
     "end_year": null,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "stops at Texas State University, Abilene Christian University, and the University of Sioux Falls"
+    "evidence": "Jackson built an extensive coaching background with stops at Texas State University"
    },
    {
     "org": "Pittsburgh Steelers",
     "level": "pro/semi-pro",
-    "role": "Bill Walsh Minority Coaching Fellow",
+    "role": "NFL Bill Walsh Minority Coaching Fellow",
     "sport": "football",
     "start_year": null,
     "end_year": null,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "professional experience with the Pittsburgh Steelers and Jacksonville Jaguars"
+    "evidence": "two NFL Bill Walsh Minority Coaching Fellowships, gaining valuable professional experience with the Pittsburgh Steelers and Jacksonville Jaguars"
    },
    {
     "org": "Jacksonville Jaguars",
     "level": "pro/semi-pro",
-    "role": "Bill Walsh Minority Coaching Fellow",
+    "role": "NFL Bill Walsh Minority Coaching Fellow",
     "sport": "football",
     "start_year": null,
     "end_year": null,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "professional experience with the Pittsburgh Steelers and Jacksonville Jaguars"
+    "evidence": "two NFL Bill Walsh Minority Coaching Fellowships, gaining valuable professional experience with the Pittsburgh Steelers and Jacksonville Jaguars"
    },
    {
-    "org": "Texas Southern University",
+    "org": "Colorado Mesa University",
+    "level": "NCAA D-II",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Colorado Mesa Career 10-3"
+   },
+   {
+    "org": "Valdosta State University",
+    "level": "NCAA D-II",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022 Valdosta State 5-6"
+   },
+   {
+    "org": "Prairie View A&M University",
     "level": "NCAA D-I FCS",
-    "role": "Defensive lineman",
+    "role": "Head Football Coach",
     "sport": "football",
-    "start_year": null,
+    "start_year": 2025,
     "end_year": null,
-    "as_player": true,
-    "years_explicit": false,
-    "evidence": "began his collegiate playing career at Texas Southern University before transferring"
-   },
-   {
-    "org": "University of Louisiana at Monroe",
-    "level": "NCAA D-I FBS",
-    "role": "Defensive lineman",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": true,
-    "years_explicit": false,
-    "evidence": "transferring to the University of Louisiana at Monroe"
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "appointed to lead the Panthers on January 1, 2025"
    }
   ],
-  "notes": "Bio text truncated mid-sentence ('He later'); alma mater not stated. Bundle header lists NCAA Division III but bio describes SWAC/FCS play; PVAMU stints coded FCS. Valdosta State start 2022 derived from 'second year' in 2023. Vice President of Minority Coaches Advancement Association (not a coaching stint)."
+  "notes": "Assistant stops at Texas State, Abilene Christian and Sioux Falls undated; levels left unknown because those programs changed divisions. Bachelor's in interdisciplinary studies from University of Houston (2006). Vice President of Minority Coaches Advancement Association (non-coaching)."
  },
  {
   "name": "Trent Earley",

@@ -6,7 +6,7 @@
   "bio_url": "https://msubeavers.com/sports/football/roster/coaches/ian-shields/1604",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Oregon State University",
   "stints": [
    {
     "org": "Minot State University",
@@ -22,7 +22,7 @@
    {
     "org": "University of Nevada, Las Vegas",
     "level": "NCAA D-I FBS",
-    "role": "assistant, analyst, and top advisor to the head coach (running backs and linebackers)",
+    "role": "assistant, analyst, and top advisor to the head coach (running backs/linebackers)",
     "sport": "football",
     "start_year": 2020,
     "end_year": 2022,
@@ -33,21 +33,21 @@
    {
     "org": "Jacksonville University",
     "level": "NCAA D-I FCS",
-    "role": "head coach",
+    "role": "Head Coach",
     "sport": "football",
     "start_year": 2016,
     "end_year": 2019,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "spent four years as the head coach at NCAA Division I FCS program Jacksonville University in Florida"
+    "years_explicit": true,
+    "evidence": "spent four years as the head coach at NCAA Division I FCS program Jacksonville University"
    },
    {
     "org": "Lenoir-Rhyne University",
     "level": "NCAA D-II",
-    "role": "head coach",
+    "role": "Head Coach",
     "sport": "football",
-    "start_year": null,
-    "end_year": null,
+    "start_year": 2014,
+    "end_year": 2015,
     "as_player": false,
     "years_explicit": true,
     "evidence": "two years as the head coach at NCAA Division II Lenoir-Rhyne in North Carolina"
@@ -55,16 +55,93 @@
    {
     "org": "Eastern Oregon University",
     "level": "NAIA",
-    "role": "head coach",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "two seasons as head coach at NAIA Eastern Oregon University"
+   },
+   {
+    "org": "United States Military Academy (Army)",
+    "level": "NCAA D-I FBS",
+    "role": "offensive coordinator",
     "sport": "football",
     "start_year": null,
     "end_year": null,
     "as_player": false,
-    "years_explicit": true,
-    "evidence": "two seasons as head coach at NAIA Eastern Oregon University"
+    "years_explicit": false,
+    "evidence": "Shields has served as offensive coordinator at Army, Cal Poly, Bucknell (Pa,), and Saint Mary's (Calif.)"
+   },
+   {
+    "org": "California Polytechnic State University (Cal Poly)",
+    "level": "NCAA D-I FCS",
+    "role": "offensive coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Shields has served as offensive coordinator at Army, Cal Poly, Bucknell (Pa,), and Saint Mary's (Calif.)"
+   },
+   {
+    "org": "Bucknell University",
+    "level": "NCAA D-I FCS",
+    "role": "offensive coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Shields has served as offensive coordinator at Army, Cal Poly, Bucknell (Pa,), and Saint Mary's (Calif.)"
+   },
+   {
+    "org": "Saint Mary's College of California",
+    "level": "unknown",
+    "role": "offensive coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Shields has served as offensive coordinator at Army, Cal Poly, Bucknell (Pa,), and Saint Mary's (Calif.)"
+   },
+   {
+    "org": "Oregon State University",
+    "level": "NCAA D-I FBS",
+    "role": "graduate assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "began his collegiate coaching career as a graduate assistant at Oregon State."
+   },
+   {
+    "org": "Oregon State University",
+    "level": "NCAA D-I FBS",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "played both football and baseball in college for the Oregon State Beavers"
+   },
+   {
+    "org": "Oregon State University",
+    "level": "NCAA D-I FBS",
+    "role": "player",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "played both football and baseball in college for the Oregon State Beavers"
    }
   ],
-  "notes": "Bio text truncated. UNLV years derived from 'last three seasons' before Jan 2023 hire; Jacksonville years derived from four years ending with 2019 season (rushing seasons 2017-19 mentioned). Claims 29 years coaching; earlier stints not listed. Header lists program as D-III but bio describes NCAA Division II/NSIC."
+  "notes": "Seasons per career record table: Jacksonville 2016-2019, Lenoir-Rhyne 2014-2015, Eastern Oregon 2006-2007. UNLV years derived from 'last three seasons' before Jan 2023. OC stints and Oregon State GA/playing years not given. BS 1994, MA 1997 from Oregon State."
  },
  {
   "name": "Tom Simi",
@@ -417,7 +494,7 @@
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "was the women\u2019s flag football head coach"
+    "evidence": "was the women’s flag football head coach"
    },
    {
     "org": "Northern State University",

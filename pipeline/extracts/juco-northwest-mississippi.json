@@ -6,8 +6,96 @@
   "bio_url": "https://nwccrangers.com/sports/football/roster/coaches/benjy-parker/530",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Ole Miss",
   "stints": [
+   {
+    "org": "Itawamba Community College",
+    "level": "NJCAA/JUCO",
+    "role": "player",
+    "sport": "football",
+    "start_year": 1993,
+    "end_year": 1994,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Parker played at Itawamba Community College (1993-94)"
+   },
+   {
+    "org": "Jones County Junior College",
+    "level": "NJCAA/JUCO",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "two seasons at Jones County Junior College (1998-99)"
+   },
+   {
+    "org": "University of Louisiana at Monroe",
+    "level": "NCAA D-I FBS",
+    "role": "graduate assistant (summer)",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spending a summer as a graduate assistant at Louisiana-Monroe in 2000"
+   },
+   {
+    "org": "Butler Community College",
+    "level": "NJCAA/JUCO",
+    "role": "linebackers coach",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Parker spent four seasons as linebackers coach at Butler County Community College in El Dorado, Kan."
+   },
+   {
+    "org": "Northeast Mississippi Community College",
+    "level": "NJCAA/JUCO",
+    "role": "defensive coordinator",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Parker served as the defensive coordinator at Northeast Mississippi Community College for two seasons (2004-05)"
+   },
+   {
+    "org": "Troy University",
+    "level": "NCAA D-I FBS",
+    "role": "linebackers coach",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "eight seasons as an assistant coach at Troy University, one with the defensive secondary and seven coaching linebackers"
+   },
+   {
+    "org": "Troy University",
+    "level": "NCAA D-I FBS",
+    "role": "secondary coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "eight seasons as an assistant coach at Troy University, one with the defensive secondary"
+   },
+   {
+    "org": "Northwest Mississippi Community College",
+    "level": "NJCAA/JUCO",
+    "role": "defensive coordinator",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Since being promoted from defensive coordinator to head coach on Feb. 17, 2016"
+   },
    {
     "org": "Northwest Mississippi Community College",
     "level": "NJCAA/JUCO",
@@ -18,42 +106,9 @@
     "as_player": false,
     "years_explicit": true,
     "evidence": "Since being promoted from defensive coordinator to head coach on Feb. 17, 2016"
-   },
-   {
-    "org": "Northwest Mississippi Community College",
-    "level": "NJCAA/JUCO",
-    "role": "Defensive Coordinator",
-    "sport": "football",
-    "start_year": null,
-    "end_year": 2015,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "Since being promoted from defensive coordinator to head coach on Feb. 17, 2016"
-   },
-   {
-    "org": "Jones County Junior College",
-    "level": "NJCAA/JUCO",
-    "role": "coach (role not stated)",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "four national championships with three different programs in Jones County, Butler (Kan.) and Northwest"
-   },
-   {
-    "org": "Butler Community College",
-    "level": "NJCAA/JUCO",
-    "role": "coach (role not stated)",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "four national championships with three different programs in Jones County, Butler (Kan.) and Northwest"
    }
   ],
-  "notes": "Bio truncated ('Prior to Northwest, the Bruce native spent eight seasons as an a...'). 28 seasons overall as collegiate coach, 21st in junior college. Jones County and Butler stints inferred from national championship mention; roles/years not stated."
+  "notes": "Years per THE PARKER FILE table (Butler 2000-03, Troy LB 2006-12, secondary 2013, Northwest DC 2014-15, head coach/DC 2016-19). Bachelor's from Ole Miss (1998), master's from William Carey (2000)."
  },
  {
   "name": "Stan Hill",
@@ -62,32 +117,87 @@
   "bio_url": "https://nwccrangers.com/sports/football/roster/coaches/stan-hill/532",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Marshall University",
   "stints": [
+   {
+    "org": "Marshall University",
+    "level": "NCAA D-I FBS",
+    "role": "quarterback",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2004,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Hill played collegiately at Marshall University from 2001-04"
+   },
+   {
+    "org": "Memphis Xplorers",
+    "level": "pro/semi-pro",
+    "role": "quarterback",
+    "sport": "arena football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He signed with the Memphis Xplorers AFL2 franchise"
+   },
+   {
+    "org": "Bossier City (arena football)",
+    "level": "pro/semi-pro",
+    "role": "quarterback",
+    "sport": "arena football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "then was traded to Bossier City where he suffered a season-ending injury after only three games"
+   },
+   {
+    "org": "Oklahoma City Yard Dawgz",
+    "level": "pro/semi-pro",
+    "role": "starting quarterback",
+    "sport": "arena football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Hill was then named the Oklahoma City Yard Dawgz's starting quarterback"
+   },
+   {
+    "org": "New Orleans (Arena Football League)",
+    "level": "pro/semi-pro",
+    "role": "quarterback",
+    "sport": "arena football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "play in the Arena Football League (AFL) with Memphis, Oklahoma City and New Orleans"
+   },
+   {
+    "org": "Oxford High School",
+    "level": "high school",
+    "role": "offensive coordinator",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hill arrived at Oxford High School in 2008"
+   },
    {
     "org": "Northwest Mississippi Community College",
     "level": "NJCAA/JUCO",
-    "role": "Offensive Coordinator/Quarterbacks Coach",
+    "role": "Offensive Coordinator/Quarterbacks",
     "sport": "football",
     "start_year": 2016,
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "beginning his role as the Rangers’ offensive coordinator prior to the start of the 2016 season"
-   },
-   {
-    "org": "Oxford High School (Miss.)",
-    "level": "high school",
-    "role": "offensive coach (role not stated)",
-    "sport": "football",
-    "start_year": 2008,
-    "end_year": 2015,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "Hill arrived at Oxford High School in 2008"
+    "evidence": "Since beginning his role as the Rangers' offensive coordinator prior to the start of the 2016 season"
    }
   ],
-  "notes": "Oxford HS: eight seasons from 2008, end year derived. Bio truncated."
+  "notes": "Tried out for several NFL teams after Marshall (no team named). Arena football years not given. Oxford HS end year from THE HILL FILE table (2008-2015)."
  },
  {
   "name": "Scott Oakley",
@@ -174,62 +284,29 @@
   "bio_url": "https://nwccrangers.com/sports/football/roster/coaches/jim-jones/533",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "University of Notre Dame",
+  "alma_mater": "Notre Dame",
   "stints": [
    {
-    "org": "Northwest Mississippi Community College",
-    "level": "NJCAA/JUCO",
-    "role": "Offensive Line Coach",
-    "sport": "football",
-    "start_year": 2014,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "Jones spent the 2013 season as the offensive line coach at Pearl River Community College before returning to Northwest."
-   },
-   {
-    "org": "Pearl River Community College",
-    "level": "NJCAA/JUCO",
-    "role": "Offensive Line Coach",
-    "sport": "football",
-    "start_year": 2013,
-    "end_year": 2013,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Jones spent the 2013 season as the offensive line coach at Pearl River Community College"
-   },
-   {
-    "org": "Northwest Mississippi Community College",
-    "level": "NJCAA/JUCO",
-    "role": "Offensive Line Coach",
-    "sport": "football",
-    "start_year": 2010,
-    "end_year": 2012,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "In his first stint with the Ranger football program from 2010-12"
-   },
-   {
-    "org": "Lake Forest College",
-    "level": "NCAA D-III",
-    "role": "Offensive Line/Tight Ends Coach, Run-Game Coordinator, Recruiter",
+    "org": "Richards High School",
+    "level": "high school",
+    "role": "offensive and defensive lineman",
     "sport": "football",
     "start_year": null,
-    "end_year": 2009,
-    "as_player": false,
+    "end_year": null,
+    "as_player": true,
     "years_explicit": false,
-    "evidence": "Jones came to Northwest in 2010 from Lake Forest College"
+    "evidence": "Jones was also a three-year letterman on the offensive and defensive lines at Richards High School."
    },
    {
-    "org": "University of Virginia",
+    "org": "University of Notre Dame",
     "level": "NCAA D-I FBS",
-    "role": "Graduate Assistant (Offensive Line)",
+    "role": "offensive lineman (left guard)",
     "sport": "football",
-    "start_year": 2007,
-    "end_year": 2008,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "two seasons as a graduate assistant with the offensive line at the University of Virginia"
+    "start_year": 1996,
+    "end_year": 2000,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Jones played his college ball at Notre Dame from 1996-2000"
    },
    {
     "org": "Baltimore Ravens",
@@ -258,36 +335,69 @@
     "level": "pro/semi-pro",
     "role": "player",
     "sport": "football",
-    "start_year": null,
+    "start_year": 2004,
     "end_year": null,
     "as_player": true,
     "years_explicit": false,
     "evidence": "He was twice named the Steelers' Player of the Game during the 2004 season."
    },
    {
-    "org": "University of Notre Dame",
+    "org": "University of Virginia",
     "level": "NCAA D-I FBS",
-    "role": "player (offensive lineman)",
+    "role": "graduate assistant (offensive line)",
     "sport": "football",
-    "start_year": 1996,
-    "end_year": 2000,
-    "as_player": true,
-    "years_explicit": true,
-    "evidence": "Jones played his college ball at Notre Dame from 1996-2000"
+    "start_year": 2007,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Jones spent two seasons as a graduate assistant with the offensive line at the University of Virginia"
    },
    {
-    "org": "Richards High School",
-    "level": "high school",
-    "role": "player (offensive and defensive line)",
+    "org": "Lake Forest College",
+    "level": "NCAA D-III",
+    "role": "offensive line/tight ends coach, run-game coordinator and athletic recruiter",
     "sport": "football",
     "start_year": null,
-    "end_year": null,
-    "as_player": true,
+    "end_year": 2009,
+    "as_player": false,
     "years_explicit": false,
-    "evidence": "three-year letterman on the offensive and defensive lines at Richards High School"
+    "evidence": "Jones came to Northwest in 2010 from Lake Forest College where he served as offensive line/tight ends coach"
+   },
+   {
+    "org": "Northwest Mississippi Community College",
+    "level": "NJCAA/JUCO",
+    "role": "offensive line coach",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In his first stint with the Ranger football program from 2010-12"
+   },
+   {
+    "org": "Pearl River Community College",
+    "level": "NJCAA/JUCO",
+    "role": "offensive line coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jones spent the 2013 season as the offensive line coach at Pearl River Community College"
+   },
+   {
+    "org": "Northwest Mississippi Community College",
+    "level": "NJCAA/JUCO",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Jim Jones enters his 15th season as the offensive line coach at Northwest as part of a second stint"
    }
   ],
-  "notes": "NFL 2001-06 collectively across Ravens, Redskins, Steelers; individual team years not given (Steelers includes 2004). Virginia GA years derived from Gator Bowl after 2007 and 2008 season mention. Bio truncated."
+  "notes": "NFL career 2001-06 across Ravens, Redskins and Steelers; per-team years not given. Virginia years derived from 2007 Gator Bowl and 2008 season mentions. Lake Forest end year derived from arrival at Northwest in 2010; start not given. Second Northwest stint start (2014) inferred from Pearl River 2013 then returning; season count in bio (15th) does not reconcile exactly."
  },
  {
   "name": "Paige Anders",
@@ -296,34 +406,56 @@
   "bio_url": "https://nwccrangers.com/sports/football/roster/coaches/paige-anders/534",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Valdosta State University",
   "stints": [
    {
-    "org": "Northwest Mississippi Community College",
-    "level": "NJCAA/JUCO",
-    "role": "Defensive Coordinator",
+    "org": "Valdosta State University",
+    "level": "NCAA D-II",
+    "role": "assistant (secondary and linebackers, film breakdown)",
     "sport": "football",
-    "start_year": 2020,
-    "end_year": null,
+    "start_year": 2003,
+    "end_year": 2006,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "Paige Anders enters his seventh season as the Rangers' defensive coordinator in 2026."
+    "years_explicit": true,
+    "evidence": "Anders got his start in the coaching business at Valdosta State (Ga.) University in 2003."
    },
    {
-    "org": "Northeast Mississippi Community College",
+    "org": "Butler Community College",
     "level": "NJCAA/JUCO",
-    "role": "Defensive Coordinator",
+    "role": "defensive backs coach",
     "sport": "football",
-    "start_year": 2018,
-    "end_year": 2019,
+    "start_year": 2007,
+    "end_year": 2010,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "Anders spent two seasons in the same position at Northeast Mississippi Community College"
+    "years_explicit": true,
+    "evidence": "His first taste of the two-year level was at Butler (Kan.) Community College from 2007-10."
+   },
+   {
+    "org": "Texas Tech University",
+    "level": "NCAA D-I FBS",
+    "role": "graduate assistant",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Anders worked as a graduate assistant at Texas Tech for the 2011 spring semester."
+   },
+   {
+    "org": "Coffeyville Community College",
+    "level": "NJCAA/JUCO",
+    "role": "defensive coordinator",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "during his stretch with the program from 2012-13"
    },
    {
     "org": "Arkansas Tech University",
     "level": "NCAA D-II",
-    "role": "Safeties Coach and Recruiting Coordinator",
+    "role": "safeties coach and recruiting coordinator",
     "sport": "football",
     "start_year": 2014,
     "end_year": 2014,
@@ -334,60 +466,38 @@
    {
     "org": "Ouachita Baptist University",
     "level": "NCAA D-II",
-    "role": "Defensive Coordinator",
+    "role": "defensive coordinator",
     "sport": "football",
     "start_year": 2015,
     "end_year": 2017,
     "as_player": false,
-    "years_explicit": false,
+    "years_explicit": true,
     "evidence": "During his tenure with Ouachita Baptist, Anders served as defensive coordinator"
    },
    {
-    "org": "Texas Tech University",
-    "level": "NCAA D-I FBS",
-    "role": "Graduate Assistant",
+    "org": "Northeast Mississippi Community College",
+    "level": "NJCAA/JUCO",
+    "role": "defensive coordinator",
     "sport": "football",
-    "start_year": 2011,
-    "end_year": 2011,
+    "start_year": 2018,
+    "end_year": 2019,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Anders worked as a graduate assistant at Texas Tech for the 2011 spring semester"
+    "evidence": "Anders spent two seasons in the same position at Northeast Mississippi Community College"
    },
    {
-    "org": "Coffeyville Community College",
+    "org": "Northwest Mississippi Community College",
     "level": "NJCAA/JUCO",
     "role": "Defensive Coordinator",
     "sport": "football",
-    "start_year": null,
+    "start_year": 2020,
     "end_year": null,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "defensive coordinator at Coffeyville (Kan.) Community College"
-   },
-   {
-    "org": "Butler Community College",
-    "level": "NJCAA/JUCO",
-    "role": "Defensive Backs Coach",
-    "sport": "football",
-    "start_year": 2007,
-    "end_year": 2010,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "His first taste of the two-year level was at Butler (Kan.) Community College from 2007-10."
-   },
-   {
-    "org": "Valdosta State University",
-    "level": "NCAA D-II",
-    "role": "Assistant (secondary, linebackers, film breakdown)",
-    "sport": "football",
-    "start_year": 2003,
-    "end_year": 2006,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "Anders got his start in the coaching business at Valdosta State (Ga.) University in 2003."
+    "evidence": "Paige Anders enters his seventh season as the Rangers' defensive coordinator in 2026."
    }
   ],
-  "notes": "Ouachita Baptist years derived (three seasons, 2017 mentioned, before ATU... ordering ambiguous in bio). Northeast years derived (two seasons, 2019 mentioned). Coffeyville years not given. Bio truncated."
+  "notes": "Years for Valdosta State, Ouachita Baptist and Northeast MS per THE ANDERS FILE table. Texas Tech GA was spring 2011 semester. Bachelor's in general studies from Valdosta State (2006). Bundle has no BIO 3."
  },
  {
   "name": "Charles Jones",

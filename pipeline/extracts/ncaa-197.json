@@ -22,7 +22,7 @@
    {
     "org": "East Stroudsburg University",
     "level": "NCAA D-II",
-    "role": "Associate Head Coach (interim head coach for final two games)",
+    "role": "Associate head coach; interim head coach (final two games)",
     "sport": "football",
     "start_year": 2018,
     "end_year": 2018,
@@ -33,7 +33,7 @@
    {
     "org": "East Stroudsburg University",
     "level": "NCAA D-II",
-    "role": "Defensive Backs Coach",
+    "role": "Defensive backs coach",
     "sport": "football",
     "start_year": 2015,
     "end_year": 2017,
@@ -42,18 +42,51 @@
     "evidence": "He was ESU's defensive backs coach his first three years, from 2015-17"
    },
    {
+    "org": "Parkland High School",
+    "level": "high school",
+    "role": "coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Terwilliger helped Parkland to the District 11 championship in 2014"
+   },
+   {
+    "org": "Pleasant Valley High School",
+    "level": "high school",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "leading Pleasant Valley to the District playoffs three times (2010, 2012, 2013) in five years as head coach"
+   },
+   {
+    "org": "East Stroudsburg South High School",
+    "level": "high school",
+    "role": "assistant coach",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was an assistant coach under his high school coach, Ed Christian, at East Stroudsburg South in 2007 and 2008"
+   },
+   {
     "org": "East Stroudsburg University",
     "level": "NCAA D-II",
-    "role": "Quarterback",
+    "role": "quarterback",
     "sport": "football",
     "start_year": 2003,
-    "end_year": null,
+    "end_year": 2006,
     "as_player": true,
-    "years_explicit": false,
-    "evidence": "since 2003-05, when Terwilliger was the Warriors' quarterback"
+    "years_explicit": true,
+    "evidence": "as part of his All-America career at ESU (2003-06)"
    }
   ],
-  "notes": "Program header lists NCAA Division III but bios describe ESU as Division II (PSAC); level set to NCAA D-II. Head coach since first full season 2019 (2020 season canceled). Playing career end year not stated in this bio (truncated); 2005 Harlon Hill Award winner. Alma mater inferred from playing career at ESU."
+  "notes": "2005 Harlon Hill Award winner. Health and physical education teacher for eight years in East Stroudsburg, Pleasant Valley, and Parkland school districts (non-coaching). Pleasant Valley head coach years not given (five years, around 2010-2013)."
  },
  {
   "name": "Mike Terwilliger",

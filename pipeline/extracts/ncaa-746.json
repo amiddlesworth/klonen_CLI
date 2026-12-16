@@ -2,7 +2,7 @@
  {
   "name": "Tony Elliott",
   "program_id": "ncaa-746",
-  "current_title": "",
+  "current_title": "Fralin Family Head Football Coach",
   "bio_url": "https://virginiasports.com/sports/football/roster/season/2026-27/staff/tony-elliott",
   "exclude": false,
   "bio_quality": "full",
@@ -11,7 +11,7 @@
    {
     "org": "University of Virginia",
     "level": "NCAA D-I FBS",
-    "role": "Fralin Family Head Football Coach",
+    "role": "Head Football Coach",
     "sport": "football",
     "start_year": 2022,
     "end_year": null,
@@ -22,21 +22,76 @@
    {
     "org": "Clemson University",
     "level": "NCAA D-I FBS",
-    "role": "assistant coach",
+    "role": "Assistant Head Coach/Offensive Coordinator (tight ends)",
     "sport": "football",
-    "start_year": 2011,
+    "start_year": 2021,
     "end_year": 2021,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "after spending 11 seasons at Clemson University – his alma mater – as an assistant coach under Dabo Swinney"
+    "years_explicit": true,
+    "evidence": "promoted to assistant head coach and offensive coordinator in January 2021"
+   },
+   {
+    "org": "Clemson University",
+    "level": "NCAA D-I FBS",
+    "role": "Co-Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "after seven seasons as co-offensive coordinator (2014–20)"
+   },
+   {
+    "org": "Clemson University",
+    "level": "NCAA D-I FBS",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "a decade as running backs coach (2011–20)"
+   },
+   {
+    "org": "Furman University",
+    "level": "NCAA D-I FCS",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Elliott spent three seasons at Furman (2008-10)"
+   },
+   {
+    "org": "South Carolina State University",
+    "level": "NCAA D-I FCS",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "two at South Carolina State (2006-07), coaching wide receivers at both schools"
+   },
+   {
+    "org": "Clemson University",
+    "level": "NCAA D-I FBS",
+    "role": "Wide Receiver (walk-on)",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2003,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Elliott came to Clemson as a walk-on wide receiver in the fall of 1999"
    }
   ],
-  "notes": "Named UVA head coach Dec. 10, 2021; start year derived from fifth season in 2026. Clemson years derived from 11 seasons ending 2021. Bio text truncated."
+  "notes": "BIO header title field is blank; current_title taken from the title line in the bio text. Named UVA head coach Dec. 10, 2021; first season 2022. Worked for Michelin North America for two years before coaching (non-sports, excluded). Bachelor's in industrial engineering from Clemson, 2002."
  },
  {
   "name": "Des Kitchings",
   "program_id": "ncaa-746",
-  "current_title": "",
+  "current_title": "Offensive Coordinator/Tight Ends",
   "bio_url": "https://virginiasports.com/sports/football/roster/season/2026-27/staff/des-kitchings",
   "exclude": false,
   "bio_quality": "full",
@@ -56,7 +111,7 @@
    {
     "org": "Atlanta Falcons",
     "level": "pro/semi-pro",
-    "role": "running backs coach",
+    "role": "Running Backs Coach",
     "sport": "football",
     "start_year": 2021,
     "end_year": 2021,
@@ -67,18 +122,18 @@
    {
     "org": "University of South Carolina",
     "level": "NCAA D-I FBS",
-    "role": "running backs coach",
+    "role": "Running Backs Coach",
     "sport": "football",
     "start_year": 2020,
     "end_year": 2020,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "During the 2020 season, Kitchings guided Gamecocks’s running back Kevin Harris"
+    "evidence": "spent one season as the running backs coach at South Carolina"
    },
    {
     "org": "North Carolina State University",
     "level": "NCAA D-I FBS",
-    "role": "running backs coach; tight ends (2012); recruiting coordinator (2014-18); assistant head coach for offense (2016-18); co-offensive coordinator (2019)",
+    "role": "Running Backs Coach (also TE 2012, recruiting coordinator 2014-18, assistant HC for offense 2016-18, co-OC 2019)",
     "sport": "football",
     "start_year": 2012,
     "end_year": 2019,
@@ -87,9 +142,9 @@
     "evidence": "spent eight seasons coaching the running backs at NC State"
    },
    {
-    "org": "Air Force Academy",
+    "org": "United States Air Force Academy",
     "level": "NCAA D-I FBS",
-    "role": "assistant coach (role not stated)",
+    "role": "Assistant coach (role not stated)",
     "sport": "football",
     "start_year": 2011,
     "end_year": 2011,
@@ -100,7 +155,7 @@
    {
     "org": "Vanderbilt University",
     "level": "NCAA D-I FBS",
-    "role": "assistant coach; offensive coordinator (one season)",
+    "role": "Assistant coach, including one season as offensive coordinator",
     "sport": "football",
     "start_year": 2008,
     "end_year": 2010,
@@ -111,7 +166,7 @@
    {
     "org": "Furman University",
     "level": "NCAA D-I FCS",
-    "role": "tight ends coach and special teams coordinator",
+    "role": "Tight Ends Coach/Special Teams Coordinator",
     "sport": "football",
     "start_year": 2004,
     "end_year": 2007,
@@ -122,7 +177,7 @@
    {
     "org": "Furman University",
     "level": "NCAA D-I FCS",
-    "role": "receiver/return specialist",
+    "role": "Receiver/Return Specialist",
     "sport": "football",
     "start_year": null,
     "end_year": 1999,
@@ -131,9 +186,9 @@
     "evidence": "Kitchings was a standout receiver/return specialist at Furman. As a senior in 1999"
    },
    {
-    "org": "NFL (Kansas City Chiefs and others)",
+    "org": "Kansas City Chiefs / NFL practice squads and rosters",
     "level": "pro/semi-pro",
-    "role": "player (practice squads and rosters)",
+    "role": "Player",
     "sport": "football",
     "start_year": 2000,
     "end_year": 2003,
@@ -142,12 +197,12 @@
     "evidence": "selected by the Kansas City Chiefs in the 2000 NFL Draft, and spent four years on practice squads"
    }
   ],
-  "notes": "UVA start derived (came after 2021 Falcons season). NC State years derived from eight seasons ending with 2019 co-OC role. NFL playing end year derived from four years after 2000 draft."
+  "notes": "BIO header title field is blank; current_title taken from the title line in the bio text. Bio text is stale ('third season'); start year derived from Falcons 2021 stint. Bachelor's from Furman in 2000."
  },
  {
   "name": "John Rudzinski",
   "program_id": "ncaa-746",
-  "current_title": "",
+  "current_title": "Defensive Coordinator",
   "bio_url": "https://virginiasports.com/sports/football/roster/season/2026-27/staff/john-rudzinski",
   "exclude": false,
   "bio_quality": "full",
@@ -162,12 +217,34 @@
     "end_year": null,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "Prior to UVA, Rudzinski spent the 14 seasons as a member of the Air Force coaching staff"
+    "evidence": "John Rudzinski is in his third year on the Virginia staff as the program’s defensive coordinator"
    },
    {
-    "org": "Air Force Academy",
+    "org": "United States Air Force Academy",
     "level": "NCAA D-I FBS",
-    "role": "assistant coach; recruiting coordinator (2012-14); outside linebackers; defensive backs; defensive coordinator (last four years)",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "including his last four years as the Falcons’ defensive coordinator"
+   },
+   {
+    "org": "United States Air Force Academy",
+    "level": "NCAA D-I FBS",
+    "role": "Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "As recruiting coordinator from 2012-2014"
+   },
+   {
+    "org": "United States Air Force Academy",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant coach (outside linebackers, defensive backs)",
     "sport": "football",
     "start_year": 2010,
     "end_year": 2021,
@@ -176,9 +253,9 @@
     "evidence": "Rudzinski’s first two years back on staff, the Falcons won back-to-back Commander-in-Chief’s Trophy in 2010-11"
    },
    {
-    "org": "Air Force Academy",
+    "org": "United States Air Force Academy",
     "level": "NCAA D-I FBS",
-    "role": "graduate assistant",
+    "role": "Graduate Assistant",
     "sport": "football",
     "start_year": 2005,
     "end_year": 2006,
@@ -189,18 +266,18 @@
    {
     "org": "First Baptist High School",
     "level": "high school",
-    "role": "defensive assistant",
+    "role": "Defensive Assistant",
     "sport": "football",
     "start_year": 2007,
     "end_year": 2010,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "Throughout his time in Charleston, he coached at First Baptist High School as a defensive assistant"
+    "evidence": "he coached at First Baptist High School as a defensive assistant"
    },
    {
-    "org": "Air Force Academy",
+    "org": "United States Air Force Academy",
     "level": "NCAA D-I FBS",
-    "role": "player (linebacker/defense), captain",
+    "role": "Player (three-year letterman, captain)",
     "sport": "football",
     "start_year": null,
     "end_year": null,
@@ -209,12 +286,12 @@
     "evidence": "A three-year letterman at the Air Force Academy, he led the team in tackles over this span"
    }
   ],
-  "notes": "Non-sports job: maintenance operations officer at Charleston Air Force Base 2007-10 (excluded). UVA start derived (Air Force through 2021 season; UVA 2022 games referenced). Air Force 2010-2021 end year derived from 2021 Air Force season described."
+  "notes": "BIO header title field is blank; current_title taken from the title line in the bio text. Served as maintenance operations officer at Charleston Air Force Base 2007-10 (non-sports, excluded). Graduated Air Force Academy 2005; MBA from University of Colorado. Bio text stale ('third year'); start year derived."
  },
  {
   "name": "Keith Gaither",
   "program_id": "ncaa-746",
-  "current_title": "",
+  "current_title": "Special Teams Coordinator/Running Backs",
   "bio_url": "https://virginiasports.com/sports/football/roster/season/2026-27/staff/keith-gaither",
   "exclude": false,
   "bio_quality": "full",
@@ -223,18 +300,18 @@
    {
     "org": "University of Virginia",
     "level": "NCAA D-I FBS",
-    "role": "Special Teams Coordinator/Running Backs",
+    "role": "Special Teams Coordinator/Running Backs Coach",
     "sport": "football",
     "start_year": 2022,
     "end_year": null,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "He spent the 2020 and 2021 seasons as the wide receivers coach at Army"
+    "evidence": "Keith Gaither is in his third season at Virginia as the special teams coordinator and running backs coach"
    },
    {
     "org": "United States Military Academy (Army)",
     "level": "NCAA D-I FBS",
-    "role": "wide receivers coach",
+    "role": "Wide Receivers Coach",
     "sport": "football",
     "start_year": 2020,
     "end_year": 2021,
@@ -245,18 +322,18 @@
    {
     "org": "Western Michigan University",
     "level": "NCAA D-I FBS",
-    "role": "assistant coach (role not stated)",
+    "role": "Assistant coach (role not stated)",
     "sport": "football",
     "start_year": 2019,
     "end_year": 2019,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "He spent the 2019 campaign at Western Michigan."
+    "evidence": "He spent the 2019 campaign at Western Michigan"
    },
    {
     "org": "East Carolina University",
     "level": "NCAA D-I FBS",
-    "role": "pass game coordinator and wide receivers coach",
+    "role": "Pass Game Coordinator/Wide Receivers Coach",
     "sport": "football",
     "start_year": 2017,
     "end_year": 2018,
@@ -267,18 +344,18 @@
    {
     "org": "United States Military Academy (Army)",
     "level": "NCAA D-I FBS",
-    "role": "wide receivers coach",
+    "role": "Wide Receivers Coach",
     "sport": "football",
     "start_year": 2015,
     "end_year": 2016,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "worked at West Point as the wide receivers coach for the 2015 and 2016 seasons"
+    "evidence": "He previously worked at West Point as the wide receivers coach for the 2015 and 2016 seasons"
    },
    {
     "org": "Ball State University",
     "level": "NCAA D-I FBS",
-    "role": "wide receivers coach",
+    "role": "Wide Receivers Coach",
     "sport": "football",
     "start_year": 2011,
     "end_year": 2014,
@@ -289,18 +366,18 @@
    {
     "org": "Elon University",
     "level": "NCAA D-I FCS",
-    "role": "assistant coach (role not stated)",
+    "role": "Assistant coach (role not stated)",
     "sport": "football",
     "start_year": 2009,
     "end_year": 2010,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Gaither had a two-year stint at his alma mater, Elon, in 2009 and 2010"
+    "evidence": "a two-year stint at his alma mater, Elon, in 2009 and 2010"
    },
    {
     "org": "Winston-Salem State University",
-    "level": "NCAA D-II",
-    "role": "recruiting coordinator and defensive backs coach",
+    "level": "unknown",
+    "role": "Recruiting Coordinator/Defensive Backs Coach",
     "sport": "football",
     "start_year": 2005,
     "end_year": 2008,
@@ -311,7 +388,7 @@
    {
     "org": "Thomasville High School (N.C.)",
     "level": "high school",
-    "role": "assistant coach",
+    "role": "Assistant coach",
     "sport": "football",
     "start_year": 2000,
     "end_year": 2004,
@@ -321,8 +398,8 @@
    },
    {
     "org": "Tusculum College",
-    "level": "NCAA D-II",
-    "role": "assistant coach (role not stated)",
+    "level": "unknown",
+    "role": "Assistant coach (role not stated)",
     "sport": "football",
     "start_year": 1998,
     "end_year": 1999,
@@ -333,7 +410,7 @@
    {
     "org": "Greensboro College",
     "level": "NCAA D-III",
-    "role": "defensive backs coach",
+    "role": "Defensive Backs Coach",
     "sport": "football",
     "start_year": 1997,
     "end_year": 1997,
@@ -344,21 +421,21 @@
    {
     "org": "Elon University",
     "level": "unknown",
-    "role": "defensive back (four-year starter)",
+    "role": "Defensive back (four-year starter)",
     "sport": "football",
     "start_year": null,
     "end_year": null,
     "as_player": true,
-    "years_explicit": true,
+    "years_explicit": false,
     "evidence": "A four-year starter and two-time all-region performer as a member of the Phoenix secondary"
    }
   ],
-  "notes": "UVA start derived (after Army 2020-21). Thomasville HS years derived from five-year run between 1999 and 2005. Elon playing level at the time not stated."
+  "notes": "BIO header title field is blank; current_title taken from the title line in the bio text. Bachelor's in sociology from Elon, 1997. Thomasville years derived from the five-year gap between Tusculum (1999) and Winston-Salem State (2005)."
  },
  {
   "name": "Kevin Downing",
   "program_id": "ncaa-746",
-  "current_title": "",
+  "current_title": "Associate Head Coach/Defensive Line Specialist",
   "bio_url": "https://virginiasports.com/sports/football/roster/season/2026-27/staff/kevin-downing",
   "exclude": false,
   "bio_quality": "full",
@@ -367,18 +444,18 @@
    {
     "org": "University of Virginia",
     "level": "NCAA D-I FBS",
-    "role": "Associate Head Coach/Defensive Line Specialist (defensive tackles coach; associate head coach from 2024)",
+    "role": "Defensive Tackles Coach; Associate Head Coach (from 2024)",
     "sport": "football",
     "start_year": 2022,
     "end_year": null,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "In his last season at the Academy, Navy was 4-8 in 2021"
+    "evidence": "Kevin Downing is in his third season at Virginia as the defensive tackles coach"
    },
    {
     "org": "United States Naval Academy (Navy)",
     "level": "NCAA D-I FBS",
-    "role": "assistant coach (defensive ends and raiders)",
+    "role": "Assistant coach (defensive ends and raiders)",
     "sport": "football",
     "start_year": 2019,
     "end_year": 2021,
@@ -389,10 +466,10 @@
    {
     "org": "Kennesaw State University",
     "level": "NCAA D-I FCS",
-    "role": "defensive ends coach",
+    "role": "Defensive Ends Coach",
     "sport": "football",
-    "start_year": 2015,
-    "end_year": 2018,
+    "start_year": null,
+    "end_year": null,
     "as_player": false,
     "years_explicit": false,
     "evidence": "Downing coached for four seasons as defensive ends coach at Kennesaw State"
@@ -400,7 +477,7 @@
    {
     "org": "Elon University",
     "level": "NCAA D-I FCS",
-    "role": "defensive ends (2010); wide receivers (2011-13)",
+    "role": "Defensive Ends Coach (2010); Wide Receivers Coach (2011-13)",
     "sport": "football",
     "start_year": 2010,
     "end_year": 2013,
@@ -410,19 +487,19 @@
    },
    {
     "org": "Winston-Salem State University",
-    "level": "NCAA D-II",
-    "role": "recruiting coordinator and defensive backs coach",
+    "level": "unknown",
+    "role": "Recruiting Coordinator/Defensive Backs Coach",
     "sport": "football",
     "start_year": 2006,
     "end_year": 2009,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "four years (2006-09) as recruiting coordinator and defensive backs coach at Winston-Salem State"
+    "evidence": "spending four years (2006-09) as recruiting coordinator and defensive backs coach at Winston-Salem State"
    },
    {
     "org": "North Carolina Central University",
     "level": "NCAA D-II",
-    "role": "player",
+    "role": "Player",
     "sport": "football",
     "start_year": 2001,
     "end_year": 2002,
@@ -431,12 +508,12 @@
     "evidence": "North Carolina Central where he played football in 2001 and 2002"
    }
   ],
-  "notes": "Navy and Kennesaw State years derived (three seasons ending 2021; four seasons before Navy 2019). UVA start derived."
+  "notes": "BIO header title field is blank; current_title taken from the title line in the bio text. Kennesaw State years not stated (four seasons; mentions 2016 and 2017 seasons). Bachelor's in health and physical education from NC Central, 2004."
  },
  {
   "name": "Mike Adams",
   "program_id": "ncaa-746",
-  "current_title": "",
+  "current_title": "Linebackers",
   "bio_url": "https://virginiasports.com/sports/football/roster/season/2026-27/staff/mike-adams",
   "exclude": false,
   "bio_quality": "full",
@@ -445,7 +522,7 @@
    {
     "org": "University of Virginia",
     "level": "NCAA D-I FBS",
-    "role": "Linebackers",
+    "role": "Linebackers Coach",
     "sport": "football",
     "start_year": 2024,
     "end_year": null,
@@ -455,8 +532,8 @@
    },
    {
     "org": "University of West Georgia",
-    "level": "unknown",
-    "role": "defensive coordinator and linebackers coach",
+    "level": "NCAA D-II",
+    "role": "Defensive Coordinator/Linebackers Coach",
     "sport": "football",
     "start_year": 2023,
     "end_year": 2023,
@@ -467,7 +544,7 @@
    {
     "org": "Mercer University",
     "level": "NCAA D-I FCS",
-    "role": "defensive passing game coordinator and safeties coach",
+    "role": "Defensive Passing Game Coordinator/Safeties Coach",
     "sport": "football",
     "start_year": 2019,
     "end_year": 2023,
@@ -478,7 +555,7 @@
    {
     "org": "Charleston Southern University",
     "level": "NCAA D-I FCS",
-    "role": "assistant coach",
+    "role": "Assistant coach (role not stated)",
     "sport": "football",
     "start_year": 2016,
     "end_year": 2018,
@@ -489,7 +566,7 @@
    {
     "org": "University of South Alabama",
     "level": "NCAA D-I FBS",
-    "role": "linebackers (2014); safeties (2015-16)",
+    "role": "Linebackers Coach (2014); Safeties Coach (2015-16)",
     "sport": "football",
     "start_year": 2014,
     "end_year": 2016,
@@ -500,7 +577,7 @@
    {
     "org": "South Carolina State University",
     "level": "NCAA D-I FCS",
-    "role": "defensive backs coach and special teams coordinator; defensive coordinator",
+    "role": "Defensive Backs Coach/Special Teams Coordinator; Defensive Coordinator",
     "sport": "football",
     "start_year": 2006,
     "end_year": 2014,
@@ -511,38 +588,49 @@
    {
     "org": "University of West Georgia",
     "level": "NCAA D-II",
-    "role": "tight ends (2001); defensive backs and special teams (2002-05)",
+    "role": "Tight Ends Coach (2001); Defensive Backs/Special Teams Coach (2002-05)",
     "sport": "football",
     "start_year": 2001,
     "end_year": 2005,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "five seasons (2001-05) with NCAA Division II-level West Georgia"
+    "evidence": "Adams also spent five seasons (2001-05) with NCAA Division II-level West Georgia"
    },
    {
     "org": "St. Joseph's College (Ind.)",
     "level": "NCAA D-II",
-    "role": "running backs and wide receivers (1998); defensive backs (1999-00)",
+    "role": "Running Backs/Wide Receivers Coach (1998); Defensive Backs Coach (1999-00)",
     "sport": "football",
     "start_year": 1998,
     "end_year": 2000,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Division II St. Joseph’s College (Ind.) as the running backs and wide receivers coach (1998)"
+    "evidence": "The next three years he worked as an assistant at Division II St. Joseph’s College (Ind.)"
    },
    {
     "org": "Ball State University",
     "level": "NCAA D-I FBS",
-    "role": "student-assistant coach",
+    "role": "Student-Assistant Coach",
     "sport": "football",
     "start_year": 1997,
     "end_year": 1997,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "served as a student-assistant coach in 1997"
+    "evidence": "Adams earliest coaching experience came at Ball State when he served as a student-assistant coach in 1997"
+   },
+   {
+    "org": "NFL coaching internship program",
+    "level": "pro/semi-pro",
+    "role": "Coaching intern/observer (seven NFL teams)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "An active participant in the National Football League’s coaching internship program"
    }
   ],
-  "notes": "Mercer years derived (five seasons ending 2023). West Georgia 2023 hire was in December 2023 before joining UVA in March 2024; level at that time not stated. NFL coaching internship observations with seven NFL teams, no years given (not listed as stints)."
+  "notes": "BIO header title field is blank; current_title taken from the title line in the bio text. Degree in sports administration from Ball State, 1998. Mercer years derived from five seasons ending 2023."
  },
  {
   "name": "ShaDon Brown",
@@ -702,7 +790,7 @@
  {
   "name": "Curome Cox",
   "program_id": "ncaa-746",
-  "current_title": "",
+  "current_title": "Safeties/Defensive Passing Game Coordinator",
   "bio_url": "https://virginiasports.com/sports/football/roster/season/2026-27/staff/curome-cox",
   "exclude": false,
   "bio_quality": "full",
@@ -711,18 +799,18 @@
    {
     "org": "University of Virginia",
     "level": "NCAA D-I FBS",
-    "role": "Safeties/Defensive Passing Game Coordinator",
+    "role": "Defensive Backs Coach/Defensive Passing Game Coordinator",
     "sport": "football",
     "start_year": 2022,
     "end_year": null,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "Prior to UVA, he spent the 2020 and 2021 seasons as the defensive backs coach at Air Force"
+    "evidence": "Curome Cox (curr-OHM) is in his third season as the Cavaliers’ defensive backs coach"
    },
    {
-    "org": "Air Force Academy",
+    "org": "United States Air Force Academy",
     "level": "NCAA D-I FBS",
-    "role": "defensive backs coach",
+    "role": "Defensive Backs Coach",
     "sport": "football",
     "start_year": 2020,
     "end_year": 2021,
@@ -733,7 +821,7 @@
    {
     "org": "University of Connecticut",
     "level": "NCAA D-I FBS",
-    "role": "defensive backs coach",
+    "role": "Defensive Backs Coach",
     "sport": "football",
     "start_year": 2017,
     "end_year": 2018,
@@ -744,7 +832,7 @@
    {
     "org": "Coastal Carolina University",
     "level": "NCAA D-I FCS",
-    "role": "defensive backs and special teams coach",
+    "role": "Defensive Backs/Special Teams Coach",
     "sport": "football",
     "start_year": 2013,
     "end_year": 2017,
@@ -755,29 +843,29 @@
    {
     "org": "University of Maryland",
     "level": "NCAA D-I FBS",
-    "role": "graduate assistant",
+    "role": "Graduate Assistant",
     "sport": "football",
     "start_year": 2010,
     "end_year": 2011,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "Cox started his coaching career as a graduate assistant at Maryland for two years beginning in 2010"
+    "evidence": "started his coaching career as a graduate assistant at Maryland for two years beginning in 2010"
    },
    {
     "org": "University of Maryland",
     "level": "NCAA D-I FBS",
-    "role": "defensive back",
+    "role": "Defensive Back",
     "sport": "football",
     "start_year": null,
     "end_year": null,
     "as_player": true,
-    "years_explicit": true,
+    "years_explicit": false,
     "evidence": "A standout defensive back at Maryland"
    },
    {
     "org": "Atlanta Falcons",
     "level": "pro/semi-pro",
-    "role": "player (undrafted free agent)",
+    "role": "Player (undrafted free agent)",
     "sport": "football",
     "start_year": 2004,
     "end_year": 2004,
@@ -788,18 +876,18 @@
    {
     "org": "Denver Broncos",
     "level": "pro/semi-pro",
-    "role": "player",
+    "role": "Player",
     "sport": "football",
-    "start_year": null,
-    "end_year": null,
+    "start_year": 2005,
+    "end_year": 2006,
     "as_player": true,
-    "years_explicit": true,
-    "evidence": "he was part of Broncos teams that won the 2005 AFC West Title"
+    "years_explicit": false,
+    "evidence": "he was part of Broncos teams that won the 2005 AFC West Title and reached the 2006 AFC Championship Game"
    },
    {
     "org": "Houston Texans",
     "level": "pro/semi-pro",
-    "role": "player",
+    "role": "Player",
     "sport": "football",
     "start_year": 2007,
     "end_year": 2007,
@@ -808,7 +896,7 @@
     "evidence": "In 2007, he played in seven games with the Texans"
    }
   ],
-  "notes": "UVA start derived (after Air Force 2020-21). Broncos years ambiguous (2005 AFC West title, 2006 AFC Championship Game). Played three NFL seasons, 43 games."
+  "notes": "BIO header title field is blank; current_title taken from the title line in the bio text. Played in 2002 Orange, 2003 Peach and 2004 Gator Bowls at Maryland; playing years not stated."
  },
  {
   "name": "Taylor Lamb",
@@ -1091,7 +1179,7 @@
  {
   "name": "Chris Slade",
   "program_id": "ncaa-746",
-  "current_title": "",
+  "current_title": "Defensive Ends",
   "bio_url": "https://virginiasports.com/sports/football/roster/season/2026-27/staff/chris-slade",
   "exclude": false,
   "bio_quality": "full",
@@ -1100,29 +1188,29 @@
    {
     "org": "University of Virginia",
     "level": "NCAA D-I FBS",
-    "role": "Defensive Ends",
+    "role": "Defensive Ends Coach",
     "sport": "football",
     "start_year": 2022,
     "end_year": null,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "Slade spent the previous nine years (2013-21) as the head football coach at Pace Academy"
+    "evidence": "Chris Slade is in his third year on the Cavalier staff staff as the team’s defensive ends coach"
    },
    {
-    "org": "Pace Academy (Atlanta, Ga.)",
+    "org": "Pace Academy",
     "level": "high school",
-    "role": "head football coach",
+    "role": "Head Football Coach",
     "sport": "football",
     "start_year": 2013,
     "end_year": 2021,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "the previous nine years (2013-21) as the head football coach at Pace Academy in Atlanta"
+    "evidence": "Slade spent the previous nine years (2013-21) as the head football coach at Pace Academy"
    },
    {
-    "org": "Pace Academy (Atlanta, Ga.)",
+    "org": "Pace Academy",
     "level": "high school",
-    "role": "assistant varsity football coach",
+    "role": "Assistant Varsity Football Coach",
     "sport": "football",
     "start_year": 2012,
     "end_year": 2012,
@@ -1131,20 +1219,31 @@
     "evidence": "In 2012 he joined the school as the assistant varsity football coach"
    },
    {
+    "org": "Virginia Sports Radio Network",
+    "level": "other",
+    "role": "Sideline Reporter",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was a member of the Virginia Sports Radio Network from 2009-11, serving as a sideline reporter"
+   },
+   {
     "org": "Carolina Panthers",
     "level": "pro/semi-pro",
-    "role": "player",
+    "role": "Player",
     "sport": "football",
     "start_year": 2001,
     "end_year": 2001,
     "as_player": true,
     "years_explicit": true,
-    "evidence": "He played his final professional season (2001) as a Carolina Panther."
+    "evidence": "He played his final professional season (2001) as a Carolina Panther"
    },
    {
     "org": "New England Patriots",
     "level": "pro/semi-pro",
-    "role": "player",
+    "role": "Player (linebacker/defensive end)",
     "sport": "football",
     "start_year": 1993,
     "end_year": 2000,
@@ -1155,7 +1254,7 @@
    {
     "org": "University of Virginia",
     "level": "NCAA D-I FBS",
-    "role": "defensive end/linebacker",
+    "role": "Defensive End",
     "sport": "football",
     "start_year": 1989,
     "end_year": 1992,
@@ -1166,16 +1265,16 @@
    {
     "org": "Tabb High School",
     "level": "high school",
-    "role": "player",
+    "role": "Player",
     "sport": "football",
     "start_year": null,
     "end_year": null,
     "as_player": true,
-    "years_explicit": true,
+    "years_explicit": false,
     "evidence": "Slade played at Tabb High School where he excelled in football, basketball and track"
    }
   ],
-  "notes": "UVA coaching start derived (after Pace Academy through 2021). Also sideline reporter for Virginia Sports Radio Network 2009-11 (media, not listed as a stint). Also admissions associate at Pace Academy (non-sports)."
+  "notes": "BIO header title field is blank; current_title taken from the title line in the bio text. Also an admissions associate at Pace Academy (non-sports). Undergraduate degree in sociology from Virginia, 2013. UVA start year derived from Pace tenure ending 2021."
  },
  {
   "name": "Patrick Ashford",

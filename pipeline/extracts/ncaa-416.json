@@ -9,128 +9,139 @@
   "alma_mater": "Allegheny College",
   "stints": [
    {
-    "org": "Michigan State University",
-    "level": "NCAA D-I FBS",
-    "role": "Secchia Family Defensive Coordinator (and linebackers coach 2024-25)",
-    "sport": "football",
-    "start_year": 2024,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Joe Rossi has been Michigan State's defensive coordinator since 2024"
-   },
-   {
-    "org": "University of Minnesota",
-    "level": "NCAA D-I FBS",
-    "role": "Quality control assistant",
-    "sport": "football",
-    "start_year": 2017,
-    "end_year": 2017,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Rossi first arrived to Minnesota in 2017 as a quality control assistant"
-   },
-   {
-    "org": "University of Minnesota",
-    "level": "NCAA D-I FBS",
-    "role": "Defensive line coach; interim defensive coordinator",
-    "sport": "football",
-    "start_year": 2018,
-    "end_year": 2018,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "named to the on-field staff as a defensive line coach in 2018"
-   },
-   {
-    "org": "University of Minnesota",
-    "level": "NCAA D-I FBS",
-    "role": "Defensive coordinator / linebackers coach",
-    "sport": "football",
-    "start_year": 2019,
-    "end_year": 2023,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "Rossi spent six seasons (2018-23) at Minnesota"
-   },
-   {
-    "org": "Rutgers University",
-    "level": "NCAA D-I FBS",
-    "role": "Special teams coordinator; interim defensive coordinator",
-    "sport": "football",
-    "start_year": 2012,
-    "end_year": 2013,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "was also the special teams coordinator his first two years in Piscataway"
-   },
-   {
-    "org": "Rutgers University",
-    "level": "NCAA D-I FBS",
-    "role": "Defensive coordinator",
-    "sport": "football",
-    "start_year": 2014,
-    "end_year": 2015,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "He was promoted to defensive coordinator in 2014"
-   },
-   {
-    "org": "University of Maine",
-    "level": "NCAA D-I FCS",
-    "role": "Special teams coordinator / defensive backs coach",
-    "sport": "football",
-    "start_year": 2007,
-    "end_year": 2008,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "special teams coordinator and defensive backs coach from 2007-08"
-   },
-   {
-    "org": "University of Maine",
-    "level": "NCAA D-I FCS",
-    "role": "Defensive coordinator / linebackers coach",
-    "sport": "football",
-    "start_year": 2009,
-    "end_year": 2011,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "defensive coordinator and linebackers coach from 2009-11"
-   },
-   {
-    "org": "Thiel College",
-    "level": "NCAA D-III",
-    "role": "Defensive line coach",
-    "sport": "football",
-    "start_year": 2001,
-    "end_year": 2002,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "He started as the defensive line coach for two years (2001-02)"
-   },
-   {
-    "org": "Thiel College",
-    "level": "NCAA D-III",
-    "role": "Defensive coordinator / linebackers coach",
-    "sport": "football",
-    "start_year": 2003,
-    "end_year": 2006,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "defensive coordinator role while coaching linebackers for four seasons (2003-06)"
-   },
-   {
     "org": "Allegheny College",
     "level": "NCAA D-III",
-    "role": "Defensive lineman",
+    "role": "defensive lineman",
     "sport": "football",
     "start_year": 1997,
     "end_year": 2000,
     "as_player": true,
     "years_explicit": true,
-    "evidence": "Rossi was a four-year letterwinner (1997-2000) as a defensive lineman at Allegheny College"
+    "evidence": "Four-year letterwinner as a defensive lineman at Allegheny College (1997-2000)"
+   },
+   {
+    "org": "Thiel College",
+    "level": "NCAA D-III",
+    "role": "defensive line coach",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive line coach at Thiel College (2001-02)"
+   },
+   {
+    "org": "Thiel College",
+    "level": "NCAA D-III",
+    "role": "defensive coordinator/linebackers coach",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive coordinator/linebackers coach at Thiel College (2003-06)"
+   },
+   {
+    "org": "University of Maine",
+    "level": "NCAA D-I FCS",
+    "role": "special teams coordinator / defensive backs coach",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Special teams coordinator / defensive backs coach at Maine (2007-08)"
+   },
+   {
+    "org": "University of Maine",
+    "level": "NCAA D-I FCS",
+    "role": "defensive coordinator/linebackers coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive coordinator/linebackers coach at Maine (2009-11)"
+   },
+   {
+    "org": "Rutgers University",
+    "level": "NCAA D-I FBS",
+    "role": "special teams coordinator",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Special teams coordinator at Rutgers (2012-13)"
+   },
+   {
+    "org": "Rutgers University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive coordinator/safeties coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive coordinator/safeties coach at Rutgers (2014-15)"
+   },
+   {
+    "org": "University of Minnesota",
+    "level": "NCAA D-I FBS",
+    "role": "defensive quality control",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive quality control at Minnesota (2017)"
+   },
+   {
+    "org": "University of Minnesota",
+    "level": "NCAA D-I FBS",
+    "role": "defensive line coach (named interim defensive coordinator 11/4/2018)",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive line coach at Minnesota (named interim defensive coordinator on 11/4/2018)"
+   },
+   {
+    "org": "University of Minnesota",
+    "level": "NCAA D-I FBS",
+    "role": "defensive coordinator/linebackers coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive coordinator/linebackers coach at Minnesota (2018-23)"
+   },
+   {
+    "org": "Michigan State University",
+    "level": "NCAA D-I FBS",
+    "role": "Secchia Family Defensive Coordinator and linebackers coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as both the Secchia Family Defensive Coordinator and linebackers coach his first two seasons (2024-25)"
+   },
+   {
+    "org": "Michigan State University",
+    "level": "NCAA D-I FBS",
+    "role": "Secchia Family Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Rossi will focus solely on his defensive coordinator role in 2026"
    }
   ],
-  "notes": "Bundle header lists MSU as NCAA Division III; it is FBS (Big Ten), so FBS used. Bio text truncated at end."
+  "notes": "Was interim defensive coordinator at Rutgers in 2013 before promotion in 2014. No 2016 job listed."
  },
  {
   "name": "Nick  Sheridan",

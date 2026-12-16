@@ -6,7 +6,7 @@
   "bio_url": "https://goduke.com:443/sports/football/roster/coaches/gabe-infante/5393",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "College of the Holy Cross",
   "stints": [
    {
     "org": "Duke University",
@@ -17,18 +17,18 @@
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "joined the Blue Devil gridiron program in January 2024 and serves as the Baxter Family Assistant Head Coach"
+    "evidence": "2024-pres. – Duke (Baxter Family Assistant Head Coach/Special Teams Coordinator/Defensive Tackles)"
    },
    {
     "org": "Penn State University",
     "level": "NCAA D-I FBS",
-    "role": "Defensive Analyst/Analytics Coordinator",
+    "role": "Defensive Analyst and Analytics Coordinator",
     "sport": "football",
     "start_year": 2022,
     "end_year": 2023,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "a two-year stint (2022-23) as a defensive analyst and analytics coordinator at Penn State"
+    "evidence": "2022-23 – Penn State (Defensive Analyst and Analytics Coordinator)"
    },
    {
     "org": "Temple University",
@@ -39,32 +39,32 @@
     "end_year": 2021,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "served three seasons (2019-21) as the recruiting coordinator and running backs coach at Temple University"
+    "evidence": "2019-21 – Temple (Recruiting Coordinator/Running Backs)"
    },
    {
-    "org": "St. Joseph's Preparatory School (Philadelphia, PA)",
+    "org": "St. Joseph's Prep",
     "level": "high school",
-    "role": "Head Coach",
+    "role": "Head Coach/Associate Athletic Director",
     "sport": "football",
     "start_year": 2010,
     "end_year": 2018,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "From 2010-18, Infante served as the head coach at St. Joseph's Prep in Philadelphia."
+    "evidence": "From 2010-18, Infante served as the head coach at St. Joseph’s Prep in Philadelphia."
    },
    {
-    "org": "Paramus Catholic High School (Paramus, NJ)",
+    "org": "Paramus Catholic High School",
     "level": "high school",
     "role": "Head Coach",
     "sport": "football",
     "start_year": 2008,
     "end_year": 2009,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "took the reins of Paramus Catholic High School in Paramus, N.J. He spent two seasons with the Paladins"
+    "years_explicit": true,
+    "evidence": "2008-09 – Paramus Catholic High School [N.J.] (Head Coach)"
    },
    {
-    "org": "Bergen Catholic High School (Oradell, NJ)",
+    "org": "Bergen Catholic High School",
     "level": "high school",
     "role": "Defensive Coordinator/Assistant Head Coach",
     "sport": "football",
@@ -72,10 +72,10 @@
     "end_year": 2007,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "He spent two seasons (2006-07) at Bergen Catholic High School in Oradell, N.J."
+    "evidence": "2006-07 – Bergen Catholic High School [N.J.] (Defensive Coordinator/Assistant Head Coach)"
    },
    {
-    "org": "Queen of Peace High School (North Arlington, NJ)",
+    "org": "Queen of Peace High School",
     "level": "high school",
     "role": "Defensive Coordinator/Assistant Head Coach",
     "sport": "football",
@@ -83,10 +83,43 @@
     "end_year": 2005,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "three years (2003-05) at Queen of Peace High School in North Arlington, N.J."
+    "evidence": "2003-05 – Queen of Peace High School [N.J.] (Defensive Coordinator/Assistant Head Coach)"
+   },
+   {
+    "org": "Memorial High School (West New York, N.J.)",
+    "level": "high school",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1997-2002 – Memorial High School [N.J.] (Defensive Coordinator)"
+   },
+   {
+    "org": "USA Football U-17 National Team",
+    "level": "other",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he served as head coach of the 2017 U-17 national team"
+   },
+   {
+    "org": "College of the Holy Cross",
+    "level": "NCAA D-I FCS",
+    "role": "Safety (player)",
+    "sport": "football",
+    "start_year": 1991,
+    "end_year": 1994,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Infante was a four-year member (1991-94) and three-year letterwinner at safety for College of the Holy Cross"
    }
   ],
-  "notes": "Bundle header lists Duke as NCAA Division III, but Duke football is ACC/FBS; level set to FBS. Bio truncated after Queen of Peace; earlier HS stints (22 years HS coaching in PA, NJ, NY) and alma mater not captured. Paramus Catholic end year derived from 'two seasons' starting 2008."
+  "notes": "St. Joseph's Prep listed as 2010-11 Head Coach and 2012-18 Head Coach/Associate AD; merged. Also JD from New York Law School (1999); practiced law six years (non-sports job, excluded). Coached in several national HS all-star games (2010, 2012, 2013) not listed as stints. USA Football advisory committee/master trainer."
  },
  {
   "name": "Zohn Burden",
@@ -95,76 +128,131 @@
   "bio_url": "https://goduke.com:443/sports/football/roster/coaches/zohn-burden/5387",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Virginia Military Institute",
   "stints": [
    {
     "org": "Duke University",
     "level": "NCAA D-I FBS",
-    "role": "Assistant Coach/Wide Receivers (also Pass Game Coordinator 2022-23 and 2026)",
+    "role": "Assistant Coach/Wide Receivers",
     "sport": "football",
-    "start_year": 2022,
+    "start_year": 2024,
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "joined the Blue Devil program in January 2022 and serves as an assistant coach, working primarily with the wide receivers"
+    "evidence": "2024-pres. – Duke (Wide Receivers)"
+   },
+   {
+    "org": "Duke University",
+    "level": "NCAA D-I FBS",
+    "role": "Pass Game Coordinator/Wide Receivers",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022-23 – Duke (Pass Game Coordinator/Wide Receivers)"
    },
    {
     "org": "University of Maryland",
     "level": "NCAA D-I FBS",
-    "role": "Wide Receivers Coach",
+    "role": "Wide Receivers",
     "sport": "football",
     "start_year": 2021,
     "end_year": 2021,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "a one-year stint (2021) as the wide receivers coach at the University of Maryland"
+    "evidence": "2021 – Maryland (Wide Receivers)"
    },
    {
     "org": "G.A.M.E. Academy",
     "level": "other",
-    "role": "Founder (football training)",
+    "role": "Founder/CEO",
     "sport": "football",
     "start_year": 2020,
     "end_year": 2020,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Burden founded G.A.M.E. Academy in 2020, which provided football training to high school and middle school athletes"
+    "evidence": "2020 – G.A.M.E. Academy (Founder/CEO)"
    },
    {
     "org": "Virginia Tech",
     "level": "NCAA D-I FBS",
-    "role": "Running Backs Coach",
+    "role": "Running Backs",
     "sport": "football",
     "start_year": 2016,
     "end_year": 2019,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "Burden coached at Virginia Tech for five seasons (2015-19), serving the last four as the running backs coach"
+    "years_explicit": true,
+    "evidence": "2016-19 – Virginia Tech (Running Backs)"
    },
    {
     "org": "Virginia Tech",
     "level": "NCAA D-I FBS",
-    "role": "Wide Receivers Coach",
+    "role": "Wide Receivers",
     "sport": "football",
     "start_year": 2015,
     "end_year": 2015,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "serving the last four as the running backs coach after mentoring the wide receivers in 2015"
+    "evidence": "2015 – Virginia Tech (Wide Receivers)"
    },
    {
     "org": "Old Dominion University",
     "level": "NCAA D-I FCS",
-    "role": "Passing Game and Recruiting Coordinator/Wide Receivers",
+    "role": "Pass Game & Recruiting Coordinator/Wide Receivers",
     "sport": "football",
     "start_year": 2012,
     "end_year": 2014,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "the Monarchs' passing game and recruiting coordinator/wide receivers coach from 2012-14"
+    "evidence": "2012-14 – Old Dominion (Pass Game & Recruiting Coordinator/Wide Receivers)"
+   },
+   {
+    "org": "University of Richmond",
+    "level": "NCAA D-I FCS",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2011 – Richmond (Wide Receivers)"
+   },
+   {
+    "org": "Old Dominion University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Backs",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2007-10 – Old Dominion (Defensive Backs)"
+   },
+   {
+    "org": "Fork Union Military Academy",
+    "level": "other",
+    "role": "Pass Game Coordinator/Wide Receivers/Secondary",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2006 – Fork Union Military Academy (Pass Game Coordinator/Wide Receivers/Secondary)"
+   },
+   {
+    "org": "Virginia Military Institute",
+    "level": "NCAA D-I FCS",
+    "role": "Wide Receiver (player)",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2005,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "four-year letterwinner (2002-03-04-05) at VMI"
    }
   ],
-  "notes": "Bundle header lists Duke as D-III; Duke is FBS. Bio mentions two stints at Old Dominion; only the 2012-14 stint is detailed (bio truncated). ODU was FCS 2012-13 and transitioning to FBS in 2014. Virginia Tech RB years derived (last four of 2015-19)."
+  "notes": "Added pass game coordinator duties again beginning in 2026. Old Dominion transitioned to FBS in 2014; level recorded as FCS per bio context. Fork Union Military Academy is a prep school (level 'other')."
  },
  {
   "name": "Rick Lyster",
@@ -184,18 +272,18 @@
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "joined the Blue Devil gridiron program in January 2024 and serves as an assistant coach, working primarily with the safeties"
+    "evidence": "2024-pres. – Duke (Safeties)"
    },
    {
     "org": "Penn State University",
     "level": "NCAA D-I FBS",
-    "role": "Defensive Analyst/Analytics Coordinator",
+    "role": "Defensive Analyst and Analytics Coordinator",
     "sport": "football",
     "start_year": 2022,
     "end_year": 2023,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "a two-year stint (2022-23) as a defensive analyst and analytics coordinator at Penn State"
+    "evidence": "2022-23 – Penn State (Defensive Analyst and Analytics Coordinator)"
    },
    {
     "org": "University of Miami",
@@ -206,7 +294,7 @@
     "end_year": 2021,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Lyster worked under Diaz at Miami for one season (2021) as a senior defensive quality control analyst"
+    "evidence": "2021 – Miami (Senior Defensive Quality Control Analyst)"
    },
    {
     "org": "Fordham University",
@@ -217,29 +305,40 @@
     "end_year": 2020,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "one year (2020) as the recruiting coordinator and linebackers coach at Fordham University"
+    "evidence": "2020 – Fordham (Recruiting Coordinator/Linebackers)"
    },
    {
-    "org": "United States Military Academy (Army)",
+    "org": "United States Military Academy (Army West Point)",
     "level": "NCAA D-I FBS",
-    "role": "Defensive Quality Control Coach",
+    "role": "Defensive Quality Control",
     "sport": "football",
     "start_year": 2018,
     "end_year": 2019,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "For two seasons (2018-19), Lyster was on staff at the United States Military Academy"
+    "evidence": "2018-19 – Army West Point (Defensive Quality Control)"
    },
    {
     "org": "Georgia Tech",
     "level": "NCAA D-I FBS",
-    "role": "Graduate Assistant (Linebackers 2015-16, Defensive Line 2017)",
+    "role": "Graduate Assistant/Defensive Line",
     "sport": "football",
-    "start_year": 2015,
+    "start_year": 2017,
     "end_year": 2017,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "three seasons (2015-17) as a graduate assistant on the defensive staff at Georgia Tech"
+    "evidence": "2017 – Georgia Tech (Graduate Assistant/Defensive Line)"
+   },
+   {
+    "org": "Georgia Tech",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant/Linebackers",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2015-16 – Georgia Tech (Graduate Assistant/Linebackers)"
    },
    {
     "org": "Monmouth University",
@@ -250,12 +349,12 @@
     "end_year": 2014,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Lyster began his coaching career at Monmouth University, where he spent one year (2014) as a defensive assistant"
+    "evidence": "2014 – Monmouth (Defensive Assistant)"
    },
    {
     "org": "Lafayette College",
     "level": "NCAA D-I FCS",
-    "role": "Defensive Lineman",
+    "role": "Defensive Lineman (player)",
     "sport": "football",
     "start_year": 2009,
     "end_year": 2012,
@@ -264,7 +363,7 @@
     "evidence": "Lyster was a four-year letterwinner (2009-10-11-12) as a defensive lineman at Lafayette"
    }
   ],
-  "notes": "Bundle header lists Duke as D-III; Duke is FBS. Master's from Georgia Tech 2017."
+  "notes": "Master's from Georgia Tech (2017)."
  },
  {
   "name": "Jeff Norrid",
@@ -273,7 +372,7 @@
   "bio_url": "https://goduke.com:443/sports/football/roster/coaches/jeff-norrid/5390",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "University of Arkansas",
   "stints": [
    {
     "org": "Duke University",
@@ -283,30 +382,30 @@
     "start_year": 2024,
     "end_year": null,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "joined the Blue Devil gridiron program in December 2023 and serves as an assistant coach, working primarily with the offensive line"
+    "years_explicit": true,
+    "evidence": "2024-pres. – Duke (Offensive Line)"
    },
    {
     "org": "University of Louisiana",
     "level": "NCAA D-I FBS",
-    "role": "Offensive Line Coach/Run Game Coordinator",
+    "role": "Run Game Coordinator/Offensive Line",
     "sport": "football",
     "start_year": 2021,
     "end_year": 2023,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "a three-year stint (2021-23) as the offensive line coach and run game coordinator at the University of Louisiana"
+    "evidence": "2021-23 – Louisiana (Run Game Coordinator/Offensive Line)"
    },
    {
     "org": "Florida Atlantic University",
     "level": "NCAA D-I FBS",
-    "role": "Offensive Line Coach",
+    "role": "Offensive Line",
     "sport": "football",
     "start_year": 2019,
     "end_year": 2020,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "before being elevated to the offensive line coach his final two years (2019-20)"
+    "evidence": "2019-20 – Florida Atlantic (Offensive Line)"
    },
    {
     "org": "Florida Atlantic University",
@@ -317,7 +416,7 @@
     "end_year": 2018,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "three seasons on staff at Florida Atlantic University as an offensive analyst (2018)"
+    "evidence": "2018 – Florida Atlantic (Offensive Analyst)"
    },
    {
     "org": "ESPN",
@@ -328,7 +427,7 @@
     "end_year": 2017,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "spending one year as a college football research analyst for ESPN in 2017"
+    "evidence": "2017 – ESPN (College Football Research Analyst)"
    },
    {
     "org": "Auburn University",
@@ -339,7 +438,7 @@
     "end_year": 2016,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "two seasons (2015-16) on staff as an offensive analyst at Auburn University"
+    "evidence": "2015-16 – Auburn (Offensive Analyst)"
    },
    {
     "org": "University of Alabama",
@@ -350,7 +449,7 @@
     "end_year": 2014,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "six seasons (2009-14) as an offensive analyst at the University of Alabama"
+    "evidence": "2009-14 – Alabama (Offensive Analyst)"
    },
    {
     "org": "University of Arkansas",
@@ -372,10 +471,10 @@
     "end_year": 2004,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "served as a student assistant coach for two seasons (2003-04)"
+    "evidence": "2003-04 – Arkansas (Student Assistant Coach)"
    }
   ],
-  "notes": "Bundle header lists Duke as D-III; Duke is FBS. Joined Duke December 2023; first season 2024 (start year derived). Alma mater not stated (was student assistant at Arkansas)."
+  "notes": "Joined Duke in December 2023; first season 2024. Arkansas GA years conflict: narrative says 2005-08, career list says 2005-07; used narrative. ESPN role is football media research (level 'other')."
  },
  {
   "name": "Dustin Avolio",

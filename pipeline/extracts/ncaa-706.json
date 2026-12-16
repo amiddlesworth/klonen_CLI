@@ -6,43 +6,186 @@
   "bio_url": "https://goutsa.com/sports/football/roster/season/2026/staff/jess-loepp",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "University of Central Oklahoma",
   "stints": [
    {
-    "org": "UTSA",
+    "org": "University of Central Oklahoma",
+    "level": "NCAA D-II",
+    "role": "linebacker",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 2000,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "1997-2000: Central Oklahoma (linebacker)"
+   },
+   {
+    "org": "Oklahoma Bible Academy",
+    "level": "high school",
+    "role": "volunteer coach/linebackers/receivers",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2002: Oklahoma Bible Academy (volunteer coach/linebackers/receivers)"
+   },
+   {
+    "org": "University of Tulsa",
     "level": "NCAA D-I FBS",
-    "role": "Recruiting Coordinator/Safeties",
+    "role": "graduate assistant/defense",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2003-05: Tulsa (graduate assistant/defense)"
+   },
+   {
+    "org": "Rice University",
+    "level": "NCAA D-I FBS",
+    "role": "recruiting coordinator/safeties",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2006: Rice (recruiting coordinator/safeties)"
+   },
+   {
+    "org": "University of Tulsa",
+    "level": "NCAA D-I FBS",
+    "role": "recruiting coordinator/safeties",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2007: Tulsa (recruiting coordinator/safeties)"
+   },
+   {
+    "org": "Lake Travis High School",
+    "level": "high school",
+    "role": "assistant coach/strength coordinator",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2008: Lake Travis High School (assistant coach/strength coordinator)"
+   },
+   {
+    "org": "University of Tulsa",
+    "level": "NCAA D-I FBS",
+    "role": "director of high school relations",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2009: Tulsa (director of high school relations)"
+   },
+   {
+    "org": "University of Tulsa",
+    "level": "NCAA D-I FBS",
+    "role": "safeties",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2010: Tulsa (safeties)"
+   },
+   {
+    "org": "University of Tulsa",
+    "level": "NCAA D-I FBS",
+    "role": "recruiting coordinator/safeties",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2011-12: Tulsa (recruiting coordinator/safeties)"
+   },
+   {
+    "org": "University of Tulsa",
+    "level": "NCAA D-I FBS",
+    "role": "safeties",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2013-14: Tulsa (safeties)"
+   },
+   {
+    "org": "Southern Methodist University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive backs",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2015-17: SMU (defensive backs)"
+   },
+   {
+    "org": "Prosper High School",
+    "level": "high school",
+    "role": "safeties",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018: Prosper High School (safeties)"
+   },
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "senior offensive analyst",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2019: Arkansas (senior offensive analyst)"
+   },
+   {
+    "org": "University of Texas at San Antonio",
+    "level": "NCAA D-I FBS",
+    "role": "recruiting coordinator/safeties",
     "sport": "football",
     "start_year": 2020,
     "end_year": 2020,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "serving as recruiting coordinator and safeties coach in his first year with the Roadrunners"
+    "years_explicit": true,
+    "evidence": "2020: UTSA (recruiting coordinator/safeties)"
    },
    {
-    "org": "UTSA",
+    "org": "University of Texas at San Antonio",
     "level": "NCAA D-I FBS",
-    "role": "Co-Defensive Coordinator/Safeties",
+    "role": "co-defensive coordinator/safeties",
     "sport": "football",
     "start_year": 2021,
     "end_year": 2021,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "He was promoted to co-defensive coordinator in January 2021"
+    "evidence": "2021: UTSA (co-defensive coordinator/safeties)"
    },
    {
-    "org": "UTSA",
+    "org": "University of Texas at San Antonio",
     "level": "NCAA D-I FBS",
-    "role": "Defensive Coordinator/Safeties",
+    "role": "defensive coordinator/safeties",
     "sport": "football",
     "start_year": 2022,
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "In his first season as the defensive coordinator in 2022"
+    "evidence": "2022-present: UTSA (defensive coordinator/safeties)"
    }
   ],
-  "notes": "Bio truncated; no pre-UTSA history in captured text. Bundle header lists UTSA as D-III but bio text describes FBS; level set to FBS."
+  "notes": "Bachelor's from Central Oklahoma 2000; master's from Tulsa 2005."
  },
  {
   "name": "Rick Bowie",
@@ -184,65 +327,142 @@
   "bio_url": "https://goutsa.com/sports/football/roster/season/2026/staff/kurt-traylor",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Texas A&M University-Commerce",
   "stints": [
    {
     "org": "Gilmer High School",
     "level": "high school",
-    "role": "Assistant Coach (offensive run game coordinator/offensive line)",
+    "role": "offensive line",
     "sport": "football",
     "start_year": null,
     "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Traylor played offensive line at Gilmer High School, Cisco Junior College and Southwest Baptist University."
+   },
+   {
+    "org": "Cisco Junior College",
+    "level": "NJCAA/JUCO",
+    "role": "offensive line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Cisco Junior College (offensive line)"
+   },
+   {
+    "org": "Southwest Baptist University",
+    "level": "unknown",
+    "role": "offensive line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Southwest Baptist (offensive line)"
+   },
+   {
+    "org": "West Rusk Junior High School",
+    "level": "other",
+    "role": "junior high football coach",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1995,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Prior to Tyler Lee, Traylor spent 17 years as an assistant coach at Gilmer High School"
+    "evidence": "1995: West Rusk Junior High School"
+   },
+   {
+    "org": "Jacksonville High School",
+    "level": "high school",
+    "role": "offensive line",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1996-99: Jacksonville (offensive line)"
+   },
+   {
+    "org": "Gilmer High School",
+    "level": "high school",
+    "role": "run game coordinator/offensive line",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2001,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2000-01: Gilmer High School (run game coordinator/offensive line)"
+   },
+   {
+    "org": "Texas A&M University",
+    "level": "NCAA D-I FBS",
+    "role": "graduate assistant",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Traylor gained his first coaching experience on the collegiate level as a graduate assistant at Texas A&M in 2002-03."
+   },
+   {
+    "org": "Gilmer High School",
+    "level": "high school",
+    "role": "run game coordinator/offensive line",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2002-16: Gilmer High School (run game coordinator/offensive line)"
    },
    {
     "org": "Tyler Lee High School",
     "level": "high school",
-    "role": "Head Coach",
+    "role": "head coach",
     "sport": "football",
     "start_year": 2017,
     "end_year": 2019,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "the head coach at Tyler Lee High School for three seasons (2017-19)"
+    "evidence": "2017-19: Tyler Lee High School (head coach)"
    },
    {
-    "org": "UTSA",
+    "org": "University of Texas at San Antonio",
     "level": "NCAA D-I FBS",
-    "role": "Tight Ends",
+    "role": "tight ends",
     "sport": "football",
     "start_year": 2020,
     "end_year": 2021,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "after serving as tight ends coach following his hiring on Dec. 19, 2019"
+    "years_explicit": true,
+    "evidence": "2020-21: UTSA (tight ends)"
    },
    {
-    "org": "UTSA",
+    "org": "University of Texas at San Antonio",
     "level": "NCAA D-I FBS",
-    "role": "Assistant Offensive Line",
+    "role": "assistant offensive line",
     "sport": "football",
     "start_year": 2022,
     "end_year": 2022,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "he was the assistant offensive line coach in 2022"
+    "evidence": "2022: UTSA (assistant offensive line)"
    },
    {
-    "org": "UTSA",
+    "org": "University of Texas at San Antonio",
     "level": "NCAA D-I FBS",
-    "role": "Run Game Coordinator/Offensive Line",
+    "role": "run game coordinator/offensive line",
     "sport": "football",
     "start_year": 2023,
     "end_year": null,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "is in his fourth season as UTSA's run game coordinator and offensive line coach"
+    "years_explicit": true,
+    "evidence": "2023-present: UTSA (run game coordinator/offensive line)"
    }
   ],
-  "notes": "Gilmer HS 17 years immediately before Tyler Lee (likely ~2000-2016, not stated). Brother of UTSA HC Jeff Traylor. Bio truncated."
+  "notes": "Texas A&M GA listed as 2002 in file and 2002-03 in narrative; overlaps Gilmer HS 2002-16 per file. Bachelor's from Texas A&M-Commerce 1995. Brother of head coach Jeff Traylor."
  },
  {
   "name": "Nick Graham",
@@ -251,76 +471,153 @@
   "bio_url": "https://goutsa.com/sports/football/roster/season/2026/staff/nick-graham",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "University of Tulsa",
   "stints": [
    {
-    "org": "Central Oklahoma",
+    "org": "Millwood High School",
+    "level": "high school",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Graham was a prep standout at Millwood High School in Oklahoma City"
+   },
+   {
+    "org": "University of Tulsa",
+    "level": "NCAA D-I FBS",
+    "role": "cornerback",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2006,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2003-06: Tulsa (cornerback)"
+   },
+   {
+    "org": "Philadelphia Eagles",
+    "level": "pro/semi-pro",
+    "role": "cornerback",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2007,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2007: Philadelphia Eagles (cornerback)"
+   },
+   {
+    "org": "Indianapolis Colts",
+    "level": "pro/semi-pro",
+    "role": "cornerback",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2009,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2008-09: Indianapolis Colts (cornerback)"
+   },
+   {
+    "org": "Saskatchewan Roughriders",
+    "level": "pro/semi-pro",
+    "role": "cornerback",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2012,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2010-12: Saskatchewan Roughriders (cornerback)"
+   },
+   {
+    "org": "Hamilton Tiger-Cats",
+    "level": "pro/semi-pro",
+    "role": "cornerback",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2012: Hamilton Tiger-Cats (cornerback)"
+   },
+   {
+    "org": "University of Tulsa",
+    "level": "NCAA D-I FBS",
+    "role": "student assistant",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2013: Tulsa (student assistant)"
+   },
+   {
+    "org": "University of Tulsa",
+    "level": "NCAA D-I FBS",
+    "role": "defensive analyst",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2014-15: Tulsa (defensive analyst)"
+   },
+   {
+    "org": "University of Central Oklahoma",
     "level": "NCAA D-II",
-    "role": "Assistant Coach",
+    "role": "defensive backs",
     "sport": "football",
     "start_year": 2016,
     "end_year": 2018,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "Graham spent three seasons as an assistant coach at Central Oklahoma"
+    "years_explicit": true,
+    "evidence": "2016-18: Central Oklahoma (defensive backs)"
    },
    {
-    "org": "McNeese",
+    "org": "McNeese State University",
     "level": "NCAA D-I FCS",
-    "role": "Safeties",
+    "role": "safeties",
     "sport": "football",
     "start_year": 2019,
     "end_year": 2019,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "spending the 2019 season at McNeese as the safeties coach"
+    "evidence": "2019: McNeese (safeties)"
    },
    {
-    "org": "UTSA",
+    "org": "University of Texas at San Antonio",
     "level": "NCAA D-I FBS",
-    "role": "Cornerbacks",
+    "role": "cornerbacks",
     "sport": "football",
     "start_year": 2020,
     "end_year": 2022,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "Nick Graham is in his seventh season as UTSA's cornerbacks coach"
+    "years_explicit": true,
+    "evidence": "2020-22: UTSA (cornerbacks)"
    },
    {
-    "org": "UTSA",
+    "org": "University of Texas at San Antonio",
     "level": "NCAA D-I FBS",
-    "role": "Defensive Pass Game Coordinator/Cornerbacks",
+    "role": "defensive pass game coordinator/cornerbacks",
     "sport": "football",
     "start_year": 2023,
     "end_year": 2023,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "after serving as defensive pass game coordinator in 2023"
+    "evidence": "2023: UTSA (defensive pass game coordinator/cornerbacks)"
    },
    {
-    "org": "UTSA",
+    "org": "University of Texas at San Antonio",
     "level": "NCAA D-I FBS",
-    "role": "Assistant Head Coach/Cornerbacks",
+    "role": "assistant head coach/cornerbacks",
     "sport": "football",
     "start_year": 2024,
     "end_year": null,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "third as assistant head coach after serving as defensive pass game coordinator in 2023"
-   },
-   {
-    "org": "Tulsa",
-    "level": "NCAA D-I FBS",
-    "role": "Cornerback",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": true,
     "years_explicit": true,
-    "evidence": "A former standout cornerback at Tulsa and a six-year pro"
+    "evidence": "2024: UTSA (assistant head coach/cornerbacks)"
    }
   ],
-  "notes": "Six-year pro career, teams not named. Bio truncated at 'Previously'."
+  "notes": "Bachelor's in communications from Tulsa 2013."
  },
  {
   "name": "Zach Brown",
@@ -329,98 +626,142 @@
   "bio_url": "https://goutsa.com/sports/football/roster/season/2026/staff/zach-brown",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Syracuse University",
   "stints": [
+   {
+    "org": "Christian Brothers Academy",
+    "level": "high school",
+    "role": "coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Brown got his coaching start at Christian Brothers Academy in Syracuse, New York, for one season"
+   },
+   {
+    "org": "Skaneateles High School",
+    "level": "high school",
+    "role": "coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "before joining the staff at Skaneateles (N.Y.) High School for three years."
+   },
+   {
+    "org": "Columbia University",
+    "level": "NCAA D-I FCS",
+    "role": "volunteer defensive intern",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2013: Columbia (volunteer defensive intern)"
+   },
+   {
+    "org": "Columbia University",
+    "level": "NCAA D-I FCS",
+    "role": "defensive quality control",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2014: Columbia (defensive quality control)"
+   },
    {
     "org": "St. Lawrence University",
     "level": "NCAA D-III",
-    "role": "Graduate Assistant/Defensive Backs",
+    "role": "graduate assistant/defensive backs",
     "sport": "football",
     "start_year": 2015,
     "end_year": 2015,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "He was a graduate assistant and defensive backs coach in 2015"
+    "evidence": "2015: St. Lawrence (graduate assistant/defensive backs)"
    },
    {
     "org": "St. Lawrence University",
     "level": "NCAA D-III",
-    "role": "Defensive Backs/Recruiting Coordinator",
+    "role": "defensive backs/recruiting coordinator",
     "sport": "football",
     "start_year": 2016,
     "end_year": 2016,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "elevated to the full-time defensive backs coach and recruiting coordinator in 2016"
+    "evidence": "2016: St. Lawrence (defensive backs/recruiting coordinator)"
    },
    {
-    "org": "Ole Miss",
+    "org": "University of Mississippi",
     "level": "NCAA D-I FBS",
-    "role": "Graduate Assistant",
+    "role": "graduate assistant",
     "sport": "football",
     "start_year": 2017,
     "end_year": 2017,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "He was a graduate assistant in 2017"
+    "evidence": "2017: Ole Miss (graduate assistant)"
    },
    {
-    "org": "Ole Miss",
+    "org": "University of Mississippi",
     "level": "NCAA D-I FBS",
-    "role": "Player Personnel Analyst (defense)",
+    "role": "defensive player personnel analyst",
     "sport": "football",
     "start_year": 2018,
     "end_year": 2019,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "promoted to Player Personnel Analyst for the defense for the 2018 and ’19 campaigns"
+    "evidence": "2018-19: Ole Miss (defensive player personnel analyst)"
    },
    {
-    "org": "UTSA",
+    "org": "University of Texas at San Antonio",
     "level": "NCAA D-I FBS",
-    "role": "Defensive Analyst / Interim Linebackers",
+    "role": "defensive analyst/interim linebackers",
     "sport": "football",
     "start_year": 2020,
     "end_year": 2020,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "He was a defensive analyst before being promoted to interim linebackers coach that November"
+    "evidence": "2020: UTSA (defensive analyst/interim linebackers)"
    },
    {
-    "org": "UTSA",
+    "org": "University of Texas at San Antonio",
     "level": "NCAA D-I FBS",
-    "role": "Senior Analyst/Director of Defensive Recruiting",
+    "role": "senior defensive analyst/director of defensive recruiting",
     "sport": "football",
     "start_year": 2021,
     "end_year": 2021,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "serving as Senior Analyst and Director of Defensive Recruiting in 2021"
+    "evidence": "2021: UTSA (senior defensive analyst/director of defensive recruiting)"
    },
    {
-    "org": "UTSA",
+    "org": "University of Texas at San Antonio",
     "level": "NCAA D-I FBS",
-    "role": "Director of Player Personnel",
+    "role": "director of player personnel",
     "sport": "football",
     "start_year": 2022,
     "end_year": 2023,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "a two-year stint as UTSA’s Director of Player Personnel"
+    "years_explicit": true,
+    "evidence": "2022-23: UTSA (director of player personnel)"
    },
    {
-    "org": "UTSA",
+    "org": "University of Texas at San Antonio",
     "level": "NCAA D-I FBS",
-    "role": "Special Teams Coordinator/Nickels",
+    "role": "special teams coordinator/nickels",
     "sport": "football",
     "start_year": 2024,
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Brown made an immediate impact in 2024, his first season overseeing special teams"
+    "evidence": "2024: UTSA (special teams coordinator/nickels)"
    }
   ],
-  "notes": "Bio truncated."
+  "notes": "High school stints (Christian Brothers Academy one season, Skaneateles three years) undated, before 2013. Bachelor's Syracuse 2012; master's in journalism Columbia 2014."
  },
  {
   "name": "Hunter Rittimann",
@@ -529,164 +870,241 @@
   "bio_url": "https://goutsa.com/sports/football/roster/season/2026/staff/tommie-robinson",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Troy University",
   "stints": [
+   {
+    "org": "Troy State University",
+    "level": "NCAA D-II",
+    "role": "safety",
+    "sport": "football",
+    "start_year": 1982,
+    "end_year": 1985,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "1982-85: Troy (safety)"
+   },
+   {
+    "org": "Woodham High School",
+    "level": "high school",
+    "role": "coach",
+    "sport": "football",
+    "start_year": 1986,
+    "end_year": 1987,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1986-87: Woodham High School"
+   },
+   {
+    "org": "Central High School (Phenix City)",
+    "level": "high school",
+    "role": "coach",
+    "sport": "football",
+    "start_year": 1988,
+    "end_year": 1990,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1988-90: Phenix City High School"
+   },
+   {
+    "org": "Troy State University",
+    "level": "NCAA D-II",
+    "role": "restricted earnings coach",
+    "sport": "football",
+    "start_year": 1991,
+    "end_year": 1991,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He began his college coaching career as a restricted earnings coach at Troy in the spring of 1991"
+   },
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "graduate assistant",
+    "sport": "football",
+    "start_year": 1991,
+    "end_year": 1991,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1991: Arkansas (graduate assistant)"
+   },
+   {
+    "org": "Utah State University",
+    "level": "NCAA D-I FBS",
+    "role": "running backs",
+    "sport": "football",
+    "start_year": 1992,
+    "end_year": 1993,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1992-93: Utah State (running backs)"
+   },
+   {
+    "org": "Texas Christian University",
+    "level": "NCAA D-I FBS",
+    "role": "wide receivers",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1994-97: TCU (wide receivers)"
+   },
    {
     "org": "Dallas Cowboys",
     "level": "pro/semi-pro",
-    "role": "Offensive Assistant",
+    "role": "offensive assistant/wide receivers",
     "sport": "football",
     "start_year": 1998,
     "end_year": 2000,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Robinson was an offensive assistant with the Dallas Cowboys for three years (1998-2000)"
+    "evidence": "1998-2000: Dallas Cowboys (offensive assistant/wide receivers)"
    },
    {
-    "org": "Oklahoma State",
+    "org": "Oklahoma State University",
     "level": "NCAA D-I FBS",
-    "role": "Running Backs",
+    "role": "running backs",
     "sport": "football",
     "start_year": 2001,
     "end_year": 2001,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Robinson spent the 2001 season as the running backs coach at Oklahoma State"
+    "evidence": "2001: Oklahoma State (running backs)"
    },
    {
-    "org": "Georgia Tech",
+    "org": "Georgia Institute of Technology",
     "level": "NCAA D-I FBS",
-    "role": "Wide Receivers",
+    "role": "wide receivers",
     "sport": "football",
     "start_year": 2002,
     "end_year": 2002,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "During the 2002 season, Robinson worked with standout receivers"
+    "evidence": "2002: Georgia Tech (wide receivers)"
    },
    {
-    "org": "Georgia Tech",
+    "org": "Georgia Institute of Technology",
     "level": "NCAA D-I FBS",
-    "role": "Tight Ends",
+    "role": "tight ends",
     "sport": "football",
     "start_year": 2003,
     "end_year": 2005,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "He coached wide receivers for one season before becoming the Yellow Jackets’ tight ends coach"
+    "years_explicit": true,
+    "evidence": "2003-05: Georgia Tech (tight ends)"
    },
    {
-    "org": "Memphis",
+    "org": "University of Memphis",
     "level": "NCAA D-I FBS",
-    "role": "Running Backs",
+    "role": "running backs",
     "sport": "football",
     "start_year": 2006,
     "end_year": 2006,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Robinson spent the 2006 season as the running backs coach at Memphis"
+    "evidence": "2006: Memphis (running backs)"
    },
    {
-    "org": "Miami (Fla.)",
+    "org": "University of Miami",
     "level": "NCAA D-I FBS",
-    "role": "Running Backs",
+    "role": "running backs",
     "sport": "football",
     "start_year": 2007,
     "end_year": 2009,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "spent three seasons (2007-09) as the running backs coach at Miami (Fla.)"
+    "evidence": "2007-09: Miami (running backs)"
    },
    {
     "org": "Arizona Cardinals",
     "level": "pro/semi-pro",
-    "role": "Running Backs",
+    "role": "running backs",
     "sport": "football",
     "start_year": 2010,
     "end_year": 2012,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Robinson was the running backs coach for the Arizona Cardinals in 2010-12"
+    "evidence": "2010-12: Arizona Cardinals (running backs)"
    },
    {
-    "org": "USC",
+    "org": "University of Southern California",
     "level": "NCAA D-I FBS",
-    "role": "Passing Game Coordinator/Running Backs",
+    "role": "passing game coordinator/running backs",
     "sport": "football",
     "start_year": 2013,
     "end_year": 2013,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Robinson was the passing game coordinator and running backs coach at USC in 2013"
+    "evidence": "2013: USC (passing game coordinator/running backs)"
    },
    {
-    "org": "Texas",
+    "org": "University of Texas at Austin",
     "level": "NCAA D-I FBS",
-    "role": "Running Backs",
+    "role": "running backs",
     "sport": "football",
     "start_year": 2014,
     "end_year": 2015,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Robinson was the running backs coach at Texas in 2014-15"
+    "evidence": "2014-15: Texas (running backs)"
    },
    {
-    "org": "USC",
+    "org": "University of Southern California",
     "level": "NCAA D-I FBS",
-    "role": "Running Backs/Run Game Coordinator",
+    "role": "run game coordinator/running backs",
     "sport": "football",
     "start_year": 2016,
     "end_year": 2016,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "spending the 2016 season at Southern Cal as the running backs coach and run game coordinator"
+    "evidence": "2016: USC (run game coordinator/running backs)"
    },
    {
-    "org": "LSU",
+    "org": "Louisiana State University",
     "level": "NCAA D-I FBS",
-    "role": "Running Backs",
+    "role": "running backs",
     "sport": "football",
     "start_year": 2017,
     "end_year": 2019,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Robinson spent the 2017 through 2019 seasons at LSU"
+    "evidence": "2017-19: LSU (running backs)"
    },
    {
-    "org": "Texas A&M",
+    "org": "Texas A&M University",
     "level": "NCAA D-I FBS",
-    "role": "Running Backs",
+    "role": "running backs",
     "sport": "football",
     "start_year": 2020,
     "end_year": 2022,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "Robinson was the running backs coach at Texas A&M for three seasons"
+    "years_explicit": true,
+    "evidence": "2020-22: Texas A&M (running backs)"
    },
    {
-    "org": "Colorado",
+    "org": "University of Colorado",
     "level": "NCAA D-I FBS",
-    "role": "Special Teams Coordinator/Director of Quality Control",
+    "role": "special teams coordinator/director of quality control",
     "sport": "football",
     "start_year": 2023,
     "end_year": 2024,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "he was the special teams coordinator and director of quality control in 2023 and 2024"
+    "evidence": "2023-24: Colorado (special teams coordinator/director of quality control)"
    },
    {
-    "org": "UTSA",
+    "org": "University of Texas at San Antonio",
     "level": "NCAA D-I FBS",
-    "role": "Running Backs",
+    "role": "running backs",
     "sport": "football",
     "start_year": 2025,
     "end_year": null,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "Tommie Robinson is in his second season as UTSA's running backs coach"
+    "years_explicit": true,
+    "evidence": "2025: UTSA (running backs)"
    }
   ],
-  "notes": "Bio truncated; earlier career (pre-1998) not captured."
+  "notes": "Also served undated minority coaching internships with the New Orleans Saints, St. Louis Rams, Dallas Cowboys and Miami Dolphins (not listed as stints). Bachelor's in criminal justice from Troy 1985."
  },
  {
   "name": "Galen Scott",
@@ -695,98 +1113,164 @@
   "bio_url": "https://goutsa.com/sports/football/roster/season/2026/staff/galen-scott",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "Illinois State",
+  "alma_mater": "Illinois State University",
   "stints": [
    {
-    "org": "Illinois State",
+    "org": "Illinois State University",
     "level": "NCAA D-I FCS",
-    "role": "Assistant Coach / Defensive Coordinator",
+    "role": "linebacker",
     "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": false,
+    "start_year": 1997,
+    "end_year": 2000,
+    "as_player": true,
     "years_explicit": true,
-    "evidence": "Scott began his collegiate coaching career at his alma mater, Illinois State, for seven seasons, including two as the defensive coordinator"
+    "evidence": "1997-2000: Illinois State (linebacker)"
    },
    {
-    "org": "Tulsa",
-    "level": "NCAA D-I FBS",
-    "role": "Outside Linebackers/Secondary",
+    "org": "Illinois State University",
+    "level": "NCAA D-I FCS",
+    "role": "outside linebackers/safeties",
     "sport": "football",
-    "start_year": null,
-    "end_year": null,
+    "start_year": 2001,
+    "end_year": 2002,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "He spent two seasons at Tulsa as the outside linebackers and secondary coach"
+    "evidence": "2001-02: Illinois State (outside linebackers/safeties)"
    },
    {
-    "org": "Memphis",
+    "org": "Illinois State University",
+    "level": "NCAA D-I FCS",
+    "role": "outside linebackers",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2003-05: Illinois State (outside linebackers)"
+   },
+   {
+    "org": "Illinois State University",
+    "level": "NCAA D-I FCS",
+    "role": "defensive coordinator/outside linebackers",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2006-07: Illinois State (defensive coordinator/outside linebackers)"
+   },
+   {
+    "org": "University of Tulsa",
     "level": "NCAA D-I FBS",
-    "role": "Linebackers",
+    "role": "outside linebackers/secondary",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2008: Tulsa (outside linebackers/secondary)"
+   },
+   {
+    "org": "University of Tulsa",
+    "level": "NCAA D-I FBS",
+    "role": "cornerbacks",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2009: Tulsa (cornerbacks)"
+   },
+   {
+    "org": "University of Memphis",
+    "level": "NCAA D-I FBS",
+    "role": "linebackers",
     "sport": "football",
     "start_year": 2010,
     "end_year": 2014,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "spent six seasons at Memphis, coaching the linebackers before becoming the defensive coordinator in his final season"
+    "years_explicit": true,
+    "evidence": "2010-14: Memphis (linebackers)"
    },
    {
-    "org": "Memphis",
+    "org": "University of Memphis",
     "level": "NCAA D-I FBS",
-    "role": "Defensive Coordinator",
+    "role": "defensive coordinator/linebackers",
     "sport": "football",
     "start_year": 2015,
     "end_year": 2015,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "before becoming the defensive coordinator in his final season"
+    "years_explicit": true,
+    "evidence": "2015: Memphis: (defensive coordinator/linebackers)"
    },
    {
     "org": "Virginia Tech",
     "level": "NCAA D-I FBS",
-    "role": "Co-Defensive Coordinator/Safeties",
+    "role": "co-defensive coordinator/linebackers",
     "sport": "football",
     "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016: Virginia Tech (co-defensive coordinator/linebackers)"
+   },
+   {
+    "org": "Virginia Tech",
+    "level": "NCAA D-I FBS",
+    "role": "co-defensive coordinator/safeties",
+    "sport": "football",
+    "start_year": 2017,
     "end_year": 2017,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Scott was the co-defensive coordinator and safeties coach at Virginia Tech in 2016-17"
+    "evidence": "2017: Virginia Tech (co-defensive coordinator/safeties)"
    },
    {
-    "org": "North Texas",
+    "org": "Rowlett High School",
+    "level": "high school",
+    "role": "coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018: Rowlett High School"
+   },
+   {
+    "org": "University of North Texas",
     "level": "NCAA D-I FBS",
-    "role": "Linebackers",
+    "role": "linebackers",
     "sport": "football",
     "start_year": 2019,
     "end_year": 2020,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "Scott spent two seasons at North Texas, where he worked with the linebackers"
+    "years_explicit": true,
+    "evidence": "2019-20: North Texas (linebackers)"
    },
    {
-    "org": "Louisiana",
+    "org": "University of Louisiana at Lafayette",
     "level": "NCAA D-I FBS",
-    "role": "Inside Linebackers",
+    "role": "inside linebackers",
     "sport": "football",
     "start_year": 2021,
     "end_year": 2023,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "he was the Ragin’ Cajuns’ inside linebackers coach for three seasons"
+    "years_explicit": true,
+    "evidence": "2021-23: Louisiana (inside linebackers)"
    },
    {
-    "org": "UTSA",
+    "org": "University of Texas at San Antonio",
     "level": "NCAA D-I FBS",
-    "role": "Defensive Pass Game Coordinator/Inside Linebackers",
+    "role": "defensive pass game coordinator/inside linebackers",
     "sport": "football",
     "start_year": 2024,
     "end_year": null,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "Galen Scott is in his third season as UTSA's defensive pass game coordinator and inside linebackers coach"
+    "years_explicit": true,
+    "evidence": "2024-present: UTSA (defensive pass game coordinator/inside linebackers)"
    }
   ],
-  "notes": "Illinois State tenure includes 2005 (AFCA FCS Assistant Coach of the Year); Tulsa years not stated (likely ~2008-09). North Texas years derived from KD Davis 2019-2020. Bio truncated."
+  "notes": "Bachelor's 2001 and master's 2003 from Illinois State."
  },
  {
   "name": "DeNarius McGhee",

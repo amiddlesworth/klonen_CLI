@@ -6,23 +6,23 @@
   "bio_url": "https://smumustangs.com:443/sports/football/roster/coaches/rob-likens/7079",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Mississippi State University",
   "stints": [
    {
     "org": "Southern Methodist University",
     "level": "NCAA D-I FBS",
-    "role": "Assistant head coach/WR/pass game coordinator; associate head coach/co-offensive coordinator/WR (Feb 2023)",
+    "role": "Assistant head coach, wide receivers coach and pass game coordinator; elevated to associate head coach/co-offensive coordinator/wide receivers (Feb 2023)",
     "sport": "football",
-    "start_year": 2022,
+    "start_year": 2021,
     "end_year": null,
     "as_player": false,
-    "years_explicit": false,
+    "years_explicit": true,
     "evidence": "was named assistant head coach, wide receivers coach and pass game coordinator in December 2021"
    },
    {
     "org": "University of Miami",
     "level": "NCAA D-I FBS",
-    "role": "assistant coach (role not stated)",
+    "role": "assistant coach (served under Lashlee; coached receivers)",
     "sport": "football",
     "start_year": 2020,
     "end_year": 2021,
@@ -33,7 +33,7 @@
    {
     "org": "Arizona State University",
     "level": "NCAA D-I FBS",
-    "role": "co-offensive coordinator and wide receivers coach",
+    "role": "Co-offensive coordinator and wide receivers coach",
     "sport": "football",
     "start_year": 2017,
     "end_year": 2017,
@@ -44,7 +44,7 @@
    {
     "org": "Arizona State University",
     "level": "NCAA D-I FBS",
-    "role": "offensive coordinator and quarterbacks coach",
+    "role": "Offensive coordinator and quarterbacks coach",
     "sport": "football",
     "start_year": 2018,
     "end_year": 2019,
@@ -55,7 +55,7 @@
    {
     "org": "University of Kansas",
     "level": "NCAA D-I FBS",
-    "role": "offensive coordinator",
+    "role": "Offensive coordinator",
     "sport": "football",
     "start_year": 2015,
     "end_year": 2016,
@@ -66,7 +66,7 @@
    {
     "org": "University of California, Berkeley",
     "level": "NCAA D-I FBS",
-    "role": "assistant head coach and outside receivers coach (passing game coordinator 2014)",
+    "role": "Assistant head and outside receivers coach; passing game coordinator (2014)",
     "sport": "football",
     "start_year": 2013,
     "end_year": 2014,
@@ -77,16 +77,71 @@
    {
     "org": "Louisiana Tech University",
     "level": "NCAA D-I FBS",
-    "role": "assistant head coach and wide receivers coach",
+    "role": "Assistant head coach and wide receivers coach",
     "sport": "football",
     "start_year": 2010,
     "end_year": 2012,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "served as assistant head coach and wide receivers coach at Louisiana Tech (2010-12)"
+    "evidence": "assistant head coach and wide receivers coach at Louisiana Tech (2010-12)"
+   },
+   {
+    "org": "Central Connecticut State University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive coordinator and quarterbacks coach",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "offensive coordinator and quarterbacks coach at Central Connecticut State from 2006-09"
+   },
+   {
+    "org": "Southeast Missouri State University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "two seasons as the Offensive Coordinator at Southeast Missouri State (2004-05)"
+   },
+   {
+    "org": "Temple University",
+    "level": "NCAA D-I FBS",
+    "role": "assistant coach (receivers)",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served six seasons at Temple (1998-2003)"
+   },
+   {
+    "org": "University of North Alabama",
+    "level": "NCAA D-II",
+    "role": "assistant coach (receivers)",
+    "sport": "football",
+    "start_year": 1992,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served six seasons at Temple (1998-2003) and North Alabama (1992-97)"
+   },
+   {
+    "org": "Mississippi State University",
+    "level": "NCAA D-I FBS",
+    "role": "wide receiver",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Likens played wide receiver at Mississippi State"
    }
   ],
-  "notes": "Program header lists SMU as NCAA Division III, but bio text places SMU in FBS/ACC; level coded FBS. Hired December 2021; first SMU season 2022. Bio text is truncated after the Louisiana Tech stint, so earlier career is missing."
+  "notes": "Bachelor's in math education from Mississippi State (1990, cum laude); master's in math education from North Alabama (1995). Miami years 2020-2021 from season references. North Alabama was NCAA D-II at the time (now FCS); Temple/North Alabama roles not stated beyond coaching receivers."
  },
  {
   "name": "Rickey Hunley Jr.",

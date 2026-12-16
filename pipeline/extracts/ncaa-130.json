@@ -6,18 +6,40 @@
   "bio_url": "https://ucmathletics.com/sports/football/roster/coaches/josh-lamberson/1514",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Northwest Missouri State University",
   "stints": [
    {
     "org": "University of Central Missouri",
     "level": "NCAA D-II",
-    "role": "Head Coach",
+    "role": "Head Football Coach",
     "sport": "football",
     "start_year": 2022,
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
     "evidence": "named the 30th head football coach of the Mules football program in February 2022"
+   },
+   {
+    "org": "Abilene Christian University",
+    "level": "NCAA D-I FCS",
+    "role": "Associate Head Coach / Offensive Coordinator / Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "associate head coach, offensive coordinator, and quarterbacks coach for Division I Abilene Christian University from 2017-21"
+   },
+   {
+    "org": "University of Nebraska at Kearney",
+    "level": "NCAA D-II",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Lamberson served as the head coach at MIAA member Nebraska Kearney from 2015-17"
    },
    {
     "org": "University of Central Missouri",
@@ -31,18 +53,40 @@
     "evidence": "served as the offensive coordinator and recruiting coordinator for the Mules from 2010-14"
    },
    {
-    "org": "Abilene Christian University",
-    "level": "NCAA D-I FCS",
-    "role": "Associate Head Coach / Offensive Coordinator / Quarterbacks",
+    "org": "Southeastern Oklahoma State University",
+    "level": "NCAA D-II",
+    "role": "Quarterbacks Coach / Recruiting Coordinator",
     "sport": "football",
-    "start_year": 2017,
-    "end_year": 2021,
+    "start_year": 2008,
+    "end_year": 2010,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "associate head coach, offensive coordinator, and quarterbacks coach for Division I Abilene Christian University from 2017-21"
+    "evidence": "quarterbacks coach and recruiting coordinator at Southeastern Oklahoma State University in Durant, Okla., from 2008 to 2010"
+   },
+   {
+    "org": "Northwest Missouri State University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "graduate assistant quarterbacks coach for Northwest Missouri State from 2006-08"
+   },
+   {
+    "org": "Northwest Missouri State University",
+    "level": "NCAA D-II",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2005,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Lamberson was an All-American quarterback for the Bearcats"
    }
   ],
-  "notes": "Bundle header lists the program as NCAA Division III but bio text places UCM in NCAA Division II (MIAA); used D-II. Bio text truncated; Lamberson also said elsewhere to have played for Rich Wright (no school/years given). Alma mater not stated."
+  "notes": "Year ranges overlap as stated in bio (e.g., Nebraska Kearney 2015-17 and ACU 2017-21). Player end year 2005 from national title game appearance; bachelor's 2005, master's 2007 from Northwest Missouri State."
  },
  {
   "name": "Hayden Hawk",

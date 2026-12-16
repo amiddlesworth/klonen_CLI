@@ -6,8 +6,63 @@
   "bio_url": "https://saintanselmhawks.com/sports/football/roster/coaches/joe-adam/1095",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Grand Valley State University",
   "stints": [
+   {
+    "org": "Grand Valley State University",
+    "level": "NCAA D-II",
+    "role": "coaching staff",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "winning two national titles with the Lakers including one in 2003 with then head coach Brian Kelly"
+   },
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "coaching staff",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Adam also spent time at Western Michigan University and Grand Valley State"
+   },
+   {
+    "org": "Elmhurst College",
+    "level": "NCAA D-III",
+    "role": "assistant coach; defensive coordinator (2012)",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Adam spent eight seasons at Elmhurst College in Illinois"
+   },
+   {
+    "org": "Elmhurst College",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as the head coach for the 2013 season"
+   },
+   {
+    "org": "Syracuse University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Adam served as the offensive line coach at Syracuse for two seasons"
+   },
    {
     "org": "Saint Anselm College",
     "level": "NCAA D-II",
@@ -20,7 +75,7 @@
     "evidence": "Adam was named to the position on Apr. 19, 2016."
    }
   ],
-  "notes": "Bio is truncated mid-sentence ('served as the offensive line coach at S...'); prior stints not recoverable. Bio mentions 20+ years coaching and two NCAA D-II national championships but names no schools. Bundle header lists D-III but Saint Anselm plays D-II football (NE10)."
+  "notes": "Grand Valley State and Western Michigan years not given (GVSU included 2003 national title). Elmhurst start year derived from eight seasons ending 2013; Syracuse years derived from two seasons before 2016 hire."
  },
  {
   "name": "Chadd Braine",

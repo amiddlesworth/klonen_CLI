@@ -9,26 +9,114 @@
   "alma_mater": "Fresno State",
   "stints": [
    {
-    "org": "Louisiana State University",
-    "level": "NCAA D-I FBS",
-    "role": "head coach",
+    "org": "Bloomington Jefferson High School",
+    "level": "high school",
+    "role": "player (football, basketball, baseball)",
     "sport": "football",
-    "start_year": 2025,
+    "start_year": null,
     "end_year": null,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "became LSU’s 37th football coach on Nov. 30, 2025"
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Kiffin attended Bloomington Jefferson High in Bloomington, Minnesota, where he played football"
    },
    {
-    "org": "University of Mississippi",
+    "org": "Fresno State University",
+    "level": "NCAA D-I FBS",
+    "role": "quarterback",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1996,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "after playing quarterback for three seasons (1994-96) for the Bulldogs"
+   },
+   {
+    "org": "Fresno State University",
+    "level": "NCAA D-I FBS",
+    "role": "student assistant",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 1998,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "began his coaching career as a student assistant at Fresno State under Pat Hill in 1997 and 1998"
+   },
+   {
+    "org": "Colorado State University",
+    "level": "NCAA D-I FBS",
+    "role": "graduate assistant",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He moved on to Colorado State in 1999 as a graduate assistant"
+   },
+   {
+    "org": "Jacksonville Jaguars",
+    "level": "pro/semi-pro",
+    "role": "defensive quality control assistant",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He spent the 2000 season as defensive quality control assistant with the Jacksonville Jaguars"
+   },
+   {
+    "org": "University of Southern California",
+    "level": "NCAA D-I FBS",
+    "role": "assistant coach; passing game coordinator (2004); offensive coordinator (2005-06)",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent six years (2001-06) as an assistant coach for Pete Carroll at Southern California"
+   },
+   {
+    "org": "Oakland Raiders",
+    "level": "pro/semi-pro",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "head coach of the NFL’s Oakland Raiders from 2007-08"
+   },
+   {
+    "org": "University of Tennessee",
     "level": "NCAA D-I FBS",
     "role": "head coach",
     "sport": "football",
-    "start_year": 2020,
-    "end_year": 2025,
+    "start_year": 2009,
+    "end_year": 2009,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Prior to his arrival in 2020, Ole Miss had only two 10-win seasons since 1972."
+    "evidence": "Kiffin served as the head coach at Tennessee in 2009"
+   },
+   {
+    "org": "University of Southern California",
+    "level": "NCAA D-I FBS",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Previous head coaching stops for Kiffin include Tennessee (2009), Southern Cal (2010-13)"
+   },
+   {
+    "org": "University of Alabama",
+    "level": "NCAA D-I FBS",
+    "role": "offensive coordinator/quarterbacks coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "three seasons (2014-16) at Alabama, where he served as the Tide’s offensive coordinator and quarterbacks coach"
    },
    {
     "org": "Florida Atlantic University",
@@ -42,51 +130,29 @@
     "evidence": "and Florida Atlantic (2017-19)"
    },
    {
-    "org": "University of Alabama",
-    "level": "NCAA D-I FBS",
-    "role": "offensive coordinator and quarterbacks coach",
-    "sport": "football",
-    "start_year": 2014,
-    "end_year": 2016,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "three seasons (2014-16) at Alabama, where he served as the Tide’s offensive coordinator and quarterbacks coach"
-   },
-   {
-    "org": "University of Southern California",
+    "org": "University of Mississippi (Ole Miss)",
     "level": "NCAA D-I FBS",
     "role": "head coach",
     "sport": "football",
-    "start_year": 2010,
-    "end_year": 2013,
+    "start_year": 2020,
+    "end_year": 2025,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "include Tennessee (2009), Southern Cal (2010-13)"
+    "evidence": "Prior to his arrival in 2020, Ole Miss had only two 10-win seasons since 1972"
    },
    {
-    "org": "University of Tennessee",
+    "org": "Louisiana State University",
     "level": "NCAA D-I FBS",
     "role": "head coach",
     "sport": "football",
-    "start_year": 2009,
-    "end_year": 2009,
+    "start_year": 2026,
+    "end_year": null,
     "as_player": false,
-    "years_explicit": true,
-    "evidence": "Previous head coaching stops for Kiffin include Tennessee (2009)"
-   },
-   {
-    "org": "Oakland Raiders",
-    "level": "pro/semi-pro",
-    "role": "head coach",
-    "sport": "football",
-    "start_year": 2007,
-    "end_year": 2008,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "He also served as the head coach of the NFL’s Oakland Raiders from 2007-08."
+    "years_explicit": false,
+    "evidence": "became LSU’s 37th football coach on Nov. 30, 2025"
    }
   ],
-  "notes": "Header title field blank; current_title taken from the title line on the page. Bundle header lists LSU as NCAA Division III, but LSU is FBS; LSU stints coded FBS. Bio text truncated; earlier career not in text. Alma mater Fresno State (1998); playing career not described."
+  "notes": "BIO header title empty; current_title taken from bio text. Hired at LSU Nov. 30, 2025; start_year set to first season 2026. FAU hired December 2016; seasons 2017-19."
  },
  {
   "name": "Blake Baker",
@@ -98,62 +164,106 @@
   "alma_mater": "Tulane",
   "stints": [
    {
-    "org": "Louisiana State University",
+    "org": "Tulane University",
     "level": "NCAA D-I FBS",
-    "role": "defensive coordinator",
+    "role": "linebacker",
     "sport": "football",
-    "start_year": 2024,
-    "end_year": null,
-    "as_player": false,
+    "start_year": 2000,
+    "end_year": 2004,
+    "as_player": true,
     "years_explicit": true,
-    "evidence": "Since taking over in 2024, Baker’s defense"
+    "evidence": "2000-04 Tulane (linebacker)"
    },
    {
-    "org": "University of Missouri",
-    "level": "NCAA D-I FBS",
-    "role": "defensive coordinator and safeties coach",
+    "org": "Clear Springs High School (Texas)",
+    "level": "high school",
+    "role": "wide receivers coach; linebackers coach",
     "sport": "football",
-    "start_year": 2022,
-    "end_year": 2023,
+    "start_year": 2009,
+    "end_year": 2009,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "including two years at Missouri (2022-23)"
+    "evidence": "2009 Clear Springs (Texas) High School"
    },
    {
-    "org": "Louisiana State University",
+    "org": "University of Texas",
     "level": "NCAA D-I FBS",
-    "role": "linebackers coach",
+    "role": "graduate assistant",
     "sport": "football",
-    "start_year": 2021,
-    "end_year": 2021,
+    "start_year": 2010,
+    "end_year": 2012,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "he previously coached the Tiger linebackers in 2021"
+    "evidence": "2010-12 Texas (Graduate Assistant)"
+   },
+   {
+    "org": "Arkansas State University",
+    "level": "NCAA D-I FBS",
+    "role": "safeties",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2013 Arkansas State (safeties)"
+   },
+   {
+    "org": "Louisiana Tech University",
+    "level": "NCAA D-I FBS",
+    "role": "safeties (2014); defensive coordinator/linebackers (2015-18)",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2014-18 Louisiana Tech (safeties, 2014; defensive coordinator/linebackers, 2015-18)"
    },
    {
     "org": "University of Miami",
     "level": "NCAA D-I FBS",
-    "role": "defensive coordinator",
+    "role": "defensive coordinator/linebackers",
     "sport": "football",
     "start_year": 2019,
     "end_year": 2020,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "two at Miami (2019-20)"
+    "evidence": "2019-20 Miami (defensive coordinator/linebackers)"
    },
    {
-    "org": "Louisiana Tech University",
+    "org": "Louisiana State University",
     "level": "NCAA D-I FBS",
-    "role": "defensive coordinator and linebackers coach",
+    "role": "linebackers",
     "sport": "football",
-    "start_year": 2015,
-    "end_year": 2018,
+    "start_year": 2021,
+    "end_year": 2021,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "four seasons (2015-18) as defensive coordinator and linebackers coach at Louisiana Tech"
+    "evidence": "2021 LSU (linebackers)"
+   },
+   {
+    "org": "University of Missouri",
+    "level": "NCAA D-I FBS",
+    "role": "defensive coordinator/linebackers",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022-23 Missouri (defensive coordinator/linebackers)"
+   },
+   {
+    "org": "Louisiana State University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive coordinator/linebackers (2024-25); defensive coordinator (2026)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024-26 LSU (defensive coordinator/linebackers, 2024-25; defensive coordinator, 2026)"
    }
   ],
-  "notes": "Header title field blank; current_title taken from the title line on the page. Bundle header lists LSU as NCAA Division III, but LSU is FBS; LSU stints coded FBS. Bio truncated; pre-2015 career not in text."
+  "notes": "BIO header title empty; current_title from bio text. Narrative says Clear Springs HS in 2019 but coaching list says 2009 (used 2009). Narrative says Missouri DC/safeties; list says DC/linebackers."
  },
  {
   "name": "Joe Cox",
@@ -276,147 +386,15 @@
   "alma_mater": "Colorado State",
   "stints": [
    {
-    "org": "Louisiana State University",
-    "level": "NCAA D-I FBS",
-    "role": "run game specialist",
-    "sport": "football",
-    "start_year": 2026,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "returns to LSU and serves as the run game specialist for the offense"
-   },
-   {
-    "org": "University of Mississippi",
-    "level": "NCAA D-I FBS",
-    "role": "coaching staff",
-    "sport": "football",
-    "start_year": 2025,
-    "end_year": 2025,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "In 2025, Cregg was part of an Ole Miss staff"
-   },
-   {
-    "org": "Las Vegas Raiders",
-    "level": "pro/semi-pro",
-    "role": "offensive line coach",
-    "sport": "football",
-    "start_year": 2024,
-    "end_year": 2024,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "a season as offensive line coach with the Las Vegas Raiders in 2024"
-   },
-   {
-    "org": "San Francisco 49ers",
-    "level": "pro/semi-pro",
-    "role": "assistant offensive line coach",
-    "sport": "football",
-    "start_year": 2022,
-    "end_year": 2023,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "assistant offensive line coach for the San Francisco 49ers from 2022-23"
-   },
-   {
-    "org": "Louisiana State University",
-    "level": "NCAA D-I FBS",
-    "role": "offensive line",
-    "sport": "football",
-    "start_year": 2018,
-    "end_year": 2020,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "originally coached the offensive line at LSU from 2018-20"
-   },
-   {
-    "org": "Los Angeles Chargers",
-    "level": "pro/semi-pro",
-    "role": "assistant offensive line coach",
+    "org": "Norco High School (Calif.)",
+    "level": "high school",
+    "role": "player",
     "sport": "football",
     "start_year": null,
     "end_year": null,
-    "as_player": false,
+    "as_player": true,
     "years_explicit": false,
-    "evidence": "spent four seasons as the assistant offensive line coach for the Los Angeles Chargers"
-   },
-   {
-    "org": "Denver Broncos",
-    "level": "pro/semi-pro",
-    "role": "assistant offensive line coach",
-    "sport": "football",
-    "start_year": 2014,
-    "end_year": 2016,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Cregg spent three seasons (2014-16) as the assistant offensive line coach for the Denver Broncos."
-   },
-   {
-    "org": "University of Southern California",
-    "level": "NCAA D-I FBS",
-    "role": "offensive line coach",
-    "sport": "football",
-    "start_year": 2010,
-    "end_year": 2013,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "offensive line coach at USC for the next four seasons (2010-13)"
-   },
-   {
-    "org": "University of Tennessee",
-    "level": "NCAA D-I FBS",
-    "role": "offensive line",
-    "sport": "football",
-    "start_year": 2009,
-    "end_year": 2009,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "In 2009, he was hired to coach the offensive line at the University of Tennessee."
-   },
-   {
-    "org": "Oakland Raiders",
-    "level": "pro/semi-pro",
-    "role": "assistant offensive line coach",
-    "sport": "football",
-    "start_year": 2007,
-    "end_year": 2008,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "assistant offensive line coach with the Oakland Raiders (2007-08)"
-   },
-   {
-    "org": "University of Idaho",
-    "level": "NCAA D-I FBS",
-    "role": "defensive line",
-    "sport": "football",
-    "start_year": 2004,
-    "end_year": 2006,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Idaho (2004-06), coaching the defensive line at both stops"
-   },
-   {
-    "org": "Colgate University",
-    "level": "NCAA D-I FCS",
-    "role": "defensive line",
-    "sport": "football",
-    "start_year": 2000,
-    "end_year": 2003,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Cregg moved on to Colgate (2000-03)"
-   },
-   {
-    "org": "Colorado State University",
-    "level": "NCAA D-I FBS",
-    "role": "defensive graduate assistant",
-    "sport": "football",
-    "start_year": 1997,
-    "end_year": 1999,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "landed his first coaching job as a defensive graduate assistant from 1997-99"
+    "evidence": "Cregg prepped at Norco (Calif.) High School"
    },
    {
     "org": "Colorado State University",
@@ -430,18 +408,150 @@
     "evidence": "four years (1992-95) as an offensive lineman at Colorado State University"
    },
    {
-    "org": "Norco High School (Calif.)",
-    "level": "high school",
-    "role": "player",
+    "org": "Colorado State University",
+    "level": "NCAA D-I FBS",
+    "role": "graduate assistant (defense)",
     "sport": "football",
-    "start_year": null,
+    "start_year": 1997,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1997-99 Colorado State (Graduate Assistant)"
+   },
+   {
+    "org": "Colgate University",
+    "level": "NCAA D-I FCS",
+    "role": "defensive line",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2000-03 Colgate (Defensive Line)"
+   },
+   {
+    "org": "University of Idaho",
+    "level": "NCAA D-I FBS",
+    "role": "defensive line",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2004-06 Idaho (Defensive Line)"
+   },
+   {
+    "org": "Oakland Raiders",
+    "level": "pro/semi-pro",
+    "role": "assistant offensive line",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2007-08 Oakland Raiders (Assistant Offensive Line)"
+   },
+   {
+    "org": "University of Tennessee",
+    "level": "NCAA D-I FBS",
+    "role": "offensive line",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2009 Tennessee (Offensive Line)"
+   },
+   {
+    "org": "University of Southern California",
+    "level": "NCAA D-I FBS",
+    "role": "offensive line",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2010-13 Southern Cal (Offensive Line)"
+   },
+   {
+    "org": "Denver Broncos",
+    "level": "pro/semi-pro",
+    "role": "assistant offensive line",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2014-16 Denver Broncos (Assistant Offensive Line)"
+   },
+   {
+    "org": "Los Angeles Chargers",
+    "level": "pro/semi-pro",
+    "role": "assistant offensive line",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017 Los Angeles Chargers (Assistant Offensive Line)"
+   },
+   {
+    "org": "Louisiana State University",
+    "level": "NCAA D-I FBS",
+    "role": "offensive line/run game coordinator",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018-20 LSU (Offensive Line/Run Game Coordinator)"
+   },
+   {
+    "org": "San Francisco 49ers",
+    "level": "pro/semi-pro",
+    "role": "assistant offensive line",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022-23 San Francisco 49ers (Assistant Offensive Line)"
+   },
+   {
+    "org": "Las Vegas Raiders",
+    "level": "pro/semi-pro",
+    "role": "offensive line",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024 Las Vegas Raiders (Offensive Line)"
+   },
+   {
+    "org": "University of Mississippi (Ole Miss)",
+    "level": "NCAA D-I FBS",
+    "role": "assistant offensive line",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2025 Ole Miss (Assistant Offensive Line)"
+   },
+   {
+    "org": "Louisiana State University",
+    "level": "NCAA D-I FBS",
+    "role": "assistant offensive line/run game specialist",
+    "sport": "football",
+    "start_year": 2026,
     "end_year": null,
-    "as_player": true,
-    "years_explicit": false,
-    "evidence": "Cregg prepped at Norco (Calif.) High School"
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2026 LSU (Assistant Offensive Line/Run Game Specialist)"
    }
   ],
-  "notes": "Header title field blank; current_title taken from the title line on the page. Bundle header lists LSU as NCAA Division III, but LSU is FBS; LSU stints coded FBS. Chargers tenure years unclear (text says four seasons but Broncos 2014-16 precede it; 2017 mentioned). Bio truncated."
+  "notes": "BIO header title empty; current_title from bio text. Narrative says four seasons with Chargers, list says 2017 only (used list). Birthdate inconsistent in bio (Aug. 18 vs Aug. 28, 1973)."
  },
  {
   "name": "Joe Houston",
@@ -908,125 +1018,26 @@
   "alma_mater": "Illinois",
   "stints": [
    {
-    "org": "Louisiana State University",
+    "org": "University of Illinois",
     "level": "NCAA D-I FBS",
-    "role": "passing game coordinator and wide receivers coach",
+    "role": "wide receiver",
     "sport": "football",
-    "start_year": 2026,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "enters his first season at LSU after serving on Lane Kiffin’s staff at Ole Miss for the past two years"
-   },
-   {
-    "org": "University of Mississippi",
-    "level": "NCAA D-I FBS",
-    "role": "passing game coordinator and wide receivers coach",
-    "sport": "football",
-    "start_year": 2024,
-    "end_year": 2025,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "serving on Lane Kiffin’s staff at Ole Miss for the past two years"
+    "start_year": 1995,
+    "end_year": 1998,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "where he played the position for the Fighting Illini from 1995-98"
    },
    {
     "org": "University of Illinois",
     "level": "NCAA D-I FBS",
-    "role": "wide receivers",
-    "sport": "football",
-    "start_year": 2021,
-    "end_year": 2023,
-    "as_player": false,
+    "role": "sprinter",
+    "sport": "track and field",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
     "years_explicit": false,
-    "evidence": "in his first season back in Champaign in 2021"
-   },
-   {
-    "org": "North Carolina State University",
-    "level": "NCAA D-I FBS",
-    "role": "wide receivers coach; passing game coordinator; recruiting coordinator; co-offensive coordinator; assistant head coach",
-    "sport": "football",
-    "start_year": 2015,
-    "end_year": 2020,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "His six-year stint at NC State began in 2015 as wide receivers coach (2015-20)"
-   },
-   {
-    "org": "Syracuse University",
-    "level": "NCAA D-I FBS",
-    "role": "assistant head coach and offensive coordinator",
-    "sport": "football",
-    "start_year": 2013,
-    "end_year": 2014,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "assistant head coach and offensive coordinator at Syracuse during the 2013-14 seasons"
-   },
-   {
-    "org": "University of Miami",
-    "level": "NCAA D-I FBS",
-    "role": "passing game coordinator and wide receivers coach",
-    "sport": "football",
-    "start_year": 2011,
-    "end_year": 2012,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "passing game coordinator and wide receivers coach at Miami from 2011-12"
-   },
-   {
-    "org": "Cleveland Browns",
-    "level": "pro/semi-pro",
-    "role": "wide receivers coach",
-    "sport": "football",
-    "start_year": 2009,
-    "end_year": 2010,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "McDonald made the jump to the NFL's Cleveland Browns from 2009-10 as wide receivers coach"
-   },
-   {
-    "org": "University of Minnesota",
-    "level": "NCAA D-I FBS",
-    "role": "wide receivers",
-    "sport": "football",
-    "start_year": 2007,
-    "end_year": 2008,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "McDonald spent two seasons, 2007-08, at the University of Minnesota coaching wide receivers"
-   },
-   {
-    "org": "Western Michigan University",
-    "level": "NCAA D-I FBS",
-    "role": "offensive coordinator and wide receivers",
-    "sport": "football",
-    "start_year": 2005,
-    "end_year": 2006,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "McDonald was offensive coordinator and coached wideouts at Western Michigan in 2005 and 2006"
-   },
-   {
-    "org": "Stanford University",
-    "level": "NCAA D-I FBS",
-    "role": "tight ends coach",
-    "sport": "football",
-    "start_year": 2004,
-    "end_year": 2004,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "In 2004, McDonald spent a season at Stanford as tight ends coach"
-   },
-   {
-    "org": "Northern Illinois University",
-    "level": "NCAA D-I FBS",
-    "role": "assistant coach (receivers)",
-    "sport": "football",
-    "start_year": 2001,
-    "end_year": 2003,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "McDonald earned his first full-time position at Northern Illinois from 2001-03."
+    "evidence": "McDonald also ran track his freshman and senior years"
    },
    {
     "org": "Ball State University",
@@ -1037,21 +1048,131 @@
     "end_year": 2000,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "began his coaching career as a graduate assistant at Ball State in 2000"
+    "evidence": "2000 Ball State (graduate assistant)"
+   },
+   {
+    "org": "Northern Illinois University",
+    "level": "NCAA D-I FBS",
+    "role": "wide receivers",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2001-03 Northern Illinois (wide receivers)"
+   },
+   {
+    "org": "Stanford University",
+    "level": "NCAA D-I FBS",
+    "role": "tight ends",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2004 Stanford (tight ends)"
+   },
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "offensive coordinator/wide receivers",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2005-06 Western Michigan (offensive coordinator/wide receivers)"
+   },
+   {
+    "org": "University of Minnesota",
+    "level": "NCAA D-I FBS",
+    "role": "wide receivers",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2007-08 Minnesota (wide receivers)"
+   },
+   {
+    "org": "Cleveland Browns",
+    "level": "pro/semi-pro",
+    "role": "wide receivers",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2009-10 Cleveland Browns (wide receivers)"
+   },
+   {
+    "org": "University of Miami",
+    "level": "NCAA D-I FBS",
+    "role": "wide receivers/run game coordinator",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2011-12 Miami (Fla.) (wide receivers/run game coordinator)"
+   },
+   {
+    "org": "Syracuse University",
+    "level": "NCAA D-I FBS",
+    "role": "assistant head coach/offensive coordinator/wide receivers",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2013-14 Syracuse (assistant head coach/offensive coordinator, 2013"
+   },
+   {
+    "org": "North Carolina State University",
+    "level": "NCAA D-I FBS",
+    "role": "wide receivers; co-offensive coordinator (2019-20)",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2015-20 NC State (wide receivers, 2015-18; co-offensive coordinator/wide receivers, 2019-20)"
    },
    {
     "org": "University of Illinois",
     "level": "NCAA D-I FBS",
-    "role": "wide receiver",
+    "role": "assistant head coach/wide receivers",
     "sport": "football",
-    "start_year": 1995,
-    "end_year": 1998,
-    "as_player": true,
+    "start_year": 2021,
+    "end_year": 2023,
+    "as_player": false,
     "years_explicit": true,
-    "evidence": "where he played the position for the Fighting Illini from 1995-98"
+    "evidence": "2021-23 Illinois (assistant head coach/wide receivers)"
+   },
+   {
+    "org": "University of Mississippi (Ole Miss)",
+    "level": "NCAA D-I FBS",
+    "role": "wide receivers/passing game coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024-25 Ole Miss (wide receivers/passing game coordinator)"
+   },
+   {
+    "org": "Louisiana State University",
+    "level": "NCAA D-I FBS",
+    "role": "wide receivers/passing game coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2026 LSU (wide receivers/passing game coordinator)"
    }
   ],
-  "notes": "Header title field blank; current_title taken from the title line on the page. Bundle header lists LSU as NCAA Division III, but LSU is FBS; LSU stints coded FBS. Bio truncated. Ole Miss years from 2024/2025 season references."
+  "notes": "BIO header title empty; current_title from bio text. Track at Illinois: freshman and senior years, no explicit years (won 1999 Big Ten indoor 60m). Narrative says Miami passing game coordinator; list says run game coordinator."
  },
  {
   "name": "Jake Olsen",
@@ -1174,70 +1295,103 @@
   "alma_mater": "Carroll College",
   "stints": [
    {
-    "org": "Louisiana State University",
-    "level": "NCAA D-I FBS",
-    "role": "interior defensive line (edge rushers 2024-25)",
+    "org": "Carroll College (Mont.)",
+    "level": "NAIA",
+    "role": "linebacker",
     "sport": "football",
-    "start_year": 2024,
-    "end_year": null,
+    "start_year": 1989,
+    "end_year": 1992,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "1989-92 Carroll College"
+   },
+   {
+    "org": "Carroll College (Mont.)",
+    "level": "NAIA",
+    "role": "assistant coach",
+    "sport": "football",
+    "start_year": 1993,
+    "end_year": 1994,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Peoples shift to the interior defensive line this year after coaching the LSU edge rushers since his arrival in 2024"
+    "evidence": "1993-94 Carroll College"
    },
    {
-    "org": "University of Missouri",
-    "level": "NCAA D-I FBS",
-    "role": "defensive line/defensive ends",
+    "org": "Blinn College",
+    "level": "NJCAA/JUCO",
+    "role": "assistant coach (defensive line/special teams)",
     "sport": "football",
-    "start_year": 2022,
-    "end_year": 2023,
+    "start_year": 1995,
+    "end_year": 1995,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "joined the Tigers after two seasons at Missouri"
+    "years_explicit": true,
+    "evidence": "1995 Blinn Community College"
    },
    {
-    "org": "Indiana University",
+    "org": "Northwestern State University",
+    "level": "NCAA D-I FCS",
+    "role": "defensive ends",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 1996,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1996 Northwestern State (defensive ends)"
+   },
+   {
+    "org": "University of Central Missouri",
+    "level": "NCAA D-II",
+    "role": "defensive line, strength and conditioning coach",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 1998,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1997-98 Central Missouri (defensive line, strength and conditioning coach)"
+   },
+   {
+    "org": "Northern Arizona University",
+    "level": "NCAA D-I FCS",
+    "role": "defensive line, special teams",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1999-00 Northern Arizona (defensive line, special teams)"
+   },
+   {
+    "org": "Las Vegas Outlaws",
+    "level": "pro/semi-pro",
+    "role": "defensive line, special teams",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2000 Las Vegas Outlaws (defensive line, special teams)"
+   },
+   {
+    "org": "Northwestern State University",
+    "level": "NCAA D-I FCS",
+    "role": "defensive tackles",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2001,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2001 Northwestern State (defensive tackles)"
+   },
+   {
+    "org": "Arkansas State University",
     "level": "NCAA D-I FBS",
     "role": "defensive line",
     "sport": "football",
-    "start_year": 2020,
-    "end_year": 2021,
+    "start_year": 2002,
+    "end_year": 2009,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Peoples coached the defensive line at Indiana from 2020-21"
-   },
-   {
-    "org": "Tulane University",
-    "level": "NCAA D-I FBS",
-    "role": "defensive line coach",
-    "sport": "football",
-    "start_year": 2016,
-    "end_year": 2019,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "Peoples spent four seasons as Tulane's defensive line coach"
-   },
-   {
-    "org": "Georgia Southern University",
-    "level": "NCAA D-I FBS",
-    "role": "defensive line",
-    "sport": "football",
-    "start_year": 2014,
-    "end_year": 2015,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Peoples spent two seasons at Georgia Southern University (2014-15)"
-   },
-   {
-    "org": "University of Alabama at Birmingham",
-    "level": "NCAA D-I FBS",
-    "role": "defensive line coach",
-    "sport": "football",
-    "start_year": 2013,
-    "end_year": 2013,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "a one-year stop as defensive line coach at UAB (2013)"
+    "evidence": "2002-09 Arkansas State (defensive line)"
    },
    {
     "org": "University of Arkansas",
@@ -1248,109 +1402,76 @@
     "end_year": 2012,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Peoples worked at the University of Arkansas (2010-12)"
+    "evidence": "2010-12 Arkansas (director of high school relations, 2010; defensive line, 2011-12)"
    },
    {
-    "org": "Arkansas State University",
+    "org": "University of Alabama at Birmingham (UAB)",
     "level": "NCAA D-I FBS",
-    "role": "assistant coach",
+    "role": "defensive line",
     "sport": "football",
-    "start_year": 2002,
-    "end_year": 2009,
+    "start_year": 2013,
+    "end_year": 2013,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "In eight seasons at Arkansas State (2002-09), Peoples developed 11 All-Sun Belt Conference selections"
+    "evidence": "2013 UAB (defensive line)"
    },
    {
-    "org": "Northwestern State University",
-    "level": "NCAA D-I FCS",
-    "role": "defensive line/special teams",
+    "org": "Georgia Southern University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive line",
     "sport": "football",
-    "start_year": 2001,
-    "end_year": 2001,
+    "start_year": 2014,
+    "end_year": 2015,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "special teams units at Northwestern State (1996, 2001)"
+    "evidence": "2014-15 Georgia Southern (defensive line)"
    },
    {
-    "org": "Las Vegas Outlaws",
-    "level": "pro/semi-pro",
-    "role": "defensive line/special teams",
+    "org": "Tulane University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive line",
     "sport": "football",
-    "start_year": 2000,
-    "end_year": 2000,
+    "start_year": 2016,
+    "end_year": 2019,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "with the Las Vegas Outlaws (2000)"
+    "evidence": "2016-19 Tulane (defensive line)"
    },
    {
-    "org": "Northern Arizona University",
-    "level": "NCAA D-I FCS",
-    "role": "defensive line/special teams",
+    "org": "Indiana University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive line",
     "sport": "football",
-    "start_year": 1999,
-    "end_year": 1999,
+    "start_year": 2020,
+    "end_year": 2021,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "at Northern Arizona (1999)"
+    "evidence": "2020-21 Indiana (defensive line)"
    },
    {
-    "org": "University of Central Missouri",
-    "level": "NCAA D-II",
-    "role": "defensive line/special teams",
+    "org": "University of Missouri",
+    "level": "NCAA D-I FBS",
+    "role": "edge rushers",
     "sport": "football",
-    "start_year": 1997,
-    "end_year": 1998,
+    "start_year": 2022,
+    "end_year": 2023,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Central Missouri (1997-98)"
+    "evidence": "2022-23 Missouri (edge rushers)"
    },
    {
-    "org": "Northwestern State University",
-    "level": "NCAA D-I FCS",
-    "role": "defensive line/special teams",
+    "org": "Louisiana State University",
+    "level": "NCAA D-I FBS",
+    "role": "edge rushers (2024-25); interior defensive line (2026)",
     "sport": "football",
-    "start_year": 1996,
-    "end_year": 1996,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "special teams units at Northwestern State (1996, 2001)"
-   },
-   {
-    "org": "Blinn College",
-    "level": "NJCAA/JUCO",
-    "role": "defensive line/special teams",
-    "sport": "football",
-    "start_year": 1995,
-    "end_year": 1995,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "and Blinn College (1995)"
-   },
-   {
-    "org": "Carroll College",
-    "level": "NAIA",
-    "role": "assistant coach",
-    "sport": "football",
-    "start_year": 1993,
-    "end_year": 1994,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "launched his coaching career at his alma mater (1993-94)"
-   },
-   {
-    "org": "Carroll College",
-    "level": "NAIA",
-    "role": "linebacker",
-    "sport": "football",
-    "start_year": null,
+    "start_year": 2024,
     "end_year": null,
-    "as_player": true,
-    "years_explicit": false,
-    "evidence": "A four-year starter at linebacker at Carroll College in Helena, Mont."
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024-26 LSU (edge rushers, 2024-25; interior defensive line, 2026)"
    }
   ],
-  "notes": "Header title field blank; current_title taken from the title line on the page. Bundle header lists LSU as NCAA Division III, but LSU is FBS; LSU stints coded FBS. Tulane 2016-19 derived (four seasons before Indiana 2020); Missouri 2022-23 derived. Las Vegas Outlaws (XFL). Bio truncated."
+  "notes": "BIO header title empty; current_title from bio text. Narrative lists Northern Arizona as 1999 only; list says 1999-00. Blinn role inferred from sentence on defensive lines/special teams units."
  },
  {
   "name": "Corey Raymond",
@@ -1364,104 +1485,126 @@
    {
     "org": "Louisiana State University",
     "level": "NCAA D-I FBS",
-    "role": "secondary coach",
+    "role": "defensive back",
     "sport": "football",
-    "start_year": 2024,
-    "end_year": null,
-    "as_player": false,
+    "start_year": 1988,
+    "end_year": 1991,
+    "as_player": true,
     "years_explicit": true,
-    "evidence": "Raymond rejoined LSU in 2024 as secondary coach"
+    "evidence": "1988-91 LSU"
    },
    {
-    "org": "University of Florida",
-    "level": "NCAA D-I FBS",
-    "role": "assistant head coach and secondary coach",
+    "org": "New York Giants",
+    "level": "pro/semi-pro",
+    "role": "defensive back",
     "sport": "football",
-    "start_year": 2022,
-    "end_year": 2023,
+    "start_year": 1992,
+    "end_year": 1994,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "1992-94 New York Giants"
+   },
+   {
+    "org": "Detroit Lions",
+    "level": "pro/semi-pro",
+    "role": "defensive back",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1997,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "1995-97 Detroit Lions"
+   },
+   {
+    "org": "New Iberia High School (La.)",
+    "level": "high school",
+    "role": "defensive coordinator",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2003,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "assistant head coach and secondary coach at Florida in 2022-23"
+    "evidence": "2003 New Iberia (La.) High School (defensive coordinator)"
+   },
+   {
+    "org": "Westgate High School (La.)",
+    "level": "high school",
+    "role": "defensive coordinator",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2004-05 Westgate (La.) High School (defensive coordinator)"
    },
    {
     "org": "Louisiana State University",
     "level": "NCAA D-I FBS",
-    "role": "defensive backs coach",
+    "role": "intern (2006); assistant strength coach (2007-08)",
     "sport": "football",
-    "start_year": 2012,
-    "end_year": 2021,
+    "start_year": 2006,
+    "end_year": 2008,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Raymond returned to LSU in 2012 as defensive backs coach."
-   },
-   {
-    "org": "University of Nebraska",
-    "level": "NCAA D-I FBS",
-    "role": "secondary coach",
-    "sport": "football",
-    "start_year": 2011,
-    "end_year": 2011,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "a year at Nebraska (2011)"
+    "evidence": "2006-08 LSU (intern, 2006; assistant strength coach, 2007-08)"
    },
    {
     "org": "Utah State University",
     "level": "NCAA D-I FBS",
-    "role": "cornerbacks coach",
+    "role": "cornerbacks",
     "sport": "football",
     "start_year": 2009,
     "end_year": 2010,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "After two seasons at Utah State (2009-10)"
+    "evidence": "2009-10 Utah State (cornerbacks)"
    },
    {
-    "org": "Louisiana State University",
+    "org": "University of Nebraska",
     "level": "NCAA D-I FBS",
-    "role": "assistant strength coach",
+    "role": "secondary",
     "sport": "football",
-    "start_year": 2007,
-    "end_year": 2008,
+    "start_year": 2011,
+    "end_year": 2011,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "followed by assistant strength coach from 2007-08"
+    "evidence": "2011 Nebraska (secondary)"
    },
    {
     "org": "Louisiana State University",
     "level": "NCAA D-I FBS",
-    "role": "intern",
+    "role": "defensive backs (2012-17); cornerbacks (2018-21); recruiting coordinator (2020-21)",
     "sport": "football",
-    "start_year": 2006,
-    "end_year": 2006,
+    "start_year": 2012,
+    "end_year": 2021,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "first joined the Tiger staff as an intern in 2006"
+    "evidence": "2012-21 LSU (defensive backs, 2012-17; cornerbacks, 2018-21; recruiting coordinator 2020-21)"
+   },
+   {
+    "org": "University of Florida",
+    "level": "NCAA D-I FBS",
+    "role": "assistant head coach/cornerbacks",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022-23 Florida (assistant head coach/cornerbacks)"
    },
    {
     "org": "Louisiana State University",
     "level": "NCAA D-I FBS",
-    "role": "player",
+    "role": "secondary",
     "sport": "football",
-    "start_year": null,
+    "start_year": 2024,
     "end_year": null,
-    "as_player": true,
-    "years_explicit": false,
-    "evidence": "Raymond, a former LSU standout who spent six years in the NFL"
-   },
-   {
-    "org": "NFL (team not stated)",
-    "level": "pro/semi-pro",
-    "role": "player",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": true,
-    "years_explicit": false,
-    "evidence": "a former LSU standout who spent six years in the NFL"
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024-26 LSU (secondary)"
    }
   ],
-  "notes": "Header title field blank; current_title taken from the title line on the page. Bundle header lists LSU as NCAA Division III, but LSU is FBS; LSU stints coded FBS. Bio truncated. NFL teams not named."
+  "notes": "BIO header title empty; current_title from bio text. Narrative says three-year starter 1989-91; list says playing 1988-91 (used list)."
  },
  {
   "name": "Kevin Smith",
@@ -1795,51 +1938,117 @@
   "alma_mater": "Kansas",
   "stints": [
    {
-    "org": "Louisiana State University",
+    "org": "University of Florida",
     "level": "NCAA D-I FBS",
-    "role": "offensive coordinator",
+    "role": "offensive quality control (wide receivers)",
     "sport": "football",
-    "start_year": 2025,
-    "end_year": null,
+    "start_year": 2011,
+    "end_year": 2011,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "joined the Tigers in December of 2025 and serves as LSU’s offensive coordinator"
+    "evidence": "2011 Florida (Quality Control – Wide Receivers)"
    },
    {
-    "org": "University of Mississippi",
+    "org": "University of Kansas",
     "level": "NCAA D-I FBS",
-    "role": "offensive coordinator and quarterbacks coach",
+    "role": "undergraduate team manager",
     "sport": "football",
-    "start_year": 2022,
-    "end_year": 2025,
+    "start_year": 2012,
+    "end_year": 2014,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "In his first season with the Rebels in 2022"
+    "years_explicit": true,
+    "evidence": "spent three seasons (2012-14) as an undergraduate team manager"
    },
    {
-    "org": "University of South Florida",
-    "level": "NCAA D-I FBS",
-    "role": "offensive coordinator",
+    "org": "New England Patriots",
+    "level": "pro/semi-pro",
+    "role": "volunteer training camp intern",
     "sport": "football",
-    "start_year": 2020,
-    "end_year": 2021,
+    "start_year": 2014,
+    "end_year": 2014,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "Weis joined the Rebels after two seasons as the offensive coordinator at South Florida."
+    "years_explicit": true,
+    "evidence": "2014 New England Patriots (Training Camp Intern)"
+   },
+   {
+    "org": "University of Alabama",
+    "level": "NCAA D-I FBS",
+    "role": "offensive analyst",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2015-16 Alabama (Offensive Analyst)"
    },
    {
     "org": "Florida Atlantic University",
     "level": "NCAA D-I FBS",
-    "role": "offensive coordinator and quarterbacks coach",
+    "role": "tight ends coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "a short stint as FAU’s tight end coach from December 2016 to February 2017"
+   },
+   {
+    "org": "Atlanta Falcons",
+    "level": "pro/semi-pro",
+    "role": "offensive analyst",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017 Atlanta Falcons (Offensive Analyst)"
+   },
+   {
+    "org": "Florida Atlantic University",
+    "level": "NCAA D-I FBS",
+    "role": "offensive coordinator/quarterbacks",
     "sport": "football",
     "start_year": 2018,
     "end_year": 2019,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "spent the previous two seasons as offensive coordinator and quarterbacks coach under Kiffin at FAU"
+    "years_explicit": true,
+    "evidence": "2018-19 Florida Atlantic (Offensive Coordinator/Quarterbacks)"
+   },
+   {
+    "org": "University of South Florida",
+    "level": "NCAA D-I FBS",
+    "role": "offensive coordinator/quarterbacks",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2020-21 South Florida (Offensive Coordinator/Quarterbacks)"
+   },
+   {
+    "org": "University of Mississippi (Ole Miss)",
+    "level": "NCAA D-I FBS",
+    "role": "offensive coordinator/quarterbacks",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022-25 Ole Miss (Offensive Coordinator/Quarterbacks)"
+   },
+   {
+    "org": "Louisiana State University",
+    "level": "NCAA D-I FBS",
+    "role": "offensive coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2026 LSU (Offensive Coordinator)"
    }
   ],
-  "notes": "Header title field blank; current_title taken from the title line on the page. Bundle header lists LSU as NCAA Division III, but LSU is FBS; LSU stints coded FBS. Ole Miss/USF/FAU years derived by arithmetic (four seasons at Ole Miss ending 2025, two at USF, two at FAU incl. 2019). Bio truncated."
+  "notes": "BIO header title empty; current_title from bio text. Kansas role was undergraduate team manager while a student. FAU tight ends stint was Dec 2016-Feb 2017 (offseason)."
  },
  {
   "name": "Eric Wolford",
@@ -1851,114 +2060,70 @@
   "alma_mater": "Kansas State",
   "stints": [
    {
-    "org": "Louisiana State University",
+    "org": "Kansas State University",
     "level": "NCAA D-I FBS",
-    "role": "offensive line coach",
+    "role": "offensive guard",
     "sport": "football",
-    "start_year": 2026,
-    "end_year": null,
-    "as_player": false,
+    "start_year": 1990,
+    "end_year": 1993,
+    "as_player": true,
     "years_explicit": false,
-    "evidence": "Wolford joined the LSU staff after two seasons at Kentucky as serves as the Tigers’ offensive line coach"
+    "evidence": "Wolford was a four-year starter as an offensive guard at Kansas State"
    },
    {
-    "org": "University of Kentucky",
-    "level": "NCAA D-I FBS",
-    "role": "offensive line",
-    "sport": "football",
-    "start_year": 2024,
-    "end_year": 2025,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Wolford spent two seasons at Kentucky (2024-25) coaching the offensive line"
-   },
-   {
-    "org": "University of Alabama",
-    "level": "NCAA D-I FBS",
-    "role": "offensive line",
-    "sport": "football",
-    "start_year": 2022,
-    "end_year": 2023,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "and Alabama (2022-23)"
-   },
-   {
-    "org": "University of Kentucky",
-    "level": "NCAA D-I FBS",
-    "role": "offensive line",
-    "sport": "football",
-    "start_year": 2021,
-    "end_year": 2021,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Kentucky (2021, 2024-25)"
-   },
-   {
-    "org": "University of South Carolina",
-    "level": "NCAA D-I FBS",
-    "role": "offensive line coach",
-    "sport": "football",
-    "start_year": 2017,
-    "end_year": 2020,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "spending four seasons as the offensive line coach in Columbia from 2017 to 2020"
-   },
-   {
-    "org": "San Francisco 49ers",
+    "org": "Arizona Cardinals",
     "level": "pro/semi-pro",
-    "role": "assistant offensive line coach",
+    "role": "free agent",
     "sport": "football",
-    "start_year": 2015,
-    "end_year": 2016,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Wolford spent the previous two seasons (2015, 2016) in the NFL as the San Francisco 49ers assistant offensive line coach"
-   },
-   {
-    "org": "Youngstown State University",
-    "level": "NCAA D-I FCS",
-    "role": "head coach",
-    "sport": "football",
-    "start_year": 2010,
-    "end_year": 2014,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Wolford spent five seasons (2010-14) as head coach at Youngstown State"
-   },
-   {
-    "org": "University of South Carolina",
-    "level": "NCAA D-I FBS",
-    "role": "run game coordinator and offensive line coach",
-    "sport": "football",
-    "start_year": 2009,
-    "end_year": 2009,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "South Carolina’s run game coordinator and offensive line coach in 2009"
-   },
-   {
-    "org": "University of Illinois",
-    "level": "NCAA D-I FBS",
-    "role": "similar post (run game/offensive line)",
-    "sport": "football",
-    "start_year": 2007,
-    "end_year": 2008,
-    "as_player": false,
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
     "years_explicit": false,
-    "evidence": "after a two-year term at Illinois where he held a similar post"
+    "evidence": "Wolford signed a free-agent contract with the Arizona Cardinals"
    },
    {
-    "org": "University of Arizona",
+    "org": "Kansas State University",
     "level": "NCAA D-I FBS",
-    "role": "offensive line coach",
+    "role": "graduate assistant",
     "sport": "football",
-    "start_year": 2004,
-    "end_year": 2006,
+    "start_year": 1995,
+    "end_year": 1995,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Wolford spent three seasons (2004-06) at Arizona as the offensive line coach"
+    "evidence": "1995 Kansas State (Graduate Assistant)"
+   },
+   {
+    "org": "Emporia State University",
+    "level": "NCAA D-II",
+    "role": "offensive line/strength coach",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 1996,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1996 Emporia State (Offensive Line/Strength Coach)"
+   },
+   {
+    "org": "University of South Florida",
+    "level": "NCAA D-I FCS",
+    "role": "offensive line",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1997-99 South Florida (Offensive Line)"
+   },
+   {
+    "org": "University of Houston",
+    "level": "NCAA D-I FBS",
+    "role": "offensive line",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2000-02 Houston (Offensive Line)"
    },
    {
     "org": "University of North Texas",
@@ -1969,43 +2134,120 @@
     "end_year": 2003,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Wolford spent the 2003 season at North Texas"
+    "evidence": "2003 North Texas (Offensive Line)"
    },
    {
-    "org": "University of Houston",
+    "org": "University of Arizona",
     "level": "NCAA D-I FBS",
-    "role": "assistant coach (offense, defense and special teams)",
+    "role": "offensive line",
     "sport": "football",
-    "start_year": 2000,
-    "end_year": 2002,
+    "start_year": 2004,
+    "end_year": 2006,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "While at Houston, he coached a number of positions, spanning offense, defense and special teams."
+    "years_explicit": true,
+    "evidence": "2004-06 Arizona (Offensive Line)"
    },
    {
-    "org": "University of South Florida",
+    "org": "University of Illinois",
+    "level": "NCAA D-I FBS",
+    "role": "offensive line",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2007-08 Illinois (Offensive Line)"
+   },
+   {
+    "org": "University of South Carolina",
+    "level": "NCAA D-I FBS",
+    "role": "run game coordinator/offensive line",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2009 South Carolina (Offensive Line)"
+   },
+   {
+    "org": "Youngstown State University",
     "level": "NCAA D-I FCS",
-    "role": "assistant coach",
+    "role": "head coach",
     "sport": "football",
-    "start_year": 1997,
-    "end_year": 1999,
+    "start_year": 2010,
+    "end_year": 2014,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "Wolford had the unique experience of coaching in the first three seasons of the USF football program"
+    "years_explicit": true,
+    "evidence": "2010-14 Youngstown State (Head Coach)"
    },
    {
-    "org": "Kansas State University",
-    "level": "NCAA D-I FBS",
-    "role": "graduate assistant",
+    "org": "San Francisco 49ers",
+    "level": "pro/semi-pro",
+    "role": "assistant offensive line",
     "sport": "football",
-    "start_year": null,
+    "start_year": 2015,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2015-16 San Francisco 49ers (Assistant Offensive Line)"
+   },
+   {
+    "org": "University of South Carolina",
+    "level": "NCAA D-I FBS",
+    "role": "offensive line",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017-20 South Carolina (Offensive Line)"
+   },
+   {
+    "org": "University of Kentucky",
+    "level": "NCAA D-I FBS",
+    "role": "offensive line",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2021 Kentucky (Offensive Line)"
+   },
+   {
+    "org": "University of Alabama",
+    "level": "NCAA D-I FBS",
+    "role": "offensive line",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022-23 Alabama (Offensive Line)"
+   },
+   {
+    "org": "University of Kentucky",
+    "level": "NCAA D-I FBS",
+    "role": "offensive line",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024-25 Kentucky (Offensive Line)"
+   },
+   {
+    "org": "Louisiana State University",
+    "level": "NCAA D-I FBS",
+    "role": "offensive line",
+    "sport": "football",
+    "start_year": 2026,
     "end_year": null,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "Wolford began his coaching career at his alma mater, Kansas State, where he worked as a graduate assistant"
+    "years_explicit": true,
+    "evidence": "2026 LSU (Offensive Line)"
    }
   ],
-  "notes": "Header title field blank; current_title taken from the title line on the page. Bundle header lists LSU as NCAA Division III, but LSU is FBS; LSU stints coded FBS. Houston and USF were three-year stints before North Texas 2003; years derived (Houston 2000-02, USF 1997-99). USF was I-AA in its first seasons. Illinois 2007-08 from 2007/2008 references. Bio truncated."
+  "notes": "BIO header title empty; current_title from bio text. Kansas State playing years derived (four-year starter, senior season 1993). Arizona Cardinals free-agent signing year not stated. Houston narrative says he coached multiple positions on offense, defense and special teams. South Florida level: USF played Division I-AA in its first seasons."
  },
  {
   "name": "Billy Glasscock",

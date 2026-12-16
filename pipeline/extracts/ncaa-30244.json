@@ -320,40 +320,73 @@
   "bio_url": "https://ewutigerpride.com/sports/football/roster/coaches/darrin-hayes/419",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Knoxville College",
   "stints": [
    {
-    "org": "Edward Waters University",
+    "org": "University of Tennessee",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1994,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hayes started as a Graduate Assistant at the University of Tennessee in 1994."
+   },
+   {
+    "org": "Knoxville College",
+    "level": "unknown",
+    "role": "DB coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Hayes began his coaching career at Knoxville College as the DB coach where they finished 1997"
+   },
+   {
+    "org": "Lane College",
     "level": "NCAA D-II",
-    "role": "Assistant Head Coach and Defensive Coordinator",
+    "role": "Defensive Coordinator",
     "sport": "football",
-    "start_year": null,
-    "end_year": null,
+    "start_year": 2000,
+    "end_year": 2002,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "season as Assistant Head Coach and Defensive Coordinator, here at Edward Waters University"
+    "years_explicit": true,
+    "evidence": "worked from 2000-02 as the Defensive Coordinator"
    },
    {
-    "org": "Stetson University",
-    "level": "NCAA D-I FCS",
-    "role": "Associate Head Coach/Defensive passing game coordinator",
+    "org": "Lane College",
+    "level": "NCAA D-II",
+    "role": "Head coach",
     "sport": "football",
-    "start_year": null,
-    "end_year": null,
+    "start_year": 2002,
+    "end_year": 2004,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "Associate Head Coach/Defensive passing game coordinator at division 1 FCS Stetson University"
+    "evidence": "In 2002, he was promoted to the position of Head coach"
    },
    {
-    "org": "Bethune-Cookman University",
-    "level": "NCAA D-I FCS",
-    "role": "Defensive Coordinator / defensive backs",
+    "org": "Tuskegee University",
+    "level": "NCAA D-II",
+    "role": "Defensive Coordinator",
     "sport": "football",
-    "start_year": 2015,
-    "end_year": 2022,
+    "start_year": 2005,
+    "end_year": 2005,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "Hayes arrived to BCU in January 2015"
+    "evidence": "Hayes worked at Tuskegee University, serving in the same capacity as Defensive Coordinator"
+   },
+   {
+    "org": "Jackson State University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive backs coach / Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Hayes worked for nine years at fellow SWAC institution Jackson State, where he coached the defensive backs"
    },
    {
     "org": "Mississippi Valley State University",
@@ -367,18 +400,40 @@
     "evidence": "Hayes spent the 2014 campaign serving as the Defensive Coordinator at Mississippi Valley State"
    },
    {
-    "org": "Jackson State University",
+    "org": "Bethune-Cookman University",
     "level": "NCAA D-I FCS",
-    "role": "Defensive Backs Coach / Defensive Coordinator",
+    "role": "Defensive Coordinator / defensive backs",
     "sport": "football",
-    "start_year": 2005,
-    "end_year": 2013,
+    "start_year": 2015,
+    "end_year": 2022,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "Hayes worked for nine years at fellow SWAC institution Jackson State"
+    "evidence": "Hayes arrived to BCU in January 2015"
+   },
+   {
+    "org": "Stetson University",
+    "level": "NCAA D-I FCS",
+    "role": "Associate Head Coach/Defensive passing game coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "previously served as the Associate Head Coach/Defensive passing game coordinator at division 1 FCS Stetson University"
+   },
+   {
+    "org": "Edward Waters University",
+    "level": "NCAA D-II",
+    "role": "Assistant Head Coach/Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "season as Assistant Head Coach and Defensive Coordinator, here at Edward Waters University."
    }
   ],
-  "notes": "Bio text truncated. Says DC or HC in 20 of 28 years coached. BCU end year derived from 'the past 8 seasons' (2015 start); Jackson State years derived from nine years before 2014. Stetson years not stated (2023 season referenced). Current-level set to NCAA D-II per bio text ('first season in Division II after transitioning from NAIA'); bundle header says D-III."
+  "notes": "Lane College: five years, DC 2000-02, head coach from 2002; 2004 mention, end year inferred. Tuskegee year from 2005 season mention. Jackson State 'nine years' ending 2013 (start uncertain, overlaps Tuskegee 2005). BCU end inferred from 'past 8 seasons'. Stetson years not given (2023 season mentioned). Graduated Knoxville College 1993 (B.S. Business Management); M.Ed. institution not named. Member of fraternity/AFCA/Masonic lodge (non-coaching)."
  },
  {
   "name": "Rhoody  Jean-Louis",

@@ -9,31 +9,64 @@
   "alma_mater": "University of Montana",
   "stints": [
    {
-    "org": "University of Mary",
-    "level": "NCAA D-II",
-    "role": "Head Football Coach",
+    "org": "Baker High School",
+    "level": "high school",
+    "role": "quarterback and defensive back",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2004,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "from 2001 to 2004, Schillinger won three state titles during his four years as quarterback and defensive back"
+   },
+   {
+    "org": "University of Montana",
+    "level": "NCAA D-I FCS",
+    "role": "safety",
     "sport": "football",
     "start_year": null,
     "end_year": null,
-    "as_player": false,
+    "as_player": true,
     "years_explicit": false,
-    "evidence": "introduced former NFL player and Baker, MT, native Shann Schillinger as its new head coach"
+    "evidence": "Schillinger, a former star at the University of Montana"
+   },
+   {
+    "org": "Atlanta Falcons",
+    "level": "pro/semi-pro",
+    "role": "safety",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Schillinger played four years in the NFL as a safety from 2010 to 2013 with the Falcons"
+   },
+   {
+    "org": "Tennessee Titans",
+    "level": "pro/semi-pro",
+    "role": "safety",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2013,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "from 2010 to 2013 with the Falcons and Tennessee Titans"
    },
    {
     "org": "University of Nebraska",
     "level": "NCAA D-I FBS",
-    "role": "Special teams and defensive backs assistant",
+    "role": "special teams and defensive backs assistant",
     "sport": "football",
     "start_year": 2015,
     "end_year": 2015,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "in 2015 as a special teams and defensive backs assistant for the University of Nebraska Cornhuskers"
+    "evidence": "after the NFL in 2015 as a special teams and defensive backs assistant for the University of Nebraska Cornhuskers"
    },
    {
     "org": "University of Montana",
     "level": "NCAA D-I FCS",
-    "role": "Special teams and safeties coach; pro scout liaison",
+    "role": "special teams and safeties coach; pro scout liaison",
     "sport": "football",
     "start_year": 2016,
     "end_year": 2021,
@@ -42,51 +75,18 @@
     "evidence": "He returned to his alma mater in Missoula to coach special teams and safeties from 2016 to 2021"
    },
    {
-    "org": "Atlanta Falcons",
-    "level": "pro/semi-pro",
-    "role": "Safety",
-    "sport": "football",
-    "start_year": 2010,
-    "end_year": null,
-    "as_player": true,
-    "years_explicit": false,
-    "evidence": "played four years in the NFL as a safety from 2010 to 2013 with the Falcons and Tennessee Titans"
-   },
-   {
-    "org": "Tennessee Titans",
-    "level": "pro/semi-pro",
-    "role": "Safety",
-    "sport": "football",
-    "start_year": null,
-    "end_year": 2013,
-    "as_player": true,
-    "years_explicit": false,
-    "evidence": "played four years in the NFL as a safety from 2010 to 2013 with the Falcons and Tennessee Titans"
-   },
-   {
-    "org": "University of Montana",
-    "level": "NCAA D-I FCS",
-    "role": "Safety",
+    "org": "University of Mary",
+    "level": "NCAA D-II",
+    "role": "Head Coach",
     "sport": "football",
     "start_year": null,
     "end_year": null,
-    "as_player": true,
-    "years_explicit": false,
-    "evidence": "signing on with the Grizzlies as a safety"
-   },
-   {
-    "org": "Baker High School",
-    "level": "high school",
-    "role": "Quarterback and defensive back",
-    "sport": "football",
-    "start_year": 2001,
-    "end_year": 2004,
-    "as_player": true,
+    "as_player": false,
     "years_explicit": true,
-    "evidence": "from 2001 to 2004, Schillinger won three state titles during his four years as quarterback"
+    "evidence": "introduced former NFL player and Baker, MT, native Shann Schillinger as its new head coach"
    }
   ],
-  "notes": "Hire date given as Monday, March 27 without year (likely 2023). Header program level says D-III, but University of Mary plays in the NSIC (NCAA D-II). AD quote mentions coaching in the SEC but no SEC school is named. Bio truncated."
+  "notes": "Hired at a press conference on Monday, March 27 (year not stated; start_year left null). Bio mentions coaching experience in the SEC but names no school or years. Falcons/Titans split of 2010-2013 NFL career not specified; Titans end year 2013 inferred from overall NFL range."
  },
  {
   "name": "Ben Davis",

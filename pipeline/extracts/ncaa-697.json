@@ -17,7 +17,7 @@
     "end_year": 1998,
     "as_player": true,
     "years_explicit": true,
-    "evidence": "PLAYING EXPERIENCE 1995-98 Penn"
+    "evidence": "A safety for the Quakers, he helped Penn win the 1998 Ivy League championship."
    },
    {
     "org": "Stony Brook University",
@@ -28,7 +28,7 @@
     "end_year": 1999,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "1999 Stony Brook (GA/Inside Linebackers)"
+    "evidence": "Stony Brook (GA/Inside Linebackers)"
    },
    {
     "org": "University of Pennsylvania",
@@ -39,7 +39,7 @@
     "end_year": 2000,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2000 Penn (Defensive Backs)"
+    "evidence": "Penn (Defensive Backs)"
    },
    {
     "org": "U.S. Merchant Marine Academy",
@@ -50,51 +50,106 @@
     "end_year": 2001,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2001 U.S. Merchant Marine Academy (DC/DBs)"
+    "evidence": "U.S. Merchant Marine Academy (DC/DBs)"
    },
    {
     "org": "Fordham University",
     "level": "NCAA D-I FCS",
-    "role": "Linebackers; co-DC/Linebackers",
+    "role": "Linebackers",
     "sport": "football",
     "start_year": 2002,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Fordham (Linebackers)"
+   },
+   {
+    "org": "Fordham University",
+    "level": "NCAA D-I FCS",
+    "role": "co-DC/Linebackers",
+    "sport": "football",
+    "start_year": 2003,
     "end_year": 2003,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2002 Fordham (Linebackers) 2003 Fordham (co-DC/Linebackers)"
+    "evidence": "Fordham (co-DC/Linebackers)"
    },
    {
     "org": "University of Richmond",
     "level": "NCAA D-I FCS",
-    "role": "LBs/Recruiting Coordinator; ST/Recruiting Coordinator",
+    "role": "LBs/Recruiting Coordinator",
     "sport": "football",
     "start_year": 2004,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Richmond (LBs/Recruiting Coordinator)"
+   },
+   {
+    "org": "University of Richmond",
+    "level": "NCAA D-I FCS",
+    "role": "ST/Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2005,
     "end_year": 2005,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2004 Richmond (LBs/Recruiting Coordinator) 2005 Richmond (ST/Recruiting Coordinator)"
+    "evidence": "Richmond (ST/Recruiting Coordinator)"
    },
    {
     "org": "Hofstra University",
     "level": "NCAA D-I FCS",
-    "role": "DC/DBs; DC/Linebackers; AHC/DC/Linebackers",
+    "role": "DC/DBs",
     "sport": "football",
     "start_year": 2006,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hofstra (DC/DBs)"
+   },
+   {
+    "org": "Hofstra University",
+    "level": "NCAA D-I FCS",
+    "role": "DC/Linebackers",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hofstra (DC/Linebackers)"
+   },
+   {
+    "org": "Hofstra University",
+    "level": "NCAA D-I FCS",
+    "role": "AHC/DC/Linebackers",
+    "sport": "football",
+    "start_year": 2008,
     "end_year": 2008,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2006 Hofstra (DC/DBs) 2007 Hofstra (DC/Linebackers) 2008 Hofstra (AHC/DC/Linebackers)"
+    "evidence": "Hofstra (AHC/DC/Linebackers)"
    },
    {
     "org": "Bowling Green State University",
     "level": "NCAA D-I FBS",
-    "role": "DC/Linebackers; DC/Safeties",
+    "role": "DC/Linebackers",
     "sport": "football",
     "start_year": 2009,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Bowling Green (DC/Linebackers)"
+   },
+   {
+    "org": "Bowling Green State University",
+    "level": "NCAA D-I FBS",
+    "role": "DC/Safeties",
+    "sport": "football",
+    "start_year": 2012,
     "end_year": 2013,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Elko served five seasons as defensive coordinator at Bowling Green (2009-13)"
+    "evidence": "Bowling Green (DC/Safeties)"
    },
    {
     "org": "Wake Forest University",
@@ -105,18 +160,18 @@
     "end_year": 2016,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2014-16 Wake Forest (DC/Safeties)"
+    "evidence": "Wake Forest (DC/Safeties)"
    },
    {
     "org": "University of Notre Dame",
     "level": "NCAA D-I FBS",
-    "role": "DC",
+    "role": "Defensive Coordinator",
     "sport": "football",
     "start_year": 2017,
     "end_year": 2017,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2017 Notre Dame (DC)"
+    "evidence": "served as defensive coordinator at the University of Notre Dame in 2017"
    },
    {
     "org": "Texas A&M University",
@@ -127,7 +182,7 @@
     "end_year": 2021,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2018-21 Texas A&M (DC/Safeties)"
+    "evidence": "Texas A&M (DC/Safeties)"
    },
    {
     "org": "Duke University",
@@ -138,7 +193,7 @@
     "end_year": 2023,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2022-23 Duke (Head Coach)"
+    "evidence": "Duke (Head Coach)"
    },
    {
     "org": "Texas A&M University",
@@ -149,10 +204,10 @@
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2024- Texas A&M (Head Coach)"
+    "evidence": "Texas A&M (Head Coach)"
    }
   ],
-  "notes": "Named Texas A&M head coach Nov. 27, 2023; first season 2024. Bundle header lists program as NCAA Division III, but Texas A&M is FBS."
+  "notes": "Named Texas A&M head coach Nov. 27, 2023; first season 2024."
  },
  {
   "name": "Holmon Wiggins",
@@ -172,7 +227,7 @@
     "end_year": 2001,
     "as_player": true,
     "years_explicit": true,
-    "evidence": "three-year starter at running back from 1998-2001"
+    "evidence": "A four-year letterwinner and three-year starter at running back from 1998-2001"
    },
    {
     "org": "University of New Mexico",
@@ -183,7 +238,7 @@
     "end_year": 2004,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2003-04: New Mexico (Student Assistant)"
+    "evidence": "New Mexico (Student Assistant)"
    },
    {
     "org": "University of New Mexico",
@@ -194,7 +249,7 @@
     "end_year": 2005,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2005: New Mexico (Graduate Assistant)"
+    "evidence": "New Mexico (Graduate Assistant)"
    },
    {
     "org": "Illinois State University",
@@ -205,7 +260,7 @@
     "end_year": 2010,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2006-10: Illinois State (Running Backs)"
+    "evidence": "Illinois State (Running Backs)"
    },
    {
     "org": "University of Tulsa",
@@ -216,7 +271,7 @@
     "end_year": 2011,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2011: Tulsa (Running Backs)"
+    "evidence": "Tulsa (Running Backs)"
    },
    {
     "org": "University of Memphis",
@@ -227,7 +282,7 @@
     "end_year": 2015,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2012-15: Memphis (Wide Receivers)"
+    "evidence": "Memphis (Wide Receivers)"
    },
    {
     "org": "Virginia Tech",
@@ -238,18 +293,18 @@
     "end_year": 2018,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2016-18: Virginia Tech (Wide Receivers)"
+    "evidence": "Virginia Tech (Wide Receivers)"
    },
    {
     "org": "University of Alabama",
     "level": "NCAA D-I FBS",
-    "role": "Wide Receivers; Assistant Head Coach of Offense/Wide Receivers",
+    "role": "Assistant Head Coach of Offense/Wide Receivers",
     "sport": "football",
     "start_year": 2019,
     "end_year": 2023,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2019-23: Alabama (Assistant Head Coach of Offense/Wide Receivers)"
+    "evidence": "Alabama (Assistant Head Coach of Offense/Wide Receivers)"
    },
    {
     "org": "Texas A&M University",
@@ -260,7 +315,7 @@
     "end_year": 2025,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2024-25: Texas A&M (Co-Offensive Coordinator/Wide Receivers)"
+    "evidence": "Texas A&M (Co-Offensive Coordinator/Wide Receivers)"
    },
    {
     "org": "Texas A&M University",
@@ -271,10 +326,10 @@
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2026-pres.: Texas A&M (Offensive Coordinator)"
+    "evidence": "Texas A&M (Offensive Coordinator)"
    }
   ],
-  "notes": "Bachelor's from New Mexico 2002 per narrative; header lists 2003."
+  "notes": "Alabama: WR coach 2019-20, assistant head coach of offense/WR 2021-23. Elevated to OC December 2025."
  },
  {
   "name": "Lyle Hemphill",
@@ -294,7 +349,7 @@
     "end_year": null,
     "as_player": true,
     "years_explicit": false,
-    "evidence": "Hemphill was a four-year letterman at safety and wrestled one season for the Bears"
+    "evidence": "Hemphill was a four-year letterman at safety"
    },
    {
     "org": "Ursinus College",
@@ -316,7 +371,7 @@
     "end_year": 2003,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2002-03: Delaware Valley (Defensive Backs/Secondary)"
+    "evidence": "Delaware Valley (Defensive Backs/Secondary)"
    },
    {
     "org": "University of Delaware",
@@ -327,7 +382,7 @@
     "end_year": 2005,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2004-05: Delaware (Graduate Assistant/Secondary)"
+    "evidence": "Delaware (Graduate Assistant/Secondary)"
    },
    {
     "org": "Hofstra University",
@@ -338,7 +393,7 @@
     "end_year": 2009,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2006-09: Hofstra (Defensive Backs/Special Teams)"
+    "evidence": "Hofstra (Defensive Backs/Special Teams)"
    },
    {
     "org": "University of Delaware",
@@ -349,40 +404,73 @@
     "end_year": 2010,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2010: Delaware (Cornerbacks)"
+    "evidence": "Delaware (Cornerbacks)"
    },
    {
     "org": "Stony Brook University",
     "level": "NCAA D-I FCS",
-    "role": "Safeties; Defensive Coordinator/Safeties",
+    "role": "Safeties",
     "sport": "football",
     "start_year": 2011,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Stony Brook (Safeties)"
+   },
+   {
+    "org": "Stony Brook University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Coordinator/Safeties",
+    "sport": "football",
+    "start_year": 2013,
     "end_year": 2016,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Hemphill spent six seasons at Stony Brook University (2011-16)"
+    "evidence": "Stony Brook (Defensive Coordinator/Safeties)"
    },
    {
     "org": "Wake Forest University",
     "level": "NCAA D-I FBS",
-    "role": "Safeties; Defensive Coordinator/Safeties",
+    "role": "Safeties",
     "sport": "football",
     "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Wake Forest (Safeties)"
+   },
+   {
+    "org": "Wake Forest University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator/Safeties",
+    "sport": "football",
+    "start_year": 2019,
     "end_year": 2021,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2017-18: Wake Forest (Safeties) 2019-21: Wake Forest (Defensive Coordinator/Safeties)"
+    "evidence": "Wake Forest (Defensive Coordinator/Safeties)"
    },
    {
     "org": "Duke University",
     "level": "NCAA D-I FBS",
-    "role": "Safeties; Co-Defensive Coordinator/Safeties",
+    "role": "Safeties",
     "sport": "football",
     "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Duke (Safeties)"
+   },
+   {
+    "org": "Duke University",
+    "level": "NCAA D-I FBS",
+    "role": "Co-Defensive Coordinator/Safeties",
+    "sport": "football",
+    "start_year": 2023,
     "end_year": 2023,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2022: Duke (Safeties) 2023: Duke (Co-Defensive Coordinator/Safeties)"
+    "evidence": "Duke (Co-Defensive Coordinator/Safeties)"
    },
    {
     "org": "James Madison University",
@@ -393,7 +481,7 @@
     "end_year": 2024,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2024: James Madison (Defensive Coordinator/Safeties)"
+    "evidence": "James Madison (Defensive Coordinator/Safeties)"
    },
    {
     "org": "Texas A&M University",
@@ -404,7 +492,7 @@
     "end_year": 2025,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2025: Texas A&M (Associate Head Coach for Defense)"
+    "evidence": "Texas A&M (Associate Head Coach for Defense)"
    },
    {
     "org": "Texas A&M University",
@@ -415,10 +503,10 @@
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2026- : Texas A&M (Defensive Coordinator)"
+    "evidence": "Texas A&M (Defensive Coordinator)"
    }
   ],
-  "notes": "Master's from Delaware 2005."
+  "notes": "Also master's from Delaware (2005). Playing years at Ursinus not stated (graduated 2002). Prose says promoted to Wake Forest DC in 2018; resume says 2019. Elevated to A&M DC December 2025."
  },
  {
   "name": "Patrick Dougherty",
@@ -543,13 +631,57 @@
    {
     "org": "Baylor University",
     "level": "NCAA D-I FBS",
-    "role": "Graduate Assistant; Wide Receivers; Defensive Secondary",
+    "role": "Graduate Assistant/Administration",
     "sport": "football",
     "start_year": 1993,
+    "end_year": 1993,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Baylor (Graduate Assistant/Administration)"
+   },
+   {
+    "org": "Baylor University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant/Defensive Backfield",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1994,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Baylor (Graduate Assistant/Defensive Backfield)"
+   },
+   {
+    "org": "Baylor University",
+    "level": "NCAA D-I FBS",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1995,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "coaching the wide receivers (1995 and 1997) and defensive secondary (1996)"
+   },
+   {
+    "org": "Baylor University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Secondary",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 1996,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Baylor (Defensive Secondary)"
+   },
+   {
+    "org": "Baylor University",
+    "level": "NCAA D-I FBS",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 1997,
     "end_year": 1997,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "after spending five seasons at Baylor (1993-97), his alma mater"
+    "evidence": "coaching the wide receivers (1995 and 1997) and defensive secondary (1996)"
    },
    {
     "org": "University of New Mexico",
@@ -560,7 +692,7 @@
     "end_year": 1998,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "1998: New Mexico (Running Backs)"
+    "evidence": "New Mexico (Running Backs)"
    },
    {
     "org": "Tulane University",
@@ -571,18 +703,29 @@
     "end_year": 2003,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "1999-03: Tulane (Wide Receivers)"
+    "evidence": "Tulane (Wide Receivers)"
    },
    {
     "org": "University of Tennessee",
     "level": "NCAA D-I FBS",
-    "role": "Running Backs; Wide Receivers",
+    "role": "Running Backs",
     "sport": "football",
     "start_year": 2004,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Tennessee (Running Backs)"
+   },
+   {
+    "org": "University of Tennessee",
+    "level": "NCAA D-I FBS",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2006,
     "end_year": 2007,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Taylor was at Tennessee from 2004-07"
+    "evidence": "Tennessee (Wide Receivers)"
    },
    {
     "org": "Oklahoma State University",
@@ -593,7 +736,7 @@
     "end_year": 2008,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2008: Oklahoma State (Co-Offensive Coordinator/Wide Receivers)"
+    "evidence": "Oklahoma State (Co-Offensive Coordinator/Wide Receivers)"
    },
    {
     "org": "Auburn University",
@@ -604,29 +747,73 @@
     "end_year": 2012,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2009-12: Auburn (Assistant Head Coach/Wide Receivers)"
+    "evidence": "Auburn (Assistant Head Coach/Wide Receivers)"
    },
    {
     "org": "Arkansas State University",
     "level": "NCAA D-I FBS",
-    "role": "Cornerbacks; Assistant Head Coach/Cornerbacks",
+    "role": "Cornerbacks",
     "sport": "football",
     "start_year": 2013,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Arkansas State (Cornerbacks)"
+   },
+   {
+    "org": "Arkansas State University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Head Coach/Cornerbacks",
+    "sport": "football",
+    "start_year": 2016,
     "end_year": 2018,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "spending six seasons at Arkansas State (2013-18)"
+    "evidence": "Arkansas State (Assistant Head Coach/Cornerbacks)"
    },
    {
     "org": "Duke University",
     "level": "NCAA D-I FBS",
-    "role": "Wide Receivers; Associate Head Coach; Running Backs; interim head coach (bowl)",
+    "role": "Wide Receivers",
     "sport": "football",
     "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Duke (Wide Receivers)"
+   },
+   {
+    "org": "Duke University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Head Coach/Wide Receivers",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Duke (Assistant Head Coach/Wide Receivers)"
+   },
+   {
+    "org": "Duke University",
+    "level": "NCAA D-I FBS",
+    "role": "Associate Head Coach/Cornerbacks",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Duke (Associate Head Coach/Cornerbacks)"
+   },
+   {
+    "org": "Duke University",
+    "level": "NCAA D-I FBS",
+    "role": "Associate Head Coach/Running Backs",
+    "sport": "football",
+    "start_year": 2022,
     "end_year": 2023,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Taylor was on staff at Duke for five years"
+    "evidence": "Duke (Associate Head Coach/Running Backs)"
    },
    {
     "org": "Texas A&M University",
@@ -637,7 +824,7 @@
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2024-: Texas A&M (Associate Head Coach, Offense/Running Backs)"
+    "evidence": "Texas A&M (Associate Head Coach, Offense/Running Backs)"
    }
   ],
   "notes": "Served as Duke interim head coach for the 2023 Birmingham Bowl."
@@ -779,10 +966,21 @@
     "role": "defensive line",
     "sport": "football",
     "start_year": 2004,
-    "end_year": 2008,
+    "end_year": 2007,
     "as_player": true,
     "years_explicit": true,
-    "evidence": "PLAYING EXPERIENCE 2004-08: Penn State"
+    "evidence": "diagnosed with spinal stenosis that ended his career in 2007"
+   },
+   {
+    "org": "Penn State University",
+    "level": "NCAA D-I FBS",
+    "role": "student assistant coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He remained with the program as a student assistant coach during his final season."
    },
    {
     "org": "Penn State University",
@@ -793,7 +991,7 @@
     "end_year": 2009,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2009: Penn State (Academic GA)"
+    "evidence": "Penn State (Academic GA)"
    },
    {
     "org": "Penn State University",
@@ -804,7 +1002,7 @@
     "end_year": 2011,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2010-11: Penn State (Defensive GA)"
+    "evidence": "Penn State (Defensive GA)"
    },
    {
     "org": "Penn State University",
@@ -815,18 +1013,29 @@
     "end_year": 2013,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2012-13: Penn State (Director of Community Relations/NFL Liaison)"
+    "evidence": "Penn State (Director of Community Relations/NFL Liaison)"
    },
    {
     "org": "Temple University",
     "level": "NCAA D-I FBS",
-    "role": "Defensive Line; Defensive Line/Run Game Coordinator",
+    "role": "Defensive Line",
     "sport": "football",
     "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Temple (Defensive Line)"
+   },
+   {
+    "org": "Temple University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Line/Run Game Coordinator",
+    "sport": "football",
+    "start_year": 2016,
     "end_year": 2016,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "three seasons (2014-16) at Temple University as the defensive line coach"
+    "evidence": "Temple (Defensive Line/Run Game Coordinator)"
    },
    {
     "org": "Baylor University",
@@ -837,18 +1046,29 @@
     "end_year": 2017,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2017: Baylor (Defensive Line)"
+    "evidence": "Baylor (Defensive Line)"
    },
    {
     "org": "Texas A&M University",
     "level": "NCAA D-I FBS",
-    "role": "Defensive Line; Assistant Head Coach/Run Game Coordinator/Defensive Line; interim head coach",
+    "role": "Defensive Line",
     "sport": "football",
     "start_year": 2018,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Texas A&M (Defensive Line)"
+   },
+   {
+    "org": "Texas A&M University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Head Coach/Run Game Coordinator/Defensive Line",
+    "sport": "football",
+    "start_year": 2022,
     "end_year": 2023,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Robinson spent six seasons (2018-23) with the Maroon & White"
+    "evidence": "Texas A&M (Assistant Head Coach/Run Game Coordinator/Defensive Line)"
    },
    {
     "org": "Syracuse University",
@@ -859,21 +1079,21 @@
     "end_year": 2025,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2024-25: Syracuse (Assistant Head Coach/Defensive Coordinator)"
+    "evidence": "Syracuse (Assistant Head Coach/Defensive Coordinator)"
    },
    {
     "org": "Texas A&M University",
     "level": "NCAA D-I FBS",
     "role": "Co-Defensive Coordinator/Defensive Line",
     "sport": "football",
-    "start_year": 2026,
+    "start_year": 2025,
     "end_year": null,
     "as_player": false,
-    "years_explicit": false,
+    "years_explicit": true,
     "evidence": "rejoined the Aggies gridiron program in December 2025"
    }
   ],
-  "notes": "Playing career ended by spinal stenosis in 2007; then student assistant coach final season. Interim head coach at Texas A&M final three games of 2023. Rejoined Texas A&M Dec 2025 (first season 2026)."
+  "notes": "Resume lists playing experience 2004-08; prose says career ended in 2007. Texas A&M interim head coach for final three games of 2023. Master's from Penn State 2012."
  },
  {
   "name": "Ishmael Aristide",
@@ -989,33 +1209,88 @@
     "level": "NCAA D-III",
     "role": "tight end",
     "sport": "football",
-    "start_year": null,
+    "start_year": 1999,
     "end_year": 2001,
     "as_player": true,
-    "years_explicit": false,
-    "evidence": "Cushing was a three-year starter at tight end at the University of Chicago"
+    "years_explicit": true,
+    "evidence": "three-time All-University Athletic Association recipient (1999-2001)"
    },
    {
     "org": "University of La Verne",
     "level": "NCAA D-III",
-    "role": "Tight Ends; Offensive Line",
+    "role": "Tight Ends",
     "sport": "football",
     "start_year": 2002,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "La Verne (Tight Ends)"
+   },
+   {
+    "org": "University of La Verne",
+    "level": "NCAA D-III",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2003,
     "end_year": 2003,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2002: La Verne (Tight Ends) 2003: La Verne (Offensive Line)"
+    "evidence": "La Verne (Offensive Line)"
    },
    {
     "org": "Northwestern University",
     "level": "NCAA D-I FBS",
-    "role": "GA/Offensive Line; Tight Ends/H-Backs; Superbacks/Recruiting Coordinator; Offensive Line",
+    "role": "Graduate Assistant/Offensive Line",
     "sport": "football",
     "start_year": 2004,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Northwestern (Graduate Assistant/Offensive Line)"
+   },
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Tight Ends/H-Backs",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Northwestern (Tight Ends/H-Backs)"
+   },
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Superbacks/Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Northwestern (Superbacks/Recruiting Coordinator)"
+   },
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line/Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Northwestern (Offensive Line/Recruiting Coordinator)"
+   },
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2012,
     "end_year": 2018,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2004: Northwestern (Graduate Assistant/Offensive Line)"
+    "evidence": "Northwestern (Offensive Line)"
    },
    {
     "org": "Eastern Illinois University",
@@ -1026,7 +1301,7 @@
     "end_year": 2021,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2019-21: Eastern Illinois (Head Coach)"
+    "evidence": "Eastern Illinois (Head Coach)"
    },
    {
     "org": "Duke University",
@@ -1037,7 +1312,7 @@
     "end_year": 2023,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2022-23: Duke (Run Game Coordinator/Offensive Line)"
+    "evidence": "Duke (Run Game Coordinator/Offensive Line)"
    },
    {
     "org": "Texas A&M University",
@@ -1048,10 +1323,10 @@
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2024-: Texas A&M (Run Game Coordinator/Offensive Line)"
+    "evidence": "Texas A&M (Run Game Coordinator/Offensive Line)"
    }
   ],
-  "notes": "Master's from La Verne 2004."
+  "notes": "Master's from La Verne 2004. Prose dates for Northwestern TE/superbacks differ slightly from resume; resume used."
  },
  {
   "name": "Bryant Gross-Armiento",
@@ -1459,7 +1734,7 @@
     "end_year": 2007,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "second stint at New Hampshire (2007)"
+    "evidence": "second stint at New Hampshire (2007) as the Wildcats’ associate head coach and quarterbacks coach"
    },
    {
     "org": "Merrimack College",
@@ -1481,18 +1756,29 @@
     "end_year": 2013,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "For the 2013 season, Perry served as the passing game coordinator and quarterbacks coach at the University of Delaware"
+    "evidence": "For the 2013 season, Perry served as the passing game coordinator and quarterbacks coach"
    },
    {
     "org": "Houston Texans",
     "level": "pro/semi-pro",
-    "role": "tight ends coach; wide receivers coach",
+    "role": "tight ends coach",
     "sport": "football",
     "start_year": 2014,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "tight ends coach (2014-16)"
+   },
+   {
+    "org": "Houston Texans",
+    "level": "pro/semi-pro",
+    "role": "wide receivers coach",
+    "sport": "football",
+    "start_year": 2017,
     "end_year": 2020,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "tight ends coach (2014-16) and wide receivers coach (2017-20)"
+    "evidence": "wide receivers coach (2017-20)"
    },
    {
     "org": "Rutgers University",
@@ -1503,7 +1789,7 @@
     "end_year": 2021,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "spent the 2021 season in Piscataway, N.J., as the Scarlet Knights' offensive assistant"
+    "evidence": "spent the 2021 season in Piscataway, N.J., as the Scarlet Knights’ offensive assistant"
    },
    {
     "org": "Sam Houston State University",
@@ -1525,7 +1811,7 @@
     "end_year": 2024,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "senior analyst at Rutgers University for two seasons (2023-24)"
+    "evidence": "served as a senior analyst at Rutgers University for two seasons (2023-24)"
    },
    {
     "org": "Texas A&M University",
@@ -1536,7 +1822,7 @@
     "end_year": 2025,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "elevated from his position of assistant wide receivers coach in January 2026"
+    "evidence": "joined the Aggies gridiron program in January 2025"
    },
    {
     "org": "Texas A&M University",
@@ -1547,10 +1833,10 @@
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "serves as the wide receivers coach"
+    "evidence": "elevated from his position of assistant wide receivers coach in January 2026"
    }
   ],
-  "notes": "Sam Houston was transitioning FCS to FBS in 2022."
+  "notes": "Sam Houston State 2022 was a FCS-to-FBS transition year, level left unknown."
  },
  {
   "name": "Derek Shay",

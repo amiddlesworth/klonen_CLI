@@ -1,15 +1,15 @@
 [
  {
-  "name": "Jerry Olszewski",
+  "name": "Jerry  Olszewski",
   "program_id": "ncaa-41",
   "current_title": "Head Coach",
   "bio_url": "https://goaugie.com/sports/football/roster/coaches/jerry-olszewski/3020",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "University of Wisconsin-Stevens Point",
   "stints": [
    {
-    "org": "Augustana University (South Dakota)",
+    "org": "Augustana University",
     "level": "NCAA D-II",
     "role": "Head Coach",
     "sport": "football",
@@ -17,7 +17,7 @@
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "named the 21st head coach in school history on Dec. 12, 2012"
+    "evidence": "Olszewski began his tenure at Augustana in 2013 with a 41-28 win over MSU Moorhead"
    },
    {
     "org": "St. Olaf College",
@@ -29,9 +29,86 @@
     "as_player": false,
     "years_explicit": false,
     "evidence": "after five seasons as the head coach at St. Olaf in Northfield, Minnesota"
+   },
+   {
+    "org": "University of Wisconsin-Stevens Point",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "defensive coordinator at the University of Wisconsin-Stevens Point for two seasons (2006-2008)"
+   },
+   {
+    "org": "Minnesota State University, Mankato",
+    "level": "NCAA D-II",
+    "role": "Staff (role not specified)",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He served two terms on the staff at Minnesota State (1993-1997 and 1999-2002)"
+   },
+   {
+    "org": "Green Bay Bombers (Indoor Football League)",
+    "level": "pro/semi-pro",
+    "role": "Offensive Coordinator / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 1998,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Green Bay Bombers of the Indoor Football League as the offensive coordinator and special teams coordinator for one season (1998-99)"
+   },
+   {
+    "org": "Little Chute School District",
+    "level": "high school",
+    "role": "Athletic Director and Dean of Students",
+    "sport": "athletics",
+    "start_year": 1998,
+    "end_year": 1998,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "athletic director and dean of students for the Little Chute (Wisconsin) School District (1998-99)"
+   },
+   {
+    "org": "California Lutheran University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served one year as a defensive line coach at California Lutheran University (1997-98)"
+   },
+   {
+    "org": "Minnesota State University, Mankato",
+    "level": "NCAA D-II",
+    "role": "Staff (role not specified)",
+    "sport": "football",
+    "start_year": 1993,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He served two terms on the staff at Minnesota State (1993-1997 and 1999-2002)"
+   },
+   {
+    "org": "University of Wisconsin-Stevens Point",
+    "level": "NCAA D-III",
+    "role": "Player (defensive back)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He earned All-Wisconsin State University Conference honors as a defensive back at Stevens Point"
    }
   ],
-  "notes": "Bio text truncated; alma mater and pre-St. Olaf career not in text. St. Olaf years derived from five seasons before Dec. 2012 hire. Career record 123-65."
+  "notes": "Bachelor's from Wisconsin-Stevens Point (1993), master's from Minnesota State-Mankato (1995). Led WSUC in interceptions in 1990. Non-sports job: CEO of Mankato Family YMCA (2002-2006). UWSP DC listed as 'two seasons (2006-2008)'; Cal Lutheran 1997-98 overlaps with Minnesota State 1993-1997 term as stated. St. Olaf years derived from five seasons before Augustana."
  },
  {
   "name": "Kelly Scholten",
@@ -40,67 +117,23 @@
   "bio_url": "https://goaugie.com/sports/football/roster/coaches/kelly-scholten/3022",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": "Augustana University (South Dakota)",
+  "alma_mater": "Augustana University",
   "stints": [
    {
-    "org": "Brandon Valley High School",
-    "level": "high school",
-    "role": "player (three-sport standout)",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": true,
-    "years_explicit": false,
-    "evidence": "Scholten was a three-sport standout at Brandon Valley High School"
-   },
-   {
-    "org": "Augustana University (South Dakota)",
-    "level": "unknown",
-    "role": "offensive lineman",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": true,
-    "years_explicit": false,
-    "evidence": "All-North Central Conference recognition as an offensive lineman with the Vikings in 1995"
-   },
-   {
-    "org": "Augustana University (South Dakota)",
-    "level": "unknown",
-    "role": "student assistant",
-    "sport": "football",
-    "start_year": 1996,
-    "end_year": 1996,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "He was a student assistant at Augustana in 1996"
-   },
-   {
-    "org": "Minnesota State University, Mankato",
+    "org": "Augustana University",
     "level": "NCAA D-II",
-    "role": "assistant coach (offensive line coach, recruiting coordinator)",
+    "role": "Co-Defensive Coordinator/Assistant Head Coach/Defensive Line",
     "sport": "football",
-    "start_year": 1998,
-    "end_year": 2002,
+    "start_year": 2013,
+    "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "He was an assistant coach at Minnesota State from 1998-2002"
-   },
-   {
-    "org": "Augustana University (South Dakota)",
-    "level": "NCAA D-II",
-    "role": "recruiting coordinator and offensive line coach",
-    "sport": "football",
-    "start_year": 2002,
-    "end_year": 2002,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "back with the Vikings for the 2002 season as recruiting coordinator and offensive line coach"
+    "evidence": "rejoined the football coaching staff in 2013"
    },
    {
     "org": "Brandon Valley High School",
     "level": "high school",
-    "role": "varsity football assistant",
+    "role": "Varsity football assistant",
     "sport": "football",
     "start_year": 2003,
     "end_year": 2012,
@@ -109,18 +142,62 @@
     "evidence": "In 2003 he began assisting with the varsity football program at Brandon Valley High School"
    },
    {
-    "org": "Augustana University (South Dakota)",
+    "org": "Augustana University",
     "level": "NCAA D-II",
-    "role": "Co-Defensive Coordinator/Assistant Head Coach/Defensive Line (previously special teams coordinator)",
+    "role": "Recruiting Coordinator / Offensive Line Coach",
     "sport": "football",
-    "start_year": 2013,
-    "end_year": null,
+    "start_year": 2002,
+    "end_year": 2002,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "rejoined the football coaching staff in 2013"
+    "evidence": "back with the Vikings for the 2002 season as recruiting coordinator and offensive line coach"
+   },
+   {
+    "org": "Minnesota State University, Mankato",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach (Offensive Line / Recruiting Coordinator)",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was an assistant coach at Minnesota State from 1998-2002"
+   },
+   {
+    "org": "Augustana University",
+    "level": "NCAA D-II",
+    "role": "Student Assistant",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 1996,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was a student assistant at Augustana in 1996"
+   },
+   {
+    "org": "Augustana University",
+    "level": "NCAA D-II",
+    "role": "Player (offensive lineman)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "received All-North Central Conference recognition as an offensive lineman with the Vikings in 1995"
+   },
+   {
+    "org": "Brandon Valley High School",
+    "level": "high school",
+    "role": "Player (three-sport standout)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Scholten was a three-sport standout at Brandon Valley High School"
    }
   ],
-  "notes": "Played at Augustana (All-NCC 1995), BA 1997. Non-sports: operations management with Furniture Mart USA for 12 years. Brandon Valley HS end year inferred from 2013 return. Bio text truncated."
+  "notes": "Bachelor's from Augustana (1997). Bio says 13th season at Augustana in 2026 (implies 2014) but also says rejoined in 2013; used 2013. Brandon Valley HS end year inferred (last mentioned 2012). Non-sports job: operations management with Furniture Mart USA for 12 years. Minnesota State 1998-2002 overlaps with 2002 Augustana as stated."
  },
  {
   "name": "Chase King",

@@ -11,6 +11,28 @@
    {
     "org": "Bemidji State University",
     "level": "NCAA D-II",
+    "role": "Assistant coach / defensive coordinator",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Beginning his ninth season (10th year) as head coach and 25th overall on BSU’s coaching staff"
+   },
+   {
+    "org": "Bemidji State University",
+    "level": "NCAA D-II",
+    "role": "Interim Head Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "The high level of play continued into 2016 with Bolte now serving as the interim Head Coach"
+   },
+   {
+    "org": "Bemidji State University",
+    "level": "NCAA D-II",
     "role": "Head Coach",
     "sport": "football",
     "start_year": 2017,
@@ -18,20 +40,9 @@
     "as_player": false,
     "years_explicit": true,
     "evidence": "After becoming the 16th head coach of Bemidji State Football in July 2017"
-   },
-   {
-    "org": "Bemidji State University",
-    "level": "NCAA D-II",
-    "role": "Assistant Coach (role not stated)",
-    "sport": "football",
-    "start_year": 2002,
-    "end_year": 2016,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "Beginning his ninth season (10th year) as head coach and 25th overall on BSU's coaching staff"
    }
   ],
-  "notes": "Program header lists NCAA Division III but bios describe Bemidji State as NCAA Division II (NSIC); level set to NCAA D-II. Assistant years derived: 25th overall year on BSU staff in 2026 (10th year as head coach) implies joining staff around 2002; assistant roles not described (bio truncated). 2021 NSIC Coach of the Year."
+  "notes": "Start of BSU staff tenure (2001) derived from '25th overall on BSU's coaching staff' entering 2025. Bio references his coordinator duties at BSU (defense ranked nationally 2006-2012) but gives no exact coordinator years; pre-2016 assistant stint end year inferred from interim HC in 2016. No pre-BSU career or alma mater given."
  },
  {
   "name": "Jordan Hein",

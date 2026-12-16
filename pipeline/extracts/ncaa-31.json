@@ -9,59 +9,125 @@
   "alma_mater": "Hampden-Sydney College",
   "stints": [
    {
-    "org": "University of Arkansas",
-    "level": "NCAA D-I FBS",
-    "role": "Head Coach",
+    "org": "The Bolles School",
+    "level": "high school",
+    "role": "player",
     "sport": "football",
-    "start_year": 2026,
+    "start_year": null,
     "end_year": null,
-    "as_player": false,
+    "as_player": true,
     "years_explicit": false,
-    "evidence": "has been named the 35th head coach of the Arkansas Razorbacks"
+    "evidence": "As a player at Bolles, he was a member of two state championships in 1995 and 1999"
    },
    {
-    "org": "University of Memphis",
-    "level": "NCAA D-I FBS",
+    "org": "The Bolles School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1999 The Bolles School – Assistant Coach"
+   },
+   {
+    "org": "Hampden-Sydney College",
+    "level": "NCAA D-III",
+    "role": "Offensive Assistant",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2000 Hampden-Sydney College (Va.) – Offensive Assistant"
+   },
+   {
+    "org": "Hampden-Sydney College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2001-02 Hampden-Sydney College (Va.) – Defensive Line"
+   },
+   {
+    "org": "Hampden-Sydney College",
+    "level": "NCAA D-III",
+    "role": "Tight Ends, H-Backs",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2003 Hampden-Sydney College (Va.) – Tight Ends, H-Backs"
+   },
+   {
+    "org": "Memorial Day High School",
+    "level": "high school",
     "role": "Head Coach",
     "sport": "football",
-    "start_year": 2019,
-    "end_year": 2025,
+    "start_year": 2004,
+    "end_year": 2004,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "since taking over the Memphis program in December 2019, going 50-25"
+    "evidence": "2004 Memorial Day HS – Head Coach"
    },
    {
-    "org": "University of Memphis",
-    "level": "NCAA D-I FBS",
-    "role": "Offensive Line Coach / Run Game Coordinator / Assistant Head Coach / Deputy Head Coach",
+    "org": "Jacksonville University",
+    "level": "NCAA D-I FCS",
+    "role": "Quarterbacks",
     "sport": "football",
-    "start_year": 2016,
-    "end_year": 2019,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "joined the Memphis staff in 2016 as the team's offensive line coach"
-   },
-   {
-    "org": "Arizona State University",
-    "level": "NCAA D-I FBS",
-    "role": "Senior Offensive Analyst",
-    "sport": "football",
-    "start_year": 2015,
-    "end_year": 2015,
+    "start_year": 2005,
+    "end_year": 2005,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "split the 2015 season at Arizona State as a senior offensive analyst"
+    "evidence": "2005 Jacksonville – Quarterbacks"
    },
    {
-    "org": "Detroit Lions",
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant, Offense",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2006 Central Florida – Graduate Assistant, Offense"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant, Defense",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2007 Central Florida – Graduate Assistant, Defense"
+   },
+   {
+    "org": "Minnesota Vikings",
     "level": "pro/semi-pro",
-    "role": "Assistant Offensive Line Coach",
+    "role": "Offensive Quality Control, DL Assistant",
     "sport": "football",
-    "start_year": 2015,
-    "end_year": 2015,
+    "start_year": 2008,
+    "end_year": 2010,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "with the NFL's Detroit Lions as an assistant offensive line coach"
+    "evidence": "2008-10 Minnesota Vikings – Offensive Quality Control, DL Assistant"
+   },
+   {
+    "org": "Minnesota Vikings",
+    "level": "pro/semi-pro",
+    "role": "Assistant Offensive Line",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2011-13 Minnesota Vikings – Assistant Offensive Line"
    },
    {
     "org": "University of Toledo",
@@ -72,21 +138,98 @@
     "end_year": 2014,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "In 2014, as an offensive consultant, he helped Toledo to a 9-4 mark"
+    "evidence": "2014 Toledo – Offensive Consultant"
    },
    {
-    "org": "Minnesota Vikings",
-    "level": "pro/semi-pro",
-    "role": "Offensive and Defensive Lines",
+    "org": "Arizona State University",
+    "level": "NCAA D-I FBS",
+    "role": "Senior Offensive Analyst",
     "sport": "football",
-    "start_year": 2008,
-    "end_year": 2013,
+    "start_year": 2015,
+    "end_year": 2015,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "spent six seasons with the Minnesota Vikings (2008-13) working with both the offensive and defensive lines"
+    "evidence": "2015 Arizona State – Senior Offensive Analyst"
+   },
+   {
+    "org": "Detroit Lions",
+    "level": "pro/semi-pro",
+    "role": "Assistant Offensive Line",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2015 Detroit Lions – Assistant Offensive Line"
+   },
+   {
+    "org": "University of Memphis",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016 Memphis – Offensive Line"
+   },
+   {
+    "org": "University of Memphis",
+    "level": "NCAA D-I FBS",
+    "role": "Run Game Coordinator, OL",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017 Memphis – Run Game Coordinator, OL"
+   },
+   {
+    "org": "University of Memphis",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Head Coach, Run Game Coordinator, OL",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018 Memphis – Assistant Head Coach, Run Game Coordinator, OL"
+   },
+   {
+    "org": "University of Memphis",
+    "level": "NCAA D-I FBS",
+    "role": "Deputy Head Coach, Run Game Coordinator, OL",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2019 Memphis – Deputy Head Coach, Run Game Coordinator, OL"
+   },
+   {
+    "org": "University of Memphis",
+    "level": "NCAA D-I FBS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2019-25 Memphis – Head Coach"
+   },
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Arkansas and first-year head coach Ryan Silverfield open Southeastern Conference play"
    }
   ],
-  "notes": "Bio truncated mid-sentence; mentions 18+ years of high school, college and NFL coaching without listing earlier stops. Memphis assistant roles: run game coordinator 2017, assistant head coach and deputy head coach 2018. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+  "notes": "Named 35th head coach of Arkansas after 2025 Memphis season; start year derived from 'first-year head coach' in 2026 season. Bolles playing years only partially stated (state titles 1995, 1999). Bio includes trailing news items."
  },
  {
   "name": "Cory Sanders",
@@ -231,37 +374,103 @@
   "alma_mater": "Missouri State",
   "stints": [
    {
-    "org": "University of Arkansas",
-    "level": "NCAA D-I FBS",
-    "role": "Offensive Coordinator",
+    "org": "Union High School (Tulsa, Okla.)",
+    "level": "high school",
+    "role": "quarterback",
     "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": false,
+    "start_year": 2002,
+    "end_year": 2003,
+    "as_player": true,
     "years_explicit": true,
-    "evidence": "Jake Spavital arrives in Fayetteville after spending the previous three seasons as the offensive coordinator"
+    "evidence": "He led UHS to a 26-1 record during the 2002 and 2003 seasons"
    },
    {
-    "org": "Baylor University",
-    "level": "NCAA D-I FBS",
-    "role": "Offensive Coordinator / Quarterbacks",
+    "org": "Missouri State University",
+    "level": "NCAA D-I FCS",
+    "role": "quarterback/punter",
     "sport": "football",
-    "start_year": 2024,
-    "end_year": 2026,
+    "start_year": 2004,
+    "end_year": 2007,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2004-07 Missouri State"
+   },
+   {
+    "org": "University of Tulsa",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Quality Control",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2008,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "previous three seasons as the offensive coordinator and quarterbacks coach at Baylor"
+    "years_explicit": true,
+    "evidence": "2008 Tulsa - Offensive Quality Control"
+   },
+   {
+    "org": "University of Houston",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2009 Houston - Graduate Assistant"
+   },
+   {
+    "org": "Oklahoma State University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2010 Oklahoma State - Graduate Assistant"
+   },
+   {
+    "org": "West Virginia University",
+    "level": "NCAA D-I FBS",
+    "role": "Quarterbacks",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2011-12 West Virginia - Quarterbacks"
+   },
+   {
+    "org": "Texas A&M University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Coordinator/Quarterbacks",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2013-15 Texas A&M - Offensive Coordinator/Quarterbacks"
    },
    {
     "org": "University of California, Berkeley",
     "level": "NCAA D-I FBS",
-    "role": "Offensive Coordinator",
+    "role": "Offensive Coordinator/Quarterbacks",
     "sport": "football",
-    "start_year": 2023,
-    "end_year": 2023,
+    "start_year": 2016,
+    "end_year": 2016,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "At Cal as the offensive coordinator in 2023"
+    "evidence": "2016 Cal - Offensive Coordinator/Quarterbacks"
+   },
+   {
+    "org": "West Virginia University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Coordinator/Quarterbacks",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017-18 West Virginia - Offensive Coordinator/Quarterbacks"
    },
    {
     "org": "Texas State University",
@@ -272,21 +481,43 @@
     "end_year": 2022,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "served as the head coach at Texas State for four seasons (2019-22)"
+    "evidence": "2019-22 Texas State - Head Coach"
    },
    {
-    "org": "West Virginia University",
+    "org": "University of California, Berkeley",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Coordinator/Quarterbacks",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023 Cal - Offensive Coordinator/Quarterbacks"
+   },
+   {
+    "org": "Baylor University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Coordinator/Quarterbacks",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2026,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024-26 Baylor - Offensive Coordinator/Quarterbacks"
+   },
+   {
+    "org": "University of Arkansas",
     "level": "NCAA D-I FBS",
     "role": "Offensive Coordinator",
     "sport": "football",
-    "start_year": 2017,
-    "end_year": 2018,
+    "start_year": 2026,
+    "end_year": null,
     "as_player": false,
-    "years_explicit": true,
-    "evidence": "spent the 2017 and 2018 seasons as the offensive coordinator at West Virginia"
+    "years_explicit": false,
+    "evidence": "Jake Spavital has been tabbed as the Arkansas offensive coordinator by Head Coach Ryan Silverfield."
    }
   ],
-  "notes": "Bio truncated at 2016 stop ('first stop in the Golden S...'). Bio says WVU 2017-18 was his second stint there and lists QBs worked with at Houston, Texas A&M, Oklahoma State, West Virginia and Cal, but those earlier stints have no roles/years so are not extracted. Baylor years derived from 2026 stats and 'previous three seasons'. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+  "notes": "Hired at Arkansas December 11, 2026; start year set to 2026 (announcement year)."
  },
  {
   "name": "Chad Lunsford",
@@ -508,18 +739,29 @@
   "alma_mater": "Southern Miss",
   "stints": [
    {
-    "org": "University of Arkansas",
-    "level": "NCAA D-I FBS",
-    "role": "co-Defensive Coordinator/Secondary",
+    "org": "O. Perry Walker High School",
+    "level": "high school",
+    "role": "player",
     "sport": "football",
-    "start_year": 2026,
-    "end_year": null,
-    "as_player": false,
+    "start_year": null,
+    "end_year": 2008,
+    "as_player": true,
     "years_explicit": false,
-    "evidence": "Deron Wilson returning as the team's co-Defensive Coordinator/Secondary coach"
+    "evidence": "The New Orleans, La. native starred at O. Perry Walker HS"
    },
    {
-    "org": "UTSA",
+    "org": "University of Southern Mississippi",
+    "level": "NCAA D-I FBS",
+    "role": "cornerback",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2012,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2010-12 Southern Miss"
+   },
+   {
+    "org": "University of Texas at San Antonio",
     "level": "NCAA D-I FBS",
     "role": "Graduate Assistant/Defense",
     "sport": "football",
@@ -530,7 +772,7 @@
     "evidence": "2016-17 UTSA – Graduate Assistant/Defense"
    },
    {
-    "org": "UTSA",
+    "org": "University of Texas at San Antonio",
     "level": "NCAA D-I FBS",
     "role": "Cornerbacks",
     "sport": "football",
@@ -585,18 +827,18 @@
     "evidence": "2025 Florida – Defensive Backs"
    },
    {
-    "org": "University of Southern Mississippi",
+    "org": "University of Arkansas",
     "level": "NCAA D-I FBS",
-    "role": "Cornerback",
+    "role": "co-Defensive Coordinator/Secondary",
     "sport": "football",
-    "start_year": 2010,
-    "end_year": 2012,
-    "as_player": true,
-    "years_explicit": true,
-    "evidence": "Wilson was a standout cornerback at Southern Miss from 2010-12"
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Deron Wilson returns to The Hill after one season away"
    }
   ],
-  "notes": "Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+  "notes": "Rehired at Arkansas Dec 2025; start year 2026 derived. Senior HS season 2008 (end year). Injury sidelined him for 2013 season."
  },
  {
   "name": "Kynjee' Cotton",
@@ -896,26 +1138,81 @@
   "alma_mater": "Nicholls State",
   "stints": [
    {
-    "org": "University of Arkansas",
-    "level": "NCAA D-I FBS",
-    "role": "Assistant Head Coach/Running Backs",
+    "org": "Nicholls State University",
+    "level": "NCAA D-I FCS",
+    "role": "wide receiver/punt returner",
     "sport": "football",
-    "start_year": 2026,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "David Johnson joins the Arkansas staff from Florida State"
+    "start_year": 1991,
+    "end_year": 1993,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "1991-93 Nicholls State"
    },
    {
-    "org": "Florida State University",
-    "level": "NCAA D-I FBS",
-    "role": "Running Backs / Recruiting Coordinator",
+    "org": "John F. Kennedy High School (La.)",
+    "level": "high school",
+    "role": "Wide Receivers/Tight Ends",
     "sport": "football",
-    "start_year": 2020,
-    "end_year": 2025,
+    "start_year": 1997,
+    "end_year": 1999,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "coached the Seminoles running backs and served as the program's recruiting coordinator since 2020"
+    "years_explicit": true,
+    "evidence": "1997-99 John F. Kennedy HS (La.) – Wide Receivers/Tight Ends"
+   },
+   {
+    "org": "O. Perry Walker High School (La.)",
+    "level": "high school",
+    "role": "Offensive Coordinator/Wide Receivers",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2000-04 O. Perry Walker HS (La.) – Offensive Coordinator/Wide Receivers"
+   },
+   {
+    "org": "Millsaps College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers/Tight Ends",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2005-08 Millsaps College – Wide Receivers/Tight Ends"
+   },
+   {
+    "org": "St. Augustine High School (La.)",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2009-11 St. Augustine HS (La.) – Head Coach"
+   },
+   {
+    "org": "Tulane University",
+    "level": "NCAA D-I FBS",
+    "role": "Running Backs/Tight Ends",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2012-15 Tulane – Running Backs/Tight Ends"
+   },
+   {
+    "org": "University of Memphis",
+    "level": "NCAA D-I FBS",
+    "role": "Wide Receivers/Passing Game Coordinator",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016-17 Memphis – Wide Receivers/Passing Game Coordinator"
    },
    {
     "org": "University of Tennessee",
@@ -926,7 +1223,7 @@
     "end_year": 2018,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "leading the Volunteers' wide receivers in 2018"
+    "evidence": "2018 Tennessee – Wide Receivers"
    },
    {
     "org": "University of Tennessee",
@@ -937,54 +1234,32 @@
     "end_year": 2019,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "before taking of the team's running backs in 2019"
+    "evidence": "2019 Tennessee – Running Backs"
    },
    {
-    "org": "University of Memphis",
+    "org": "Florida State University",
     "level": "NCAA D-I FBS",
-    "role": "Wide Receivers / Passing Game Coordinator",
+    "role": "Running Backs/Recruiting Coordinator",
     "sport": "football",
-    "start_year": 2016,
-    "end_year": 2017,
+    "start_year": 2020,
+    "end_year": 2025,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "at Memphis during the 2016-17 seasons as the Tigers' wide receivers coach and passing game coordinator"
+    "evidence": "2020-25 Florida State – Running Backs/Recruiting Coordinator"
    },
    {
-    "org": "Tulane University",
+    "org": "University of Arkansas",
     "level": "NCAA D-I FBS",
-    "role": "Running Backs / Tight Ends",
+    "role": "Assistant Head Coach/Running Backs",
     "sport": "football",
-    "start_year": null,
+    "start_year": 2026,
     "end_year": null,
     "as_player": false,
-    "years_explicit": true,
-    "evidence": "Johnson spent four seasons at Tulane coaching running backs and tight ends"
-   },
-   {
-    "org": "John F. Kennedy High School (La.)",
-    "level": "high school",
-    "role": "Wide Receivers / Tight Ends / Offensive Coordinator",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "at his alma mater, John F. Kennedy HS in Louisiana, as the team's wide receivers and tight ends coach"
-   },
-   {
-    "org": "O. Perry Walker High School (La.)",
-    "level": "high school",
-    "role": "Offensive Coordinator",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "becoming the offensive coordinator at O. Perry Walker HS"
+    "years_explicit": false,
+    "evidence": "David Johnson joins the Arkansas staff from Florida State"
    }
   ],
-  "notes": "Bio truncated. Tulane four seasons (included 2013) with no exact years. FSU end year derived from hire at Arkansas. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+  "notes": "Named to Arkansas staff Dec 2025; start year 2026 derived."
  },
  {
   "name": "Marcus Johnson",
@@ -1240,15 +1515,15 @@
   "alma_mater": "Vanderbilt",
   "stints": [
    {
-    "org": "University of Arkansas",
+    "org": "Vanderbilt University",
     "level": "NCAA D-I FBS",
-    "role": "Wide Receivers",
+    "role": "quarterback",
     "sport": "football",
-    "start_year": 2026,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "Larry Smith has been tabbed to lead the Arkansas wide receivers"
+    "start_year": 2007,
+    "end_year": 2011,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2007-11 Vanderbilt"
    },
    {
     "org": "Jacksonville State University",
@@ -1273,7 +1548,7 @@
     "evidence": "2014-15 Jacksonville State – Quarterbacks"
    },
    {
-    "org": "UAB",
+    "org": "University of Alabama at Birmingham",
     "level": "NCAA D-I FBS",
     "role": "Wide Receivers",
     "sport": "football",
@@ -1295,18 +1570,18 @@
     "evidence": "2023-25 Memphis – Wide Receivers"
    },
    {
-    "org": "Vanderbilt University",
+    "org": "University of Arkansas",
     "level": "NCAA D-I FBS",
-    "role": "Quarterback",
+    "role": "Wide Receivers",
     "sport": "football",
-    "start_year": 2007,
-    "end_year": 2011,
-    "as_player": true,
-    "years_explicit": true,
-    "evidence": "Playing Experience 2007-11 Vanderbilt"
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Larry Smith has been tabbed to lead the Arkansas wide receivers"
    }
   ],
-  "notes": "Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+  "notes": "Named to Arkansas staff Dec 2025; start year 2026 derived."
  },
  {
   "name": "Landius Wilkerson",

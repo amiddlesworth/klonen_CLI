@@ -11,24 +11,24 @@
    {
     "org": "Fayetteville State University",
     "level": "NCAA D-II",
-    "role": "Head Coach",
+    "role": "Head Football Coach",
     "sport": "football",
     "start_year": 2016,
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Since taking the helm in 2016, Hayes has transformed the Broncos"
+    "evidence": "Since taking the helm in 2016"
    },
    {
     "org": "Winston-Salem State University",
     "level": "NCAA D-II",
-    "role": "Defensive Backs / Special Teams; Defensive Coordinator",
+    "role": "Defensive Backs / Special Teams Coach; Defensive Coordinator",
     "sport": "football",
     "start_year": 2010,
     "end_year": 2015,
     "as_player": false,
-    "years_explicit": true,
-    "evidence": "He joined the Rams' coaching staff in 2010, working with the defensive backs and special teams"
+    "years_explicit": false,
+    "evidence": "He joined the Rams' coaching staff in 2010, working with the defensive backs and special teams before being elevated to defensive coordinator"
    },
    {
     "org": "W.J. Keenan High School",
@@ -55,16 +55,27 @@
    {
     "org": "North Carolina A&T State University",
     "level": "NCAA D-I FCS",
-    "role": "Running Backs / Outside Linebackers",
+    "role": "Assistant coach (running backs, outside linebackers)",
     "sport": "football",
     "start_year": 1998,
     "end_year": 2002,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "his alma mater, North Carolina A&T State University, in 1998. He spent five seasons"
+    "evidence": "Hayes began his collegiate coaching career at his alma mater, North Carolina A&T State University, in 1998"
+   },
+   {
+    "org": "North Carolina A&T State University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive back",
+    "sport": "football",
+    "start_year": 1991,
+    "end_year": 1992,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "two-year letterman for the Aggies' 1991 and 1992 Mid-Eastern Athletic Conference (MEAC) championship teams"
    }
   ],
-  "notes": "NC A&T end year derived from 'five seasons' starting 1998. Bio text truncated at end. Bundle header says D-III but bio states NCAA Division II."
+  "notes": "Named FSU head coach Dec. 28, 2015. WSSU tenure end 2015 inferred (DC for 2015 CIAA champions, before FSU hire). NC A&T assistant end 2002 derived from five seasons starting 1998. Bachelor's 1999."
  },
  {
   "name": "Kienus Boulware",

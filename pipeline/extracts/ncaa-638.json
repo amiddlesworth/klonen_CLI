@@ -84,32 +84,120 @@
   "bio_url": "https://shipraiders.com/sports/football/roster/coaches/mike-burket/3410",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Indiana University of Pennsylvania (IUP)",
   "stints": [
    {
-    "org": "Shippensburg University",
-    "level": "NCAA D-II",
-    "role": "Assistant Coach (Linebackers)",
+    "org": "Huntingdon Area High School",
+    "level": "high school",
+    "role": "Assistant Coach",
     "sport": "football",
-    "start_year": 2002,
-    "end_year": null,
+    "start_year": 1989,
+    "end_year": 1992,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "Mike Burket is in his 25th season as an assistant football coach at Shippensburg University in 2026."
+    "years_explicit": true,
+    "evidence": "began his coaching career as an assistant coach at Huntingdon Area High School from 1989-92"
+   },
+   {
+    "org": "Waynesboro Area High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 1993,
+    "end_year": 1994,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as an assistant coach at Waynesboro High School from 1993-94"
+   },
+   {
+    "org": "Huntingdon Area High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1996,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "returning to Huntingdon where he was the head coach from 1995-96"
+   },
+   {
+    "org": "Juniata College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach/Offensive Coordinator",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In his first season, he served as the offensive coordinator"
+   },
+   {
+    "org": "Juniata College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach/Defensive Coordinator/Director of Football Ops",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 1998,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "in his second season, served as defense coordinator while also functioning as the director of football operations"
+   },
+   {
+    "org": "Tyrone Area School District",
+    "level": "high school",
+    "role": "Athletic Director",
+    "sport": "athletics",
+    "start_year": 1999,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 1999, Burket was the athletic director for the Tyrone Area School District."
+   },
+   {
+    "org": "Shippensburg Area Senior High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2001,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "after two seasons as the head coach at Shippensburg Area Senior High School"
    },
    {
     "org": "Shippensburg University",
     "level": "NCAA D-II",
-    "role": "Defensive Coordinator",
+    "role": "Assistant Coach/Safeties",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Burket joined the staff as an assistant coach in 2002"
+   },
+   {
+    "org": "Shippensburg University",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach/Linebackers",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Burket coached the safeties before beginning his work with the linebackers."
+   },
+   {
+    "org": "Shippensburg University",
+    "level": "NCAA D-II",
+    "role": "Associate Head Coach (Defensive Coordinator)/Linebackers",
     "sport": "football",
     "start_year": 2005,
     "end_year": null,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "Burket enters his 22nd season as the team's defensive coordinator"
+    "years_explicit": true,
+    "evidence": "In Burket’s first season as defensive coordinator in 2005"
    }
   ],
-  "notes": "Years derived: 25th season in 2026 -> 2002; 22nd as DC -> 2005; 24th as linebackers coach -> 2003. 37th year as a coach overall in 2026 (prior coaching positions not named; bio text truncated). Also handles team travel and community engagement."
+  "notes": "Four years teaching experience (Waynesboro Area and Huntingdon Area Senior High School) and seven years in the U.S. Army Reserve (discharged May 1994) omitted as non-coaching jobs. Also handles community engagement and team travel at SU."
  },
  {
   "name": "Brayden Long",
@@ -185,29 +273,73 @@
   "bio_url": "https://shipraiders.com/sports/football/roster/coaches/pete-lee/3409",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Cornell University",
   "stints": [
    {
-    "org": "Shippensburg University",
-    "level": "NCAA D-II",
-    "role": "Assistant Coach (Tight Ends / Specialists)",
+    "org": "Cornell University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Lineman",
     "sport": "football",
-    "start_year": 1997,
-    "end_year": null,
+    "start_year": 1981,
+    "end_year": 1983,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "a three-year letterman for the Big Red as an offensive lineman from 1981-83"
+   },
+   {
+    "org": "Cornell University",
+    "level": "NCAA D-I FCS",
+    "role": "Freshman Defensive Line Coach",
+    "sport": "football",
+    "start_year": 1986,
+    "end_year": 1987,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "From his arrival at Shippensburg in 1997"
+    "evidence": "began his coaching career as the freshman defensive line coach at Cornell in 1986"
+   },
+   {
+    "org": "West Chester University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant/Special Teams Coordinator/Defensive Line",
+    "sport": "football",
+    "start_year": 1988,
+    "end_year": 1988,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Lee became the graduate assistant at West Chester in 1988"
+   },
+   {
+    "org": "West Chester University",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach/Offensive Line/Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 1989,
+    "end_year": 1993,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "promoted to assistant coach in 1989"
+   },
+   {
+    "org": "Morehead State University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1996,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 1994, Lee moved to Division I-AA Morehead State in Kentucky where he served as the offensive line coach"
    },
    {
     "org": "Shippensburg University",
     "level": "NCAA D-II",
-    "role": "Offensive Line Coach",
+    "role": "Assistant Coach/Offensive Line/Kickers",
     "sport": "football",
     "start_year": 1997,
-    "end_year": 2022,
+    "end_year": 2021,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "From his arrival at Shippensburg in 1997 through the completion of the 2022 season, Lee instructed 21 offensive linemen"
+    "years_explicit": true,
+    "evidence": "before coming to Shippensburg prior to the 1997 season"
    },
    {
     "org": "Shippensburg University",
@@ -218,10 +350,21 @@
     "end_year": 2010,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "From 2006-10, Lee was Shippensburg's offensive coordinator."
+    "evidence": "a stint as the offensive coordinator from 2006-10"
+   },
+   {
+    "org": "Shippensburg University",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach (Tight Ends / Specialists)",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "His primary coaching disciplines are the tight ends and the specialists."
    }
   ],
-  "notes": "30th season at Shippensburg in 2026; 41st season overall as a collegiate coach (implies start ~1986; prior schools not named). Bio text truncated."
+  "notes": "Master's in educational administration from Shippensburg (2001). At Morehead State also managed the weight training facility and academic support program. Bio narrative says OL coaching through 2022 season while table lists 2022-present as TE/Kickers."
  },
  {
   "name": "Nehemiah Bowie",

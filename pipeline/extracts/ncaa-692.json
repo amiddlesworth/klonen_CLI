@@ -6,7 +6,7 @@
   "bio_url": "https://ttusports.com:443/sports/football/roster/coaches/bobby-wilder/109",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "University of Maine",
   "stints": [
    {
     "org": "Tennessee Technological University",
@@ -16,33 +16,143 @@
     "start_year": 2024,
     "end_year": null,
     "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024-present » Tennessee Tech (Head Coach)"
+   },
+   {
+    "org": "Old Dominion University",
+    "level": "NCAA D-I FCS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2013,
+    "as_player": false,
     "years_explicit": false,
-    "evidence": "Coach Wilder was hired on Dec. 3, 2023, as the Golden Eagles'"
+    "evidence": "He was hired at Old Dominion in 2007 to restart a program that lay dormant for nearly 70 years"
    },
    {
     "org": "Old Dominion University",
     "level": "NCAA D-I FBS",
     "role": "Head Coach",
     "sport": "football",
-    "start_year": 2007,
+    "start_year": 2014,
     "end_year": 2019,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "He was hired at Old Dominion in 2007 to restart a program"
+    "evidence": "The Monarchs' first season in C-USA saw the team go 6-6, 4-4 in the league, in 2014."
    },
    {
     "org": "University of Maine",
     "level": "NCAA D-I FCS",
-    "role": "Quarterback",
+    "role": "Associate Head Coach – Offensive Coordinator/Quarterbacks",
     "sport": "football",
-    "start_year": null,
-    "end_year": null,
+    "start_year": 2001,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2001-06 » Maine (Associate Head Coach – Offensive Coordinator/Quarterbacks)"
+   },
+   {
+    "org": "University of Maine",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Head Coach – Offensive Coordinator/Quarterbacks",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2000 » Maine (Assistant Head Coach – Offensive Coordinator/Quarterbacks)"
+   },
+   {
+    "org": "University of Maine",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach – Quarterbacks",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1994-99 » Maine (Assistant Coach – Quarterbacks)"
+   },
+   {
+    "org": "University of Maine",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach – Wide Receivers/Tight Ends",
+    "sport": "football",
+    "start_year": 1993,
+    "end_year": 1993,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1993 » Maine (Assistant Coach – Wide Receivers/Tight Ends)"
+   },
+   {
+    "org": "University of Maine",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach – Defensive Line",
+    "sport": "football",
+    "start_year": 1992,
+    "end_year": 1992,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1992 » Maine (Assistant Coach – Defensive Line)"
+   },
+   {
+    "org": "University of Maine",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach – Assistant Defensive Line",
+    "sport": "football",
+    "start_year": 1991,
+    "end_year": 1991,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1991 » Maine (Assistant Coach – Assistant Defensive Line)"
+   },
+   {
+    "org": "University of Maine",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach – Running Backs",
+    "sport": "football",
+    "start_year": 1990,
+    "end_year": 1990,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1990 » Maine (Assistant Coach – Running Backs)"
+   },
+   {
+    "org": "Boston College",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 1988,
+    "end_year": 1989,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1988-89 » Boston College (Graduate Assistant)"
+   },
+   {
+    "org": "University of Maine",
+    "level": "NCAA D-I FCS",
+    "role": "Player (quarterback)",
+    "sport": "football",
+    "start_year": 1982,
+    "end_year": 1986,
     "as_player": true,
     "years_explicit": false,
-    "evidence": "was a highly recruited quarterback, choosing the University of Maine to play"
+    "evidence": "Playing Experience: Maine (1982-87), Quarterback"
+   },
+   {
+    "org": "Madison Area Memorial High School",
+    "level": "high school",
+    "role": "Player (quarterback)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 1981,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Wilder graduated from Madison Area Memorial High in 1982 and was a highly recruited quarterback"
    }
   ],
-  "notes": "Hired Dec. 3, 2023; first TTU season 2024. ODU tenure spanned FCS and FBS (transition 2013-14); level set to FBS. Bio truncated after Maine playing career; graduation not stated. TTU listed as D-III in bundle header but bio describes FCS play."
+  "notes": "Hired at Tennessee Tech Dec. 3, 2023. ODU hired 2007, first games 2009; ODU split by subdivision: FCS through 2013 (2013 was FBS transition year), C-USA/FBS from 2014. Maine playing span listed 1982-87; seasons set 1982-1986. Master's from Boston College 1990."
  },
  {
   "name": "John Allen",

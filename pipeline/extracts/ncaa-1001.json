@@ -6,51 +6,18 @@
   "bio_url": "https://catawbaathletics.com/sports/football/roster/coaches/tyler-haines/384",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Defiance College",
   "stints": [
    {
-    "org": "Adrian College",
-    "level": "NCAA D-III",
-    "role": "Assistant coach (role not stated)",
+    "org": "Catawba College",
+    "level": "NCAA D-II",
+    "role": "Head Football Coach",
     "sport": "football",
-    "start_year": null,
+    "start_year": 2023,
     "end_year": null,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "Haines also had coaching stints at Division II IUP and Division III Adrian College"
-   },
-   {
-    "org": "Indiana University of Pennsylvania",
-    "level": "NCAA D-II",
-    "role": "Offensive Coordinator",
-    "sport": "football",
-    "start_year": null,
-    "end_year": null,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "He was the Offensive Coordinator at IUP fo"
-   },
-   {
-    "org": "Urbana University",
-    "level": "NCAA D-II",
-    "role": "Head Coach",
-    "sport": "football",
-    "start_year": 2015,
-    "end_year": 2019,
-    "as_player": false,
-    "years_explicit": true,
-    "evidence": "Haines had a five-year stint (2015-19) as the head coach at Division II Urbana University"
-   },
-   {
-    "org": "Baldwin Wallace University",
-    "level": "NCAA D-III",
-    "role": "Defensive Coordinator/Special Teams Coordinator/Linebackers",
-    "sport": "football",
-    "start_year": 2020,
-    "end_year": 2021,
-    "as_player": false,
-    "years_explicit": false,
-    "evidence": "Haines served as the Defensive Coordinator at Baldwin Wallace University for two seasons"
+    "evidence": "Tyler Haines enters his fourth season as Head Football Coach at Catawba College in fall 2026."
    },
    {
     "org": "Shepherd University",
@@ -61,21 +28,65 @@
     "end_year": 2022,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "Offensive Coordinator and Quarterbacks Coach at Shepherd University during the 2022 season"
+    "evidence": "serving as the Offensive Coordinator and Quarterbacks Coach at Shepherd University during the 2022 season"
    },
    {
-    "org": "Catawba College",
-    "level": "NCAA D-II",
-    "role": "Head Football Coach",
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator; Special Teams Coordinator and Linebackers Coach",
     "sport": "football",
-    "start_year": 2023,
-    "end_year": null,
+    "start_year": 2020,
+    "end_year": 2021,
     "as_player": false,
     "years_explicit": false,
-    "evidence": "Tyler Haines enters his fourth season as Head Football Coach at Catawba College in fall 2026"
+    "evidence": "Haines served as the Defensive Coordinator at Baldwin Wallace University for two seasons"
+   },
+   {
+    "org": "Urbana University",
+    "level": "NCAA D-II",
+    "role": "Head coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Haines had a five-year stint (2015-19) as the head coach at Division II Urbana University"
+   },
+   {
+    "org": "Indiana University of Pennsylvania",
+    "level": "NCAA D-II",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He was the Offensive Coordinator at IUP for two seasons and helped lead the team to a 9-2 record in 2013"
+   },
+   {
+    "org": "Adrian College",
+    "level": "NCAA D-III",
+    "role": "several coaching roles; Assistant Head Coach (2011-12); Offensive Coordinator (final three seasons)",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Haines held several coaching roles at Adrian College from 2008-12"
+   },
+   {
+    "org": "Defiance College",
+    "level": "NCAA D-III",
+    "role": "linebacker",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He was a three-year letter winner at Defiance, a two-time team captain"
    }
   ],
-  "notes": "Bio truncated mid-sentence about IUP. Baldwin Wallace years derived (two seasons prior to 2022). Bundle header says D-III; Catawba plays D-II (SAC)."
+  "notes": "Graduated Defiance College 2006. Baldwin Wallace years (2020-21) inferred from two seasons prior to 2022; IUP second season assumed 2014 (between Adrian 2012 and Urbana 2015)."
  },
  {
   "name": "Jordan Softcheck",

@@ -362,18 +362,18 @@
   "bio_url": "https://goleathernecks.com/sports/football/roster/coaches/joshua-caraway/2887",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Freed-Hardeman University",
   "stints": [
    {
     "org": "Western Illinois University",
     "level": "NCAA D-I FCS",
-    "role": "Special Teams Coordinator, Tight Ends Coach, and Recruiting Coordinator",
+    "role": "Special Teams Coordinator / Tight Ends Coach / Recruiting Coordinator",
     "sport": "football",
     "start_year": 2024,
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "In his first year on staff, WIU football won more games in 2024"
+    "evidence": "2024 - Current – Western Illinois (ST Coordinator | TE | Recruiting Coordinator)"
    },
    {
     "org": "Liberty University",
@@ -389,16 +389,60 @@
    {
     "org": "Coastal Carolina University",
     "level": "NCAA D-I FBS",
-    "role": "Special Teams Analyst and Offensive Assistant",
+    "role": "Special Teams Analyst / Offensive Assistant",
     "sport": "football",
     "start_year": 2017,
     "end_year": 2022,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "served on the staff at Coastal Carolina for six seasons as the special teams analyst and as an offensive assistant (2017-22)"
+    "evidence": "2017-22 – Coastal Carolina (Special Teams Analyst | Offensive Analyst)"
+   },
+   {
+    "org": "Midland University",
+    "level": "NAIA",
+    "role": "Graduate Assistant (defensive line, special teams)",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2015-16 – Midland University (Graduate Assistant)"
+   },
+   {
+    "org": "Brighton High School (TN)",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2012-14 – Brighton High School (TN) (Assistant Coach)"
+   },
+   {
+    "org": "Chester County High School (TN)",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "His first year of coaching was in 2011 at Chester County High School in Henderson, TN"
+   },
+   {
+    "org": "Maryville High School (TN)",
+    "level": "high school",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Caraway, who was a prep three-time state champion at Maryville High School in Maryville, TN"
    }
   ],
-  "notes": "Bio text truncated."
+  "notes": "Bachelor's degrees from Freed-Hardeman University 2011; master's from Midland University 2016. No college playing career stated."
  },
  {
   "name": "Elven  Walker IV",

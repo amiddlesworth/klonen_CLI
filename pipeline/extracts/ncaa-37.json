@@ -2,7 +2,7 @@
  {
   "name": "Alex Golesh",
   "program_id": "ncaa-37",
-  "current_title": "Head Coach",
+  "current_title": "Alex Golesh Alex Golesh Twitter Opens in a new window",
   "bio_url": "https://auburntigers.com/sports/football/roster/season/2026/staff/alex-golesh",
   "exclude": false,
   "bio_quality": "full",
@@ -17,12 +17,12 @@
     "end_year": 2005,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "2004-05 Ohio State, Student Assistant"
+    "evidence": "began his coaching career as a student assistant at Ohio State from 2004-05"
    },
    {
     "org": "Northern Illinois University",
     "level": "NCAA D-I FBS",
-    "role": "Graduate Assistant",
+    "role": "Graduate Assistant (defense)",
     "sport": "football",
     "start_year": 2006,
     "end_year": 2007,
@@ -33,7 +33,7 @@
    {
     "org": "Oklahoma State University",
     "level": "NCAA D-I FBS",
-    "role": "Graduate Assistant",
+    "role": "Graduate Assistant (defense)",
     "sport": "football",
     "start_year": 2008,
     "end_year": 2008,
@@ -141,7 +141,7 @@
     "evidence": "2026-present Auburn, Head Coach"
    }
   ],
-  "notes": "BIO header title field was garbled (name + 'Twitter Opens in a new window'); current_title taken from the Position line in the bio. Bundle header lists Auburn as NCAA Division III; Auburn is an SEC (FBS) program, so FBS used."
+  "notes": "Header title field is scraped junk; bio states Position: Head Coach. Named Auburn head coach Nov. 30, 2025."
  },
  {
   "name": "Kodi Burns",

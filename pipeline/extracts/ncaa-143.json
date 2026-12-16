@@ -6,18 +6,18 @@
   "bio_url": "https://clariongoldeneagles.com/sports/football/roster/coaches/raymond-monica/2124",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "University of North Alabama",
   "stints": [
    {
-    "org": "Clarion University (PennWest Clarion)",
+    "org": "PennWest Clarion",
     "level": "NCAA D-II",
-    "role": "Head Coach",
+    "role": "Head Football Coach",
     "sport": "football",
     "start_year": 2022,
     "end_year": null,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "became the 14th coach in Golden Eagle history on Feb. 17, 2022"
+    "evidence": "became the 14th coach in Golden Eagle history on Feb. 17, 2022."
    },
    {
     "org": "Southeastern Louisiana University",
@@ -36,7 +36,7 @@
     "role": "Assistant Coach",
     "sport": "football",
     "start_year": 2019,
-    "end_year": 2021,
+    "end_year": 2020,
     "as_player": false,
     "years_explicit": true,
     "evidence": "Monica was an assistant coach at Southeastern Louisiana from 2019-21"
@@ -49,8 +49,8 @@
     "start_year": 2013,
     "end_year": 2018,
     "as_player": false,
-    "years_explicit": false,
-    "evidence": "Monica spent six seasons as the head coach at Arkansas Tech"
+    "years_explicit": true,
+    "evidence": "Arkansas Tech Record: 34-24 (.500) - Six Seasons"
    },
    {
     "org": "Kutztown University",
@@ -66,16 +66,27 @@
    {
     "org": "Temple University",
     "level": "NCAA D-I FBS",
-    "role": "Defensive Coordinator and Assistant Head Coach",
+    "role": "Defensive Coordinator/Assistant Head Coach",
     "sport": "football",
     "start_year": 1997,
     "end_year": 2005,
     "as_player": false,
     "years_explicit": true,
-    "evidence": "a distinguished tenure at Temple from 1997-2005. Serving as defensive coordinator and assistant head coach"
+    "evidence": "Monica earned his first shot at being a head coach after a distinguished tenure at Temple from 1997-2005."
+   },
+   {
+    "org": "University of North Alabama",
+    "level": "NCAA D-II",
+    "role": "Student Assistant / Assistant Coach / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 1989,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Monica was a fixture on the staff at North Alabama from 1989-1997"
    }
   ],
-  "notes": "Bundle header lists Clarion as NCAA Division III; bio text places it in the PSAC / Division II, so D-II used. Arkansas Tech six seasons inferred as 2013-18 (between Kutztown 2012 and SELA 2019). Alma mater not stated."
+  "notes": "Arkansas Tech years from year-by-year table (2013-2018). Associate's degree from Northeast Mississippi Community College 1987; B.S. from North Alabama 1990. No playing career stated."
  },
  {
   "name": "Josh Hager",
