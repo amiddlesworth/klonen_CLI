@@ -95,6 +95,15 @@ def test_site_chrome_not_staff():
     assert [(r["name"], r["title"]) for r in rows] == [("Jay Foster", "Head Coach")], rows
 
 
+def test_wmt_card_title_is_position_not_name():
+    html = """<ul><li class="roster-list-item"><a href="/sports/football/roster/season/2017/staff/luke-fickell"><img alt="Luke Fickell"></a>
+    <div class="roster-list-item__info"><h3><a href="/sports/football/roster/season/2017/staff/luke-fickell" class="roster-list-item__title">Luke Fickell</a></h3>
+    <div class="roster-list-item__profile-fields"><strong class="roster-list-item__profile-field--position">Head Coach</strong></div></div></li>
+    <li class="roster-list-item"><div><h3><a href="/sports/football/roster/season/2017/staff/no-title" class="roster-list-item__title">No Title</a></h3></div></li></ul>"""
+    rows = S.parse_season_staff(html, "https://goteam.com/sports/football/roster/season/2017")
+    assert [(r["name"], r["title"]) for r in rows] == [("Luke Fickell", "Head Coach"), ("No Title", "")], rows
+
+
 def test_wmt_and_nextgen_links():
     html = """<div><a href="/sports/m-footbl/roster/season/2019-20/staff/jane-doe">Jane Doe</a><span class="position">Head Coach</span></div>
     <div><a href="/sports/m-footbl/roster/season/2019-20/player/joe-player">Joe Player</a><span class="position">QB</span></div>

@@ -39,6 +39,9 @@ export function FeedJobCard({ job }: { job: FeedJob }) {
           source: job.source,
           isDemo: job.isDemo,
           location: job.location,
+          postedAt: job.postedAt,
+          postedAtKnown: job.postedAtKnown,
+          closesAt: job.closesAt,
           org: job.org,
         }}
         href={`/jobs/${job.id}`}

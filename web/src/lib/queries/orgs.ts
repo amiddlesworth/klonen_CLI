@@ -1,4 +1,5 @@
 import "server-only";
+import { jobOpenNow } from "./jobs-open";
 import { and, asc, desc, eq, ilike, ne, or, sql } from "drizzle-orm";
 import { db } from "@/db";
 import { jobs, organizations, people, tenures } from "@/db/schema";
@@ -82,7 +83,7 @@ export async function getAlumni(orgId: string, limit = 60) {
 }
 
 export async function getOrgJobs(orgId: string) {
-  return db.select().from(jobs).where(and(eq(jobs.orgId, orgId), eq(jobs.status, "open"), await visibleJobs())).orderBy(desc(jobs.postedAt));
+  return db.select().from(jobs).where(and(eq(jobs.orgId, orgId), jobOpenNow, await visibleJobs())).orderBy(desc(jobs.postedAt));
 }
 
 /** Escapes LIKE wildcards in user input (backslash is Postgres' default LIKE escape). */

@@ -6,11 +6,12 @@ import { conferenceShort } from "@/lib/format";
 import { toJobCard, type JobCardData } from "./feed";
 import { conferenceKey } from "./orgs";
 import { visibleJobs } from "@/lib/demo-scope";
+import { jobOpenNow } from "./jobs-open";
 
 export type JobFilters = { roleGroup?: string; state?: string; conference?: string; q?: string };
 
 export async function listJobs(f: JobFilters = {}): Promise<JobCardData[]> {
-  const where: SQL[] = [eq(jobs.status, "open"), await visibleJobs()];
+  const where: SQL[] = [jobOpenNow, await visibleJobs()];
   if (f.roleGroup) where.push(sql`${jobs.roleGroup} = ${f.roleGroup}`);
   if (f.state) where.push(eq(organizations.state, f.state));
   // Footnote markers never split a conference: "NACC" (or "NACC[g]") matches every NACC program.

@@ -11,8 +11,8 @@ import { jobsCount } from "./text";
 type Job = Awaited<ReturnType<typeof getProgramJobs>>[number];
 
 /**
- * Jobs tab (§8.6): the shared JobCard rows (Save + View job, Sample or Demo listing chip first,
- * salary line) in one card, split by dividers, so a job looks the same here as on /jobs and in the feed. Empty: "No open
+ * Jobs tab (§8.6): the shared JobCard rows (Save + View job, Demo listing chip first, the
+ * careers-site line on postings read from the school's site, salary and dates line) in one card, split by dividers, so a job looks the same here as on /jobs and in the feed. Empty: "No open
  * jobs at {Program}." with a secondary "Set a job alert" (the program's own athletic director posts
  * from the header instead).
  */
@@ -20,7 +20,7 @@ export async function JobsTab({ org, canPost, userId }: { org: ProgramOrg; canPo
   const jobs = await getProgramJobs(org.id);
   const alertOn = !jobs.length && !canPost && (await getJobAlertOrgIds(userId)).includes(org.id);
   const kinds = new Set(jobs.map((j) => listingKind(j)));
-  // "2 sample listings" / "1 demo listing" when every open job is one kind of non-real listing.
+  // "1 demo listing" when every open job was posted from the demo account.
   const onlyKind = kinds.size === 1 ? [...kinds][0] : null;
   return (
     <Card padding="main" aria-labelledby="jobs-title">
@@ -68,6 +68,9 @@ function toJobCard(j: Job, org: ProgramOrg): JobCardJob {
     salaryMin: j.salaryMin,
     salaryMax: j.salaryMax,
     postedAt: j.postedAt,
+    postedAtKnown: j.postedAtKnown,
+    closesAt: j.closesAt,
+    salaryUnit: j.salaryUnit,
     source: j.source,
     isDemo: j.isDemo,
     location: j.location,

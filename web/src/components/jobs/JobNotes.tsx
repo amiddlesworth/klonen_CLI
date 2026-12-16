@@ -1,12 +1,20 @@
 import type { ReactNode } from "react";
-import { Info, Lock } from "lucide-react";
+import { Globe, Info, Lock } from "lucide-react";
 import { SampleChip } from "@/components/ui/Chip";
 import { Icon } from "@/components/ui/Icon";
 import { TextLink } from "@/components/ui/TextLink";
-import { isOpenJob } from "./labels";
+import { isAggregatedJob, isOpenJob, programName, shortDate } from "./labels";
 
 type JobNotesProps = {
-  job: { source: string; isDemo: boolean; status: string; org: { shortName: string } };
+  job: {
+    source: string;
+    isDemo: boolean;
+    status: string;
+    closesAt?: Date | null;
+    sourceUrl?: string | null;
+    fetchedAt?: Date | null;
+    org: { shortName: string; name?: string | null };
+  };
   /** The signed-in athletic director posted this listing (or it is their program's). */
   owner: boolean;
 };
@@ -26,8 +34,9 @@ function Band({ icon, children, action }: { icon?: ReactNode; children: ReactNod
 
 /**
  * Full-width --surface-2 bands at the bottom of the job header card (§5.3 "1-band"): whether the
- * listing still takes applications, then whose listing it is. A seeded sample says so here, next to
- * the header's dashed chip, rather than as a stray line inside the description. The owner sees one
+ * listing still takes applications, then whose listing it is. A posting read from a school's careers
+ * site says where it came from and when it was read, and links to the official posting, which holds
+ * the description and the application. A demo post says it is not a real opening. The owner sees one
  * band, "Your listing" with the Demo chip (the owner view is labeled Demo), which also says when it
  * is closed, and a link to post another.
  */
@@ -62,9 +71,19 @@ export function JobNotes({ job, owner }: JobNotesProps) {
             </>
           )}
         </Band>
-      ) : job.source === "sample" ? (
-        <Band icon={info}>
-          This is a sample listing created for the demo. It is not a real opening.
+      ) : isAggregatedJob(job) ? (
+        <Band
+          icon={<Icon icon={Globe} size={16} className="mt-0.5 text-fg-2" />}
+          action={
+            job.sourceUrl ? (
+              <TextLink href={job.sourceUrl} target24 className="text-small">
+                View the official posting
+              </TextLink>
+            ) : undefined
+          }
+        >
+          Listed on the {programName(job.org)} careers site
+          {job.fetchedAt ? <> (checked {shortDate(job.fetchedAt)})</> : null}. The description and the application are on the official posting.
         </Band>
       ) : job.isDemo ? (
         <Band icon={info}>

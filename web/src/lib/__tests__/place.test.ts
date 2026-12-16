@@ -43,9 +43,9 @@ describe("job meta line", () => {
     expect(jobSublineParts({ employmentType: "Full-time", location: "Forest Grove, OR", org }, { type: false })).toEqual(["Pacific (OR)", "Forest Grove, OR", "NWC"]);
   });
 
-  it("labels seeded samples and demo posts apart", () => {
-    expect(listingKind({ source: "sample", isDemo: true })).toBe("sample");
+  it("labels demo posts and nothing real", () => {
     expect(listingKind({ source: "native", isDemo: true })).toBe("demo");
     expect(listingKind({ source: "native", isDemo: false })).toBeNull();
+    expect(listingKind({ source: "aggregated", isDemo: false })).toBeNull();
   });
 });

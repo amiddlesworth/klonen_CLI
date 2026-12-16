@@ -3,11 +3,12 @@ import { cache } from "react";
 import { and, asc, count, eq, gte, inArray, ne, or, sql, type SQL } from "drizzle-orm";
 import { db } from "@/db";
 import { jobs, organizations, people, shortlists, tenures, treeEdges } from "@/db/schema";
-import { JOB_ROLE_GROUPS, type JobRoleGroup } from "@/components/jobs/labels";
+import { JOB_ROLE_GROUPS, hasRealPostedAt, type JobRoleGroup } from "@/components/jobs/labels";
 import { conferenceKey, escapeLike } from "./orgs";
 import { personSummaryCols, toSummary, type PersonSummary } from "./people";
 import { getProgramAlumni, getProgramPlayers, type AlumniEntry } from "./program";
 import { visibleJobs, visibleShortlists } from "@/lib/demo-scope";
+import { jobOpenNow } from "./jobs-open";
 
 /** Header and tab counts of the program page, reused for the job rail so both show the same numbers. */
 export { getProgramCounts, type ProgramCounts } from "./program";
@@ -44,20 +45,33 @@ export type JobListItem = {
   employmentType: string;
   salaryMin: number | null;
   salaryMax: number | null;
+  /** Real for native listings and for aggregated ones with postedAtKnown; otherwise only an ordering key. */
   postedAt: Date;
+  /** False when an aggregated posting's site lists no posted date. */
+  postedAtKnown: boolean;
+  /** The school's closing date (aggregated) or the listing's end (native); null when none is posted. */
+  closesAt: Date | null;
   source: "sample" | "native" | "aggregated";
   isDemo: boolean;
-  /** "City, ST" as posted (native listings), or the state alone (samples); null when unknown. */
+  /** "City, ST" as posted; null when unknown. */
   location: string | null;
+  /** Pay period of salaryMin/Max: "year", "month" or "hour" (null: yearly or no pay posted). */
+  salaryUnit: string | null;
   /** The demo account that posted it (null for seeded listings): decides the owner view. */
   createdByUserId: string | null;
   org: JobOrg;
 };
 
 export type JobDetail = JobListItem & {
+  /** Empty for aggregated postings: their description stays on the school's site. */
   description: string;
+  /** The official posting (aggregated): Apply opens it. */
   sourceUrl: string | null;
   status: string;
+  /** Aggregated postings: the school's posting ID, the careers platform and when it was read. */
+  postingId: string | null;
+  platform: string | null;
+  fetchedAt: Date | null;
 };
 
 /** Filters from the URL. Each list is OR'ed inside the group; groups are AND'ed. */
@@ -108,9 +122,12 @@ const listCols = {
   salaryMin: jobs.salaryMin,
   salaryMax: jobs.salaryMax,
   postedAt: jobs.postedAt,
+  postedAtKnown: jobs.postedAtKnown,
+  closesAt: jobs.closesAt,
   source: jobs.source,
   isDemo: jobs.isDemo,
   location: jobs.location,
+  salaryUnit: jobs.salaryUnit,
   createdByUserId: jobs.createdByUserId,
   org: orgCols,
 };
@@ -119,7 +136,7 @@ const listCols = {
 const confClean = conferenceKey;
 
 function whereFor(f: JobsFilter, skip?: "roles" | "states" | "conferences"): SQL | undefined {
-  const where: SQL[] = [eq(jobs.status, "open")];
+  const where: SQL[] = [jobOpenNow];
   const roles = f.roles.filter((r): r is JobRoleGroup => (JOB_ROLE_GROUPS as readonly string[]).includes(r));
   if (skip !== "roles" && roles.length) where.push(inArray(jobs.roleGroup, roles));
   if (skip !== "states" && f.states.length) where.push(inArray(organizations.state, f.states));
@@ -141,13 +158,14 @@ function whereFor(f: JobsFilter, skip?: "roles" | "states" | "conferences"): SQL
 }
 
 /**
- * List order. Only listings someone posted (source "native") carry a real posted_at, so they come
- * first, newest first. Seeded sample listings have invented timestamps (§11 rule 6), so they never
- * sort by them: they follow in a stable order, most senior role group first, then program and title.
+ * Listings with a real posted date (posted on the network, or a careers-site posting that lists its
+ * date) newest first. The rest (a posting whose site lists no date) follow in a stable order, most
+ * senior role group first, then program and title: their posted_at is only the time it was read.
  */
+const realPosted = sql`(${jobs.source} = 'native' or (${jobs.source} = 'aggregated' and ${jobs.postedAtKnown}))`;
 const listOrder = [
-  sql`case when ${jobs.source} = 'native' then 0 else 1 end`,
-  sql`case when ${jobs.source} = 'native' then ${jobs.postedAt} end desc nulls last`,
+  sql`case when ${realPosted} then 0 else 1 end`,
+  sql`case when ${realPosted} then ${jobs.postedAt} end desc nulls last`,
   sql`case ${jobs.roleGroup} when 'head_coach' then 0 when 'coordinator' then 1 when 'position_coach' then 2 when 'ga_analyst' then 3 else 4 end`,
   asc(organizations.shortName),
   asc(jobs.title),
@@ -155,17 +173,15 @@ const listOrder = [
 ];
 
 /**
- * One page of open jobs matching the filters (posted listings newest first, then samples), with the
- * total, the seeded sample listings and the listings posted from the demo accounts (each labeled on
- * its record: "Sample listing" / "Demo listing").
+ * One page of open jobs matching the filters (dated listings newest first), with the total and how
+ * many were posted from the demo accounts (each labeled "Demo listing" on its record).
  */
-export async function searchJobs(f: JobsFilter, page = 1): Promise<{ jobs: JobListItem[]; total: number; samples: number; demos: number; page: number; totalPages: number }> {
+export async function searchJobs(f: JobsFilter, page = 1): Promise<{ jobs: JobListItem[]; total: number; demos: number; page: number; totalPages: number }> {
   const where = and(whereFor(f), await visibleJobs());
   const [totals] = await db
     .select({
       total: count(),
-      samples: sql<number>`count(*) filter (where ${jobs.source} = 'sample')::int`,
-      demos: sql<number>`count(*) filter (where ${jobs.isDemo} and ${jobs.source} <> 'sample')::int`,
+      demos: sql<number>`count(*) filter (where ${jobs.isDemo})::int`,
     })
     .from(jobs)
     .innerJoin(organizations, eq(organizations.id, jobs.orgId))
@@ -181,7 +197,7 @@ export async function searchJobs(f: JobsFilter, page = 1): Promise<{ jobs: JobLi
     .orderBy(...listOrder)
     .limit(JOBS_PAGE_SIZE)
     .offset((p - 1) * JOBS_PAGE_SIZE);
-  return { jobs: rows, total, samples: totals?.samples ?? 0, demos: totals?.demos ?? 0, page: p, totalPages };
+  return { jobs: rows, total, demos: totals?.demos ?? 0, page: p, totalPages };
 }
 
 export type FacetOption = { value: string; label: string; count: number };
@@ -236,6 +252,9 @@ export const getJobDetail = cache(async (id: number): Promise<JobDetail | null> 
       description: jobs.description,
       sourceUrl: jobs.sourceUrl,
       status: jobs.status,
+      postingId: jobs.postingId,
+      platform: jobs.platform,
+      fetchedAt: jobs.fetchedAt,
     })
     .from(jobs)
     .innerJoin(organizations, eq(organizations.id, jobs.orgId))
@@ -327,15 +346,15 @@ function titleTokens(title: string): Set<string> {
 /**
  * Up to `limit` other open jobs like this one: the same role group and unit first, then the same
  * role group, then the same unit; within a tier, more title words in common first ("Linebackers
- * Coach / Recruiting Coordinator" finds its twins), then posted listings by their real date, then a
- * stable order (sample timestamps are invented, so they never rank).
+ * Coach / Recruiting Coordinator" finds its twins), then listings by their real posted date, then a
+ * stable order (a posting whose site lists no date never ranks by the time it was read).
  */
 export async function getSimilarJobs(job: Pick<JobDetail, "id" | "roleGroup" | "unit" | "title">, limit = 3): Promise<JobListItem[]> {
   const rows = await db
     .select(listCols)
     .from(jobs)
     .innerJoin(organizations, eq(organizations.id, jobs.orgId))
-    .where(and(eq(jobs.status, "open"), ne(jobs.id, job.id), or(sql`${jobs.roleGroup} = ${job.roleGroup}`, job.unit ? sql`${jobs.unit} = ${job.unit}` : sql`false`), await visibleJobs()))
+    .where(and(jobOpenNow, ne(jobs.id, job.id), or(sql`${jobs.roleGroup} = ${job.roleGroup}`, job.unit ? sql`${jobs.unit} = ${job.unit}` : sql`false`), await visibleJobs()))
     .limit(200);
   const mine = titleTokens(job.title);
   const scored = rows.map((j) => {
@@ -344,7 +363,7 @@ export async function getSimilarJobs(job: Pick<JobDetail, "id" | "roleGroup" | "
     const tier = sameRole && sameUnit ? 0 : sameRole ? 1 : 2;
     let overlap = 0;
     for (const w of titleTokens(j.title)) if (mine.has(w)) overlap++;
-    return { j, tier, overlap, posted: j.source === "native" ? j.postedAt.getTime() : -1 };
+    return { j, tier, overlap, posted: hasRealPostedAt(j) ? j.postedAt.getTime() : -1 };
   });
   scored.sort(
     (a, b) =>

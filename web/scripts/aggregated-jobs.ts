@@ -93,6 +93,12 @@ export function pay(p: Pick<AggregatedPosting, "salary_min" | "salary_max" | "sa
   return { salaryMin: min, salaryMax: max, salaryUnit: unit };
 }
 
+/** "Memphis, TN, United States" -> "Memphis, TN": the country adds nothing and breaks "City, ST" parsing. */
+export function cleanLocation(raw: string | null): string | null {
+  const s = (raw ?? "").replace(/,\s*(United States( of America)?|USA|US)\s*$/i, "").trim();
+  return s || null;
+}
+
 function slugify(s: string): string {
   return s
     .toLowerCase()
@@ -119,7 +125,8 @@ export function toAggregatedJobs(postings: AggregatedPosting[], orgs: Org[]): { 
       skipped.push(`${label} (incomplete)`);
       continue;
     }
-    let orgId = p.org_id && orgIds.has(p.org_id) ? p.org_id : null;
+    // The pipeline's organizations id, else the registry program id (the dataset uses registry ids for most programs).
+    let orgId = [p.org_id, p.program_id].find((id): id is string => !!id && orgIds.has(id)) ?? null;
     if (!orgId) {
       if (!p.org_name) {
         skipped.push(`${label} (unknown program)`);
@@ -155,7 +162,7 @@ export function toAggregatedJobs(postings: AggregatedPosting[], orgs: Org[]): { 
       roleGroup,
       unit: unitFromTitle(p.title, roleGroup),
       description: "",
-      location: p.location?.trim() || null,
+      location: cleanLocation(p.location),
       employmentType: employmentType(p.employment_type),
       ...pay(p),
       postedAt: posted ?? fetchedAt,

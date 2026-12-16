@@ -1,5 +1,5 @@
 import Link from "next/link";
-import type { ReactNode } from "react";
+import { Fragment, type ReactNode } from "react";
 import { Bookmark, Briefcase } from "lucide-react";
 import { LevelBadge } from "@/components/data/Badges";
 import { Avatar } from "@/components/ui/Avatar";
@@ -8,8 +8,8 @@ import { Chip } from "@/components/ui/Chip";
 import { Icon } from "@/components/ui/Icon";
 import { OrgMark } from "@/components/ui/OrgMark";
 import { cn } from "@/lib/cn";
-import { conferenceShort, salaryRange } from "@/lib/format";
-import { LISTING_SEASON, hasRealPostedAt, jobPlace, postedLabel, postedTitle, roleGroupLabel } from "./labels";
+import { conferenceShort } from "@/lib/format";
+import { careersSiteLabel, closesLabel, hasRealPostedAt, isAggregatedJob, jobPlace, jobSalary, postedLabel, postedTitle, roleGroupLabel } from "./labels";
 import { ListingChip } from "./ListingChip";
 import { PlaceLine } from "./PlaceLine";
 import { SaveJobButton } from "./SaveJobButton";
@@ -23,6 +23,12 @@ export type JobCardJob = {
   salaryMin?: number | null;
   salaryMax?: number | null;
   postedAt?: Date | null;
+  /** False when a careers-site posting lists no posted date (postedAt is then only when it was read). */
+  postedAtKnown?: boolean;
+  /** Closing date as posted (careers-site postings) or the listing's end. */
+  closesAt?: Date | null;
+  /** Pay period of salaryMin/Max ("year", "month", "hour"). */
+  salaryUnit?: string | null;
   source: string;
   isDemo: boolean;
   /** Posted "City, ST" (optional; falls back to the program's place). */
@@ -74,6 +80,44 @@ type JobCardProps = {
   className?: string;
 };
 
+/**
+ * Salary, when it was posted and when it closes: "$90K · Posted Dec 15 · Closes Dec 18". Only a real
+ * posted date shows (§6.3, §11 rule 6); a careers-site posting whose site lists none reads "Posted
+ * date not listed". In the feed it appears for careers-site postings only, whose dates come from the school.
+ */
+function DatesLine({ job, salary, owner }: { job: JobCardJob; salary: string | null; owner?: boolean }) {
+  const items: ReactNode[] = [];
+  if (salary) items.push(<span className="num font-medium text-fg-2">{salary}</span>);
+  if (hasRealPostedAt(job)) {
+    items.push(
+      <time dateTime={job.postedAt.toISOString()} title={postedTitle(job.postedAt)}>
+        {postedLabel(job.postedAt, undefined, job.source)}
+      </time>,
+    );
+  } else if (isAggregatedJob(job)) {
+    items.push(<span>Posted date not listed</span>);
+  }
+  if (job.closesAt) {
+    items.push(
+      <time dateTime={job.closesAt.toISOString().slice(0, 10)} title={postedTitle(job.closesAt)}>
+        {closesLabel(job.closesAt)}
+      </time>,
+    );
+  }
+  if (owner) items.push(<span className="font-medium text-fg-2">Your listing</span>);
+  if (!items.length) return null;
+  return (
+    <p className="mt-2 flex flex-wrap gap-x-1.5 text-caption text-fg-3">
+      {items.map((node, i) => (
+        <Fragment key={i}>
+          {i > 0 && <span aria-hidden="true">·</span>}
+          {node}
+        </Fragment>
+      ))}
+    </p>
+  );
+}
+
 function Proof({ proof }: { proof: JobProof }) {
   return (
     <div className="mt-3 flex items-center gap-2 text-caption text-fg-2">
@@ -90,8 +134,9 @@ function Proof({ proof }: { proof: JobProof }) {
 /**
  * JobCard (§8.5, §8.9, §8.13), the one card every job list uses: the feed, /jobs, the program Jobs
  * tab and the post-job preview (which therefore shows it exactly as the feed will). Org tile 40,
- * title 15/600 (linked), "{short name} · {City, ST} · {Conf} · {type}" 13 --fg-2, chips (the dashed
- * Sample listing or Demo listing first, then role group and division), optional network proof.
+ * title 15/600 (linked), "{short name} · {City, ST} · {Conf} · {type}" 13 --fg-2, for a posting read
+ * from a school's careers site "From {School} careers site", chips (the dashed Demo listing first,
+ * then role group and division), the dates line, optional network proof.
  *
  * The arrangement follows the card's own width, not the viewport: wide (content 32rem and up, a
  * card about 34rem across), Save and View job sit top-right; narrow, they become a row under the
@@ -102,7 +147,8 @@ export function JobCard({ job, layout = "list", href, selectHref, selected, meta
   const H = headingLevel;
   const Root = layout === "feed" || preview ? "div" : "article";
   const split = layout === "list" && !!selectHref && !preview;
-  const salary = salaryRange(job.salaryMin ?? null, job.salaryMax ?? null);
+  const salary = jobSalary(job.salaryMin, job.salaryMax, job.salaryUnit);
+  const aggregated = isAggregatedJob(job);
   const conf = conferenceShort(job.org.conferenceAbbr);
   const place = jobPlace(job);
   const titleCls = "target-24 underline-offset-2 hover:underline";
@@ -140,7 +186,8 @@ export function JobCard({ job, layout = "list", href, selectHref, selected, meta
           },
         ]
       : []),
-    job.employmentType,
+    // A careers-site posting may not say (""): the line then ends at the conference.
+    ...(job.employmentType ? [job.employmentType] : []),
   ];
 
   // Narrow: View job first and flexing, then Save. Wide: Save, then View job.
@@ -182,31 +229,13 @@ export function JobCard({ job, layout = "list", href, selectHref, selected, meta
           <p className="mt-0.5 text-small text-fg-2">
             <PlaceLine parts={parts} />
           </p>
+          {aggregated && <p className="mt-0.5 text-caption text-fg-3">{careersSiteLabel(job.org)}</p>}
           <div className="mt-2.5 flex flex-wrap gap-1.5">
             <ListingChip job={job} />
             {job.roleGroup && <Chip>{roleGroupLabel(job.roleGroup)}</Chip>}
             <LevelBadge level={job.org.level} />
           </div>
-          {layout === "list" && (
-            <p className="mt-2 flex flex-wrap gap-x-1.5 text-caption text-fg-3">
-              {salary && <span className="num font-medium text-fg-2">{salary}</span>}
-              {salary && <span aria-hidden="true">·</span>}
-              {/* Only a posted listing has a real time; samples read "2026 season" (§6.3, §11 rule 6). */}
-              {job.postedAt && hasRealPostedAt({ source: job.source, postedAt: job.postedAt }) ? (
-                <time dateTime={job.postedAt.toISOString()} title={postedTitle(job.postedAt)}>
-                  {postedLabel(job.postedAt)}
-                </time>
-              ) : (
-                <span className="num">{LISTING_SEASON}</span>
-              )}
-              {owner && (
-                <>
-                  <span aria-hidden="true">·</span>
-                  <span className="font-medium text-fg-2">Your listing</span>
-                </>
-              )}
-            </p>
-          )}
+          {(layout === "list" || aggregated) && <DatesLine job={job} salary={salary} owner={owner} />}
           {proof && proof.people.length > 0 && <Proof proof={proof} />}
         </div>
         <div

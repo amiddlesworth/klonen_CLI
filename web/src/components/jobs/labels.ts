@@ -1,5 +1,4 @@
-import { CURRENT_SEASON } from "@/lib/brand";
-import { ROLE_GROUP_LABEL, conferenceShort, parsePlace, placeLong, timeAgo, type RoleGroup } from "@/lib/format";
+import { ROLE_GROUP_LABEL, conferenceShort, parsePlace, placeLong, salaryRange, timeAgo, type RoleGroup } from "@/lib/format";
 
 /* Plain helpers shared by the jobs pages and components (safe on server and client). */
 
@@ -25,29 +24,68 @@ export function roleGroupLabel(v: string | null | undefined): string {
   return (v && ROLE_GROUP_LABEL[v as RoleGroup]) || "Other";
 }
 
-/** The listing still takes applications (a closed listing keeps its page, marked closed). */
-export function isOpenJob(j: { status?: string | null }): boolean {
-  return (j.status ?? "open") === "open";
+/** "2026-12-18" for a stored date (UTC), so a closing date compares by calendar day. */
+function dayKey(d: Date): string {
+  return d.toISOString().slice(0, 10);
 }
 
 /**
- * A job that is not a real opening: seeded sample listings and listings posted from the demo
- * accounts. Counts and aggregates use this ("3 sample jobs"); each record names its kind with
- * listingKind() (§6.4: "Sample listing" for seeded samples, "Demo listing" for demo posts).
+ * The listing still takes applications: status open and its closing date, if any, not yet past (the
+ * same rule as lib/queries/jobs-open.ts). A closed listing keeps its page, marked closed.
  */
-export function isSampleJob(j: { isDemo: boolean; source: string }): boolean {
-  return j.isDemo || j.source === "sample";
+export function isOpenJob(j: { status?: string | null; closesAt?: Date | null }, now = new Date()): boolean {
+  if ((j.status ?? "open") !== "open") return false;
+  return !j.closesAt || dayKey(j.closesAt) >= dayKey(now);
 }
 
-export type ListingKind = "sample" | "demo";
+export type ListingKind = "demo";
 
-/** "sample": seeded sample listing; "demo": posted from the athletic director demo account; null: a real listing. */
+/** "demo": posted from the athletic director demo account (§6.4 "Demo listing"); null: a real listing. */
 export function listingKind(j: { isDemo: boolean; source: string }): ListingKind | null {
-  if (j.source === "sample") return "sample";
   return j.isDemo ? "demo" : null;
 }
 
-export const LISTING_LABEL: Record<ListingKind, string> = { sample: "Sample listing", demo: "Demo listing" };
+export const LISTING_LABEL: Record<ListingKind, string> = { demo: "Demo listing" };
+
+/**
+ * A posting read from the school's own careers site (pipeline/jobs.py): a real opening shown with its
+ * facts only. Apply opens the official posting; the description stays on the school's site.
+ */
+export function isAggregatedJob(j: { source: string }): boolean {
+  return j.source === "aggregated";
+}
+
+/** "From Hinds Community College careers site": where an aggregated posting comes from. */
+export function careersSiteLabel(org: { name?: string | null; shortName: string }): string {
+  return `From ${programName(org)} careers site`;
+}
+
+/** "Dec 11" in the current year, "Mar 16, 2027" otherwise (dates stored at UTC midnight). */
+export function shortDate(d: Date, now = new Date()): string {
+  const sameYear = d.getUTCFullYear() === now.getUTCFullYear();
+  return d.toLocaleDateString("en-US", { month: "short", day: "numeric", ...(sameYear ? {} : { year: "numeric" }), timeZone: "UTC" });
+}
+
+/** "Closes Dec 18", or "Closed Dec 18" once the date has passed. */
+export function closesLabel(d: Date, now = new Date()): string {
+  return `${dayKey(d) < dayKey(now) ? "Closed" : "Closes"} ${shortDate(d, now)}`;
+}
+
+/**
+ * Pay as posted, with its period: "$37K–$105K" a year, "$1,500/mo", "$20–$25/hr". Null when none
+ * is posted.
+ */
+export function jobSalary(min: number | null | undefined, max: number | null | undefined, unit?: string | null): string | null {
+  const lo = min ?? null;
+  const hi = max ?? null;
+  if (!lo && !hi) return null;
+  if (unit === "hour" || unit === "month") {
+    const f = (n: number) => `$${n.toLocaleString("en-US")}`;
+    const range = lo && hi && lo !== hi ? `${f(lo)}–${f(hi)}` : f((lo ?? hi)!);
+    return `${range}/${unit === "hour" ? "hr" : "mo"}`;
+  }
+  return lo && hi && lo === hi ? salaryRange(lo, null) : salaryRange(lo, hi);
+}
 
 type SublineJob = {
   employmentType: string;
@@ -96,19 +134,21 @@ export function keepWhole(segment: string): boolean {
 }
 
 /**
- * Only a listing someone posted on the network (source "native") has a real posted time. Seeded
- * sample listings carry invented timestamps, so they never show one (§6.3, §11 rule 6).
+ * A real posted time: a listing posted on the network (source "native"), or a careers-site posting
+ * whose site lists the date (postedAtKnown). For a posting without one, posted_at is only the time it
+ * was read and is never shown as a posted date (§6.3, §11 rule 6).
  */
-export function hasRealPostedAt(j: { source: string; postedAt: Date | null }): j is { source: string; postedAt: Date } {
-  return j.source === "native" && !!j.postedAt;
+export function hasRealPostedAt<T extends { source: string; postedAt?: Date | null; postedAtKnown?: boolean | null }>(j: T): j is T & { postedAt: Date } {
+  if (!j.postedAt) return false;
+  return j.source === "native" || (j.source === "aggregated" && j.postedAtKnown !== false);
 }
 
-/** The season a listing without a real timestamp is shown in: "2026 season". */
-export const LISTING_SEASON = `${CURRENT_SEASON} season`;
-
-/** "Posted 3d ago" from the listing's real timestamp; the full date goes in the <time> title. */
-export function postedLabel(d: Date, now = new Date()): string {
-  return `Posted ${timeAgo(d, now)} ago`;
+/**
+ * "Posted 3d ago" from a network listing's timestamp; "Posted Dec 11" for a careers-site posting,
+ * whose site gives the day only. The full date goes in the <time> title.
+ */
+export function postedLabel(d: Date, now = new Date(), source = "native"): string {
+  return source === "aggregated" ? `Posted ${shortDate(d, now)}` : `Posted ${timeAgo(d, now)} ago`;
 }
 
 export function postedTitle(d: Date): string {

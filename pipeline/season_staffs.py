@@ -119,6 +119,7 @@ def parse_season_staff(html: str, base: str) -> list[dict]:
             parsed = crawl.parse_staff(html, base)
         finally:
             crawl.COACH_LINK = saved
+    _fix_titles(html, base, parsed)
     out, seen = [], set()
     for s in parsed:
         url = s["url"]
@@ -138,6 +139,34 @@ def parse_season_staff(html: str, base: str) -> list[dict]:
         seen.add(key)
         out.append({"name": name, "title": title, "bio_url": url})
     return out
+
+
+def _fix_titles(html: str, base: str, parsed: list[dict]) -> None:
+    """WMT card view: parse_staff takes the card's "__title" element, which is the name link,
+    as the title. Read the card's position field instead; a title equal to the name is dropped."""
+    need = [s for s in parsed if not s.get("title") or s["title"].strip().lower() == (s["name"] or "").strip().lower()]
+    if not need:
+        return
+    soup = BeautifulSoup(html, "html.parser")
+    anchors: dict[str, list] = defaultdict(list)
+    for a in soup.select("a[href]"):
+        anchors[urljoin(base, a["href"]).split("?")[0]].append(a)
+    for s in need:
+        title = ""
+        for a in anchors.get(s["url"], []):
+            node = a
+            for _ in range(6):
+                node = node.find_parent(["li", "div", "article", "tr"])
+                if node is None:
+                    break
+                el = node.select_one('[class*="position"]')
+                text = el.get_text(" ", strip=True) if el else ""
+                if text and text.lower() != (s["name"] or "").strip().lower():
+                    title = text
+                    break
+            if title:
+                break
+        s["title"] = title
 
 
 def page_says_season(html: str, final: str, label: str) -> bool:

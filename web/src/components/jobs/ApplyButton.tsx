@@ -4,13 +4,10 @@ import { Info } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { Dialog } from "@/components/ui/Dialog";
 import { Icon } from "@/components/ui/Icon";
-import { BRAND } from "@/lib/brand";
 
 type ApplyButtonProps = {
   jobTitle: string;
   programName: string;
-  /** Seeded sample listing (not posted by anyone). */
-  sample: boolean;
   /** Phone sizing: 44px header actions. */
   large?: boolean;
   /** Preview only: a disabled-looking button that does nothing (the post-job preview). */
@@ -19,10 +16,11 @@ type ApplyButtonProps = {
 };
 
 /**
- * Apply (§8.9): the one primary action on a job. Applications are disabled in the demo, so it
- * opens a dialog that says so plainly instead of collecting anything.
+ * Apply (§8.9) on a listing posted from the demo account: applications are disabled in the demo, so
+ * it opens a dialog that says so plainly instead of collecting anything. A posting from a school's
+ * careers site has a link to the official posting instead (JobHeader).
  */
-export function ApplyButton({ jobTitle, programName, sample, large, preview, className }: ApplyButtonProps) {
+export function ApplyButton({ jobTitle, programName, large, preview, className }: ApplyButtonProps) {
   const [open, setOpen] = useState(false);
   if (preview) {
     return (
@@ -40,11 +38,7 @@ export function ApplyButton({ jobTitle, programName, sample, large, preview, cla
         open={open}
         onOpenChange={setOpen}
         title="Applications are disabled in the demo"
-        description={
-          sample
-            ? `This is a sample listing. Applications open when ${programName} posts on ${BRAND.name}.`
-            : `${programName} posted this listing from the demo account, so nothing is sent.`
-        }
+        description={`${programName} posted this listing from the demo account, so nothing is sent.`}
         footer={(close) => (
           <Button variant="primary" onClick={close}>
             Got it

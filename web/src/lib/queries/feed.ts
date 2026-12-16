@@ -1,4 +1,5 @@
 import "server-only";
+import { jobOpenNow } from "./jobs-open";
 import { and, count, desc, eq, sql } from "drizzle-orm";
 import { db } from "@/db";
 import { jobs, organizations, people, tenures, treeEdges } from "@/db/schema";
@@ -122,7 +123,7 @@ export function toJobCard(x: JobRow): JobCardData {
 }
 
 export async function getRecentJobs(limit = 5): Promise<JobCardData[]> {
-  const rows = await db.select(jobCols).from(jobs).innerJoin(organizations, eq(organizations.id, jobs.orgId)).where(and(eq(jobs.status, "open"), await visibleJobs())).orderBy(desc(jobs.postedAt)).limit(limit);
+  const rows = await db.select(jobCols).from(jobs).innerJoin(organizations, eq(organizations.id, jobs.orgId)).where(and(jobOpenNow, await visibleJobs())).orderBy(desc(jobs.postedAt)).limit(limit);
   return rows.map(toJobCard);
 }
 

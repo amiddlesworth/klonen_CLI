@@ -1,15 +1,15 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { Lock } from "lucide-react";
+import { ExternalLink, Lock } from "lucide-react";
 import { LevelBadge } from "@/components/data/Badges";
-import { Button } from "@/components/ui/Button";
+import { Button, ButtonLink } from "@/components/ui/Button";
 import { Chip } from "@/components/ui/Chip";
 import { OrgMark } from "@/components/ui/OrgMark";
 import { Tooltip } from "@/components/ui/Tooltip";
 import { cn } from "@/lib/cn";
-import { conferenceShort, salaryRange, timeAgo } from "@/lib/format";
+import { conferenceShort, timeAgo } from "@/lib/format";
 import { ApplyButton } from "./ApplyButton";
-import { LISTING_SEASON, UNIT_LABEL, hasRealPostedAt, isOpenJob, jobPlace, postedTitle, programName, roleGroupLabel } from "./labels";
+import { UNIT_LABEL, careersSiteLabel, hasRealPostedAt, isAggregatedJob, isOpenJob, jobPlace, jobSalary, postedTitle, programName, roleGroupLabel, shortDate } from "./labels";
 import { ListingChip } from "./ListingChip";
 import { OwnerActions } from "./OwnerActions";
 import { PlaceLine } from "./PlaceLine";
@@ -25,10 +25,16 @@ export type JobHeaderJob = {
   salaryMin: number | null;
   salaryMax: number | null;
   postedAt: Date | null;
+  /** False when a careers-site posting lists no posted date. */
+  postedAtKnown?: boolean;
+  closesAt?: Date | null;
+  salaryUnit?: string | null;
   source: string;
   isDemo: boolean;
   status?: string;
   location?: string | null;
+  /** The official posting (careers-site postings): Apply opens it. */
+  sourceUrl?: string | null;
   org: { slug: string; name: string; shortName: string; city: string | null; state: string | null; conference: string | null; conferenceAbbr: string | null; level: string | null; inRegistry: boolean };
 };
 
@@ -58,9 +64,12 @@ type JobHeaderProps = {
 
 /**
  * Job detail header (§8.9): OrgMark 56 (48 on phone), title text-display, "Program · Place · Conf"
- * with the program linked to its page, chips (Sample or Demo listing, role group, unit, division), actions,
- * then a facts band: salary range, employment type, and when it was posted. Only a posted listing
- * has a real time ("Posted · 4h ago"); a seeded sample reads "Listed · 2026 season" (§6.3).
+ * with the program linked to its page, chips (Demo listing, role group, unit, division), actions,
+ * then a facts band: salary range, employment type, and when it was posted ("Posted · 4h ago").
+ *
+ * A posting read from the school's careers site says so under the program line ("From {School}
+ * careers site"); Apply is a link that opens the official posting in a new tab, and its facts band
+ * is salary, the posted date and the closing date as the school lists them ("Not listed" otherwise).
  *
  * Actions by viewer: coaches and visitors get Apply (the one primary) and Save; on a closed listing
  * there is nothing to apply to, so a disabled "Applications closed" takes Apply's place, no Iris
@@ -70,7 +79,8 @@ type JobHeaderProps = {
 export function JobHeader({ job, headingLevel = "h1", preview, owner, employer, pipelineListId, stackActions, titleClassName, titleId, className }: JobHeaderProps) {
   const H = headingLevel;
   const open = isOpenJob(job);
-  const salary = salaryRange(job.salaryMin, job.salaryMax);
+  const salary = jobSalary(job.salaryMin, job.salaryMax, job.salaryUnit);
+  const aggregated = isAggregatedJob(job);
   const place = jobPlace(job);
   const conf = conferenceShort(job.org.conferenceAbbr);
   const name = programName(job.org);
@@ -88,7 +98,7 @@ export function JobHeader({ job, headingLevel = "h1", preview, owner, employer, 
   } else if (preview) {
     actions = (
       <div className={cn(actionsCls, "flex gap-2")}>
-        <ApplyButton jobTitle={job.title} programName={job.org.shortName} sample={job.source === "sample"} large preview className={buttonCls} />
+        <ApplyButton jobTitle={job.title} programName={job.org.shortName} large preview className={buttonCls} />
         <span aria-hidden="true" className={cn(buttonCls, "grid h-11 place-items-center rounded-sm border border-control bg-surface px-3 text-small font-medium text-fg-1 shadow-btn md:h-8")}>
           Save
         </span>
@@ -111,10 +121,26 @@ export function JobHeader({ job, headingLevel = "h1", preview, owner, employer, 
         <SaveJobButton jobId={job.id} title={job.title} variant="label" large className={buttonCls} />
       </div>
     );
+  } else if (aggregated && job.sourceUrl) {
+    actions = (
+      <div className={cn(actionsCls, "flex gap-2")}>
+        <ButtonLink
+          href={job.sourceUrl}
+          variant="primary"
+          phone="large"
+          iconRight={ExternalLink}
+          aria-label={`Apply on the ${programName(job.org)} careers site (opens in a new tab)`}
+          className={buttonCls}
+        >
+          Apply
+        </ButtonLink>
+        <SaveJobButton jobId={job.id} title={job.title} variant="label" large className={buttonCls} />
+      </div>
+    );
   } else {
     actions = (
       <div className={cn(actionsCls, "flex gap-2")}>
-        <ApplyButton jobTitle={job.title} programName={job.org.shortName} sample={job.source === "sample"} large className={buttonCls} />
+        <ApplyButton jobTitle={job.title} programName={job.org.shortName} large className={buttonCls} />
         <SaveJobButton jobId={job.id} title={job.title} variant="label" large className={buttonCls} />
       </div>
     );
@@ -162,6 +188,7 @@ export function JobHeader({ job, headingLevel = "h1", preview, owner, employer, 
               ]}
             />
           </p>
+          {aggregated && <p className="mt-0.5 text-small text-fg-2">{[job.employmentType, careersSiteLabel(job.org)].filter(Boolean).join(" · ")}</p>}
           <div className="mt-2 flex flex-wrap gap-1.5">
             <ListingChip job={job} />
             {job.roleGroup && <Chip>{roleGroupLabel(job.roleGroup)}</Chip>}
@@ -173,8 +200,42 @@ export function JobHeader({ job, headingLevel = "h1", preview, owner, employer, 
       </div>
       <dl className="mt-4 grid grid-cols-3 border-t border-divider md:mt-5">
         <Fact label="Salary range" value={salary ?? "Not listed"} muted={!salary} num />
-        <Fact label="Employment" value={job.employmentType} />
-        {hasRealPostedAt(job) ? (
+        {aggregated ? (
+          // The school's own dates, by day. The employment type, when posted, leads the careers-site line above.
+          <>
+            <Fact
+              label="Posted"
+              value={
+                hasRealPostedAt(job) ? (
+                  <time dateTime={job.postedAt.toISOString().slice(0, 10)} title={postedTitle(job.postedAt)}>
+                    {shortDate(job.postedAt)}
+                  </time>
+                ) : (
+                  "Not listed"
+                )
+              }
+              muted={!hasRealPostedAt(job)}
+              num
+            />
+            <Fact
+              label={job.closesAt && !open ? "Closed" : "Closes"}
+              value={
+                job.closesAt ? (
+                  <time dateTime={job.closesAt.toISOString().slice(0, 10)} title={postedTitle(job.closesAt)}>
+                    {shortDate(job.closesAt)}
+                  </time>
+                ) : (
+                  "Not listed"
+                )
+              }
+              muted={!job.closesAt}
+              num
+            />
+          </>
+        ) : (
+          <Fact label="Employment" value={job.employmentType || "Not listed"} muted={!job.employmentType} />
+        )}
+        {aggregated ? null : hasRealPostedAt(job) ? (
           <Fact
             label="Posted"
             value={
@@ -183,12 +244,9 @@ export function JobHeader({ job, headingLevel = "h1", preview, owner, employer, 
               </time>
             }
           />
-        ) : job.source === "native" ? (
+        ) : (
           // The post-job preview: not posted yet.
           <Fact label="Posted" value="Not yet" muted />
-        ) : (
-          // Sample listings have no real posted time, only the season they belong to.
-          <Fact label="Listed" value={LISTING_SEASON} num />
         )}
       </dl>
     </div>

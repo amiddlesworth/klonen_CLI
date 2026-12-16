@@ -164,11 +164,15 @@ export type FeedJob = {
   roleGroup: string;
   employmentType: string;
   isSample: boolean;
-  /** For the record's own chip: "sample" seeded listings read "Sample listing", demo posts "Demo listing". */
+  /** For the record's own chip (demo posts read "Demo listing") and the careers-site line ("aggregated"). */
   source: string;
   isDemo: boolean;
-  /** Posted "City, ST" (demo posts), so the meta line reads as on /jobs. */
+  /** Posted "City, ST", so the meta line reads as on /jobs. */
   location: string | null;
+  /** Careers-site postings show the school's dates on the card: posted (when listed) and closing. */
+  postedAt: Date | null;
+  postedAtKnown: boolean;
+  closesAt: Date | null;
   org: FeedOrg;
   matchesPosition: boolean;
   atViewerProgram: boolean;
@@ -771,7 +775,7 @@ export const getFeedJobs = cache(async (viewer: FeedViewer): Promise<FeedJob[]> 
   if (!base.length) return [];
   const ids = base.map((j) => j.id);
   const details = await db
-    .select({ id: jobs.id, isDemo: jobs.isDemo, location: jobs.location, org: orgCols })
+    .select({ id: jobs.id, isDemo: jobs.isDemo, location: jobs.location, postedAt: jobs.postedAt, postedAtKnown: jobs.postedAtKnown, closesAt: jobs.closesAt, org: orgCols })
     .from(jobs)
     .innerJoin(organizations, eq(organizations.id, jobs.orgId))
     .where(inArray(jobs.id, ids));
@@ -821,6 +825,9 @@ export const getFeedJobs = cache(async (viewer: FeedViewer): Promise<FeedJob[]> 
       source: j.source,
       isDemo: !!d?.isDemo,
       location: d?.location ?? null,
+      postedAt: d?.postedAt ?? null,
+      postedAtKnown: d?.postedAtKnown ?? false,
+      closesAt: d?.closesAt ?? null,
       org,
       matchesPosition: positionKeys(j.title).some((k) => viewerKeys.has(k)),
       atViewerProgram: !!viewer.org && org.id === viewer.org.id,

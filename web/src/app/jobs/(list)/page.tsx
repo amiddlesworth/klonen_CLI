@@ -60,7 +60,6 @@ export default async function JobsPage({ searchParams }: PageProps) {
       ? null
       : [
           plural(result.total, "open job", "open jobs"),
-          result.samples ? plural(result.samples, "sample listing", "sample listings") : null,
           result.demos ? plural(result.demos, "demo listing", "demo listings") : null,
         ]
           .filter(Boolean)
@@ -74,7 +73,7 @@ export default async function JobsPage({ searchParams }: PageProps) {
             <h1 id="jobs-title" className="text-display-sm">
               Jobs
             </h1>
-            <p className="mt-0.5 text-small text-fg-2">Openings at college football programs. Sample and demo listings are labeled.</p>
+            <p className="mt-0.5 text-small text-fg-2">Open football staff jobs from programs&apos; own careers sites. Apply on the official posting.</p>
           </div>
           {isEmployer && (
             <ButtonLink href="/employers/jobs/new" icon={Plus} variant="secondary" className="max-md:hidden">

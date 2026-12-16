@@ -9,7 +9,7 @@ import type { JobProof } from "./JobCard";
 import { DescriptionBlocks } from "./JobDescription";
 import { JobHeader } from "./JobHeader";
 import { JobNotes } from "./JobNotes";
-import { isOpenJob } from "./labels";
+import { isAggregatedJob, isOpenJob } from "./labels";
 import { ProgramPeople } from "./ProgramPeople";
 
 type JobDetailBodyProps = {
@@ -53,10 +53,13 @@ function NoDescription({ shortName }: { shortName: string }) {
  * both (audit X02): the header (OrgMark 56, title text-display, program line, chips, Apply + Save
  * or the owner's hiring tools, facts, then the note bands), the description sections (About the
  * role, Responsibilities, Qualifications…, each titled with text-title), and the people from this
- * program on the network. A closed listing keeps its page: How to apply says it is closed.
+ * program on the network. A closed listing keeps its page: How to apply says it is closed. A posting
+ * read from a school's careers site has no description here, only the facts in the header and the
+ * link to the official posting (JobNotes), so it skips the description sections.
  */
 export function JobDetailBody({ job, network, proof, owner, employer, pipelineListId, frame }: JobDetailBodyProps) {
   const pane = frame === "pane";
+  const factsOnly = isAggregatedJob(job);
   const parsed = jobSections(job.description);
   const sections = isOpenJob(job) ? parsed : closeApplySections(parsed, job.org.shortName);
   const prefix = pane ? "pane" : "job";
@@ -90,7 +93,7 @@ export function JobDetailBody({ job, network, proof, owner, employer, pipelineLi
         tabIndex={0}
       >
         {header}
-        {sections.length === 0 ? (
+        {factsOnly ? null : sections.length === 0 ? (
           <section aria-labelledby={`${prefix}-section-empty`} className="border-t border-divider px-6 py-5">
             <h3 id={`${prefix}-section-empty`} className="mb-3 text-title">
               About the role
@@ -121,7 +124,7 @@ export function JobDetailBody({ job, network, proof, owner, employer, pipelineLi
       <Card padding="none" aria-labelledby={titleId} className="overflow-hidden">
         {header}
       </Card>
-      {sections.length === 0 ? (
+      {factsOnly ? null : sections.length === 0 ? (
         <Card padding="main" aria-labelledby={`${prefix}-section-empty`}>
           <CardHeader id={`${prefix}-section-empty`} title="About the role" />
           <NoDescription shortName={job.org.shortName} />
