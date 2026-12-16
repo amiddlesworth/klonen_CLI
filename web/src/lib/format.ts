@@ -64,9 +64,89 @@ export function hueFor(key: string): number {
   return h;
 }
 
+/* ---------- Levels (one helper for every badge, facet, scope menu and sentence) ---------- */
+
+/**
+ * The college levels the product covers, as stored in organizations.level, in the fixed order every
+ * list uses (search facet, feed scope menu, coverage lines): top of Division I down to junior college.
+ */
+export const COLLEGE_LEVELS = ["NCAA D-I FBS", "NCAA D-I FCS", "NCAA D-II", "NCAA D-III", "NAIA", "NJCAA/JUCO"] as const;
+export type CollegeLevel = (typeof COLLEGE_LEVELS)[number];
+
+/** Badge text per stored level: the chip, the search facet value and the feed scope all use it. */
+export const LEVEL_SHORT: Record<string, string> = {
+  "NCAA D-I FBS": "FBS",
+  "NCAA D-I FCS": "FCS",
+  "NCAA D-I": "D-I",
+  "NCAA D-II": "D-II",
+  "NCAA D-III": "D-III",
+  NAIA: "NAIA",
+  "NJCAA/JUCO": "JUCO",
+  "high school": "High school",
+  "pro/semi-pro": "Pro",
+};
+
+const LEVEL_FULL: Record<string, string> = {
+  "NCAA D-I FBS": "NCAA Division I FBS",
+  "NCAA D-I FCS": "NCAA Division I FCS",
+  "NCAA D-I": "NCAA Division I",
+  "NCAA D-II": "NCAA Division II",
+  "NCAA D-III": "NCAA Division III",
+  NAIA: "NAIA",
+  "NJCAA/JUCO": "NJCAA junior college",
+  "high school": "High school",
+  "pro/semi-pro": "Professional or semi-pro",
+};
+
+/** How a level reads inside a sentence ("at 244 Division III programs", "FBS staffs"). */
+const LEVEL_PROSE: Record<string, string> = {
+  "NCAA D-I FBS": "FBS",
+  "NCAA D-I FCS": "FCS",
+  "NCAA D-I": "Division I",
+  "NCAA D-II": "Division II",
+  "NCAA D-III": "Division III",
+  NAIA: "NAIA",
+  "NJCAA/JUCO": "junior college",
+};
+
+export function isCollegeLevel(level: string | null | undefined): level is CollegeLevel {
+  return !!level && (COLLEGE_LEVELS as readonly string[]).includes(level);
+}
+
+/** Position in COLLEGE_LEVELS (other levels sort after, in a stable order). */
+export function levelRank(level: string | null | undefined): number {
+  const i = level ? (COLLEGE_LEVELS as readonly string[]).indexOf(level) : -1;
+  return i >= 0 ? i : COLLEGE_LEVELS.length + (level ? 0 : 1);
+}
+
+/** Level badge text: "FBS", "FCS", "D-II", "D-III", "NAIA", "JUCO", "High school", "Pro". */
 export function levelShort(level: string | null | undefined): string | null {
   if (!level) return null;
-  return level.replace("NCAA ", "").replace("high school", "High school").replace("pro/semi-pro", "Pro");
+  return LEVEL_SHORT[level] ?? level.replace("NCAA ", "");
+}
+
+/** The stored level for a badge value ("FBS" -> "NCAA D-I FBS"); null when unknown. */
+export function levelFromShort(short: string | null | undefined): string | null {
+  if (!short) return null;
+  return Object.keys(LEVEL_SHORT).find((k) => LEVEL_SHORT[k] === short) ?? null;
+}
+
+/** A level inside a sentence: "Division III", "FBS", "NAIA", "junior college". */
+export function levelProse(level: string | null | undefined): string | null {
+  if (!level) return null;
+  return LEVEL_PROSE[level] ?? levelFull(level);
+}
+
+/**
+ * The levels a set of programs covers, for a sentence ("244 Division III football programs",
+ * "FBS and FCS football programs"): one or two or three levels are named in COLLEGE_LEVELS order;
+ * four or more read "college". Empty reads "college" too.
+ */
+export function levelsPhrase(levels: readonly (string | null | undefined)[]): string {
+  const list = [...new Set(levels.filter((l): l is string => !!l))].sort((a, b) => levelRank(a) - levelRank(b));
+  if (!list.length || list.length > 3) return "college";
+  const words = list.map((l) => levelProse(l)!);
+  return words.length === 1 ? words[0] : `${words.slice(0, -1).join(", ")} and ${words[words.length - 1]}`;
 }
 
 export function salaryRange(min: number | null, max: number | null): string | null {
@@ -235,9 +315,10 @@ export function sourceDomain(url: string): string {
   }
 }
 
-/** Full level name for chip titles: "NCAA D-III" -> "NCAA Division III". */
+/** Full level name for chip titles: "NCAA D-III" -> "NCAA Division III", "NJCAA/JUCO" -> "NJCAA junior college". */
 export function levelFull(level: string | null | undefined): string | null {
   if (!level) return null;
+  if (LEVEL_FULL[level]) return LEVEL_FULL[level];
   if (/^high school$/i.test(level)) return "High school";
   if (/^pro/i.test(level)) return "Professional or semi-pro";
   return level.replace(/\bD-(I{1,3})\b/, "Division $1");

@@ -91,7 +91,7 @@ export function SampleProfiles({ profiles }: { profiles: SampleProfile[] | null 
       <SectionHeader
         id="samples-title"
         title="Real coaching careers"
-        description="Current Division III head coaches with long careers, each built from public staff bios."
+        description={`Current ${levelsPhrase((profiles ?? []).map((p) => p.org.level))} head coaches with long careers, each built from public staff bios.`}
         action={
           <TextLink href="/search" arrow target24>
             View all coaches

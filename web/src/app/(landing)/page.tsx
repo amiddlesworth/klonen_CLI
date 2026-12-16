@@ -7,6 +7,7 @@ import { ProofPoints } from "@/components/landing/ProofPoints";
 import { SampleProfiles } from "@/components/landing/SampleProfiles";
 import { fmtCount as fmt, LANDING_SUB } from "@/components/landing/copy";
 import { BRAND } from "@/lib/brand";
+import { levelsPhrase } from "@/lib/format";
 import { getLandingStatsCached, getSampleProfiles, getTreeSearchExample } from "@/lib/queries/landing";
 import { getDemoAccounts } from "@/lib/queries/shell";
 
@@ -15,7 +16,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const title = `${BRAND.name} · ${BRAND.tagline}`;
   const description =
     stats && stats.coaches > 0
-      ? `Sourced staff records and coaching trees for ${fmt(stats.coaches)} coaches and staff at ${fmt(stats.programs)} NCAA Division III football programs${stats.multiProgram > 0 ? `, ${fmt(stats.multiProgram)} of them with stops at two or more programs` : ""}, built from public athletics staff pages. Coaches can claim and correct their profiles; programs can post jobs and search by coaching tree.`
+      ? `Sourced staff records and coaching trees for ${fmt(stats.coaches)} coaches and staff at ${fmt(stats.programs)} ${levelsPhrase(stats.levels)} football programs${stats.multiProgram > 0 ? `, ${fmt(stats.multiProgram)} of them with stops at two or more programs` : ""}, built from public athletics staff pages. Coaches can claim and correct their profiles; programs can post jobs and search by coaching tree.`
       : LANDING_SUB;
   return {
     title: { absolute: title },
@@ -52,6 +53,7 @@ export default async function LandingPage() {
       <ForEmployers
         example={example}
         depth={stats && stats.coaches > 0 ? { coaches: stats.coaches, multiProgram: stats.multiProgram } : null}
+        levels={levelsPhrase(stats?.levels ?? [])}
         demoAccount={account("employer")}
       />
     </LandingFrame>

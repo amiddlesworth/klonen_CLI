@@ -30,6 +30,8 @@ type ForEmployersProps = {
    * or more programs (null when the stats failed to load).
    */
   depth: { coaches: number; multiProgram: number } | null;
+  /** The covered levels, named in the pitch ("Division III", "college"; levelsPhrase()). */
+  levels: string;
   /** The athletic director demo account ("Morgan Ellis", "Pacific (OR)"), named under the buttons. */
   demoAccount: { name: string; org: string | null } | null;
 };
@@ -41,7 +43,7 @@ type ForEmployersProps = {
  * deep the records go: many list only the current job. The tree search example is a real query
  * from the dataset. The demo account is fictional, so its name carries the dashed Demo chip.
  */
-export function ForEmployers({ example, depth, demoAccount }: ForEmployersProps) {
+export function ForEmployers({ example, depth, levels, demoAccount }: ForEmployersProps) {
   return (
     <section aria-labelledby="employers-title">
       <Card padding="main" className="lg:grid lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:gap-10">
@@ -52,7 +54,7 @@ export function ForEmployers({ example, depth, demoAccount }: ForEmployersProps)
           <p className="mt-2 max-w-prose text-prose text-fg-2">
             {depth ? (
               <>
-                Post an opening and search sourced staff records for <span className="num">{fmtCount(depth.coaches)}</span> Division III
+                Post an opening and search sourced staff records for <span className="num">{fmtCount(depth.coaches)}</span> {levels}{" "}
                 coaches and staff by role, conference and coaching tree.
                 {depth.multiProgram > 0 && (
                   <>
@@ -62,7 +64,7 @@ export function ForEmployers({ example, depth, demoAccount }: ForEmployersProps)
                 )}
               </>
             ) : (
-              "Post an opening and search sourced staff records for Division III coaches and staff by role, conference and coaching tree."
+              `Post an opening and search sourced staff records for ${levels} coaches and staff by role, conference and coaching tree.`
             )}
           </p>
           <div className="mt-4 flex flex-wrap gap-2 max-md:grid max-md:grid-cols-1">

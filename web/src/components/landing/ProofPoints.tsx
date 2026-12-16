@@ -4,6 +4,7 @@ import { EmptyState, ErrorState } from "@/components/ui/EmptyState";
 import { Icon } from "@/components/ui/Icon";
 import { TextLink } from "@/components/ui/TextLink";
 import type { LandingStats } from "@/lib/queries/landing";
+import { levelsPhrase } from "@/lib/format";
 import { fmtCount } from "./copy";
 
 /**
@@ -13,9 +14,10 @@ import { fmtCount } from "./copy";
  * counted once per pair. Null stats render the inline error state in the same card.
  */
 export function ProofPoints({ stats }: { stats: LandingStats | null }) {
+  const levels = levelsPhrase(stats?.levels ?? []);
   const items = stats
     ? [
-        { value: stats.programs, label: "Division III programs" },
+        { value: stats.programs, label: `${capitalize(levels)} programs` },
         { value: stats.coaches, label: "Coaches and staff" },
         { value: stats.connections, label: "Coaching-tree connections" },
       ]
@@ -51,7 +53,7 @@ export function ProofPoints({ stats }: { stats: LandingStats | null }) {
           <Icon icon={Info} size={16} className="mt-px" />
           <span className="min-w-0 max-w-prose">
             {stats && stats.registryPrograms > 0
-              ? `From public staff pages and coach bios at ${fmtCount(stats.programs)} of the ${fmtCount(stats.registryPrograms)} Division III football programs; many records list only the current job, and counts update as pages are added. `
+              ? `From public staff pages and coach bios at ${fmtCount(stats.programs)} of the ${fmtCount(stats.registryPrograms)} ${levels} football programs; many records list only the current job, and counts update as pages are added. `
               : "From public staff pages and coach bios; many records list only the current job, and counts update as pages are added. "}
             Tree connections are derived from overlapping seasons on the same staff, each pair counted once.{" "}
             <TextLink href="/about#data-sources" variant="inline">

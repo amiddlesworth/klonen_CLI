@@ -4,6 +4,7 @@ import { asc, eq, inArray, sql } from "drizzle-orm";
 import { db } from "@/db";
 import { jobs, organizations, people, tenures, treeEdges } from "@/db/schema";
 import { seasonsCovered } from "@/lib/format";
+import { coveredLevels } from "./levels";
 import { conferenceKey } from "./orgs";
 
 /* Queries for the signed-out landing page (DESIGN.md §8.10). */
@@ -11,8 +12,10 @@ import { conferenceKey } from "./orgs";
 export type LandingStats = {
   /** Programs with at least one real coach on staff (the search page's "196 of the 244"). */
   programs: number;
-  /** All NCAA Division III football programs in the registry. */
+  /** All football programs in the registry, at every covered level. */
   registryPrograms: number;
+  /** The college levels the registry covers, in COLLEGE_LEVELS order ("NCAA D-III"), for levelsPhrase(). */
+  levels: string[];
   /**
    * Real (non-demo) people: coaches plus a few football staff (operations, equipment), so the
    * landing labels it "Coaches and staff". Same definition as the search page's sourced count.
@@ -35,7 +38,8 @@ export type LandingStats = {
 
 /** Dataset-wide proof points for the landing band (DESIGN.md §8.10), in one round trip. */
 export async function getLandingStats(): Promise<LandingStats> {
-  const r = await db.execute<LandingStats>(sql`SELECT
+  const [r, levels] = await Promise.all([
+    db.execute<Omit<LandingStats, "levels">>(sql`SELECT
     (SELECT count(DISTINCT current_org_id) FROM ${people} WHERE is_demo = false)::int AS "programs",
     (SELECT count(*) FROM ${organizations} WHERE in_registry = true)::int AS "registryPrograms",
     (SELECT count(*) FROM ${people} WHERE is_demo = false)::int AS "coaches",
@@ -54,11 +58,14 @@ export async function getLandingStats(): Promise<LandingStats> {
       JOIN ${people} a ON a.id = e.mentor_id
       JOIN ${people} b ON b.id = e.mentee_id
       WHERE a.is_demo = false AND b.is_demo = false
-    ) pairs)::int AS "connections"`);
+    ) pairs)::int AS "connections"`),
+    coveredLevels(),
+  ]);
   const row = r.rows[0];
   return {
     programs: row?.programs ?? 0,
     registryPrograms: row?.registryPrograms ?? 0,
+    levels,
     coaches: row?.coaches ?? 0,
     multiProgram: row?.multiProgram ?? 0,
     realOpenJobs: row?.realOpenJobs ?? 0,
@@ -90,8 +97,8 @@ export type SampleProfile = {
 const conferenceSlot = sql<string>`coalesce(${conferenceKey}, ${organizations.id})`;
 
 /**
- * Sample profiles: real, current Division III head coaches with the richest sourced careers (most
- * coaching stops, then the largest tree), at most one per conference so the row shows the breadth
+ * Sample profiles: real, current head coaches at registry programs (every covered level) with the
+ * richest sourced careers (most coaching stops, then the largest tree), at most one per conference so the row shows the breadth
  * of the dataset. Only careers whose stints are mostly dated (≥ 80 %), so the season count means
  * something. Deterministic: ties break on the slug.
  */
