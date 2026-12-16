@@ -1,5 +1,140 @@
 [
  {
+  "personId": "p-matt-beecher",
+  "personName": "Matt Beecher",
+  "orgId": "juco-snow",
+  "programId": "juco-snow",
+  "employer": "Snow College",
+  "state": "UT",
+  "payrollName": "Matthew Beecher",
+  "nameMatch": "nickname",
+  "startYear": 2023,
+  "endYear": 2024,
+  "titles": [
+   "Assistant Football Coach",
+   "Football Tryout Camp"
+  ],
+  "football": true,
+  "basis": "extends_known_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2024,
+    "season": 2023,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Assistant Football Coach",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2025,
+    "season": 2024,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Assistant Football Coach",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2025,
+    "season": 2024,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Football Tryout Camp",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-michael-dixon",
+  "personName": "Michael Dixon",
+  "orgId": "juco-snow",
+  "programId": "juco-snow",
+  "employer": "Snow College",
+  "state": "UT",
+  "payrollName": "Michael Dixon",
+  "nameMatch": "exact",
+  "startYear": 2024,
+  "endYear": 2024,
+  "titles": [
+   "Assistant Coach - Football"
+  ],
+  "football": true,
+  "basis": "extends_known_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2025,
+    "season": 2024,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Assistant Coach - Football",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-colby-hyder",
+  "personName": "Colby Hyder",
+  "orgId": "juco-snow",
+  "programId": "juco-snow",
+  "employer": "Snow College",
+  "state": "UT",
+  "payrollName": "Colby Hyder",
+  "nameMatch": "exact",
+  "startYear": 2024,
+  "endYear": 2024,
+  "titles": [
+   "Assistant Football Coach"
+  ],
+  "football": true,
+  "basis": "extends_known_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2025,
+    "season": 2024,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Assistant Football Coach",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-james-dye",
+  "personName": "James Dye",
+  "orgId": "juco-snow",
+  "programId": "juco-snow",
+  "employer": "Snow College",
+  "state": "UT",
+  "payrollName": "James Dye",
+  "nameMatch": "exact",
+  "startYear": 2022,
+  "endYear": 2022,
+  "titles": [
+   "Asst FB Coach/PE Instructor"
+  ],
+  "football": true,
+  "basis": "extends_known_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2023,
+    "season": 2022,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Asst FB Coach/PE Instructor",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
   "personId": "p-demetrius-briggs",
   "personName": "Demetrius Briggs",
   "orgId": "juco-georgia-military",
@@ -121,6 +256,93 @@
     "sourceId": "ct-openpayroll",
     "title": "Specialist IIA",
     "yearBasis": "calendar"
+   }
+  ]
+ },
+ {
+  "personId": "p-ryan-payne",
+  "personName": "Ryan Payne",
+  "orgId": "ncaa-667",
+  "programId": "ncaa-667",
+  "employer": "Southern Utah University",
+  "state": "UT",
+  "payrollName": "Ryan Payne",
+  "nameMatch": "exact",
+  "startYear": 2022,
+  "endYear": 2022,
+  "titles": [
+   "Assistant Football Coach"
+  ],
+  "football": true,
+  "basis": "no_bio_stint_at_employer",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2023,
+    "season": 2022,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Assistant Football Coach",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-christopher-curry",
+  "personName": "Christopher Curry",
+  "orgId": "ncaa-732",
+  "programId": "ncaa-732",
+  "employer": "University of Utah",
+  "state": "UT",
+  "payrollName": "Christopher Curry",
+  "nameMatch": "exact",
+  "startYear": 2024,
+  "endYear": 2024,
+  "titles": [
+   "ATHLETICS ASSISTANT"
+  ],
+  "football": false,
+  "basis": "dates_for_undated_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2025,
+    "season": 2024,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "ATHLETICS ASSISTANT",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-tyler-woods",
+  "personName": "Tyler Woods",
+  "orgId": "ncaa-458",
+  "programId": "ncaa-458",
+  "employer": "UNCC",
+  "state": "NC",
+  "payrollName": "Tyler Woods",
+  "nameMatch": "exact",
+  "startYear": 2026,
+  "endYear": 2026,
+  "titles": [
+   "Director of Football Player Development"
+  ],
+  "football": true,
+  "basis": "no_bio_stint_at_employer",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://uncdm.northcarolina.edu/salaries/index.php",
+    "year": 2026,
+    "season": 2026,
+    "sourceId": "nc-unc-salaries",
+    "title": "Director of Football Player Development",
+    "yearBasis": "snapshot"
    }
   ]
  },
@@ -286,6 +508,35 @@
   ]
  },
  {
+  "personId": "p-isaiah-wilson",
+  "personName": "Isaiah Wilson",
+  "orgId": "juco-snow",
+  "programId": "juco-snow",
+  "employer": "Snow College",
+  "state": "UT",
+  "payrollName": "Isaiah Wilson",
+  "nameMatch": "exact",
+  "startYear": 2025,
+  "endYear": 2025,
+  "titles": [
+   "Assistant Coach - Football"
+  ],
+  "football": true,
+  "basis": "no_bio_stint_at_employer",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2026,
+    "season": 2025,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Assistant Coach - Football",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
   "personId": "p-michael-day",
   "personName": "Michael Day",
   "orgId": "ncaa-127",
@@ -362,6 +613,45 @@
   ]
  },
  {
+  "personId": "p-tyler-stevens",
+  "personName": "Tyler Stevens",
+  "orgId": "juco-snow",
+  "programId": "juco-snow",
+  "employer": "Snow College",
+  "state": "UT",
+  "payrollName": "Tyler Stevens",
+  "nameMatch": "exact",
+  "startYear": 2015,
+  "endYear": 2015,
+  "titles": [
+   "Asst Football Coach",
+   "Football Camp Coach"
+  ],
+  "football": true,
+  "basis": "no_bio_stint_at_employer",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2016,
+    "season": 2015,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Asst Football Coach",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2016,
+    "season": 2015,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Football Camp Coach",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
   "personId": "p-james-vollono",
   "personName": "James Vollono",
   "orgId": "ncaa-257",
@@ -400,6 +690,202 @@
   ]
  },
  {
+  "personId": "p-chad-salisbury",
+  "personName": "Chad Salisbury",
+  "orgId": "ncaa-106",
+  "programId": "ncaa-106",
+  "employer": "Pennsylvania Western University, California",
+  "state": "PA",
+  "payrollName": "Chad Salisbury",
+  "nameMatch": "exact",
+  "startYear": 2012,
+  "endYear": 2025,
+  "titles": [
+   "Part Time Asst. - Football",
+   "Part Time Asst Coach - Football",
+   "Full-Time Assistant Coach - Football",
+   "Assist Coach Football"
+  ],
+  "football": true,
+  "basis": "dates_for_undated_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2012,
+    "season": 2012,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "Part Time Asst. - Football",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2013,
+    "season": 2013,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "Part Time Asst Coach - Football",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2014,
+    "season": 2014,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "Full-Time Assistant Coach - Football",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2015,
+    "season": 2015,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "Full-Time Assistant Coach - Football",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2016,
+    "season": 2016,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "Full-Time Assistant Coach - Football",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2017,
+    "season": 2017,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "Full-Time Assistant Coach - Football",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2018,
+    "season": 2018,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "Full-Time Assistant Coach - Football",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2019,
+    "season": 2019,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "Full-Time Assistant Coach - Football",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2020,
+    "season": 2020,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "Full-Time Assistant Coach - Football",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2021,
+    "season": 2021,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "Full-Time Assistant Coach - Football",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2022,
+    "season": 2022,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "Full-Time Assistant Coach - Football",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2023,
+    "season": 2023,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "Assist Coach Football",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2024,
+    "season": 2024,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "Assist Coach Football",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2025,
+    "season": 2025,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "Assist Coach Football",
+    "yearBasis": "snapshot"
+   }
+  ]
+ },
+ {
+  "personId": "p-philip-hamilton",
+  "personName": "Philip Hamilton",
+  "orgId": "ncaa-143",
+  "programId": "ncaa-143",
+  "employer": "Pennsylvania Western University, Clarion",
+  "state": "PA",
+  "payrollName": "Philip Hamilton",
+  "nameMatch": "exact",
+  "startYear": 2016,
+  "endYear": 2018,
+  "titles": [
+   "Football Assistant Coach"
+  ],
+  "football": true,
+  "basis": "dates_for_undated_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2016,
+    "season": 2016,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "Football Assistant Coach",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2017,
+    "season": 2017,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "Football Assistant Coach",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2018,
+    "season": 2018,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "Football Assistant Coach",
+    "yearBasis": "snapshot"
+   }
+  ]
+ },
+ {
   "personId": "p-corey-barlow",
   "personName": "Corey Barlow",
   "orgId": "ncaa-237",
@@ -425,6 +911,35 @@
     "sourceId": "ga-open-georgia",
     "title": "ASSISTANT COACH",
     "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-mark-fetterman",
+  "personName": "Mark Fetterman",
+  "orgId": "ncaa-765",
+  "programId": "ncaa-765",
+  "employer": "West Chester University of Pennsylvania",
+  "state": "PA",
+  "payrollName": "Mark Fetterman",
+  "nameMatch": "exact",
+  "startYear": 2023,
+  "endYear": 2023,
+  "titles": [
+   "Asst Football Coach"
+  ],
+  "football": true,
+  "basis": "dates_for_undated_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2023,
+    "season": 2023,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "Asst Football Coach",
+    "yearBasis": "snapshot"
    }
   ]
  },
@@ -707,6 +1222,83 @@
   ]
  },
  {
+  "personId": "p-nolan-givan",
+  "personName": "Nolan Givan",
+  "orgId": "ncaa-30095",
+  "programId": "ncaa-30095",
+  "employer": "Utah Tech University",
+  "state": "UT",
+  "payrollName": "Nolan Givan",
+  "nameMatch": "exact",
+  "startYear": 2023,
+  "endYear": 2025,
+  "titles": [
+   "Football Camp Staff/Coach",
+   "P/T Assistant Football Coach",
+   "Assistant Football Coach",
+   "P/T Assistant Coach - Football"
+  ],
+  "football": true,
+  "basis": "no_bio_stint_at_employer",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2024,
+    "season": 2023,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Football Camp Staff/Coach",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2024,
+    "season": 2023,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "P/T Assistant Football Coach",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2025,
+    "season": 2024,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Assistant Football Coach",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2025,
+    "season": 2024,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "P/T Assistant Coach - Football",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2026,
+    "season": 2025,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Assistant Football Coach",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2026,
+    "season": 2025,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Football Camp Staff/Coach",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
   "personId": "p-adrian-peterson",
   "personName": "Adrian Peterson",
   "orgId": "ncaa-253",
@@ -978,6 +1570,44 @@
   ]
  },
  {
+  "personId": "p-matt-wright",
+  "personName": "Matt Wright",
+  "orgId": "ncaa-30095",
+  "programId": "ncaa-30095",
+  "employer": "Utah Tech University",
+  "state": "UT",
+  "payrollName": "Matthew Wright",
+  "nameMatch": "nickname",
+  "startYear": 2022,
+  "endYear": 2023,
+  "titles": [
+   "P/T Football Offensive Assistant/Quality Control"
+  ],
+  "football": true,
+  "basis": "no_bio_stint_at_employer",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2023,
+    "season": 2022,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "P/T Football Offensive Assistant/Quality Control",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2024,
+    "season": 2023,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "P/T Football Offensive Assistant/Quality Control",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
   "personId": "p-aaron-winchester",
   "personName": "Aaron Winchester",
   "orgId": "ncaa-127",
@@ -1083,6 +1713,54 @@
   ]
  },
  {
+  "personId": "p-ben-robertson",
+  "personName": "Ben Robertson",
+  "orgId": "ncaa-30095",
+  "programId": "ncaa-30095",
+  "employer": "Utah Tech University",
+  "state": "UT",
+  "payrollName": "Benjamin Robertson",
+  "nameMatch": "nickname",
+  "startYear": 2023,
+  "endYear": 2024,
+  "titles": [
+   "Assistant Football Coach",
+   "Football Camp Staff/Coach"
+  ],
+  "football": true,
+  "basis": "extends_known_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2024,
+    "season": 2023,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Assistant Football Coach",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2024,
+    "season": 2023,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Football Camp Staff/Coach",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2025,
+    "season": 2024,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Assistant Football Coach",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
   "personId": "p-tim-glanton",
   "personName": "Tim Glanton",
   "orgId": "ncaa-1157",
@@ -1155,6 +1833,53 @@
     "sourceId": "ga-open-georgia",
     "title": "ATHLETICS PROFESSIONAL ASST",
     "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-paul-tortorella",
+  "personName": "Paul Tortorella",
+  "orgId": "ncaa-307",
+  "programId": "ncaa-307",
+  "employer": "Indiana University of Pennsylvania",
+  "state": "PA",
+  "payrollName": "Paul Tortorella",
+  "nameMatch": "exact",
+  "startYear": 2012,
+  "endYear": 2014,
+  "titles": [
+   "Assistant Football Coach"
+  ],
+  "football": true,
+  "basis": "extends_known_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2012,
+    "season": 2012,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "Assistant Football Coach",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2013,
+    "season": 2013,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "Assistant Football Coach",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2014,
+    "season": 2014,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "Assistant Football Coach",
+    "yearBasis": "snapshot"
    }
   ]
  },
@@ -1611,6 +2336,224 @@
   ]
  },
  {
+  "personId": "p-tyrone-young-kentucky-wesleyan",
+  "personName": "Tyrone Young",
+  "orgId": "ncaa-360",
+  "programId": "ncaa-360",
+  "employer": "Lock Haven University of Pennsylvania",
+  "state": "PA",
+  "payrollName": "Tyrone Young",
+  "nameMatch": "exact",
+  "startYear": 2017,
+  "endYear": 2017,
+  "titles": [
+   "Assistant Football Coach"
+  ],
+  "football": true,
+  "basis": "dates_for_undated_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2017,
+    "season": 2017,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "Assistant Football Coach",
+    "yearBasis": "snapshot"
+   }
+  ]
+ },
+ {
+  "personId": "p-kalama-kaluhiokalani",
+  "personName": "Kalama Kaluhiokalani",
+  "orgId": "ncaa-30095",
+  "programId": "ncaa-30095",
+  "employer": "Utah Tech University",
+  "state": "UT",
+  "payrollName": "Kalama Kaluhiokalani",
+  "nameMatch": "exact",
+  "startYear": 2020,
+  "endYear": 2022,
+  "titles": [
+   "Football Camp Operation Asst",
+   "P/T Athletic Coach - Football",
+   "Football Camp Operations",
+   "P/T Football Offensive Assistant / Quality Control"
+  ],
+  "football": true,
+  "basis": "no_bio_stint_at_employer",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2021,
+    "season": 2020,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Football Camp Operation Asst",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2022,
+    "season": 2021,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "P/T Athletic Coach - Football",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2023,
+    "season": 2022,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Football Camp Operations",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2023,
+    "season": 2022,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "P/T Football Offensive Assistant / Quality Control",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-marcel-quarterman",
+  "personName": "Marcel Quarterman",
+  "orgId": "ncaa-339",
+  "programId": "ncaa-339",
+  "employer": "Kutztown University of Pennsylvania",
+  "state": "PA",
+  "payrollName": "Marcel Quarterman",
+  "nameMatch": "exact",
+  "startYear": 2016,
+  "endYear": 2024,
+  "titles": [
+   "FT Asst Coach Football"
+  ],
+  "football": true,
+  "basis": "extends_known_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2016,
+    "season": 2016,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "FT Asst Coach Football",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2017,
+    "season": 2017,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "FT Asst Coach Football",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2018,
+    "season": 2018,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "FT Asst Coach Football",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2019,
+    "season": 2019,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "FT Asst Coach Football",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2020,
+    "season": 2020,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "FT Asst Coach Football",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2021,
+    "season": 2021,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "FT Asst Coach Football",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2022,
+    "season": 2022,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "FT Asst Coach Football",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2023,
+    "season": 2023,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "FT Asst Coach Football",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2024,
+    "season": 2024,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "FT Asst Coach Football",
+    "yearBasis": "snapshot"
+   }
+  ]
+ },
+ {
+  "personId": "p-pat-taylor",
+  "personName": "Pat Taylor",
+  "orgId": "ncaa-339",
+  "programId": "ncaa-339",
+  "employer": "Kutztown University of Pennsylvania",
+  "state": "PA",
+  "payrollName": "Patrick Taylor",
+  "nameMatch": "nickname",
+  "startYear": 2014,
+  "endYear": 2014,
+  "titles": [
+   "Non Credit Lecturer - Football Camp"
+  ],
+  "football": true,
+  "basis": "extends_known_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2014,
+    "season": 2014,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "Non Credit Lecturer - Football Camp",
+    "yearBasis": "snapshot"
+   }
+  ]
+ },
+ {
   "personId": "p-john-roberts",
   "personName": "John Roberts",
   "orgId": "ncaa-632",
@@ -1636,6 +2579,54 @@
     "sourceId": "ga-open-georgia",
     "title": "ASSISTANT COACH",
     "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-anthony-johnson",
+  "personName": "Anthony Johnson",
+  "orgId": "ncaa-638",
+  "programId": "ncaa-638",
+  "employer": "Shippensburg University of Pennsylvania",
+  "state": "PA",
+  "payrollName": "Anthony Johnson",
+  "nameMatch": "exact",
+  "startYear": 2012,
+  "endYear": 2014,
+  "titles": [
+   "Assistant Football Coach",
+   "Head Football Coach"
+  ],
+  "football": true,
+  "basis": "extends_known_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2012,
+    "season": 2012,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "Assistant Football Coach",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2013,
+    "season": 2013,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "Assistant Football Coach",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2014,
+    "season": 2014,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "Head Football Coach",
+    "yearBasis": "snapshot"
    }
   ]
  },
@@ -1856,6 +2847,35 @@
   ]
  },
  {
+  "personId": "p-david-castillo",
+  "personName": "David Castillo",
+  "orgId": "ncaa-197",
+  "programId": "ncaa-197",
+  "employer": "East Stroudsburg University of Pennsylvania",
+  "state": "PA",
+  "payrollName": "David Castillo",
+  "nameMatch": "exact",
+  "startYear": 2018,
+  "endYear": 2018,
+  "titles": [
+   "Asst Football Coach"
+  ],
+  "football": true,
+  "basis": "dates_for_undated_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2018,
+    "season": 2018,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "Asst Football Coach",
+    "yearBasis": "snapshot"
+   }
+  ]
+ },
+ {
   "personId": "p-joe-battaglia",
   "personName": "Joe Battaglia",
   "orgId": "ncaa-255",
@@ -1890,6 +2910,35 @@
     "sourceId": "ga-open-georgia",
     "title": "ATHLETICS PROFESSIONAL",
     "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-josh-bernocco",
+  "personName": "Josh Bernocco",
+  "orgId": "ncaa-360",
+  "programId": "ncaa-360",
+  "employer": "Lock Haven University of Pennsylvania",
+  "state": "PA",
+  "payrollName": "Joshua Bernocco",
+  "nameMatch": "nickname",
+  "startYear": 2024,
+  "endYear": 2024,
+  "titles": [
+   "Assistant Coach Football - Temp"
+  ],
+  "football": true,
+  "basis": "extends_known_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2024,
+    "season": 2024,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "Assistant Coach Football - Temp",
+    "yearBasis": "snapshot"
    }
   ]
  },
@@ -1979,6 +3028,35 @@
   ]
  },
  {
+  "personId": "p-dennis-long",
+  "personName": "Dennis Long",
+  "orgId": "ncaa-197",
+  "programId": "ncaa-197",
+  "employer": "East Stroudsburg University of Pennsylvania",
+  "state": "PA",
+  "payrollName": "Dennis Long",
+  "nameMatch": "exact",
+  "startYear": 2019,
+  "endYear": 2019,
+  "titles": [
+   "Asst Football Coach"
+  ],
+  "football": true,
+  "basis": "extends_known_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2019,
+    "season": 2019,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "Asst Football Coach",
+    "yearBasis": "snapshot"
+   }
+  ]
+ },
+ {
   "personId": "p-nick-humphrey",
   "personName": "Nick Humphrey",
   "orgId": "ncaa-164",
@@ -2037,6 +3115,121 @@
   ]
  },
  {
+  "personId": "p-jordan-davis",
+  "personName": "Jordan Davis",
+  "orgId": "ncaa-196",
+  "programId": "ncaa-196",
+  "employer": "ECU",
+  "state": "NC",
+  "payrollName": "Jordan Davis",
+  "nameMatch": "exact",
+  "startYear": 2026,
+  "endYear": 2026,
+  "titles": [
+   "Assistant Coach Football"
+  ],
+  "football": true,
+  "basis": "no_bio_stint_at_employer",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://uncdm.northcarolina.edu/salaries/index.php",
+    "year": 2026,
+    "season": 2026,
+    "sourceId": "nc-unc-salaries",
+    "title": "Assistant Coach Football",
+    "yearBasis": "snapshot"
+   }
+  ]
+ },
+ {
+  "personId": "p-hebron-fangupo",
+  "personName": "Hebron \"Loni\" Fangupo",
+  "orgId": "ncaa-30095",
+  "programId": "ncaa-30095",
+  "employer": "Utah Tech University",
+  "state": "UT",
+  "payrollName": "Hebron Fangupo",
+  "nameMatch": "exact",
+  "startYear": 2018,
+  "endYear": 2022,
+  "titles": [
+   "Asst Football Coach - Defense",
+   "Football Camp Coach/Setup",
+   "Assistant Football Coach - Defense",
+   "Football Camp Coach"
+  ],
+  "football": true,
+  "basis": "no_bio_stint_at_employer",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2019,
+    "season": 2018,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Asst Football Coach - Defense",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2020,
+    "season": 2019,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Asst Football Coach - Defense",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2020,
+    "season": 2019,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Football Camp Coach/Setup",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2021,
+    "season": 2020,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Asst Football Coach - Defense",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2022,
+    "season": 2021,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Asst Football Coach - Defense",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2023,
+    "season": 2022,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Assistant Football Coach - Defense",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2023,
+    "season": 2022,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Football Camp Coach",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
   "personId": "p-donovan-jackson",
   "personName": "Donovan Jackson",
   "orgId": "ncaa-632",
@@ -2081,6 +3274,166 @@
     "sourceId": "ga-open-georgia",
     "title": "ASSISTANT COACH",
     "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-rourke-colligan",
+  "personName": "Rourke Colligan",
+  "orgId": "ncaa-197",
+  "programId": "ncaa-197",
+  "employer": "East Stroudsburg University of Pennsylvania",
+  "state": "PA",
+  "payrollName": "Rourke Colligan",
+  "nameMatch": "exact",
+  "startYear": 2025,
+  "endYear": 2025,
+  "titles": [
+   "Asst Football Coach"
+  ],
+  "football": true,
+  "basis": "extends_known_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2025,
+    "season": 2025,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "Asst Football Coach",
+    "yearBasis": "snapshot"
+   }
+  ]
+ },
+ {
+  "personId": "p-aaron-fernandez",
+  "personName": "Aaron Fernandez",
+  "orgId": "ncaa-667",
+  "programId": "ncaa-667",
+  "employer": "Southern Utah University",
+  "state": "UT",
+  "payrollName": "Aaron J. Fernandez",
+  "nameMatch": "exact",
+  "startYear": 2013,
+  "endYear": 2020,
+  "titles": [
+   "Assistant Football Coach",
+   "Assistant Coach, Football"
+  ],
+  "football": true,
+  "basis": "extends_known_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2014,
+    "season": 2013,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Assistant Football Coach",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2015,
+    "season": 2014,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Assistant Football Coach",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2016,
+    "season": 2015,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Assistant Football Coach",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2017,
+    "season": 2016,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Assistant Football Coach",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2018,
+    "season": 2017,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Assistant Football Coach",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2019,
+    "season": 2018,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Assistant Football Coach",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2020,
+    "season": 2019,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Assistant Coach, Football",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2021,
+    "season": 2020,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Assistant Coach, Football",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-zach-martin",
+  "personName": "Zach Martin",
+  "orgId": "ncaa-143",
+  "programId": "ncaa-143",
+  "employer": "Pennsylvania Western University, Clarion",
+  "state": "PA",
+  "payrollName": "Zachary Martin",
+  "nameMatch": "nickname",
+  "startYear": 2024,
+  "endYear": 2025,
+  "titles": [
+   "Assistant Coach Football"
+  ],
+  "football": true,
+  "basis": "no_bio_stint_at_employer",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2024,
+    "season": 2024,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "Assistant Coach Football",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2025,
+    "season": 2025,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "Assistant Coach Football",
+    "yearBasis": "snapshot"
    }
   ]
  },
@@ -2780,6 +4133,35 @@
   ]
  },
  {
+  "personId": "p-stephen-graves",
+  "personName": "Stephen Graves",
+  "orgId": "ncaa-423",
+  "programId": "ncaa-423",
+  "employer": "Millersville University of Pennsylvania",
+  "state": "PA",
+  "payrollName": "Steven Graves",
+  "nameMatch": "nickname",
+  "startYear": 2026,
+  "endYear": 2026,
+  "titles": [
+   "Assistant Football Coach"
+  ],
+  "football": true,
+  "basis": "no_bio_stint_at_employer",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://pennwatch.pa.gov/Employees/Salaries",
+    "year": 2026,
+    "season": 2026,
+    "sourceId": "pa-pennwatch-passhe",
+    "title": "Assistant Football Coach",
+    "yearBasis": "snapshot"
+   }
+  ]
+ },
+ {
   "personId": "p-tylan-martin",
   "personName": "Tylan Martin",
   "orgId": "ncaa-766",
@@ -2895,6 +4277,102 @@
   ]
  },
  {
+  "personId": "p-jack-nelson",
+  "personName": "Jack Nelson",
+  "orgId": "ncaa-667",
+  "programId": "ncaa-667",
+  "employer": "Southern Utah University",
+  "state": "UT",
+  "payrollName": "Jack Nelson",
+  "nameMatch": "exact",
+  "startYear": 2024,
+  "endYear": 2024,
+  "titles": [
+   "Wide Receiver Coach"
+  ],
+  "football": true,
+  "basis": "extends_known_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2025,
+    "season": 2024,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Wide Receiver Coach",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-nick-rosser",
+  "personName": "Nick Rosser",
+  "orgId": "ncaa-667",
+  "programId": "ncaa-667",
+  "employer": "Southern Utah University",
+  "state": "UT",
+  "payrollName": "Nicholas Rosser",
+  "nameMatch": "nickname",
+  "startYear": 2021,
+  "endYear": 2022,
+  "titles": [
+   "Assistant Coach Football"
+  ],
+  "football": true,
+  "basis": "extends_known_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2022,
+    "season": 2021,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Assistant Coach Football",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2023,
+    "season": 2022,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Assistant Coach Football",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-nick-rosser",
+  "personName": "Nick Rosser",
+  "orgId": "ncaa-667",
+  "programId": "ncaa-667",
+  "employer": "Southern Utah University",
+  "state": "UT",
+  "payrollName": "Nicholas Rosser",
+  "nameMatch": "nickname",
+  "startYear": 2024,
+  "endYear": 2024,
+  "titles": [
+   "Cornerbacks Coach"
+  ],
+  "football": false,
+  "basis": "extends_known_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2025,
+    "season": 2024,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Cornerbacks Coach",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
   "personId": "p-ron-hudson",
   "personName": "Ron Hudson",
   "orgId": "ncaa-253",
@@ -2946,6 +4424,54 @@
     "season": 2020,
     "sourceId": "ga-open-georgia",
     "title": "ASSISTANT COACH",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-ron-hudson",
+  "personName": "Ron Hudson",
+  "orgId": "ncaa-30095",
+  "programId": "ncaa-30095",
+  "employer": "Utah Tech University",
+  "state": "UT",
+  "payrollName": "Ronald Hudson",
+  "nameMatch": "nickname",
+  "startYear": 2024,
+  "endYear": 2025,
+  "titles": [
+   "Assistant Football Coach",
+   "Football Camp Staff/Coach"
+  ],
+  "football": true,
+  "basis": "no_bio_stint_at_employer",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2025,
+    "season": 2024,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Assistant Football Coach",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2026,
+    "season": 2025,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Assistant Football Coach",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2026,
+    "season": 2025,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Football Camp Staff/Coach",
     "yearBasis": "fiscal"
    }
   ]
@@ -3250,6 +4776,35 @@
   ]
  },
  {
+  "personId": "p-james-thompson",
+  "personName": "James Thompson",
+  "orgId": "ncaa-457",
+  "programId": "ncaa-457",
+  "employer": "UNC-CH",
+  "state": "NC",
+  "payrollName": "James Thompson",
+  "nameMatch": "exact",
+  "startYear": 2026,
+  "endYear": 2026,
+  "titles": [
+   "Administrative Coordinator"
+  ],
+  "football": true,
+  "basis": "no_bio_stint_at_employer",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://uncdm.northcarolina.edu/salaries/index.php",
+    "year": 2026,
+    "season": 2026,
+    "sourceId": "nc-unc-salaries",
+    "title": "Administrative Coordinator",
+    "yearBasis": "snapshot"
+   }
+  ]
+ },
+ {
   "personId": "p-ryan-ehrets",
   "personName": "Ryan Ehrets",
   "orgId": "ncaa-399",
@@ -3420,6 +4975,63 @@
   ]
  },
  {
+  "personId": "p-devin-anderson",
+  "personName": "Devin Anderson",
+  "orgId": "ncaa-731",
+  "programId": "ncaa-731",
+  "employer": "Utah State University",
+  "state": "UT",
+  "payrollName": "Devin Anderson",
+  "nameMatch": "exact",
+  "startYear": 2021,
+  "endYear": 2024,
+  "titles": [
+   "Athletic Trainer II",
+   "Athletic Trainer"
+  ],
+  "football": true,
+  "basis": "dates_for_undated_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2022,
+    "season": 2021,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Athletic Trainer II",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2023,
+    "season": 2022,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Athletic Trainer II",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2024,
+    "season": 2023,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Athletic Trainer",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2025,
+    "season": 2024,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Athletic Trainer",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
   "personId": "p-kurt-hunsaker",
   "personName": "Kurt Hunsaker",
   "orgId": "ncaa-311",
@@ -3501,6 +5113,35 @@
     "sourceId": "ma-cthru",
     "title": "Head Football Coach",
     "yearBasis": "calendar"
+   }
+  ]
+ },
+ {
+  "personId": "p-john-sikora",
+  "personName": "John Sikora",
+  "orgId": "ncaa-30095",
+  "programId": "ncaa-30095",
+  "employer": "Utah Tech University",
+  "state": "UT",
+  "payrollName": "John Sikora",
+  "nameMatch": "exact",
+  "startYear": 2023,
+  "endYear": 2023,
+  "titles": [
+   "Assistant Football Coach"
+  ],
+  "football": true,
+  "basis": "no_bio_stint_at_employer",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://transparent.utah.gov/",
+    "year": 2024,
+    "season": 2023,
+    "sourceId": "ut-transparent-utah-v2",
+    "title": "Assistant Football Coach",
+    "yearBasis": "fiscal"
    }
   ]
  },

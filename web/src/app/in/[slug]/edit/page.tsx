@@ -141,7 +141,12 @@ export default async function EditProfilePage({ params }: Params) {
               below has no current role there. To match them, show that role again or mark it as a current role.
             </p>
           )}
-          <ExperienceEditor stints={editable.stints} edited={editable.edited} sourceDetail={`${person.fullName} bio`} />
+          <ExperienceEditor
+            stints={editable.stints}
+            edited={editable.edited}
+            sourceDetail={`${person.fullName} bio`}
+            directory={orgId && directoryTitle?.trim() ? { orgId, title: directoryTitle.trim() } : null}
+          />
         </Card>
 
         <p className="px-4 text-center text-caption text-fg-3 md:px-0">

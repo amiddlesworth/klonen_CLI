@@ -54,7 +54,10 @@ export function OrgPicker({ id, value, onChange, error }: OrgPickerProps) {
   }, [query, open]);
 
   const typed = query.trim();
-  const exact = results.some((r) => r.name.toLowerCase() === typed.toLowerCase());
+  const norm = (v: string | null) => (v ?? "").trim().replace(/\s+/g, " ").toLowerCase();
+  // Listed organizations whose name or short name is exactly what was typed (ignoring case).
+  const exactMatches = typed ? results.filter((r) => norm(r.name) === norm(typed) || norm(r.shortName) === norm(typed)) : [];
+  const exact = exactMatches.length > 0;
   const options: ({ kind: "org"; org: OrgOption } | { kind: "text" })[] = [
     ...results.map((org) => ({ kind: "org" as const, org })),
     ...(typed.length >= 2 && !exact ? [{ kind: "text" as const }] : []),
@@ -115,7 +118,16 @@ export function OrgPicker({ id, value, onChange, error }: OrgPickerProps) {
             onChange({ id: null, name: e.target.value.trim() });
           }}
           onFocus={() => setOpen(true)}
-          onBlur={() => setTimeout(() => setOpen(false), 120)}
+          onBlur={() => {
+            // A name typed exactly as one listed organization's, without picking the row, picks it (the
+            // server does the same on Save), so it isn't saved as free text.
+            if (!value.id && exactMatches.length === 1) {
+              const [org] = exactMatches;
+              onChange({ id: org.id, name: org.name });
+              setQuery(org.name);
+            }
+            setTimeout(() => setOpen(false), 120);
+          }}
           onKeyDown={onKeyDown}
           placeholder="Search programs, schools and teams"
           className={cn(CONTROL_CLASSES, "h-9 pl-9 max-md:h-11")}
@@ -167,7 +179,13 @@ export function OrgPicker({ id, value, onChange, error }: OrgPickerProps) {
         </p>
       ) : (
         <p id={helpId} className="text-caption text-fg-3">
-          {value.id ? "Picked from the list." : value.name ? "Not in our list yet: saved as you typed it." : "Pick from the list, or type a name that isn't listed."}
+          {value.id
+            ? "Picked from the list."
+            : exactMatches.length > 1
+              ? "Several organizations have this name: pick yours from the list."
+              : value.name
+                ? "Not in our list yet: saved as you typed it."
+                : "Pick from the list, or type a name that isn't listed."}
         </p>
       )}
     </div>

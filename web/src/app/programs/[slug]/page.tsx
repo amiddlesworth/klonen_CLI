@@ -173,11 +173,11 @@ export default async function ProgramPage({ params, searchParams }: PageProps) {
   ];
   const tabs = [
     { href: tabHref(org.slug, "staff"), label: "Staff", count: staffRead ? counts.staff : null, active: tab === "staff" },
-    { href: tabHref(org.slug, "history"), label: "Staff history", active: tab === "history" },
+    { href: tabHref(org.slug, "history"), label: "History", active: tab === "history" },
     { href: tabHref(org.slug, "alumni"), label: "Alumni coaches", count: counts.coached, active: tab === "alumni" },
     { href: tabHref(org.slug, "jobs"), label: "Jobs", count: counts.jobs, active: tab === "jobs" },
   ];
-  const tabLabel = tab === "history" ? "Staff history" : tab === "alumni" ? "Alumni coaches" : tab === "jobs" ? "Jobs" : "Staff";
+  const tabLabel = tab === "history" ? "History" : tab === "alumni" ? "Alumni coaches" : tab === "jobs" ? "Jobs" : "Staff";
 
   // Dotted years are explained once per page: by the staff list when it shows one, else by the rail card.
   const staffExplains = tab === "staff" && staff.some((u) => u.people.some((p) => staffLedger(staffStints.get(p.id) ?? []).inferred));

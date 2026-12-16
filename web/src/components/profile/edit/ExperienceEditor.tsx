@@ -3,6 +3,7 @@ import { useState, useTransition, type FormEvent } from "react";
 import { useRouter } from "next/navigation";
 import { ArrowDown, ArrowUp, BriefcaseBusiness, Ellipsis, Eye, EyeOff, PenLine, Plus, RotateCcw, Trash2 } from "lucide-react";
 import { ProgramBadges } from "@/components/data/Badges";
+import { InferredKey, InferredYear } from "@/components/data/InferredYear";
 import { SourceDisclosure } from "@/components/data/SourceDisclosure";
 import { Button, buttonClasses } from "@/components/ui/Button";
 import { Checkbox } from "@/components/ui/Checkbox";
@@ -29,6 +30,12 @@ type ExperienceEditorProps = {
   edited: boolean;
   /** "Justin Leatherman bio", for each Source disclosure. */
   sourceDetail: string;
+  /**
+   * The profile shows the current role at this organization with the staff directory's title (the
+   * header's) while its title is the source's: the row says so, so the list and the profile don't seem to
+   * disagree. Null when the profile shows the row's own title.
+   */
+  directory?: { orgId: string; title: string } | null;
 };
 
 const keyOf = (s: EditableStint) => `${s.ref.kind}-${s.ref.id}`;
@@ -40,11 +47,12 @@ const YEARS = seasonOptions(CURRENT_SEASON).map((y) => ({ value: String(y), labe
  * "Add a stint" and "Reset to the sourced record". The first change copies the sourced stints into the
  * coach's own list (lib/actions/profileEdits.ts); the sourced record never changes.
  */
-export function ExperienceEditor({ stints, edited, sourceDetail }: ExperienceEditorProps) {
+export function ExperienceEditor({ stints, edited, sourceDetail, directory = null }: ExperienceEditorProps) {
   const router = useRouter();
   const toast = useToast();
   const [editing, setEditing] = useState<string | null>(null);
   const [resetOpen, setResetOpen] = useState(false);
+  const [deleting, setDeleting] = useState<EditableStint | null>(null);
   const [pending, start] = useTransition();
 
   const run = (fn: () => Promise<{ ok: true } | { ok: false; error: string }>, message: string) =>
@@ -60,6 +68,12 @@ export function ExperienceEditor({ stints, edited, sourceDetail }: ExperienceEdi
 
   const shown = stints.filter((s) => !s.hidden).length;
   const hidden = stints.length - shown;
+  // §6.2: the list dots years that are still the source's inferred ones, and the footer explains the mark
+  // once, with the first dotted year as its sample.
+  const keyYear = stints.find((s) => !s.yearsExplicit && s.startYear != null)?.startYear ?? null;
+  // The row the profile titles with the directory's title: the first shown current role there (model.ts currentStint).
+  const directoryRow = directory ? stints.find((s) => !s.hidden && s.isCurrent && s.orgId === directory.orgId) : undefined;
+  const directoryKey = directoryRow && directory && directoryRow.role.trim() !== directory.title.trim() ? keyOf(directoryRow) : null;
 
   return (
     <div aria-busy={pending || undefined}>
@@ -85,7 +99,14 @@ export function ExperienceEditor({ stints, edited, sourceDetail }: ExperienceEdi
             const { range, count } = seasonRange(s.startYear, s.endYear, s.isCurrent);
             return (
               <li key={key} className="flex gap-3 border-t border-divider py-4 first:border-t-0">
-                <OrgMark shortName={s.org.shortName} name={s.org.name} size={32} className="mt-0.5" />
+                {s.hidden ? (
+                  // A hidden row reads as hidden at a glance: a dashed tile instead of the program mark, and every line in --fg-3.
+                  <span aria-hidden="true" className="mt-0.5 grid size-8 shrink-0 place-items-center rounded-md border border-dashed border-control text-fg-3">
+                    <Icon icon={EyeOff} size={16} />
+                  </span>
+                ) : (
+                  <OrgMark shortName={s.org.shortName} name={s.org.name} size={32} className="mt-0.5" />
+                )}
                 <div className="min-w-0 flex-1">
                   <div className="flex items-start gap-3">
                     <div className="min-w-0 flex-1">
@@ -93,12 +114,12 @@ export function ExperienceEditor({ stints, edited, sourceDetail }: ExperienceEdi
                         {s.role}
                         {s.isCurrent && <span className="sr-only"> (current role)</span>}
                       </p>
-                      <p className="mt-0.5 flex flex-wrap items-center gap-x-1.5 gap-y-1 text-small text-fg-2">
+                      <p className={cn("mt-0.5 flex flex-wrap items-center gap-x-1.5 gap-y-1 text-small", s.hidden ? "text-fg-3" : "text-fg-2")}>
                         <span>{s.org.name}</span>
-                        <ProgramBadges level={s.org.level} conferenceAbbr={s.org.conferenceAbbr} conference={s.org.conference} />
+                        {!s.hidden && <ProgramBadges level={s.org.level} conferenceAbbr={s.org.conferenceAbbr} conference={s.org.conference} />}
                       </p>
-                      <p className="num mt-0.5 whitespace-nowrap text-small text-fg-2">
-                        {range}
+                      <p className={cn("num mt-0.5 whitespace-nowrap text-small", s.hidden ? "text-fg-3" : "text-fg-2")}>
+                        {s.yearsExplicit || !s.startYear ? range : <InferredRange range={range} reason={s.inferredReason} />}
                         {count && <span className="text-fg-3"> · {count}</span>}
                       </p>
                     </div>
@@ -139,13 +160,16 @@ export function ExperienceEditor({ stints, edited, sourceDetail }: ExperienceEdi
                           </MenuItem>
                         )}
                         {s.added && (
-                          <MenuItem icon={Trash2} destructive onClick={() => run(() => deleteStint({ ref: s.ref }), "Stint deleted")}>
-                            Delete stint
+                          <MenuItem icon={Trash2} destructive onClick={() => setDeleting(s)}>
+                            Delete stint…
                           </MenuItem>
                         )}
                       </Menu>
                     </div>
                   </div>
+                  {key === directoryKey && directory && (
+                    <p className="mt-1 text-caption text-fg-3">Shown on your profile with the staff directory&apos;s title: {directory.title}</p>
+                  )}
                   {s.hidden && (
                     <p className="mt-1.5 inline-flex items-center gap-1.5 text-caption text-fg-2">
                       <Icon icon={EyeOff} size={12} />
@@ -153,7 +177,12 @@ export function ExperienceEditor({ stints, edited, sourceDetail }: ExperienceEdi
                     </p>
                   )}
                   {s.provenance === "coach" ? (
-                    <p className="mt-1 text-caption text-fg-3">{s.added ? "Coach-provided · added by you" : "Coach-provided · changed from the source"}</p>
+                    <>
+                      <p className="mt-1 text-caption text-fg-3">
+                        {s.added ? "Coach-provided · added by you" : `Coach-provided · changed from the source${s.sourceSays ? ` · ${s.sourceSays}` : ""}`}
+                      </p>
+                      {!s.added && <SourceDisclosure evidence={s.evidence} sourceUrl={s.sourceUrl} sourceDetail={sourceDetail} className="mt-0.5" />}
+                    </>
                   ) : (
                     <SourceDisclosure evidence={s.evidence} sourceUrl={s.sourceUrl} sourceDetail={sourceDetail} className="mt-1" />
                   )}
@@ -186,6 +215,7 @@ export function ExperienceEditor({ stints, edited, sourceDetail }: ExperienceEdi
           <p className="num text-caption text-fg-3">
             {shown} shown{hidden > 0 && ` · ${hidden} hidden`}
           </p>
+          {keyYear != null && <InferredKey year={keyYear} className="text-caption text-fg-3" />}
           {edited && (
             <Button variant="ghost" icon={RotateCcw} className="ml-auto" disabled={pending} onClick={() => setResetOpen(true)}>
               Reset to sources
@@ -198,7 +228,7 @@ export function ExperienceEditor({ stints, edited, sourceDetail }: ExperienceEdi
         open={resetOpen}
         onOpenChange={setResetOpen}
         title="Reset Experience to the sources?"
-        description="Your added, changed and hidden stints are removed, and the list goes back to what the staff bios say. Your About and headline stay."
+        description="Your added, changed and hidden stints are removed, and the list goes back to what the staff bios say. Your About and headline stay; to go back to the sources there, use “Use the sources” above and save."
         dismissible={false}
         footer={(close) => (
           <>
@@ -216,8 +246,53 @@ export function ExperienceEditor({ stints, edited, sourceDetail }: ExperienceEdi
           </>
         )}
       />
+
+      <Dialog
+        open={deleting != null}
+        onOpenChange={(open) => !open && setDeleting(null)}
+        title="Delete this stint?"
+        description={
+          deleting
+            ? `${deleting.role}, ${deleting.org.name} (${seasonRange(deleting.startYear, deleting.endYear, deleting.isCurrent).range}) is removed from your list. You added it, so it can't be shown again; to keep it off your profile but in your list, hide it instead.`
+            : undefined
+        }
+        dismissible={false}
+        footer={(close) => (
+          <>
+            <Button onClick={close}>Cancel</Button>
+            <Button
+              variant="danger"
+              loading={pending}
+              onClick={() => {
+                const target = deleting;
+                close();
+                if (target) run(() => deleteStint({ ref: target.ref }), "Stint deleted");
+              }}
+            >
+              Delete stint
+            </Button>
+          </>
+        )}
+      />
     </div>
   );
+}
+
+/**
+ * A range whose years are the source's inferred ones (§6.2), dotted as the profile's ledger dots them:
+ * on a current range only the start year ("2023–Present"), else the whole range.
+ */
+function InferredRange({ range, reason }: { range: string; reason: string | null }) {
+  const current = range.match(/^(\d{4})(–Present)$/);
+  if (current) {
+    return (
+      <>
+        <InferredYear reason={reason}>{current[1]}</InferredYear>
+        {current[2]}
+      </>
+    );
+  }
+  return <InferredYear reason={reason}>{range}</InferredYear>;
 }
 
 type Draft = { org: OrgValue; role: string; startYear: string; endYear: string; isCurrent: boolean };

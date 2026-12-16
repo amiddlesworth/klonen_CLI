@@ -213,7 +213,9 @@ export function stintSeasons(s: HistoryStint): { start: number; end: number; und
 
 /** The titles in one listing: "Graduate Assistant / Quarterbacks Coach / Offensive Coordinator" -> 3. */
 export function titlesOf(role: string): string[] {
+  // A slash inside parentheses lists duties of one title ("Student Assistant (quality control / line)").
   return role
+    .replace(/\([^)]*\)/g, "")
     .split(/\s*\/\s*|\s*;\s*/)
     .map((t) => t.trim())
     .filter(Boolean);

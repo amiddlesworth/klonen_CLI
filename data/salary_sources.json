@@ -1,5 +1,230 @@
 [
  {
+  "id": "ut-transparent-utah-v2",
+  "state": "UT",
+  "roster": "flag",
+  "publisher": "Utah Office of the State Auditor, Transparent Utah (entity compensation)",
+  "url": "https://transparent.utah.gov/",
+  "terms": "CC BY 4.0 (site footer: 'Certain rights reserved, data may be used (CC BY 4.0)')",
+  "attribution": "Source: Utah Office of the State Auditor, Transparent Utah, licensed CC BY 4.0.",
+  "notes": "Replaces the earlier HTTP 500 skip: the new site's GET endpoints work. Pay is the fiscal-year sum of salary and wage rows (benefits excluded). Utah, USU and Weber titles carry no sport, so football is set from the program's staff lists (roster_match).",
+  "used": true,
+  "raw_athletics_rows": 8461,
+  "rows": 8461,
+  "programs": [
+   "juco-snow",
+   "ncaa-30095",
+   "ncaa-667",
+   "ncaa-731",
+   "ncaa-732",
+   "ncaa-758"
+  ],
+  "years_covered": "2014-2026",
+  "unmatched_employers_top": [],
+  "fetched": "2026-12-16"
+ },
+ {
+  "id": "mn-transparency",
+  "state": "MN",
+  "publisher": "Minnesota Management & Budget (Transparency MN)",
+  "url": "https://mn.gov/mmb/transparency-mn/payrolldata.jsp",
+  "terms": "Public data under the MN Government Data Practices Act",
+  "skipped": "Checked FY2025: Minnesota State coaches are classified under faculty titles (e.g. 'State University Faculty'); no coach or football title exists, so athletics staff cannot be identified. University of Minnesota is not included.",
+  "used": false
+ },
+ {
+  "id": "ut-transparent-utah",
+  "state": "UT",
+  "publisher": "Utah State Auditor, Transparent Utah",
+  "url": "https://old.transparent.utah.gov/entity_comp.php",
+  "terms": "CC BY 4.0 (site footer)",
+  "skipped": "The downloader's query service returned HTTP 500 for compensation requests on 2026-12-16; retry later.",
+  "used": false
+ },
+ {
+  "id": "ri-transparency",
+  "state": "RI",
+  "publisher": "RI Department of Administration, State Employee Payroll Search",
+  "url": "https://transparency.ri.gov/payroll/",
+  "terms": "Official state public record",
+  "skipped": "robots.txt disallows all paths for general user agents.",
+  "used": false
+ },
+ {
+  "id": "nm-unm-sunshine",
+  "state": "NM",
+  "publisher": "University of New Mexico, Sunshine Portal Salary Book",
+  "url": "https://sunshine.unm.edu/salary-book/salary-by-employee-name.html",
+  "terms": "Public record (NMSA 10-16D)",
+  "skipped": "robots.txt disallows /salary-book/ and /cache/ for all user agents.",
+  "used": false
+ },
+ {
+  "id": "ca-transparent-california",
+  "state": "CA",
+  "publisher": "Transparent California (Nevada Policy Research Institute)",
+  "url": "https://transparentcalifornia.com/",
+  "terms": "Not confirmed",
+  "skipped": "Third-party aggregator; reuse terms could not be confirmed and downloads may need an account.",
+  "used": false
+ },
+ {
+  "id": "nv-transparent-nevada",
+  "state": "NV",
+  "publisher": "Transparent Nevada (Nevada Policy Research Institute)",
+  "url": "https://transparentnevada.com/salaries/university-nevada-reno/",
+  "terms": "No reuse license found (disclaimer page only)",
+  "skipped": "Third-party aggregator with no stated reuse license; NSHE data also stops in 2021.",
+  "used": false
+ },
+ {
+  "id": "fl-college-salaries",
+  "state": "FL",
+  "publisher": "Florida DMS, State of Florida College Salaries",
+  "url": "https://college-salaries.myflorida.com/",
+  "terms": "Florida Public Records Law (Ch. 119)",
+  "skipped": "Covers Florida College System only (no registry football programs); export is client-side. The State University System feed (Board of Governors) was unreachable.",
+  "used": false
+ },
+ {
+  "id": "in-gateway",
+  "state": "IN",
+  "publisher": "Indiana Gateway, Public Employee Compensation",
+  "url": "https://gateway.ifionline.org/report_builder/Default2.aspx?rptType=employComp&rptVer=a",
+  "terms": "Public record under the Indiana Access to Public Records Act",
+  "skipped": "No bulk file; per-unit export needs ASP.NET postbacks or a headless browser. Not automated yet.",
+  "used": false
+ },
+ {
+  "id": "ok-omes-payroll",
+  "state": "OK",
+  "publisher": "Oklahoma OMES, data.ok.gov",
+  "url": "https://data.ok.gov/dataset/state-of-oklahoma-payroll-fiscal-year-2026",
+  "terms": "CC BY (2010-FY2024); blank license for FY2025+",
+  "skipped": "First initial only and no job title, so coaches cannot be identified.",
+  "used": false
+ },
+ {
+  "id": "pa-pennwatch",
+  "state": "PA",
+  "publisher": "Commonwealth of Pennsylvania, PennWATCH",
+  "url": "https://pennwatch.pa.gov/Employees/Salaries",
+  "terms": "Public record (Act 18 of 2012)",
+  "skipped": "Query-based export only; not automated yet. Penn State, Pitt and Temple are not included.",
+  "used": false
+ },
+ {
+  "id": "wa-fiscal-leap",
+  "state": "WA",
+  "publisher": "Washington OFM via LEAP (fiscal.wa.gov)",
+  "url": "https://fiscal.wa.gov/Staffing/Salaries",
+  "terms": "Public record",
+  "skipped": "Bulk file is only sent on request by email (leap@leg.wa.gov).",
+  "used": false
+ },
+ {
+  "id": "nh-transparentnh",
+  "state": "NH",
+  "publisher": "TransparentNH",
+  "url": "https://www.nh.gov/transparentnh/search/",
+  "terms": "Public record (RSA 9-F:1)",
+  "skipped": "State agencies only; UNH and Plymouth State are not included.",
+  "used": false
+ },
+ {
+  "id": "nj-yourmoney",
+  "state": "NJ",
+  "publisher": "NJ OMB, YourMoney Agency Payroll",
+  "url": "https://data.nj.gov/Government-Finance/YourMoney-Agency-Payroll/iqwc-r2w7",
+  "terms": "Public record (OPRA)",
+  "skipped": "No state universities or colleges in the agency list.",
+  "used": false
+ },
+ {
+  "id": "tx-tribune",
+  "state": "TX",
+  "publisher": "Texas Tribune Government Salaries Explorer",
+  "url": "https://salaries.texastribune.org/",
+  "terms": "Republishing guidelines (attribution)",
+  "skipped": "University employees removed since May 2020.",
+  "used": false
+ },
+ {
+  "id": "vt-dhr",
+  "state": "VT",
+  "publisher": "State of Vermont DHR (data.vermont.gov)",
+  "url": "https://data.vermont.gov/d/jgqy-2smf",
+  "terms": "Public record",
+  "skipped": "State employees only; no registry programs.",
+  "used": false
+ },
+ {
+  "id": "nc-unc-salaries",
+  "state": "NC",
+  "publisher": "UNC System Office, UNC Salary Information Database",
+  "url": "https://uncdm.northcarolina.edu/salaries/index.php",
+  "terms": "The site states 'Employee salaries are public'; no license or reuse restriction stated.",
+  "attribution": "Source: The University of North Carolina System Office, UNC Salary Information Database.",
+  "notes": "Current quarterly snapshot only (base salary); each rerun in a new month adds that quarter's snapshot.",
+  "used": true,
+  "raw_athletics_rows": 1278,
+  "rows": 816,
+  "programs": [
+   "ncaa-196",
+   "ncaa-210",
+   "ncaa-223",
+   "ncaa-27",
+   "ncaa-457",
+   "ncaa-458",
+   "ncaa-488",
+   "ncaa-489",
+   "ncaa-490",
+   "ncaa-537",
+   "ncaa-769",
+   "ncaa-791"
+  ],
+  "years_covered": "2026-2026",
+  "unmatched_employers_top": [
+   "UNCW",
+   "UNCG",
+   "UNCA"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "id": "pa-pennwatch-passhe",
+  "state": "PA",
+  "roster": "assign",
+  "publisher": "Commonwealth of Pennsylvania, PennWATCH (Employee Salaries), agency 90 'System of Higher Education' (PASSHE)",
+  "url": "https://pennwatch.pa.gov/Employees/Salaries",
+  "terms": "Public record under Act 18 of 2012; site footer 'Copyright Commonwealth of Pennsylvania. All rights reserved', no explicit data license. The salaries themselves are a statutory public record.",
+  "attribution": "Source: Commonwealth of Pennsylvania, PennWATCH employee salaries (System of Higher Education).",
+  "notes": "One snapshot per year (the 11/15 as-of date). No campus column: athletics rows are assigned to a PASSHE football program only when the name appears on exactly one PASSHE program's football staff lists (season roster pages, archives, live staff page, resolved stints).",
+  "used": true,
+  "raw_athletics_rows": 8054,
+  "rows": 382,
+  "programs": [
+   "ncaa-106",
+   "ncaa-143",
+   "ncaa-197",
+   "ncaa-209",
+   "ncaa-307",
+   "ncaa-339",
+   "ncaa-360",
+   "ncaa-423",
+   "ncaa-638",
+   "ncaa-643",
+   "ncaa-65",
+   "ncaa-765"
+  ],
+  "years_covered": "2012-2026",
+  "unmatched_employers_top": [
+   "(no single roster match)",
+   "(several roster matches)"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
   "id": "ct-openpayroll",
   "state": "CT",
   "publisher": "Connecticut Office of the State Comptroller (OpenPayroll), data.ct.gov",
@@ -208,140 +433,5 @@
    "Spokane Community College"
   ],
   "fetched": "2026-12-16"
- },
- {
-  "id": "mn-transparency",
-  "state": "MN",
-  "publisher": "Minnesota Management & Budget (Transparency MN)",
-  "url": "https://mn.gov/mmb/transparency-mn/payrolldata.jsp",
-  "terms": "Public data under the MN Government Data Practices Act",
-  "skipped": "Checked FY2025: Minnesota State coaches are classified under faculty titles (e.g. 'State University Faculty'); no coach or football title exists, so athletics staff cannot be identified. University of Minnesota is not included.",
-  "used": false
- },
- {
-  "id": "ut-transparent-utah",
-  "state": "UT",
-  "publisher": "Utah State Auditor, Transparent Utah",
-  "url": "https://old.transparent.utah.gov/entity_comp.php",
-  "terms": "CC BY 4.0 (site footer)",
-  "skipped": "The downloader's query service returned HTTP 500 for compensation requests on 2026-12-16; retry later.",
-  "used": false
- },
- {
-  "id": "ri-transparency",
-  "state": "RI",
-  "publisher": "RI Department of Administration, State Employee Payroll Search",
-  "url": "https://transparency.ri.gov/payroll/",
-  "terms": "Official state public record",
-  "skipped": "robots.txt disallows all paths for general user agents.",
-  "used": false
- },
- {
-  "id": "nm-unm-sunshine",
-  "state": "NM",
-  "publisher": "University of New Mexico, Sunshine Portal Salary Book",
-  "url": "https://sunshine.unm.edu/salary-book/salary-by-employee-name.html",
-  "terms": "Public record (NMSA 10-16D)",
-  "skipped": "robots.txt disallows /salary-book/ and /cache/ for all user agents.",
-  "used": false
- },
- {
-  "id": "ca-transparent-california",
-  "state": "CA",
-  "publisher": "Transparent California (Nevada Policy Research Institute)",
-  "url": "https://transparentcalifornia.com/",
-  "terms": "Not confirmed",
-  "skipped": "Third-party aggregator; reuse terms could not be confirmed and downloads may need an account.",
-  "used": false
- },
- {
-  "id": "nv-transparent-nevada",
-  "state": "NV",
-  "publisher": "Transparent Nevada (Nevada Policy Research Institute)",
-  "url": "https://transparentnevada.com/salaries/university-nevada-reno/",
-  "terms": "No reuse license found (disclaimer page only)",
-  "skipped": "Third-party aggregator with no stated reuse license; NSHE data also stops in 2021.",
-  "used": false
- },
- {
-  "id": "fl-college-salaries",
-  "state": "FL",
-  "publisher": "Florida DMS, State of Florida College Salaries",
-  "url": "https://college-salaries.myflorida.com/",
-  "terms": "Florida Public Records Law (Ch. 119)",
-  "skipped": "Covers Florida College System only (no registry football programs); export is client-side. The State University System feed (Board of Governors) was unreachable.",
-  "used": false
- },
- {
-  "id": "in-gateway",
-  "state": "IN",
-  "publisher": "Indiana Gateway, Public Employee Compensation",
-  "url": "https://gateway.ifionline.org/report_builder/Default2.aspx?rptType=employComp&rptVer=a",
-  "terms": "Public record under the Indiana Access to Public Records Act",
-  "skipped": "No bulk file; per-unit export needs ASP.NET postbacks or a headless browser. Not automated yet.",
-  "used": false
- },
- {
-  "id": "ok-omes-payroll",
-  "state": "OK",
-  "publisher": "Oklahoma OMES, data.ok.gov",
-  "url": "https://data.ok.gov/dataset/state-of-oklahoma-payroll-fiscal-year-2026",
-  "terms": "CC BY (2010-FY2024); blank license for FY2025+",
-  "skipped": "First initial only and no job title, so coaches cannot be identified.",
-  "used": false
- },
- {
-  "id": "pa-pennwatch",
-  "state": "PA",
-  "publisher": "Commonwealth of Pennsylvania, PennWATCH",
-  "url": "https://pennwatch.pa.gov/Employees/Salaries",
-  "terms": "Public record (Act 18 of 2012)",
-  "skipped": "Query-based export only; not automated yet. Penn State, Pitt and Temple are not included.",
-  "used": false
- },
- {
-  "id": "wa-fiscal-leap",
-  "state": "WA",
-  "publisher": "Washington OFM via LEAP (fiscal.wa.gov)",
-  "url": "https://fiscal.wa.gov/Staffing/Salaries",
-  "terms": "Public record",
-  "skipped": "Bulk file is only sent on request by email (leap@leg.wa.gov).",
-  "used": false
- },
- {
-  "id": "nh-transparentnh",
-  "state": "NH",
-  "publisher": "TransparentNH",
-  "url": "https://www.nh.gov/transparentnh/search/",
-  "terms": "Public record (RSA 9-F:1)",
-  "skipped": "State agencies only; UNH and Plymouth State are not included.",
-  "used": false
- },
- {
-  "id": "nj-yourmoney",
-  "state": "NJ",
-  "publisher": "NJ OMB, YourMoney Agency Payroll",
-  "url": "https://data.nj.gov/Government-Finance/YourMoney-Agency-Payroll/iqwc-r2w7",
-  "terms": "Public record (OPRA)",
-  "skipped": "No state universities or colleges in the agency list.",
-  "used": false
- },
- {
-  "id": "tx-tribune",
-  "state": "TX",
-  "publisher": "Texas Tribune Government Salaries Explorer",
-  "url": "https://salaries.texastribune.org/",
-  "terms": "Republishing guidelines (attribution)",
-  "skipped": "University employees removed since May 2020.",
-  "used": false
- },
- {
-  "id": "vt-dhr",
-  "state": "VT",
-  "publisher": "State of Vermont DHR (data.vermont.gov)",
-  "url": "https://data.vermont.gov/d/jgqy-2smf",
-  "terms": "Public record",
-  "skipped": "State employees only; no registry programs.",
-  "used": false
  }
 ]

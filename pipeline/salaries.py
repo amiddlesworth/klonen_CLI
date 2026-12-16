@@ -282,6 +282,15 @@ ALIASES: dict[str, dict[str, str]] = {
     },
     "NE": {"UNL": "ncaa-463", "UNK": "ncaa-1156"},
     "OH": {"Ohio State University": "ncaa-518"},
+    "SC": {"University of South Carolina": "ncaa-648"},
+    "AR": {"University of Arkansas, Fayetteville": "ncaa-31", "University of Arkansas at Pine Bluff": "ncaa-2678",
+           "University of Arkansas at Monticello": "ncaa-8411"},
+    "UT": {"Utah Tech University": "ncaa-30095", "Dixie State University": "ncaa-30095"},
+    "NC": {  # UNC System campus codes
+        "ASU": "ncaa-27", "ECU": "ncaa-196", "ECSU": "ncaa-210", "FSU": "ncaa-223", "NCA&T": "ncaa-488",
+        "NCCU": "ncaa-489", "NCSU": "ncaa-490", "UNC-CH": "ncaa-457", "UNCC": "ncaa-458", "UNCP": "ncaa-537",
+        "WCU": "ncaa-769", "WSSU": "ncaa-791",
+    },
 }
 
 
@@ -320,7 +329,7 @@ _NON_ATHLETIC_COACH = re.compile(
     r"data|peer|graduation|job|technology|retention|transfer|financial|finance|leadership|"
     r"completion|enrollment|loan|writing|language|language arts|science|teacher|teaching|learning|"
     r"curriculum|behavior|behaviour|recovery|employment|benefits?|navigation|apprenticeship|nutrition|fitness|"
-    r"wellbeing|well-being|advising|tutoring|parent|family|housing|residence|it)\s+coach",
+    r"wellbeing|well-being|advising|tutoring|parent|family|housing|residence|support|it)\s+coach",
     re.I,
 )
 _ATHLETIC = re.compile(
@@ -348,6 +357,108 @@ def athletic_title(title: str | None, department: str | None = None) -> bool:
 
 def football_related(title: str | None, department: str | None = None) -> bool:
     return bool(_FOOTBALL.search(title or "") or _FOOTBALL.search(department or ""))
+
+
+# --------------------------------------------------------------------------- roster names
+# Some payrolls give only a generic coach title ('ATHLETICS COACH', 'COACH AST 2'), only a name, or no
+# campus (PennWATCH pools the PASSHE universities). Those rows are tied to football through the program's
+# own staff lists: the season roster/coaches pages (data/season_staffs.json and the in-progress crawl
+# under pipeline/work/season_staffs/), archived staff pages (data/archive_staffs.json), the live staff
+# page (pipeline/work/staff.json) and the stints already resolved from bios (data/tenures.json).
+
+def person_tokens(s: str | None) -> list[str]:
+    import unicodedata
+    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
+    s = re.sub(r"[.'’`]", "", s)
+    toks = [t for t in re.split(r"[^a-z]+", s) if t]
+    while len(toks) > 2 and toks[-1] in {"jr", "sr", "ii", "iii", "iv", "v"}:
+        toks.pop()
+    return toks
+
+
+def _first_ok(a: str, b: str) -> bool:
+    """Same first name: equal, an initial of the other, or a 3+ letter prefix (Chris / Christopher)."""
+    if a == b:
+        return True
+    if len(a) == 1 or len(b) == 1:
+        return a[0] == b[0]
+    short, long_ = sorted((a, b), key=len)
+    return len(short) >= 3 and long_.startswith(short)
+
+
+class RosterIndex:
+    """Football staff names per program, from season rosters, archives, live staff pages and tenures."""
+
+    def __init__(self, names_by_program: dict[str, set[str]] | None = None):
+        self.by_last: dict[str, dict[str, list[list[str]]]] = defaultdict(lambda: defaultdict(list))
+        for pid, names in (names_by_program or {}).items():
+            for n in names:
+                self.add(pid, n)
+
+    def add(self, pid: str, name: str) -> None:
+        toks = person_tokens(name)
+        if len(toks) < 2:
+            return
+        self.by_last[toks[-1]][pid].append(toks[:-1])
+        if len(toks) >= 3:  # compound surname: 'Van Horn', 'De La Cruz'
+            self.by_last["".join(toks[-2:])][pid].append(toks[:-2])
+
+    def programs_for(self, name: str, candidates: set[str] | None = None) -> set[str]:
+        """Programs whose staff lists hold this payroll name (surname exact, first name compatible)."""
+        toks = person_tokens(name)
+        if len(toks) < 2:
+            return set()
+        out = set()
+        for k in (1, 2):
+            if len(toks) <= k:
+                break
+            last = "".join(toks[-k:])
+            given = toks[:-k]
+            for pid, firsts in self.by_last.get(last, {}).items():
+                if candidates is not None and pid not in candidates:
+                    continue
+                if any(f and _first_ok(f[0], given[0]) for f in firsts):
+                    out.add(pid)
+        return out
+
+    def has(self, pid: str, name: str) -> bool:
+        return bool(self.programs_for(name, {pid}))
+
+
+def load_roster_index(data_dir: Path | None = None, work: Path | None = None) -> RosterIndex:
+    data_dir = data_dir or REPO / "data"
+    work = work or WORK
+    names: dict[str, set[str]] = defaultdict(set)
+
+    def read(p: Path):
+        try:
+            return json.loads(p.read_text()) if p.exists() else None
+        except (json.JSONDecodeError, OSError):
+            return None
+
+    for p in (data_dir / "season_staffs.json", data_dir / "archive_staffs.json"):
+        for page in read(p) or []:
+            for s in page.get("staff") or []:
+                if s.get("name"):
+                    names[page["program_id"]].add(s["name"])
+    prog = read(work / "season_staffs" / "progress.json") or {}
+    for rec in prog.values():
+        for page in rec.get("seasons") or []:
+            for s in page.get("staff") or []:
+                if s.get("name"):
+                    names[page.get("program_id") or rec["program_id"]].add(s["name"])
+    for rec in read(work / "staff.json") or []:
+        for s in rec.get("staff") or []:
+            if s.get("name"):
+                names[rec["program_id"]].add(s["name"])
+    people = {p["id"]: p.get("fullName") for p in read(data_dir / "people.json") or []}
+    for t in read(data_dir / "tenures.json") or []:
+        if t.get("asPlayer") or t.get("sport", "football") != "football":
+            continue
+        n = people.get(t.get("personId"))
+        if n:
+            names[t["orgId"]].add(n)
+    return RosterIndex(names)
 
 
 # --------------------------------------------------------------------------- helpers
@@ -644,6 +755,319 @@ def src_wa_2010(f: Fetcher) -> list[dict]:
     return out
 
 
+# --------------------------------------------------------------------------- sources added 2026-12-16
+
+def _cells(row_html: str) -> list[str]:
+    import html as _html
+    return [_html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", c))).strip()
+            for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", row_html, re.S)]
+
+
+def html_table_rows(text: str) -> list[list[str]]:
+    return [_cells(r) for r in re.findall(r"<tr[^>]*>(.*?)</tr>", text, re.S)]
+
+
+def pdf_text(path: Path, *args: str) -> str:
+    """pdftotext -layout output (cached next to the PDF)."""
+    import subprocess
+    out = path.with_suffix(path.suffix + (".raw" if "-raw" in args else "") + ".txt")
+    if not out.exists() or out.stat().st_mtime < path.stat().st_mtime:
+        subprocess.run(["pdftotext", *(args or ("-layout",)), str(path), str(out)], check=True,
+                       stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    return out.read_text(errors="replace")
+
+
+# PennWATCH: one plain form POST per as-of date returns every PASSHE row (agency 90). There is no campus
+# column, so rows are assigned to a PASSHE football program by name against that program's staff lists.
+PA_URL = "https://pennwatch.pa.gov/Employees/Salaries"
+PASSHE_PROGRAMS = ["ncaa-65", "ncaa-106", "ncaa-143", "ncaa-197", "ncaa-209", "ncaa-307", "ncaa-339",
+                   "ncaa-360", "ncaa-423", "ncaa-638", "ncaa-643", "ncaa-765"]
+
+
+def parse_pennwatch(text: str) -> list[dict]:
+    out = []
+    for c in html_table_rows(text):
+        if len(c) < 6 or c[0] == "Last Name":
+            continue
+        last, first, pos, annual, wage, _area = c[:6]
+        out.append(dict(name=display_name(f"{last}, {first}"), title=pos, annual=money(annual) if annual else None,
+                        hourly=bool(wage)))
+    return out
+
+
+def src_pa_pennwatch(f: Fetcher) -> list[dict]:
+    form = f.request("GET", PA_URL, f.path_for("pa-pennwatch-form", ".html"))
+    if not form:
+        return []
+    t = form.read_text(errors="replace")
+    dates = re.findall(r'<option[^>]*value="(\d+/\d+/\d{4})"', t)
+    fall = sorted({d for d in dates if d.startswith("11/15/")}, key=lambda d: d[-4:])
+    token = None
+    out = []
+    for d in fall:
+        year = int(d[-4:])
+        dest = f.path_for(f"pa-pennwatch-90-{year}-11", ".html")
+        if not dest.exists() or f.refresh:
+            if token is None:  # a fresh token, with the session's antiforgery cookie
+                live_path = f.path_for("pa-pennwatch-form-live", ".html")
+                live_path.unlink(missing_ok=True)  # never a cached token
+                live = f.request("GET", PA_URL, live_path)
+                if live:
+                    m = re.search(r'name="__RequestVerificationToken" type="hidden" value="([^"]+)"', live.read_text())
+                    token = m.group(1) if m else None
+                if not token:
+                    break
+            data = {"LastName": "", "FirstName": "", "SelectedAgency": "90", "SelectedMonthlyRange": "All",
+                    "SelectedAsOfDate": d, "__RequestVerificationToken": token}
+            if not f.request("POST", PA_URL + "?handler=ExecuteSearch", dest, data=data):
+                continue
+        for r in parse_pennwatch(dest.read_text(errors="replace")):
+            if not athletic_title(r["title"]):
+                continue
+            out.append(dict(employer=None, name=r["name"], title=r["title"], department=None, year=year,
+                            year_basis="snapshot", pay=None if r["hourly"] else r["annual"],
+                            pay_type="annual_salary", annual_rate=None if r["hourly"] else r["annual"]))
+    return out
+
+
+# UNC System salary database: accept the notice (POST action=agree sets PHPSESSID), then ajax.php returns
+# every row matching a filter as JSON. Current quarterly snapshot only.
+NC_BASE = "https://uncdm.northcarolina.edu/salaries/"
+NC_QUERIES = ["department=Football", "department=Athlet", "position=Coach", "position=Football", "position=Strength"]
+
+
+def nc_snapshot_year(index_html: str) -> int:
+    m = re.search(r"as of \w+ \d{1,2}, (\d{4})", index_html)
+    return int(m.group(1)) if m else int(time.strftime("%Y"))
+
+
+def parse_unc_json(text: str) -> list[dict]:
+    d = json.loads(text)
+    names = d.get("names") or ["campus", "first", "last", "department", "position", "salary"]
+    return [dict(zip(names, r)) for r in d.get("data") or []]
+
+
+def src_nc_unc(f: Fetcher) -> list[dict]:
+    stamp = time.strftime("%Y-%m")
+    agree = f.request("POST", NC_BASE + "index.php", f.path_for(f"nc-unc-agree-{stamp}", ".html"), data={"action": "agree"})
+    if not agree:
+        return []
+    year = nc_snapshot_year(agree.read_text(errors="replace"))
+    out, seen = [], set()
+    for q in NC_QUERIES:
+        p = f.request("GET", f"{NC_BASE}ajax.php?type=json&{q}", f.path_for(f"nc-unc-{year}-{stamp}-{q.replace('=', '-')}", ".json"))
+        if not p:
+            continue
+        for r in parse_unc_json(p.read_text(errors="replace")):
+            key = (r.get("campus"), r.get("first"), r.get("last"), r.get("position"), r.get("department"))
+            if key in seen:
+                continue
+            seen.add(key)
+            out.append(dict(employer=r.get("campus"), name=display_name(f"{r.get('last', '')}, {r.get('first', '')}"),
+                            title=r.get("position"), department=(r.get("department") or "").strip() or None, year=year,
+                            year_basis="snapshot", pay=money(r.get("salary")), pay_type="base_salary",
+                            annual_rate=money(r.get("salary"))))
+    return out
+
+
+# Transparent Utah (State Auditor): one JSON per entity and fiscal year; several rows per person (one per
+# fund and pay category), so pay is the sum of the non-benefit rows. Large entities are static files in a
+# public bucket; the others come from the site's query service (a plain GET).
+UT_QUERY = "https://tu-query-handler-prod-778714388561.us-west3.run.app/"
+UT_BUCKET = "https://storage.googleapis.com/tu-large-entity-data-response-bucket/entity_compensation/"
+UT_LARGE = {1, 3, 5, 17, 35, 45, 57, 73, 207, 259, 263, 331}
+UT_ENTITIES = {3: "University of Utah", 5: "Weber State University", 7: "Utah State University",
+               15: "Utah Tech University", 19: "Southern Utah University", 11: "Snow College"}
+
+
+def aggregate_utah(rows: list[dict], employer: str, fy: int) -> list[dict]:
+    pay: dict[tuple, float] = defaultdict(float)
+    dept: dict[tuple, str] = {}
+    for r in rows:
+        title = (r.get("title") or "").strip()
+        orgs = " / ".join(x for x in (r.get("org2"), r.get("org3"), r.get("org4")) if x and x != "AVAILABLE")
+        if not athletic_title(title, orgs):
+            continue
+        key = (r.get("employee_name") or "", title)
+        dept.setdefault(key, orgs or None)
+        if (r.get("cat1") or "").lower() != "benefits":
+            pay[key] += float(r.get("net_amount") or 0)
+        else:
+            pay.setdefault(key, 0.0)
+    return [dict(employer=employer, name=display_name(n), title=t, department=dept[(n, t)], year=fy, year_basis="fiscal",
+                 pay=round(v, 2) or None, pay_type="gross_paid", annual_rate=None) for (n, t), v in pay.items()]
+
+
+def src_ut(f: Fetcher) -> list[dict]:
+    ent = f.request("GET", UT_QUERY + "?function=getAvailableEntitiesByYearPY&parameter=[]",
+                    f.path_for(f"ut-entities-{time.strftime('%Y-%m')}", ".json"))
+    if not ent:
+        return []
+    years = defaultdict(set)
+    for e in json.loads(ent.read_text()):
+        years[e["entity_id"]].add(e["fiscal_year"])
+    out = []
+    for eid, employer in UT_ENTITIES.items():
+        for fy in sorted(years.get(eid, ())):
+            if eid in UT_LARGE:
+                url = f"{UT_BUCKET}{eid}/{fy}.json"
+            else:
+                url = UT_QUERY + "?function=getEntityCompensation&parameter=" + quote(
+                    json.dumps({"entity_name": str(eid), "fiscal_year": str(fy)}, separators=(",", ":")))
+            p = f.get(url, f.path_for(f"ut-{eid}-{fy}", ".json"), timeout=1800)
+            if not p:
+                continue
+            try:
+                rows = json.loads(p.read_text())
+            except json.JSONDecodeError:
+                print(f"  bad JSON for Utah entity {eid} FY{fy}", file=sys.stderr)
+                continue
+            out.extend(aggregate_utah(rows if isinstance(rows, list) else [], employer, fy))
+    return out
+
+
+# South Carolina state salaries ($50,000 and up): a Drupal view, paged plain GETs per agency and state job class.
+SC_URL = "https://admin.sc.gov/transparency/state-salaries"
+SC_AGENCIES = {"42091": "CLEMSON UNIVERSITY", "42681": "COASTAL CAROLINA UNIVERSITY", "41876": "THE CITADEL",
+               "42806": "UNIVERSITY OF SOUTH CAROLINA"}
+SC_JOBS = {"41911": "ATHLETICS COACH", "42251": "ASSISTANT COACH", "42086": "ATHLETICS DIRECTOR",
+           "42011": "ATHLETICS ADMINISTRATOR", "42501": "ATHLETIC TRAINER"}
+
+
+def parse_sc_page(text: str) -> tuple[list[dict], int | None]:
+    rows = []
+    for c in html_table_rows(text):
+        if len(c) < 5 or c[0].startswith("Last Name"):
+            continue
+        rows.append(dict(last=c[0], first=c[1], agency=c[2], title=c[3], pay=money(c[4]), bonus=money(c[5]) if len(c) > 5 else None))
+    m = re.search(r"Last Updated:\s*(?:<[^>]+>\s*)*([A-Z][a-z]+ \d{1,2}, (\d{4}))", text)
+    return rows, int(m.group(2)) if m else None
+
+
+def src_sc(f: Fetcher) -> list[dict]:
+    stamp = time.strftime("%Y-%m")
+    out = []
+    for aid, agency in SC_AGENCIES.items():
+        for jid in SC_JOBS:
+            page = 0
+            while page < 50:
+                url = f"{SC_URL}?firstname=&lastname=&agency={aid}&job={jid}&page={page}"
+                t = f.text(url, f"sc-{stamp}-{aid}-{jid}-{page}")
+                if not t:
+                    break
+                rows, year = parse_sc_page(t)
+                for r in rows:
+                    out.append(dict(employer=r["agency"] or agency, name=display_name(f"{r['last']}, {r['first']}"),
+                                    title=r["title"], department=None, year=year or int(stamp[:4]), year_basis="snapshot",
+                                    pay=r["pay"], pay_type="total_compensation", annual_rate=None))
+                if not rows or f"page={page + 1}" not in t:
+                    break
+                page += 1
+    return out
+
+
+# Arkansas: each public university files its operating (position) budget with the Division of Higher
+# Education (Ark. Code 25-1-118), posted as https://adhe.edu/File/<INST>%20FY<yy>.pdf. Budgeted positions,
+# not paid earnings. Every institution lays its PDF out differently, so each has its own line pattern;
+# the sport comes from the department header or the fund/org code where the title does not name it.
+AR_FILE = "https://adhe.edu/File/{inst}%20FY{yy}.pdf"
+AR_YEARS = range(22, 28)
+_N = r"[A-Z][A-Za-z'\-. ]*?"
+AR_LAYOUTS: dict[str, dict] = {
+    # P00014266 Assistant Football Coach - Chad Lunsford      250,000.00
+    "UAF": dict(employer="University of Arkansas, Fayetteville", name="first_last",
+                rx=r"P\d{8}\s+(?P<title>.+?) - (?P<name>[A-Z][A-Za-z'\-. ]+?)\s{2,}(?:[A-Za-z\- ]+Salaries\s+)?(?P<pay>[\d,]+(?:\.\d\d)?)\b",
+                dept_rx=r"CC\d+ UAF \| \w+ \| (?P<dept>.+?)\s{2,}"),
+    # A00186     1 JONES, LYLE A.     2443 HEAD FOOTBALL COACH    12.0    100%      255,265        263,434
+    "ASUJ": dict(employer="Arkansas State University", name="last_first",
+                 rx=r"^\s*A\d{5}\s+\d+\.?\s+(?P<name>[A-Z][A-Z'\-. ]+,\s*[A-Z][A-Z'\-. ]*?)\s+\d{4}\s+(?P<title>[A-Z].+?)\s+\d+(?:\.\d+)?\s+[\d.]+%\s+[\d,]+\s+(?P<pay>[\d,]+)\s*$",
+                 header_rx=r"^\s*Department Name\s{2,}(?P<dept>\S.*?)\s*$"),
+    #          NATHAN BROWN          HEAD COACH FOOTBALL          620100      40,055 228,888
+    "UCA": dict(employer="University of Central Arkansas", name="first_last",
+                rx=r"^\s{8,}(?P<name>[A-Z][A-Z'\-.]+(?: [A-Z][A-Z'\-.]+)+)\s{2,}(?P<title>[A-Z][A-Z0-9/&'\-., ]+?)\s{2,}\d{6}\s+(?:[\d,]+\s+)*(?P<pay>[\d,]+)\s*$"),
+    #  401011    Roy Thompson    Head Coach    150000 182010 ATFTBM  0.00 ... 89,096.00
+    "ATU": dict(employer="Arkansas Tech University", name="first_last", sum_lines=True,
+                rx=[r"^\s*\d{6}\s+(?P<name>[A-Z][A-Za-z'\-.]+(?: [A-Za-z'\-.]+)+?)\s{2,}(?P<title>\S.*?)\s{2,}\d{6}\s+\d{6}\s+(?P<code>[A-Z0-9]{6})\s+.*?(?P<pay>[\d,]+\.\d\d)\s*$",
+                    # FY24 layout: position, name, title, program code, fund, org, then the amount columns
+                    r"^\s*\d{6}\s+(?P<name>[A-Z][A-Za-z'\-.]+(?: [A-Za-z'\-.]+)+?)\s{2,}(?P<title>\S.*?)\s{2,}[A-Z]{2}\d{4}\s+\d{6}\s+\d{6}\s+(?P<pay>[\d,]+\.\d\d)"],
+                code_dept={"ATFTBM": "Football"}),
+    # 1   HAMPTON, ALONZO    HEAD COACH    120_91_91060000_50117     A   165,711   165,711
+    "UAPB": dict(employer="University of Arkansas at Pine Bluff", name="last_first",
+                 rx=r"^\s*\d+\s+(?P<name>[A-Z][A-Z'\-. ]+,\s*[A-Z][A-Z'\-. ]*?)\s{2,}(?P<title>\S.*?)\s{2,}(?:\d{3}_\d{2}_\d{8}_\d{5}|CC\d{6})\s+\w\s+[\d,]+\s+(?P<pay>[\d,]+)\s*$",
+                 header_rx=r"^ACCOUNT NAME\s*:\s*(?P<dept>.+?)\s*(?:\(|$)"),
+    # 020   12-MOS G. GOFF   M   NC   90   HEAD FOOTBALL COACH/   FD101  CC001275  50000  SC0849   29,000  29,000
+    "UAM": dict(employer="University of Arkansas at Monticello", name="first_last",
+                rx=r"^\s*\d{3}\s+\d+-MOS\s+(?P<name>[A-Z]\.(?:\s?[A-Z]\.)*\s+[A-Z][A-Z'\-]+(?: [A-Z][A-Z'\-]+)?)\s+\w\s+\w+\s+\w+\s+(?P<title>\S.*?)\s{2,}FD\d+\s+.*?(?P<pay>[\d,]+)\s*$"),
+    # 310000-610000-3020   Fitzgerald, Pat    U00009    Coach    22%    14,995
+    "HSU": dict(employer="Henderson State University", name="last_first",
+                rx=[r"^(?P<code>\d{6}-\d{6})-\d{4}\s+(?P<name>[A-Z][A-Za-z'\-]+(?: [A-Za-z'\-]+)*, [A-Z][A-Za-z'\-. ]*?)\s{2,}U\d{5}\s+(?P<title>\S.*?)\s{2,}.*?(?P<pay>[\d,]+)\s*$",
+                    # FY22 layout: org, account, account name, NAME,FIRST, title, prior and current salary
+                    r"^\s*\d{5}\s+\d{4}\s+.+?SALARIES\s+(?P<name>[A-Z][A-Z'\-]+(?: [A-Z'\-]+)*,\s*[A-Z][A-Z'\-. ]*?)\s{2,}(?P<title>\S.*?)\s{2,}[\d,]+\s+(?P<pay>[\d,]+)\s*$"],
+                code_dept={"310000-610000": "Football"}),
+}
+
+
+def parse_ar_budget(text: str, inst: str, fy: int) -> list[dict]:
+    lay = AR_LAYOUTS[inst]
+    rxs = [re.compile(x) for x in (lay["rx"] if isinstance(lay["rx"], list) else [lay["rx"]])]
+    hdr = re.compile(lay["header_rx"]) if lay.get("header_rx") else None
+    drx = re.compile(lay["dept_rx"]) if lay.get("dept_rx") else None
+    dept = None
+    acc: dict[tuple, dict] = {}
+    for line in text.splitlines():
+        if hdr:
+            h = hdr.search(line)
+            if h:
+                dept = h.group("dept").strip()
+                continue
+        m = next((mm for mm in (x.search(line) for x in rxs) if mm), None)
+        if not m:
+            continue
+        name = re.sub(r"\s+", " ", m.group("name")).strip(" ,")
+        name = re.sub(r"^(?:Mr|Ms|Mrs|Dr)\.?\s+", "", name)
+        title = re.sub(r"\s+", " ", m.group("title")).strip(" /")
+        if re.search(r"\bvacant\b|\bTBD\b|new position", name + " " + title, re.I):
+            continue
+        d = dept
+        if drx:
+            dm = drx.search(line)
+            d = dm.group("dept").strip() if dm else None
+        if lay.get("code_dept") and "code" in m.groupdict():
+            d = lay["code_dept"].get(m.group("code"), d if hdr else None)
+        if not athletic_title(title, d):
+            continue
+        pay = money(m.group("pay"))
+        key = (name, title)
+        if key in acc and lay.get("sum_lines"):
+            acc[key]["pay"] = round((acc[key]["pay"] or 0) + (pay or 0), 2)
+            if d and not acc[key]["department"]:
+                acc[key]["department"] = d
+            continue
+        if key in acc and (acc[key]["pay"] or 0) >= (pay or 0):
+            continue
+        acc[key] = dict(employer=lay["employer"], name=display_name(name), title=title.title() if title.isupper() else title,
+                        department=d, year=fy, year_basis="fiscal", pay=pay or None, pay_type="budgeted_salary",
+                        annual_rate=None)
+    return list(acc.values())
+
+
+def src_ar_adhe(f: Fetcher) -> list[dict]:
+    out = []
+    for inst in AR_LAYOUTS:
+        for yy in AR_YEARS:
+            url = AR_FILE.format(inst=inst, yy=yy)
+            p = f.get(url, f.path_for(f"ar-{inst.lower()}-fy{yy}", ".pdf"))
+            if not p:
+                continue
+            text = pdf_text(p)
+            if len(text.strip()) < 1000:  # a scanned PDF with no text layer
+                continue
+            for r in parse_ar_budget(text, inst, 2000 + yy):  # ADHE files each budget under its fiscal year
+                r["source_url"] = url
+                out.append(r)
+    return out
+
+
 # Every candidate source that was evaluated. "fetch" is set for the ones this script downloads;
 # the others carry the reason they are not used, so the decision is visible in salary_sources.json.
 SOURCES: list[dict] = [
@@ -683,6 +1107,52 @@ SOURCES: list[dict] = [
          publisher="State of Washington Open Data (data.wa.gov)", url="https://data.wa.gov/d/y3ds-rkew",
          terms="Public Domain (license shown on the dataset)",
          attribution="Source: State of Washington, State Employee Salaries by Calendar Year (data.wa.gov dataset y3ds-rkew)."),
+    dict(id="pa-pennwatch-passhe", state="PA", fetch=src_pa_pennwatch, roster="assign", assign_programs=PASSHE_PROGRAMS,
+         publisher="Commonwealth of Pennsylvania, PennWATCH (Employee Salaries), agency 90 'System of Higher Education' (PASSHE)",
+         url="https://pennwatch.pa.gov/Employees/Salaries",
+         terms="Public record under Act 18 of 2012; site footer 'Copyright Commonwealth of Pennsylvania. All rights reserved', "
+               "no explicit data license. The salaries themselves are a statutory public record.",
+         attribution="Source: Commonwealth of Pennsylvania, PennWATCH employee salaries (System of Higher Education).",
+         notes="One snapshot per year (the 11/15 as-of date). No campus column: athletics rows are assigned to a PASSHE "
+               "football program only when the name appears on exactly one PASSHE program's football staff lists "
+               "(season roster pages, archives, live staff page, resolved stints)."),
+    dict(id="nc-unc-salaries", state="NC", fetch=src_nc_unc, roster="flag",
+         publisher="UNC System Office, UNC Salary Information Database", url="https://uncdm.northcarolina.edu/salaries/index.php",
+         terms="The site states 'Employee salaries are public'; no license or reuse restriction stated.",
+         attribution="Source: The University of North Carolina System Office, UNC Salary Information Database.",
+         notes="Current quarterly snapshot only (base salary); each rerun in a new month adds that quarter's snapshot."),
+    dict(id="ut-transparent-utah-v2", state="UT", fetch=src_ut, roster="flag",
+         publisher="Utah Office of the State Auditor, Transparent Utah (entity compensation)", url="https://transparent.utah.gov/",
+         terms="CC BY 4.0 (site footer: 'Certain rights reserved, data may be used (CC BY 4.0)')",
+         attribution="Source: Utah Office of the State Auditor, Transparent Utah, licensed CC BY 4.0.",
+         notes="Replaces the earlier HTTP 500 skip: the new site's GET endpoints work. Pay is the fiscal-year sum of "
+               "salary and wage rows (benefits excluded). Utah, USU and Weber titles carry no sport, so football is set "
+               "from the program's staff lists (roster_match)."),
+    dict(id="sc-state-salaries", state="SC", fetch=src_sc, roster="flag",
+         publisher="South Carolina Department of Administration, Division of State Human Resources, State Salaries",
+         url="https://admin.sc.gov/transparency/state-salaries",
+         terms="Published under the SC Freedom of Information Act (compensation of $50,000 or more); no reuse restriction stated. "
+               "The page cautions against using the data for comparisons.",
+         attribution="Source: South Carolina Department of Administration, State Salaries.",
+         notes="Current snapshot only; employees paid $50,000 or more. Titles are generic state classes with no sport, so "
+               "football is set from the program's staff lists (roster_match). University totals exclude foundation-paid "
+               "compensation (e.g. Clemson's head coach shows only the state-paid portion). South Carolina State is not listed."),
+    dict(id="ar-adhe-budgets", state="AR", fetch=src_ar_adhe, roster="flag",
+         publisher="Arkansas Division of Higher Education (ADHE), institutional operating/position budgets (Ark. Code 25-1-118)",
+         url="https://adhe.edu/File/UAF%20FY27.pdf",
+         terms="Public budget documents posted by a state agency; no license or reuse restriction stated.",
+         attribution="Source: Arkansas Division of Higher Education, institutional operating budgets.",
+         notes="Budgeted positions, not paid earnings; pay is the line's budgeted salary (ATU: summed over its fund lines). "
+               "Parsed: UAF, ASUJ, UCA, ATU, UAPB, UAM (first initials only), HSU (text PDFs only; FY23-FY24 are scans). "
+               "SAUM (Southern Arkansas) budgets have no named coach lines. Generic titles ('Head Coach', 'Coach') are tied to "
+               "football by department header, fund code or the program's staff lists (roster_match)."),
+    dict(id="ar-transparency", state="AR", publisher="Arkansas Transparency (transparency.arkansas.gov), Employee Salaries",
+         url="https://transparency.arkansas.gov/employee_compensation.php?tab=byagency", terms="Not reached",
+         skipped="CSV export answers with an AWS WAF bot challenge (x-amzn-waf-action: challenge) and robots.txt disallows "
+                 "/ajax.php, which the table uses. Blocked; not worked around."),
+    dict(id="ar-budgetua", state="AR", publisher="University of Arkansas BudgetUA", url="https://budgetua.uark.edu/",
+         terms="Public record", skipped="ASP.NET postback search, data as of 2023-08-31; the same UAF positions are in the ADHE "
+                                       "budget PDFs, which cover more years."),
     # Evaluated and not used.
     dict(id="mn-transparency", state="MN", publisher="Minnesota Management & Budget (Transparency MN)",
          url="https://mn.gov/mmb/transparency-mn/payrolldata.jsp", terms="Public data under the MN Government Data Practices Act",
@@ -736,10 +1206,11 @@ PLACEHOLDER_NAME = re.compile(r"\b(undisclosed|redacted|withheld|confidential|no
 def build(only: set[str] | None, f: Fetcher) -> tuple[list[dict], list[dict]]:
     registry = json.loads(REGISTRY.read_text())
     matcher = EmployerMatcher(registry)
+    roster = load_roster_index()
     observations: list[dict] = []
     source_meta: list[dict] = []
     for src in SOURCES:
-        meta = {k: v for k, v in src.items() if k != "fetch"}
+        meta = {k: v for k, v in src.items() if k not in ("fetch", "assign_programs")}
         if "fetch" not in src:
             meta["used"] = False
             source_meta.append(meta)
@@ -754,12 +1225,30 @@ def build(only: set[str] | None, f: Fetcher) -> tuple[list[dict], list[dict]]:
         for r in raw:
             if not r.get("year") or not r.get("name") or PLACEHOLDER_NAME.search(r["name"]):
                 continue
-            if not athletic_title(r.get("title"), r.get("department")):
+            mode = r.get("roster") or src.get("roster")  # None | "flag" | "require" | "assign"
+            if mode not in ("require", "assign") and not athletic_title(r.get("title"), r.get("department")):
                 continue
-            pid = matcher.match(r.get("employer"), src["state"])
+            if mode == "assign":  # no campus in the source: the program is the one whose staff lists hold the name
+                cands = {pid for pid in src["assign_programs"] if pid in matcher.by_id}
+                hits = roster.programs_for(r["name"], cands)
+                if len(hits) != 1:
+                    unmatched["(no single roster match)" if not hits else "(several roster matches)"] += 1
+                    continue
+                pid = next(iter(hits))
+                r["employer"] = r.get("employer") or matcher.by_id[pid]["name"]
+            else:
+                pid = matcher.match(r.get("employer"), src["state"])
             if not pid:
                 unmatched[r.get("employer")] += 1
                 continue
+            on_roster = None
+            if mode in ("flag", "require"):
+                on_roster = roster.has(pid, r["name"])
+                if mode == "require" and not on_roster:
+                    unmatched["(not on the program's football staff lists)"] += 1
+                    continue
+            elif mode == "assign":
+                on_roster = True
             if not r.get("annual_rate"):
                 r["annual_rate"] = None
             obs = {
@@ -767,9 +1256,11 @@ def build(only: set[str] | None, f: Fetcher) -> tuple[list[dict], list[dict]]:
                 "name": r["name"], "title": r.get("title"), "department": r.get("department"),
                 "year": r["year"], "year_basis": r.get("year_basis"), "pay": r.get("pay"),
                 "pay_type": r.get("pay_type"), "annual_rate": r.get("annual_rate"),
-                "football": football_related(r.get("title"), r.get("department")),
+                "football": football_related(r.get("title"), r.get("department")) or bool(on_roster),
                 "source_url": r.get("source_url") or src["url"],
             }
+            if on_roster is not None:
+                obs["roster_match"] = on_roster  # name found on the program's football staff lists
             key = tuple(obs[k] for k in ("source_id", "program_id", "name", "title", "department", "year", "pay_type", "pay"))
             if key in seen:
                 continue

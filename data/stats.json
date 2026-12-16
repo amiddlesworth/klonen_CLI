@@ -297,29 +297,32 @@
  "verified_by_other_bio": 91,
  "verified_tenures": 7206,
  "tenures_by_corroboration": {
-  "multi_source": 7067,
-  "single_source": 25979,
-  "public_record": 364
+  "multi_source": 6946,
+  "single_source": 25860,
+  "public_record": 604
  },
  "salary": {
-  "observations": 30665,
-  "no_bio_stint_name_shared": 13,
+  "observations": 40324,
+  "no_bio_stint_name_shared": 25,
   "ambiguous_payroll_identity": 2,
-  "tenures_confirmed_by_public_record": 364,
-  "people_with_public_record": 249,
+  "tenures_confirmed_by_public_record": 604,
+  "people_with_public_record": 423,
   "people_with_public_record_by_state": {
+   "UT": 61,
    "GA": 87,
+   "PA": 85,
    "NE": 26,
    "OH": 33,
    "MA": 17,
    "CT": 23,
    "WA": 4,
+   "NC": 36,
    "IA": 61
   },
-  "candidate_stints": 86,
-  "candidate_stints_dates_for_undated_stint": 28,
-  "candidate_stints_no_bio_stint_at_employer": 28,
-  "candidate_stints_extends_known_stint": 30
+  "candidate_stints": 123,
+  "candidate_stints_extends_known_stint": 46,
+  "candidate_stints_dates_for_undated_stint": 35,
+  "candidate_stints_no_bio_stint_at_employer": 42
  },
  "bio_quality": {
   "full": 4276,

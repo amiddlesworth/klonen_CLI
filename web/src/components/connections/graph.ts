@@ -12,9 +12,13 @@
  * it says where and when they were on the same staff.
  */
 
-export type EdgeKind = "worked_under" | "worked_alongside";
+/**
+ * "worked_under" and "worked_alongside" are stored tree edges; "played_for" is derived from playing stints
+ * (lib/queries/connections.ts): one played at a program while the other was its head coach.
+ */
+export type EdgeKind = "worked_under" | "worked_alongside" | "played_for";
 
-/** One stored overlap (tree_edges): for "worked_under" the mentor is the head coach. */
+/** One overlap: for "worked_under" and "played_for" the mentor is the head coach (the mentee played, for "played_for"). */
 export type RawEdge = {
   kind: EdgeKind;
   mentorId: string;
@@ -40,7 +44,7 @@ export const MAX_HOPS = 3;
 /**
  * How strong one shared run is, in [0.35, 1]: a floor (they were on one staff), plus up to 0.25 for length
  * (six seasons or more is full), up to 0.2 for recency (now is full, twenty years ago is nothing) and 0.2
- * when one was the other's head coach. A run whose years the source doesn't pin counts as one season,
+ * when one was the other's head coach (0.15 when one played for the other). A run whose years the source doesn't pin counts as one season,
  * long ago.
  */
 export function hopStrength(e: RawEdge, current: number): number {
@@ -50,7 +54,7 @@ export function hopStrength(e: RawEdge, current: number): number {
   const age = hi !== null ? Math.max(0, current - hi) : 20;
   const lenScore = Math.min(len, 6) / 6;
   const recScore = Math.max(0, 1 - age / 20);
-  return 0.35 + 0.25 * lenScore + 0.2 * recScore + (e.kind === "worked_under" ? 0.2 : 0);
+  return 0.35 + 0.25 * lenScore + 0.2 * recScore + (e.kind === "worked_under" ? 0.2 : e.kind === "played_for" ? 0.15 : 0);
 }
 
 /** A pair that shares several runs is a little stronger than its strongest run alone (capped at 1). */

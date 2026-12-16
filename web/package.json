@@ -10,6 +10,7 @@
     "db:push": "drizzle-kit push --force",
     "db:seed": "tsx scripts/seed.ts",
     "db:reset": "npm run db:push && npm run db:seed",
+    "db:clear-demo-edits": "tsx scripts/clear-demo-edits.ts",
     "typecheck": "tsc --noEmit",
     "test": "vitest run"
   },

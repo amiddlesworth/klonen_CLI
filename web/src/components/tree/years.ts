@@ -8,7 +8,7 @@
  */
 import { CURRENT_SEASON } from "@/lib/brand";
 import { seasonRange, seasonRangeCompact, seasonRangeLabel } from "@/lib/format";
-import { coverage, headSide, staffSide, type EdgeRef, type Side, type YearStint } from "@/components/profile/linkYears";
+import { coverage, headSide, playerSide, staffSide, type EdgeRef, type Side, type YearStint } from "@/components/profile/linkYears";
 
 export type InferredFrom = { personId: string; evidence: string | null };
 
@@ -61,11 +61,14 @@ function bound(sides: Side[], year: number, edge: "start" | "end"): Bound {
 
 const NONE: EdgeYears = { ongoing: false, startYear: null, endYear: null, startInferred: false, endInferred: false, inferredFrom: [] };
 
+/** A tree edge, or a derived "played_for" run (the mentor was head coach while the mentee played). */
+export type AnyEdgeRef = Omit<EdgeRef, "kind"> & { kind: EdgeRef["kind"] | "played_for" };
+
 /** The years of a stored edge from both people's stints at its organization (linkYears.edgeYears, per bound). */
-export function treeEdgeYears(edge: EdgeRef, stints: YearStint[]): EdgeYears {
+export function treeEdgeYears(edge: AnyEdgeRef, stints: YearStint[]): EdgeYears {
   const here = stints.filter((t) => t.orgId === edge.orgId);
-  const a = edge.kind === "worked_under" ? headSide(edge.mentorId, here) : staffSide(edge.mentorId, here);
-  const b = staffSide(edge.menteeId, here);
+  const a = edge.kind === "worked_alongside" ? staffSide(edge.mentorId, here) : headSide(edge.mentorId, here);
+  const b = edge.kind === "played_for" ? playerSide(edge.menteeId, here) : staffSide(edge.menteeId, here);
   const lo = edge.startYear ?? edge.endYear;
   const hi = edge.endYear ?? edge.startYear;
   if (lo === null || hi === null) return NONE;
@@ -117,6 +120,23 @@ export function compactParts(y: RunBounds): RangePart[] {
     { text: text.slice(0, dash), inferred: y.startInferred },
     { text: "–", inferred: false },
     ...(end ? [{ text: end, inferred: !y.ongoing && y.endInferred }] : []),
+  ];
+}
+
+/**
+ * Full pieces of one run, for cards that sit next to the staff list (§6.1, §11.11): "2018" "–" "2019",
+ * "2025" "–" "Present", "2003". The text is format.ts seasonRange(), so an open range reads the same as
+ * the staff list's "2025–Present", never "2025–". Empty unless the display is "range".
+ */
+export function fullParts(y: RunBounds): RangePart[] {
+  if (yearsDisplay(y) !== "range" || !y.startYear) return [];
+  const text = seasonRange(y.startYear, y.endYear, y.ongoing).range;
+  const dash = text.indexOf("–");
+  if (dash < 0) return [{ text, inferred: y.startInferred || y.endInferred }];
+  return [
+    { text: text.slice(0, dash), inferred: y.startInferred },
+    { text: "–", inferred: false },
+    { text: text.slice(dash + 1), inferred: !y.ongoing && y.endInferred },
   ];
 }
 

@@ -14,8 +14,17 @@ export const DEGREE_TITLE: Record<Degree, string> = {
 export const CONNECTIONS_NOTE =
   "Links come from overlapping seasons on the same staff. They show where and when people worked together, not how well they know each other.";
 
-/** How the two were on that staff: "Ian was head coach", "same staff". */
+/** How the two were on that staff: "Ian was head coach", "same staff", "Justin played for Ian". */
 export function hopRelation(hop: HopView, a: PersonView, b: PersonView, viewerId: string | null): string {
+  if (hop.kind === "played_for" && hop.headId) {
+    const head = hop.headId === a.id ? a : hop.headId === b.id ? b : null;
+    const player = head ? (head.id === a.id ? b : a) : null;
+    if (head && player) {
+      if (player.id === viewerId) return `you played for ${head.firstName}`;
+      if (head.id === viewerId) return `${player.firstName} played for you`;
+      return `${player.firstName} played for ${head.firstName}`;
+    }
+  }
   if (hop.kind === "worked_under" && hop.headId) {
     const head = hop.headId === a.id ? a : hop.headId === b.id ? b : null;
     if (head) return head.id === viewerId ? "you were head coach" : `${head.firstName} was head coach`;

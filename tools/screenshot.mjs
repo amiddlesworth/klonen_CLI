@@ -22,6 +22,9 @@ const page = await context.newPage();
 const url = /^https?:/.test(target) ? target : 'file://' + resolve(target);
 await page.goto(url, { waitUntil: 'networkidle' });
 await page.waitForTimeout(400);
+// A URL with an anchor (#experience) opens scrolled; Chromium then draws sticky and fixed bars at the
+// scroll position in a full-page shot (mid-page). Full-page shots start from the top (§10 capture aid).
+if (full === '1') { await page.evaluate(() => window.scrollTo(0, 0)); await page.waitForTimeout(150); }
 await page.screenshot({ path: out, fullPage: full === '1' });
 await browser.close();
 console.log('saved', out);
