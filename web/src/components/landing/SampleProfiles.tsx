@@ -8,6 +8,7 @@ import { Card } from "@/components/ui/Card";
 import { UnclaimedChip } from "@/components/ui/Chip";
 import { EmptyState, ErrorState } from "@/components/ui/EmptyState";
 import { TextLink } from "@/components/ui/TextLink";
+import { levelsPhrase } from "@/lib/format";
 import type { SampleProfile } from "@/lib/queries/landing";
 import { SectionHeader } from "./SectionHeader";
 

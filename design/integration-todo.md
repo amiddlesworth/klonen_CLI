@@ -23,3 +23,7 @@ Collected from audit #1 and its verification. Each item crosses feature boundari
 - [ ] Use `seasonRangeMulti(g.roles)` for experience group ranges (gaps shown, no implied continuous tenure).
 - [ ] Tree: show all periods per relationship (`TreeLink.periods`) in the profile preview and tree explorer.
 - [ ] Non-football stints (`tenures.sport`): show the sport on the role line ("Assistant basketball coach") and keep them out of football counts.
+
+## Example profile (founder's call, 2026-12-16)
+- Use **Pat Ruley**, head coach at Rowan (`/in/pat-ruley`), as the example profile everywhere one is featured: demo hub "Coach profile" and "Coaching tree" links, landing sample profiles (first card), review screenshots, docs and the morning report. Rich record: Rowan player 2009-12, Towson QC 2013, Muhlenberg 2014-15, Alderson Broaddus 2016, Susquehanna DC 2017-23 and associate HC 2023, Rowan head coach since 2024; 16 tree links.
+- The "way in" examples (intro paths) should show paths into Rowan's staff.

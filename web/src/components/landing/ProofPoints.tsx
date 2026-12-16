@@ -17,7 +17,7 @@ export function ProofPoints({ stats }: { stats: LandingStats | null }) {
   const levels = levelsPhrase(stats?.levels ?? []);
   const items = stats
     ? [
-        { value: stats.programs, label: `${capitalize(levels)} programs` },
+        { value: stats.programs, label: `${levels[0].toUpperCase()}${levels.slice(1)} programs` },
         { value: stats.coaches, label: "Coaches and staff" },
         { value: stats.connections, label: "Coaching-tree connections" },
       ]
