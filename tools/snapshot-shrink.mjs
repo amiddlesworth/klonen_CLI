@@ -1,6 +1,6 @@
 // Shrinks a snapshot made by tools/snapshot.mjs in place: renames every class used in
 // the pages to a short name (rewriting app.css selectors to match), drops CSS rules
-// for classes no page uses, and removes React's empty comment markers and social meta tags.
+// for classes no page uses, and removes React's empty comment markers and social meta tags and canonical links (they point at the server the snapshot came from).
 // Usage: node tools/snapshot-shrink.mjs <outDir>
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -81,6 +81,7 @@ for (const [f, html] of pages) {
   const out = html
     .replace(/ class="([^"]*)"/g, (_m, v) => ` class="${v.split(/\s+/).filter(Boolean).map((t) => names.get(t)).join(' ')}"`)
     .replace(/<meta (?:property="og:|name="twitter:)[^>]*>/g, '')
+    .replace(/<link rel="canonical"[^>]*>/g, '')
     .replace(/<!-- -->/g, '')
     .replace(/<!--\/?\$\??-->/g, '');
   after += out.length;

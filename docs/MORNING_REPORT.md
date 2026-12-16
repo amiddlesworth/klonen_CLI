@@ -1,54 +1,114 @@
-# Morning report: Coach Network overnight build
+# Morning report: Coach Network, night 2
 
-Friday 2026-10-23. Branch `coach-network-mvp` on [amiddlesworth/klonen_CLI](https://github.com/amiddlesworth/klonen_CLI/tree/coach-network-mvp) (main has only a README; nothing merged).
+Wednesday 2026-12-16. Branch `coach-network-mvp` on [amiddlesworth/klonen_CLI](https://github.com/amiddlesworth/klonen_CLI/tree/coach-network-mvp). Nothing merged to main.
 
-## Where to look
+## Start here
 
-- **Private demo (phone friendly):** https://claude.ai/artifact/WHdcyt6LcaGe6z51aWZnGf. A read-only snapshot of 448 real pages of the app. It is private to you; share it from the page's Share menu.
-- **Run the full app locally:** `cd web && cp .env.example .env.local && npm install && npm run db:reset && npm run dev` (needs Postgres 16; see `docs/ARCHITECTURE.md`). Switch between the coach and athletic-director demo accounts from the Me menu.
-- **Strategy doc** (product scope, build plan, investment memo): https://claude.ai/artifact/3vu3zWQhU3ape2uQFKZyxR. Its Ingestion section now has the final crawl numbers.
+- **Demo (phone friendly, private to you):** DEMO_URL. This is a read-only snapshot of about 390 real pages. Start with Pat Ruley.
+- **Example profile:** Pat Ruley, Rowan head coach. The record covers Towson 2013, Muhlenberg 2014–15, Alderson Broaddus 2016, Susquehanna 2017–23 (defensive coordinator, associate head coach in 2023), Rowan head coach since 2024, and playing at Rowan 2009–12. The coaching tree shows **worked under Tom Perkovich at Susquehanna, 2017–2023**. Perkovich is now head coach at Albany.
 
-## What was built
+## What changed overnight
 
-1. **Data, with no school involvement.** All 244 NCAA Division III football programs from the NCAA directory; staff pages read for 196; 2,296 coach bios turned into 2,177 coaches, 6,881 coaching stints and 14,082 coaching-tree links (2,367 "worked under", 11,715 "worked alongside"). Every stint keeps the sentence it came from.
-2. **The app**, Next.js + Postgres, on a design system chosen by a three-way design competition judged on rendered screenshots:
-   - Coach profile (season strip, grouped experience, sourced roles, coaching tree preview), coaching-tree explorer, program pages, faceted search, home feed (hires, promotions, milestones, jobs), jobs with post-a-job, claim-your-profile flow, private "Open to opportunities" settings, an athletic director's hiring pipeline, messaging and notifications.
-   - Every screen went through two rounds of review by a product designer and a former-AD domain reviewer at desktop and phone widths.
-3. **Three audits and an integration pass**, each with independent verifiers and a skeptic pass before fixes. They found and fixed, among other things: different schools merged by fuzzy name matching, missing tree links for current staff, inflated "seasons coached", non-football jobs counted as football, a critical Next.js/React security advisory (now on Next 15.5.28 / React 19.1.10, with security headers, input validation and per-browser scoping of demo writes), and demo data that implied things about real coaches.
-4. **Final state:** typecheck and lint clean, 307 automated tests passing, all dataset invariants holding, production build verified (dev pages return 404, CSP and frame headers present).
+### Data: every college level
 
-## Accuracy and coverage
+| Level | Programs with staff / total | Main reasons for gaps |
+| --- | --- | --- |
+| FBS | 60 / 138 | 46 sites block crawlers; ~30 staff pages we could not parse |
+| FCS | 78 / 128 | 33 block crawlers; ~15 not parsed |
+| D-II | 153 / 161 | 6 block crawlers; 2 other |
+| D-III | 206 / 244 | 29 block crawlers; 6 not parsed; 4 robots.txt |
+| NAIA | 61 / 96 | 33 block crawlers; 2 other |
+| JUCO (NJCAA + CCCAA) | 10 / 116 | 97 block crawlers; 7 not parsed |
+| **All** | **568 / 883** | Mostly blocks, which we respect (no workarounds) |
 
-| Measure | Result |
+The gap counts come from the crawl log. A few programs were merged or dropped later, so the counts are approximate.
+
+| Dataset | Count |
 | --- | --- |
-| Hand audits of random stints against source bios (4 x 25) | 0 wrong stints, 0 wrong-school matches; the rest correct, partly correct (a year or role detail) or unverifiable because the bio is empty |
-| Coaches with at least one prior coaching stop | 1,257 of 2,177 (58%) |
-| Bios with no career history | 32% |
-| Programs not covered | 48 of 244: 27 sites block automated access (respected), 13 unreachable, 1 robots.txt, 7 unparsed layouts |
+| Coaches | 7,274 |
+| Coaching stints | 34,102 |
+| Coaching-tree links | 96,447 (9,554 worked under, 86,893 worked alongside) |
+| Coaches with at least one earlier stop | 4,506 |
 
-## Decisions I made for you
+- **Extraction:** 372 new programs, all extracted and validated.
+- **Long bios re-extracted:** 273 bios over 7,000 characters had lost the career history at the end. They were re-run at full length (113 programs, 2,920 stints).
+- **Past season staffs:** these come from programs' own season roster pages. That covers 5,889 program-seasons (2010–2025) at 483 programs. They confirm 6,924 stints and gave dates to 1,118 undated ones. They never create a stint on their own.
+- **Public payroll:** 54,009 rows from 33 state payroll datasets in 24 states. They confirm 868 stints for 609 coaches.
+- **Head coaches:** 547 of 568 programs have exactly one current head coach. The 21 exceptions are listed with causes in `data/stats.json`: 14 staff pages list no head coach, 3 give no titles, plus co-head coaches and coaches who have moved on.
 
-- **Name:** "Coach Network" is a placeholder in one constant (`web/src/lib/brand.ts`).
-- **Real coach as demo viewer, never shown as claimed.** The coach demo account views the app as Justin Leatherman (Pacific (OR)); his public profile stays Unclaimed. We never mark a real person as having claimed a profile.
-- **Demo records are fictional and labeled:** the athletic director, the 8 hiring-pipeline candidates, message threads and sample jobs. Sample jobs sit only at programs with no staff data, so no listing implies a real coach is leaving.
-- **Respected every site that blocks crawlers** instead of working around it.
-- **Conservative career stats:** "seasons coached" counts only seasons the sources cover (one coach dropped from 43 to 5). Derived years show a dotted underline; nothing claims more than the source says.
-- **Bio text:** only a short, attributed quote (up to ~280 characters) appears; no generated biography about real people.
-- **Next.js + Postgres** instead of a static site, so public profiles are indexable by search engines.
+### How to read the corroboration counts
 
-## Known gaps
+| Level | Stints | What it means |
+| --- | --- | --- |
+| `public_record` | 868 | A state payroll record names the person at that school in a matching season. This is the only source that doesn't come from a college's own website. |
+| `multi_source` | 10,270 | Two kinds of source agree, usually the coach's own bio plus the school's staff or season page. |
+| `single_source` | 22,964 | One kind of source, usually the coach's bio alone. |
 
-- The demo is a static snapshot: menus, search box, filters and forms don't run in it. The local app runs all of them.
-- Auth, payments and email are stubbed (demo account switcher).
-- 26 minor polish items remain from the final design, mobile and security review; they are listed in `docs/POLISH_BACKLOG.md`. None blocks the demo.
-- `npm audit` still lists drizzle-orm below 0.45.2 (not exploitable in how we use it), sharp (fixable with `npm audit fix`), postcss inside Next (needs Next 16) and dev-only vitest dependencies.
-- Recall: a third of bios carry no history. Second sources (other staffs, all-time assistant lists, media guides) would close much of it.
+- **The catch:** the bio and the staff page come from the same athletics department, so `multi_source` is not truly independent.
+- Only 161 stints are also named in **another coach's** bio.
+- Most past history is still self-reported by the school. The payroll records are the real cross-check.
 
-## What needs your input
+### Jobs: real listings only
 
-1. **Product name** (and a trademark check).
-2. **Legal posture before any public launch:** crawling public staff pages and publishing profiles of people who did not opt in (right of publicity, site terms, takedown flow).
-3. **Hosting:** if you want a live deploy, add `VERCEL_TOKEN` and a Neon `DATABASE_URL` as environment secrets.
-4. **Extraction at scale:** an `ANTHROPIC_API_KEY` secret would let the pipeline run extraction directly (tonight it ran through agents).
-5. **Next scope:** D-II and D-I football (about 430 more programs), or other D-III sports.
-6. **"Seasons coached" definition:** keep the strict count, or show a range when many stints are undated.
+- **9 real football postings** from public colleges: Southeastern Louisiana (head coach), Hinds, Navarro, Midwestern State, Eastern Washington (2), Idaho, Maine Maritime and Memphis. Each shows the facts and links to the official posting. All 28 sample listings are gone.
+- **Coverage is 86 of 233 allowed schools (37%).** We found 395 public schools. 162 were excluded on purpose: 97 PeopleAdmin sites whose robots.txt disallows listings, and NEOGOV, whose terms forbid scraping.
+- Of the 147 allowed schools not covered:
+  - 79 weren't read. Most hit bot challenges, including 36 on Workday (probably set off by the first parallel run).
+  - 68 use JavaScript-only systems we have no connector for, such as PeopleSoft, Cornerstone and ADP.
+
+### App
+
+- **All six levels** run through search, program pages and the feed, with conferences named per level.
+- **Staff history chart** on program pages, plus a "Former staff" tab showing where people went.
+- **Editable profiles:** after claiming, a coach can change titles, years and About. The edits show only on the owner view.
+- **Coaching tree and "Your way in":** a program page shows who could introduce you to its staff, and where and when each pair worked together, across 1st, 2nd and 3rd degree.
+- **Accessibility and speed:** axe finds 0 serious issues at 1440, 390 and dark mode. No page is slower than 1 second on the server.
+- **No per-stint source toggles** on public profiles, per your decision. The evidence stays in the database, the edit view and claim review. The header links the coach's official bio once.
+- The home page and the demo feature Pat Ruley.
+
+## Audit results
+
+| Check | Result |
+| --- | --- |
+| Random stints vs. source bios (40 coaches, all levels) | 173 of 178 correct (97.2%). The 5 errors are role-group, unit or current-status labels. No wrong schools or years. |
+| Random tree links vs. both coaches' stints | 20 of 20 justified |
+| Evidence quotes found word for word in the bio | 99.8% (the misses are formatting) |
+| Build, typecheck, lint, tests, link crawl | Clean: 373 tests pass, 600 crawled pages with 0 errors |
+
+Fixes from the audit have shipped, along with the long-bio re-extraction.
+
+## Still open, and decisions for you
+
+1. **Workday jobs:** retry on another day with one shared rate budget. That should add up to 36 schools.
+2. **Archived staff pages:** web.archive.org resets the connection from this machine. The live season roster pages, which you approved, covered most of this need. Wayback can wait.
+3. **AFCA leads:** worth buying mainly for junior colleges, where we reach only 10 of 116. Ask AFCA:
+   - Can we display the data, or only use it for outreach?
+   - How much of JUCO do they cover?
+   - How often is it refreshed?
+   - Can we see a sample for one conference?
+4. **USAJOBS:** skipped, per your decision. No key was requested.
+5. **Demo coach routes:** the demo coach (Justin Leatherman, Pacific (OR)) has no route into Rowan within three steps. The way-in card lists staffs the demo coach can reach instead. Should we switch to a demo account with real 1st- or 2nd-degree routes into Rowan?
+6. **Identity matching** across sources is being rerun on the final data. Fold it into the next resolve.
+7. **Unchanged from night 1:** product name, legal review before any public launch (publicity rights, site terms, takedown flow), and hosting secrets.
+
+## How to run things
+
+```sh
+# App (Postgres 16; defaults to postgres://coach:coach@localhost:5432/coachnet)
+cd web && npm install && npm run db:reset && npm run dev        # http://localhost:3000
+npm run build:prod && npm run start:prod -- -p 3300             # production build in .next-prod
+
+# Data pipeline (run from the repo root)
+python3 -I pipeline/resolve.py pipeline/extracts                # rebuild data/*.json
+python3 -I pipeline/check_dataset.py                             # invariants
+python3 -I pipeline/jobs.py                                      # refresh real job postings
+python3 -I pipeline/salaries.py --cache-only                     # payroll matching
+python3 -I pipeline/season_staffs.py report                      # past season staffs
+python3 -I pipeline/staff_changes.py refresh --write-staff       # weekly re-crawl (see docs/RECRAWL.md)
+
+# Demo snapshot (with the app running)
+node tools/snapshot.mjs http://localhost:3300 <outDir> <pages.json>
+node tools/snapshot-shrink.mjs <outDir>
+```
+
+`pipeline/work/` holds the crawl cache, bios and extract scratch. It isn't in git and doesn't survive a container change. Resolve inputs are tracked in `pipeline/extracts/`.

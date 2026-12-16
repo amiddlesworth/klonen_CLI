@@ -1,0 +1,1183 @@
+[
+ {
+  "path": "/",
+  "file": "landing.html"
+ },
+ {
+  "path": "/in/pat-ruley"
+ },
+ {
+  "path": "/in/pat-ruley/tree"
+ },
+ {
+  "path": "/programs/rowan"
+ },
+ {
+  "path": "/programs/rowan?tab=history"
+ },
+ {
+  "path": "/programs/rowan?tab=alumni"
+ },
+ {
+  "path": "/programs/rowan?tab=jobs"
+ },
+ {
+  "path": "/in/tom-perkovich"
+ },
+ {
+  "path": "/in/tom-perkovich/tree"
+ },
+ {
+  "path": "/programs/albany"
+ },
+ {
+  "path": "/programs/albany?tab=history"
+ },
+ {
+  "path": "/programs/albany?tab=alumni"
+ },
+ {
+  "path": "/programs/texas-a-m"
+ },
+ {
+  "path": "/programs/texas-a-m?tab=history"
+ },
+ {
+  "path": "/programs/texas-a-m?tab=alumni"
+ },
+ {
+  "path": "/programs/newberry"
+ },
+ {
+  "path": "/programs/newberry?tab=history"
+ },
+ {
+  "path": "/programs/kansas-wesleyan"
+ },
+ {
+  "path": "/programs/kansas-wesleyan?tab=history"
+ },
+ {
+  "path": "/programs/dupage"
+ },
+ {
+  "path": "/programs/dupage?tab=history"
+ },
+ {
+  "path": "/programs/hinds"
+ },
+ {
+  "path": "/programs/hinds?tab=history"
+ },
+ {
+  "path": "/programs/hinds?tab=jobs"
+ },
+ {
+  "path": "/programs/susquehanna"
+ },
+ {
+  "path": "/programs/susquehanna?tab=history"
+ },
+ {
+  "path": "/search"
+ },
+ {
+  "path": "/search?q=coordinator"
+ },
+ {
+  "path": "/search?type=programs"
+ },
+ {
+  "path": "/search?division=fbs"
+ },
+ {
+  "path": "/search?division=fcs"
+ },
+ {
+  "path": "/search?division=d2"
+ },
+ {
+  "path": "/search?division=d3"
+ },
+ {
+  "path": "/search?division=naia"
+ },
+ {
+  "path": "/search?division=juco"
+ },
+ {
+  "path": "/search?conference=NJAC"
+ },
+ {
+  "path": "/feed",
+  "as": "coach"
+ },
+ {
+  "path": "/feed?filter=jobs",
+  "as": "coach"
+ },
+ {
+  "path": "/feed?filter=moves",
+  "as": "coach"
+ },
+ {
+  "path": "/jobs"
+ },
+ {
+  "path": "/jobs/1"
+ },
+ {
+  "path": "/jobs/2"
+ },
+ {
+  "path": "/jobs/3"
+ },
+ {
+  "path": "/jobs/4"
+ },
+ {
+  "path": "/jobs/5"
+ },
+ {
+  "path": "/jobs/6"
+ },
+ {
+  "path": "/jobs/7"
+ },
+ {
+  "path": "/jobs/8"
+ },
+ {
+  "path": "/jobs/9"
+ },
+ {
+  "path": "/about"
+ },
+ {
+  "path": "/claim/pat-ruley"
+ },
+ {
+  "path": "/programs/rowan",
+  "as": "coach",
+  "file": "coach--programs--rowan.html"
+ },
+ {
+  "path": "/in/pat-ruley",
+  "as": "coach",
+  "file": "coach--in--pat-ruley.html"
+ },
+ {
+  "path": "/in/pat-ruley/tree",
+  "as": "coach",
+  "file": "coach--in--pat-ruley--tree.html"
+ },
+ {
+  "path": "/network",
+  "as": "coach"
+ },
+ {
+  "path": "/in/justin-leatherman/tree",
+  "as": "coach"
+ },
+ {
+  "path": "/messaging",
+  "as": "coach"
+ },
+ {
+  "path": "/notifications",
+  "as": "coach"
+ },
+ {
+  "path": "/settings/availability",
+  "as": "coach"
+ },
+ {
+  "path": "/in/justin-leatherman/edit",
+  "as": "coach"
+ },
+ {
+  "path": "/in/mike-elko/tree"
+ },
+ {
+  "path": "/in/andrew-kirkland/tree"
+ },
+ {
+  "path": "/employers/pipeline",
+  "as": "employer"
+ },
+ {
+  "path": "/in/garrett-lerose"
+ },
+ {
+  "path": "/programs/muhlenberg"
+ },
+ {
+  "path": "/programs/towson"
+ },
+ {
+  "path": "/in/tate-schorr"
+ },
+ {
+  "path": "/in/shane-gaines"
+ },
+ {
+  "path": "/in/ryan-bartel"
+ },
+ {
+  "path": "/in/jj-mayer"
+ },
+ {
+  "path": "/in/ryne-morrison"
+ },
+ {
+  "path": "/in/andrew-kirkland"
+ },
+ {
+  "path": "/in/angelo-deangelis"
+ },
+ {
+  "path": "/in/sean-ryker"
+ },
+ {
+  "path": "/in/whendell-washington"
+ },
+ {
+  "path": "/in/garrett-hood"
+ },
+ {
+  "path": "/in/jerry-mcconnell"
+ },
+ {
+  "path": "/in/miles-cook"
+ },
+ {
+  "path": "/in/mat-rapoza"
+ },
+ {
+  "path": "/in/tony-collins"
+ },
+ {
+  "path": "/in/paul-crowley"
+ },
+ {
+  "path": "/in/dan-garrett"
+ },
+ {
+  "path": "/in/mike-palazzo"
+ },
+ {
+  "path": "/in/sherman-wood"
+ },
+ {
+  "path": "/in/shea-dwyer"
+ },
+ {
+  "path": "/in/maurice-stallings"
+ },
+ {
+  "path": "/in/nate-milne"
+ },
+ {
+  "path": "/in/mike-moyseenko"
+ },
+ {
+  "path": "/in/shamar-love"
+ },
+ {
+  "path": "/in/shane-martin"
+ },
+ {
+  "path": "/in/tom-haughey"
+ },
+ {
+  "path": "/in/tony-brown"
+ },
+ {
+  "path": "/programs/montclair-state"
+ },
+ {
+  "path": "/programs/kean"
+ },
+ {
+  "path": "/programs/salisbury"
+ },
+ {
+  "path": "/programs/vermont-state-castleton"
+ },
+ {
+  "path": "/programs/christopher-newport"
+ },
+ {
+  "path": "/programs/tcnj"
+ },
+ {
+  "path": "/in/jerry-maher"
+ },
+ {
+  "path": "/in/deon-henry"
+ },
+ {
+  "path": "/in/joe-costadina"
+ },
+ {
+  "path": "/programs/johns-hopkins"
+ },
+ {
+  "path": "/in/mike-clark"
+ },
+ {
+  "path": "/programs/princeton"
+ },
+ {
+  "path": "/programs/lycoming"
+ },
+ {
+  "path": "/in/grace-horton"
+ },
+ {
+  "path": "/programs/colgate"
+ },
+ {
+  "path": "/programs/holy-cross"
+ },
+ {
+  "path": "/in/trey-brown"
+ },
+ {
+  "path": "/in/chris-young"
+ },
+ {
+  "path": "/in/ben-paquin"
+ },
+ {
+  "path": "/in/chris-calabrese"
+ },
+ {
+  "path": "/in/drew-robinson"
+ },
+ {
+  "path": "/in/dylan-august"
+ },
+ {
+  "path": "/in/jamey-mcclendon"
+ },
+ {
+  "path": "/in/jordan-orlovsky"
+ },
+ {
+  "path": "/in/karl-mofor"
+ },
+ {
+  "path": "/in/keith-larson"
+ },
+ {
+  "path": "/in/carson-bounds"
+ },
+ {
+  "path": "/in/kat-castner"
+ },
+ {
+  "path": "/in/tony-trisciani"
+ },
+ {
+  "path": "/in/jordan-stevens"
+ },
+ {
+  "path": "/in/jeff-gallo"
+ },
+ {
+  "path": "/in/shawn-gibbs"
+ },
+ {
+  "path": "/in/mark-mcdonough"
+ },
+ {
+  "path": "/in/richard-rodgers"
+ },
+ {
+  "path": "/in/dan-puckhaber"
+ },
+ {
+  "path": "/in/matt-scott"
+ },
+ {
+  "path": "/in/matthew-der-torossian"
+ },
+ {
+  "path": "/in/michael-losavio"
+ },
+ {
+  "path": "/in/ryan-bitka"
+ },
+ {
+  "path": "/in/sean-pearson"
+ },
+ {
+  "path": "/in/shawn-tafe"
+ },
+ {
+  "path": "/in/will-fiacchi"
+ },
+ {
+  "path": "/in/tyler-hamilton"
+ },
+ {
+  "path": "/programs/bryant"
+ },
+ {
+  "path": "/programs/monmouth"
+ },
+ {
+  "path": "/programs/north-carolina-a-t"
+ },
+ {
+  "path": "/programs/maine"
+ },
+ {
+  "path": "/programs/sacred-heart"
+ },
+ {
+  "path": "/programs/elon"
+ },
+ {
+  "path": "/in/tyler-merwarth"
+ },
+ {
+  "path": "/in/adrian-brunori"
+ },
+ {
+  "path": "/in/chris-robertson"
+ },
+ {
+  "path": "/in/blaise-faggiano"
+ },
+ {
+  "path": "/in/bobby-johnson"
+ },
+ {
+  "path": "/in/jeff-devanney"
+ },
+ {
+  "path": "/in/darrin-walls"
+ },
+ {
+  "path": "/programs/sacramento-state-university"
+ },
+ {
+  "path": "/programs/incarnate-word"
+ },
+ {
+  "path": "/in/nate-byham"
+ },
+ {
+  "path": "/programs/stanford"
+ },
+ {
+  "path": "/in/joe-davis"
+ },
+ {
+  "path": "/programs/eastern-illinois"
+ },
+ {
+  "path": "/programs/western-illinois"
+ },
+ {
+  "path": "/in/dave-bucar"
+ },
+ {
+  "path": "/programs/kent-state"
+ },
+ {
+  "path": "/in/jacob-direnzo"
+ },
+ {
+  "path": "/programs/springfield"
+ },
+ {
+  "path": "/programs/gettysburg"
+ },
+ {
+  "path": "/in/peter-davila"
+ },
+ {
+  "path": "/programs/keiser"
+ },
+ {
+  "path": "/programs/penn"
+ },
+ {
+  "path": "/in/kashif-moore"
+ },
+ {
+  "path": "/programs/uconn"
+ },
+ {
+  "path": "/programs/penn-state"
+ },
+ {
+  "path": "/in/chris-redding"
+ },
+ {
+  "path": "/programs/southern-connecticut"
+ },
+ {
+  "path": "/in/nick-brace"
+ },
+ {
+  "path": "/programs/mary-hardin-baylor"
+ },
+ {
+  "path": "/in/zack-dethomasis"
+ },
+ {
+  "path": "/programs/liu"
+ },
+ {
+  "path": "/programs/old-dominion"
+ },
+ {
+  "path": "/in/e-j-barthel"
+ },
+ {
+  "path": "/programs/howard"
+ },
+ {
+  "path": "/programs/nebraska"
+ },
+ {
+  "path": "/in/kellen-o-neill"
+ },
+ {
+  "path": "/programs/pennwest-edinboro"
+ },
+ {
+  "path": "/programs/mercyhurst"
+ },
+ {
+  "path": "/in/ryan-roeder"
+ },
+ {
+  "path": "/programs/temple"
+ },
+ {
+  "path": "/programs/lafayette"
+ },
+ {
+  "path": "/in/e-j-mills"
+ },
+ {
+  "path": "/programs/ramapo-college"
+ },
+ {
+  "path": "/programs/amherst"
+ },
+ {
+  "path": "/programs/wilkes"
+ },
+ {
+  "path": "/programs/catholic-university"
+ },
+ {
+  "path": "/programs/western-connecticut"
+ },
+ {
+  "path": "/programs/juniata"
+ },
+ {
+  "path": "/programs/moravian"
+ },
+ {
+  "path": "/in/ben-larson"
+ },
+ {
+  "path": "/in/casey-goff"
+ },
+ {
+  "path": "/in/berkeley-wagner"
+ },
+ {
+  "path": "/in/casey-tosches"
+ },
+ {
+  "path": "/programs/vanderbilt"
+ },
+ {
+  "path": "/programs/arkansas"
+ },
+ {
+  "path": "/programs/lsu"
+ },
+ {
+  "path": "/programs/oklahoma"
+ },
+ {
+  "path": "/programs/auburn"
+ },
+ {
+  "path": "/programs/georgia"
+ },
+ {
+  "path": "/in/ben-miles"
+ },
+ {
+  "path": "/in/james-lockhart"
+ },
+ {
+  "path": "/in/kirby-ennis"
+ },
+ {
+  "path": "/in/tony-jerod-eddie"
+ },
+ {
+  "path": "/in/mike-elko"
+ },
+ {
+  "path": "/in/adam-cushing"
+ },
+ {
+  "path": "/in/holmon-wiggins"
+ },
+ {
+  "path": "/in/elijah-robinson"
+ },
+ {
+  "path": "/in/lyle-hemphill"
+ },
+ {
+  "path": "/in/patrick-dougherty"
+ },
+ {
+  "path": "/in/tony-thompson"
+ },
+ {
+  "path": "/in/devin-price"
+ },
+ {
+  "path": "/in/race-zwieg"
+ },
+ {
+  "path": "/in/colby-weihausen"
+ },
+ {
+  "path": "/in/cooper-marquardt"
+ },
+ {
+  "path": "/in/trooper-taylor"
+ },
+ {
+  "path": "/in/derek-shay"
+ },
+ {
+  "path": "/in/joey-lynch"
+ },
+ {
+  "path": "/in/john-perry"
+ },
+ {
+  "path": "/in/andrew-bather"
+ },
+ {
+  "path": "/in/brad-cornelsen"
+ },
+ {
+  "path": "/in/denzel-nickerson"
+ },
+ {
+  "path": "/in/deveonte-mackey"
+ },
+ {
+  "path": "/in/drew-hollingshead"
+ },
+ {
+  "path": "/in/michael-devlin"
+ },
+ {
+  "path": "/in/rich-skrosky"
+ },
+ {
+  "path": "/in/trevor-horton"
+ },
+ {
+  "path": "/in/wisly-desire"
+ },
+ {
+  "path": "/in/travis-williams"
+ },
+ {
+  "path": "/in/bryant-gross-armiento"
+ },
+ {
+  "path": "/in/ishmael-aristide"
+ },
+ {
+  "path": "/in/paul-williams"
+ },
+ {
+  "path": "/in/stan-watson"
+ },
+ {
+  "path": "/in/darius-joiner"
+ },
+ {
+  "path": "/in/jacob-gregory"
+ },
+ {
+  "path": "/in/joe-joe-headen"
+ },
+ {
+  "path": "/in/malik-davis"
+ },
+ {
+  "path": "/in/quinten-heflin"
+ },
+ {
+  "path": "/in/zach-sparber"
+ },
+ {
+  "path": "/in/brandy-douglass"
+ },
+ {
+  "path": "/in/carly-fancher"
+ },
+ {
+  "path": "/in/joe-girardi"
+ },
+ {
+  "path": "/in/ryan-pittsinger"
+ },
+ {
+  "path": "/in/trevor-pueblo"
+ },
+ {
+  "path": "/in/dani-postma"
+ },
+ {
+  "path": "/in/gerald-irons"
+ },
+ {
+  "path": "/in/joey-bidwill"
+ },
+ {
+  "path": "/in/logan-thornburgh"
+ },
+ {
+  "path": "/in/maddie-fritsch"
+ },
+ {
+  "path": "/in/delaney-mitchell"
+ },
+ {
+  "path": "/in/alanna-sheppard"
+ },
+ {
+  "path": "/in/allen-gaudet"
+ },
+ {
+  "path": "/in/audrey-kirby"
+ },
+ {
+  "path": "/in/austin-chandler"
+ },
+ {
+  "path": "/in/blake-mccall"
+ },
+ {
+  "path": "/in/brad-minter"
+ },
+ {
+  "path": "/in/brandon-stegall"
+ },
+ {
+  "path": "/in/brianna-haith"
+ },
+ {
+  "path": "/in/cam-gosselin"
+ },
+ {
+  "path": "/in/cameron-crider"
+ },
+ {
+  "path": "/in/carter-banks"
+ },
+ {
+  "path": "/in/connor-neighbors"
+ },
+ {
+  "path": "/in/dj-marquardt"
+ },
+ {
+  "path": "/in/dan-klein"
+ },
+ {
+  "path": "/in/darius-dunaway"
+ },
+ {
+  "path": "/in/david-cooney"
+ },
+ {
+  "path": "/in/delvin-jones"
+ },
+ {
+  "path": "/in/derek-miller"
+ },
+ {
+  "path": "/in/jack-coil"
+ },
+ {
+  "path": "/in/john-battle"
+ },
+ {
+  "path": "/in/john-riley"
+ },
+ {
+  "path": "/in/jordan-zapata"
+ },
+ {
+  "path": "/in/kate-rosenberg"
+ },
+ {
+  "path": "/in/katie-hughes"
+ },
+ {
+  "path": "/in/kelly-shipp"
+ },
+ {
+  "path": "/in/kianna-jasper"
+ },
+ {
+  "path": "/in/kratik-malhotra"
+ },
+ {
+  "path": "/in/louis-duran"
+ },
+ {
+  "path": "/in/luke-allison"
+ },
+ {
+  "path": "/in/mason-smith"
+ },
+ {
+  "path": "/in/matt-salvaggio"
+ },
+ {
+  "path": "/in/maya-howard"
+ },
+ {
+  "path": "/in/michael-good"
+ },
+ {
+  "path": "/in/owen-caldwell"
+ },
+ {
+  "path": "/in/owen-stadler"
+ },
+ {
+  "path": "/in/parker-carmichael"
+ },
+ {
+  "path": "/in/stone-o-neal"
+ },
+ {
+  "path": "/in/tommy-moffitt"
+ },
+ {
+  "path": "/in/trenity-haynes-vallery"
+ },
+ {
+  "path": "/in/will-colavito"
+ },
+ {
+  "path": "/in/will-whitty"
+ },
+ {
+  "path": "/in/ben-crenshaw"
+ },
+ {
+  "path": "/programs/lenoir-rhyne"
+ },
+ {
+  "path": "/programs/louisiana-christian"
+ },
+ {
+  "path": "/programs/texas-wesleyan"
+ },
+ {
+  "path": "/programs/wingate"
+ },
+ {
+  "path": "/programs/langston"
+ },
+ {
+  "path": "/programs/arkansas-baptist"
+ },
+ {
+  "path": "/in/zach-carabo"
+ },
+ {
+  "path": "/in/juwan-moye"
+ },
+ {
+  "path": "/in/cole-watson"
+ },
+ {
+  "path": "/in/landon-martin"
+ },
+ {
+  "path": "/in/todd-knight-newberry"
+ },
+ {
+  "path": "/in/deke-herrin"
+ },
+ {
+  "path": "/in/stephen-flynn"
+ },
+ {
+  "path": "/in/jd-mcclain"
+ },
+ {
+  "path": "/in/drew-watson"
+ },
+ {
+  "path": "/in/lawson-reel"
+ },
+ {
+  "path": "/in/dennis-the-legend-swygert"
+ },
+ {
+  "path": "/in/david-scorzelli"
+ },
+ {
+  "path": "/in/deshun-kitchings"
+ },
+ {
+  "path": "/in/paxton-cottrell"
+ },
+ {
+  "path": "/in/pierce-spangler"
+ },
+ {
+  "path": "/in/hampton-smith"
+ },
+ {
+  "path": "/in/reed-charpia"
+ },
+ {
+  "path": "/in/jeremiah-jones"
+ },
+ {
+  "path": "/in/leon-walton"
+ },
+ {
+  "path": "/in/terrence-campbell"
+ },
+ {
+  "path": "/in/thad-mangum"
+ },
+ {
+  "path": "/in/jordan-walker"
+ },
+ {
+  "path": "/in/mark-fowble"
+ },
+ {
+  "path": "/in/kace-sternkopf"
+ },
+ {
+  "path": "/programs/evangel"
+ },
+ {
+  "path": "/programs/southwestern-ks"
+ },
+ {
+  "path": "/programs/friends"
+ },
+ {
+  "path": "/programs/saint-mary"
+ },
+ {
+  "path": "/programs/tabor"
+ },
+ {
+  "path": "/programs/bethel-ks"
+ },
+ {
+  "path": "/in/trent-kolb"
+ },
+ {
+  "path": "/in/gage-girk"
+ },
+ {
+  "path": "/in/ryan-nelson-kansas-wesleyan"
+ },
+ {
+  "path": "/in/boomer-cunningham"
+ },
+ {
+  "path": "/in/zach-wilkerson"
+ },
+ {
+  "path": "/in/andrew-sorenson"
+ },
+ {
+  "path": "/in/josh-qualls"
+ },
+ {
+  "path": "/in/chris-snyder"
+ },
+ {
+  "path": "/in/tycen-gray"
+ },
+ {
+  "path": "/in/tyrone-carter"
+ },
+ {
+  "path": "/in/david-leonard"
+ },
+ {
+  "path": "/in/cj-buckhalter"
+ },
+ {
+  "path": "/in/grant-godsey"
+ },
+ {
+  "path": "/in/eric-middleton"
+ },
+ {
+  "path": "/in/jamison-price"
+ },
+ {
+  "path": "/in/ben-blahauvietz"
+ },
+ {
+  "path": "/in/steve-rivers"
+ },
+ {
+  "path": "/in/zach-knox"
+ },
+ {
+  "path": "/in/jojo-holmes"
+ },
+ {
+  "path": "/in/mayo-bola"
+ },
+ {
+  "path": "/in/bryan-parker"
+ },
+ {
+  "path": "/in/matthew-rahn"
+ },
+ {
+  "path": "/in/joe-furco"
+ },
+ {
+  "path": "/in/joel-beard"
+ },
+ {
+  "path": "/in/billy-stoynoff"
+ },
+ {
+  "path": "/in/jordan-westerkamp"
+ },
+ {
+  "path": "/in/sushane-kumar"
+ },
+ {
+  "path": "/in/dean-pauley"
+ },
+ {
+  "path": "/in/j-r-niklos"
+ },
+ {
+  "path": "/in/matt-cotiguala"
+ },
+ {
+  "path": "/in/trevor-cipriano"
+ },
+ {
+  "path": "/in/michael-simon"
+ },
+ {
+  "path": "/programs/jones-county"
+ },
+ {
+  "path": "/programs/northwest-mississippi"
+ },
+ {
+  "path": "/programs/southwest-mississippi"
+ },
+ {
+  "path": "/programs/coahoma"
+ },
+ {
+  "path": "/programs/copiah-lincoln"
+ },
+ {
+  "path": "/programs/east-central-ms"
+ },
+ {
+  "path": "/in/larry-williams-coahoma"
+ },
+ {
+  "path": "/in/c-j-hampton"
+ },
+ {
+  "path": "/in/earvin-moore"
+ },
+ {
+  "path": "/in/trevor-stigers"
+ },
+ {
+  "path": "/programs/navarro"
+ },
+ {
+  "path": "/in/jacques-guillot"
+ },
+ {
+  "path": "/in/jamichael-morgan"
+ },
+ {
+  "path": "/in/patrick-hall"
+ },
+ {
+  "path": "/in/cooper-leusch"
+ },
+ {
+  "path": "/in/devlin-isadore"
+ },
+ {
+  "path": "/in/kristopher-collins"
+ },
+ {
+  "path": "/in/willis-white"
+ },
+ {
+  "path": "/in/scott-parr"
+ },
+ {
+  "path": "/in/dimitri-hill"
+ },
+ {
+  "path": "/in/jens-danielsen"
+ },
+ {
+  "path": "/programs/midwestern-state"
+ },
+ {
+  "path": "/programs/eastern-washington"
+ },
+ {
+  "path": "/programs/idaho"
+ },
+ {
+  "path": "/programs/maine-maritime"
+ },
+ {
+  "path": "/programs/memphis"
+ },
+ {
+  "path": "/programs/southeastern-louisiana"
+ },
+ {
+  "path": "/programs/pacific-or"
+ }
+]
