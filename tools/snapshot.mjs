@@ -40,7 +40,7 @@ async function inlineCss(href) {
 // Pages stream content through React Suspense; the swap from skeleton to content
 // runs in inline scripts. Render each page in a real browser, wait for the stream
 // to finish, and keep the final DOM.
-const browser = await chromium.launch();
+const browser = await chromium.launch({ executablePath: process.env.CHROME_PATH || '/opt/pw-browsers/chromium' }).catch(() => chromium.launch());
 const contexts = {};
 async function ctxFor(as) {
   const key = as ?? 'none';
