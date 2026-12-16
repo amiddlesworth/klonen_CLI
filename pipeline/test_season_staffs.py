@@ -76,6 +76,19 @@ def test_players_never_staff():
                        "bio_url": "https://goteam.com/sports/football/roster/coaches/jane-doe/1"}, rows[0]
 
 
+def test_same_name_player_listed_as_staff():
+    """A site that lists a player under staff with only his position is not a coach; a coach who
+    shares a name with a player (father and son) is kept."""
+    html = """<a href="/sports/football/roster/season/2012-13/player/mike-moore">Mike Moore</a>
+    <a href="/sports/football/roster/season/2012-13/player/sean-beckton">Sean Beckton</a>
+    <table><thead><tr><th>Name</th><th>Title</th></tr></thead>
+    <tr><td><a href="/sports/football/roster/season/2012-13/staff/mike-moore-coach">Mike Moore</a></td><td>DE</td></tr>
+    <tr><td><a href="/sports/football/roster/season/2012-13/staff/sean-beckton">Sean Beckton</a></td><td>Wide Receivers Coach</td></tr>
+    <tr><td><a href="/sports/football/roster/season/2012-13/staff/ann-lee">Ann Lee</a></td><td>DE</td></tr></table>"""
+    rows = S.parse_season_staff(html, "https://goteam.com/sports/football/roster/season/2012-13/")
+    assert [r["name"] for r in rows] == ["Sean Beckton", "Ann Lee"], rows
+
+
 def test_players_with_coach_like_markup_dropped():
     """Even if a player row were linked like staff, height/class "titles" and player links are dropped."""
     html = """<div><a href="/sports/football/roster/season/2019/player/joe-player">Joe Player</a></div>

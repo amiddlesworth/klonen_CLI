@@ -123,6 +123,7 @@ def parse_season_staff(html: str, base: str) -> list[dict]:
         finally:
             crawl.COACH_LINK = saved
     _fix_titles(html, base, parsed)
+    players = _player_names(html)
     out, seen = [], set()
     for s in parsed:
         url = s["url"]
@@ -139,6 +140,8 @@ def parse_season_staff(html: str, base: str) -> list[dict]:
             continue
         if not name or len(name) > 60 or re.search(r"\d", name) or NOT_A_PERSON.search(name):
             continue
+        if name.lower() in players and not STAFF_WORD.search(title):
+            continue  # a player of the same name, listed under staff with only a position ("DE")
         if "/staff-directory/" in url and not title:
             continue  # site chrome ("About the AD"), not a row of the staff list
         key = (name.lower(), title.lower())
@@ -146,6 +149,24 @@ def parse_season_staff(html: str, base: str) -> list[dict]:
             continue
         seen.add(key)
         out.append({"name": name, "title": title, "bio_url": url})
+    return out
+
+
+ANCHOR = re.compile(r"<a\b[^>]*\bhref=[\"']([^\"']+)[\"'][^>]*>(.*?)</a>", re.S | re.I)
+# A staff title names a job, not only a position group.
+STAFF_WORD = re.compile(r"coach|coord|director|assistant|asst|analyst|manager|operations|specialist|trainer|intern|"
+                        r"consultant|quality|recruit|strength|video|personnel|chief|staff|graduate|\bGA\b|advisor|"
+                        r"administrator|media|physician|equipment|nutrition|chaplain", re.I)
+
+
+def _player_names(html: str) -> set[str]:
+    """Lower-cased names of the players the page links to."""
+    out = set()
+    for href, inner in ANCHOR.findall(html):
+        if PLAYER_LINK.search(href.split("?")[0].split("#")[0]):
+            text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", inner)).strip().lower()
+            if text:
+                out.add(text)
     return out
 
 
