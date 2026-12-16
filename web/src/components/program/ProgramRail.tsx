@@ -14,8 +14,8 @@ import { compactSpan, type AlumniEntry, type PeerProgram } from "@/lib/queries/p
 import { CompactRange, rangeHasInferred } from "./LedgerRange";
 import { displayTitle, jobsCount, peopleCount } from "./text";
 
-/** The same words wherever a registry program's staff page hasn't been read (header stat, peers rail). */
-export const STAFF_NOT_READ = "Staff not read yet";
+/** The same words wherever a registry program's staff page hasn't been read (header stat, peers rail, Way in). */
+export const STAFF_NOT_READ = "Staff not listed yet";
 
 const PEER_LIMIT = 6;
 

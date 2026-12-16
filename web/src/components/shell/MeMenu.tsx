@@ -139,17 +139,23 @@ export function MeMenu({ viewer, accounts, variant, active }: MeMenuProps) {
         </NavIcon>
         <span className="inline-flex items-center gap-0.5">
           Me
+          <span className="sr-only"> menu</span>
           <Icon icon={ChevronDown} size={12} />
         </span>
       </>
     ) : variant === "mobile" ? (
-      <Avatar name={viewer.name} tintKey={viewer.tintKey} size={32} />
+      <>
+        <Avatar name={viewer.name} tintKey={viewer.tintKey} size={32} />
+        <span className="sr-only">Me menu</span>
+      </>
     ) : (
       <>
         <span className="relative grid">
           <Avatar name={viewer.name} tintKey={viewer.tintKey} size={24} />
         </span>
-        <span>Me</span>
+        <span>
+          Me<span className="sr-only"> menu</span>
+        </span>
       </>
     );
 
@@ -163,7 +169,6 @@ export function MeMenu({ viewer, accounts, variant, active }: MeMenuProps) {
   return (
     <Menu
       trigger={trigger}
-      triggerLabel="Me menu"
       triggerClassName={triggerClassName}
       triggerProps={{ "aria-current": active ? "page" : undefined }}
       label="Me"

@@ -1,7 +1,6 @@
 import Link from "next/link";
 import type { CSSProperties } from "react";
-import { ArrowLeft, ArrowRight, ChevronRight, History, Info } from "lucide-react";
-import { InferredYear } from "@/components/data/InferredYear";
+import { ArrowLeft, ArrowRight, History, Info } from "lucide-react";
 import { Card, CardHeader } from "@/components/ui/Card";
 import { EmptyState } from "@/components/ui/EmptyState";
 import { Icon } from "@/components/ui/Icon";
@@ -10,6 +9,7 @@ import { seasonRange, seasonRangeCompact, seasonRangeLabel } from "@/lib/format"
 import type { ProgramOrg } from "@/lib/queries/program";
 import { getStaffHistory } from "@/lib/queries/staffHistory";
 import { HistoryReadout } from "./HistoryReadout";
+import { SEASON_FLAG, SeasonList, type CompactSeasons } from "./SeasonList";
 import {
   HISTORY_GROUP_LABEL,
   HISTORY_LEVEL_LABEL,
@@ -350,102 +350,43 @@ function Legend({ history }: { history: StaffHistory }) {
   );
 }
 
-type SeasonItem = StaffHistory["seasons"][number];
-type GapItem = { gap: [number, number] };
-
 /**
- * Seasons newest first from `top` down to `bottom`, with a marker for each stretch where nobody is
- * listed ("No one listed for 2017–2022").
+ * The phone season list's data in compact form (see SeasonList): people, roles and inferred-year
+ * reasons once each, entries by index, and each season's head coach line computed here.
  */
-function withGaps(seasons: SeasonItem[], top: number, bottom: number): (SeasonItem | GapItem)[] {
-  const out: (SeasonItem | GapItem)[] = [];
-  let expect = top;
-  for (const s of seasons) {
-    if (s.year < expect) out.push({ gap: [s.year + 1, expect] });
-    out.push(s);
-    expect = s.year - 1;
-  }
-  if (expect >= bottom && out.length) out.push({ gap: [bottom, expect] });
-  return out;
-}
-
-function gapRow([a, b]: [number, number]) {
-  return (
-    <li key={`gap-${a}`} className="flex min-h-9 items-center border-t border-divider pl-[22px] text-caption text-fg-3">
-      No one listed for <span className="num ml-1 whitespace-nowrap">{seasonRange(a, b, false).range}</span>
-    </li>
-  );
-}
-
-/**
- * Phone (below md): a vertical list of seasons, newest first, each listing who was on staff. The
- * recent seasons are the chart's opening view (windowStart–to, calendar seasons); earlier ones sit
- * behind "Show earlier seasons", so both widths mean the same thing by "recent".
- */
-function SeasonList({ history }: { history: StaffHistory }) {
-  const { windowStart, from, to } = history;
-  const recent = history.seasons.filter((s) => s.year >= windowStart);
-  const earlier = history.seasons.filter((s) => s.year < windowStart);
-  const headFor = (year: number) => history.eras.filter((e) => e.start <= year && e.end >= year);
-  const season = (s: SeasonItem, open: boolean) => {
-    const heads = headFor(s.year);
-    return (
-      <li key={s.year}>
-        <details open={open} className="group/season border-t border-divider first:border-t-0">
-          <summary className="flex min-h-11 cursor-pointer list-none items-center gap-2 py-2 [&::-webkit-details-marker]:hidden">
-            <Icon icon={ChevronRight} size={14} className="shrink-0 text-fg-3 transition-transform group-open/season:rotate-90 motion-reduce:transition-none" />
-            <span className="num text-body font-semibold text-fg-1">{s.year}</span>
-            <span className="min-w-0 flex-1 truncate text-small text-fg-2">{heads.length ? `Head coach ${heads.map((h) => h.fullName).join(", ")}` : null}</span>
-            <span className="num shrink-0 text-caption text-fg-3">{peopleCount(s.entries.length)}</span>
-          </summary>
-          <ul className="pb-2 pl-[22px]">
-            {s.entries.map((e) => (
-              <li key={e.person.id}>
-                <Link href={`/in/${e.person.slug}`} className="group/row flex min-h-11 items-center gap-2.5 py-1">
-                  <i aria-hidden="true" className={cn("h-3 w-1.5 shrink-0 rounded-[2px]", markClass(e))} />
-                  <span className="min-w-0">
-                    <span className="block text-body font-semibold text-fg-1 underline-offset-2 group-hover/row:underline">{e.person.fullName}</span>
-                    <span className="block text-small text-fg-2">
-                      {e.role}
-                      {e.inferred && (
-                        <>
-                          {" "}
-                          <span className="whitespace-nowrap">
-                            ·{" "}
-                            <InferredYear reason={evidenceReason(e.evidence)}>
-                              <span className="num">{s.year}</span>
-                            </InferredYear>
-                          </span>
-                        </>
-                      )}
-                      {e.undated && <span className="text-fg-3"> <span className="whitespace-nowrap">· start</span> year not in source</span>}
-                      {e.openEnd && <span className="text-fg-3"> <span className="whitespace-nowrap">· end</span> year not in source</span>}
-                      {e.mixed && <span className="text-fg-3"> <span className="whitespace-nowrap">· titles</span> not split by season</span>}
-                    </span>
-                  </span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </details>
-      </li>
-    );
+function compactSeasons(history: StaffHistory): CompactSeasons {
+  const people: CompactSeasons["people"] = [];
+  const roles: string[] = [];
+  const reasons: string[] = [];
+  const pIdx = new Map<string, number>();
+  const rIdx = new Map<string, number>();
+  const why = new Map<string, number>();
+  const index = <K,>(map: Map<K, number>, key: K, add: () => void) => {
+    let i = map.get(key);
+    if (i === undefined) {
+      i = map.size;
+      map.set(key, i);
+      add();
+    }
+    return i;
   };
-  const earlierCount = windowStart - from;
-  return (
-    <div>
-      <ul>{withGaps(recent, to, windowStart).map((s, i) => ("gap" in s ? gapRow(s.gap) : season(s, i === 0)))}</ul>
-      {earlier.length > 0 && (
-        <details className="group/more border-t border-divider">
-          <summary className="flex min-h-11 cursor-pointer list-none items-center text-small font-medium text-fg-2 group-open/more:hidden [&::-webkit-details-marker]:hidden">
-            Show earlier seasons (<span className="num whitespace-nowrap">{seasonRange(from, windowStart - 1, false).range}</span>)
-            <span className="sr-only">, {earlierCount} seasons</span>
-          </summary>
-          <ul>{withGaps(earlier, windowStart - 1, from).map((s) => ("gap" in s ? gapRow(s.gap) : season(s, false)))}</ul>
-        </details>
-      )}
-    </div>
-  );
+  const seasons = history.seasons.map((s) => {
+    const heads = history.eras.filter((e) => e.start <= s.year && e.end >= s.year);
+    return {
+      year: s.year,
+      head: heads.length ? heads.map((h) => h.fullName).join(", ") : null,
+      e: s.entries.map((e): CompactSeasons["seasons"][number]["e"][number] => {
+        const p = index(pIdx, e.person.id, () => people.push({ slug: e.person.slug, name: e.person.fullName }));
+        const r = index(rIdx, e.role, () => roles.push(e.role));
+        const flags =
+          (e.inferred ? SEASON_FLAG.inferred : 0) | (e.undated ? SEASON_FLAG.undated : 0) | (e.openEnd ? SEASON_FLAG.openEnd : 0) | (e.mixed ? SEASON_FLAG.mixed : 0);
+        const reasonText = e.inferred ? evidenceReason(e.evidence) : null;
+        const reason = reasonText === null ? -1 : index(why, reasonText, () => reasons.push(reasonText));
+        return [p, r, e.level, flags, reason];
+      }),
+    };
+  });
+  return { people, roles, reasons, seasons, windowStart: history.windowStart, from: history.from, to: history.to };
 }
 
 /** What the source says about head coaches here, when the era bands don't reach back to the axis start. */
@@ -512,7 +453,7 @@ export async function StaffHistoryTab({ org }: { org: ProgramOrg }) {
         )}
       </div>
       <div className="md:hidden">
-        <SeasonList history={history} />
+        <SeasonList data={compactSeasons(history)} />
       </div>
       <Legend history={history} />
       {history.undatedPast.length > 0 && <UndatedList people={history.undatedPast} lead={`Also coached at ${org.shortName}, years not in source:`} />}

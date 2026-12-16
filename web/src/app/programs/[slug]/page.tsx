@@ -24,6 +24,7 @@ import { rangeHasInferred } from "@/components/program/LedgerRange";
 import { StaffHistoryTab } from "@/components/program/StaffHistoryTab";
 import { StaffTab } from "@/components/program/StaffTab";
 import { WayInCard } from "@/components/connections/WayInCard";
+import { WayInSummary } from "@/components/connections/WayInSummary";
 import { ButtonLink } from "@/components/ui/Button";
 import { SampleChip } from "@/components/ui/Chip";
 import { TwoColumnLayout } from "@/components/shell/Layouts";
@@ -84,7 +85,7 @@ function describe(org: ProgramOrg, counts: ProgramCounts): string {
   }
   const team = [org.name, org.nickname, "football"].filter(Boolean).join(" ");
   const league = [levelFull(org.level), org.conference].filter(Boolean).join(", ");
-  const staff = counts.staff ? `${counts.staff} staff listed` : "staff page not read yet";
+  const staff = counts.staff ? `${counts.staff} staff listed` : "staff not listed yet";
   return `${team}${league ? ` (${league})` : ""}: ${staff}, ${counts.coached} alumni coaches and ${counts.jobs} open ${counts.jobs === 1 ? "job" : "jobs"}. Built from public staff pages and coach bios.`;
 }
 
@@ -232,6 +233,8 @@ export default async function ProgramPage({ params, searchParams }: PageProps) {
           </>
         }
       />
+      {/* Phones and narrow windows: the rail (and the full Way in card) comes after the staff list. */}
+      <WayInSummary org={org} session={session} className="min-[961px]:hidden" />
       <div role="tabpanel" aria-label={`${tabLabel}, ${org.shortName}`} className="flex min-w-0 flex-col gap-2 md:gap-3">
         <Suspense key={`${tab}-${page}`} fallback={<ProgramListSkeleton shape={tab === "jobs" ? "tile" : "circle"} title={tab === "jobs" ? "Open jobs" : tab === "alumni" ? "Alumni coaches" : tab === "history" ? "Staff history" : "Head coach"} />}>
           {tab === "staff" && <StaffTab org={org} viewerPersonId={isOwnCoach ? session?.person?.id : null} />}

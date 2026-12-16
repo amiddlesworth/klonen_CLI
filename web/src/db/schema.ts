@@ -125,7 +125,8 @@ export const tenures = pgTable(
     // compatible title; multi_source: two or more kinds of source; single_source: one kind only.
     corroboration: text("corroboration").$type<"single_source" | "multi_source" | "public_record">().notNull().default("single_source"),
   },
-  (t) => [index("tenures_person_idx").on(t.personId), index("tenures_org_idx").on(t.orgId)],
+  // start_year: the feed's "new this season" hires and the carousel tracker filter on it.
+  (t) => [index("tenures_person_idx").on(t.personId), index("tenures_org_idx").on(t.orgId), index("tenures_start_year_idx").on(t.startYear)],
 );
 
 /** Derived coaching-tree relationships, computed by the pipeline from overlapping tenures. */
@@ -285,24 +286,35 @@ export const messages = pgTable(
     readAt: timestamp("read_at"),
     isDemo: boolean("is_demo").notNull().default(false),
   },
-  (t) => [index("messages_thread_idx").on(t.threadId)],
+  // to_user_id: the shell's unread count runs on every signed-in page.
+  (t) => [index("messages_thread_idx").on(t.threadId), index("messages_to_user_idx").on(t.toUserId)],
 );
 
-export const notifications = pgTable("notifications", {
-  id: serial("id").primaryKey(),
-  userId: text("user_id").notNull().references(() => users.id),
-  kind: text("kind").notNull(),
-  payload: jsonb("payload").$type<Record<string, unknown>>().notNull().default({}),
-  createdAt: timestamp("created_at").notNull().defaultNow(),
-  readAt: timestamp("read_at"),
-});
+export const notifications = pgTable(
+  "notifications",
+  {
+    id: serial("id").primaryKey(),
+    userId: text("user_id").notNull().references(() => users.id),
+    kind: text("kind").notNull(),
+    payload: jsonb("payload").$type<Record<string, unknown>>().notNull().default({}),
+    createdAt: timestamp("created_at").notNull().defaultNow(),
+    readAt: timestamp("read_at"),
+  },
+  // The shell's new-notification count and the notifications page read by user.
+  (t) => [index("notifications_user_idx").on(t.userId, t.createdAt)],
+);
 
-export const profileViews = pgTable("profile_views", {
-  id: serial("id").primaryKey(),
-  personId: text("person_id").notNull().references(() => people.id, { onDelete: "cascade" }),
-  viewerUserId: text("viewer_user_id").references(() => users.id),
-  viewedAt: timestamp("viewed_at").notNull().defaultNow(),
-});
+export const profileViews = pgTable(
+  "profile_views",
+  {
+    id: serial("id").primaryKey(),
+    personId: text("person_id").notNull().references(() => people.id, { onDelete: "cascade" }),
+    viewerUserId: text("viewer_user_id").references(() => users.id),
+    viewedAt: timestamp("viewed_at").notNull().defaultNow(),
+  },
+  // Profile-view counts are per person over a recent window, and every profile visit appends a row.
+  (t) => [index("profile_views_person_idx").on(t.personId, t.viewedAt)],
+);
 
 /*
  * Coach-provided profile data (the owner's "Edit profile", /in/[slug]/edit). Kept apart from the sourced

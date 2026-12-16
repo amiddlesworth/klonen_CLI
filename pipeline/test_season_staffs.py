@@ -104,6 +104,18 @@ def test_wmt_card_title_is_position_not_name():
     assert [(r["name"], r["title"]) for r in rows] == [("Luke Fickell", "Head Coach"), ("No Title", "")], rows
 
 
+def test_credentials_and_swapped_name():
+    html = """<div class="c"><a href="/sports/football/roster/staff/bill-murphy/7">Bill Murphy, MA, ATC, LAT</a><span class="title">Athletic Trainer</span></div>
+    <div class="c"><a href="/sports/football/roster/staff/kevin-may/8">Kevin MAY</a><span class="title">Linebackers</span></div>
+    <div class="c"><a href="/sports/football/roster/staff/john-smith/9">John Smith, Jr.</a><span class="title">Tight Ends</span></div>
+    <li><a href="/sports/football/roster/season/2023/staff/mike-goforth">Mike Goforth, MS, LAT, ATC Associate AD of Sports Medicine</a>
+      <span class="position">Mike Goforth, MS, LAT, ATC</span></li>"""
+    rows = S.parse_season_staff(html, "https://goteam.com/sports/football/roster/2023")
+    assert [(r["name"], r["title"]) for r in rows] == [
+        ("Bill Murphy", "Athletic Trainer"), ("Kevin MAY", "Linebackers"), ("John Smith, Jr.", "Tight Ends"),
+        ("Mike Goforth", "Associate AD of Sports Medicine")], rows
+
+
 def test_wmt_and_nextgen_links():
     html = """<div><a href="/sports/m-footbl/roster/season/2019-20/staff/jane-doe">Jane Doe</a><span class="position">Head Coach</span></div>
     <div><a href="/sports/m-footbl/roster/season/2019-20/player/joe-player">Joe Player</a><span class="position">QB</span></div>

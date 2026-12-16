@@ -387,6 +387,12 @@ async function loadRecord(personId: string): Promise<TreeRecord> {
 /** The coach's tree for the explorer, deduplicated per request (generateMetadata and the page share it). */
 export const getTreeExplorer = cache(loadTreeExplorer);
 
+/** The coach's id at this slug (null when none), so the tree page can start the network query early. */
+export const treePersonId = cache(async (slug: string): Promise<string | null> => {
+  const [row] = await db.select({ id: people.id }).from(people).where(eq(people.slug, slug)).limit(1);
+  return row?.id ?? null;
+});
+
 /** Whether a coach lives at this slug: the route layout's check, so an unknown slug is a real 404. */
 export const treeCoachExists = cache(async (slug: string): Promise<boolean> => {
   const [row] = await db.select({ id: people.id }).from(people).where(eq(people.slug, slug)).limit(1);

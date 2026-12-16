@@ -4,6 +4,7 @@ import { asc, eq, inArray, sql } from "drizzle-orm";
 import { db } from "@/db";
 import { jobs, organizations, people, tenures, treeEdges } from "@/db/schema";
 import { seasonsCovered } from "@/lib/format";
+import { memoize } from "@/lib/memo";
 import { coveredLevels } from "./levels";
 import { conferenceKey } from "./orgs";
 
@@ -73,8 +74,12 @@ export async function getLandingStats(): Promise<LandingStats> {
   };
 }
 
-/** Shared by generateMetadata and the page within one request. */
-export const getLandingStatsCached = cache(getLandingStats);
+/**
+ * Shared by generateMetadata and the page within one request, and across requests for two minutes:
+ * the dataset-wide counts scan every tenure and tree edge (~150 ms) and only move when data is
+ * reseeded or a job is posted. Used by the landing page and the search page's empty state.
+ */
+export const getLandingStatsCached = cache(memoize("landing-stats", 120, getLandingStats));
 
 export type SampleProfile = {
   id: string;
@@ -196,7 +201,9 @@ export type TreeSearchExample = { slug: string; fullName: string; firstName: str
  * A real coaching-tree search to show employers: the current head coach with the most people who
  * worked under them (ties break on the slug). Null when the tree is empty.
  */
-export async function getTreeSearchExample(): Promise<TreeSearchExample | null> {
+export const getTreeSearchExample = memoize("landing:tree-example", 600, treeSearchExample);
+
+async function treeSearchExample(): Promise<TreeSearchExample | null> {
   const mentees = sql<number>`count(distinct ${treeEdges.menteeId})`;
   const [row] = await db
     .select({ slug: people.slug, fullName: people.fullName, firstName: people.firstName, orgShortName: organizations.shortName })

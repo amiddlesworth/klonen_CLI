@@ -10,8 +10,12 @@
  * angle at least as wide as its circle needs at its ring's radius (and as wide as its drawn children need);
  * the rings grow until the slices fit in a full turn, and the spare angle is shared out in proportion.
  *
- * Names run along the radius (outward), so neighbours never overlap however many there are. An expanded
- * person's links to its children start at the end of its name, so the name sits on the branch.
+ * Names are horizontal and sit outside each circle: to the right on the right of the rings, to the left
+ * on the left, above at the top and below at the bottom (alternating two rows there, so neighbours can sit
+ * closer). Each person's slice is as wide as their name needs at that angle, so names on a ring don't
+ * collide; where they still would (a crowded ring, or a small zoom), placeLabels() keeps the more
+ * important name and leaves the other for hover, focus or a closer zoom. Links start at the circles and
+ * run under the names, which carry a halo in the canvas colour.
  */
 import type { NetNode, NetSide } from "./types";
 
@@ -20,6 +24,9 @@ export const NODE_R = [26, 16, 12, 10] as const;
 /** Minimum distance between neighbouring centres along a ring, by degree. */
 const ARC = [0, 38, 28, 24] as const;
 const LABEL_GAP = 6;
+/** A name's line box (12px text) and the gap between it and its circle, in screen pixels. */
+export const LABEL_H = 16;
+const LABEL_OFF = 4;
 const RING_PAD = 22;
 const MIN_R1 = 132;
 
@@ -33,14 +40,16 @@ export type PlacedNetNode = {
   x: number;
   y: number;
   r: number;
-  /** Where the name starts (outside the circle, along the radius) and how it is turned. */
-  label: { x: number; y: number; rotate: number; anchor: "start" | "end" | "middle" };
-  /** End of the name, along the radius: an expanded person's links start here. */
-  labelEnd: Pt;
+  /** Which side of the circle the (horizontal) name sits on, and its row (top and bottom names alternate two rows). */
+  side: LabelSide;
+  row: 0 | 1;
   expanded: boolean;
 };
 
-export type PlacedNetEdge = { from: string; to: string; d: string; mid: Pt };
+export type LabelSide = "right" | "left" | "top" | "bottom" | "below";
+
+/** A link: its path, and its curve's points (to place the where-and-when pill along it). */
+export type PlacedNetEdge = { from: string; to: string; d: string; curve: [Pt, Pt, Pt, Pt] };
 
 export type NetLayout = {
   nodes: Map<string, PlacedNetNode>;
@@ -83,6 +92,28 @@ function bezier(a: Pt, b: Pt, c: Pt, d: Pt, t: number): Pt {
 
 const polar = (angle: number, radius: number): Pt => ({ x: Math.cos(angle) * radius, y: Math.sin(angle) * radius });
 
+/** The side a name sits on at an angle: right and left of the rings, else above (top) or below. */
+export function labelSideAt(angle: number): LabelSide {
+  const c = Math.cos(angle);
+  if (c >= 0.38) return "right";
+  if (c <= -0.38) return "left";
+  return Math.sin(angle) < 0 ? "top" : "bottom";
+}
+
+/**
+ * How far along its ring a person at this angle needs from the next, for horizontal names of width `w` not
+ * to touch: names side by side need the width (half of it where names alternate two rows), names one above
+ * the other need a line. Whichever the angle allows first.
+ */
+function arcForLabel(angle: number, w: number): number {
+  const c = Math.abs(Math.cos(angle));
+  const s = Math.abs(Math.sin(angle));
+  const rows = labelSideAt(angle) === "top" || labelSideAt(angle) === "bottom" ? 2 : 1;
+  const across = s > 1e-3 ? (w + 8) / rows / s : Infinity;
+  const stacked = c > 1e-3 ? (LABEL_H + 4) / c : Infinity;
+  return Math.min(across, stacked);
+}
+
 export function layoutNetwork(centerId: string, byId: Map<string, NetNode>, expanded: Set<string>, labelWidth: (id: string) => number): NetLayout {
   const center = byId.get(centerId)!;
   const ring1 = ringOneOrder(center, byId);
@@ -99,16 +130,19 @@ export function layoutNetwork(centerId: string, byId: Map<string, NetNode>, expa
     const d = byId.get(id)!.degree;
     labelMax[d] = Math.max(labelMax[d], labelWidth(id));
   }
+  // Rings sit a name's width apart (names on the left and right of the rings run outward).
   const radiiFor = (r1: number): [number, number, number] => {
     const r2 = r1 + NODE_R[1] + LABEL_GAP + Math.max(64, labelMax[1]) + RING_PAD + NODE_R[2];
     const r3 = r2 + NODE_R[2] + LABEL_GAP + Math.max(64, labelMax[2]) + RING_PAD + NODE_R[3];
     return [r1, r2, r3];
   };
-  const needFor = (rings: [number, number, number]) => {
+  const needFor = (rings: [number, number, number], angles: Map<string, number> | null) => {
     const need = new Map<string, number>();
     const walk = (id: string): number => {
       const d = byId.get(id)!.degree;
-      const own = ARC[d] / rings[d - 1];
+      const a = angles?.get(id);
+      const arc = Math.max(ARC[d], a === undefined ? 0 : arcForLabel(a, labelWidth(id)));
+      const own = arc / rings[d - 1];
       const sum = kids(id).reduce((s, c) => s + walk(c), 0);
       const v = Math.max(own, sum);
       need.set(id, v);
@@ -118,25 +152,76 @@ export function layoutNetwork(centerId: string, byId: Map<string, NetNode>, expa
     return { need, total };
   };
 
-  let r1 = Math.max(MIN_R1, NODE_R[0] + 60);
-  let rings = radiiFor(r1);
-  let { need, total } = needFor(rings);
-  for (let i = 0; i < 400 && total > Math.PI * 2; i++) {
-    r1 += 12;
-    rings = radiiFor(r1);
-    ({ need, total } = needFor(rings));
+  const solve = (angles: Map<string, number> | null) => {
+    let r1 = Math.max(MIN_R1, NODE_R[0] + 60);
+    let rings = radiiFor(r1);
+    let { need, total } = needFor(rings, angles);
+    for (let i = 0; i < 600 && total > Math.PI * 2; i++) {
+      r1 += 12;
+      rings = radiiFor(r1);
+      ({ need, total } = needFor(rings, angles));
+    }
+    return { rings, need, total };
+  };
+
+  /** Angles of every drawn person for a set of needs (the slices share a full turn). */
+  const anglesFor = (need: Map<string, number>, total: number) => {
+    const out = new Map<string, [number, number]>();
+    const place = (id: string, a0: number, a1: number) => {
+      out.set(id, [a0, a1]);
+      const children = kids(id);
+      if (!children.length) return;
+      const angle = (a0 + a1) / 2;
+      const sum = children.reduce((s, c) => s + need.get(c)!, 0);
+      // Children share the parent's slice in proportion to their needs, centred on the parent.
+      const span = Math.min(a1 - a0, Math.max(sum, 0));
+      let a = angle - span / 2;
+      for (const c of children) {
+        const w2 = (need.get(c)! / sum) * span;
+        place(c, a, a + w2);
+        a += w2;
+      }
+    };
+    // Ring 1 shares the full turn; spare angle in proportion to each slice. The "up" group is centred on 12 o'clock.
+    const scale = (Math.PI * 2) / Math.max(total, 1e-9);
+    const slices = ring1.map((id) => need.get(id)! * scale);
+    const up = ring1.filter((id) => byId.get(id)!.side === "up");
+    const upSpan = up.reduce((s, id) => s + need.get(id)! * scale, 0);
+    let a = -Math.PI / 2 - (up.length ? upSpan / 2 : (slices[0] ?? 0) / 2);
+    ring1.forEach((id, i) => {
+      place(id, a, a + slices[i]);
+      a += slices[i];
+    });
+    return out;
+  };
+
+  // Names need more room near the top and bottom, so the slices depend on where people land: settle in a
+  // few rounds (the angles barely move after the second).
+  let sol = solve(null);
+  let slices = anglesFor(sol.need, sol.total);
+  for (let round = 0; round < 3; round++) {
+    const mid = new Map([...slices].map(([id, [a0, a1]]) => [id, (a0 + a1) / 2]));
+    sol = solve(mid);
+    slices = anglesFor(sol.need, sol.total);
   }
+  const { rings } = sol;
 
   const nodes = new Map<string, PlacedNetNode>();
-  const place = (id: string, a0: number, a1: number) => {
+  const rowCount = new Map<number, number>();
+  // Ring order (clockwise) decides the alternating rows at the top and bottom.
+  const ordered = [...slices].sort((x, y) => x[1][0] + x[1][1] - (y[1][0] + y[1][1]));
+  for (const [id, [a0, a1]] of ordered) {
     const n = byId.get(id)!;
     const angle = (a0 + a1) / 2;
     const radius = rings[n.degree - 1];
-    const r = NODE_R[n.degree];
     const p = polar(angle, radius);
-    const right = Math.cos(angle) >= -1e-9;
-    const lp = polar(angle, radius + r + LABEL_GAP);
-    const w = labelWidth(id);
+    const side = labelSideAt(angle);
+    let row: 0 | 1 = 0;
+    if (side === "top" || side === "bottom") {
+      const k = rowCount.get(n.degree) ?? 0;
+      row = (k % 2) as 0 | 1;
+      rowCount.set(n.degree, k + 1);
+    } else rowCount.set(n.degree, 0);
     nodes.set(id, {
       id,
       degree: n.degree,
@@ -144,34 +229,12 @@ export function layoutNetwork(centerId: string, byId: Map<string, NetNode>, expa
       radius,
       x: p.x,
       y: p.y,
-      r,
-      label: { x: lp.x, y: lp.y, rotate: ((right ? angle : angle + Math.PI) * 180) / Math.PI, anchor: right ? "start" : "end" },
-      labelEnd: polar(angle, radius + r + LABEL_GAP + w + 6),
+      r: NODE_R[n.degree],
+      side,
+      row,
       expanded: expanded.has(id) && kids(id).length > 0,
     });
-    const children = kids(id);
-    if (!children.length) return;
-    const sum = children.reduce((s, c) => s + need.get(c)!, 0);
-    // Children share the parent's slice in proportion to their needs, centred on the parent.
-    const span = Math.min(a1 - a0, Math.max(sum, 0));
-    let a = angle - span / 2;
-    for (const c of children) {
-      const w2 = (need.get(c)! / sum) * span;
-      place(c, a, a + w2);
-      a += w2;
-    }
-  };
-
-  // Ring 1 shares the full turn; spare angle in proportion to each slice. The "up" group is centred on 12 o'clock.
-  const scale = (Math.PI * 2) / Math.max(total, 1e-9);
-  const slices = ring1.map((id) => need.get(id)! * scale);
-  const up = ring1.filter((id) => byId.get(id)!.side === "up");
-  const upSpan = up.reduce((s, id) => s + need.get(id)! * scale, 0);
-  let a = -Math.PI / 2 - (up.length ? upSpan / 2 : slices[0] / 2);
-  ring1.forEach((id, i) => {
-    place(id, a, a + slices[i]);
-    a += slices[i];
-  });
+  }
 
   // The centre.
   nodes.set(centerId, {
@@ -182,8 +245,8 @@ export function layoutNetwork(centerId: string, byId: Map<string, NetNode>, expa
     x: 0,
     y: 0,
     r: NODE_R[0],
-    label: { x: 0, y: NODE_R[0] + 16, rotate: 0, anchor: "middle" },
-    labelEnd: { x: 0, y: 0 },
+    side: "below",
+    row: 0,
     expanded: true,
   });
 
@@ -194,7 +257,7 @@ export function layoutNetwork(centerId: string, byId: Map<string, NetNode>, expa
     const parent = n.parent ? nodes.get(n.parent) : null;
     const child = nodes.get(id)!;
     if (!parent) continue;
-    const sp = parent.degree === 0 ? polar(child.angle, parent.r) : parent.labelEnd;
+    const sp = parent.degree === 0 ? polar(child.angle, parent.r) : polar(parent.angle, parent.radius + parent.r);
     const ep = polar(child.angle, child.radius - child.r);
     const rs = Math.hypot(sp.x, sp.y);
     const re = child.radius - child.r;
@@ -206,8 +269,7 @@ export function layoutNetwork(centerId: string, byId: Map<string, NetNode>, expa
       from: parent.id,
       to: id,
       d: `M${f(sp.x)} ${f(sp.y)}C${f(c1.x)} ${f(c1.y)} ${f(c2.x)} ${f(c2.y)} ${f(ep.x)} ${f(ep.y)}`,
-      // Label point on the curve: the middle, or further out on links from the centre (clear of its name).
-      mid: bezier(sp, c1, c2, ep, parent.degree === 0 ? 0.74 : 0.66),
+      curve: [sp, c1, c2, ep],
     });
   }
 
@@ -232,19 +294,122 @@ export function layoutNetwork(centerId: string, byId: Map<string, NetNode>, expa
   let minY = -NODE_R[0] - 8;
   let maxY = NODE_R[0] + 28;
   for (const p of nodes.values()) {
-    const pts = [
-      { x: p.x - p.r, y: p.y - p.r },
-      { x: p.x + p.r, y: p.y + p.r },
-      p.degree ? polar(p.angle, p.radius + p.r + LABEL_GAP + labelWidth(p.id) + 4) : { x: 0, y: 0 },
-    ];
-    for (const q of pts) {
-      minX = Math.min(minX, q.x);
-      maxX = Math.max(maxX, q.x);
-      minY = Math.min(minY, q.y);
-      maxY = Math.max(maxY, q.y);
-    }
+    const box = labelBox(p, labelWidth(p.id), 1);
+    minX = Math.min(minX, p.x - p.r, box.x0);
+    maxX = Math.max(maxX, p.x + p.r, box.x1);
+    minY = Math.min(minY, p.y - p.r, box.y0);
+    maxY = Math.max(maxY, p.y + p.r, box.y1);
   }
   return { nodes, edges, rings, ringLabelAngle: [gapAngle(1), gapAngle(2), gapAngle(3)], box: { minX, minY, maxX, maxY } };
+}
+
+export type Rect = { x0: number; y0: number; x1: number; y1: number };
+
+/** Where a name goes: the text's anchor point and alignment, and its box (world units). */
+export type LabelBox = Rect & { x: number; y: number; anchor: "start" | "end" | "middle" };
+
+/**
+ * A person's name box: `w` is the name's width in screen pixels and `scale` world units per screen pixel
+ * (names stay 12px on screen below full zoom). Horizontal, just outside the circle on its side.
+ */
+export function labelBox(p: Pick<PlacedNetNode, "x" | "y" | "r" | "side" | "row">, w: number, scale: number): LabelBox {
+  const W = w * scale;
+  const H = LABEL_H * scale;
+  const g = LABEL_OFF * scale;
+  switch (p.side) {
+    case "right": {
+      const x0 = p.x + p.r + g;
+      return { x: x0, y: p.y, anchor: "start", x0, y0: p.y - H / 2, x1: x0 + W, y1: p.y + H / 2 };
+    }
+    case "left": {
+      const x1 = p.x - p.r - g;
+      return { x: x1, y: p.y, anchor: "end", x0: x1 - W, y0: p.y - H / 2, x1, y1: p.y + H / 2 };
+    }
+    case "top": {
+      const y1 = p.y - p.r - g - p.row * (H + 3 * scale);
+      return { x: p.x, y: y1 - H / 2, anchor: "middle", x0: p.x - W / 2, y0: y1 - H, x1: p.x + W / 2, y1 };
+    }
+    default: {
+      const y0 = p.y + p.r + g + (p.side === "bottom" ? p.row * (H + 3 * scale) : 0);
+      return { x: p.x, y: y0 + H / 2, anchor: "middle", x0: p.x - W / 2, y0, x1: p.x + W / 2, y1: y0 + H };
+    }
+  }
+}
+
+export const overlaps = (a: Rect, b: Rect, pad = 0) => a.x0 < b.x1 + pad && b.x0 < a.x1 + pad && a.y0 < b.y1 + pad && b.y0 < a.y1 + pad;
+
+const circleRect = (p: Pick<PlacedNetNode, "x" | "y" | "r">): Rect => ({ x0: p.x - p.r, y0: p.y - p.r, x1: p.x + p.r, y1: p.y + p.r });
+
+/** A grid of rectangles for quick overlap checks. */
+class RectGrid {
+  private cells = new Map<string, Rect[]>();
+  constructor(private size: number) {}
+  private keys(r: Rect): string[] {
+    const out: string[] = [];
+    for (let i = Math.floor(r.x0 / this.size); i <= Math.floor(r.x1 / this.size); i++)
+      for (let j = Math.floor(r.y0 / this.size); j <= Math.floor(r.y1 / this.size); j++) out.push(`${i},${j}`);
+    return out;
+  }
+  add(r: Rect) {
+    for (const k of this.keys(r)) {
+      const list = this.cells.get(k);
+      if (list) list.push(r);
+      else this.cells.set(k, [r]);
+    }
+  }
+  hits(r: Rect, pad = 0, except?: Rect): boolean {
+    for (const k of this.keys(r)) for (const o of this.cells.get(k) ?? []) if (o !== except && overlaps(r, o, pad)) return true;
+    return false;
+  }
+  area(r: Rect, except?: Rect): number {
+    let a = 0;
+    const seen = new Set<Rect>();
+    for (const k of this.keys(r))
+      for (const o of this.cells.get(k) ?? []) {
+        if (o === except || seen.has(o) || !overlaps(r, o)) continue;
+        seen.add(o);
+        a += (Math.min(r.x1, o.x1) - Math.max(r.x0, o.x0)) * (Math.min(r.y1, o.y1) - Math.max(r.y0, o.y0));
+      }
+    return a;
+  }
+}
+
+/**
+ * Which names to draw at a zoom: in priority order, a name is kept when it touches no kept name and no
+ * other person's circle. `forced` names (the centre, the route, the person in focus) are always kept.
+ * Returns each kept name's box, plus the boxes of every circle (for placing link labels).
+ */
+export function placeLabels(
+  layout: NetLayout,
+  order: string[],
+  widthOf: (id: string) => number,
+  scale: number,
+  forced: Set<string>,
+): { labels: Map<string, LabelBox>; grid: { hits: (r: Rect) => boolean; area: (r: Rect) => number; add: (r: Rect) => void } } {
+  const grid = new RectGrid(Math.max(24, 120 * scale));
+  const circles = new Map<string, Rect>();
+  for (const p of layout.nodes.values()) {
+    const r = circleRect(p);
+    circles.set(p.id, r);
+    grid.add(r);
+  }
+  const labels = new Map<string, LabelBox>();
+  const pad = 1 * scale;
+  const ids = [...order.filter((id) => forced.has(id)), ...order.filter((id) => !forced.has(id))];
+  for (const id of ids) {
+    const p = layout.nodes.get(id);
+    if (!p) continue;
+    const box = labelBox(p, widthOf(id), scale);
+    if (!forced.has(id) && grid.hits(box, pad, circles.get(id))) continue;
+    labels.set(id, box);
+    grid.add(box);
+  }
+  return { labels, grid: { hits: (r) => grid.hits(r, pad), area: (r) => grid.area(r), add: (r) => grid.add(r) } };
+}
+
+/** A point on a cubic Bézier curve. */
+export function onCurve(c: [Pt, Pt, Pt, Pt], t: number): Pt {
+  return bezier(c[0], c[1], c[2], c[3], t);
 }
 
 /** Neighbours for arrow keys: the previous and next drawn person on the same ring, by angle. */

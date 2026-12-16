@@ -116,3 +116,25 @@ describe("spanningTree", () => {
     expect(t.get("root")!.children).toContain("p9");
   });
 });
+
+describe("played for", () => {
+  const played = (head: string, player: string, org: string, s: number, e: number): RawEdge => ({
+    kind: "played_for",
+    mentorId: head,
+    menteeId: player,
+    orgId: org,
+    startYear: s,
+    endYear: e,
+  });
+  it("is a link between a staff overlap and a head coach relationship in strength", () => {
+    const p = hopStrength(played("h", "p", "x", 2012, 2015), NOW);
+    expect(p).toBeGreaterThan(hopStrength(along("a", "b", "x", 2012, 2015), NOW));
+    expect(p).toBeLessThan(hopStrength(under("a", "b", "x", 2012, 2015), NOW));
+  });
+  it("reaches the head coach a coach played for", () => {
+    const g = buildGraph([played("h", "me", "gf", 2012, 2015), under("h", "x", "plu", 2020, 2024)], NOW);
+    const r = reachFrom(g, "me");
+    expect(r.dist.get("h")).toBe(1);
+    expect(r.dist.get("x")).toBe(2);
+  });
+});

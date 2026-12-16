@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import type { LucideIcon } from "lucide-react";
-import { CountBadge, withCount } from "@/components/ui/CountBadge";
+import { CountBadge, CountSuffix } from "@/components/ui/CountBadge";
 import { Icon } from "@/components/ui/Icon";
 import { cn } from "@/lib/cn";
 
@@ -44,9 +44,12 @@ type NavItemProps = {
 
 export function NavItem({ href, label, icon, active, count = 0, countNoun = "new" }: NavItemProps) {
   return (
-    <Link href={href} aria-current={active ? "page" : undefined} aria-label={count > 0 ? withCount(label, count, countNoun) : undefined} className={cn(NAV_ITEM)}>
+    <Link href={href} aria-current={active ? "page" : undefined} className={cn(NAV_ITEM)}>
       <NavIcon icon={icon} count={count} />
-      <span>{label}</span>
+      <span>
+        {label}
+        <CountSuffix count={count} noun={countNoun} />
+      </span>
     </Link>
   );
 }

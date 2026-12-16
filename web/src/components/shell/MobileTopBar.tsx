@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { MessageSquare } from "lucide-react";
-import { CountBadge, withCount } from "@/components/ui/CountBadge";
+import { CountBadge, CountSuffix } from "@/components/ui/CountBadge";
 import { Icon } from "@/components/ui/Icon";
 import { Tooltip } from "@/components/ui/Tooltip";
 import { cn } from "@/lib/cn";
@@ -49,12 +49,15 @@ export function MobileTopBar({ viewer, counts, accounts, preview }: MobileTopBar
         <Tooltip content="Messaging">
           <Link
             href="/messaging"
-            aria-label={withCount("Messaging", counts.unreadMessages, "unread")}
             aria-current={messagingActive ? "page" : undefined}
             className="relative grid size-11 shrink-0 place-items-center rounded-sm text-fg-2 transition-colors hover:bg-hover hover:text-fg-1 aria-[current=page]:text-fg-1"
           >
             <Icon icon={MessageSquare} size={22} strokeWidth={messagingActive ? 2.1 : undefined} />
             <CountBadge count={counts.unreadMessages} className="left-6 top-1" />
+            <span className="sr-only">
+              Messaging
+              <CountSuffix count={counts.unreadMessages} noun="unread" />
+            </span>
           </Link>
         </Tooltip>
       ) : (

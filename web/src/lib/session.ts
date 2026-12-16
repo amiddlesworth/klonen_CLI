@@ -1,4 +1,5 @@
 import "server-only";
+import { cache } from "react";
 import { cookies } from "next/headers";
 import { eq } from "drizzle-orm";
 import { db } from "@/db";
@@ -47,8 +48,11 @@ export async function getSession(): Promise<Session> {
   return loadDemoSession(role);
 }
 
-/** The session a demo account would have, without reading the cookie. */
-export async function loadDemoSession(role: DemoRole): Promise<Session> {
+/**
+ * The session a demo account would have, without reading the cookie. Cached per request: the shell,
+ * the page, its metadata and several queries all ask for it (three round trips each time otherwise).
+ */
+export const loadDemoSession = cache(async function loadDemoSession(role: DemoRole): Promise<Session> {
   if (!isDemoRole(role)) return null;
   const [user] = await db.select().from(users).where(eq(users.id, DEMO_USER_ID[role])).limit(1);
   if (!user) return null;
@@ -56,4 +60,4 @@ export async function loadDemoSession(role: DemoRole): Promise<Session> {
   const orgId = user.orgId ?? person?.currentOrgId ?? null;
   const org = orgId ? ((await db.select().from(organizations).where(eq(organizations.id, orgId)).limit(1))[0] ?? null) : null;
   return { user, person, org };
-}
+});

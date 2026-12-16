@@ -1,4 +1,5 @@
 import "server-only";
+import { cache } from "react";
 import { and, eq, gt, isNull, sql } from "drizzle-orm";
 import type { AvailabilityAudience } from "@/lib/format";
 import { db } from "@/db";
@@ -29,8 +30,11 @@ export async function getShellCounts(userId: string, notificationsSeenAt: Date |
 
 export type DemoAccount = { role: DemoRole; name: string; detail: string | null; org: string | null };
 
-/** The demo accounts offered by the demo switcher, with a one-line description each. */
-export async function getDemoAccounts(): Promise<DemoAccount[]> {
+/**
+ * The demo accounts offered by the demo switcher, with a one-line description each. Cached per
+ * request: the shell and the page both ask.
+ */
+export const getDemoAccounts = cache(async function getDemoAccounts(): Promise<DemoAccount[]> {
   const rows = await db
     .select({
       id: users.id,
@@ -49,7 +53,7 @@ export async function getDemoAccounts(): Promise<DemoAccount[]> {
     const detail = role === "coach" ? [r.personTitle, r.orgShortName].filter(Boolean).join(" · ") : r.orgShortName ? `Athletic director · ${r.orgShortName}` : null;
     return [{ role, name: r.name, detail: detail || null, org: r.orgShortName ?? null }];
   });
-}
+});
 
 /** The coach's private "Open to opportunities" setting (null when never set: treated as off). */
 export async function getAvailabilitySummary(personId: string): Promise<{ open: boolean; audience: AvailabilityAudience } | null> {

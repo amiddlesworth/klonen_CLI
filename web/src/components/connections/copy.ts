@@ -12,7 +12,7 @@ export const DEGREE_TITLE: Record<Degree, string> = {
 
 /** The honest footnote under every connections card. */
 export const CONNECTIONS_NOTE =
-  "Links come from overlapping seasons on the same staff. They show where and when people worked together, not how well they know each other.";
+  "Links come from overlapping seasons on the same staff, or seasons a coach played for a head coach. They show where and when people worked together, not how well they know each other.";
 
 /** How the two were on that staff: "Ian was head coach", "same staff", "Justin played for Ian". */
 export function hopRelation(hop: HopView, a: PersonView, b: PersonView, viewerId: string | null): string {

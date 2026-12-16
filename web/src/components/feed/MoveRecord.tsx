@@ -21,7 +21,8 @@ function YearCell({ row }: { row: RecordRow }) {
   }
   if (row.endYear !== null) {
     return (
-      <span className={cn("num text-caption font-medium", tone)} aria-label={`Until ${row.endYear}, start year not in source`}>
+      <span className={cn("num text-caption font-medium", tone)}>
+        <span className="sr-only">{`Until ${row.endYear}, start year not in source`}</span>
         <span aria-hidden="true">–{row.endYear}</span>
       </span>
     );

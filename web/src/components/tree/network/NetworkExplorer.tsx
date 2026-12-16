@@ -11,9 +11,13 @@ import { TextLink } from "@/components/ui/TextLink";
 import { cn } from "@/lib/cn";
 import { initials, tintFor, type Tint } from "@/lib/format";
 import { textWidth } from "../metrics";
-import { chainTo, layoutNetwork, ringNeighbour, type NetLayout } from "./radial";
+import { chainTo, layoutNetwork, onCurve, overlaps, placeLabels, ringNeighbour, type NetLayout, type Rect } from "./radial";
 import type { NetHop, NetNode, NetworkData } from "./types";
 import { networkHref } from "./url";
+import { networkRoutes } from "./actions";
+import { PathRoute } from "@/components/connections/PathRoute";
+import { askLine } from "@/components/connections/copy";
+import type { RouteView } from "@/components/connections/types";
 
 const TINT_BG: Record<Tint, string> = {
   1: "fill-av1-bg",
@@ -32,7 +36,7 @@ const TINT_FG: Record<Tint, string> = {
   6: "fill-av6-fg",
 };
 const DEGREE_WORD = ["", "1st", "2nd", "3rd"] as const;
-const ZOOM_MIN = 0.25;
+const ZOOM_MIN = 0.1;
 const ZOOM_MAX = 2.5;
 /** Ring 2 opens on its own when it is this small. */
 const AUTO_OPEN_RING2 = 40;
@@ -42,13 +46,13 @@ type View = { k: number; x: number; y: number };
 const nameWeight = (degree: number) => (degree <= 1 ? 600 : 500);
 const countText = (n: NetNode, expanded: boolean) => (!expanded && n.children.length ? ` +${n.children.length}` : "");
 
-function yearsText(hop: NetHop): string {
-  return hop.years.map((p) => p.text).join("");
-}
-
-function hopLabel(hop: NetHop, orgs: NetworkData["orgs"]): string {
-  const y = yearsText(hop);
-  return `${orgs[hop.org]?.short ?? ""}${y ? ` · ${y}` : ""}`;
+/**
+ * A link's where and when as pill pieces: "Pacific (OR) · " "2023" "–" "Present", each year piece keeping
+ * its inferred flag (the pill draws a dotted line under it, §11.4).
+ */
+function hopPieces(hop: NetHop, orgs: NetworkData["orgs"]): { text: string; inferred: boolean }[] {
+  const org = orgs[hop.org]?.short ?? "";
+  return hop.years.length ? [{ text: `${org} · `, inferred: false }, ...hop.years] : [{ text: org, inferred: false }];
 }
 
 /** The accessible name of a person in the diagram: name, degree, role, and the link they hang from. */
@@ -108,6 +112,7 @@ export function NetworkExplorer({ data, viewerSlug, filters }: { data: NetworkDa
     (id: string) => {
       const n = byId.get(id);
       if (!n) return 0;
+      if (n.degree === 0) return textWidth(n.name, 14, 600);
       return textWidth(n.name, 12, nameWeight(n.degree)) + textWidth(countText(n, expanded.has(id)), 12, 500, true);
     },
     [byId, expanded],
@@ -124,33 +129,77 @@ export function NetworkExplorer({ data, viewerSlug, filters }: { data: NetworkDa
     return () => ro.disconnect();
   }, []);
 
-  const fitTo = useCallback(
-    (box: NetLayout["box"], maxK = 1.15): View | null => {
-      if (!size) return null;
-      const pad = 24;
-      const bw = box.maxX - box.minX + pad * 2;
-      const bh = box.maxY - box.minY + pad * 2;
-      const k = Math.max(ZOOM_MIN, Math.min(maxK, size.w / bw, size.h / bh));
-      return {
-        k,
-        x: size.w / 2 - k * ((box.minX + box.maxX) / 2),
-        y: size.h / 2 - k * ((box.minY + box.maxY) / 2),
+  // Name priority where names would overlap: nearer rings first, opened branches, then the strongest links.
+  const labelOrder = useMemo(() => {
+    const ids = [...layout.nodes.keys()];
+    const rank = (id: string) => byId.get(id)!.degree * 2 + (layout.nodes.get(id)!.expanded ? 0 : 1);
+    return ids.sort((a, b) => rank(a) - rank(b) || byId.get(b)!.strength - byId.get(a)!.strength || a.localeCompare(b));
+  }, [layout, byId]);
+
+  /** The box (world units) a view must show at zoom k: the circles, the names drawn at k, and the ring labels. */
+  const boxAt = useCallback(
+    (k: number, ids: string[] | null, keep: Set<string>): NetLayout["box"] => {
+      const sc = k < 1 ? 1 / k : 1;
+      const { labels } = placeLabels(layout, labelOrder, labelWidth, sc, keep);
+      const want = ids ? new Set(ids) : null;
+      const box = { minX: Infinity, minY: Infinity, maxX: -Infinity, maxY: -Infinity };
+      const take = (r: Rect) => {
+        box.minX = Math.min(box.minX, r.x0);
+        box.minY = Math.min(box.minY, r.y0);
+        box.maxX = Math.max(box.maxX, r.x1);
+        box.maxY = Math.max(box.maxY, r.y1);
       };
+      for (const p of layout.nodes.values()) {
+        if (want && !want.has(p.id)) continue;
+        take({ x0: p.x - p.r, y0: p.y - p.r, x1: p.x + p.r, y1: p.y + p.r });
+        const l = labels.get(p.id);
+        if (l) take(l);
+      }
+      if (!want)
+        layout.rings.forEach((r, i) => {
+          const a = layout.ringLabelAngle[i];
+          const w = (textWidth(`${DEGREE_WORD[i + 1]} · ${data.totals[i]}`, 12, 500, true) + 12) * sc;
+          take({ x0: Math.cos(a) * r - w / 2, y0: Math.sin(a) * r - 10 * sc, x1: Math.cos(a) * r + w / 2, y1: Math.sin(a) * r + 10 * sc });
+        });
+      return box;
     },
-    [size],
+    [layout, labelOrder, labelWidth, data.totals],
   );
 
   /**
-   * The opening view: everything when it fits with names at full size; otherwise names at full size
-   * (12px), centred on the coach, and the viewer pans or uses Fit for the overview.
+   * A view that shows these people (null: everyone) with their names: names stay 12px on screen below full
+   * zoom, so they take more room as the drawing shrinks; the zoom settles in a few rounds.
    */
-  const readableFit = useCallback(
-    (box: NetLayout["box"]): View | null => {
-      const v = fitTo(box);
-      if (!v || !size || v.k >= 1) return v;
-      return { k: 1, x: size.w / 2, y: size.h / 2 };
+  const fitView = useCallback(
+    (ids: string[] | null, maxK: number, keep: Set<string>): View | null => {
+      if (!size) return null;
+      const pad = 16;
+      // The largest zoom at which the box (whose names grow as the zoom shrinks) still fits: bisection.
+      const at = (k: number) => {
+        const box = boxAt(k, ids, keep);
+        return { box, fits: k * (box.maxX - box.minX) <= size.w - pad * 2 && k * (box.maxY - box.minY) <= size.h - pad * 2 };
+      };
+      let best = at(maxK);
+      let k = maxK;
+      if (!best.fits) {
+        let lo = ZOOM_MIN;
+        let hi = maxK;
+        best = at(lo);
+        k = lo;
+        for (let i = 0; i < 16 && best.fits; i++) {
+          const mid = (lo + hi) / 2;
+          const m = at(mid);
+          if (m.fits) {
+            lo = mid;
+            best = m;
+            k = mid;
+          } else hi = mid;
+        }
+      }
+      const { box } = best;
+      return { k, x: size.w / 2 - k * ((box.minX + box.maxX) / 2), y: size.h / 2 - k * ((box.minY + box.maxY) / 2) };
     },
-    [fitTo, size],
+    [size, boxAt],
   );
 
   // Fit the drawing until the viewer pans or zooms; after that, keep their view and only make sure a
@@ -159,48 +208,27 @@ export function NetworkExplorer({ data, viewerSlug, filters }: { data: NetworkDa
   const fitChain = useRef<string | null>(data.pathTarget);
   useEffect(() => {
     if (!size) return;
-    // A route just chosen: frame it, names readable.
+    // A route just chosen: frame it, names included.
     const target = fitChain.current;
     if (target && layout.nodes.has(target)) {
       fitChain.current = null;
-      const pts = chainTo(byId, target)
-        .map((x) => layout.nodes.get(x))
-        .filter((p): p is NonNullable<typeof p> => !!p);
-      const reach = (p: (typeof pts)[number]) => p.radius + p.r + 6 + labelWidth(p.id);
-      const xs = pts.flatMap((p) => [p.x - p.r, p.x + p.r, Math.cos(p.angle) * reach(p)]);
-      const ys = pts.flatMap((p) => [p.y - p.r, p.y + p.r, Math.sin(p.angle) * reach(p)]);
+      const chain = chainTo(byId, target).filter((x) => layout.nodes.has(x));
       userMoved.current = true;
-      setView(
-        fitTo(
-          {
-            minX: Math.min(...xs) - 40,
-            maxX: Math.max(...xs) + 40,
-            minY: Math.min(...ys) - 30,
-            maxY: Math.max(...ys) + 30,
-          },
-          1.1,
-        ),
-      );
+      setView(fitView(chain, 1.1, new Set(chain)));
       return;
     }
     if (!userMoved.current || !view) {
-      setView(readableFit(layout.box));
+      setView(fitView(null, 1.15, new Set([data.centerId])));
       return;
     }
     const id = lastBranch.current;
     if (!id) return;
     lastBranch.current = null;
     const ids = [id, ...(byId.get(id)?.children ?? [])].filter((x) => layout.nodes.has(x));
-    const pts = ids.map((x) => layout.nodes.get(x)!);
-    const box = {
-      minX: Math.min(...pts.map((p) => p.x - 60)),
-      maxX: Math.max(...pts.map((p) => p.x + 60)),
-      minY: Math.min(...pts.map((p) => p.y - 40)),
-      maxY: Math.max(...pts.map((p) => p.y + 40)),
-    };
+    const box = boxAt(view.k, ids, new Set([id]));
     const inView =
       box.minX * view.k + view.x >= 0 && box.maxX * view.k + view.x <= size.w && box.minY * view.k + view.y >= 0 && box.maxY * view.k + view.y <= size.h;
-    if (!inView) setView(fitTo(box, view.k));
+    if (!inView) setView(fitView(ids, view.k, new Set([id])));
     // Only when the drawing or the size changes.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [layout, size]);
@@ -225,8 +253,8 @@ export function NetworkExplorer({ data, viewerSlug, filters }: { data: NetworkDa
   /** Fit: the whole network, however small (an overview; names then show only for the route in focus). */
   const reset = useCallback(() => {
     userMoved.current = true;
-    setView(fitTo(layout.box));
-  }, [fitTo, layout.box]);
+    setView(fitView(null, 1.15, new Set([data.centerId])));
+  }, [fitView, data.centerId]);
 
   /** Keep a person on screen (keyboard focus moves, a route is chosen). */
   const reveal = useCallback(
@@ -474,11 +502,48 @@ export function NetworkExplorer({ data, viewerSlug, filters }: { data: NetworkDa
 
   const sel = selected ? byId.get(selected) : null;
   const transform = view ? `translate(${view.x} ${view.y}) scale(${view.k})` : undefined;
-  // Names render at 12px or larger (§11 rule 1): below full size, only the route in focus is named, and
-  // its names, ring labels and link labels are drawn at 12px on screen.
-  const allNames = !!view && view.k >= 0.999;
+  // Names, ring labels and link labels render at 12px on screen or larger (§11 rule 1) at every zoom.
   const inv = view && view.k < 1 ? 1 / view.k : 1;
-  const dim = !!activeChain;
+  // A route or a selected coach: everyone off it is dimmed and unnamed (dimmed text would fall under the
+  // contrast floor, §11.9). Hovering only highlights.
+  const focusChain = useMemo(
+    () => (pathChain ? new Set(pathChain) : selected && selected !== data.centerId ? new Set(chainTo(byId, selected)) : null),
+    [pathChain, selected, byId, data.centerId],
+  );
+  const dim = !!focusChain;
+  const lit = useCallback((id: string) => !!activeChain?.has(id) || !!focusChain?.has(id), [activeChain, focusChain]);
+
+  // The names drawn at this zoom (the route, the centre and the coach in focus always), and the
+  // where-and-when pills on the highlighted links, placed clear of names and circles.
+  const canvas = useMemo(() => {
+    const keep = new Set<string>([data.centerId, focusId, ...(activeChain ?? []), ...(hover ? [hover] : [])]);
+    const order = dim ? labelOrder.filter(lit) : labelOrder;
+    const { labels, grid } = placeLabels(layout, order, labelWidth, inv, keep);
+    const pills: { key: string; rect: Rect; pieces: { text: string; inferred: boolean }[]; title: string }[] = [];
+    if (activeChain) {
+      const h = 22 * inv;
+      for (const e of layout.edges) {
+        if (!activeChain.has(e.to) || !activeChain.has(e.from)) continue;
+        const hop = byId.get(e.to)?.hop;
+        if (!hop) continue;
+        const pieces = hopPieces(hop, data.orgs);
+        const w = (pieces.reduce((sum, x) => sum + textWidth(x.text, 12, 500, true), 0) + 14) * inv;
+        let best: { rect: Rect; area: number } | null = null;
+        for (const t of [0.5, 0.42, 0.58, 0.34, 0.66, 0.26, 0.74, 0.2, 0.8]) {
+          const m = onCurve(e.curve, t);
+          const rect = { x0: m.x - w / 2, y0: m.y - h / 2, x1: m.x + w / 2, y1: m.y + h / 2 };
+          const area = grid.area(rect) + pills.reduce((sum, o) => sum + (overlaps(o.rect, rect) ? w * h : 0), 0);
+          if (!best || area < best.area) best = { rect, area };
+          if (area === 0) break;
+        }
+        grid.add(best!.rect);
+        const reasons = hop.reasons.length ? `. Inferred: ${hop.reasons.join(" · ")}` : "";
+        pills.push({ key: e.to, rect: best!.rect, pieces, title: `${data.orgs[hop.org]?.name ?? ""}, ${hop.yearsLabel}, ${hop.relation}${reasons}` });
+      }
+    }
+    return { labels, pills };
+  }, [layout, labelOrder, labelWidth, inv, dim, lit, activeChain, hover, focusId, byId, data.centerId, data.orgs]);
+  const namesHidden = !!view && !dim && [...layout.nodes.keys()].some((id) => !canvas.labels.has(id));
   const ring2Total = data.totals[1];
   const anyClosed = center.children.some((id) => (byId.get(id)?.children.length ?? 0) > 0 && !expanded.has(id));
 
@@ -489,10 +554,10 @@ export function NetworkExplorer({ data, viewerSlug, filters }: { data: NetworkDa
     return [...idx]
       .map((i) => {
         const t = schoolTarget(data, i);
-        const who = t ? `${t.roleGroup === "head_coach" ? "head coach" : t.first}, ${DEGREE_WORD[t.degree]}` : "";
+        const who = t ? ` · ${t.roleGroup === "head_coach" ? "head coach" : t.first} · ${DEGREE_WORD[t.degree]}` : "";
         return {
           key: `school:${data.orgs[i].slug}`,
-          label: `${data.orgs[i].short}${who ? ` (${who})` : ""}`,
+          label: `${data.orgs[i].short}${who}`,
         };
       })
       .sort((a, b) => a.label.localeCompare(b.label));
@@ -503,7 +568,7 @@ export function NetworkExplorer({ data, viewerSlug, filters }: { data: NetworkDa
         .filter((n) => n.degree > 0)
         .map((n) => ({
           key: `coach:${n.slug}`,
-          label: `${n.name} (${DEGREE_WORD[n.degree]})`,
+          label: `${n.name} · ${DEGREE_WORD[n.degree]}`,
         }))
         .sort((a, b) => a.label.localeCompare(b.label)),
     [data.nodes],
@@ -520,7 +585,7 @@ export function NetworkExplorer({ data, viewerSlug, filters }: { data: NetworkDa
               <select
                 value={pathKey}
                 onChange={(e) => choosePath(e.target.value)}
-                className="h-8 w-full min-w-0 appearance-none rounded-sm border border-control bg-surface pr-8 pl-2.5 text-small text-fg-1 md:w-64 max-md:h-11 max-md:text-[16px]"
+                className="h-8 w-full min-w-0 appearance-none rounded-sm border border-control bg-surface pr-8 pl-2.5 text-small text-fg-1 md:w-[22rem] max-md:h-11 max-md:text-[16px]"
               >
                 <option value="">No route</option>
                 <optgroup label="Schools (best way in)">
@@ -611,7 +676,7 @@ export function NetworkExplorer({ data, viewerSlug, filters }: { data: NetworkDa
                   {/* Links */}
                   <g aria-hidden="true" fill="none" strokeLinecap="round">
                     {layout.edges.map((e) => {
-                      const on = !!activeChain && activeChain.has(e.to) && activeChain.has(e.from);
+                      const on = lit(e.to) && lit(e.from);
                       return (
                         <path
                           key={`${e.from}-${e.to}`}
@@ -627,7 +692,8 @@ export function NetworkExplorer({ data, viewerSlug, filters }: { data: NetworkDa
                   <g>
                     {[...layout.nodes.values()].map((p) => {
                       const n = byId.get(p.id)!;
-                      const on = !activeChain || activeChain.has(p.id);
+                      const off = dim && !lit(p.id);
+                      const box = off ? undefined : canvas.labels.get(p.id);
                       const isSel = selected === p.id;
                       const isYou = p.id === data.viewerId;
                       const tint = tintFor(n.slug);
@@ -638,18 +704,20 @@ export function NetworkExplorer({ data, viewerSlug, filters }: { data: NetworkDa
                           data-node={p.id}
                           role="button"
                           tabIndex={focusId === p.id ? 0 : -1}
-                          aria-label={nodeLabel(n, data, byId, p.expanded)}
                           aria-expanded={n.children.length && p.degree > 0 ? p.expanded : undefined}
                           aria-pressed={isSel}
                           onClick={() => activate(p.id)}
                           onFocus={() => setFocusId(p.id)}
                           onPointerEnter={(e) => e.pointerType === "mouse" && setHover(p.id)}
                           onPointerLeave={() => setHover((h) => (h === p.id ? null : h))}
-                          className={cn("group/n cursor-pointer outline-none transition-opacity", dim && !on && "opacity-40")}
+                          className={cn("group/n cursor-pointer outline-none transition-opacity", off && "opacity-40")}
                         >
+                          {/* The name comes from an SVG <title> (SVG-AAM), not aria-label: an aria-label that
+                              differs from the drawn initials and name fails WCAG 2.5.3 Label in Name. */}
+                          <title>{nodeLabel(n, data, byId, p.expanded)}</title>
                           <circle cx={p.x} cy={p.y} r={Math.max(p.r + 6, 20)} className="fill-transparent" />
                           <circle cx={p.x} cy={p.y} r={p.r} className={cn(TINT_BG[tint], "group-hover/n:brightness-95")} />
-                          {p.r >= 12 && (
+                          {p.r >= 12 && !off && (
                             <text
                               x={p.x}
                               y={p.y}
@@ -684,14 +752,29 @@ export function NetworkExplorer({ data, viewerSlug, filters }: { data: NetworkDa
                             vectorEffect="non-scaling-stroke"
                             className="invisible fill-none stroke-focus group-focus-visible/n:visible"
                           />
-                          {(allNames || p.degree === 0 || activeChain?.has(p.id) || focusId === p.id || hover === p.id) && (
+                          {box && activeChain?.has(p.id) && p.degree > 0 && (
+                            // Names on the highlighted route sit on a plate, so the route's links never run through them.
+                            <rect
+                              x={box.x0 - 3 * inv}
+                              y={box.y0}
+                              width={box.x1 - box.x0 + 6 * inv}
+                              height={box.y1 - box.y0}
+                              rx={4 * inv}
+                              className="fill-surface-2"
+                            />
+                          )}
+                          {box && (
                             <text
-                              transform={`translate(${p.label.x} ${p.label.y}) rotate(${p.label.rotate})`}
-                              textAnchor={p.label.anchor}
-                              dominantBaseline={p.degree === 0 ? "hanging" : "central"}
+                              x={box.x}
+                              y={box.y}
+                              textAnchor={box.anchor}
+                              dominantBaseline="central"
                               fontSize={(p.degree === 0 ? 14 : 12) * inv}
                               fontWeight={nameWeight(p.degree)}
-                              className={cn("fill-fg-1 group-hover/n:underline", p.degree >= 2 && "fill-fg-2")}
+                              strokeWidth={4 * inv}
+                              strokeLinejoin="round"
+                              paintOrder="stroke"
+                              className={cn("fill-fg-1 stroke-surface-2 group-hover/n:underline", p.degree >= 2 && "fill-fg-2")}
                               aria-hidden="true"
                             >
                               {n.name}
@@ -706,34 +789,51 @@ export function NetworkExplorer({ data, viewerSlug, filters }: { data: NetworkDa
                       );
                     })}
                   </g>
-                  {/* Where and when, on the links in focus */}
-                  {activeChain && (
-                    <g aria-hidden="true" className="pointer-events-none">
-                      {layout.edges
-                        .filter((e) => activeChain.has(e.to) && activeChain.has(e.from))
-                        .map((e) => {
-                          const hop = byId.get(e.to)?.hop;
-                          if (!hop) return null;
-                          const text = hopLabel(hop, data.orgs);
-                          const w = (textWidth(text, 12, 500, true) + 14) * inv;
-                          return (
-                            <g key={`l-${e.to}`}>
-                              <rect
-                                x={e.mid.x - w / 2}
-                                y={e.mid.y - 11 * inv}
-                                width={w}
-                                height={22 * inv}
-                                rx={11 * inv}
-                                strokeWidth={1}
-                                vectorEffect="non-scaling-stroke"
-                                className="fill-surface stroke-border"
+                  {/* Where and when, on the links in focus (dotted years are inferred, §11.4) */}
+                  {canvas.pills.length > 0 && (
+                    <g aria-hidden="true">
+                      {canvas.pills.map((pl) => {
+                        const cy = (pl.rect.y0 + pl.rect.y1) / 2;
+                        let x = pl.rect.x0 + 7 * inv;
+                        const marks: { x0: number; x1: number }[] = [];
+                        for (const piece of pl.pieces) {
+                          const w = textWidth(piece.text, 12, 500, true) * inv;
+                          if (piece.inferred) marks.push({ x0: x, x1: x + w });
+                          x += w;
+                        }
+                        return (
+                          <g key={`l-${pl.key}`}>
+                            <title>{pl.title}</title>
+                            <rect
+                              x={pl.rect.x0}
+                              y={pl.rect.y0}
+                              width={pl.rect.x1 - pl.rect.x0}
+                              height={pl.rect.y1 - pl.rect.y0}
+                              rx={11 * inv}
+                              strokeWidth={1}
+                              vectorEffect="non-scaling-stroke"
+                              className="fill-surface stroke-border"
+                            />
+                            <text x={pl.rect.x0 + 7 * inv} y={cy + 4 * inv} fontSize={12 * inv} fontWeight={500} className="num fill-fg-1">
+                              {pl.pieces.map((piece, i) => (
+                                <tspan key={i}>{piece.text}</tspan>
+                              ))}
+                            </text>
+                            {marks.map((m, i) => (
+                              <line
+                                key={i}
+                                x1={m.x0}
+                                x2={m.x1}
+                                y1={cy + 7 * inv}
+                                y2={cy + 7 * inv}
+                                strokeWidth={1.5 * inv}
+                                strokeDasharray={`${1.5 * inv} ${2 * inv}`}
+                                className="stroke-fg-3"
                               />
-                              <text x={e.mid.x} y={e.mid.y + 4 * inv} textAnchor="middle" fontSize={12 * inv} fontWeight={500} className="num fill-fg-1">
-                                {text}
-                              </text>
-                            </g>
-                          );
-                        })}
+                            ))}
+                          </g>
+                        );
+                      })}
                     </g>
                   )}
                 </g>
@@ -741,8 +841,8 @@ export function NetworkExplorer({ data, viewerSlug, filters }: { data: NetworkDa
             </svg>
           </div>
           <p className="mt-2 text-caption text-fg-3">
-            {!allNames && view ? (
-              "Overview: zoom in to read every name."
+            {namesHidden ? (
+              "Some names are left out where they would overlap: zoom in, or point at or select a coach to see them."
             ) : (
               <>
                 <span className="pointer-coarse:hidden">Drag to pan · Ctrl + scroll to zoom · Click a coach to open their branch</span>
@@ -883,6 +983,7 @@ function Details({
           </ContextLine>
         )}
       </div>
+      {node.degree >= 2 && <OtherRoutes key={node.id} data={data} node={node} chain={chain.map((n) => n.id)} />}
       {node.children.length > 0 && (
         <div>
           <Button size="sm" onClick={onToggle} icon={expanded ? ChevronsDownUp : ChevronsUpDown}>
@@ -915,5 +1016,53 @@ function Details({
         )}
       </ul>
     </div>
+  );
+}
+
+/**
+ * The other strongest routes to a coach (through different people), which the drawing can't show: each
+ * person appears once there, through their strongest link. Read on selection.
+ */
+function OtherRoutes({ data, node, chain }: { data: NetworkData; node: NetNode; chain: string[] }) {
+  const [routes, setRoutes] = useState<RouteView[] | null>(null);
+  useEffect(() => {
+    let live = true;
+    networkRoutes(data.centerId, node.id, data.options)
+      .then((r) => live && setRoutes(r))
+      .catch(() => live && setRoutes([]));
+    return () => {
+      live = false;
+    };
+  }, [data.centerId, node.id, data.options]);
+  const key = chain.join(">");
+  const others = (routes ?? []).filter((r) => r.people.map((p) => p.id).join(">") !== key);
+  if (routes === null)
+    return (
+      <p className="text-caption text-fg-3" aria-live="polite">
+        Looking for other routes…
+      </p>
+    );
+  if (!others.length) return null;
+  return (
+    <section aria-labelledby="other-routes-title">
+      <p id="other-routes-title" className="text-caption font-medium text-fg-2">
+        {others.length === 1 ? "Another route" : `${others.length} other routes`}
+      </p>
+      <ul className="mt-1 space-y-3">
+        {others.map((r) => {
+          const ask = data.centerIsViewer ? askLine(r) : null;
+          return (
+            <li key={r.people.map((p) => p.id).join("-")} className="border-t border-divider pt-2">
+              <PathRoute route={r} viewerId={data.centerIsViewer ? data.centerId : null} />
+              {ask && (
+                <ContextLine icon={Network} className="mt-1">
+                  {ask}
+                </ContextLine>
+              )}
+            </li>
+          );
+        })}
+      </ul>
+    </section>
   );
 }

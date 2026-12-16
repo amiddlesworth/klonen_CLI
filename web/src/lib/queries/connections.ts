@@ -459,20 +459,55 @@ function strip(p: PersonRow): PersonView {
 
 const ROLE_RANK: Record<string, number> = { head_coach: 0, coordinator: 1, position_coach: 2, ga_analyst: 3, support: 4 };
 
+/** Regroup route views (in order) by the person they reach. */
+function byTarget(views: RouteView[]): Map<string, RouteView[]> {
+  const out = new Map<string, RouteView[]>();
+  for (const v of views) {
+    const t = v.people[v.people.length - 1].id;
+    out.set(t, [...(out.get(t) ?? []), v]);
+  }
+  return out;
+}
+
 /**
  * The best ways from the viewer to a program's current staff: everyone on it within three steps, each
  * with up to three routes (through different people where possible). The head coach first, then by
- * degree, coordinators before position coaches, then route strength.
+ * degree, coordinators before position coaches, then route strength. Also the viewer's own ties to the
+ * program (played or coached there), and, when no one on the current staff can be reached, the people
+ * who coached there before (who can vouch for the viewer there).
  */
-export async function getWayIn(viewerId: string, orgId: string, opts: { routesPerTarget?: number; targets?: number } = {}): Promise<WayIn> {
-  const staff = await db
-    .select({ id: people.id, roleGroup: people.roleGroup })
-    .from(people)
-    .where(and(eq(people.currentOrgId, orgId), eq(people.isDemo, false)));
+export const getWayIn = cache(async function getWayIn(
+  viewerId: string,
+  orgId: string,
+  opts: { routesPerTarget?: number; targets?: number; former?: number } = {},
+): Promise<WayIn> {
+  const [staff, own, hidden, viewerRow] = await Promise.all([
+    db
+      .select({ id: people.id, roleGroup: people.roleGroup })
+      .from(people)
+      .where(and(eq(people.currentOrgId, orgId), eq(people.isDemo, false))),
+    db
+      .select(STINT_COLS)
+      .from(tenures)
+      .where(and(eq(tenures.personId, viewerId), eq(tenures.orgId, orgId))),
+    hiddenStints(),
+    db.select({ name: people.fullName }).from(people).where(eq(people.id, viewerId)).limit(1),
+  ]);
   const viewerOnStaff = staff.some((s) => s.id === viewerId);
   const byDegree: Record<Degree, number> = { 1: 0, 2: 0, 3: 0 };
-  if (!staff.length) return { staffCount: 0, targets: [], byDegree, viewerOnStaff };
+
+  // The viewer's own ties: played there; coached there before (not on the staff now).
+  const mine = own.filter((t) => !stintHidden(hidden, t)).sort(latestFirst);
+  const played = mine.find((t) => t.asPlayer && t.sport === "football");
+  const coached = viewerOnStaff ? undefined : mine.find((t) => !t.asPlayer && edgeEligible(t) && !t.isCurrent);
+  const whose = viewerRow[0]?.name;
+  const ties: WayInTie[] = [
+    ...(played ? [{ kind: "played" as const, years: stintYearsView(played, whose) }] : []),
+    ...(coached ? [{ kind: "coached" as const, years: stintYearsView(coached, whose) }] : []),
+  ];
+
   const { reach } = await getReach(viewerId);
+  const per = opts.routesPerTarget ?? 2;
   const reached = staff
     .filter((s) => s.id !== viewerId && reach.dist.has(s.id))
     .map((s) => ({ ...s, degree: reach.dist.get(s.id)! as Degree, paths: reach.paths.get(s.id) ?? [] }))
@@ -489,24 +524,95 @@ export async function getWayIn(viewerId: string, orgId: string, opts: { routesPe
       b.paths[0].strength - a.paths[0].strength ||
       a.id.localeCompare(b.id),
   );
-  const limit = opts.targets ?? reached.length;
-  const per = opts.routesPerTarget ?? 2;
-  const chosen = reached.slice(0, limit);
-  const paths = chosen.flatMap((s) => s.paths.slice(0, per));
-  const views = await routeViews(paths);
-  // routeViews keeps order and drops routes it can't show; regroup by target.
-  const byTarget = new Map<string, RouteView[]>();
-  for (const v of views) {
-    const t = v.people[v.people.length - 1].id;
-    byTarget.set(t, [...(byTarget.get(t) ?? []), v]);
+  const chosen = reached.slice(0, opts.targets ?? reached.length);
+
+  // Fallback: people who coached there before, when the current staff gives no way in.
+  let formerChosen: { id: string; degree: Degree; paths: Path[]; stint: YearStint }[] = [];
+  let formerCount = 0;
+  let formerReached = 0;
+  if (!chosen.length) {
+    const rows = await db
+      .select(STINT_COLS)
+      .from(tenures)
+      .innerJoin(people, eq(people.id, tenures.personId))
+      .where(
+        and(
+          eq(tenures.orgId, orgId),
+          eq(tenures.asPlayer, false),
+          eq(people.isDemo, false),
+          or(isNull(people.currentOrgId), ne(people.currentOrgId, orgId)),
+        ),
+      );
+    // The count is the program page's "Alumni coaches" (every football coaching stint here, by anyone not on
+    // the staff now), so the two numbers match; the list leaves out the viewer and hidden stints.
+    const football = rows.filter((t) => t.sport === "football");
+    formerCount = new Set(football.map((t) => t.personId)).size;
+    const latest = new Map<string, YearStint>();
+    for (const t of football) {
+      if (t.personId === viewerId || t.isCurrent || stintHidden(hidden, t)) continue;
+      const cur = latest.get(t.personId);
+      if (!cur || latestFirst(t, cur) < 0) latest.set(t.personId, t);
+    }
+    const list = [...latest.values()]
+      .filter((t) => reach.dist.has(t.personId) && (reach.paths.get(t.personId)?.length ?? 0) > 0)
+      .map((t) => ({ id: t.personId, degree: reach.dist.get(t.personId)! as Degree, paths: reach.paths.get(t.personId)!, stint: t }));
+    formerReached = list.length;
+    list.sort(
+      (a, b) =>
+        a.degree - b.degree ||
+        (coverage(b.stint)?.[1] ?? 0) - (coverage(a.stint)?.[1] ?? 0) ||
+        b.paths[0].strength - a.paths[0].strength ||
+        a.id.localeCompare(b.id),
+    );
+    formerChosen = list.slice(0, opts.former ?? 5);
   }
+
+  const views = byTarget(await routeViews([...chosen, ...formerChosen].flatMap((s) => s.paths.slice(0, per))));
   const targets: WayInTarget[] = chosen
     .map((s) => {
-      const routes = byTarget.get(s.id) ?? [];
+      const routes = views.get(s.id) ?? [];
       return routes.length ? { person: routes[0].people[routes[0].people.length - 1], degree: s.degree, routes } : null;
     })
     .filter((t): t is WayInTarget => !!t);
-  return { staffCount: staff.length, targets, byDegree, viewerOnStaff };
+  const former: FormerTarget[] = formerChosen
+    .map((s) => {
+      const routes = views.get(s.id) ?? [];
+      if (!routes.length) return null;
+      const person = routes[0].people[routes[0].people.length - 1];
+      return { person, degree: s.degree, routes, there: stintYearsView(s.stint, person.name) };
+    })
+    .filter((t): t is FormerTarget => !!t);
+  return { staffCount: staff.length, targets, byDegree, viewerOnStaff, ties, former, formerCount, formerReached };
+});
+
+/** A route read the other way round (the last person first). */
+function reverseRoute(r: RouteView): RouteView {
+  return { people: [...r.people].reverse(), hops: [...r.hops].reverse(), strength: r.strength };
+}
+
+/**
+ * For an athletic director looking at a candidate: who on the director's staff shared a staff with the
+ * candidate (where and when), and who is one person away. Routes read staff member first.
+ */
+export async function getStaffReferences(orgId: string, candidateId: string): Promise<StaffReferences> {
+  const staff = await db
+    .select({ id: people.id })
+    .from(people)
+    .where(and(eq(people.currentOrgId, orgId), eq(people.isDemo, false)));
+  const ids = staff.map((s) => s.id).filter((id) => id !== candidateId);
+  const candidateOnStaff = ids.length < staff.length;
+  if (!ids.length || candidateOnStaff) return { staffCount: staff.length, direct: [], second: [], secondCount: 0, candidateOnStaff };
+  const { reach } = await getReach(candidateId);
+  const strongest = (id: string) => reach.paths.get(id)?.[0];
+  const at = (d: number) =>
+    ids
+      .filter((id) => reach.dist.get(id) === d && strongest(id))
+      .map((id) => strongest(id)!)
+      .sort((a, b) => b.strength - a.strength || a.nodes.join().localeCompare(b.nodes.join()));
+  const direct = at(1);
+  const second = at(2);
+  const [d, s] = await Promise.all([routeViews(direct.slice(0, 8)), routeViews(second.slice(0, 3))]);
+  return { staffCount: staff.length, direct: d.map(reverseRoute), second: s.map(reverseRoute), secondCount: second.length, candidateOnStaff };
 }
 
 // ---------------------------------------------------------------------------------------------------
@@ -566,11 +672,25 @@ async function orgBySlug(slug: string): Promise<{ id: string; slug: string; shor
  * only runs in an era or on one program's staff. When the centre is the signed-in coach, a path target
  * from the URL (a coach, or a school's best way in) is resolved and kept in the drawing past the caps.
  */
-export async function getNetworkExplorer(centerId: string, viewerId: string | null, options: NetworkOptions): Promise<NetworkData> {
+async function networkFilter(options: NetworkOptions): Promise<{ filter: GraphFilter; schoolOrg: Awaited<ReturnType<typeof orgBySlug>> }> {
   const schoolOrg = options.school ? await orgBySlug(options.school) : null;
   const era = eraFilter(options.from, options.to, CURRENT_SEASON);
   const bySchool: EdgeFilter | undefined = schoolOrg ? (e) => e.orgId === schoolOrg.id : undefined;
-  const filter: GraphFilter = { key: `${options.from ?? ""}-${options.to ?? ""}|${schoolOrg?.id ?? ""}`, fn: allFilters(era, bySchool) };
+  return { filter: { key: `${options.from ?? ""}-${options.to ?? ""}|${schoolOrg?.id ?? ""}`, fn: allFilters(era, bySchool) }, schoolOrg };
+}
+
+/**
+ * Every strongest shortest route from a coach to another in the explorer's network (up to three, through
+ * different people where possible): the panel lists the ones the drawing doesn't show.
+ */
+export async function getNetworkRoutes(centerId: string, targetId: string, options: NetworkOptions): Promise<RouteView[]> {
+  const { filter } = await networkFilter(options);
+  const { reach } = await getReach(centerId, filter);
+  return routeViews(reach.paths.get(targetId) ?? []);
+}
+
+export async function getNetworkExplorer(centerId: string, viewerId: string | null, options: NetworkOptions): Promise<NetworkData> {
+  const { filter, schoolOrg } = await networkFilter(options);
   const [{ graph, reach }, unfiltered] = await Promise.all([getReach(centerId, filter), getReach(centerId)]);
   const centerIsViewer = !!viewerId && viewerId === centerId;
 
@@ -638,6 +758,7 @@ export async function getNetworkExplorer(centerId: string, viewerId: string | nu
         relation: hopRelation(hv, parent, p, viewerId),
         more: hv.moreRuns,
       };
+      // Worked under or played for the centre: below; the centre worked under or played for them: above.
       if (t.degree === 1) side = hv.kind === "worked_alongside" ? "side" : hv.headId === centerId ? "down" : "up";
     }
     nodes.push({

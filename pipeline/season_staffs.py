@@ -85,6 +85,9 @@ PLAYER_LINK = re.compile(r"/roster/(?!coaches/|staff/|season/)[^/?#]+/\d+/?$|/pl
 PLAYER_TITLE = re.compile(
     r"^(\d-\d{1,2}|\d{3}( lbs\.?)?|(R-|RS\s*)?(Fr|So|Jr|Sr|Gr)\.?|Freshman|Sophomore|Junior|Senior|Graduate|Redshirt.*)$", re.I)
 
+# Trailing post-nominals on support staff: "Bill Murphy, MA, ATC, LAT", "Olivia Shapiro MS, LAT, ATC".
+CREDENTIALS = re.compile(r"(,?\s+(?!(?:JR|SR|II|III|IV)\b)(?:[A-Z]{2,5}|Ph\.?D\.?|M\.?D\.?|M\.?S\.?|M\.?A\.?|Ed\.?D\.?)\.?)+$")
+
 # Link text that names a page or a unit rather than a person ("About the AD", "Football Department").
 NOT_A_PERSON = re.compile(r"\b(about|department|staff|directory|athletics|football|coaches|roster|the ad)\b", re.I)
 
@@ -125,6 +128,11 @@ def parse_season_staff(html: str, base: str) -> list[dict]:
         url = s["url"]
         name = re.sub(r"\s+", " ", s["name"] or "").strip()
         title = re.sub(r"\s+", " ", s.get("title") or "").strip()
+        if title and name != title and name.startswith(title):  # WMT: "Name, ATC Associate AD" / "Name, ATC"
+            name, title = title, name[len(title):].strip()
+        m = CREDENTIALS.search(name)
+        if m and "," in m.group(0) and len(name[:m.start()].split()) >= 2:
+            name = name[:m.start()].strip()
         if PLAYER_LINK.search(urlparse(url).path):
             continue
         if title and PLAYER_TITLE.match(title):
@@ -404,9 +412,11 @@ def run_order(programs: list[dict], staff: dict) -> list[dict]:
     return out
 
 
-def run(programs: list[dict], staff: dict, budget: float, progress: dict, workers: int) -> str:
+def run(programs: list[dict], staff: dict, budget: float, progress: dict, workers: int,
+        retry_unreachable: bool = False) -> str:
     start = time.time()
-    todo = [p for p in programs if p["id"] not in progress]
+    todo = [p for p in programs if p["id"] not in progress
+            or (retry_unreachable and str(progress[p["id"]].get("blocked", "")).startswith("robots-unreachable"))]
     print(f"{len(todo)} programs to do ({len(programs) - len(todo)} already done)", flush=True)
     done = [0]
     stop = threading.Event()
@@ -494,6 +504,8 @@ def main(argv: list[str]) -> int:
     ap.add_argument("--n", type=int, default=20)
     ap.add_argument("--budget", type=float, default=4 * 3600)
     ap.add_argument("--workers", type=int, default=6)
+    ap.add_argument("--retry-unreachable", action="store_true",
+                    help="try again programs stopped because robots.txt could not be read (a server error, not a refusal)")
     a = ap.parse_args(argv)
     registry, staff = load_inputs()
     programs, skipped = eligible(registry, staff)
@@ -503,7 +515,7 @@ def main(argv: list[str]) -> int:
         print(f"{len(programs)} eligible; skipping {len(skipped)} programs whose live site refused our crawler")
         chosen = pilot_sample(programs, staff, a.n, PILOT_MUST) if a.cmd == "pilot" else run_order(programs, staff)
         ids = [p["id"] for p in chosen] if a.cmd == "pilot" else None
-        print("outcome:", run(chosen, staff, a.budget, progress, a.workers))
+        print("outcome:", run(chosen, staff, a.budget, progress, a.workers, a.retry_unreachable))
     if a.cmd == "write" and progress:
         print(f"re-parsed from cache: {reparse(progress)} season pages changed")
         save_progress(progress)

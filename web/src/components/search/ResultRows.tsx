@@ -99,9 +99,9 @@ export function ProgramResultRow({ program: o, conferenceNames }: { program: Pro
         </Link>
         {sub && <p className="truncate text-small text-fg-2">{sub}</p>}
         <ProgramBadges level={o.level} conferenceAbbr={o.conference} conference={o.conference ? conferenceNames[o.conference] : null} className="mt-1.5" />
-        {/* The same words as the program page: "Staff not read yet" when its staff page hasn't been read. */}
+        {/* The same words as the program page: "Staff not listed yet" when its staff page hasn't been read. */}
         <p className="mt-1 text-caption text-fg-3">
-          {o.staff > 0 ? <span className="num">{o.staff.toLocaleString("en-US")} staff</span> : "Staff not read yet"} ·{" "}
+          {o.staff > 0 ? <span className="num">{o.staff.toLocaleString("en-US")} staff</span> : "Staff not listed yet"} ·{" "}
           {o.alumni > 0 ? <span className="num">{plural(o.alumni, "coach alum", "alumni coaches")}</span> : "no alumni coaches yet"}
         </p>
       </div>

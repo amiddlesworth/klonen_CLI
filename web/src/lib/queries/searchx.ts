@@ -1,4 +1,5 @@
 import "server-only";
+import { cache } from "react";
 import { aliasedTable, and, asc, desc, eq, exists, ilike, inArray, ne, or, sql, type SQL } from "drizzle-orm";
 import { db } from "@/db";
 import { organizations, people, tenures, treeEdges } from "@/db/schema";
@@ -7,6 +8,7 @@ import { treeEdgeYears } from "@/components/tree/years";
 import { possessive } from "@/components/search/params";
 import { CURRENT_SEASON } from "@/lib/brand";
 import { levelRank, levelShort, seasonSpans } from "@/lib/format";
+import { memoize } from "@/lib/memo";
 import { getLandingStatsCached } from "./landing";
 import { levelLabelSql } from "./levels";
 import { conferenceKey, escapeLike } from "./orgs";
@@ -292,8 +294,27 @@ async function grouped(expr: SQL, base: "people" | "programs", where: SQL[]): Pr
   return rows.map((r) => ({ value: r.value, count: r.count })).sort((a, b) => b.count - a.count || a.value.localeCompare(b.value));
 }
 
-/** Facet counts where each facet ignores its own selection (so other values stay choosable). */
+/** No query and no filters: the start page and the bare /search?type=… pages, where counts are dataset-wide. */
+function unfiltered(c: object): boolean {
+  return Object.values(c).every((v) => v == null || v === "" || (Array.isArray(v) && v.length === 0));
+}
+
+const allPeopleFacetCounts = memoize("search:people-facets", 120, () => peopleFacetCountsQuery({}));
+const allProgramFacetCounts = memoize("search:program-facets", 120, () => programFacetCountsQuery({}));
+
+/**
+ * Facet counts where each facet ignores its own selection (so other values stay choosable). The
+ * unfiltered counts are dataset-wide (four grouped scans of every coach) and kept for two minutes.
+ */
 export async function peopleFacetCounts(c: PeopleCriteria): Promise<FacetCounts> {
+  return unfiltered(c) ? allPeopleFacetCounts() : peopleFacetCountsQuery(c);
+}
+
+export async function programFacetCounts(c: ProgramCriteria): Promise<FacetCounts> {
+  return unfiltered(c) ? allProgramFacetCounts() : programFacetCountsQuery(c);
+}
+
+async function peopleFacetCountsQuery(c: PeopleCriteria): Promise<FacetCounts> {
   const [role, division, conference, state] = await Promise.all([
     grouped(sql`${people.roleGroup}::text`, "people", peopleWhere(c, "role")),
     grouped(DIV, "people", peopleWhere(c, "division")),
@@ -303,7 +324,7 @@ export async function peopleFacetCounts(c: PeopleCriteria): Promise<FacetCounts>
   return { role, division, conference, state };
 }
 
-export async function programFacetCounts(c: ProgramCriteria): Promise<FacetCounts> {
+async function programFacetCountsQuery(c: ProgramCriteria): Promise<FacetCounts> {
   const [division, conference, state] = await Promise.all([
     grouped(DIV, "programs", programWhere(c, "division")),
     grouped(CONF, "programs", programWhere(c, "conference")),
@@ -381,7 +402,7 @@ export async function countPrograms(c: ProgramCriteria): Promise<number> {
  * Conference Freedom" and "... Commonwealth" → "Middle Atlantic Conference"), and "Independent" for
  * football independents (Keystone lists the United East Conference, which contradicts its abbreviation).
  */
-export async function conferenceNames(): Promise<Record<string, string>> {
+async function conferenceNamesQuery(): Promise<Record<string, string>> {
   const rows = await db
     .select({ abbr: CONF, name: organizations.conference, n: sql<number>`count(*)::int` })
     .from(organizations)
@@ -416,7 +437,7 @@ function conferenceName(abbr: string, names: { name: string; n: number }[]): str
  * Divisions as the URL and chips write them ("FBS", "D-III"), from the registry and from where
  * listed coaches work now (the People facet counts current programs), in the fixed level order.
  */
-export async function divisionValues(): Promise<string[]> {
+async function divisionValuesQuery(): Promise<string[]> {
   const rows = await db
     .selectDistinct({ level: organizations.level, d: DIV })
     .from(organizations)
@@ -436,7 +457,7 @@ export async function divisionValues(): Promise<string[]> {
  * The level each conference plays at ("NWC" → "NCAA D-III"), for grouping the Conference facet by
  * level. A conference whose programs sit at several levels takes the most common one.
  */
-export async function conferenceLevels(): Promise<Record<string, string>> {
+async function conferenceLevelsQuery(): Promise<Record<string, string>> {
   const rows = await db
     .select({ abbr: CONF, level: organizations.level, n: sql<number>`count(*)::int` })
     .from(organizations)
@@ -450,6 +471,15 @@ export async function conferenceLevels(): Promise<Record<string, string>> {
   }
   return Object.fromEntries(Object.entries(out).map(([k, v]) => [k, v.level]));
 }
+
+/*
+ * Reference lists read from the registry (conference names and levels, divisions). They change only
+ * when organizations are reseeded, and the search page and feed scope ask for them several times per
+ * request, so they are cached per request and kept in-process for ten minutes.
+ */
+export const conferenceNames = cache(memoize("search:conference-names", 600, conferenceNamesQuery));
+export const divisionValues = cache(memoize("search:division-values", 600, divisionValuesQuery));
+export const conferenceLevels = cache(memoize("search:conference-levels", 600, conferenceLevelsQuery));
 
 /* ---------- Worked at / worked under ---------- */
 
@@ -998,8 +1028,10 @@ export async function pickerOrgs(text: string, limit = 8): Promise<PickerOrg[]> 
   }));
 }
 
-/** The coach with the most people who worked under them (a popular "Worked under" search). */
-export async function biggestTree(): Promise<(PersonRef & { mentees: number }) | null> {
+/** The coach with the most people who worked under them (a popular "Worked under" search). Kept in-process for ten minutes. */
+export const biggestTree = memoize("search:biggest-tree", 600, biggestTreeQuery);
+
+async function biggestTreeQuery(): Promise<(PersonRef & { mentees: number }) | null> {
   const [row] = await db
     .select({ ...personRefCols, mentees: sql<number>`count(distinct ${treeEdges.menteeId})::int` })
     .from(treeEdges)

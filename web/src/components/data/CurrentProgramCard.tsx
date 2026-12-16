@@ -28,7 +28,7 @@ export type CurrentProgramOrg = {
 export type CurrentProgramCounts = { staff: number; coached: number; jobs: number; sampleJobs: number };
 
 /** The program page's words for a registry program whose staff page we couldn't read (a dash, not a zero). */
-const STAFF_NOT_READ = "Staff not read yet";
+const STAFF_NOT_READ = "Staff not listed yet";
 
 function Row({ label, adornment, children }: { label: string; adornment?: ReactNode; children: ReactNode }) {
   return (

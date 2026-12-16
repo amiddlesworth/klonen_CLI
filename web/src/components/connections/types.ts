@@ -17,22 +17,25 @@ export type PersonView = {
   claimed: boolean;
 };
 
-/** Where and when two people were on the same staff (one hop of a route). */
+/** Years as a card shows them (tree/TreeRange RangeText reads this). */
+export type YearsView = {
+  kind: "range" | "current" | "none";
+  /** Full pieces, the staff list's words: "2018" "–" "2019", "2025" "–" "Present"; inferred pieces carry the dotted mark. */
+  parts: RangePart[];
+  /** In words for screen readers and labels: "2018–2019, 2 seasons (2018 inferred)". */
+  label: string;
+  /** Why a dotted year is dotted, quoting the bio. */
+  reasons: string[];
+};
+
+/** Where and when two people were on the same staff, or one played for the other (one hop of a route). */
 export type HopView = {
   org: { id: string; slug: string; shortName: string; name: string; inRegistry: boolean };
   kind: EdgeKind;
-  /** Who was the head coach, for "worked_under" runs. */
+  /** Who was the head coach, for "worked_under" and "played_for" runs. */
   headId: string | null;
   /** What the years can honestly show (lib/queries/connections.ts reads both people's stints). */
-  years: {
-    kind: "range" | "current" | "none";
-    /** Compact pieces: "2018" "–" "19"; inferred pieces carry the dotted mark. */
-    parts: RangePart[];
-    /** In words for screen readers and labels: "2018–2019, 2 seasons (2018 inferred)". */
-    label: string;
-    /** Why a dotted year is dotted, quoting the bio. */
-    reasons: string[];
-  };
+  years: YearsView;
   /** Other runs the same two people share (another program, or another stint). */
   moreRuns: number;
 };
@@ -45,6 +48,12 @@ export type Degree = 1 | 2 | 3;
 /** One person on a program's current staff and the best ways to reach them. */
 export type WayInTarget = { person: PersonView; degree: Degree; routes: RouteView[] };
 
+/** The viewer's own tie to the program, separate from staff overlaps: "You played at George Fox 2014". */
+export type WayInTie = { kind: "played" | "coached"; years: YearsView };
+
+/** Someone who coached at the program before (not on the staff now) and the best ways to reach them. */
+export type FormerTarget = WayInTarget & { there: YearsView };
+
 export type WayIn = {
   /** Staff listed at the program now (the program page's count). */
   staffCount: number;
@@ -53,6 +62,29 @@ export type WayIn = {
   byDegree: Record<Degree, number>;
   /** The viewer is on this staff. */
   viewerOnStaff: boolean;
+  /** The viewer played or coached at the program. */
+  ties: WayInTie[];
+  /**
+   * When no one on the current staff can be reached (or the staff isn't listed): people who coached there
+   * before, within three steps, nearest and most recent first. They can vouch for the viewer there.
+   */
+  former: FormerTarget[];
+  /** How many former coaches there are, and how many of them the viewer can reach (0 when not computed). */
+  formerCount: number;
+  formerReached: number;
+};
+
+/** For an athletic director vetting a candidate: who on their staff has worked with the candidate. */
+export type StaffReferences = {
+  /** The director's program staff listed now. */
+  staffCount: number;
+  /** Staff who shared a staff with the candidate (or coached them as players): staff member first, candidate last. */
+  direct: RouteView[];
+  /** Staff one person away: staff member, the person between, candidate. Strongest first (up to 3). */
+  second: RouteView[];
+  secondCount: number;
+  /** The candidate is on the director's staff now (the card says nothing then). */
+  candidateOnStaff: boolean;
 };
 
 export type HowConnected = {

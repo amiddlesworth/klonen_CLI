@@ -1,6 +1,5 @@
 import "server-only";
 import { cache } from "react";
-import { unstable_cache } from "next/cache";
 import { and, count, eq, gte, ilike, inArray, ne, or, sql } from "drizzle-orm";
 import { db } from "@/db";
 import { jobs, organizations, people, profileViews, tenures, treeEdges } from "@/db/schema";
@@ -16,6 +15,7 @@ import { getPeopleSummaries, getRelated } from "./people";
 import { conferenceKey } from "./orgs";
 import { getFollowedOrgIds } from "./program";
 import { visibleJobs } from "@/lib/demo-scope";
+import { memoize } from "@/lib/memo";
 
 /*
  * Home feed queries (DESIGN.md §8.5). Moves come from getMoves() (lib/queries/feed.ts) and are
@@ -346,10 +346,8 @@ export const getAllFeedMoves = cache(async (): Promise<FeedMove[]> => {
 /** Bump when the derivation below changes, so a cached list from older code isn't served. */
 const FEED_MOVES_VERSION = "7";
 
-const buildFeedMoves = unstable_cache((): Promise<FeedMove[]> => deriveFeedMoves(), ["feed-moves", String(CURRENT_SEASON), FEED_MOVES_VERSION], {
-  revalidate: 600,
-  tags: ["feed-moves"],
-});
+// In-process, not unstable_cache: the list is ~4 MB and Next's data cache refuses items over 2 MB.
+const buildFeedMoves = memoize(`feed-moves:${CURRENT_SEASON}:${FEED_MOVES_VERSION}`, 600, deriveFeedMoves);
 
 const stintCols = {
   id: tenures.id,
@@ -568,10 +566,7 @@ export const getAllFeedMilestones = cache(async (): Promise<FeedMilestone[]> => 
 
 const FEED_MILESTONES_VERSION = "2";
 
-const buildFeedMilestones = unstable_cache((): Promise<FeedMilestone[]> => deriveFeedMilestones(), ["feed-milestones", String(CURRENT_SEASON), FEED_MILESTONES_VERSION], {
-  revalidate: 600,
-  tags: ["feed-moves"],
-});
+const buildFeedMilestones = memoize(`feed-milestones:${CURRENT_SEASON}:${FEED_MILESTONES_VERSION}`, 600, deriveFeedMilestones);
 
 async function deriveFeedMilestones(): Promise<FeedMilestone[]> {
   // Candidates: a current coaching stint here with a stated start at least nine seasons back.

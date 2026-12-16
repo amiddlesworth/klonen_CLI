@@ -3,7 +3,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect } from "react";
 import { Bell, Briefcase, House, Search, Users, type LucideIcon } from "lucide-react";
-import { CountBadge, withCount } from "@/components/ui/CountBadge";
+import { CountBadge, CountSuffix } from "@/components/ui/CountBadge";
 import { Icon } from "@/components/ui/Icon";
 import { cn } from "@/lib/cn";
 import { SignInMenu } from "./DemoSwitcher";
@@ -22,12 +22,15 @@ type BottomTabBarProps = {
 
 function Tab({ href, label, icon, active, count = 0 }: { href: string; label: string; icon: LucideIcon; active: boolean; count?: number }) {
   return (
-    <Link href={href} aria-current={active ? "page" : undefined} aria-label={count > 0 ? withCount(label, count) : undefined} className={TAB_CELL}>
+    <Link href={href} aria-current={active ? "page" : undefined} className={TAB_CELL}>
       <span className="relative grid">
         <Icon icon={icon} size={22} strokeWidth={active ? 2.1 : undefined} />
         <CountBadge count={count} className="-top-[5px] left-3.5" />
       </span>
-      <span>{label}</span>
+      <span>
+        {label}
+        <CountSuffix count={count} />
+      </span>
     </Link>
   );
 }

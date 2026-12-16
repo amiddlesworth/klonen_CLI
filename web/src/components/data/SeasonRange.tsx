@@ -26,7 +26,9 @@ export function SeasonRange({ startYear, endYear, isCurrent, stints, inferred, i
   if (variant === "compact") {
     const text = seasonRangeCompact(startYear, endYear, isCurrent);
     return (
-      <span className={cn("num text-caption font-medium", className)} aria-label={seasonRangeLabel(startYear, endYear, isCurrent) + (inferred ? " (inferred)" : "")}>
+      <span className={cn("num text-caption font-medium", className)}>
+        {/* Screen-reader text, not aria-label: aria-label is not allowed on a plain span (ARIA 1.2). */}
+        <span className="sr-only">{seasonRangeLabel(startYear, endYear, isCurrent) + (inferred ? " (inferred)" : "")}</span>
         {inferred ? (
           <span className="inf" title={inferredReason ? `Inferred: ${inferredReason}` : "Inferred from the source, not stated in it"} aria-hidden="true">
             {text}

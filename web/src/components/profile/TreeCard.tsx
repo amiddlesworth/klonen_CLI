@@ -58,8 +58,8 @@ export function TreeCard({ model, slug, firstName, personName, explainInferred, 
       title="Coaching tree"
       meta={`${model.unique} ${model.unique === 1 ? "person" : "people"}`}
       action={
-        <TextLink href={`/in/${slug}/tree`} arrow target24 className="text-small" aria-label={`Explore ${personName}'s coaching tree`}>
-          Explore tree
+        <TextLink href={`/in/${slug}/tree`} arrow target24 className="text-small">
+          Explore tree<span className="sr-only">, {personName}&rsquo;s coaching tree</span>
         </TextLink>
       }
     >

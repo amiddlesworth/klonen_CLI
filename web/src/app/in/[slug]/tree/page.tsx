@@ -11,7 +11,7 @@ import { readNetworkOptions, type NetworkOptions } from "@/components/tree/netwo
 import type { TreeView } from "@/components/tree/copy";
 import { getNetworkExplorer } from "@/lib/queries/connections";
 import { getDemoAccounts } from "@/lib/queries/shell";
-import { getTreeExplorer } from "@/lib/queries/tree";
+import { getTreeExplorer, treePersonId } from "@/lib/queries/tree";
 import { getSession } from "@/lib/session";
 import { absoluteUrl } from "@/lib/site";
 
@@ -71,9 +71,7 @@ function inviteHref(slug: string, name: string): string {
 export default async function TreePage({ params, searchParams }: { params: Params; searchParams: SearchParams }) {
   const { slug } = await params;
   const options = readOptions(await searchParams);
-  const [data, session, h] = await Promise.all([getTreeExplorer(slug, options.depth), getSession().catch(() => null), headers()]);
-  if (!data) notFound();
-  const empty = data.uniqueCount === 0;
+  const [session, h] = await Promise.all([getSession().catch(() => null), headers()]);
   // The signed-in coach's own node is marked "you" (from the session, never hard-coded).
   const viewerId = session?.person?.id ?? null;
   // The view: what the URL says, at every width (?view=diagram on a phone scrolls and zooms the diagram).
@@ -81,13 +79,24 @@ export default async function TreePage({ params, searchParams }: { params: Param
   // degree rings) from md up and the list at phone widths.
   const mode = options.view !== null ? "explicit" : isPhone(h.get("user-agent")) ? "phone" : "default";
   const view: TreeView = options.view ?? (mode === "phone" ? "list" : "network");
-  const network =
-    view === "network" && !empty
-      ? await Promise.all([
-          getNetworkExplorer(data.focal.id, session?.user.kind === "coach" ? viewerId : null, options.network),
-          session ? Promise.resolve(null) : getDemoAccounts().then((a) => a.find((x) => x.role === "coach") ?? null).catch(() => null),
-        ])
+  // The network starts alongside the tree, not after it (it only needs the coach's id): ~25 ms off a
+  // big tree. The no-op catch keeps an early notFound() from leaving a rejection unhandled.
+  const networkLoad =
+    view === "network"
+      ? treePersonId(slug).then((id) =>
+          id
+            ? Promise.all([
+                getNetworkExplorer(id, session?.user.kind === "coach" ? viewerId : null, options.network),
+                session ? Promise.resolve(null) : getDemoAccounts().then((a) => a.find((x) => x.role === "coach") ?? null).catch(() => null),
+              ])
+            : null,
+        )
       : null;
+  networkLoad?.catch(() => undefined);
+  const data = await getTreeExplorer(slug, options.depth);
+  if (!data) notFound();
+  const empty = data.uniqueCount === 0;
+  const network = networkLoad && !empty ? await networkLoad : null;
   const coachViewer = session?.user.kind === "coach" && session.person ? { slug: session.person.slug, name: session.person.fullName } : null;
 
   return (

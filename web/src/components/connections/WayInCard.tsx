@@ -1,5 +1,5 @@
 import { Suspense } from "react";
-import { Network } from "lucide-react";
+import { Building2, GraduationCap, Network } from "lucide-react";
 import { ContextLine } from "@/components/data/ContextLine";
 import { InferredFootnote } from "@/components/data/InferredYear";
 import { networkHref } from "@/components/tree/network/url";
@@ -10,13 +10,15 @@ import { Disclosure } from "@/components/ui/Disclosure";
 import { Icon } from "@/components/ui/Icon";
 import { SkeletonRegion, SkeletonRows } from "@/components/ui/Skeleton";
 import { TextLink } from "@/components/ui/TextLink";
+import { RangeText } from "@/components/tree/TreeRange";
+import { STAFF_NOT_READ } from "@/components/program/ProgramRail";
 import { getWayIn } from "@/lib/queries/connections";
 import { getDemoAccounts } from "@/lib/queries/shell";
 import type { Session } from "@/lib/session";
 import { CONNECTIONS_NOTE, DEGREE_SHORT, DEGREE_TITLE, anyInferredHop, askLine, throughWords } from "./copy";
 import { DemoInvite } from "./DemoInvite";
 import { DirectHop, PathRoute } from "./PathRoute";
-import type { Degree, WayInTarget } from "./types";
+import type { Degree, FormerTarget, WayInTarget, WayInTie } from "./types";
 import Link from "next/link";
 
 const SHOWN = 3;
@@ -31,8 +33,10 @@ type WayInCardProps = {
 /**
  * "Your way in" (rail card on program and job pages): for the program's current staff, the best routes
  * from the viewer, up to three steps, each hop saying where and when the two were on the same staff.
- * Grouped by the staff member reached, nearest and most senior first. Says plainly when there is no
- * route. Visitors get an invitation to try the coach demo; athletic directors and the program's own
+ * Grouped by the staff member reached, nearest and most senior first. The viewer's own ties to the program
+ * (played or coached there) lead, apart from staff overlaps. When no one on the current staff can be
+ * reached (or the staff isn't listed), the people who coached there before, marked as such: they can
+ * vouch for the viewer there. Says plainly when there is no route. Visitors get an invitation to try the coach demo; athletic directors and the program's own
  * staff see nothing (the card is about getting in).
  */
 export function WayInCard(props: WayInCardProps) {
@@ -72,11 +76,18 @@ async function WayInBody({ org, session, context = "program" }: WayInCardProps) 
     );
   }
   const viewer = session.person;
-  const way = await getWayIn(viewer.id, org.id, { routesPerTarget: 2 });
+  // Same arguments as WayInSummary, so the two share one request-cached result.
+  const way = await getWayIn(viewer.id, org.id);
   const reached = way.byDegree[1] + way.byDegree[2] + way.byDegree[3];
   const shown = way.targets.slice(0, SHOWN);
   const rest = way.targets.slice(SHOWN);
-  const inferred = anyInferredHop(shown.flatMap((t) => t.routes.slice(0, 1)));
+  const formerShown = way.former.slice(0, SHOWN);
+  const formerRest = way.former.slice(SHOWN);
+  const inferred =
+    anyInferredHop([...shown, ...formerShown].flatMap((t) => t.routes.slice(0, 1))) ||
+    way.ties.some((t) => t.years.parts.some((p) => p.inferred)) ||
+    formerShown.some((t) => t.there.parts.some((p) => p.inferred));
+  const routeTo = reached > 0 ? `school:${org.slug}` : way.former[0] ? `coach:${way.former[0].person.slug}` : null;
 
   return (
     <Card padding="rail" aria-labelledby="wayin-title">
@@ -84,17 +95,16 @@ async function WayInBody({ org, session, context = "program" }: WayInCardProps) 
         id="wayin-title"
         size="rail"
         title="Your way in"
-        meta={way.staffCount ? `${reached} of ${way.staffCount} staff` : undefined}
-        subtitle={`Who can introduce you to ${staffWords}`}
+        subtitle={reached > 0 ? `You can reach ${reached} of ${way.staffCount} on ${staffWords}` : `Who can introduce you at ${org.shortName}`}
       />
-      {way.staffCount === 0 ? (
-        <Empty title={`${org.shortName}'s staff isn't listed yet.`} line="Ways in show up once the staff page has been read." />
-      ) : reached === 0 ? (
-        <Empty
-          title={`No one on ${staffWords} is within three steps of you.`}
-          line={`Nobody you've shared a staff with, or anyone they have, is on it now. Links grow as more staffs are read.`}
-        />
-      ) : (
+      {way.ties.length > 0 && (
+        <ul aria-label={`Your ties to ${org.shortName}`} className="mb-2 space-y-0.5">
+          {way.ties.map((t) => (
+            <TieLine key={t.kind} tie={t} org={org.shortName} />
+          ))}
+        </ul>
+      )}
+      {reached > 0 ? (
         <>
           <DegreeCounts byDegree={way.byDegree} />
           <ul className="mt-1 divide-y divide-divider">
@@ -104,29 +114,50 @@ async function WayInBody({ org, session, context = "program" }: WayInCardProps) 
           </ul>
           {rest.length > 0 && (
             <Disclosure summary={`${rest.length} more on the staff you can reach`} className="mt-2" contentClassName="pt-2">
-              <ul className="space-y-2">
-                {rest.map((t) => (
-                  <li key={t.person.id} className="flex items-start gap-2">
-                    <Avatar name={t.person.name} tintKey={t.person.slug} size={24} className="mt-0.5" />
-                    <span className="min-w-0 flex-1">
-                      <Link href={`/in/${t.person.slug}`} className="target-24 text-small font-semibold text-fg-1 underline-offset-2 hover:underline">
-                        {t.person.name}
-                      </Link>{" "}
-                      <DegreeChip degree={t.degree} />
-                      <span className="block text-caption text-fg-3">
-                        {throughWords(t.routes[0]) ? capitalize(throughWords(t.routes[0])) : "You've shared a staff"}
-                      </span>
-                    </span>
-                  </li>
+              <CompactList targets={rest} />
+            </Disclosure>
+          )}
+        </>
+      ) : (
+        <>
+          <Empty
+            title={way.staffCount === 0 ? `${STAFF_NOT_READ}.` : `No one on ${staffWords} is within three steps of you.`}
+            line={
+              way.former.length
+                ? `These coaches worked at ${org.shortName} before and are not on the staff now. They can vouch for you there.`
+                : way.formerCount > 0
+                  ? `${way.formerCount === 1 ? "1 coach has" : `${way.formerCount} coaches have`} coached at ${org.shortName} before; none is within three steps of you.`
+                  : way.staffCount === 0
+                    ? `No one who coached at ${org.shortName} before is linked to you yet.`
+                  : `Nobody you've shared a staff with, or anyone they have, is on it now. Links grow as more staffs are added.`
+            }
+          />
+          {way.former.length > 0 && (
+            <section aria-labelledby="wayin-former">
+              <p id="wayin-former" className="border-t border-divider pt-2 text-caption font-medium text-fg-2">
+                Coached at {org.shortName} before
+                <span className="font-normal text-fg-3">
+                  {" "}
+                  · you can reach <span className="num">{way.formerReached}</span> of <span className="num">{way.formerCount}</span>
+                </span>
+              </p>
+              <ul className="divide-y divide-divider">
+                {formerShown.map((t) => (
+                  <TargetRow key={t.person.id} target={t} viewerId={viewer.id} />
                 ))}
               </ul>
-            </Disclosure>
+              {formerRest.length > 0 && (
+                <Disclosure summary={`${formerRest.length} more who coached there`} className="mt-2" contentClassName="pt-2">
+                  <CompactList targets={formerRest} />
+                </Disclosure>
+              )}
+            </section>
           )}
         </>
       )}
       <CardFooter className="space-y-2">
-        {reached > 0 && (
-          <TextLink href={networkHref(viewer.slug, { path: `school:${org.slug}` })} arrow target24 className="text-small">
+        {routeTo && (
+          <TextLink href={networkHref(viewer.slug, { path: routeTo })} arrow target24 className="text-small">
             See the routes in your network
           </TextLink>
         )}
@@ -137,11 +168,51 @@ async function WayInBody({ org, session, context = "program" }: WayInCardProps) 
   );
 }
 
+/** "You played at George Fox 2014", "You coached at Springfield 2012–2013": the viewer's own tie, apart from staff links. */
+function TieLine({ tie, org }: { tie: WayInTie; org: string }) {
+  return (
+    <li>
+      <ContextLine icon={tie.kind === "played" ? GraduationCap : Building2} className="text-small text-fg-1">
+        <span className="font-medium">
+          You {tie.kind === "played" ? "played" : "coached"} at {org}
+        </span>{" "}
+        <RangeText view={tie.years} className="text-small font-normal text-fg-2" />
+      </ContextLine>
+    </li>
+  );
+}
+
+function CompactList({ targets }: { targets: (WayInTarget | FormerTarget)[] }) {
+  return (
+    <ul className="space-y-2">
+      {targets.map((t) => (
+        <li key={t.person.id} className="flex items-start gap-2">
+          <Avatar name={t.person.name} tintKey={t.person.slug} size={24} className="mt-0.5" />
+          <span className="min-w-0 flex-1">
+            <Link href={`/in/${t.person.slug}`} className="target-24 text-small font-semibold text-fg-1 underline-offset-2 hover:underline">
+              {t.person.name}
+            </Link>{" "}
+            <DegreeChip degree={t.degree} />
+            {"there" in t && (
+              <span className="block text-caption text-fg-3">
+                Coached there <RangeText view={t.there} className="font-normal text-fg-3" />
+              </span>
+            )}
+            <span className="block text-caption text-fg-3">
+              {throughWords(t.routes[0]) ? capitalize(throughWords(t.routes[0])) : "You've shared a staff"}
+            </span>
+          </span>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
 const capitalize = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
 function Empty({ title, line }: { title: string; line: string }) {
   return (
-    <div className="flex flex-col items-start gap-1 py-2">
+    <div className="flex flex-col items-start gap-1 pt-1 pb-2">
       <Icon icon={Network} size={20} className="mb-1 text-fg-3" />
       <p className="text-body font-medium text-fg-1">{title}</p>
       <p className="text-small text-fg-2">{line}</p>
@@ -172,7 +243,7 @@ function DegreeCounts({ byDegree }: { byDegree: Record<Degree, number> }) {
   );
 }
 
-function TargetRow({ target: t, viewerId }: { target: WayInTarget; viewerId: string }) {
+function TargetRow({ target: t, viewerId }: { target: WayInTarget | FormerTarget; viewerId: string }) {
   const best = t.routes[0];
   const ask = askLine(best);
   const alt = t.routes[1] && t.routes[1].people[1]?.id !== best.people[1]?.id ? t.routes[1] : null;
@@ -187,7 +258,21 @@ function TargetRow({ target: t, viewerId }: { target: WayInTarget; viewerId: str
             </Link>
             <DegreeChip degree={t.degree} />
           </p>
-          {t.person.title && <p className="truncate text-caption text-fg-3">{t.person.title}</p>}
+          {"there" in t ? (
+            <>
+              <p className="text-caption text-fg-2">
+                Coached there <RangeText view={t.there} className="font-normal text-fg-2" />
+              </p>
+              {t.person.title && t.person.title !== t.person.name && (
+                <p className="truncate text-caption text-fg-3">
+                  Now {t.person.title}
+                  {t.person.org ? ` · ${t.person.org.shortName}` : ""}
+                </p>
+              )}
+            </>
+          ) : (
+            t.person.title && <p className="truncate text-caption text-fg-3">{t.person.title}</p>
+          )}
         </div>
       </div>
       {t.degree === 1 ? (

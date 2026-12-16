@@ -76,3 +76,27 @@ describe("network URL options", () => {
     expect(networkHref("ian-falconer", { path: "coach:kit-taura" })).toBe("/in/ian-falconer/tree?view=network&path=coach%3Akit-taura");
   });
 });
+
+describe("names", () => {
+  it("are horizontal and outside each circle, and the kept names never overlap", async () => {
+    const { labelBox, labelSideAt, placeLabels, overlaps } = await import("./radial");
+    expect(labelSideAt(0)).toBe("right");
+    expect(labelSideAt(Math.PI)).toBe("left");
+    expect(labelSideAt(-Math.PI / 2)).toBe("top");
+    expect(labelSideAt(Math.PI / 2)).toBe("bottom");
+    const byId = sample(30, 8);
+    const l = layoutNetwork("root", byId, new Set(["a0", "a7", "a15"]), width);
+    for (const p of l.nodes.values()) {
+      const b = labelBox(p, 80, 1);
+      // Outside the circle.
+      expect(overlaps(b, { x0: p.x - p.r + 1, y0: p.y - p.r + 1, x1: p.x + p.r - 1, y1: p.y + p.r - 1 })).toBe(false);
+    }
+    for (const scale of [1, 1.6, 3]) {
+      const { labels } = placeLabels(l, [...l.nodes.keys()], width, scale, new Set(["root"]));
+      const list = [...labels.values()];
+      for (let i = 0; i < list.length; i++) for (let j = i + 1; j < list.length; j++) expect(overlaps(list[i], list[j])).toBe(false);
+      // At full size most first-ring names fit.
+      if (scale === 1) expect([...labels.keys()].filter((id) => byId.get(id)!.degree === 1).length).toBeGreaterThanOrEqual(25);
+    }
+  });
+});

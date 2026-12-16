@@ -7,7 +7,7 @@
   "url": "https://transparent.utah.gov/",
   "terms": "CC BY 4.0 (site footer: 'Certain rights reserved, data may be used (CC BY 4.0)')",
   "attribution": "Source: Utah Office of the State Auditor, Transparent Utah, licensed CC BY 4.0.",
-  "notes": "Replaces the earlier HTTP 500 skip: the new site's GET endpoints work. Pay is the fiscal-year sum of salary and wage rows (benefits excluded). Utah, USU and Weber titles carry no sport, so football is set from the program's staff lists (roster_match).",
+  "notes": "Replaces the earlier HTTP 500 skip: the new site's GET endpoints work. Pay is the fiscal-year sum of salary and wage rows (benefits and reimbursements excluded, including the University of Utah's 'EMPLOYER PAID BENEFITS' and Weber's 'Employee Benefits' rows). Utah, USU and Weber titles carry no sport, so football is set from the program's staff lists (roster_match).",
   "used": true,
   "raw_athletics_rows": 8461,
   "rows": 8461,
@@ -24,6 +24,49 @@
   "fetched": "2026-12-16"
  },
  {
+  "id": "ar-adhe-budgets",
+  "state": "AR",
+  "roster": "flag",
+  "publisher": "Arkansas Division of Higher Education (ADHE), institutional operating/position budgets (Ark. Code 25-1-118)",
+  "url": "https://adhe.edu/File/UAF%20FY27.pdf",
+  "terms": "Public budget documents posted by a state agency; no license or reuse restriction stated.",
+  "attribution": "Source: Arkansas Division of Higher Education, institutional operating budgets.",
+  "notes": "Budgeted positions, not paid earnings; pay is the line's budgeted salary (ATU: summed over its fund lines; UAM: the position total printed after its fund lines). Parsed: UAF, ASUJ, UCA, ATU, UAPB, UAM (first initials only), HSU (text PDFs only; FY23-FY24 are scans). SAUM (Southern Arkansas) budgets have no named coach lines. Generic titles ('Head Coach', 'Coach') are tied to football by department header, fund code or the program's staff lists (roster_match).",
+  "used": true,
+  "raw_athletics_rows": 1540,
+  "rows": 1540,
+  "programs": [
+   "ncaa-1004",
+   "ncaa-1123",
+   "ncaa-2678",
+   "ncaa-30",
+   "ncaa-31",
+   "ncaa-8411",
+   "ncaa-947"
+  ],
+  "years_covered": "2022-2027",
+  "unmatched_employers_top": [],
+  "fetched": "2026-12-16"
+ },
+ {
+  "id": "ar-transparency",
+  "state": "AR",
+  "publisher": "Arkansas Transparency (transparency.arkansas.gov), Employee Salaries",
+  "url": "https://transparency.arkansas.gov/employee_compensation.php?tab=byagency",
+  "terms": "Not reached",
+  "skipped": "CSV export answers with an AWS WAF bot challenge (x-amzn-waf-action: challenge) and robots.txt disallows /ajax.php, which the table uses. Blocked; not worked around.",
+  "used": false
+ },
+ {
+  "id": "ar-budgetua",
+  "state": "AR",
+  "publisher": "University of Arkansas BudgetUA",
+  "url": "https://budgetua.uark.edu/",
+  "terms": "Public record",
+  "skipped": "ASP.NET postback search, data as of 2023-08-31; the same UAF positions are in the ADHE budget PDFs, which cover more years.",
+  "used": false
+ },
+ {
   "id": "mn-transparency",
   "state": "MN",
   "publisher": "Minnesota Management & Budget (Transparency MN)",
@@ -38,7 +81,7 @@
   "publisher": "Utah State Auditor, Transparent Utah",
   "url": "https://old.transparent.utah.gov/entity_comp.php",
   "terms": "CC BY 4.0 (site footer)",
-  "skipped": "The downloader's query service returned HTTP 500 for compensation requests on 2026-12-16; retry later.",
+  "skipped": "The old site's query service returned HTTP 500 on 2026-12-16; superseded by ut-transparent-utah-v2, which uses the new site's working GET endpoints.",
   "used": false
  },
  {
@@ -92,7 +135,7 @@
   "publisher": "Indiana Gateway, Public Employee Compensation",
   "url": "https://gateway.ifionline.org/report_builder/Default2.aspx?rptType=employComp&rptVer=a",
   "terms": "Public record under the Indiana Access to Public Records Act",
-  "skipped": "No bulk file; per-unit export needs ASP.NET postbacks or a headless browser. Not automated yet.",
+  "skipped": "Retried 2026-12-16: the postbacks could be automated, but the unit-type filter offers only City/Town, County, Library, School (K-12), Special and Township; no state universities are covered.",
   "used": false
  },
  {
@@ -110,7 +153,7 @@
   "publisher": "Commonwealth of Pennsylvania, PennWATCH",
   "url": "https://pennwatch.pa.gov/Employees/Salaries",
   "terms": "Public record (Act 18 of 2012)",
-  "skipped": "Query-based export only; not automated yet. Penn State, Pitt and Temple are not included.",
+  "skipped": "Superseded by pa-pennwatch-passhe: one plain form POST per as-of date returns every PASSHE row. Penn State, Pitt and Temple are not included.",
   "used": false
  },
  {
@@ -159,70 +202,463 @@
   "used": false
  },
  {
-  "id": "nc-unc-salaries",
-  "state": "NC",
-  "publisher": "UNC System Office, UNC Salary Information Database",
-  "url": "https://uncdm.northcarolina.edu/salaries/index.php",
-  "terms": "The site states 'Employee salaries are public'; no license or reuse restriction stated.",
-  "attribution": "Source: The University of North Carolina System Office, UNC Salary Information Database.",
-  "notes": "Current quarterly snapshot only (base salary); each rerun in a new month adds that quarter's snapshot.",
-  "used": true,
-  "raw_athletics_rows": 1278,
-  "rows": 816,
-  "programs": [
-   "ncaa-196",
-   "ncaa-210",
-   "ncaa-223",
-   "ncaa-27",
-   "ncaa-457",
-   "ncaa-458",
-   "ncaa-488",
-   "ncaa-489",
-   "ncaa-490",
-   "ncaa-537",
-   "ncaa-769",
-   "ncaa-791"
-  ],
-  "years_covered": "2026-2026",
-  "unmatched_employers_top": [
-   "UNCW",
-   "UNCG",
-   "UNCA"
-  ],
-  "fetched": "2026-12-16"
+  "id": "tn-etsu-salaries",
+  "state": "TN",
+  "publisher": "East Tennessee State University, Human Resources (active employee salary lists)",
+  "url": "https://etsu.edu/human-resources/documents/active_employees_as_of_05.22.2024.pdf",
+  "terms": "Not reached",
+  "skipped": "etsu.edu (robots.txt included) answers with an AWS WAF bot challenge (HTTP 202, x-amzn-waf-action: challenge). Blocked; not worked around.",
+  "used": false
  },
  {
-  "id": "pa-pennwatch-passhe",
+  "id": "tn-ut-system-dashboard",
+  "state": "TN",
+  "publisher": "University of Tennessee System, Employee Salaries dashboard",
+  "url": "https://tennessee.edu/about/facts-figures/data-dashboards/human-resources/salary/",
+  "terms": "Not determined",
+  "skipped": "Embedded Power BI publish-to-web report with no file download; pulling data would mean calling Power BI's internal query API. Not done.",
+  "used": false
+ },
+ {
+  "id": "tn-transparent-tn",
+  "state": "TN",
+  "publisher": "Tennessee Transparent TN, State Employee Salaries",
+  "url": "https://www.tn.gov/transparenttn/finances/state-employee-salary-search.html",
+  "terms": "Not reached",
+  "skipped": "HTTP 403 for the page and robots.txt (blocked); covers executive-branch agencies, not universities. TBR covers only community/technical colleges.",
+  "used": false
+ },
+ {
+  "id": "la-checkbook",
+  "state": "LA",
+  "publisher": "Louisiana Checkbook, State Employees (Division of Administration)",
+  "url": "https://checkbook.la.gov/stateEmployees/index.cfm",
+  "terms": "Not reached",
+  "skipped": "robots.txt disallows /stateEmployees/ (and /checkbook/stateEmployees/ on the DOA host).",
+  "used": false
+ },
+ {
+  "id": "la-regents-empsal",
+  "state": "LA",
+  "publisher": "Louisiana Board of Regents EMPSAL / LSU Digital Commons 'Salaries of LSU Employees'",
+  "url": "https://www.laregents.edu/data-publications/empsal/",
+  "terms": "Public record",
+  "skipped": "EMPSAL page posts only data specifications; the LSU Digital Commons collection is empty.",
+  "used": false
+ },
+ {
+  "id": "fl-bog-sus-payroll",
+  "state": "FL",
+  "publisher": "Florida Board of Governors, State University System payroll",
+  "url": "https://prod.flbog.net/ords/f?p=140:1::::::",
+  "terms": "Not reached",
+  "skipped": "prod.flbog.net robots.txt is 'Disallow: /'.",
+  "used": false
+ },
+ {
+  "id": "fl-uf-employee-file",
+  "state": "FL",
+  "publisher": "University of Florida, Institutional Planning and Research (Fall employee file)",
+  "url": "https://data-apps.ir.aa.ufl.edu/public/fiscal/2025%20Fall%20Salaries.pdf",
+  "terms": "Public record",
+  "skipped": "No football or athletics coaching rows: UF coaches are employed by the University Athletic Association, not UF payroll. Only Fall 2025 is online.",
+  "used": false
+ },
+ {
+  "id": "al-auburn-salary-list",
+  "state": "AL",
+  "publisher": "Auburn University salary list / Open Alabama",
+  "url": "https://auapps.auburn.edu/ausalary/salarylist",
+  "terms": "Not reached",
+  "skipped": "Login wall (AU credentials required) and the host resets connections. No official named salary publication found for other Alabama publics.",
+  "used": false
+ },
+ {
+  "id": "ky-transparency",
+  "state": "KY",
+  "publisher": "Kentucky Transparency Salary Search",
+  "url": "https://transparency.ky.gov/search/Pages/SalarySearch.aspx",
+  "terms": "Not reached",
+  "skipped": "HTTP 403 (Azure Front Door) on every path including robots.txt. No university-published named salary file found.",
+  "used": false
+ },
+ {
+  "id": "ms-transparency",
+  "state": "MS",
+  "publisher": "Mississippi Transparency (transparency.ms.gov)",
+  "url": "https://www.transparency.ms.gov/",
+  "terms": "Not reached",
+  "skipped": "Cloudflare HTTP 403; workforce data is aggregate anyway. IHL universities publish no named salary lists.",
+  "used": false
+ },
+ {
+  "id": "va-datapoint",
+  "state": "VA",
+  "publisher": "Commonwealth Data Point (Auditor of Public Accounts) salaries",
+  "url": "https://www.datapoint.apa.virginia.gov/salaries.php",
+  "terms": "Public record",
+  "skipped": "No names or titles. Named Virginia data exists only in journalism databases without a reuse license.",
+  "used": false
+ },
+ {
+  "id": "wv-wvcheckbook",
+  "state": "WV",
+  "publisher": "West Virginia State Auditor, WVCheckbook",
+  "url": "https://www.wvcheckbook.gov/",
+  "terms": "Not reached",
+  "skipped": "Connections were reset from this environment (http returned 503); not verified. Worth retrying from another network. OpenTheBooks serves a bot wall.",
+  "used": false
+ },
+ {
+  "id": "md-open-data",
+  "state": "MD",
+  "publisher": "Maryland Open Data / Baltimore Sun salary archive",
+  "url": "https://opendata.maryland.gov/",
+  "terms": "Not applicable",
+  "skipped": "No named state or university salary dataset; the newspaper archive has no reuse license and stops around 2018.",
+  "used": false
+ },
+ {
+  "id": "de-open-checkbook",
+  "state": "DE",
+  "publisher": "Delaware Open Data / Open Checkbook",
+  "url": "https://opencheckbook.delaware.gov/",
+  "terms": "Not applicable",
+  "skipped": "Employee compensation is excluded; no named data for Delaware or Delaware State.",
+  "used": false
+ },
+ {
+  "id": "ok-ou-regents-agendas",
+  "state": "OK",
+  "publisher": "University of Oklahoma Board of Regents meeting agendas (personnel actions)",
+  "url": "https://www.ou.edu/content/dam/regents/docs/2025/SeptemberAgendaFinal.pdf",
+  "terms": "Public meeting record",
+  "skipped": "Usable but not ingested yet: event-based free text (only staff whose pay changes at a meeting), ~20 MB per agenda; it can only supplement a roster.",
+  "used": false
+ },
+ {
+  "id": "ok-osu-regents-agendas",
+  "state": "OK",
+  "publisher": "Oklahoma State University / A&M Board of Regents meeting agendas",
+  "url": "https://regents.okstate.edu/site-files/docs/meetings/2024/2024-10-25_regular_board_meeting_agenda.pdf",
+  "terms": "Public meeting record",
+  "skipped": "HTTP 403 (bot protection); not worked around. Event-based personnel actions only.",
+  "used": false
+ },
+ {
+  "id": "ok-university-salary-lists",
+  "state": "OK",
+  "publisher": "University of Oklahoma / Oklahoma State / regional universities, all-employee salary lists",
+  "url": "https://www.ou.edu/hr/managers/compensation.html",
+  "terms": "Not applicable",
+  "skipped": "No official named salary file found; only third-party aggregators without reuse terms.",
+  "used": false
+ },
+ {
+  "id": "pa-psu-right-to-know",
   "state": "PA",
-  "roster": "assign",
-  "publisher": "Commonwealth of Pennsylvania, PennWATCH (Employee Salaries), agency 90 'System of Higher Education' (PASSHE)",
-  "url": "https://pennwatch.pa.gov/Employees/Salaries",
-  "terms": "Public record under Act 18 of 2012; site footer 'Copyright Commonwealth of Pennsylvania. All rights reserved', no explicit data license. The salaries themselves are a statutory public record.",
-  "attribution": "Source: Commonwealth of Pennsylvania, PennWATCH employee salaries (System of Higher Education).",
-  "notes": "One snapshot per year (the 11/15 as-of date). No campus column: athletics rows are assigned to a PASSHE football program only when the name appears on exactly one PASSHE program's football staff lists (season roster pages, archives, live staff page, resolved stints).",
-  "used": true,
-  "raw_athletics_rows": 8054,
-  "rows": 382,
-  "programs": [
-   "ncaa-106",
-   "ncaa-143",
-   "ncaa-197",
-   "ncaa-209",
-   "ncaa-307",
-   "ncaa-339",
-   "ncaa-360",
-   "ncaa-423",
-   "ncaa-638",
-   "ncaa-643",
-   "ncaa-65",
-   "ncaa-765"
-  ],
-  "years_covered": "2012-2026",
-  "unmatched_employers_top": [
-   "(no single roster match)",
-   "(several roster matches)"
-  ],
-  "fetched": "2026-12-16"
+  "publisher": "Penn State Budget & Finance, Public Reports (Right-to-Know)",
+  "url": "https://budgetandfinance.psu.edu/public-reports",
+  "terms": "Statutory Right-to-Know disclosure",
+  "skipped": "HTTP 403 (blocked); not worked around. Lists officers and top earners only.",
+  "used": false
+ },
+ {
+  "id": "pa-pitt-right-to-know",
+  "state": "PA",
+  "publisher": "University of Pittsburgh, Right-to-Know disclosures (Form 990 public disclosure + top-200 list)",
+  "url": "https://financeoperations.pitt.edu/right-know-disclosures",
+  "terms": "Statutory Right-to-Know / IRS public disclosure",
+  "skipped": "Usable but not ingested yet: top earners only, and the 990 layout puts names and titles in separate column blocks, so it needs a dedicated parser.",
+  "used": false
+ },
+ {
+  "id": "pa-lincoln-right-to-know",
+  "state": "PA",
+  "publisher": "Lincoln University (PA), Right-to-Know disclosures",
+  "url": "(none: not checked)",
+  "terms": "Not checked",
+  "skipped": "Not checked; a top-earner list is unlikely to include coaches at this level.",
+  "used": false
+ },
+ {
+  "id": "mi-emu-salary-rosters",
+  "state": "MI",
+  "publisher": "Eastern Michigan University, Salary Rosters (Digital Commons) and budgeted salaries",
+  "url": "https://commons.emich.edu/salaryreports/",
+  "terms": "Not reached",
+  "skipped": "Every download returns a Cloudflare challenge (403); the budgeted-salaries PDF also 403. Blocked.",
+  "used": false
+ },
+ {
+  "id": "mi-wmu-positions",
+  "state": "MI",
+  "publisher": "Western Michigan University, HR Staff Compensation Positions",
+  "url": "https://files.wmich.edu/s3fs-public/2026-08/hr-staff-compensation-positions-08-14-2026.pdf",
+  "terms": "Public record",
+  "skipped": "Positions only: no names and no salaries.",
+  "used": false
+ },
+ {
+  "id": "mi-cmu-transparency",
+  "state": "MI",
+  "publisher": "Central Michigan University, Budget & Performance Transparency Reporting",
+  "url": "https://cmich.edu/fas/fpb/pages/transparency-reporting.aspx",
+  "terms": "Not reached",
+  "skipped": "HTTP 403; no official salary file URL found.",
+  "used": false
+ },
+ {
+  "id": "mi-other-publics",
+  "state": "MI",
+  "publisher": "Ferris State, Grand Valley State, Michigan Tech, Northern Michigan, Saginaw Valley State, Wayne State",
+  "url": "(none: no publication found)",
+  "terms": "Not applicable",
+  "skipped": "No named salary publication found (general-fund transparency lists are anonymized; athletics is auxiliary-funded).",
+  "used": false
+ },
+ {
+  "id": "in-transparency-portal",
+  "state": "IN",
+  "publisher": "Indiana Transparency Portal, State Employee Salaries",
+  "url": "https://www.in.gov/itp/state-employees/employee-salaries/",
+  "terms": "Public record",
+  "skipped": "Covers only employees paid through the State Comptroller; higher education is excluded.",
+  "used": false
+ },
+ {
+  "id": "ks-kanview",
+  "state": "KS",
+  "publisher": "KanView (Kansas Taxpayer Transparency Act site)",
+  "url": "https://kanview.ks.gov/",
+  "terms": "Public record",
+  "skipped": "robots.txt is 'Disallow: /'.",
+  "used": false
+ },
+ {
+  "id": "ks-opengov",
+  "state": "KS",
+  "publisher": "Kansas OpenGov (Kansas Policy Institute), Payroll",
+  "url": "https://kansasopengov.org/databank/payroll-all-state-employees/",
+  "terms": "Not confirmed",
+  "skipped": "Third-party aggregator without a confirmed reuse license; excludes coaches paid from private funds.",
+  "used": false
+ },
+ {
+  "id": "wi-openbook",
+  "state": "WI",
+  "publisher": "OpenBook Wisconsin (Dept. of Administration)",
+  "url": "https://openbook.wi.gov/",
+  "terms": "Not reached",
+  "skipped": "robots.txt is 'Disallow: /'; UW payroll views are internal-only.",
+  "used": false
+ },
+ {
+  "id": "mn-umn-salaries",
+  "state": "MN",
+  "publisher": "University of Minnesota employee salary data",
+  "url": "https://askmn.libanswers.com/umtc_faq/faq/341039",
+  "terms": "Not applicable",
+  "skipped": "No public bulk file (internal reporting or on request only).",
+  "used": false
+ },
+ {
+  "id": "nd-omb-transparency",
+  "state": "ND",
+  "publisher": "North Dakota OMB Financial Transparency (mass download, employee compensation dashboard)",
+  "url": "https://www.omb.nd.gov/financial-transparency/dashboards/mass-download",
+  "terms": "Public record",
+  "skipped": "Mass download has vendor payments only; the compensation dashboard has no names and no export.",
+  "used": false
+ },
+ {
+  "id": "sd-open-sd",
+  "state": "SD",
+  "publisher": "open.sd.gov",
+  "url": "https://open.sd.gov/",
+  "terms": "Not reached",
+  "skipped": "robots.txt is 'Disallow: /'.",
+  "used": false
+ },
+ {
+  "id": "ca-publicpay",
+  "state": "CA",
+  "publisher": "California State Controller, Government Compensation in California",
+  "url": "https://publicpay.ca.gov/Reports/RawExport.aspx",
+  "terms": "Not reached",
+  "skipped": "Raw export returns HTTP 403 (bot protection) and robots.txt disallows ClaudeBot; CSU/UC rows show positions, not names.",
+  "used": false
+ },
+ {
+  "id": "ca-csu-campuses",
+  "state": "CA",
+  "publisher": "California State University system (Fresno State, San Diego State, San Jose State, Sacramento State)",
+  "url": "https://adminfinance.fresnostate.edu/budget/documents/",
+  "terms": "Not applicable",
+  "skipped": "No official named CSU salary dataset; Fresno State's old athletics salary PDFs now 404.",
+  "used": false
+ },
+ {
+  "id": "id-transparent-idaho",
+  "state": "ID",
+  "publisher": "Idaho State Controller, Transparent Idaho (Workforce & Salary)",
+  "url": "https://transparent.idaho.gov/Workforce&Salary",
+  "terms": "Not determined",
+  "skipped": "Single-page app whose data endpoint could not be found without a browser; not confirmed.",
+  "used": false
+ },
+ {
+  "id": "id-boise-state-budget",
+  "state": "ID",
+  "publisher": "Boise State University budget books",
+  "url": "https://boisestate.edu/vpfa-budget-and-planning/wp-content/uploads/sites/351/2024/09/FY25-Auxiliary-Budget-Book-v3.pdf",
+  "terms": "Public record",
+  "skipped": "Positions and salaries without employee names. No named Boise State or Idaho State list found.",
+  "used": false
+ },
+ {
+  "id": "co-cu-salary-database",
+  "state": "CO",
+  "publisher": "University of Colorado system, CU Salary Database (Caspio)",
+  "url": "https://www.cu.edu/budget/cu-salary-database",
+  "terms": "Not reached",
+  "skipped": "Data sits in a Caspio DataPage whose host robots.txt is 'Disallow: /'.",
+  "used": false
+ },
+ {
+  "id": "co-other-publics",
+  "state": "CO",
+  "publisher": "Colorado State, Northern Colorado, Colorado Mesa, Mines, Fort Lewis, Adams State, Western Colorado",
+  "url": "https://www.unco.edu/professional-administrative-staff-council/pdf/administrative-compensation-outcomes-2019-20.pdf",
+  "terms": "Not applicable",
+  "skipped": "No named salary publication found (UNC's list has positions without names).",
+  "used": false
+ },
+ {
+  "id": "or-osu-unclassified-salary",
+  "state": "OR",
+  "publisher": "Oregon State University, Unclassified Salary Report view",
+  "url": "https://hr.oregonstate.edu/unclassified-salary-report-view",
+  "terms": "Public record; robots.txt Content-Signal 'ai-train=no, use=reference' and AI crawlers (ClaudeBot) disallowed",
+  "skipped": "Not ingested: the site disallows AI crawlers and limits reuse to reference under its Content-Signal, so bulk ingestion is left for a human decision. Current snapshot only.",
+  "used": false
+ },
+ {
+  "id": "or-uo-salary-reports",
+  "state": "OR",
+  "publisher": "University of Oregon, Office of Data Enablement, Salary Reports",
+  "url": "https://data.uoregon.edu/employees/salary-reports",
+  "terms": "Not reached",
+  "skipped": "Files are on uoregon.sharepoint.com, whose robots.txt is 'Disallow: /' and downloads return 403.",
+  "used": false
+ },
+ {
+  "id": "or-other-publics",
+  "state": "OR",
+  "publisher": "Portland State, Western Oregon, Southern Oregon, Eastern Oregon; HECC ORS 350.360 report",
+  "url": "https://www.oregon.gov/highered/strategy-research/Documents/Legislative-Budget-Resources/Leg-2025/2025-Employees-at-Public-Institutions-ORS-350.360.pdf",
+  "terms": "Not applicable",
+  "skipped": "No named lists; the HECC report is aggregate.",
+  "used": false
+ },
+ {
+  "id": "nm-other-publics",
+  "state": "NM",
+  "publisher": "New Mexico State, Eastern New Mexico, Western New Mexico",
+  "url": "https://nmsu.libanswers.com/circ/faq/43915",
+  "terms": "Not applicable",
+  "skipped": "NMSU's salary book is print-only; nothing online for ENMU or WNMU.",
+  "used": false
+ },
+ {
+  "id": "tx-lbb-admin-accountability",
+  "state": "TX",
+  "publisher": "Texas Legislative Budget Board, Higher Education Administrative Accountability Report",
+  "url": "https://lbb.texas.gov/Documents/Publications/Other/Admin_Acc/2026/754_Admin_Acct_2026.pdf",
+  "terms": "Public record",
+  "skipped": "Senior administrators only (no coaches seen); could give athletic directors only.",
+  "used": false
+ },
+ {
+  "id": "tx-other-budget-books",
+  "state": "TX",
+  "publisher": "Texas State, UT Austin, Texas Southern, Texas Tech, UNT, East Texas A&M, UTSA budget books",
+  "url": "https://docs.gato.txst.edu/772904/Budget%20Book%20FY%2025-26.pdf",
+  "terms": "Public record",
+  "skipped": "Department-level football salary totals without names.",
+  "used": false
+ },
+ {
+  "id": "wy-uw-salary-listing",
+  "state": "WY",
+  "publisher": "University of Wyoming, Salary Information - Departmental Listing",
+  "url": "https://www.uwyo.edu/budget-finance/_files/docs/budget/supporting-documents/salaryinformationprojectedonlinefy27.pdf",
+  "terms": "Public record",
+  "skipped": "Titles and salaries without names.",
+  "used": false
+ },
+ {
+  "id": "mt-mus",
+  "state": "MT",
+  "publisher": "Montana State University / University of Montana / Montana University System",
+  "url": "https://www.montana.edu/data/facultystaff/salaryinfo.html",
+  "terms": "Not applicable",
+  "skipped": "No central posting; data on request only.",
+  "used": false
+ },
+ {
+  "id": "nv-nshe",
+  "state": "NV",
+  "publisher": "Nevada System of Higher Education (UNLV, UNR)",
+  "url": "https://www.unr.edu/hr/compensation-evaluation/salary-schedules/salary-structure",
+  "terms": "Not applicable",
+  "skipped": "Salary structures only; named data only on aggregators without reuse licenses.",
+  "used": false
+ },
+ {
+  "id": "az-abor",
+  "state": "AZ",
+  "publisher": "Arizona State, Arizona, Northern Arizona (Arizona Board of Regents)",
+  "url": "https://www.azregents.edu/sites/default/files/reports/2026-Personnel-Report-r1.pdf",
+  "terms": "Not applicable",
+  "skipped": "Aggregate report only; named data only in copyrighted news databases.",
+  "used": false
+ },
+ {
+  "id": "ny-seethroughny",
+  "state": "NY",
+  "publisher": "SeeThroughNY (Empire Center)",
+  "url": "https://www.seethroughny.net/",
+  "terms": "All rights reserved (Empire Center terms of use)",
+  "skipped": "Terms reserve all rights; no reuse grant.",
+  "used": false
+ },
+ {
+  "id": "nj-universities",
+  "state": "NJ",
+  "publisher": "Rutgers / Montclair State / Rowan / Kean / TCNJ / William Paterson",
+  "url": "https://uhr.rutgers.edu/docs/salary-table-ps",
+  "terms": "Not applicable",
+  "skipped": "No official named salary data (pay scales only); aggregators lack clear reuse terms.",
+  "used": false
+ },
+ {
+  "id": "nh-usnh-salary-book",
+  "state": "NH",
+  "publisher": "University System of New Hampshire, List of Base Pay (Salary Book)",
+  "url": "https://www.usnh.edu/sites/default/files/media/2026-07/usnh-salary-book-2026.pdf",
+  "terms": "Public record",
+  "skipped": "robots.txt disallows /sites/default/files/*.pdf; names are first initial only and titles generic.",
+  "used": false
+ },
+ {
+  "id": "vt-vtsu",
+  "state": "VT",
+  "publisher": "Vermont State University (Castleton)",
+  "url": "https://www.uvm.edu/node/253983",
+  "terms": "Not applicable",
+  "skipped": "No named Vermont State salary list found (UVM has no football).",
+  "used": false
  },
  {
   "id": "ct-openpayroll",
@@ -432,6 +868,476 @@
    "Whatcom Community College",
    "Spokane Community College"
   ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "id": "pa-pennwatch-passhe",
+  "state": "PA",
+  "roster": "assign",
+  "publisher": "Commonwealth of Pennsylvania, PennWATCH (Employee Salaries), agency 90 'System of Higher Education' (PASSHE)",
+  "url": "https://pennwatch.pa.gov/Employees/Salaries",
+  "terms": "Public record under Act 18 of 2012; site footer 'Copyright Commonwealth of Pennsylvania. All rights reserved', no explicit data license. The salaries themselves are a statutory public record.",
+  "attribution": "Source: Commonwealth of Pennsylvania, PennWATCH employee salaries (System of Higher Education).",
+  "notes": "One snapshot per year (the 11/15 as-of date). No campus column: athletics rows are assigned to a PASSHE football program only when the name appears on exactly one PASSHE program's football staff lists (season roster pages, archives, live staff page, resolved stints).",
+  "used": true,
+  "raw_athletics_rows": 8052,
+  "rows": 690,
+  "programs": [
+   "ncaa-106",
+   "ncaa-143",
+   "ncaa-197",
+   "ncaa-209",
+   "ncaa-307",
+   "ncaa-339",
+   "ncaa-360",
+   "ncaa-423",
+   "ncaa-638",
+   "ncaa-643",
+   "ncaa-65",
+   "ncaa-765"
+  ],
+  "years_covered": "2012-2026",
+  "unmatched_employers_top": [
+   "(no single roster match)",
+   "(several roster matches)"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "id": "nc-unc-salaries",
+  "state": "NC",
+  "roster": "flag",
+  "publisher": "UNC System Office, UNC Salary Information Database",
+  "url": "https://uncdm.northcarolina.edu/salaries/index.php",
+  "terms": "The site states 'Employee salaries are public'; no license or reuse restriction stated.",
+  "attribution": "Source: The University of North Carolina System Office, UNC Salary Information Database.",
+  "notes": "Current quarterly snapshot only (base salary); each rerun in a new month adds that quarter's snapshot.",
+  "used": true,
+  "raw_athletics_rows": 1278,
+  "rows": 811,
+  "programs": [
+   "ncaa-196",
+   "ncaa-210",
+   "ncaa-223",
+   "ncaa-27",
+   "ncaa-457",
+   "ncaa-458",
+   "ncaa-488",
+   "ncaa-489",
+   "ncaa-490",
+   "ncaa-537",
+   "ncaa-769",
+   "ncaa-791"
+  ],
+  "years_covered": "2026-2026",
+  "unmatched_employers_top": [
+   "UNCW",
+   "UNCG",
+   "UNCA"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "id": "sc-state-salaries",
+  "state": "SC",
+  "roster": "flag",
+  "publisher": "South Carolina Department of Administration, Division of State Human Resources, State Salaries",
+  "url": "https://admin.sc.gov/transparency/state-salaries",
+  "terms": "Published under the SC Freedom of Information Act (compensation of $50,000 or more); no reuse restriction stated. The page cautions against using the data for comparisons.",
+  "attribution": "Source: South Carolina Department of Administration, State Salaries.",
+  "notes": "Current snapshot only; employees paid $50,000 or more. Titles are generic state classes with no sport, so football is set from the program's staff lists (roster_match). University totals exclude foundation-paid compensation (e.g. Clemson's head coach shows only the state-paid portion). South Carolina State is not listed.",
+  "used": true,
+  "raw_athletics_rows": 482,
+  "rows": 482,
+  "programs": [
+   "ncaa-141",
+   "ncaa-147",
+   "ncaa-149",
+   "ncaa-648"
+  ],
+  "years_covered": "2026-2026",
+  "unmatched_employers_top": [],
+  "fetched": "2026-12-16"
+ },
+ {
+  "id": "mo-um-system-salary-report",
+  "state": "MO",
+  "roster": "flag",
+  "publisher": "University of Missouri System, Employee Salary Report (MOspace institutional repository)",
+  "url": "https://mospace.umsystem.edu/handle/10355/107661",
+  "terms": "University publication in its institutional repository; no license shown on the item.",
+  "attribution": "Source: University of Missouri System, 2024-25 Salary Report (MOspace).",
+  "notes": "Only the 2024-25 report (W-2 box 5 pay for calendar 2024, plus salary rate) is used: the repository's item pages render client-side, its search/browse API is disallowed in robots.txt, so other years' file ids were not found. The PDF drops the 'ti' ligature (e.g. 'Athle cs'), so some names may be missing those letters. Titles have no sport ('AST COACH'); football is set from the program's staff lists (roster_match).",
+  "used": true,
+  "raw_athletics_rows": 251,
+  "rows": 181,
+  "programs": [
+   "ncaa-434",
+   "ncaa-435"
+  ],
+  "years_covered": "2024-2024",
+  "unmatched_employers_top": [
+   "University of Missouri-Kansas City",
+   "University of Missouri-St. Louis"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "id": "ca-uc-annual-wage",
+  "state": "CA",
+  "roster": "flag",
+  "publisher": "University of California Office of the President, UC Annual Wage",
+  "url": "https://ucannualwage.ucop.edu/wage/",
+  "terms": "Published by UC for public accountability; ucop.edu terms are general copyright notices that put no restriction on the public pay records. Student employees are redacted.",
+  "attribution": "Source: University of California Office of the President, UC Annual Wage.",
+  "notes": "UCLA, Berkeley and Davis, calendar years 2010-2025, titles containing COACH or ATH. Title codes carry no sport ('COACH AST 2'); football is set from the program's staff lists (roster_match).",
+  "used": true,
+  "raw_athletics_rows": 7589,
+  "rows": 6037,
+  "programs": [
+   "ncaa-107",
+   "ncaa-108",
+   "ncaa-110"
+  ],
+  "years_covered": "2010-2025",
+  "unmatched_employers_top": [],
+  "fetched": "2026-12-16"
+ },
+ {
+  "id": "la-ull-bor-ath3",
+  "state": "LA",
+  "roster": "flag",
+  "publisher": "University of Louisiana at Lafayette, operating budget submitted to the Board of Regents (Form BOR-ATH-3 'Intercollegiate Athletic Personnel')",
+  "url": "https://louisiana.edu/sites/default/files/2026-02/FY26%20Budget%20BOR.pdf",
+  "terms": "Public budget document; no license stated.",
+  "attribution": "Source: University of Louisiana at Lafayette, Operating Budget (Board of Regents Form BOR-ATH-3).",
+  "notes": "FY22-FY26 budget files; each has the budget year and the prior year's actual (pay_type budgeted_salary / actual_salary). Other Louisiana publics do not post BOR-ATH-3.",
+  "used": true,
+  "raw_athletics_rows": 1844,
+  "rows": 774,
+  "programs": [
+   "ncaa-671"
+  ],
+  "years_covered": "2021-2026",
+  "unmatched_employers_top": [],
+  "fetched": "2026-12-16"
+ },
+ {
+  "id": "il-uiuc-graybook",
+  "state": "IL",
+  "roster": "flag",
+  "publisher": "University of Illinois System, Board of Trustees, Gray Book (Academic and Administrative Appointments)",
+  "url": "https://www.trustees.uillinois.edu/trustees/resources/historical-files/",
+  "terms": "Public record published by the Board of Trustees; no license or restriction stated.",
+  "attribution": "Source: University of Illinois Board of Trustees, Gray Book (Urbana-Champaign, Div Intercollegiate Athletics).",
+  "notes": "Unit NU (Div Intercollegiate Athletics) page per year, 2013-14 to 2025-26; pay is the proposed salary of each job (an employee can have several). Only trustees.uillinois.edu is used (the newer front end is behind a bot challenge).",
+  "used": true,
+  "raw_athletics_rows": 2859,
+  "rows": 1803,
+  "programs": [
+   "ncaa-301"
+  ],
+  "years_covered": "2014-2026",
+  "unmatched_employers_top": [],
+  "fetched": "2026-12-16"
+ },
+ {
+  "id": "il-isu-salaries",
+  "state": "IL",
+  "publisher": "Illinois State University, Milner Library (salary files)",
+  "url": "https://guides.library.illinoisstate.edu/salaries",
+  "terms": "Public record published by the university; no restriction stated.",
+  "attribution": "Source: Illinois State University salary files (Milner Library).",
+  "notes": "FY2020-FY2026. Every rate in the file is monthly (the head football coach is $30,345 a month), so pay is the rate times contract months; hourly civil-service rates (under $100) are kept without pay.",
+  "used": true,
+  "raw_athletics_rows": 535,
+  "rows": 535,
+  "programs": [
+   "ncaa-299"
+  ],
+  "years_covered": "2020-2026",
+  "unmatched_employers_top": [],
+  "fetched": "2026-12-16"
+ },
+ {
+  "id": "il-ibhe-salary-db",
+  "state": "IL",
+  "publisher": "Illinois Board of Higher Education, Public University Salary Database",
+  "url": "https://salarysearch.ibhe.org/search.aspx",
+  "terms": "State agency publication of public data; no license stated.",
+  "attribution": "Source: Illinois Board of Higher Education, Public University Salary Database.",
+  "notes": "Title searches for Football, Coach and Strength in every year listed; rows exist only for staff the universities report as administrators or faculty, so most assistant coaches are absent.",
+  "used": true,
+  "raw_athletics_rows": 232,
+  "rows": 176,
+  "programs": [
+   "ncaa-136",
+   "ncaa-201",
+   "ncaa-301",
+   "ncaa-503"
+  ],
+  "years_covered": "2010-2026",
+  "unmatched_employers_top": [
+   "Governors State University"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "id": "tn-apsu-salaries",
+  "state": "TN",
+  "publisher": "Austin Peay State University, Human Resources (employee salary data)",
+  "url": "https://www.apsu.edu/human-resources/documents/employee-salary-data.pdf",
+  "terms": "Posted publicly by the university; no license stated.",
+  "attribution": "Source: Austin Peay State University, employee salary data.",
+  "notes": "Current snapshot only. Lines whose name or title wraps onto a second line may be missed.",
+  "used": true,
+  "raw_athletics_rows": 74,
+  "rows": 74,
+  "programs": [
+   "ncaa-43"
+  ],
+  "years_covered": "2026-2026",
+  "unmatched_employers_top": [],
+  "fetched": "2026-12-16"
+ },
+ {
+  "id": "tn-tntech-personnel-budget",
+  "state": "TN",
+  "publisher": "Tennessee Tech University Business Office, October Personnel budget",
+  "url": "https://www.tntech.edu/businessoffice/pdf/budget/Final_October_Personnel_FY2023-2024.pdf",
+  "terms": "Public budget document; no license stated.",
+  "attribution": "Source: Tennessee Technological University, October Personnel budget FY2023-24.",
+  "notes": "FY2023-24 only (other years not linked). The file has sex and ethnicity columns; they are not read. Titles are generic ('Assistant Coach 2'); the org header (601000 Football) gives the sport.",
+  "used": true,
+  "raw_athletics_rows": 50,
+  "rows": 50,
+  "programs": [
+   "ncaa-692"
+  ],
+  "years_covered": "2024-2024",
+  "unmatched_employers_top": [],
+  "fetched": "2026-12-16"
+ },
+ {
+  "id": "mi-umich-salary-disclosure",
+  "state": "MI",
+  "roster": "flag",
+  "publisher": "University of Michigan, Office of Budget & Planning, Salary Disclosure",
+  "url": "https://obp.umich.edu/wp-content/uploads/pubdata/mandatoryreports/salary_disclosure_2024.pdf",
+  "terms": "Public record published by the university; no reuse restriction stated.",
+  "attribution": "Source: University of Michigan Salary Disclosure.",
+  "notes": "2020, 2021, 2022 and 2024 reports (2023's file is gone, Deep Blue is blocked). Ann Arbor rows only; pay is the annual full-time rate.",
+  "used": true,
+  "raw_athletics_rows": 713,
+  "rows": 713,
+  "programs": [
+   "ncaa-418"
+  ],
+  "years_covered": "2020-2024",
+  "unmatched_employers_top": [],
+  "fetched": "2026-12-16"
+ },
+ {
+  "id": "mi-msu-salary-listing",
+  "state": "MI",
+  "roster": "flag",
+  "publisher": "Michigan State University Libraries, Faculty and Staff Salary Listing",
+  "url": "https://listings.lib.msu.edu/eres-open/MSUFacultyStaffSalary/",
+  "terms": "University publication; no license stated.",
+  "attribution": "Source: Michigan State University Faculty and Staff Salary Listing (MSU Libraries).",
+  "notes": "FY13-FY15 only: FY16-FY22 are anonymized and current listings need an MSU login (not attempted). Assistants are titled 'Assistant Coach-Fixed Term' with no sport (roster_match).",
+  "used": true,
+  "raw_athletics_rows": 286,
+  "rows": 286,
+  "programs": [
+   "ncaa-416"
+  ],
+  "years_covered": "2013-2015",
+  "unmatched_employers_top": [],
+  "fetched": "2026-12-16"
+ },
+ {
+  "id": "id-uidaho-salaries",
+  "state": "ID",
+  "publisher": "University of Idaho, Office of Budget and Planning (employee salaries)",
+  "url": "https://www.uidaho.edu/leadership/finance-administration/budget-planning",
+  "terms": "Public record (UI policy FSH 3490: salary information is public); no license stated.",
+  "attribution": "Source: University of Idaho, Office of Budget and Planning, employee salaries.",
+  "notes": "FY2023-FY2026 budgeted salaries. content-hub.uidaho.edu robots.txt allows /api/public/.",
+  "used": true,
+  "raw_athletics_rows": 187,
+  "rows": 187,
+  "programs": [
+   "ncaa-295"
+  ],
+  "years_covered": "2023-2026",
+  "unmatched_employers_top": [],
+  "fetched": "2026-12-16"
+ },
+ {
+  "id": "me-umaine-public-info",
+  "state": "ME",
+  "publisher": "University of Maine System, Office of Human Resources (public information document)",
+  "url": "https://www.maine.edu/human-resources/reports/",
+  "terms": "Documents 'made available on the Internet as a public service'; no restriction.",
+  "attribution": "Source: University of Maine System, Office of Human Resources, public information document.",
+  "notes": "Nov 2019, Nov 2020, Nov 2021 snapshots, University of Maine rows. 2024-2026 reports are Excel files on SharePoint, whose robots.txt disallows everything, so they are not used. Maine Maritime: nothing found.",
+  "used": true,
+  "raw_athletics_rows": 162,
+  "rows": 162,
+  "programs": [
+   "ncaa-380"
+  ],
+  "years_covered": "2019-2021",
+  "unmatched_employers_top": [],
+  "fetched": "2026-12-16"
+ },
+ {
+  "id": "nm-nmhu-salary-report",
+  "state": "NM",
+  "publisher": "New Mexico Highlands University, Salary Report",
+  "url": "https://www.nmhu.edu/wp-content/uploads/2024/11/NMHU-Salary-Report-FY25.pdf",
+  "terms": "Public record posted by the university; no restriction stated.",
+  "attribution": "Source: New Mexico Highlands University Salary Report.",
+  "notes": "FY24-FY26 (Crawl-delay 10 honoured).",
+  "used": true,
+  "raw_athletics_rows": 92,
+  "rows": 92,
+  "programs": [
+   "ncaa-8577"
+  ],
+  "years_covered": "2024-2026",
+  "unmatched_employers_top": [],
+  "fetched": "2026-12-16"
+ },
+ {
+  "id": "nm-unm-athletics-2018",
+  "state": "NM",
+  "publisher": "University of New Mexico, Office of the President (archived athletics personnel schedule)",
+  "url": "https://president.unm.edu/documents/archived-documents/athletics/2018/athletics---personnel-schedule.pdf",
+  "terms": "Public record (NMSA 14-2); no license stated.",
+  "attribution": "Source: University of New Mexico, athletics personnel schedule (2018).",
+  "notes": "Single 2018 snapshot, grouped by sport.",
+  "used": true,
+  "raw_athletics_rows": 70,
+  "rows": 70,
+  "programs": [
+   "ncaa-473"
+  ],
+  "years_covered": "2018-2018",
+  "unmatched_employers_top": [],
+  "fetched": "2026-12-16"
+ },
+ {
+  "id": "co-csupueblo-salaries",
+  "state": "CO",
+  "publisher": "Colorado State University Pueblo, Human Resources",
+  "url": "https://www.csupueblo.edu/human-resources/index.html",
+  "terms": "Public record posted by the university; no restriction stated.",
+  "attribution": "Source: Colorado State University Pueblo, Human Resources employee rosters and salaries.",
+  "notes": "2022 and 2023 rosters (full names), Oct 2025 salaries (first initial only).",
+  "used": true,
+  "raw_athletics_rows": 105,
+  "rows": 105,
+  "programs": [
+   "ncaa-2720"
+  ],
+  "years_covered": "2022-2025",
+  "unmatched_employers_top": [],
+  "fetched": "2026-12-16"
+ },
+ {
+  "id": "mn-mnsu-public-roster",
+  "state": "MN",
+  "publisher": "Minnesota State University, Mankato, HR3190 Public Information Roster (Sections A and B)",
+  "url": "https://admin.mnsu.edu/human-resources/a-to-z-human-resources-topics-and-forms/data-requests/",
+  "terms": "Public data under the Minnesota Government Data Practices Act.",
+  "attribution": "Source: Minnesota State University, Mankato, Public Information Roster.",
+  "notes": "Single snapshot effective 10/10/2024. Section A (position title, home department) joined by name to Section B (salary under the faculty job class).",
+  "used": true,
+  "raw_athletics_rows": 54,
+  "rows": 54,
+  "programs": [
+   "ncaa-383"
+  ],
+  "years_covered": "2024-2024",
+  "unmatched_employers_top": [],
+  "fetched": "2026-12-16"
+ },
+ {
+  "id": "mo-missouristate-budget",
+  "state": "MO",
+  "publisher": "Missouri State University, Financial Services, Detailed Budget Book",
+  "url": "https://www.missouristate.edu/financialservices/68369.htm",
+  "terms": "Public budget document; no restriction stated.",
+  "attribution": "Source: Missouri State University Detailed Budget Book.",
+  "notes": "FY24 and FY21 books, org 222016 FOOTBALL-MEN; there is no per-person job title. FY10-FY19 books are linked from the archive page but were not parsed.",
+  "used": true,
+  "raw_athletics_rows": 26,
+  "rows": 26,
+  "programs": [
+   "ncaa-669"
+  ],
+  "years_covered": "2021-2024",
+  "unmatched_employers_top": [],
+  "fetched": "2026-12-16"
+ },
+ {
+  "id": "tx-wtamu-budget-book",
+  "state": "TX",
+  "publisher": "West Texas A&M University, Operating Budget (Budget Book)",
+  "url": "https://www.wtamu.edu/_files/docs/about/budget/WTAMU-Operating-Budget-2026-2027.pdf",
+  "terms": "Public record (Texas budget posting); no license stated.",
+  "attribution": "Source: West Texas A&M University Operating Budget.",
+  "notes": "FY2025-FY2027 (each book shows two budget years), Football department; names only, no job titles.",
+  "used": true,
+  "raw_athletics_rows": 25,
+  "rows": 18,
+  "programs": [
+   "ncaa-767"
+  ],
+  "years_covered": "2025-2027",
+  "unmatched_employers_top": [],
+  "fetched": "2026-12-16"
+ },
+ {
+  "id": "ca-calpoly-compensation",
+  "state": "CA",
+  "roster": "require",
+  "publisher": "Cal Poly (California Polytechnic State University) Administration & Finance, State Employee Compensation Report",
+  "url": "https://afd.calpoly.edu/payroll/compensation_report/state",
+  "terms": "Public record posted by the university; no reuse restriction stated.",
+  "attribution": "Source: Cal Poly Administration & Finance, State Employee Compensation Report.",
+  "notes": "Names and fiscal-year earnings only (FY23-24 to FY25-26), no titles: only names found on Cal Poly's football staff lists are kept, so a namesake elsewhere on campus could be included.",
+  "used": true,
+  "raw_athletics_rows": 12141,
+  "rows": 6,
+  "programs": [
+   "ncaa-90"
+  ],
+  "years_covered": "2024-2026",
+  "unmatched_employers_top": [
+   "(not on the program's football staff lists)"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "id": "pa-temple-right-to-know",
+  "state": "PA",
+  "roster": "flag",
+  "publisher": "Temple University, Finance, Right to Know (highest-paid non-officers)",
+  "url": "https://finance.temple.edu/finance/right-know",
+  "terms": "Statutory Right-to-Know disclosure (24 P.S. 67.1503); no restriction stated.",
+  "attribution": "Source: Temple University, Right-to-Know top 200 non-officer salaries.",
+  "notes": "Calendar 2023 and 2024 lists (top 200 only, so lower-paid assistants are missing).",
+  "used": true,
+  "raw_athletics_rows": 11,
+  "rows": 11,
+  "programs": [
+   "ncaa-690"
+  ],
+  "years_covered": "2023-2024",
+  "unmatched_employers_top": [],
   "fetched": "2026-12-16"
  }
 ]
