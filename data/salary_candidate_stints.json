@@ -1,34 +1,5 @@
 [
  {
-  "personId": "p-ryan-lusby",
-  "personName": "Ryan Lusby",
-  "orgId": "ncaa-8411",
-  "programId": "ncaa-8411",
-  "employer": "University of Arkansas at Monticello",
-  "state": "AR",
-  "payrollName": "R. K. Lusby",
-  "nameMatch": "initial",
-  "startYear": 2022,
-  "endYear": 2022,
-  "titles": [
-   "Assistant Football Coach"
-  ],
-  "football": true,
-  "basis": "dates_for_undated_stint",
-  "flag": "from_public_record",
-  "sources": [
-   {
-    "type": "public_salary_record",
-    "url": "https://adhe.edu/File/UAM%20FY23.pdf",
-    "year": 2023,
-    "season": 2022,
-    "sourceId": "ar-adhe-budgets",
-    "title": "Assistant Football Coach",
-    "yearBasis": "fiscal"
-   }
-  ]
- },
- {
   "personId": "p-matt-beecher",
   "personName": "Matt Beecher",
   "orgId": "juco-snow",
@@ -72,64 +43,6 @@
     "season": 2024,
     "sourceId": "ut-transparent-utah-v2",
     "title": "Football Tryout Camp",
-    "yearBasis": "fiscal"
-   }
-  ]
- },
- {
-  "personId": "p-michael-dixon",
-  "personName": "Michael Dixon",
-  "orgId": "juco-snow",
-  "programId": "juco-snow",
-  "employer": "Snow College",
-  "state": "UT",
-  "payrollName": "Michael Dixon",
-  "nameMatch": "exact",
-  "startYear": 2024,
-  "endYear": 2024,
-  "titles": [
-   "Assistant Coach - Football"
-  ],
-  "football": true,
-  "basis": "extends_known_stint",
-  "flag": "from_public_record",
-  "sources": [
-   {
-    "type": "public_salary_record",
-    "url": "https://transparent.utah.gov/",
-    "year": 2025,
-    "season": 2024,
-    "sourceId": "ut-transparent-utah-v2",
-    "title": "Assistant Coach - Football",
-    "yearBasis": "fiscal"
-   }
-  ]
- },
- {
-  "personId": "p-colby-hyder",
-  "personName": "Colby Hyder",
-  "orgId": "juco-snow",
-  "programId": "juco-snow",
-  "employer": "Snow College",
-  "state": "UT",
-  "payrollName": "Colby Hyder",
-  "nameMatch": "exact",
-  "startYear": 2024,
-  "endYear": 2024,
-  "titles": [
-   "Assistant Football Coach"
-  ],
-  "football": true,
-  "basis": "extends_known_stint",
-  "flag": "from_public_record",
-  "sources": [
-   {
-    "type": "public_salary_record",
-    "url": "https://transparent.utah.gov/",
-    "year": 2025,
-    "season": 2024,
-    "sourceId": "ut-transparent-utah-v2",
-    "title": "Assistant Football Coach",
     "yearBasis": "fiscal"
    }
   ]
@@ -431,35 +344,6 @@
   ]
  },
  {
-  "personId": "p-tony-davis",
-  "personName": "Tony Davis",
-  "orgId": "ncaa-1004",
-  "programId": "ncaa-1004",
-  "employer": "University of Central Arkansas",
-  "state": "AR",
-  "payrollName": "Tony Davis",
-  "nameMatch": "exact",
-  "startYear": 2022,
-  "endYear": 2022,
-  "titles": [
-   "Assistant Coach Football"
-  ],
-  "football": true,
-  "basis": "extends_known_stint",
-  "flag": "from_public_record",
-  "sources": [
-   {
-    "type": "public_salary_record",
-    "url": "https://adhe.edu/File/UCA%20FY23.pdf",
-    "year": 2023,
-    "season": 2022,
-    "sourceId": "ar-adhe-budgets",
-    "title": "Assistant Coach Football",
-    "yearBasis": "fiscal"
-   }
-  ]
- },
- {
   "personId": "p-joseph-smith",
   "personName": "Joseph Smith",
   "orgId": "ncaa-197",
@@ -713,35 +597,6 @@
     "season": 2026,
     "sourceId": "ne-budgeted-employees",
     "title": "Assoc Dir of FB Strength & Conditioning",
-    "yearBasis": "fiscal"
-   }
-  ]
- },
- {
-  "personId": "p-ryan-petrasek",
-  "personName": "Ryan Petrasek",
-  "orgId": "ncaa-13",
-  "programId": "ncaa-13",
-  "employer": "ALBANY STATE UNIVERSITY",
-  "state": "GA",
-  "payrollName": "Ryan Alexander Petrasek",
-  "nameMatch": "exact",
-  "startYear": 2024,
-  "endYear": 2024,
-  "titles": [
-   "ATHLETICS PROFESSIONAL"
-  ],
-  "football": false,
-  "basis": "extends_known_stint",
-  "flag": "from_public_record",
-  "sources": [
-   {
-    "type": "public_salary_record",
-    "url": "https://open.ga.gov/download.html",
-    "year": 2025,
-    "season": 2024,
-    "sourceId": "ga-open-georgia",
-    "title": "ATHLETICS PROFESSIONAL",
     "yearBasis": "fiscal"
    }
   ]
@@ -1172,53 +1027,6 @@
   ]
  },
  {
-  "personId": "p-philip-hamilton",
-  "personName": "Philip Hamilton",
-  "orgId": "ncaa-143",
-  "programId": "ncaa-143",
-  "employer": "Pennsylvania Western University, Clarion",
-  "state": "PA",
-  "payrollName": "Philip Hamilton",
-  "nameMatch": "exact",
-  "startYear": 2016,
-  "endYear": 2018,
-  "titles": [
-   "Football Assistant Coach"
-  ],
-  "football": true,
-  "basis": "dates_for_undated_stint",
-  "flag": "from_public_record",
-  "sources": [
-   {
-    "type": "public_salary_record",
-    "url": "https://pennwatch.pa.gov/Employees/Salaries",
-    "year": 2016,
-    "season": 2016,
-    "sourceId": "pa-pennwatch-passhe",
-    "title": "Football Assistant Coach",
-    "yearBasis": "snapshot"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://pennwatch.pa.gov/Employees/Salaries",
-    "year": 2017,
-    "season": 2017,
-    "sourceId": "pa-pennwatch-passhe",
-    "title": "Football Assistant Coach",
-    "yearBasis": "snapshot"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://pennwatch.pa.gov/Employees/Salaries",
-    "year": 2018,
-    "season": 2018,
-    "sourceId": "pa-pennwatch-passhe",
-    "title": "Football Assistant Coach",
-    "yearBasis": "snapshot"
-   }
-  ]
- },
- {
   "personId": "p-corey-barlow",
   "personName": "Corey Barlow",
   "orgId": "ncaa-237",
@@ -1346,44 +1154,6 @@
  {
   "personId": "p-charles-huff",
   "personName": "Charles Huff",
-  "orgId": "ncaa-13",
-  "programId": "ncaa-13",
-  "employer": "ALBANY STATE UNIVERSITY",
-  "state": "GA",
-  "payrollName": "Charles Huff",
-  "nameMatch": "exact",
-  "startYear": 2015,
-  "endYear": 2016,
-  "titles": [
-   "ATHLETICS PROFESSIONAL"
-  ],
-  "football": false,
-  "basis": "dates_for_undated_stint",
-  "flag": "from_public_record",
-  "sources": [
-   {
-    "type": "public_salary_record",
-    "url": "https://open.ga.gov/download.html",
-    "year": 2016,
-    "season": 2015,
-    "sourceId": "ga-open-georgia",
-    "title": "ATHLETICS PROFESSIONAL",
-    "yearBasis": "fiscal"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://open.ga.gov/download.html",
-    "year": 2017,
-    "season": 2016,
-    "sourceId": "ga-open-georgia",
-    "title": "ATHLETICS PROFESSIONAL",
-    "yearBasis": "fiscal"
-   }
-  ]
- },
- {
-  "personId": "p-charles-huff",
-  "personName": "Charles Huff",
   "orgId": "ncaa-237",
   "programId": "ncaa-237",
   "employer": "FORT VALLEY STATE UNIVERSITY",
@@ -1492,35 +1262,6 @@
     "season": 2023,
     "sourceId": "ga-open-georgia",
     "title": "ATHLETICS PROFESSIONAL",
-    "yearBasis": "fiscal"
-   }
-  ]
- },
- {
-  "personId": "p-taurean-smith",
-  "personName": "Taurean Smith",
-  "orgId": "ncaa-237",
-  "programId": "ncaa-237",
-  "employer": "FORT VALLEY STATE UNIVERSITY",
-  "state": "GA",
-  "payrollName": "Taurean Smith",
-  "nameMatch": "exact",
-  "startYear": 2024,
-  "endYear": 2024,
-  "titles": [
-   "ASSISTANT COACH"
-  ],
-  "football": false,
-  "basis": "extends_known_stint",
-  "flag": "from_public_record",
-  "sources": [
-   {
-    "type": "public_salary_record",
-    "url": "https://open.ga.gov/download.html",
-    "year": 2025,
-    "season": 2024,
-    "sourceId": "ga-open-georgia",
-    "title": "ASSISTANT COACH",
     "yearBasis": "fiscal"
    }
   ]
@@ -1901,53 +1642,6 @@
   ]
  },
  {
-  "personId": "p-tim-mcfarlin",
-  "personName": "Tim McFarlin",
-  "orgId": "ncaa-255",
-  "programId": "ncaa-255",
-  "employer": "GEORGIA INSTITUTE OF TECHNOLOGY",
-  "state": "GA",
-  "payrollName": "Tim McFarlin",
-  "nameMatch": "exact",
-  "startYear": 2022,
-  "endYear": 2024,
-  "titles": [
-   "ATHLETICS PROFESSIONAL"
-  ],
-  "football": false,
-  "basis": "extends_known_stint",
-  "flag": "from_public_record",
-  "sources": [
-   {
-    "type": "public_salary_record",
-    "url": "https://open.ga.gov/download.html",
-    "year": 2023,
-    "season": 2022,
-    "sourceId": "ga-open-georgia",
-    "title": "ATHLETICS PROFESSIONAL",
-    "yearBasis": "fiscal"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://open.ga.gov/download.html",
-    "year": 2024,
-    "season": 2023,
-    "sourceId": "ga-open-georgia",
-    "title": "ATHLETICS PROFESSIONAL",
-    "yearBasis": "fiscal"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://open.ga.gov/download.html",
-    "year": 2025,
-    "season": 2024,
-    "sourceId": "ga-open-georgia",
-    "title": "ATHLETICS PROFESSIONAL",
-    "yearBasis": "fiscal"
-   }
-  ]
- },
- {
   "personId": "p-liam-klein",
   "personName": "Liam Klein",
   "orgId": "ncaa-1157",
@@ -2151,44 +1845,6 @@
     "season": 2011,
     "sourceId": "il-ibhe-salary-db",
     "title": "Assistant Football Coach",
-    "yearBasis": "fiscal"
-   }
-  ]
- },
- {
-  "personId": "p-jeff-burrow",
-  "personName": "Jeff Burrow",
-  "orgId": "ncaa-2678",
-  "programId": "ncaa-2678",
-  "employer": "University of Arkansas at Pine Bluff",
-  "state": "AR",
-  "payrollName": "Jeffery Burrow",
-  "nameMatch": "nickname",
-  "startYear": 2023,
-  "endYear": 2024,
-  "titles": [
-   "Assistant Coach"
-  ],
-  "football": true,
-  "basis": "extends_known_stint",
-  "flag": "from_public_record",
-  "sources": [
-   {
-    "type": "public_salary_record",
-    "url": "https://adhe.edu/File/UAPB%20FY24.pdf",
-    "year": 2024,
-    "season": 2023,
-    "sourceId": "ar-adhe-budgets",
-    "title": "Assistant Coach",
-    "yearBasis": "fiscal"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://adhe.edu/File/UAPB%20FY25.pdf",
-    "year": 2025,
-    "season": 2024,
-    "sourceId": "ar-adhe-budgets",
-    "title": "Assistant Coach",
     "yearBasis": "fiscal"
    }
   ]
@@ -2733,42 +2389,15 @@
   "state": "AR",
   "payrollName": "S. Wright",
   "nameMatch": "initial",
-  "startYear": 2022,
+  "startYear": 2025,
   "endYear": 2025,
   "titles": [
    "Assistant Football Coach"
   ],
   "football": true,
-  "basis": "dates_for_undated_stint",
+  "basis": "extends_known_stint",
   "flag": "from_public_record",
   "sources": [
-   {
-    "type": "public_salary_record",
-    "url": "https://adhe.edu/File/UAM%20FY23.pdf",
-    "year": 2023,
-    "season": 2022,
-    "sourceId": "ar-adhe-budgets",
-    "title": "Assistant Football Coach",
-    "yearBasis": "fiscal"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://adhe.edu/File/UAM%20FY24.pdf",
-    "year": 2024,
-    "season": 2023,
-    "sourceId": "ar-adhe-budgets",
-    "title": "Assistant Football Coach",
-    "yearBasis": "fiscal"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://adhe.edu/File/UAM%20FY25.pdf",
-    "year": 2025,
-    "season": 2024,
-    "sourceId": "ar-adhe-budgets",
-    "title": "Assistant Football Coach",
-    "yearBasis": "fiscal"
-   },
    {
     "type": "public_salary_record",
     "url": "https://adhe.edu/File/UAM%20FY26.pdf",
@@ -3181,198 +2810,6 @@
   ]
  },
  {
-  "personId": "p-patrick-doherty",
-  "personName": "Patrick Doherty",
-  "orgId": "ncaa-31",
-  "programId": "ncaa-31",
-  "employer": "University of Arkansas, Fayetteville",
-  "state": "AR",
-  "payrollName": "Patrick Michael Doherty",
-  "nameMatch": "exact",
-  "startYear": 2022,
-  "endYear": 2023,
-  "titles": [
-   "Sr. Project/Program Director (Exempt)"
-  ],
-  "football": true,
-  "basis": "extends_known_stint",
-  "flag": "from_public_record",
-  "sources": [
-   {
-    "type": "public_salary_record",
-    "url": "https://adhe.edu/File/UAF%20FY23.pdf",
-    "year": 2023,
-    "season": 2022,
-    "sourceId": "ar-adhe-budgets",
-    "title": "Sr. Project/Program Director (Exempt)",
-    "yearBasis": "fiscal"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://adhe.edu/File/UAF%20FY24.pdf",
-    "year": 2024,
-    "season": 2023,
-    "sourceId": "ar-adhe-budgets",
-    "title": "Sr. Project/Program Director (Exempt)",
-    "yearBasis": "fiscal"
-   }
-  ]
- },
- {
-  "personId": "p-amanda-gilpin",
-  "personName": "Amanda Gilpin",
-  "orgId": "ncaa-31",
-  "programId": "ncaa-31",
-  "employer": "University of Arkansas, Fayetteville",
-  "state": "AR",
-  "payrollName": "Amanda Clara Gilpin",
-  "nameMatch": "exact",
-  "startYear": 2022,
-  "endYear": 2023,
-  "titles": [
-   "Project/Program Specialist",
-   "Director of Football Operations"
-  ],
-  "football": true,
-  "basis": "extends_known_stint",
-  "flag": "from_public_record",
-  "sources": [
-   {
-    "type": "public_salary_record",
-    "url": "https://adhe.edu/File/UAF%20FY23.pdf",
-    "year": 2023,
-    "season": 2022,
-    "sourceId": "ar-adhe-budgets",
-    "title": "Project/Program Specialist",
-    "yearBasis": "fiscal"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://adhe.edu/File/UAF%20FY24.pdf",
-    "year": 2024,
-    "season": 2023,
-    "sourceId": "ar-adhe-budgets",
-    "title": "Director of Football Operations",
-    "yearBasis": "fiscal"
-   }
-  ]
- },
- {
-  "personId": "p-izzy-dunn",
-  "personName": "Izzy Dunn",
-  "orgId": "ncaa-31",
-  "programId": "ncaa-31",
-  "employer": "University of Arkansas, Fayetteville",
-  "state": "AR",
-  "payrollName": "Izzy Dunn",
-  "nameMatch": "exact",
-  "startYear": 2023,
-  "endYear": 2024,
-  "titles": [
-   "Administrative Specialist III",
-   "Associate for Football Administration"
-  ],
-  "football": true,
-  "basis": "extends_known_stint",
-  "flag": "from_public_record",
-  "sources": [
-   {
-    "type": "public_salary_record",
-    "url": "https://adhe.edu/File/UAF%20FY24.pdf",
-    "year": 2024,
-    "season": 2023,
-    "sourceId": "ar-adhe-budgets",
-    "title": "Administrative Specialist III",
-    "yearBasis": "fiscal"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://adhe.edu/File/UAF%20FY25.pdf",
-    "year": 2025,
-    "season": 2024,
-    "sourceId": "ar-adhe-budgets",
-    "title": "Associate for Football Administration",
-    "yearBasis": "fiscal"
-   }
-  ]
- },
- {
-  "personId": "p-danny-wheeler",
-  "personName": "Danny Wheeler",
-  "orgId": "ncaa-31",
-  "programId": "ncaa-31",
-  "employer": "University of Arkansas, Fayetteville",
-  "state": "AR",
-  "payrollName": "Danny Verdun Wheeler",
-  "nameMatch": "exact",
-  "startYear": 2022,
-  "endYear": 2023,
-  "titles": [
-   "Student Development Specialist"
-  ],
-  "football": true,
-  "basis": "extends_known_stint",
-  "flag": "from_public_record",
-  "sources": [
-   {
-    "type": "public_salary_record",
-    "url": "https://adhe.edu/File/UAF%20FY23.pdf",
-    "year": 2023,
-    "season": 2022,
-    "sourceId": "ar-adhe-budgets",
-    "title": "Student Development Specialist",
-    "yearBasis": "fiscal"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://adhe.edu/File/UAF%20FY24.pdf",
-    "year": 2024,
-    "season": 2023,
-    "sourceId": "ar-adhe-budgets",
-    "title": "Student Development Specialist",
-    "yearBasis": "fiscal"
-   }
-  ]
- },
- {
-  "personId": "p-neil-harrell",
-  "personName": "Neil Harrell",
-  "orgId": "ncaa-31",
-  "programId": "ncaa-31",
-  "employer": "University of Arkansas, Fayetteville",
-  "state": "AR",
-  "payrollName": "Neil Harrell",
-  "nameMatch": "exact",
-  "startYear": 2023,
-  "endYear": 2024,
-  "titles": [
-   "Student Development Specialist"
-  ],
-  "football": true,
-  "basis": "extends_known_stint",
-  "flag": "from_public_record",
-  "sources": [
-   {
-    "type": "public_salary_record",
-    "url": "https://adhe.edu/File/UAF%20FY24.pdf",
-    "year": 2024,
-    "season": 2023,
-    "sourceId": "ar-adhe-budgets",
-    "title": "Student Development Specialist",
-    "yearBasis": "fiscal"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://adhe.edu/File/UAF%20FY25.pdf",
-    "year": 2025,
-    "season": 2024,
-    "sourceId": "ar-adhe-budgets",
-    "title": "Student Development Specialist",
-    "yearBasis": "fiscal"
-   }
-  ]
- },
- {
   "personId": "p-kyle-hazell",
   "personName": "Kyle Hazell",
   "orgId": "ncaa-164",
@@ -3398,53 +2835,6 @@
     "sourceId": "ct-openpayroll",
     "title": "Specialist IA",
     "yearBasis": "calendar"
-   }
-  ]
- },
- {
-  "personId": "p-drew-heitland",
-  "personName": "Drew Heitland",
-  "orgId": "ncaa-312",
-  "programId": "ncaa-312",
-  "employer": "UNIVERSITY OF IOWA",
-  "state": "IA",
-  "payrollName": "Drew M Heitland",
-  "nameMatch": "exact",
-  "startYear": 2022,
-  "endYear": 2024,
-  "titles": [
-   "ASSISTANT COACH"
-  ],
-  "football": false,
-  "basis": "extends_known_stint",
-  "flag": "from_public_record",
-  "sources": [
-   {
-    "type": "public_salary_record",
-    "url": "https://data.iowa.gov/catalog/dataset/1001",
-    "year": 2023,
-    "season": 2022,
-    "sourceId": "ia-salary-book",
-    "title": "ASSISTANT COACH",
-    "yearBasis": "fiscal"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://data.iowa.gov/catalog/dataset/1001",
-    "year": 2024,
-    "season": 2023,
-    "sourceId": "ia-salary-book",
-    "title": "ASSISTANT COACH",
-    "yearBasis": "fiscal"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://data.iowa.gov/catalog/dataset/1001",
-    "year": 2025,
-    "season": 2024,
-    "sourceId": "ia-salary-book",
-    "title": "ASSISTANT COACH",
-    "yearBasis": "fiscal"
    }
   ]
  },
@@ -3825,35 +3215,6 @@
   ]
  },
  {
-  "personId": "p-tyrone-young-kentucky-wesleyan",
-  "personName": "Tyrone Young",
-  "orgId": "ncaa-360",
-  "programId": "ncaa-360",
-  "employer": "Lock Haven University of Pennsylvania",
-  "state": "PA",
-  "payrollName": "Tyrone Young",
-  "nameMatch": "exact",
-  "startYear": 2017,
-  "endYear": 2017,
-  "titles": [
-   "Assistant Football Coach"
-  ],
-  "football": true,
-  "basis": "dates_for_undated_stint",
-  "flag": "from_public_record",
-  "sources": [
-   {
-    "type": "public_salary_record",
-    "url": "https://pennwatch.pa.gov/Employees/Salaries",
-    "year": 2017,
-    "season": 2017,
-    "sourceId": "pa-pennwatch-passhe",
-    "title": "Assistant Football Coach",
-    "yearBasis": "snapshot"
-   }
-  ]
- },
- {
   "personId": "p-kalama-kaluhiokalani",
   "personName": "Kalama Kaluhiokalani",
   "orgId": "ncaa-30095",
@@ -3922,7 +3283,7 @@
   "payrollName": "Marcel Quarterman",
   "nameMatch": "exact",
   "startYear": 2016,
-  "endYear": 2024,
+  "endYear": 2017,
   "titles": [
    "FT Asst Coach Football"
   ],
@@ -3944,69 +3305,6 @@
     "url": "https://pennwatch.pa.gov/Employees/Salaries",
     "year": 2017,
     "season": 2017,
-    "sourceId": "pa-pennwatch-passhe",
-    "title": "FT Asst Coach Football",
-    "yearBasis": "snapshot"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://pennwatch.pa.gov/Employees/Salaries",
-    "year": 2018,
-    "season": 2018,
-    "sourceId": "pa-pennwatch-passhe",
-    "title": "FT Asst Coach Football",
-    "yearBasis": "snapshot"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://pennwatch.pa.gov/Employees/Salaries",
-    "year": 2019,
-    "season": 2019,
-    "sourceId": "pa-pennwatch-passhe",
-    "title": "FT Asst Coach Football",
-    "yearBasis": "snapshot"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://pennwatch.pa.gov/Employees/Salaries",
-    "year": 2020,
-    "season": 2020,
-    "sourceId": "pa-pennwatch-passhe",
-    "title": "FT Asst Coach Football",
-    "yearBasis": "snapshot"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://pennwatch.pa.gov/Employees/Salaries",
-    "year": 2021,
-    "season": 2021,
-    "sourceId": "pa-pennwatch-passhe",
-    "title": "FT Asst Coach Football",
-    "yearBasis": "snapshot"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://pennwatch.pa.gov/Employees/Salaries",
-    "year": 2022,
-    "season": 2022,
-    "sourceId": "pa-pennwatch-passhe",
-    "title": "FT Asst Coach Football",
-    "yearBasis": "snapshot"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://pennwatch.pa.gov/Employees/Salaries",
-    "year": 2023,
-    "season": 2023,
-    "sourceId": "pa-pennwatch-passhe",
-    "title": "FT Asst Coach Football",
-    "yearBasis": "snapshot"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://pennwatch.pa.gov/Employees/Salaries",
-    "year": 2024,
-    "season": 2024,
     "sourceId": "pa-pennwatch-passhe",
     "title": "FT Asst Coach Football",
     "yearBasis": "snapshot"
@@ -4039,35 +3337,6 @@
     "sourceId": "pa-pennwatch-passhe",
     "title": "Non Credit Lecturer - Football Camp",
     "yearBasis": "snapshot"
-   }
-  ]
- },
- {
-  "personId": "p-john-roberts",
-  "personName": "John Roberts",
-  "orgId": "ncaa-632",
-  "programId": "ncaa-632",
-  "employer": "SAVANNAH STATE UNIVERSITY",
-  "state": "GA",
-  "payrollName": "John Roberts",
-  "nameMatch": "exact",
-  "startYear": 2022,
-  "endYear": 2022,
-  "titles": [
-   "ASSISTANT COACH"
-  ],
-  "football": false,
-  "basis": "dates_for_undated_stint",
-  "flag": "from_public_record",
-  "sources": [
-   {
-    "type": "public_salary_record",
-    "url": "https://open.ga.gov/download.html",
-    "year": 2023,
-    "season": 2022,
-    "sourceId": "ga-open-georgia",
-    "title": "ASSISTANT COACH",
-    "yearBasis": "fiscal"
    }
   ]
  },
@@ -4369,73 +3638,6 @@
     "season": 2024,
     "sourceId": "ga-open-georgia",
     "title": "COACH",
-    "yearBasis": "fiscal"
-   }
-  ]
- },
- {
-  "personId": "p-david-castillo",
-  "personName": "David Castillo",
-  "orgId": "ncaa-197",
-  "programId": "ncaa-197",
-  "employer": "East Stroudsburg University of Pennsylvania",
-  "state": "PA",
-  "payrollName": "David Castillo",
-  "nameMatch": "exact",
-  "startYear": 2018,
-  "endYear": 2018,
-  "titles": [
-   "Asst Football Coach"
-  ],
-  "football": true,
-  "basis": "dates_for_undated_stint",
-  "flag": "from_public_record",
-  "sources": [
-   {
-    "type": "public_salary_record",
-    "url": "https://pennwatch.pa.gov/Employees/Salaries",
-    "year": 2018,
-    "season": 2018,
-    "sourceId": "pa-pennwatch-passhe",
-    "title": "Asst Football Coach",
-    "yearBasis": "snapshot"
-   }
-  ]
- },
- {
-  "personId": "p-joe-battaglia",
-  "personName": "Joe Battaglia",
-  "orgId": "ncaa-255",
-  "programId": "ncaa-255",
-  "employer": "GEORGIA INSTITUTE OF TECHNOLOGY",
-  "state": "GA",
-  "payrollName": "Joseph P Battaglia",
-  "nameMatch": "nickname",
-  "startYear": 2018,
-  "endYear": 2019,
-  "titles": [
-   "ATHLETICS PROFESSIONAL"
-  ],
-  "football": false,
-  "basis": "dates_for_undated_stint",
-  "flag": "from_public_record",
-  "sources": [
-   {
-    "type": "public_salary_record",
-    "url": "https://open.ga.gov/download.html",
-    "year": 2019,
-    "season": 2018,
-    "sourceId": "ga-open-georgia",
-    "title": "ATHLETICS PROFESSIONAL",
-    "yearBasis": "fiscal"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://open.ga.gov/download.html",
-    "year": 2020,
-    "season": 2019,
-    "sourceId": "ga-open-georgia",
-    "title": "ATHLETICS PROFESSIONAL",
     "yearBasis": "fiscal"
    }
   ]
@@ -4897,54 +4099,6 @@
     "season": 2022,
     "sourceId": "ut-transparent-utah-v2",
     "title": "Football Camp Coach",
-    "yearBasis": "fiscal"
-   }
-  ]
- },
- {
-  "personId": "p-donovan-jackson",
-  "personName": "Donovan Jackson",
-  "orgId": "ncaa-632",
-  "programId": "ncaa-632",
-  "employer": "SAVANNAH STATE UNIVERSITY",
-  "state": "GA",
-  "payrollName": "Donovan Lorenzo Jackson",
-  "nameMatch": "exact",
-  "startYear": 2014,
-  "endYear": 2016,
-  "titles": [
-   "COACH",
-   "ASSISTANT COACH"
-  ],
-  "football": false,
-  "basis": "dates_for_undated_stint",
-  "flag": "from_public_record",
-  "sources": [
-   {
-    "type": "public_salary_record",
-    "url": "https://open.ga.gov/download.html",
-    "year": 2015,
-    "season": 2014,
-    "sourceId": "ga-open-georgia",
-    "title": "COACH",
-    "yearBasis": "fiscal"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://open.ga.gov/download.html",
-    "year": 2016,
-    "season": 2015,
-    "sourceId": "ga-open-georgia",
-    "title": "COACH",
-    "yearBasis": "fiscal"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://open.ga.gov/download.html",
-    "year": 2017,
-    "season": 2016,
-    "sourceId": "ga-open-georgia",
-    "title": "ASSISTANT COACH",
     "yearBasis": "fiscal"
    }
   ]
@@ -6111,35 +5265,6 @@
   ]
  },
  {
-  "personId": "p-tylan-martin",
-  "personName": "Tylan Martin",
-  "orgId": "ncaa-766",
-  "programId": "ncaa-766",
-  "employer": "UNIVERSITY OF WEST GEORGIA",
-  "state": "GA",
-  "payrollName": "Tylan Grant Martin",
-  "nameMatch": "exact",
-  "startYear": 2019,
-  "endYear": 2019,
-  "titles": [
-   "COACH (HOURLY)"
-  ],
-  "football": false,
-  "basis": "dates_for_undated_stint",
-  "flag": "from_public_record",
-  "sources": [
-   {
-    "type": "public_salary_record",
-    "url": "https://open.ga.gov/download.html",
-    "year": 2020,
-    "season": 2019,
-    "sourceId": "ga-open-georgia",
-    "title": "COACH (HOURLY)",
-    "yearBasis": "fiscal"
-   }
-  ]
- },
- {
   "personId": "p-nick-meyer",
   "personName": "Nick Meyer",
   "orgId": "ncaa-299",
@@ -6234,63 +5359,6 @@
   ]
  },
  {
-  "personId": "p-bryan-mccann",
-  "personName": "Bryan McCann",
-  "orgId": "ncaa-656",
-  "programId": "ncaa-656",
-  "employer": "U Mass Dartmouth",
-  "state": "MA",
-  "payrollName": "Bryan McCann",
-  "nameMatch": "exact",
-  "startYear": 2022,
-  "endYear": 2024,
-  "titles": [
-   "Asst. Dir Football Ops & Intra",
-   "Asst Football Coach/Intra Coor"
-  ],
-  "football": true,
-  "basis": "extends_known_stint",
-  "flag": "from_public_record",
-  "sources": [
-   {
-    "type": "public_salary_record",
-    "url": "https://cthru.data.socrata.com/d/9ttk-7vz6",
-    "year": 2022,
-    "season": 2022,
-    "sourceId": "ma-cthru",
-    "title": "Asst. Dir Football Ops & Intra",
-    "yearBasis": "calendar"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://cthru.data.socrata.com/d/9ttk-7vz6",
-    "year": 2023,
-    "season": 2023,
-    "sourceId": "ma-cthru",
-    "title": "Asst. Dir Football Ops & Intra",
-    "yearBasis": "calendar"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://cthru.data.socrata.com/d/9ttk-7vz6",
-    "year": 2023,
-    "season": 2023,
-    "sourceId": "ma-cthru",
-    "title": "Asst Football Coach/Intra Coor",
-    "yearBasis": "calendar"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://cthru.data.socrata.com/d/9ttk-7vz6",
-    "year": 2024,
-    "season": 2024,
-    "sourceId": "ma-cthru",
-    "title": "Asst Football Coach/Intra Coor",
-    "yearBasis": "calendar"
-   }
-  ]
- },
- {
   "personId": "p-dave-havens",
   "personName": "Dave Havens",
   "orgId": "ncaa-658",
@@ -6316,35 +5384,6 @@
     "sourceId": "ct-openpayroll",
     "title": "SUCoachPT",
     "yearBasis": "calendar"
-   }
-  ]
- },
- {
-  "personId": "p-jack-nelson",
-  "personName": "Jack Nelson",
-  "orgId": "ncaa-667",
-  "programId": "ncaa-667",
-  "employer": "Southern Utah University",
-  "state": "UT",
-  "payrollName": "Jack Nelson",
-  "nameMatch": "exact",
-  "startYear": 2024,
-  "endYear": 2024,
-  "titles": [
-   "Wide Receiver Coach"
-  ],
-  "football": true,
-  "basis": "extends_known_stint",
-  "flag": "from_public_record",
-  "sources": [
-   {
-    "type": "public_salary_record",
-    "url": "https://transparent.utah.gov/",
-    "year": 2025,
-    "season": 2024,
-    "sourceId": "ut-transparent-utah-v2",
-    "title": "Wide Receiver Coach",
-    "yearBasis": "fiscal"
    }
   ]
  },
@@ -6382,35 +5421,6 @@
     "season": 2022,
     "sourceId": "ut-transparent-utah-v2",
     "title": "Assistant Coach Football",
-    "yearBasis": "fiscal"
-   }
-  ]
- },
- {
-  "personId": "p-nick-rosser",
-  "personName": "Nick Rosser",
-  "orgId": "ncaa-667",
-  "programId": "ncaa-667",
-  "employer": "Southern Utah University",
-  "state": "UT",
-  "payrollName": "Nicholas Rosser",
-  "nameMatch": "nickname",
-  "startYear": 2024,
-  "endYear": 2024,
-  "titles": [
-   "Cornerbacks Coach"
-  ],
-  "football": true,
-  "basis": "extends_known_stint",
-  "flag": "from_public_record",
-  "sources": [
-   {
-    "type": "public_salary_record",
-    "url": "https://transparent.utah.gov/",
-    "year": 2025,
-    "season": 2024,
-    "sourceId": "ut-transparent-utah-v2",
-    "title": "Cornerbacks Coach",
     "yearBasis": "fiscal"
    }
   ]
@@ -7096,53 +6106,6 @@
   ]
  },
  {
-  "personId": "p-brice-carlson",
-  "personName": "Brice Carlson",
-  "orgId": "ncaa-766",
-  "programId": "ncaa-766",
-  "employer": "UNIVERSITY OF WEST GEORGIA",
-  "state": "GA",
-  "payrollName": "Brice Carlson",
-  "nameMatch": "exact",
-  "startYear": 2021,
-  "endYear": 2023,
-  "titles": [
-   "COACH"
-  ],
-  "football": false,
-  "basis": "dates_for_undated_stint",
-  "flag": "from_public_record",
-  "sources": [
-   {
-    "type": "public_salary_record",
-    "url": "https://open.ga.gov/download.html",
-    "year": 2022,
-    "season": 2021,
-    "sourceId": "ga-open-georgia",
-    "title": "COACH",
-    "yearBasis": "fiscal"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://open.ga.gov/download.html",
-    "year": 2023,
-    "season": 2022,
-    "sourceId": "ga-open-georgia",
-    "title": "COACH",
-    "yearBasis": "fiscal"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://open.ga.gov/download.html",
-    "year": 2024,
-    "season": 2023,
-    "sourceId": "ga-open-georgia",
-    "title": "COACH",
-    "yearBasis": "fiscal"
-   }
-  ]
- },
- {
   "personId": "p-bob-shoop",
   "personName": "Bob Shoop",
   "orgId": "ncaa-418",
@@ -7168,44 +6131,6 @@
     "sourceId": "mi-umich-salary-disclosure",
     "title": "Asst Football Coach",
     "yearBasis": "snapshot"
-   }
-  ]
- },
- {
-  "personId": "p-marcus-thomas",
-  "personName": "Marcus Thomas",
-  "orgId": "ncaa-110",
-  "programId": "ncaa-110",
-  "employer": "University of California, Los Angeles",
-  "state": "CA",
-  "payrollName": "Marcus Thomas",
-  "nameMatch": "exact",
-  "startYear": 2024,
-  "endYear": 2025,
-  "titles": [
-   "COACH AST 3"
-  ],
-  "football": true,
-  "basis": "extends_known_stint",
-  "flag": "from_public_record",
-  "sources": [
-   {
-    "type": "public_salary_record",
-    "url": "https://ucannualwage.ucop.edu/wage/",
-    "year": 2024,
-    "season": 2024,
-    "sourceId": "ca-uc-annual-wage",
-    "title": "COACH AST 3",
-    "yearBasis": "calendar"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://ucannualwage.ucop.edu/wage/",
-    "year": 2025,
-    "season": 2025,
-    "sourceId": "ca-uc-annual-wage",
-    "title": "COACH AST 3",
-    "yearBasis": "calendar"
    }
   ]
  },
@@ -7555,53 +6480,6 @@
     "season": 2017,
     "sourceId": "pa-pennwatch-passhe",
     "title": "Assistant Football Coach",
-    "yearBasis": "snapshot"
-   }
-  ]
- },
- {
-  "personId": "p-mike-kellar",
-  "personName": "Mike Kellar",
-  "orgId": "ncaa-106",
-  "programId": "ncaa-106",
-  "employer": "Pennsylvania Western University, California",
-  "state": "PA",
-  "payrollName": "Michael Kellar",
-  "nameMatch": "nickname",
-  "startYear": 2013,
-  "endYear": 2015,
-  "titles": [
-   "Full-Time Head Coach - Football"
-  ],
-  "football": true,
-  "basis": "extends_known_stint",
-  "flag": "from_public_record",
-  "sources": [
-   {
-    "type": "public_salary_record",
-    "url": "https://pennwatch.pa.gov/Employees/Salaries",
-    "year": 2013,
-    "season": 2013,
-    "sourceId": "pa-pennwatch-passhe",
-    "title": "Full-Time Head Coach - Football",
-    "yearBasis": "snapshot"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://pennwatch.pa.gov/Employees/Salaries",
-    "year": 2014,
-    "season": 2014,
-    "sourceId": "pa-pennwatch-passhe",
-    "title": "Full-Time Head Coach - Football",
-    "yearBasis": "snapshot"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://pennwatch.pa.gov/Employees/Salaries",
-    "year": 2015,
-    "season": 2015,
-    "sourceId": "pa-pennwatch-passhe",
-    "title": "Full-Time Head Coach - Football",
     "yearBasis": "snapshot"
    }
   ]

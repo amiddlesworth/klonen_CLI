@@ -12,6 +12,7 @@ Outputs (committed, loaded by `npm run db:seed`)
   data/organizations.json  data/people.json  data/tenures.json
   data/tree_edges.json     data/stats.json
   data/salary_candidate_stints.json  (review only; not seeded)
+  data/season_candidate_stints.json  (review only; not seeded)
 
 Rules this file enforces (see pipeline/audits/audit1_pipeline_findings.json):
   - Orgs: exact alias matches first; query-side variants mirror the alias rules
@@ -61,7 +62,11 @@ Rules this file enforces (see pipeline/audits/audit1_pipeline_findings.json):
     corroboration level (corroboration_level). Public payroll rows (data/salary_observations.json)
     confirm a stint only by name + employer + season in or next to the span + compatible title
     (match_salaries); seasons the bio omits go to data/salary_candidate_stints.json for review and
-    are never merged into the displayed stints.
+    are never merged into the displayed stints. Past season staff lists (data/season_staffs.json, the
+    program's own season pages) confirm stints the same way (source season_staff_page; multi_source
+    with a bio, never public_record), date an undated stint only when the identity is unambiguous and
+    the run of seasons is bounded (yearsExplicit stays false), and send uncovered seasons to
+    data/season_candidate_stints.json (match_season_staffs). They never add a stint or an edge.
 
 Usage: python3 -I pipeline/resolve.py [extract_dir] [--out DIR]
 """
@@ -1960,6 +1965,326 @@ def salary_org_ids(observations: list[dict], reg_by_id: dict[str, dict], orgs: d
     return out
 
 
+# ------------------------------------------------------------------ past season staff lists
+# data/season_staffs.json (pipeline/season_staffs.py): one row per program and season (fall year), the
+# program's own season roster or coaches page, {program_id, season, url, staff: [{name, title, bio_url}]},
+# support staff included. Used the way public payroll is (match_season_staffs):
+#   corroboration  a list entry names the person (the payroll name rules: surname exactly, first name exact,
+#                  nickname, middle name or initials; one identity per program; nobody else with a stint at
+#                  that program answers to the name) at the stint's organization in a season inside the
+#                  stint's span, or next to it when the stint's years are not explicit, with a title that
+#                  names the stint's job (season_role_fits): source 'season_staff_page'. It is the school's own
+#                  website, so it counts as the program's staff pages (corroboration_level): a bio plus a
+#                  season list is multi_source; public_record stays payroll only.
+#   dates          an undated stint (no start year) takes its years from the lists only when the identity is
+#                  unambiguous and the seasons form one run bounded by observed lists (season_dates). The
+#                  stint keeps yearsExplicit false and the season sources that dated it carry 'dates': true.
+#   candidates     listed seasons no stint covers go to data/season_candidate_stints.json for review (flag
+#                  'from_season_staff_page'); they never become stints or edges.
+SEASON_SOURCE = "season_staff_page"
+DATING_MODES = ("exact", "nickname")
+
+
+def load_season_staffs(path: Path) -> list[dict]:
+    return json.loads(path.read_text()) if path.exists() else []
+
+
+def season_entries(rows: list[dict], org_ids_for_program: dict[str, set[str]]) -> list[dict]:
+    """One entry per named person on a season list, with the name's tokens and the org ids it stands for."""
+    out = []
+    for r in rows:
+        pid, season = r.get("program_id"), r.get("season")
+        if not pid or not isinstance(season, int):
+            continue
+        orgs = org_ids_for_program.get(pid, {pid})
+        for e in r.get("staff") or []:
+            toks = name_tokens(e.get("name"))
+            if len(toks) < 2:
+                continue
+            title = (e.get("title") or "").strip()
+            if title_is_name(title, e.get("name")):
+                title = ""
+            out.append({"_toks": toks, "_season": season, "_orgs": orgs, "program_id": pid, "url": r.get("url"),
+                        "name": e.get("name"), "title": title or None, "bio_url": e.get("bio_url")})
+    return out
+
+
+def season_source(e: dict, dates: bool = False) -> dict:
+    s = {"type": SEASON_SOURCE, "url": e.get("url"), "year": e["_season"], "season": e["_season"],
+         "name": e.get("name"), "title": e.get("title")}
+    if dates:
+        s["dates"] = True
+    return s
+
+
+def _names_compatible(a: list[str], b: list[str]) -> bool:
+    """Two listed given-name forms can be one person: the same first name, a nickname of it ('Pat' /
+    'Patrick') or its initial, and no different middle initials."""
+    fa, fb = a[0], b[0]
+    if not (fa == fb or (min(len(fa), len(fb)) == 1 and fa[0] == fb[0])
+            or NICKNAMES.get(fa, set()) & NICKNAMES.get(fb, set())):
+        return False
+    return not (len(a) > 1 and len(b) > 1 and a[1][0] != b[1][0])
+
+
+def season_identity_rows(hits: list[tuple[dict, str]]) -> list[tuple[dict, str]] | None:
+    """List entries of one person at one program. A coach is often listed as 'Pat' one season and
+    'Patrick' the next, so every matching entry counts when the listed names can all be one person;
+    otherwise only the best-matching identity counts, as for payroll (best_identity_rows; None when two
+    conflicting identities tie)."""
+    givens = [list(g) for g in {tuple(e["_toks"][:-1]) for e, _ in hits} if g]
+    if all(_names_compatible(a, b) for i, a in enumerate(givens) for b in givens[i + 1:]):
+        return hits
+    return best_identity_rows(hits)
+
+
+def season_title_compatible(t: dict, title: str | None) -> bool:
+    """A season list title fits a stint: never a playing stint or another sport's stint (the lists are
+    football staff pages), never a title for another sport, and the head coach on the list only for a head
+    coach stint (and the reverse); placeholder-role stints ('Coach') fit any football title. A blank title fits."""
+    if t.get("asPlayer") or t.get("sport", "football") != "football" or t.get("roleGroup") == "player":
+        return False
+    if not title:
+        return True
+    if NOT_FOOTBALL_TITLE.search(title) and not re.search(r"football", title, re.I):
+        return False
+    if t.get("roleGroup") == "other":
+        return True
+    return is_head_coach(clean_title(title)) == (t.get("roleGroup") == "head_coach")
+
+
+# What a title names, for telling whether a season list title is the stint's job (season_role_fits)
+JOB_KEYS = [
+    ("qb", r"quarterback|\bqbs?\b"), ("rb", r"running ?backs?|\brbs?\b|tailback|fullback"),
+    ("wr", r"receiver|\bwrs?\b|wideout"), ("te", r"tight ?ends?|\btes?\b"),
+    ("ol", r"offensive line|\bol\b|\bo-?line"),
+    ("dl", r"defensive line|\bdl\b|\bd-?line|defensive (?:end|tackle)|interior line|\bedge\b|rush ends?"),
+    ("lb", r"linebacker|\blbs?\b"), ("db", r"defensive backs?|secondary|cornerback|safet|nickel|\bdbs?\b|\bcbs?\b"),
+    ("st", r"special teams|kicker|punter|\bst\b"), ("oc", r"offensive coordinat|\boc\b"),
+    ("dc", r"defensive coordinat|\bdc\b"), ("ahc", r"(?:assistant|associate|asst\.?|assoc\.?) head coach"),
+    ("unit_assistant", r"(?:offensive|defensive|special teams) assistant|quality control|analyst|\bqc\b"),
+    ("ga", r"graduate|\bg\.?a\b"), ("student", r"student"), ("manager", r"manager"),
+    ("trainer", r"trainer|athletic training|sports medicine"), ("equipment", r"equipment"), ("video", r"video"),
+    ("strength", r"strength|conditioning|performance"), ("operations", r"operations"),
+    ("personnel", r"recruiting|personnel|high school relations"),
+]
+COACHING_KEYS = {"qb", "rb", "wr", "te", "ol", "dl", "lb", "db", "st", "oc", "dc", "ahc"}
+
+
+def job_keys(s: str | None) -> set[str]:
+    s = (s or "").lower()
+    return {k for k, rx in JOB_KEYS if re.search(rx, s)}
+
+
+def season_role_fits(t: dict, title: str | None) -> bool:
+    """A season list title names the stint's job (season_title_compatible, and the jobs agree): a title
+    naming no job ('Assistant Coach', blank) fits a stint that names a coaching job or none; a stint naming no job ('Assistant coach')
+    fits only a coaching title; otherwise the title and the role share a job ('Offensive Coordinator' fits
+    'Assistant Head Coach, Offensive Coordinator and Quarterbacks'; 'Offensive Line' never fits 'Defensive
+    Line', nor 'Student Manager' 'Assistant Defensive Line Coach')."""
+    if not season_title_compatible(t, title):
+        return False
+    if t.get("roleGroup") == "head_coach":
+        return True  # both name the head coach
+    rk, tk = job_keys(t.get("role")), job_keys(title)
+    if not tk:
+        return not rk or bool(rk & COACHING_KEYS)
+    if not rk:
+        return tk <= COACHING_KEYS
+    return bool(rk & tk)
+
+
+def season_dates(t: dict, at_org: list[dict], elsewhere: list[dict], best: list[tuple[dict, str]],
+                 listed: set[int]) -> tuple[int, int | None] | str:
+    """Years for the undated stint t (no start year) from the season lists, or the reason there are none.
+    `best` are the person's list entries at the stint's organization, `listed` the seasons that organization
+    has a list for. The seasons the person is listed with a title that fits the stint, outside every other
+    stint there, must form one contiguous run whose first season follows an observed season without them
+    (a list, or another of their stints there); a past stint's run must also end before an observed season
+    (or at the end year the source states), a current stint's at the latest list (the latest season before
+    the current one). The run may not overlap the person's dated coaching stints elsewhere."""
+    if any(m not in DATING_MODES for _, m in best):
+        return "name_match_not_exact"
+    other: set[int] = set()
+    for x in at_org:
+        if x is not t and span(x):
+            lo, hi = span(x)
+            other |= set(range(lo, hi + 1))
+    role = {e["_season"] for e, _ in best if season_role_fits(t, e.get("title"))} - other
+    runs = intervals(role)
+    if not runs:
+        return "no_fitting_season"
+    if len(runs) > 1:
+        return "more_than_one_run"
+    lo, hi = runs[0]
+    if lo - 1 not in listed and lo - 1 not in other:
+        return "start_not_bounded"
+    if t.get("isCurrent"):
+        latest = max(listed)
+        if hi != latest or latest < CURRENT_SEASON - 1:
+            return "current_run_not_to_latest_list"
+        end = t.get("endYear")
+    elif t.get("endYear") is not None:
+        if hi != t["endYear"]:
+            return "end_year_disagrees"
+        end = hi
+    else:
+        if hi + 1 not in listed and hi + 1 not in other:
+            return "end_not_bounded"
+        end = hi
+    for x in elsewhere:
+        if x.get("asPlayer") or x.get("sport", "football") != "football" or x.get("roleGroup") in ("other", "player") \
+                or x.get("startYear") is None:
+            continue
+        sp = span(x)
+        if sp and max(sp[0], lo) <= min(sp[1], hi):
+            return "overlaps_stint_elsewhere"
+    return lo, end
+
+
+def match_season_staffs(people: list[dict], tenures: list[dict], rows: list[dict],
+                        org_ids_for_program: dict[str, set[str]]) -> tuple[list[dict], Counter]:
+    """Date undated stints, attach season_staff_page sources and return review candidates (see the notes
+    above). Changes only the tenures' sources, and the years and yearsExplicit of stints it dates; never
+    adds a tenure. Candidates:
+      - 'extends_known_stint': listed seasons outside every window of the person's stints there
+      - 'dates_for_undated_stint': the person has a stint there without a start year that could not be
+        dated ('datingSkipped' says why), or only stints without years
+      - 'no_bio_stint_at_employer': no stint there at all; only exact or nickname first-name matches, and
+        only when no other person in the data answers to the listed name."""
+    stats: Counter = Counter()
+    entries = season_entries(rows, org_ids_for_program)
+    stats["entries"] = len(entries)
+    by_last: dict[str, list[dict]] = defaultdict(list)
+    listed: dict[str, set[int]] = defaultdict(set)
+    for e in entries:
+        for oid in e["_orgs"]:
+            listed[oid].add(e["_season"])
+        for k in range(1, min(3, len(e["_toks"]) - 1) + 1):
+            by_last["".join(e["_toks"][-k:])].append(e)
+    tenures_by_person: dict[str, list[dict]] = defaultdict(list)
+    people_at_org: dict[str, set[str]] = defaultdict(set)
+    for t in tenures:
+        tenures_by_person[t["personId"]].append(t)
+        people_at_org[t["orgId"]].add(t["personId"])
+    lastname_people: dict[str, list[dict]] = defaultdict(list)
+    for p in people:
+        lt = name_tokens(p.get("lastName"))
+        if lt:
+            lastname_people["".join(lt)].append(p)
+
+    candidates: list[dict] = []
+    for p in people:
+        last = name_tokens(p.get("lastName"))
+        if not last:
+            continue
+        lk = "".join(last)
+        pool = by_last.get(lk)
+        if not pool:
+            continue
+        ts = tenures_by_person[p["id"]]
+        person_orgs = {t["orgId"] for t in ts}
+        namesakes = [q for q in lastname_people[lk] if q["id"] != p["id"]]
+        # ---- organizations where a bio or the current staff page places the person
+        for oid in sorted(person_orgs & set(listed)):
+            best = season_identity_rows(name_hits(p, [e for e in pool if oid in e["_orgs"]]))
+            if best is None:
+                stats["ambiguous_list_identity"] += 1
+                continue
+            if not best:
+                continue
+            mine = [e for e, _ in best]
+            if any(q["id"] in people_at_org[oid] and name_hits(q, mine) for q in namesakes):
+                stats["name_shared_at_program"] += 1
+                continue
+            at_org = [t for t in ts if t["orgId"] == oid]
+            # dates for the one undated stint there
+            undated = [t for t in at_org if t.get("startYear") is None and not t.get("asPlayer")
+                       and t.get("sport", "football") == "football"]
+            skipped = None
+            if len(undated) == 1:
+                t = undated[0]
+                got = season_dates(t, at_org, [x for x in ts if x["orgId"] != oid], best, listed[oid])
+                if isinstance(got, str):
+                    skipped = got
+                    stats[f"dating_skipped_{got}"] += 1
+                else:
+                    lo, end = got
+                    t["startYear"], t["endYear"], t["yearsExplicit"] = lo, end, False
+                    t["_seasonDated"] = True
+                    hi = end if end is not None else max(listed[oid])
+                    for e, _ in sorted(best, key=lambda x: x[0]["_season"]):
+                        if lo <= e["_season"] <= hi and season_role_fits(t, e.get("title")):
+                            add_source(t, season_source(e, dates=True))
+                    stats["tenures_dated"] += 1
+                    stats["tenures_dated_current" if t.get("isCurrent") else "tenures_dated_past"] += 1
+            elif len(undated) > 1:
+                skipped = "more_than_one_undated_stint"
+                stats["dating_skipped_more_than_one_undated_stint"] += 1
+            # corroboration
+            windows = []
+            for t in at_org:
+                sp = span(t)
+                if sp:
+                    windows.append((t, sp if t.get("yearsExplicit") else (sp[0] - 1, sp[1] + 1)))
+            uncovered = []
+            for e, mode in best:
+                hit = False
+                for t, w in windows:
+                    if w[0] <= e["_season"] <= w[1] and season_role_fits(t, e.get("title")):
+                        add_source(t, season_source(e))
+                        hit = True
+                if not hit and not any(stint_window(t)[0] <= e["_season"] <= stint_window(t)[1] for t, _ in windows):
+                    uncovered.append((e, mode))
+            still_undated = any(t.get("startYear") is None and not t.get("asPlayer") for t in at_org)
+            basis = "dates_for_undated_stint" if still_undated or not windows else "extends_known_stint"
+            candidates += _season_candidate_runs(p, oid, uncovered, basis, {"datingSkipped": skipped} if skipped else None)
+        # ---- organizations no source of ours places the person at
+        by_emp: dict[str, list[dict]] = defaultdict(list)
+        for e in pool:
+            if not (e["_orgs"] & person_orgs):
+                by_emp[sorted(e["_orgs"])[0]].append(e)
+        for oid, rs in sorted(by_emp.items()):
+            best = best_identity_rows([(e, m) for e, m in name_hits(p, rs) if m in DATING_MODES])
+            if not best:
+                continue
+            mine = [e for e, _ in best]
+            if any(name_hits(q, mine) for q in namesakes):
+                stats["no_bio_stint_name_shared"] += 1
+                continue
+            candidates += _season_candidate_runs(p, oid, best, "no_bio_stint_at_employer")
+    with_src = [t for t in tenures if any(s["type"] == SEASON_SOURCE for s in t.get("sources", []))]
+    stats["tenures_with_season_staff_source"] = len(with_src)
+    stats["people_with_season_staff_source"] = len({t["personId"] for t in with_src})
+    stats["candidate_stints"] = len(candidates)
+    for c in candidates:
+        stats[f"candidate_stints_{c['basis']}"] += 1
+    return candidates, stats
+
+
+def _season_candidate_runs(p: dict, oid: str, rows: list[tuple[dict, str]], basis: str, extra: dict | None = None) -> list[dict]:
+    """One review candidate per contiguous run of listed seasons."""
+    by_season: dict[int, list[tuple[dict, str]]] = defaultdict(list)
+    for e, m in rows:
+        by_season[e["_season"]].append((e, m))
+    out = []
+    for lo, hi in intervals(set(by_season)):
+        rs = [x for s in range(lo, hi + 1) for x in by_season.get(s, [])]
+        srcs: list[dict] = []
+        for e, _ in rs:
+            s = season_source(e)
+            if s not in srcs:
+                srcs.append(s)
+        c = {"personId": p["id"], "personName": p.get("fullName"), "orgId": oid, "programId": rs[0][0]["program_id"],
+             "listedName": rs[0][0].get("name"), "nameMatch": max((m for _, m in rs), key=lambda m: MATCH_RANK[m]),
+             "startYear": lo, "endYear": hi, "titles": list(dict.fromkeys(e.get("title") for e, _ in rs if e.get("title"))),
+             "basis": basis, "flag": "from_season_staff_page", "sources": srcs}
+        if extra:
+            c.update(extra)
+        out.append(c)
+    return out
+
+
 def staff_only_head_coaches(staff_rows: list[dict], coaches: list[dict], extract_progs: set[str],
                             reg_by_id: dict[str, dict], bios: dict[str, dict]) -> list[dict]:
     """Head coaches a staff page names whose bio page was not extracted (blocked with 403, or never
@@ -2043,9 +2368,11 @@ def resolve_interim_head_coaches(people: list[dict], tenures: list[dict]) -> lis
 
 
 # ------------------------------------------------------------------ main
-def main(extract_dir: Path, out_dir: Path | None = None, salary_file: Path | None = None) -> dict:
+def main(extract_dir: Path, out_dir: Path | None = None, salary_file: Path | None = None,
+         season_file: Path | None = None) -> dict:
     out_dir = out_dir or DATA
     salary_file = salary_file or (DATA / "salary_observations.json")
+    season_file = season_file or (DATA / "season_staffs.json")
     registry = json.loads((WORK / "registry.json").read_text())
     for p in registry:
         p["conference_abbr"] = clean_conference_abbr(p.get("conference_abbr"))
@@ -2364,6 +2691,23 @@ def main(extract_dir: Path, out_dir: Path | None = None, salary_file: Path | Non
         t.pop("_fromBio", None)
         t.pop("_bio", None)
 
+    # ------------------------------------------------------------ past season staff lists
+    # before payroll, so that payroll windows use the years the lists give undated stints
+    season_rows = load_season_staffs(season_file)
+    season_candidates, season_stats = match_season_staffs(
+        people, tenures, season_rows, salary_org_ids(season_rows, reg_by_id, idx.orgs)) if season_rows else ([], Counter())
+    redated = {t["personId"] for t in tenures if t.pop("_seasonDated", False)}
+    if redated:  # dated stints move to their place in the person's list (same order rule as above)
+        mine: dict[str, list[dict]] = defaultdict(list)
+        for t in tenures:
+            if t["personId"] in redated:
+                mine[t["personId"]].append(t)
+        for rows in mine.values():
+            rows.sort(key=lambda r: r["sortOrder"])
+            rows.sort(key=lambda r: (not r["isCurrent"], -(r["startYear"] or 0)))
+            for i, r in enumerate(rows):
+                r["sortOrder"] = i
+
     # ------------------------------------------------------------ public salary records
     observations = load_salary_observations(salary_file)
     salary_candidates, salary_stats = match_salaries(
@@ -2440,7 +2784,7 @@ def main(extract_dir: Path, out_dir: Path | None = None, salary_file: Path | Non
                    "yearsExplicit", "evidence", "sourceUrl", "verified", "sortOrder", "sources", "corroboration"]
     tenures_out = [{k: t[k] for k in tenure_keys} for t in tenures]
     for name, rows in (("organizations", orgs), ("people", people), ("tenures", tenures_out), ("tree_edges", tree),
-                       ("salary_candidate_stints", salary_candidates)):
+                       ("salary_candidate_stints", salary_candidates), ("season_candidate_stints", season_candidates)):
         (out_dir / f"{name}.json").write_text(json.dumps(rows, indent=1, ensure_ascii=False))
     coach_t = [t for t in tenures if not t["asPlayer"]]
     prior = Counter(t["personId"] for t in coach_t)
@@ -2471,6 +2815,7 @@ def main(extract_dir: Path, out_dir: Path | None = None, salary_file: Path | Non
         "verified_tenures": sum(1 for t in tenures if t["verified"]),
         "tenures_by_corroboration": dict(Counter(t["corroboration"] for t in tenures)),
         "salary": {"observations": len(observations), **dict(salary_stats)},
+        "season_staff": {"program_seasons": len(season_rows), **dict(season_stats)},
         "bio_quality": dict(Counter(p["bioQuality"] for p in people)),
         "people_with_bio_excerpt": sum(1 for p in people if p["bioExcerpt"]),
         "current_season": CURRENT_SEASON,

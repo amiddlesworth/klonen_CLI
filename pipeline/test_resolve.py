@@ -4,7 +4,8 @@ Run: python3 -I pipeline/test_resolve.py
 Covers: role classification (cases from audit 1), sport handling, name cleaning, role and
 title cleaning, semicolon splitting, yearsExplicit, spans and edge intervals, org matching
 (ties, renamed schools, guarded fuzzy matches, state hints), unmatched-org keys, org kinds,
-bio excerpts, public salary record matching and corroboration levels, crawl.py's robots/429 handling and header-aware staff parsing, and the residual-data
+bio excerpts, public salary record matching and corroboration levels, past season staff lists (corroboration,
+dating of undated stints, review candidates, edges from dated stints), crawl.py's robots/429 handling and header-aware staff parsing, and the residual-data
 fixes: superseded stints keep an unknown end (no invented continuous tenure), the Hendrix F10 edge,
 support-staff sports, role annotations and placeholders, and stable namesake slugs; head-coach
 selection (named/endowed titles, name-only staff titles, staff-page-only head coaches, interim beside
@@ -1020,11 +1021,191 @@ def test_alllevels_audit_rows() -> list[str]:
     return errors
 
 
+# ------------------------------------------------------------------ past season staff lists
+def _season(prog, season, staff):
+    return {"program_id": prog, "season": season, "url": f"https://{prog}.example/roster/{season}",
+            "staff": [{"name": n, "title": t, "bio_url": None} for n, t in staff]}
+
+
+def _sten(pid, org, rg, s, e, role, cur=False, explicit=True, player=False, sources=None):
+    t = _ten(pid, org, rg, s, e, cur=cur, role=role, player=player, sources=sources)
+    t["yearsExplicit"] = explicit
+    return t
+
+
+def _season_kinds(t):
+    return sorted(x["season"] for x in t["sources"] if x["type"] == R.SEASON_SOURCE)
+
+
+def test_season_staff_corroboration() -> list[str]:
+    errors = []
+    # levels: the school's season list is a second kind next to a bio, the same kind as its current staff page
+    for srcs, want in [([{"type": "bio"}, {"type": "season_staff_page"}], "multi_source"),
+                       ([{"type": "staff_page"}, {"type": "season_staff_page"}], "single_source"),
+                       ([{"type": "season_staff_page"}], "single_source"),
+                       ([{"type": "bio"}, {"type": "season_staff_page"}, {"type": "public_salary_record"}], "public_record")]:
+        if corroboration_level(srcs) != want:
+            errors.append(f"corroboration_level({[x['type'] for x in srcs]}) != {want}")
+    # does a season list title name the stint's job
+    for role, rg, title, want in [
+        ("Outside Linebackers", "position_coach", "Assistant Football Coach, Outside Linebackers", True),
+        ("Defensive Line", "position_coach", "Offensive Line", False),
+        ("Assistant Defensive Line Coach", "position_coach", "Student Manager", False),
+        ("Assistant Head Coach, Offensive Coordinator and Quarterbacks Coach", "coordinator", "Offensive Coordinator", True),
+        ("Running Backs Coach", "position_coach", "Offensive Assistant", False),
+        ("Linebackers", "position_coach", "Assistant Coach", True),       # a title naming no job fits
+        ("Assistant coach", "position_coach", "Wide Receivers", True),    # a role naming no job fits a coaching title
+        ("Assistant coach", "position_coach", "Graduate Assistant Coach", False),
+        ("Linebackers", "position_coach", "Head Coach", False),           # the head coach is the head coach's stint
+        ("Head Coach", "head_coach", "Head Football Coach", True),
+        ("Head Coach", "head_coach", "Defensive Coordinator", False),
+        ("Linebackers", "position_coach", "Assistant Coach - Women's Basketball", False),
+        ("Linebackers", "position_coach", None, True),
+    ]:
+        got = R.season_role_fits(_sten("p", "o", rg, 2014, 2015, role), title)
+        if got != want:
+            errors.append(f"season_role_fits({role!r}, {title!r}) = {got}, want {want}")
+    if R.season_role_fits(_sten("p", "o", "player", 2010, 2013, "Linebacker", player=True), "Student Assistant"):
+        errors.append("a playing stint is never confirmed by a staff list")
+    # end to end
+    people = [
+        {"id": "p-pat-ruley", "fullName": "Pat Ruley", "firstName": "Pat", "lastName": "Ruley"},
+        {"id": "p-ann", "fullName": "Ann Lee", "firstName": "Ann", "lastName": "Lee"},
+        {"id": "p-bo", "fullName": "Bo Smith", "firstName": "Bo", "lastName": "Smith"},
+        {"id": "p-joe", "fullName": "Joe Hart", "firstName": "Joe", "lastName": "Hart"},
+        {"id": "p-joe2", "fullName": "Joe Hart", "firstName": "Joe", "lastName": "Hart"},
+        {"id": "p-kim", "fullName": "Kim Cho", "firstName": "Kim", "lastName": "Cho"},
+        {"id": "p-tom", "fullName": "Tom Perk", "firstName": "Tom", "lastName": "Perk"},
+    ]
+    t_mu = _sten("p-pat-ruley", "ncaa-453", "position_coach", 2014, 2015, "Outside Linebackers")
+    t_pl = _sten("p-pat-ruley", "ncaa-453", "player", 2009, 2012, "Linebacker", player=True)
+    t_ann = _sten("p-ann", "ncaa-453", "position_coach", 2016, 2017, "Defensive Line")
+    t_bo = _sten("p-bo", "ncaa-453", "position_coach", 2014, 2015, "Wide Receivers")
+    t_joe = _sten("p-joe", "ncaa-453", "position_coach", 2014, 2014, "Tight Ends")
+    t_joe2 = _sten("p-joe2", "ncaa-453", "position_coach", 2018, 2018, "Tight Ends")
+    t_kim = _sten("p-kim", "ncaa-453", "position_coach", 2016, 2016, "Quarterbacks", explicit=False)
+    t_tom = _sten("p-tom", "ncaa-685", "head_coach", 2015, None, "Head Coach", cur=True)
+    tenures = [t_mu, t_pl, t_ann, t_bo, t_joe, t_joe2, t_kim, t_tom]
+    rows = [
+        _season("ncaa-453", 2012, [("Patrick Ruley", "Student Assistant")]),       # playing years: nothing
+        _season("ncaa-453", 2014, [("Patrick Ruley", "Assistant Football Coach, Outside Linebackers"),
+                                   ("Bo A Smith", "Wide Receivers"), ("Joe Hart", "Tight Ends")]),
+        _season("ncaa-453", 2015, [("Patrick Ruley", "Assistant Football Coach, Outside Linebackers"),
+                                   ("Bo B Smith", "Wide Receivers"), ("Kim Cho", "Quarterbacks")]),
+        _season("ncaa-453", 2016, [("Patrick Ruley", "Assistant Football Coach, Outside Linebackers"),  # next to an explicit span
+                                   ("Ann Lee", "Offensive Line")]),                                      # another job
+        _season("ncaa-453", 2019, [("Pat Ruley", "Defensive Coordinator")]),                              # the bio omits it
+        _season("ncaa-685", 2017, [("Patrick Ruley", "Defensive Coordinator")]),                         # no stint there at all
+        _season("ncaa-685", 2016, [("Tom Perk", "Head Coach")]),
+    ]
+    cands, stats = R.match_season_staffs(people, tenures, rows, {})
+    if _season_kinds(t_mu) != [2014, 2015] or corroboration_level(t_mu["sources"]) != "multi_source":
+        errors.append(f"Ruley's Muhlenberg 2014-2015 is confirmed by the 2014 and 2015 lists only: {_season_kinds(t_mu)}")
+    if _season_kinds(t_pl):
+        errors.append("a playing stint got a season staff source")
+    if _season_kinds(t_kim) != [2015]:
+        errors.append(f"a stint whose years are not explicit is confirmed by the season next to it: {_season_kinds(t_kim)}")
+    if _season_kinds(t_tom) != [2016]:
+        errors.append(f"the head coach is confirmed by a head coach listing: {_season_kinds(t_tom)}")
+    if any(_season_kinds(t) for t in (t_ann, t_bo, t_joe, t_joe2)):
+        errors.append("another job, two listed identities, or a name two people share at the program must not confirm")
+    got = sorted((c["personId"], c["orgId"], c["startYear"], c["endYear"], c["basis"]) for c in cands)
+    want = sorted([("p-pat-ruley", "ncaa-453", 2019, 2019, "extends_known_stint"),
+                   ("p-pat-ruley", "ncaa-685", 2017, 2017, "no_bio_stint_at_employer")])
+    if got != want:
+        errors.append(f"season candidates {got} != {want}")
+    if any(c["flag"] != "from_season_staff_page" or not c["sources"] for c in cands):
+        errors.append("every season candidate is flagged and lists its season pages")
+    if stats["ambiguous_list_identity"] != 1 or stats["name_shared_at_program"] < 1:
+        errors.append(f"season stats {dict(stats)}")
+    if len(tenures) != 8 or (t_mu["startYear"], t_mu["endYear"], t_mu["yearsExplicit"]) != (2014, 2015, True):
+        errors.append("season lists never add stints or change dated ones")
+    return errors
+
+
+def test_season_staff_dating() -> list[str]:
+    errors = []
+    people = [
+        {"id": "p-hc", "fullName": "Hal Coach", "firstName": "Hal", "lastName": "Coach"},
+        {"id": "p-rb", "fullName": "Eli Back", "firstName": "Eli", "lastName": "Back"},
+        {"id": "p-dl", "fullName": "Dan Line", "firstName": "Dan", "lastName": "Line"},
+        {"id": "p-new", "fullName": "Ned First", "firstName": "Ned", "lastName": "First"},
+        {"id": "p-ini", "fullName": "Jim Init", "firstName": "Jim", "lastName": "Init"},
+        {"id": "p-two", "fullName": "Sam Twin", "firstName": "Sam", "lastName": "Twin"},
+        {"id": "p-two2", "fullName": "Sam Twin", "firstName": "Sam", "lastName": "Twin"},
+        {"id": "p-far", "fullName": "Al Away", "firstName": "Al", "lastName": "Away"},
+    ]
+    org = "ncaa-1"
+    t_hc = _sten("p-hc", org, "head_coach", 2018, None, "Head Coach", cur=True)
+    t_rb = _sten("p-rb", org, "position_coach", None, None, "Running Backs Coach", cur=True, explicit=False)
+    t_dl = _sten("p-dl", org, "position_coach", None, None, "Defensive Line", explicit=False)
+    t_dl_now = _sten("p-dl", "ncaa-2", "coordinator", 2024, None, "Defensive Coordinator", cur=True)
+    t_new = _sten("p-new", org, "position_coach", None, None, "Linebackers", cur=True, explicit=False)
+    t_ini = _sten("p-ini", org, "position_coach", None, None, "Tight Ends", cur=True, explicit=False)
+    t_two = _sten("p-two", org, "position_coach", None, None, "Quarterbacks", cur=True, explicit=False)
+    t_two2 = _sten("p-two2", org, "position_coach", 2012, 2013, "Quarterbacks")
+    t_far = _sten("p-far", org, "position_coach", None, None, "Safeties", explicit=False)
+    t_far_then = _sten("p-far", "ncaa-3", "coordinator", 2019, 2022, "Defensive Coordinator")
+    tenures = [t_hc, t_rb, t_dl, t_dl_now, t_new, t_ini, t_two, t_two2, t_far, t_far_then]
+    staff = {
+        2019: [("Ned First", "Linebackers")],
+        2020: [("Hal Coach", "Head Coach"), ("Dan Line", "Defensive Line"), ("Al Away", "Safeties"), ("Ned First", "Linebackers")],
+        2021: [("Hal Coach", "Head Coach"), ("Eli Back", "Offensive Assistant"), ("Dan Line", "Defensive Line"),
+               ("Al Away", "Safeties"), ("Ned First", "Linebackers")],
+        2022: [("Hal Coach", "Head Coach"), ("Eli Back", "Running Backs Coach"), ("Ned First", "Linebackers"),
+               ("J Init", "Tight Ends"), ("Sam Twin", "Quarterbacks")],
+        2023: [("Hal Coach", "Head Coach"), ("Eli Back", "Running Backs Coach"), ("Ned First", "Linebackers"),
+               ("J Init", "Tight Ends"), ("Sam Twin", "Quarterbacks")],
+        2024: [("Hal Coach", "Head Coach"), ("Eli Back", "Running Backs"), ("Ned First", "Linebackers"),
+               ("J Init", "Tight Ends"), ("Sam Twin", "Quarterbacks")],
+        2025: [("Hal Coach", "Head Coach"), ("Eli Back", "Running Backs Coach"), ("Ned First", "Linebackers"),
+               ("J Init", "Tight Ends"), ("Sam Twin", "Quarterbacks")],
+    }
+    staff[2019].append(("Hal Coach", "Head Coach"))
+    rows = [_season(org, y, st) for y, st in staff.items()]
+    before = build_edges([dict(t) for t in tenures])
+    cands, stats = R.match_season_staffs(people, tenures, rows, {})
+    # a current stint: the run of seasons with this job, after a season in another job
+    if (t_rb["startYear"], t_rb["endYear"], t_rb["yearsExplicit"]) != (2022, None, False):
+        errors.append(f"Running backs coach dated {t_rb['startYear']}-{t_rb['endYear']}, want 2022-current")
+    dating = sorted(x["season"] for x in t_rb["sources"] if x.get("dates"))
+    if dating != [2022, 2023, 2024, 2025]:
+        errors.append(f"the season pages that dated the stint carry 'dates': {dating}")
+    # a past stint bounded by lists on both sides
+    if (t_dl["startYear"], t_dl["endYear"], t_dl["yearsExplicit"]) != (2020, 2021, False):
+        errors.append(f"Defensive line dated {t_dl['startYear']}-{t_dl['endYear']}, want 2020-2021")
+    # listed from the program's first list: the start is not observed
+    if t_new["startYear"] is not None:
+        errors.append("a run that starts at the first list is not dated")
+    # an initial-only listing, a name two people share at the program, a run overlapping a stint elsewhere
+    if t_ini["startYear"] is not None or t_two["startYear"] is not None or t_far["startYear"] is not None:
+        errors.append(f"initials, shared names and overlaps elsewhere are not dated: {t_ini['startYear']} {t_two['startYear']} {t_far['startYear']}")
+    if stats["tenures_dated"] != 2 or stats["dating_skipped_start_not_bounded"] != 1 or stats["dating_skipped_name_match_not_exact"] != 1 \
+            or stats["dating_skipped_overlaps_stint_elsewhere"] != 1:
+        errors.append(f"dating stats {dict(stats)}")
+    skipped = {(c["personId"], c.get("datingSkipped")) for c in cands if c["basis"] == "dates_for_undated_stint"}
+    if not {("p-new", "start_not_bounded"), ("p-far", "overlaps_stint_elsewhere")} <= skipped:
+        errors.append(f"undated stints that could not be dated go to review with the reason: {skipped}")
+    if len(tenures) != 10:
+        errors.append("dating never adds a stint")
+    # edges recompute from the dated stints, and none come from the lists alone
+    after = build_edges(tenures)
+    under = sorted((e["startYear"], e["endYear"]) for e in after if e["kind"] == "worked_under" and e["menteeId"] == "p-rb")
+    if under != [(2022, CURRENT_SEASON)]:
+        errors.append(f"Eli Back worked under Hal Coach 2022-{CURRENT_SEASON}: {under}")
+    if sorted((e["startYear"], e["endYear"]) for e in before if e["menteeId"] == "p-rb" and e["kind"] == "worked_under") != [(CURRENT_SEASON, CURRENT_SEASON)]:
+        errors.append("before dating the edge covered only the current season")
+    if any(e["menteeId"] == "p-new" and e["startYear"] < CURRENT_SEASON for e in after):
+        errors.append("no edge from season lists alone")
+    return errors
+
+
 TESTS = [test_classify, test_sport, test_names, test_roles_and_titles, test_split, test_years_explicit, test_spans_and_edges,
          test_superseded_stints, test_f10_hendrix, test_staff_title, test_slugs,
          test_org_matching, test_unmatched_keys, test_org_kinds, test_bio_excerpt, test_crawl_politeness, test_parse_staff,
          test_salary_matching, test_head_coach_titles, test_staff_title_fallback, test_interim_beside_head_coach,
-         test_next_season_starts, test_role_artifacts, test_alllevels_audit_rows]
+         test_next_season_starts, test_role_artifacts, test_alllevels_audit_rows,
+         test_season_staff_corroboration, test_season_staff_dating]
 
 
 def main() -> int:

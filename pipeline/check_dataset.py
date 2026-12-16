@@ -26,7 +26,13 @@ resolve.py's internals:
     performance, football operations) is sport 'football' unless it names another sport
   - slugs: every person who shares a name slug carries a program suffix; the demo person
     p-justin-leatherman (web/scripts/seed.ts) keeps its slug
-  - named regressions: Buchanan -> Simmons at Hendrix (F10), Chad Trudo's history and edges
+  - sources: the corroboration level follows from the sources (public_record only with a payroll row;
+    the current staff page and past season staff lists count as one kind, the program's own pages);
+    season_staff_page sources sit in the stint's span (or next to it when its years are not explicit);
+    a stint dated from season lists (sources with 'dates') has yearsExplicit false and its dating seasons
+    are exactly one run from its start year (to its end year when it is not current)
+  - named regressions: Buchanan -> Simmons at Hendrix (F10), Chad Trudo's history and edges, Pat Ruley's
+    Muhlenberg 2014-2015 on that program's season staff lists, Perkovich -> Ruley at Susquehanna 2017-2023
 
 Usage: python3 -I pipeline/check_dataset.py   (exits 1 when an invariant fails)
 """
@@ -197,6 +203,8 @@ def main() -> int:
             e = t["endYear"]
             if t["isCurrent"] or e is None or not t.get("evidence") or t["evidence"] not in src:
                 continue
+            if any(x.get("dates") for x in t.get("sources") or []):
+                continue  # years from the season staff lists: checked under sources below
             allowed = stated_end_years(src[t["evidence"]])
             if t["orgId"] == current_org.get(t["personId"]) or re.search(
                     rf"\b{t['startYear']}\s*(?:[-–—]|\bto\b|\bthrough\b|\buntil\b)\s*(?:present|current|now|today)\b", t["evidence"], re.I):
@@ -204,6 +212,27 @@ def main() -> int:
             if e not in allowed:
                 fail("end years are stated in the source (no invented continuous tenure)",
                      (t["personId"], t["orgId"], t["role"], t["startYear"], e))
+
+    # ---------------------------------------------------------------- sources
+    for t in tenures:
+        srcs = t.get("sources") or []
+        kinds = {"staff_page" if x["type"] == "season_staff_page" else x["type"] for x in srcs}
+        want = "public_record" if "public_salary_record" in kinds else "multi_source" if len(kinds) >= 2 else "single_source"
+        if t.get("corroboration") != want:
+            fail("corroboration level follows from the sources", (t["personId"], t["orgId"], t.get("corroboration"), sorted(kinds)))
+        seasons_ = [x["season"] for x in srcs if x["type"] == "season_staff_page"]
+        sp = span(t, season)
+        if seasons_:
+            pad = 0 if t["yearsExplicit"] else 1
+            if not sp or any(not sp[0] - pad <= y <= sp[1] + pad for y in seasons_):
+                fail("season staff sources sit in the stint's span", (t["personId"], t["orgId"], t["startYear"], t["endYear"], seasons_))
+        dating = sorted({x["season"] for x in srcs if x.get("dates")})
+        if dating:
+            runs = intervals(set(dating))
+            ok = (not t["yearsExplicit"] and len(runs) == 1 and runs[0][0] == t["startYear"]
+                  and (t["isCurrent"] or runs[0][1] == t["endYear"]) and all(x["type"] == "season_staff_page" for x in srcs if x.get("dates")))
+            if not ok:
+                fail("stints dated from season lists are one listed run, not explicit", (t["personId"], t["orgId"], t["startYear"], t["endYear"], dating))
 
     # ---------------------------------------------------------------- people
     by_prog = defaultdict(Counter)
@@ -351,6 +380,16 @@ def main() -> int:
             or not any(e["mentorId"] == "p-chad-trudo" or e["menteeId"] == "p-chad-trudo" for e in edges if e["startYear"] < season):
         fail("Chad Trudo keeps his strength and conditioning history and edges", [(t["role"], t["sport"], t["startYear"], t["isCurrent"]) for t in trudo])
 
+    # Pat Ruley (the example profile): Muhlenberg 2014-2015 is on Muhlenberg's season staff lists, and the
+    # worked_under edge from Tom Perkovich at Susquehanna 2017-2023 stays
+    if "p-pat-ruley" in person_by:
+        mu = [t for t in tenures if t["personId"] == "p-pat-ruley" and t["orgId"] == "ncaa-453" and not t["asPlayer"]]
+        if not any(t["startYear"] == 2014 and t["endYear"] == 2015
+                   and {x.get("season") for x in t["sources"] if x["type"] == "season_staff_page"} == {2014, 2015} for t in mu):
+            fail("Ruley: Muhlenberg 2014-2015 carries the season staff lists", [(t["startYear"], t["endYear"], t["sources"]) for t in mu])
+        if (2017, 2023) not in key_rows.get(("worked_under", "p-tom-perkovich", "p-pat-ruley", "ncaa-685"), []):
+            fail("Ruley: Perkovich -> Ruley worked_under at Susquehanna 2017-2023", key_rows.get(("worked_under", "p-tom-perkovich", "p-pat-ruley", "ncaa-685")))
+
     # ---------------------------------------------------------------- organizations
     for o in orgs:
         if o.get("conferenceAbbr") and "[" in o["conferenceAbbr"]:
@@ -401,6 +440,9 @@ def main() -> int:
         "demo person p-justin-leatherman keeps its slug (web/scripts/seed.ts)",
         "F10: Buchanan -> Simmons at Hendrix is split at the 2016-2022 gap",
         "Chad Trudo keeps his strength and conditioning history and edges",
+        "corroboration level follows from the sources", "season staff sources sit in the stint's span",
+        "stints dated from season lists are one listed run, not explicit",
+        "Ruley: Muhlenberg 2014-2015 carries the season staff lists", "Ruley: Perkovich -> Ruley worked_under at Susquehanna 2017-2023",
         "no conference abbr containing '['", "org names are trimmed", "middle schools and junior highs are not high schools",
         "NCAA members are colleges", "NCAA football levels come from ncaa_mfb.json",
     ]
