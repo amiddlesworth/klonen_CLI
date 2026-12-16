@@ -101,9 +101,9 @@ export async function generateMetadata({ params, searchParams }: PageProps): Pro
   const tab = org.inRegistry ? parseTab(sp.tab) : "staff";
   const [counts, origin] = await Promise.all([getProgramCounts(org.id), siteOrigin()]);
   const base = org.inRegistry ? `${org.name} football` : org.name;
-  const title = tab === "history" ? `Staff history · ${base}` : tab === "alumni" ? `Alumni coaches · ${base}` : tab === "jobs" ? `Jobs · ${base}` : org.inRegistry ? `${base} staff` : base;
+  const title = tab === "history" ? `Staff history · ${base}` : tab === "alumni" ? `Former staff · ${base}` : tab === "jobs" ? `Jobs · ${base}` : org.inRegistry ? `${base} staff` : base;
   const description = describe(org, counts);
-  // Paginated lists (Alumni coaches tab, light pages) keep their page in the canonical URL.
+  // Paginated lists (Former staff tab, light pages) keep their page in the canonical URL.
   const pages = Math.max(1, Math.ceil(counts.coached / ALUMNI_PAGE_SIZE));
   const page = tab === "alumni" || !org.inRegistry ? Math.min(parsePage(sp.page), pages) : 1;
   const path = tabHref(org.slug, tab);
@@ -159,7 +159,7 @@ export default async function ProgramPage({ params, searchParams }: PageProps) {
   const stats: Stat[] = [
     // A registry program with no staff rows means its staff page wasn't read, not that it has no staff.
     staffRead ? { value: counts.staff, label: "Staff listed" } : { value: <span aria-hidden="true">–</span>, label: STAFF_NOT_READ },
-    { value: counts.coached, label: "Alumni coaches" },
+    { value: counts.coached, label: "Former staff" },
     {
       // Sample or demo listings among them: the dashed chip right after the label, as in every KV row
       // and KPI (§8.3 KPIStrip, audit X04).
@@ -175,10 +175,10 @@ export default async function ProgramPage({ params, searchParams }: PageProps) {
   const tabs = [
     { href: tabHref(org.slug, "staff"), label: "Staff", count: staffRead ? counts.staff : null, active: tab === "staff" },
     { href: tabHref(org.slug, "history"), label: "History", active: tab === "history" },
-    { href: tabHref(org.slug, "alumni"), label: "Alumni coaches", count: counts.coached, active: tab === "alumni" },
+    { href: tabHref(org.slug, "alumni"), label: "Former staff", count: counts.coached, active: tab === "alumni" },
     { href: tabHref(org.slug, "jobs"), label: "Jobs", count: counts.jobs, active: tab === "jobs" },
   ];
-  const tabLabel = tab === "history" ? "History" : tab === "alumni" ? "Alumni coaches" : tab === "jobs" ? "Jobs" : "Staff";
+  const tabLabel = tab === "history" ? "History" : tab === "alumni" ? "Former staff" : tab === "jobs" ? "Jobs" : "Staff";
 
   // Dotted years are explained once per page: by the staff list when it shows one, else by the rail card.
   const staffExplains = tab === "staff" && staff.some((u) => u.people.some((p) => staffLedger(staffStints.get(p.id) ?? []).inferred));
@@ -193,7 +193,7 @@ export default async function ProgramPage({ params, searchParams }: PageProps) {
         <YourHiringCard jobs={counts.jobs} sampleJobs={counts.sampleJobs} jobsHref={tabHref(org.slug, "jobs")} />
       )}
       <ConferencePeersCard peers={peers} conferenceAbbr={org.conferenceAbbr} conferenceName={org.conference} />
-      {/* On the Alumni coaches tab the main column already lists these people under "Played here". */}
+      {/* On the Former staff tab the main column already lists these people under "Played here". */}
       {tab !== "alumni" && (
         <CoachesFromHereCard
           players={players}
@@ -236,7 +236,7 @@ export default async function ProgramPage({ params, searchParams }: PageProps) {
       {/* Phones and narrow windows: the rail (and the full Way in card) comes after the staff list. */}
       <WayInSummary org={org} session={session} className="min-[961px]:hidden" />
       <div role="tabpanel" aria-label={`${tabLabel}, ${org.shortName}`} className="flex min-w-0 flex-col gap-2 md:gap-3">
-        <Suspense key={`${tab}-${page}`} fallback={<ProgramListSkeleton shape={tab === "jobs" ? "tile" : "circle"} title={tab === "jobs" ? "Open jobs" : tab === "alumni" ? "Alumni coaches" : tab === "history" ? "Staff history" : "Head coach"} />}>
+        <Suspense key={`${tab}-${page}`} fallback={<ProgramListSkeleton shape={tab === "jobs" ? "tile" : "circle"} title={tab === "jobs" ? "Open jobs" : tab === "alumni" ? "Former staff" : tab === "history" ? "Staff history" : "Head coach"} />}>
           {tab === "staff" && <StaffTab org={org} viewerPersonId={isOwnCoach ? session?.person?.id : null} />}
           {tab === "history" && <StaffHistoryTab org={org} />}
           {tab === "alumni" && <AlumniTab org={org} page={page} />}

@@ -399,8 +399,8 @@ export async function countPrograms(c: ProgramCriteria): Promise<number> {
  * Full conference names for chip titles, keyed by the cleaned football abbreviation. The source's
  * `conference` column is each school's all-sports conference, so a name is taken only when the
  * programs agree on it: the most common name, the shared words of tied names ("Middle Atlantic
- * Conference Freedom" and "... Commonwealth" → "Middle Atlantic Conference"), and "Independent" for
- * football independents (Keystone lists the United East Conference, which contradicts its abbreviation).
+ * Conference Freedom" and "... Commonwealth" → "Middle Atlantic Conference"), and "FBS Independent" (one
+ * per level) for football independents (Keystone lists the United East Conference, which contradicts its abbreviation).
  */
 async function conferenceNamesQuery(): Promise<Record<string, string>> {
   const rows = await db
@@ -422,6 +422,7 @@ async function conferenceNamesQuery(): Promise<Record<string, string>> {
 
 function conferenceName(abbr: string, names: { name: string; n: number }[]): string {
   if (/^independents?$/i.test(abbr)) return "Independent";
+  if (/\bindependents?$/i.test(abbr)) return abbr; // one group per level: "FBS Independent", "JUCO Independent"
   const top = Math.max(0, ...names.map((x) => x.n));
   const tied = names.filter((x) => x.n === top).map((x) => x.name).sort();
   if (!tied.length) return abbr;

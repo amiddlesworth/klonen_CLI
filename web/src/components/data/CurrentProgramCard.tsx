@@ -56,7 +56,7 @@ type CurrentProgramCardProps = {
  * Rail card for a program (§8.4 "Current program", §8.9 "Program card, as Current program"), the
  * one component the profile rail and the job rail share (audit X04): title + "View program →";
  * tile 40, name (linked), "{Nickname} · City, ST" (the state alone when no city is known), chips;
- * fixed key-value rows Staff listed · Alumni coaches · Open jobs with the program page's numbers
+ * fixed key-value rows Staff listed · Former staff · Open jobs with the program page's numbers
  * and labels (a dashed "Sample" after the Open jobs label when any of those jobs is a sample or
  * demo listing); then View staff and the athletics site.
  */
@@ -104,7 +104,7 @@ export function CurrentProgramCard({ org, counts, title = "Current program", id 
         ) : (
           <Row label="Staff listed">{counts.staff}</Row>
         )}
-        <Row label="Alumni coaches">{counts.coached}</Row>
+        <Row label="Former staff">{counts.coached}</Row>
         <Row label="Open jobs" adornment={counts.sampleJobs > 0 ? <SampleChip label="Sample" /> : undefined}>
           {href && counts.jobs > 0 ? (
             <Link

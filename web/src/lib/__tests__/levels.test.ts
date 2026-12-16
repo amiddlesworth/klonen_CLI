@@ -21,7 +21,7 @@ describe("level helpers", () => {
   });
   it("names levels in titles and sentences", () => {
     expect(levelFull("NCAA D-I FBS")).toBe("NCAA Division I FBS");
-    expect(levelFull("NJCAA/JUCO")).toBe("NJCAA junior college");
+    expect(levelFull("NJCAA/JUCO")).toBe("Junior college (NJCAA, CCCAA)");
     expect(levelProse("NCAA D-III")).toBe("Division III");
     expect(levelsPhrase(["NCAA D-III"])).toBe("Division III");
     expect(levelsPhrase(["NCAA D-III", "NCAA D-I FBS"])).toBe("FBS and Division III");

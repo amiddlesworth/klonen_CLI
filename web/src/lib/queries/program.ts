@@ -41,7 +41,7 @@ export const getProgramOrg = cache(async (slug: string): Promise<ProgramOrg | nu
 export type ProgramCounts = {
   /** People whose current job is at this organization (the Staff tab). */
   staff: number;
-  /** People who coached here before their current job (the Alumni coaches tab). */
+  /** People who coached here before their current job (the Former staff tab). */
   coached: number;
   /** People who played here (any current job, including this staff). */
   played: number;
@@ -488,7 +488,7 @@ export type PeerProgram = {
 /** Other registry programs in the same conference (footnote markers like "SAA[m]" ignored), with staff counts (demo people excluded, as on their pages). */
 export const getConferencePeers = cache(async (orgId: string, conferenceAbbr: string | null): Promise<PeerProgram[]> => {
   const abbr = conferenceShort(conferenceAbbr);
-  if (!abbr || abbr.toLowerCase() === "independent") return [];
+  if (!abbr || /\bindependents?$/i.test(abbr)) return [];
   return db
     .select({
       id: organizations.id,

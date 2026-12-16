@@ -3,6 +3,7 @@ import { cache } from "react";
 import { asc, eq, inArray, sql } from "drizzle-orm";
 import { db } from "@/db";
 import { jobs, organizations, people, tenures, treeEdges } from "@/db/schema";
+import { EXAMPLE_PROFILE_SLUG } from "@/lib/brand";
 import { seasonsCovered } from "@/lib/format";
 import { memoize } from "@/lib/memo";
 import { coveredLevels } from "./levels";
@@ -108,12 +109,19 @@ const conferenceSlot = sql<string>`coalesce(${conferenceKey}, ${organizations.id
  * something. Deterministic: ties break on the slug.
  */
 export async function getSampleProfiles(limit = 3): Promise<SampleProfile[]> {
+  // The example profile leads (EXAMPLE_PROFILE_SLUG); the other cards are head coaches at other levels.
+  const [example] = await db
+    .select({ id: people.id, level: organizations.level })
+    .from(people)
+    .innerJoin(organizations, eq(organizations.id, people.currentOrgId))
+    .where(sql`${people.slug} = ${EXAMPLE_PROFILE_SLUG} and ${people.isDemo} = false`)
+    .limit(1);
   const stops = sql<number>`count(distinct ${tenures.orgId})::int`;
   const dated = sql<number>`count(*) filter (where ${tenures.startYear} is not null)::int`;
   const tree = sql<number>`(select count(distinct case when e.mentor_id = ${people.id} then e.mentee_id else e.mentor_id end)
     from ${treeEdges} e where e.mentor_id = ${people.id} or e.mentee_id = ${people.id})::int`;
   const candidates = await db
-    .select({ id: people.id, conference: conferenceSlot, stops, tree })
+    .select({ id: people.id, conference: conferenceSlot, level: organizations.level, stops, tree })
     .from(people)
     .innerJoin(organizations, eq(organizations.id, people.currentOrgId))
     .innerJoin(tenures, sql`${tenures.personId} = ${people.id} and ${tenures.asPlayer} = false`)
@@ -121,15 +129,28 @@ export async function getSampleProfiles(limit = 3): Promise<SampleProfile[]> {
     .groupBy(people.id, organizations.id)
     .having(sql`count(distinct ${tenures.orgId}) >= 4 and ${dated} >= 0.8 * count(*)`)
     .orderBy(sql`${stops} desc`, sql`${tree} desc`, asc(people.slug))
-    .limit(40);
+    .limit(80);
 
-  const picked: typeof candidates = [];
+  const picked: { id: string; tree: number }[] = [];
   const seen = new Set<string>();
-  for (const c of candidates) {
-    if (seen.has(c.conference)) continue;
-    seen.add(c.conference);
-    picked.push(c);
-    if (picked.length === limit) break;
+  const levels = new Set<string>();
+  if (example) {
+    const tree = await db
+      .select({ n: sql<number>`count(distinct case when ${treeEdges.mentorId} = ${example.id} then ${treeEdges.menteeId} else ${treeEdges.mentorId} end)::int` })
+      .from(treeEdges)
+      .where(sql`${treeEdges.mentorId} = ${example.id} or ${treeEdges.menteeId} = ${example.id}`);
+    picked.push({ id: example.id, tree: tree[0]?.n ?? 0 });
+    if (example.level) levels.add(example.level);
+  }
+  // One card per level first (the row shows the breadth of the dataset), then one per conference.
+  for (const pass of [true, false]) {
+    for (const c of candidates) {
+      if (picked.length === limit) break;
+      if (picked.some((p) => p.id === c.id) || seen.has(c.conference) || (pass && c.level && levels.has(c.level))) continue;
+      seen.add(c.conference);
+      if (c.level) levels.add(c.level);
+      picked.push(c);
+    }
   }
   if (!picked.length) return [];
   const ids = picked.map((c) => c.id);

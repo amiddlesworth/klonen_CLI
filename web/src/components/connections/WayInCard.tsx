@@ -62,8 +62,8 @@ function WayInSkeleton() {
   );
 }
 
-async function WayInBody({ org, session, context = "program" }: WayInCardProps) {
-  const staffWords = context === "job" ? `the ${org.shortName} staff` : `${org.shortName}'s staff`;
+async function WayInBody({ org, session }: WayInCardProps) {
+  const staffWords = `the ${org.shortName} staff`;
   if (!session?.person) {
     const accounts = await getDemoAccounts().catch(() => []);
     const coach = accounts.find((a) => a.role === "coach") ?? null;
@@ -124,7 +124,7 @@ async function WayInBody({ org, session, context = "program" }: WayInCardProps) 
             title={way.staffCount === 0 ? `${STAFF_NOT_READ}.` : `No one on ${staffWords} is within three steps of you.`}
             line={
               way.former.length
-                ? `These coaches worked at ${org.shortName} before and are not on the staff now. They can vouch for you there.`
+                ? `These coaches worked at ${org.shortName} before and are not on the staff now. They could tell you about the program and its people; a route to someone on the staff is stronger.`
                 : way.formerCount > 0
                   ? `${way.formerCount === 1 ? "1 coach has" : `${way.formerCount} coaches have`} coached at ${org.shortName} before; none is within three steps of you.`
                   : way.staffCount === 0
@@ -132,6 +132,26 @@ async function WayInBody({ org, session, context = "program" }: WayInCardProps) 
                   : `Nobody you've shared a staff with, or anyone they have, is on it now. Links grow as more staffs are added.`
             }
           />
+          {way.elsewhere.length > 0 && (
+            <section aria-labelledby="wayin-elsewhere">
+              <p id="wayin-elsewhere" className="border-t border-divider pt-2 text-caption font-medium text-fg-2">
+                Staffs you can reach now
+              </p>
+              <ul className="mt-1 space-y-1">
+                {way.elsewhere.map((e) => (
+                  <li key={e.slug} className="text-small">
+                    <TextLink href={`/programs/${e.slug}`} target24 className="text-small font-medium">
+                      {e.shortName}
+                    </TextLink>
+                    <span className="text-fg-3">
+                      {" "}
+                      · <span className="num">{e.reached}</span> on the staff within reach, nearest {DEGREE_SHORT[e.nearest]} degree
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
           {way.former.length > 0 && (
             <section aria-labelledby="wayin-former">
               <p id="wayin-former" className="border-t border-divider pt-2 text-caption font-medium text-fg-2">

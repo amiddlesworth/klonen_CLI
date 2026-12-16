@@ -542,16 +542,29 @@ export function buildTree(tree: Tree | { mentors: AnnotatedLink[]; peers: Annota
     return !!peerEnd && !!joined && peerEnd <= joined;
   });
   const names = twice.map(([id]) => nameOf(id));
+  // Listed in two groups because the pair worked together at different programs (alongside at one,
+  // under at another), not because roles changed at one program.
+  const orgsIn = (id: string, key: TreeGroupKey) =>
+    new Set((groups.find((g) => g.key === key)?.rows.find((r) => r.person.id === id)?.periods ?? []).map((p) => p.orgShortName));
+  const twoPrograms = twice.every(([id, keys]) => {
+    const sets = keys.map((k) => orgsIn(id, k));
+    const all = new Set(sets.flatMap((x) => [...x]));
+    return all.size > 1 && sets.every((x) => x.size < all.size);
+  });
   let why: string;
   if (twice.length === 1) {
     const first = names[0].split(" ")[0];
     why = beforeJoining
       ? `${names[0]} is listed twice because ${first} worked alongside ${firstName} before joining ${firstName}'s staff.`
-      : `${names[0]} is listed in two groups because the roles changed over the years.`;
+      : twoPrograms
+        ? `${names[0]} is listed in two groups because ${first} and ${firstName} worked together at more than one program.`
+        : `${names[0]} is listed in two groups because the roles changed over the years.`;
   } else {
     why = beforeJoining
       ? `${listNames(names)} are listed twice because they worked alongside ${firstName} before joining ${firstName}'s staff.`
-      : `${listNames(names)} are listed in two groups because their roles changed over the years.`;
+      : twoPrograms
+        ? `${listNames(names)} are listed in two groups because they worked with ${firstName} at more than one program.`
+        : `${listNames(names)} are listed in two groups because their roles changed over the years.`;
   }
   return { groups, unique, inferred, footnote: `${people}. ${why} ${derived}` };
 }

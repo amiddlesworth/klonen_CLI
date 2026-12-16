@@ -61,7 +61,7 @@ export async function getScopeMenu(
   };
 }
 
-/** "Division I FBS", "Division III", "NAIA", "NJCAA junior college". */
+/** "Division I FBS", "Division III", "NAIA", "Junior college (NJCAA, CCCAA)". */
 function levelLabel(level: string): string {
   return (levelFull(level) ?? level).replace(/^NCAA /, "");
 }

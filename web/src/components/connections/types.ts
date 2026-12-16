@@ -66,13 +66,22 @@ export type WayIn = {
   ties: WayInTie[];
   /**
    * When no one on the current staff can be reached (or the staff isn't listed): people who coached there
-   * before, within three steps, nearest and most recent first. They can vouch for the viewer there.
+   * before, within three steps, nearest and most recent first. They worked there and can tell the viewer
+   * about the program; they are weaker routes than anyone on the current staff.
    */
   former: FormerTarget[];
   /** How many former coaches there are, and how many of them the viewer can reach (0 when not computed). */
   formerCount: number;
   formerReached: number;
+  /**
+   * When neither the staff nor anyone who coached there before is within reach: up to three other programs
+   * whose current staff the viewer can reach, closest first, so the empty state points somewhere real.
+   */
+  elsewhere: WayInElsewhere[];
 };
+
+/** A program whose current staff the viewer can reach: how many on it, and the nearest degree. */
+export type WayInElsewhere = { slug: string; shortName: string; reached: number; nearest: Degree };
 
 /** For an athletic director vetting a candidate: who on their staff has worked with the candidate. */
 export type StaffReferences = {

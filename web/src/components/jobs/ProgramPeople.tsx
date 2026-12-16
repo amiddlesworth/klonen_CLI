@@ -163,9 +163,9 @@ type ProgramPeopleProps = {
 
 /**
  * "People from this program on the network": who a coach could call about this staff. Three
- * groups, each with its count: Current staff (head coach and coordinators first), Alumni coaches
+ * groups, each with its count: Current staff (head coach and coordinators first), Former staff
  * (coached here before their current job) and Played here (former players who now coach), the
- * last two built like the program page's Alumni coaches tab so the counts match it. A program
+ * last two built like the program page's Former staff tab so the counts match it. A program
  * with no staff listed still shows its alumni; "No one from {program} is on the network" is said
  * only when nobody at all has a stint there.
  */
@@ -252,7 +252,7 @@ export function ProgramPeople({ org, network, proof, as = "card" }: ProgramPeopl
             <Group
               id={`${prefix}-alumni`}
               heading={groupHeading}
-              title="Alumni coaches"
+              title="Former staff"
               count={alumniTotal}
               columns={columns}
               footer={
@@ -280,7 +280,7 @@ export function ProgramPeople({ org, network, proof, as = "card" }: ProgramPeopl
               footer={
                 programHref && playersTotal > players.length ? (
                   <TextLink href={`${programHref}?tab=alumni#played`} arrow target24 className="text-small">
-                    All {playersTotal} former players
+                    All {playersTotal} who played here
                   </TextLink>
                 ) : undefined
               }

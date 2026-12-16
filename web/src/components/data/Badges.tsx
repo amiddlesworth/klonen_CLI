@@ -18,8 +18,10 @@ export function ConferenceBadge({ abbr, name, className }: { abbr: string | null
   const short = conferenceShort(abbr);
   if (!short) return null;
   return (
-    <Chip kind="abbr" title={name ?? short} className={className}>
-      {short}
+    // A long conference name with no abbreviation is cut with an ellipsis (full name in the title) so it
+    // never widens a phone layout.
+    <Chip kind="abbr" title={name ?? short} className={cn("max-w-40 overflow-hidden", className)}>
+      <span className="truncate">{short}</span>
     </Chip>
   );
 }

@@ -60,7 +60,7 @@ export const COACHES_FROM_HERE_LIMIT = 4;
 
 /**
  * Rail: Played here (§8.6; "Coaches from here" before audit X18, now the same words as the stat and the tab). Former players who now coach, with "Played here {range}" as the
- * context line. Up to 4; links to the full "Played here" list on the Alumni coaches tab. The current
+ * context line. Up to 4; links to the full "Played here" list on the Former staff tab. The current
  * program leads the second line and the title truncates after it. When the main column doesn't
  * explain dotted years (`explainInferred`), the card does, under its rows.
  */
@@ -123,7 +123,7 @@ export function CoachesFromHereCard({
       {players.length > shown.length && (
         <CardFooter>
           <TextLink href={allHref} arrow target24 className="text-small">
-            All {players.length} former players
+            All {players.length} who played here
           </TextLink>
         </CardFooter>
       )}

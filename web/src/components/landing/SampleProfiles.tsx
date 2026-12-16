@@ -82,8 +82,8 @@ function SampleProfileCard({ p }: { p: SampleProfile }) {
 }
 
 /**
- * Sample profiles (§8.10): three real current head coaches with long careers, linking to their
- * profiles. The same three at every width: three across from lg, a stack of row cards at md, a
+ * Sample profiles (§8.10): the example profile (Pat Ruley) and two more real current head coaches at
+ * other levels, linking to their profiles. The same three at every width: three across from lg, a stack of row cards at md, a
  * stack of cards on phone.
  */
 export function SampleProfiles({ profiles }: { profiles: SampleProfile[] | null }) {
@@ -92,7 +92,7 @@ export function SampleProfiles({ profiles }: { profiles: SampleProfile[] | null 
       <SectionHeader
         id="samples-title"
         title="Real coaching careers"
-        description={`Current ${levelsPhrase((profiles ?? []).map((p) => p.org.level))} head coaches with long careers, each built from public staff bios.`}
+        description={`Current head coaches at ${levelsPhrase((profiles ?? []).map((p) => p.org.level))} programs, each career built from public staff bios.`}
         action={
           <TextLink href="/search" arrow target24>
             View all coaches

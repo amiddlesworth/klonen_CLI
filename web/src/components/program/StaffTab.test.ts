@@ -114,3 +114,15 @@ describe("StaffTab big-staff layout", () => {
     expect(html).not.toContain('aria-label="Staff units"');
   });
 });
+
+describe("partialStaff", () => {
+  it("flags an FBS staff page that lists a head coach but few on-field coaches (Ohio State: 7 of 32)", async () => {
+    const { partialStaff } = await import("./StaffTab");
+    const ohioState = ["head_coach", ...Array(5).fill("position_coach"), "coordinator", "coordinator", ...Array(21).fill("support"), "ga_analyst", "ga_analyst", "other"];
+    expect(partialStaff("NCAA D-I FBS", ohioState)).toEqual({ onField: 7 });
+    expect(partialStaff("NCAA D-I FBS", ["head_coach", ...Array(10).fill("position_coach")])).toBeNull();
+    expect(partialStaff("NCAA D-III", ["head_coach", "coordinator", "coordinator", "position_coach", "position_coach"])).toBeNull();
+    expect(partialStaff("NCAA D-III", ["head_coach", "coordinator"])).toEqual({ onField: 1 });
+    expect(partialStaff("NCAA D-III", ["coordinator"])).toBeNull(); // no head coach: the head-coach caveat covers it
+  });
+});

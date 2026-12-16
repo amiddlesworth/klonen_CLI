@@ -591,7 +591,7 @@ export function Specimens({ prefix, accounts, viewer: demoViewer }: { prefix: st
             className="w-full"
             items={[
               { href: "/dev/components?tab=staff", label: "Staff", count: 18, active: true },
-              { href: "/dev/components?tab=alumni", label: "Alumni coaches", count: 7 },
+              { href: "/dev/components?tab=alumni", label: "Former staff", count: 7 },
               { href: "/dev/components?tab=jobs", label: "Jobs", count: 1 },
             ]}
           />

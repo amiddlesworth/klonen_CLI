@@ -4,9 +4,9 @@ import { ALUMNI_PAGE_SIZE, AlumniList } from "./AlumniList";
 import { rangeHasInferred } from "./LedgerRange";
 
 /**
- * Alumni coaches tab (§8.6): people who coached here and where they are now, most recent first,
+ * Former staff tab (§8.6): people who coached here and where they are now, most recent first,
  * then former players who now coach ("Played here", the full list behind the rail's "Coaches from
- * here"). The tab count is the Alumni coaches list.
+ * here"). The tab count is the Former staff list.
  */
 export async function AlumniTab({ org, page }: { org: ProgramOrg; page: number }) {
   const [alumni, players] = await Promise.all([getProgramAlumni(org.id), getProgramPlayers(org.id)]);
@@ -15,7 +15,7 @@ export async function AlumniTab({ org, page }: { org: ProgramOrg; page: number }
     <>
       <AlumniList
         id="alumni"
-        title="Alumni coaches"
+        title="Former staff"
         subtitle={`Coached at ${org.shortName} before their current job`}
         entries={alumni}
         kind="coached"

@@ -102,6 +102,17 @@ function TenureLine({ ledger, shortName }: { ledger: StaffLedger; shortName: str
 }
 
 /**
+ * The staff page we read lists fewer on-field coaches (coordinators and position coaches) than a staff
+ * at this level has: FBS and FCS staffs have about ten, other levels at least four. The list then says
+ * it is partial instead of reading as the whole staff (Ohio State listed 32, 21 of them support staff).
+ */
+export function partialStaff(level: string | null | undefined, roleGroups: (string | null)[]): { onField: number } | null {
+  const onField = roleGroups.filter((g) => g === "coordinator" || g === "position_coach").length;
+  const expected = level === "NCAA D-I FBS" || level === "NCAA D-I FCS" ? 8 : 4;
+  return roleGroups.includes("head_coach") && onField < expected ? { onField } : null;
+}
+
+/**
  * Staff tab (§8.6): one card per unit in order Head coach · Offense · Defense · Special teams ·
  * Assistant coaches · Support staff; units without staff are hidden. Big staffs (FBS and FCS list
  * 40–90 people) show 12 rows per unit with the rest behind "Show N more", and a "Jump to" row of unit
@@ -139,9 +150,32 @@ export async function StaffTab({ org, viewerPersonId }: { org: ProgramOrg; viewe
   const ledgers = new Map(units.flatMap((u) => u.people.map((p) => [p.id, staffLedger(stints.get(p.id) ?? [])] as const)));
   const firstInferredUnit = units.find((u) => u.people.some((p) => ledgers.get(p.id)?.inferred))?.unit;
   const total = units.reduce((n, u) => n + u.people.length, 0);
+  const partial = org.inRegistry ? partialStaff(org.level, units.flatMap((u) => u.people.map((p) => p.roleGroup))) : null;
+  const domain = org.athleticsUrl ? sourceDomain(org.athleticsUrl) : null;
 
   return (
     <>
+      {partial && (
+        <Card padding="main" aria-labelledby="staff-partial-title">
+          <p id="staff-partial-title" className="text-small font-medium text-fg-1">
+            Partial staff list
+          </p>
+          <p className="mt-0.5 text-small text-fg-2">
+            The staff page we read lists <span className="num">{partial.onField}</span> on-field{" "}
+            {partial.onField === 1 ? "coach" : "coaches"} besides the head coach, fewer than a staff at this level usually has, so some coaches
+            are likely missing here.
+            {org.athleticsUrl && domain && (
+              <>
+                {" "}
+                <a href={org.athleticsUrl} className="target-24 font-medium text-link underline-offset-2 hover:underline">
+                  See the staff on {domain}
+                  <span className="sr-only"> (opens the program&apos;s site)</span>
+                </a>
+              </>
+            )}
+          </p>
+        </Card>
+      )}
       {total >= BIG_STAFF && units.length > 1 && (
         <nav aria-label="Staff units" className="flex flex-wrap items-center gap-x-4 gap-y-1 text-small max-md:px-4">
           <span className="text-fg-2">Jump to</span>

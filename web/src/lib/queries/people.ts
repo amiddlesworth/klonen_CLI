@@ -3,6 +3,7 @@ import { aliasedTable, and, asc, desc, eq, inArray, isNotNull, or, sql } from "d
 import { db } from "@/db";
 import { organizations, people, tenures, treeEdges, users } from "@/db/schema";
 import { seasonSpans, seasonsCovered } from "@/lib/format";
+import { CURRENT_SEASON } from "@/lib/brand";
 
 export type OrgSummary = {
   id: string;
@@ -178,7 +179,7 @@ export type Profile = {
 export async function getProfile(slug: string): Promise<Profile | null> {
   const [person] = await db.select().from(people).where(eq(people.slug, slug)).limit(1);
   if (!person) return null;
-  const rows = await db
+  const raw = await db
     .select({
       id: tenures.id,
       role: tenures.role,
@@ -199,6 +200,11 @@ export async function getProfile(slug: string): Promise<Profile | null> {
     .innerJoin(organizations, eq(organizations.id, tenures.orgId))
     .where(eq(tenures.personId, person.id))
     .orderBy(asc(tenures.sortOrder));
+  // A concurrent role at the current program that runs through the current season (the staff page still
+  // names it, or its source says "present") is held now: it reads "2024–Present", not "2024–2026".
+  const rows = raw.map((r) =>
+    !r.isCurrent && !r.asPlayer && r.endYear === CURRENT_SEASON && r.org.id === person.currentOrgId ? { ...r, isCurrent: true, endYear: null } : r,
+  );
   const currentOrg = person.currentOrgId
     ? ((await db.select(orgCols).from(organizations).where(eq(organizations.id, person.currentOrgId)).limit(1))[0] ?? null)
     : null;

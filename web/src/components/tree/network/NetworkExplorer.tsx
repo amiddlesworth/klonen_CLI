@@ -44,7 +44,9 @@ const AUTO_OPEN_RING2 = 40;
 type View = { k: number; x: number; y: number };
 
 const nameWeight = (degree: number) => (degree <= 1 ? 600 : 500);
-const countText = (n: NetNode, expanded: boolean) => (!expanded && n.children.length ? ` +${n.children.length}` : "");
+// "+10 of 27" when the drawing keeps only the strongest links (the caps), so a capped count never reads as the total.
+const countText = (n: NetNode, expanded: boolean) =>
+  !expanded && n.children.length ? ` +${n.children.length}${n.hidden > 0 ? ` of ${(n.children.length + n.hidden).toLocaleString("en-US")}` : ""}` : "";
 
 /**
  * A link's where and when as pill pieces: "Pacific (OR) · " "2023" "–" "Present", each year piece keeping
@@ -65,7 +67,10 @@ function nodeLabel(n: NetNode, data: NetworkData, byId: Map<string, NetNode>, ex
     const p = byId.get(n.parent);
     parts.push(`with ${p?.id === data.viewerId ? "you" : (p?.name ?? "")} at ${data.orgs[n.hop.org]?.name}, ${n.hop.yearsLabel}, ${n.hop.relation}`);
   }
-  if (n.children.length) parts.push(`${n.children.length} more through ${n.first}, ${expanded ? "shown" : "hidden"}`);
+  if (n.children.length)
+    parts.push(
+      `${n.children.length} more through ${n.first}${n.hidden > 0 ? ` (the strongest of ${n.children.length + n.hidden})` : ""}, ${expanded ? "shown" : "hidden"}`,
+    );
   if (n.id === data.viewerId) parts.push("you");
   return parts.join(". ");
 }

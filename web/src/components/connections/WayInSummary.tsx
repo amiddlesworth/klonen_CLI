@@ -53,7 +53,7 @@ async function SummaryBody({ org, viewerId, className }: { org: { id: string; sh
     if (way.former.length)
       pieces.push(
         <>
-          <span className="num">{way.formerReached}</span> who coached here before can vouch for you
+          <span className="num">{way.formerReached}</span> who coached here before within reach
         </>,
       );
   }

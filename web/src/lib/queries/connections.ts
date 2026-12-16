@@ -25,6 +25,7 @@ import {
 import type {
   Degree,
   FormerTarget,
+  WayInElsewhere,
   HopView,
   HowConnected,
   PersonView,
@@ -474,7 +475,7 @@ function byTarget(views: RouteView[]): Map<string, RouteView[]> {
  * with up to three routes (through different people where possible). The head coach first, then by
  * degree, coordinators before position coaches, then route strength. Also the viewer's own ties to the
  * program (played or coached there), and, when no one on the current staff can be reached, the people
- * who coached there before (who can vouch for the viewer there).
+ * who coached there before (who can tell the viewer about the program), else other programs within reach.
  */
 export const getWayIn = cache(async function getWayIn(
   viewerId: string,
@@ -491,7 +492,7 @@ export const getWayIn = cache(async function getWayIn(
       .from(tenures)
       .where(and(eq(tenures.personId, viewerId), eq(tenures.orgId, orgId))),
     hiddenStints(),
-    db.select({ name: people.fullName }).from(people).where(eq(people.id, viewerId)).limit(1),
+    db.select({ name: people.fullName, orgId: people.currentOrgId }).from(people).where(eq(people.id, viewerId)).limit(1),
   ]);
   const viewerOnStaff = staff.some((s) => s.id === viewerId);
   const byDegree: Record<Degree, number> = { 1: 0, 2: 0, 3: 0 };
@@ -543,7 +544,7 @@ export const getWayIn = cache(async function getWayIn(
           or(isNull(people.currentOrgId), ne(people.currentOrgId, orgId)),
         ),
       );
-    // The count is the program page's "Alumni coaches" (every football coaching stint here, by anyone not on
+    // The count is the program page's "Former staff" (every football coaching stint here, by anyone not on
     // the staff now), so the two numbers match; the list leaves out the viewer and hidden stints.
     const football = rows.filter((t) => t.sport === "football");
     formerCount = new Set(football.map((t) => t.personId)).size;
@@ -582,8 +583,35 @@ export const getWayIn = cache(async function getWayIn(
       return { person, degree: s.degree, routes, there: stintYearsView(s.stint, person.name) };
     })
     .filter((t): t is FormerTarget => !!t);
-  return { staffCount: staff.length, targets, byDegree, viewerOnStaff, ties, former, formerCount, formerReached };
+  const elsewhere = !targets.length && !former.length ? await reachablePrograms(reach, viewerId, [orgId, viewerRow[0]?.orgId ?? ""]) : [];
+  return { staffCount: staff.length, targets, byDegree, viewerOnStaff, ties, former, formerCount, formerReached, elsewhere };
 });
+
+/**
+ * Up to `limit` programs (not `exceptOrgIds`: the page's program and the viewer's own) whose current staff the viewer reaches, the ones with a 1st- or
+ * 2nd-degree person first, then by how many on the staff are within reach.
+ */
+async function reachablePrograms(reach: Reach, viewerId: string, exceptOrgIds: string[], limit = 3): Promise<WayInElsewhere[]> {
+  const ids = [...reach.dist.keys()].filter((id) => id !== viewerId && (reach.paths.get(id)?.length ?? 0) > 0);
+  if (!ids.length) return [];
+  const rows = await db
+    .select({ id: people.id, orgId: people.currentOrgId, slug: organizations.slug, shortName: organizations.shortName })
+    .from(people)
+    .innerJoin(organizations, eq(organizations.id, people.currentOrgId))
+    .where(and(inArray(people.id, ids), eq(people.isDemo, false), eq(organizations.kind, "college"), eq(organizations.inRegistry, true)));
+  const by = new Map<string, WayInElsewhere>();
+  for (const r of rows) {
+    if (!r.orgId || exceptOrgIds.includes(r.orgId)) continue;
+    const d = reach.dist.get(r.id)! as Degree;
+    const cur = by.get(r.orgId) ?? { slug: r.slug, shortName: r.shortName, reached: 0, nearest: 3 as Degree };
+    cur.reached++;
+    if (d < cur.nearest) cur.nearest = d;
+    by.set(r.orgId, cur);
+  }
+  return [...by.values()]
+    .sort((a, b) => Math.min(a.nearest, 3) - Math.min(b.nearest, 3) || b.reached - a.reached || a.shortName.localeCompare(b.shortName))
+    .slice(0, limit);
+}
 
 /** A route read the other way round (the last person first). */
 function reverseRoute(r: RouteView): RouteView {

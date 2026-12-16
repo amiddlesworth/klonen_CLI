@@ -64,7 +64,7 @@ function TitleOrg({ title, org }: { title: string | null; org: string | null }) 
 
 /**
  * Rail: Current program (§8.4). The shared CurrentProgramCard (components/data, also the job rail),
- * with the program page's own counts, so Staff listed · Alumni coaches · Open jobs match that page.
+ * with the program page's own counts, so Staff listed · Former staff · Open jobs match that page.
  */
 export async function CurrentProgramCard({ program }: { program: ProgramCard }) {
   const counts = await getProgramCounts(program.id);

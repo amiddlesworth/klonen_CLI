@@ -84,7 +84,7 @@ async function HowConnectedBody({ person, viewer }: { person: HowConnectedProps[
           <Icon icon={Network} size={20} className="mt-0.5 text-fg-3" />
           <div>
             <p className="text-body font-medium text-fg-1">No connection within three steps.</p>
-            <p className="text-small text-fg-2">Nobody you&apos;ve shared a staff with, or anyone they have, has shared a staff with {first} yet.</p>
+            <p className="text-small text-fg-2">No chain of up to three shared staffs links you to {first} yet: not someone you&apos;ve worked with, someone they have, or someone one step beyond.</p>
           </div>
         </div>
       ) : (

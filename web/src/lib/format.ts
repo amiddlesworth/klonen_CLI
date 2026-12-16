@@ -93,7 +93,7 @@ const LEVEL_FULL: Record<string, string> = {
   "NCAA D-II": "NCAA Division II",
   "NCAA D-III": "NCAA Division III",
   NAIA: "NAIA",
-  "NJCAA/JUCO": "NJCAA junior college",
+  "NJCAA/JUCO": "Junior college (NJCAA, CCCAA)",
   "high school": "High school",
   "pro/semi-pro": "Professional or semi-pro",
 };
@@ -340,7 +340,7 @@ export function sourceDomain(url: string): string {
   }
 }
 
-/** Full level name for chip titles: "NCAA D-III" -> "NCAA Division III", "NJCAA/JUCO" -> "NJCAA junior college". */
+/** Full level name for chip titles: "NCAA D-III" -> "NCAA Division III", "NJCAA/JUCO" -> "Junior college (NJCAA, CCCAA)". */
 export function levelFull(level: string | null | undefined): string | null {
   if (!level) return null;
   if (LEVEL_FULL[level]) return LEVEL_FULL[level];

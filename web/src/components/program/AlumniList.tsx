@@ -29,7 +29,7 @@ type AlumniListProps = {
 };
 
 /**
- * Alumni coaches / Played here (§8.6): rows of person, "{role here}" with the seasons here in the
+ * Former staff / Played here (§8.6): rows of person, "{role here}" with the seasons here in the
  * ledger column ("2003, 2006–2009 · 5 seasons · 2 stints") and a "Now {title} at {program}" context
  * line. Most recent first.
  */

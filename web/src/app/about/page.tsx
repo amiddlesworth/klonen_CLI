@@ -34,7 +34,7 @@ const sections = (coverage: LevelCoverage[] | null) => [
     id: "terms",
     title: "Terms",
     body: [
-      "This is a demo. Sample job listings, demo messages and demo accounts are labeled where they appear and are not real. Coach information is shown as published by the programs, with a link to each source.",
+      "This is a demo. Job listings are real postings from public colleges, shown as facts with a link to the official posting. Demo messages and demo accounts are labeled Demo where they appear and are not real. Coach information is shown as published by the programs, with a link to each source. No coach has claimed a profile yet.",
     ],
   },
 ];

@@ -42,7 +42,7 @@ export function NetworkCard({ data, center, viewer, signedOut, coachDemo, classN
       <CardHeader
         id="network-title"
         title={data.centerIsViewer ? "Your network" : `${center.firstName}'s network`}
-        meta={`${people} ${people === 1 ? "person" : "people"} within three steps`}
+        meta={`${people.toLocaleString("en-US")} ${people === 1 ? "person" : "people"} within three steps`}
       />
 
       {signedOut && (

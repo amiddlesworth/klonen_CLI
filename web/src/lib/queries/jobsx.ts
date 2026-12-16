@@ -93,7 +93,7 @@ export type JobsFilter = {
  */
 const conferenceName = sql<string | null>`case
   when ${conferenceKey} is null then ${organizations.conference}
-  when lower(${conferenceKey}) = 'independent' then 'Independent'
+  when lower(${conferenceKey}) like '%independent' then ${conferenceKey}
   else coalesce((select mode() within group (order by c.conference) from organizations c where c.in_registry
     and nullif(btrim(regexp_replace(c.conference_abbr, '\\[[^]]*\\]', '', 'g')), '') = nullif(btrim(regexp_replace("organizations"."conference_abbr", '\\[[^]]*\\]', '', 'g')), '')), ${organizations.conference})
 end`;
@@ -292,7 +292,7 @@ export type ProgramNetwork = {
   staffTotal: number;
   /** True when the viewer is on this staff and was left out of the rows and the total. */
   viewerOnStaff: boolean;
-  /** People who coached here before their current job (the program page's Alumni coaches tab). */
+  /** People who coached here before their current job (the program page's Former staff tab). */
   alumni: ProgramAlumnus[];
   alumniTotal: number;
   /** People who played here and now coach. */

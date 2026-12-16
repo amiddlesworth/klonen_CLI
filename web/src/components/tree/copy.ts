@@ -251,15 +251,25 @@ export function treeFootnote(data: TreeExplorer): string {
     return !!peer?.endYear && !!mentee?.startYear && peer.endYear <= mentee.startYear;
   });
   const names = twice.map((t) => t.person.fullName);
+  // Two groups because the pair worked together at different programs, not because roles changed at one.
+  const twoPrograms = twice.every(({ person, groups }) => {
+    const sets = groups.map((g) => new Set((data[g].find((m) => m.person.id === person.id)?.edges ?? []).map((e) => e.org.id)));
+    const all = new Set(sets.flatMap((x) => [...x]));
+    return all.size > 1 && sets.every((x) => x.size < all.size);
+  });
   let why: string;
   if (twice.length === 1) {
     why = beforeJoining
       ? `${names[0]} is listed twice because ${twice[0].person.firstName} worked alongside ${first} before joining ${possessive(first)} staff.`
-      : `${names[0]} is listed in two groups because the roles changed over the years.`;
+      : twoPrograms
+        ? `${names[0]} is listed in two groups because ${twice[0].person.firstName} and ${first} worked together at more than one program.`
+        : `${names[0]} is listed in two groups because the roles changed over the years.`;
   } else {
     why = beforeJoining
       ? `${listNames(names)} are listed twice because they worked alongside ${first} before joining ${possessive(first)} staff.`
-      : `${listNames(names)} are listed in two groups because their roles changed over the years.`;
+      : twoPrograms
+        ? `${listNames(names)} are listed in two groups because they worked with ${first} at more than one program.`
+        : `${listNames(names)} are listed in two groups because their roles changed over the years.`;
   }
   return `${people}. ${why} ${derived}${support}`;
 }
