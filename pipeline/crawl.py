@@ -56,6 +56,8 @@ STAFF_PATHS = [
     "/sports/fball/coaches/index",
     "/sports/m-footbl/coaches/index",
     "/sports/football/staff",
+    "/sports/m-footbl/roster/",  # WMT: staff listed on the roster page
+    "/sports/football/roster/",
 ]
 
 MIN_INTERVAL = 1.0  # seconds between requests to one host
@@ -411,7 +413,7 @@ def apply_overrides(registry: list[dict]) -> None:
 
 # ---------------------------------------------------------------- staff pages
 # Bio links parse_staff accepts. crawl_pass2 widens this to staff-directory links.
-COACH_LINK = re.compile(r"/coaches/[^/?#]+/\d+")
+COACH_LINK = re.compile(r"/coaches/[^/?#]+/\d+|/roster/season/[^/]+/staff/[^/?#]+")  # SIDEARM | WMT
 # Link patterns that point into the whole athletics department's directory rather
 # than the football coaching staff: only football rows are kept from these.
 DIRECTORY_LINK = re.compile(r"/(staff-directory|staff)/[^/?#]+/\d+")
@@ -486,6 +488,8 @@ def parse_staff(html: str, base: str) -> list[dict]:
     """
     soup = BeautifulSoup(html, "html.parser")
     staff: dict[str, dict] = {}
+    # On a football-only staff page every directory link is football staff.
+    football_page = bool(re.search(r"football|fball|m-footbl", urlparse(base).path, re.I))
     # SIDEARM table view: each row has the coach link plus title cells
     for table in soup.select("table"):
         header = _table_header(table)
@@ -507,18 +511,29 @@ def parse_staff(html: str, base: str) -> list[dict]:
                 title = _fallback_title(cells, name)
             if _is_directory_link(a["href"]):
                 section = _section_label(tr) or ""
-                if not (re.search(r"football", section, re.I) or re.search(r"football", title, re.I)):
+                if section:  # sport headings decide when the page has them
+                    if not re.search(r"football", section, re.I):
+                        continue
+                elif not football_page and not re.search(r"football", title, re.I):
                     continue
             staff.setdefault(url, {"url": url, "name": name, "title": title})
     # SIDEARM card view and other layouts: any coach-bio link
     for a in _bio_links(soup):
         url = urljoin(base, a["href"]).split("?")[0]
         name = a.get_text(" ", strip=True)
+        if url not in staff and _is_directory_link(a["href"]) and a.find_parent("table") is not None:
+            continue  # table rows were already judged by their section above
         if url not in staff:
-            card = a.find_parent(["li", "div", "article"])
-            title_el = card.select_one('[class*="title"], [class*="position"]') if card else None
+            card, title_el = a, None
+            for _ in range(6):  # person cards keep the position a few levels up
+                card = card.find_parent(["li", "div", "article"])
+                if card is None:
+                    break
+                title_el = card.select_one('[class*="position"], [class*="title"]:not(title)')
+                if title_el and title_el.get_text(strip=True):
+                    break
             title = title_el.get_text(" ", strip=True) if title_el else ""
-            if _is_directory_link(a["href"]) and not re.search(r"football", title, re.I):
+            if _is_directory_link(a["href"]) and not football_page and not re.search(r"football", title, re.I):
                 continue
             staff[url] = {"url": url, "name": name, "title": title}
         elif name and len(name) > len(staff[url]["name"]) and not NOT_A_NAME.search(name):

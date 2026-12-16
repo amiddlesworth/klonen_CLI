@@ -25,10 +25,10 @@ from bs4 import BeautifulSoup
 import crawl
 from crawl import WORK, fetch
 
-EXTRA_LINK = re.compile(r"/(coaches|staff-directory|roster/staff|staff)/[^/?#]+/\d+")
+EXTRA_LINK = re.compile(r"/(coaches|staff-directory|roster/staff|staff)/[^/?#]+/\d+|/roster/season/[^/]+/staff/[^/?#]+")
 crawl.COACH_LINK = EXTRA_LINK  # widen the bio-link pattern used by parse_staff
 
-SKIP = {403, "robots-disallowed"}
+SKIP = {403, "robots-disallowed", "robots-unreachable"}
 
 
 def base_of(url: str) -> str | None:
