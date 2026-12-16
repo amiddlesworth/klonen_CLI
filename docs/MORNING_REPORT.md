@@ -88,7 +88,7 @@ Fixes from the audit have shipped, along with the long-bio re-extraction.
    - Can we see a sample for one conference?
 4. **USAJOBS:** skipped, per your decision. No key was requested.
 5. **Demo coach routes:** the demo coach (Justin Leatherman, Pacific (OR)) has no route into Rowan within three steps. The way-in card lists staffs the demo coach can reach instead. Should we switch to a demo account with real 1st- or 2nd-degree routes into Rowan?
-6. **Identity matching** across sources is being rerun on the final data. Fold it into the next resolve.
+6. **Identity matching** was rerun on the final data: 140,057 links across bios, staff pages, season lists and payroll, 0 ambiguous, 4 possible duplicate people flagged. The app does not use it yet; fold it into the next resolve.
 7. **Unchanged from night 1:** product name, legal review before any public launch (publicity rights, site terms, takedown flow), and hosting secrets.
 
 ## How to run things
