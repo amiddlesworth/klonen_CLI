@@ -1592,15 +1592,20 @@ def apply_staff_title(current: dict, title: str) -> list[str]:
 # ------------------------------------------------------------------ sources and corroboration
 # Every tenure carries 'sources' ([{type, url, year?}]) and a 'corroboration' level:
 #   public_record  a public payroll record names this person at this employer, in a season inside the
-#                  stint's span or next to it, with a title compatible with the stint's role
+#                  stint's span or next to it, with a title compatible with the stint's role. Only payroll:
+#                  it is the one source that does not come from a college's own website.
 #   multi_source   two or more independent kinds of source: the person's own bio ('bio'), the program's
-#                  current staff page ('staff_page'), another coach's bio naming them there ('other_bio')
-#   single_source  one kind of source only (two copies of the person's own bio are still one kind)
-SOURCE_TYPES = ("bio", "staff_page", "other_bio", "public_salary_record")
+#                  staff pages ('staff_page' for the current season, 'season_staff_page' for a past season's
+#                  staff list, match_season_staffs), another coach's bio naming them there ('other_bio')
+#   single_source  one kind of source only (two copies of the person's own bio are still one kind; the
+#                  program's current staff page and its past season lists are one kind, the program's roster
+#                  pages, so a staff-page-only stint confirmed by a season list stays single_source)
+SOURCE_TYPES = ("bio", "staff_page", "season_staff_page", "other_bio", "public_salary_record")
+SOURCE_KIND = {"season_staff_page": "staff_page"}
 
 
 def corroboration_level(sources: list[dict]) -> str:
-    kinds = {s["type"] for s in sources}
+    kinds = {SOURCE_KIND.get(s["type"], s["type"]) for s in sources}
     if "public_salary_record" in kinds:
         return "public_record"
     return "multi_source" if len(kinds) >= 2 else "single_source"
@@ -1773,6 +1778,35 @@ def _identity_conflict(a: list[str], b: list[str]) -> bool:
     return len(a) > 1 and len(b) > 1 and a[1][0] != b[1][0]
 
 
+def name_hits(p: dict, rows: list[dict]) -> list[tuple[dict, str]]:
+    """Rows (with '_toks', the row name's tokens) whose name is this person: the surname exactly
+    (split_payroll_name) and a first name that matches (first_name_match), with the match mode."""
+    last = name_tokens(p.get("lastName"))
+    if not last:
+        return []
+    out = []
+    for o in rows:
+        given = split_payroll_name(o["_toks"], last)
+        if given:
+            mode = first_name_match(p.get("firstName"), given)
+            if mode:
+                out.append((o, mode))
+    return out
+
+
+def best_identity_rows(hits: list[tuple[dict, str]]) -> list[tuple[dict, str]] | None:
+    """Rows of the single best-matching identity, or None when two conflicting identities tie."""
+    if not hits:
+        return []
+    top = max(MATCH_RANK[m] for _, m in hits)
+    best = [(o, m) for o, m in hits if MATCH_RANK[m] == top]
+    givens = {tuple(o["_toks"][:-1]) for o, _ in best}
+    gl = [list(g) for g in givens if g]
+    if any(_identity_conflict(a, b) for i, a in enumerate(gl) for b in gl[i + 1:]):
+        return None
+    return best
+
+
 def match_salaries(people: list[dict], tenures: list[dict], observations: list[dict],
                    org_ids_for_program: dict[str, set[str]]) -> tuple[list[dict], Counter]:
     """Attach public_salary_record sources to the tenures payroll rows confirm, and return candidate stints
@@ -1805,30 +1839,7 @@ def match_salaries(people: list[dict], tenures: list[dict], observations: list[d
     for t in tenures:
         tenures_by_person[t["personId"]].append(t)
 
-    def hits_for(p: dict, rows: list[dict]) -> list[tuple[dict, str]]:
-        last = name_tokens(p.get("lastName"))
-        if not last:
-            return []
-        out = []
-        for o in rows:
-            given = split_payroll_name(o["_toks"], last)
-            if given:
-                mode = first_name_match(p.get("firstName"), given)
-                if mode:
-                    out.append((o, mode))
-        return out
-
-    def best_identity(hits: list[tuple[dict, str]]) -> list[tuple[dict, str]] | None:
-        """Rows of the single best-matching payroll identity, or None when two conflicting identities tie."""
-        if not hits:
-            return []
-        top = max(MATCH_RANK[m] for _, m in hits)
-        best = [(o, m) for o, m in hits if MATCH_RANK[m] == top]
-        givens = {tuple(o["_toks"][:-1]) for o, _ in best}
-        gl = [list(g) for g in givens if g]
-        if any(_identity_conflict(a, b) for i, a in enumerate(gl) for b in gl[i + 1:]):
-            return None
-        return best
+    hits_for, best_identity = name_hits, best_identity_rows
 
     # who in the data could a payroll name be (for the no-bio-stint candidates)
     lastname_people: dict[str, list[dict]] = defaultdict(list)
