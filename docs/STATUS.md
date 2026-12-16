@@ -1,0 +1,34 @@
+# Status and decisions (2026-12-16)
+
+The source of truth if the conversation is summarized. Read with `docs/PROGRESS.md`, `design/integration-todo.md` and `docs/MORNING_REPORT.md`.
+
+## Founder decisions
+- **Scope:** coach profiles for every college football staff: NCAA FBS, FCS, D-II, D-III, NAIA and junior colleges (NJCAA + California CCCAA). No high schools.
+- **Jobs:** real listings from **public colleges only** (facts plus a link to the official posting; never copy posting text). Replace the fictional sample listings.
+- **Profiles are owned by coaches once they sign up.** No per-stint source/confidence markers in the UI. Coach-editable profiles after claiming.
+- **Coaching tree priority:** "way in": who can introduce you to a school's staff, with where and when each pair worked together; 1st/2nd/3rd-degree visualization supports it.
+- **Wanted:** staff history chart on program pages; accessibility and speed pass; salary records; archived staff history; weekly re-crawl with change detection; cross-source person matching.
+- **Not now:** side-by-side candidate comparison ("better in theory"); per-stint confidence UI.
+- **Example profile:** Pat Ruley, Rowan head coach (`/in/pat-ruley`), everywhere a profile is featured.
+- **AFCA leads:** the founder can buy them; most useful for junior colleges (almost all JUCO sites block crawlers). Ask AFCA about display rights vs. outreach-only, JUCO coverage, refresh rate, and a one-conference sample.
+- **Unchanged rules:** respect every site that blocks crawlers; never mark a real person as claimed; no gendered pronouns for coaches; never state facts about real people the sources don't support.
+
+## Honest data status
+- "Verified" in the D-III data mostly means the bio matches the same school's staff page (2,175 of 2,184); only 9 past stints are backed by another coach's bio. Past history is single-source until salary records, archived staff pages and identity matching land.
+
+## Coverage after crawling (883 programs)
+- Staff found: FBS 62/138, FCS 79/128, D-II 153/161, D-III 205/244, NAIA+JUCO 71/212 = 570. Most of the rest refuse automated access.
+- New bios fetched: 5,216 (2,318 with little or no history), from 372 programs.
+
+## Running workstreams (background workflows)
+1. Extraction of the 372 new programs (4 shards, `pipeline/workflows/extract.js`); outputs `pipeline/work/extract/*.json` (gitignored, so re-extraction needs the crawl cache).
+2. Public-college jobs: platform discovery, connectors (`pipeline/jobs.py`), app integration.
+3. Salary records: datasets, `pipeline/salaries.py`, corroboration in `resolve.py`, `tenures.sources/corroboration` columns.
+4. App: all-levels update, then staff history chart, coach-editable profiles, intro paths + interactive tree, then accessibility/speed pass.
+5. Data: `pipeline/archive_history.py` (Wayback snapshots), `pipeline/staff_changes.py` + `docs/RECRAWL.md`, `pipeline/identity.py`.
+
+## After they finish (orchestrator)
+- Resolve the full dataset (D-III + new extracts), fold in identity links, archive staffs and salary corroboration; run `check_dataset.py`; reseed.
+- Audit: random-stint spot-check against bios, design/domain review of the new screens with Pat Ruley as the example, link crawl, production build.
+- Refresh the private demo (https://claude.ai/artifact/WHdcyt6LcaGe6z51aWZnGf) and the report; update the strategy doc's Ingestion numbers.
+- Note: `pipeline/work/` (crawl cache, bios, extracts) is not in git and does not survive a container change. Commit `data/*.json` outputs promptly.

@@ -8,10 +8,12 @@ import { isMilestoneSeason, otherStops, staffRun, stopBefore, type MilestoneStin
 import { classifyMove, lastSeason, pastStints, recordStints, shownEnd, undatedStints, type MoveKind, type StintFacts } from "@/components/feed/moves";
 import { cleanTitle, inferredReason, pickQuote, positionKeys, schoolKey, schoolShort, stableHash, unnamedOrg } from "@/components/feed/text";
 import { CURRENT_SEASON } from "@/lib/brand";
-import { conferenceShort } from "@/lib/format";
+import { COLLEGE_LEVELS, conferenceShort, isCollegeLevel } from "@/lib/format";
+import { inScope, type FeedScope } from "@/components/feed/scope";
 import type { Session } from "@/lib/session";
 import { getMoves, getRecentJobs } from "./feed";
 import { getPeopleSummaries, getRelated } from "./people";
+import { conferenceKey } from "./orgs";
 import { getFollowedOrgIds } from "./program";
 import { visibleJobs } from "@/lib/demo-scope";
 
@@ -22,8 +24,12 @@ import { visibleJobs } from "@/lib/demo-scope";
  * hard-coded: every reason is computed from the signed-in viewer.
  */
 
-/** The feed's scope: Division III programs (the "Showing Division III" scope). */
-export const FEED_LEVEL = "NCAA D-III";
+/*
+ * Scope: moves, milestones and jobs are derived for every college level (COLLEGE_LEVELS) and then
+ * narrowed to the viewer's scope (components/feed/scope.ts: a level, a conference or every level;
+ * by default the viewer's own level).
+ */
+const FEED_LEVELS = [...COLLEGE_LEVELS] as string[];
 /** Full feed items per page; the long tail goes to the digest. */
 export const FULL_PER_PAGE = 6;
 /** Digest rows per page ("More staff moves"). */
@@ -313,7 +319,7 @@ async function getColleagues(personId: string) {
 /* ---------- Moves ---------- */
 
 /**
- * All Division III moves this season, with records, sources and quotes. Cached per request.
+ * All college moves this season (every level), with records, sources and quotes. Cached per request.
  *
  * getMoves() supplies the season's new stints; each one is then read against the coach's own past
  * stints (classifyMove): a stint that only restates last season's role at the same program is not a
@@ -334,7 +340,7 @@ export const getAllFeedMoves = cache(async (): Promise<FeedMove[]> => {
 });
 
 /** Bump when the derivation below changes, so a cached list from older code isn't served. */
-const FEED_MOVES_VERSION = "6";
+const FEED_MOVES_VERSION = "7";
 
 const buildFeedMoves = unstable_cache((): Promise<FeedMove[]> => deriveFeedMoves(), ["feed-moves", String(CURRENT_SEASON), FEED_MOVES_VERSION], {
   revalidate: 600,
@@ -452,7 +458,7 @@ async function deriveFeedMoves(): Promise<FeedMove[]> {
     if (seen.has(m.person.id)) continue;
     const stints = byPerson.get(m.person.id) ?? [];
     const current = stints.find((s) => s.isCurrent && !s.asPlayer && s.sport === "football" && s.startYear === CURRENT_SEASON);
-    if (!current || current.org.level !== FEED_LEVEL) continue;
+    if (!current || !isCollegeLevel(current.org.level)) continue;
     const info = personById.get(m.person.id);
     const coaching = pastStints(stints, current.id, CURRENT_SEASON, false);
     const playing = pastStints(stints, current.id, CURRENT_SEASON, true);
@@ -508,8 +514,8 @@ async function deriveFeedMoves(): Promise<FeedMove[]> {
       const had = priorOrgs[s.org.id];
       // A coaching stint outranks playing there; the first coaching stint seen is the latest.
       if (had && (had.playedOnly === false || s.asPlayer)) continue;
-      // The stint only where a facts line could need it: a Division III program the record doesn't show.
-      const needsStint = s.org.level === FEED_LEVEL && !record.some((r) => r.orgId === s.org.id);
+      // The stint only where a facts line could need it: a college program the record doesn't show.
+      const needsStint = isCollegeLevel(s.org.level) && !record.some((r) => r.orgId === s.org.id);
       priorOrgs[s.org.id] = { playedOnly: s.asPlayer, ...(needsStint ? { stint: toPrior(s) } : {}) };
     }
 
@@ -543,7 +549,7 @@ async function deriveFeedMoves(): Promise<FeedMove[]> {
 /* ---------- Milestones ---------- */
 
 /**
- * This season's milestones in Division III (§8.5): current football coaching stints whose start the
+ * This season's milestones at every college level (§8.5): current football coaching stints whose start the
  * source states, in a 10th, 15th, 20th or 25th-and-later season of an unbroken run on one staff
  * (staffRun). Longest runs first. Cached like the moves (data only, no viewer).
  */
@@ -556,7 +562,7 @@ export const getAllFeedMilestones = cache(async (): Promise<FeedMilestone[]> => 
   }
 });
 
-const FEED_MILESTONES_VERSION = "1";
+const FEED_MILESTONES_VERSION = "2";
 
 const buildFeedMilestones = unstable_cache((): Promise<FeedMilestone[]> => deriveFeedMilestones(), ["feed-milestones", String(CURRENT_SEASON), FEED_MILESTONES_VERSION], {
   revalidate: 600,
@@ -576,7 +582,7 @@ async function deriveFeedMilestones(): Promise<FeedMilestone[]> {
         eq(tenures.asPlayer, false),
         eq(tenures.sport, "football"),
         eq(tenures.yearsExplicit, true),
-        eq(organizations.level, FEED_LEVEL),
+        inArray(organizations.level, FEED_LEVELS),
         eq(people.isDemo, false),
         sql`${tenures.startYear} <= ${CURRENT_SEASON - 9}`,
       ),
@@ -597,10 +603,10 @@ async function deriveFeedMilestones(): Promise<FeedMilestone[]> {
   const out: FeedMilestone[] = [];
   for (const p of persons) {
     const stints = byPerson.get(p.id) ?? [];
-    // One milestone per coach: the current D-III staff with the longest run.
+    // One milestone per coach: the current college staff with the longest run.
     let best: { current: Stint; run: StaffRun<Stint> } | null = null;
     for (const current of stints) {
-      if (!current.isCurrent || current.asPlayer || current.sport !== "football" || current.org.level !== FEED_LEVEL) continue;
+      if (!current.isCurrent || current.asPlayer || current.sport !== "football" || !isCollegeLevel(current.org.level)) continue;
       const run = staffRun(current, stints, CURRENT_SEASON);
       if (run && isMilestoneSeason(run.seasons) && (!best || run.seasons > best.run.seasons)) best = { current, run };
     }
@@ -858,13 +864,18 @@ const MILESTONE_SLOT = 5;
 type PageInputs = { moves: FeedMove[]; jobs: FeedJob[]; milestones: FeedMilestone[] };
 
 /** The lists a filter needs (each cached), so a page and its bounds read the same data. */
-async function pageInputs(viewer: FeedViewer, filter: FeedFilter, kind: MoveFilterKind | null): Promise<PageInputs> {
+async function pageInputs(viewer: FeedViewer, filter: FeedFilter, kind: MoveFilterKind | null, scope: FeedScope): Promise<PageInputs> {
   const [moves, jobs, milestones] = await Promise.all([
     filter === "all" || filter === "moves" ? getAllFeedMoves() : Promise.resolve([] as FeedMove[]),
     filter === "all" || filter === "jobs" ? getFeedJobs(viewer) : Promise.resolve([] as FeedJob[]),
     filter === "all" || filter === "milestones" ? getAllFeedMilestones() : Promise.resolve([] as FeedMilestone[]),
   ]);
-  return { moves: filter === "moves" ? moves.filter((m) => matchesKind(m, kind)) : moves, jobs, milestones };
+  const scoped = moves.filter((m) => inScope(m.org, scope));
+  return {
+    moves: filter === "moves" ? scoped.filter((m) => matchesKind(m, kind)) : scoped,
+    jobs: jobs.filter((j) => inScope(j.org, scope)),
+    milestones: milestones.filter((ms) => inScope(ms.org, scope)),
+  };
 }
 
 function countPages(filter: FeedFilter, { moves, jobs, milestones }: PageInputs, ordered: Ordered | null): number {
@@ -878,15 +889,15 @@ function countPages(filter: FeedFilter, { moves, jobs, milestones }: PageInputs,
  * How many pages a filter has, for the page's bounds check before anything streams (a page past
  * the end is a real 404). Reads the cached lists only; no rendering work.
  */
-export async function getFeedTotalPages(viewer: FeedViewer, filter: FeedFilter, kind: MoveFilterKind | null): Promise<number> {
-  const inputs = await pageInputs(viewer, filter, kind);
+export async function getFeedTotalPages(viewer: FeedViewer, filter: FeedFilter, kind: MoveFilterKind | null, scope: FeedScope): Promise<number> {
+  const inputs = await pageInputs(viewer, filter, kind, scope);
   const ordered = filter === "all" || filter === "moves" ? orderMoves(inputs.moves, viewer) : null;
   return countPages(filter, inputs, ordered);
 }
 
 /** One page of the viewer's feed. */
-export async function getFeedPage(viewer: FeedViewer, filter: FeedFilter, page: number, kind: MoveFilterKind | null = null): Promise<FeedPage> {
-  const inputs = await pageInputs(viewer, filter, kind);
+export async function getFeedPage(viewer: FeedViewer, filter: FeedFilter, page: number, kind: MoveFilterKind | null, scope: FeedScope): Promise<FeedPage> {
+  const inputs = await pageInputs(viewer, filter, kind, scope);
   const { moves, jobs: jobList, milestones } = inputs;
 
   if (filter === "jobs") {
@@ -952,7 +963,7 @@ export type CarouselTracker = {
   promotions: number;
   /** Other role changes at the same program (sideways or unclear): in the Moves list, in neither KPI. */
   otherMoves: number;
-  /** Open Division III jobs, the same number on the rail and the phone summary. */
+  /** Open jobs in the scope, the same number on the rail and the phone summary. */
   openJobs: number;
   /** How many of those are sample listings (the "Sample" chip shows while any are). */
   sampleJobs: number;
@@ -970,15 +981,19 @@ const isHire = (m: FeedMove) => m.kind === "joined" || m.kind === "returned";
  * Numbers for the right-rail tracker, from the same classified moves the cards show: hires (new to
  * the program, returns included) and promotions (a more senior role at the same program).
  */
-export async function getCarouselTracker(viewer: FeedViewer): Promise<CarouselTracker> {
+export async function getCarouselTracker(viewer: FeedViewer, scope: FeedScope): Promise<CarouselTracker> {
   const jobScope = await visibleJobs();
-  const [moves, [{ programs }], [{ open, sample }]] = await Promise.all([
+  const orgScope = and(
+    scope.level ? eq(organizations.level, scope.level) : inArray(organizations.level, FEED_LEVELS),
+    scope.conference ? eq(conferenceKey, scope.conference) : undefined,
+  );
+  const [allMoves, [{ programs }], [{ open, sample }]] = await Promise.all([
     getAllFeedMoves(),
     db
       .select({ programs: sql<number>`count(distinct ${people.currentOrgId})::int` })
       .from(people)
       .innerJoin(organizations, eq(organizations.id, people.currentOrgId))
-      .where(and(eq(organizations.level, FEED_LEVEL), eq(people.isDemo, false))),
+      .where(and(orgScope, eq(people.isDemo, false))),
     db
       .select({
         open: count(),
@@ -986,8 +1001,9 @@ export async function getCarouselTracker(viewer: FeedViewer): Promise<CarouselTr
       })
       .from(jobs)
       .innerJoin(organizations, eq(organizations.id, jobs.orgId))
-      .where(and(eq(jobs.status, "open"), eq(organizations.level, FEED_LEVEL), jobScope)),
+      .where(and(eq(jobs.status, "open"), orgScope, jobScope)),
   ]);
+  const moves = allMoves.filter((m) => inScope(m.org, scope));
   const byConf = new Map<string, TrackerRow>();
   for (const m of moves) {
     const c = m.org.conferenceAbbr;
@@ -1143,7 +1159,7 @@ export async function getPeopleYouMayKnow(viewer: FeedViewer, limit = 3): Promis
       .limit(50);
     const match = alumni
       .filter((a) => !exclude.has(a.id) && !taken.has(a.id))
-      .sort((a, b) => Number(b.orgLevel === FEED_LEVEL) - Number(a.orgLevel === FEED_LEVEL) || (ROLE_RANK[a.roleGroup ?? "other"] ?? 4) - (ROLE_RANK[b.roleGroup ?? "other"] ?? 4) || a.fullName.localeCompare(b.fullName));
+      .sort((a, b) => Number(b.orgLevel === viewer.org?.level) - Number(a.orgLevel === viewer.org?.level) || (ROLE_RANK[a.roleGroup ?? "other"] ?? 4) - (ROLE_RANK[b.roleGroup ?? "other"] ?? 4) || a.fullName.localeCompare(b.fullName));
     const a = match[0];
     if (a) {
       push({

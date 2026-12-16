@@ -229,13 +229,14 @@ def run_diff(prev_ref: str | None, cur_ref: str | None, date: str | None, out_di
     if cur_path is None:
         t = today()
         cur_date, cur_path = (t, snap_dir / f"{t}.json") if (snap_dir / f"{t}.json").exists() else (t, staff_path)
+    cur_date = cur_date or date or today()  # a path not named by date: the run date stands in
     prev_date, prev_path = resolve_ref(prev_ref, snap_dir)
     if prev_path is None:
-        earlier = [d for d in list_snapshots(snap_dir) if cur_date is None or d < cur_date]
+        earlier = [d for d in list_snapshots(snap_dir) if d < cur_date]
         if not earlier:
             raise SystemExit(f"no snapshot dated before {cur_date} in {snap_dir}; take one with 'snapshot' first")
         prev_date, prev_path = earlier[-1], snap_dir / f"{earlier[-1]}.json"
-    detected_on = date or cur_date or today()
+    detected_on = date or cur_date
     result = diff_snapshots(json.loads(prev_path.read_text()), json.loads(cur_path.read_text()), detected_on)
     out = {"detected_on": detected_on,
            "previous": {"date": prev_date, "source": _rel(prev_path)},
