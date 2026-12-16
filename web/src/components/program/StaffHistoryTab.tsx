@@ -25,9 +25,9 @@ import { evidenceReason, peopleCount } from "./text";
 const FILL: Record<HistoryLevel, string> = { head: "bg-lvl-head", coord: "bg-lvl-coord", pos: "bg-lvl-pos", support: "bg-border-strong" };
 
 /** Chart geometry (px): name column, one column per season, and the "Where they went" gutter. */
-const NAME_W = 184;
+const NAME_W = 160;
 const COL_W = 28;
-const GUTTER_W = 136;
+const GUTTER_W = 176;
 
 /** The one line that explains why history thins out going back (most rows come from current bios). */
 const THIN_NOTE = "Built from current coaches' bios, so earlier seasons show only people who are still coaching.";
@@ -44,27 +44,21 @@ function WentMarker({ row }: { row: HistoryRow }) {
   const { next, now } = went;
   const shown = next ?? now;
   const title = [next && `Next: ${next.name}`, now && `Now at ${now.name}`].filter(Boolean).join(" · ") || "Next stop not in the source";
+  if (!shown) return <span className="truncate text-caption text-fg-3">Not in source</span>;
   return (
-    <span className="flex min-w-0 items-center gap-1 pl-1.5 text-caption text-fg-2" title={title}>
-      <Icon icon={ArrowRight} size={12} className="shrink-0 text-fg-3" />
-      {shown ? (
-        <span className="min-w-0 truncate">
-          <span className="sr-only">{next ? "Went next to " : "Now at "}</span>
-          <Link href={`/programs/${shown.slug}`} className="font-medium text-fg-1 underline-offset-2 hover:underline">
-            {shown.shortName}
+    <span className="min-w-0 truncate text-caption text-fg-2" title={title}>
+      <span className="sr-only">{next ? `${row.person.fullName} went next to ` : `${row.person.fullName} is now at `}</span>
+      <Link href={`/programs/${shown.slug}`} className="font-medium text-fg-1 underline-offset-2 hover:underline">
+        {shown.shortName}
+      </Link>
+      {next && now && now.slug !== next.slug && (
+        <span className="text-fg-3">
+          {" "}
+          · now{" "}
+          <Link href={`/programs/${now.slug}`} className="underline-offset-2 hover:underline">
+            {now.shortName}
           </Link>
-          {next && now && now.slug !== next.slug && (
-            <span className="text-fg-3">
-              {" "}
-              · now{" "}
-              <Link href={`/programs/${now.slug}`} className="underline-offset-2 hover:underline">
-                {now.shortName}
-              </Link>
-            </span>
-          )}
         </span>
-      ) : (
-        <span className="truncate text-fg-3">Not in source</span>
       )}
     </span>
   );
@@ -141,8 +135,11 @@ function Chart({ history, shortName }: { history: StaffHistory; shortName: strin
             <div key={`${e.personSlug}-${e.start}`} aria-hidden="true" style={{ gridColumn: `${a} / ${b}`, gridRow: `1 / ${lastRow + 1}` }} className="border-x border-divider bg-surface-2" />
           );
         })}
-        {eras.map((e) => {
-          const a = col(Math.max(e.start, from));
+        {eras.map((e, i) => {
+          // The label ends at its band's right edge and may run left over seasons with no era, so a
+          // one-season era still shows the name.
+          const prevEnd = i > 0 ? eras[i - 1].end : from - 1;
+          const a = col(Math.max(prevEnd + 1, from));
           const b = col(e.end) + 1;
           return (
             <Link
@@ -151,7 +148,7 @@ function Chart({ history, shortName }: { history: StaffHistory; shortName: strin
               title={eraLabel(e)}
               aria-label={eraLabel(e)}
               style={{ gridColumn: `${a} / ${b}`, gridRow: 1 }}
-              className="relative z-[1] min-w-0 truncate px-1.5 text-caption font-medium leading-5 text-fg-2 underline-offset-2 hover:text-fg-1 hover:underline"
+              className="relative z-[1] min-w-0 justify-self-end truncate px-1.5 text-caption font-medium leading-5 text-fg-2 underline-offset-2 hover:text-fg-1 hover:underline"
             >
               {e.shortName}
             </Link>
@@ -173,7 +170,7 @@ function Chart({ history, shortName }: { history: StaffHistory; shortName: strin
         <span aria-hidden="true" style={{ gridColumn: `${col(to) - 1} / ${col(to) + 1}`, gridRow: 2 }} className="num self-end justify-self-end pb-1 pr-1 text-caption font-medium text-fg-2">
           {to}
         </span>
-        <span style={{ gridColumn: n + 2, gridRow: 2 }} className="self-end pb-1 pl-1.5 text-caption text-fg-3">
+        <span style={{ gridColumn: n + 2, gridRow: "1 / 3" }} className="sticky right-0 z-[2] flex items-end bg-surface pb-1 pl-3 text-caption text-fg-3">
           Where they went
         </span>
 
@@ -200,11 +197,14 @@ function Chart({ history, shortName }: { history: StaffHistory; shortName: strin
                     .map((s) => (
                       <Bar key={s.start} span={clip(s, from)} name={row.person.fullName} from={from} row={at} />
                     ))}
-                  {row.went && (
-                    <div style={{ gridColumn: `${Math.min(col(lastSpan.end) + 1, n + 2)} / ${n + 3}`, gridRow: at }} className="relative z-[1] flex min-w-0 items-center">
-                      <WentMarker row={row} />
-                    </div>
+                  {row.went && lastSpan.end < to && (
+                    <span aria-hidden="true" style={{ gridColumn: col(lastSpan.end) + 1, gridRow: at }} className="relative z-[1] flex items-center pl-0.5 text-fg-3">
+                      <Icon icon={ArrowRight} size={12} />
+                    </span>
                   )}
+                  <div style={{ gridColumn: n + 2, gridRow: at }} className="sticky right-0 z-[2] flex min-w-0 items-center bg-surface pl-3">
+                    {row.went ? <WentMarker row={row} /> : null}
+                  </div>
                 </div>
               );
             })}
@@ -250,6 +250,28 @@ function Legend({ history }: { history: StaffHistory }) {
   );
 }
 
+type SeasonItem = StaffHistory["seasons"][number];
+
+/** Seasons newest first, with a marker for each stretch where nobody is listed ("No one listed 2017–2022"). */
+function withGaps(seasons: SeasonItem[], top: number): (SeasonItem | { gap: [number, number] })[] {
+  const out: (SeasonItem | { gap: [number, number] })[] = [];
+  let expect = top;
+  for (const s of seasons) {
+    if (s.year < expect) out.push({ gap: [s.year + 1, expect] });
+    out.push(s);
+    expect = s.year - 1;
+  }
+  return out;
+}
+
+function gapRow([a, b]: [number, number]) {
+  return (
+    <li key={`gap-${a}`} className="flex min-h-9 items-center border-t border-divider pl-[22px] text-caption text-fg-3">
+      No one listed for <span className="num ml-1">{a === b ? a : `${a}–${b}`}</span>
+    </li>
+  );
+}
+
 /** Phone (below md): a vertical list of seasons, newest first, each listing who was on staff. */
 function SeasonList({ history }: { history: StaffHistory }) {
   const recent = history.seasons.slice(0, HISTORY_WINDOW);
@@ -277,13 +299,16 @@ function SeasonList({ history }: { history: StaffHistory }) {
                       {e.role}
                       {e.inferred && (
                         <>
-                          {" · "}
-                          <InferredYear reason={evidenceReason(e.evidence)}>
-                            <span className="num">{s.year}</span>
-                          </InferredYear>
+                          {" "}
+                          <span className="whitespace-nowrap">
+                            ·{" "}
+                            <InferredYear reason={evidenceReason(e.evidence)}>
+                              <span className="num">{s.year}</span>
+                            </InferredYear>
+                          </span>
                         </>
                       )}
-                      {e.undated && <span className="text-fg-3"> · start year not in source</span>}
+                      {e.undated && <span className="text-fg-3"> <span className="whitespace-nowrap">· start</span> year not in source</span>}
                     </span>
                   </span>
                 </Link>
@@ -296,13 +321,13 @@ function SeasonList({ history }: { history: StaffHistory }) {
   };
   return (
     <div>
-      <ul>{recent.map((s, i) => season(s, i === 0))}</ul>
+      <ul>{withGaps(recent, history.to).map((s, i) => ("gap" in s ? gapRow(s.gap) : season(s, i === 0)))}</ul>
       {earlier.length > 0 && (
         <details className="group/more border-t border-divider">
           <summary className="flex min-h-11 cursor-pointer list-none items-center text-small font-medium text-fg-2 group-open/more:hidden [&::-webkit-details-marker]:hidden">
             Show {earlier.length} earlier {earlier.length === 1 ? "season" : "seasons"}
           </summary>
-          <ul>{earlier.map((s) => season(s, false))}</ul>
+          <ul>{withGaps(earlier, recent[recent.length - 1]?.year - 1).map((s) => ("gap" in s ? gapRow(s.gap) : season(s, false)))}</ul>
         </details>
       )}
     </div>
@@ -347,7 +372,7 @@ export async function StaffHistoryTab({ org }: { org: ProgramOrg }) {
         </span>
       </p>
       <div className="max-md:hidden">
-        <HistoryReadout>
+        <HistoryReadout hint={history.from < history.to - HISTORY_WINDOW + 1 ? `Seasons before ${history.to - HISTORY_WINDOW + 1}: scroll the chart sideways.` : undefined}>
           <Chart history={history} shortName={org.shortName} />
         </HistoryReadout>
       </div>

@@ -122,9 +122,9 @@ export type EditableStint = {
   sourceUrl: string | null;
 };
 
-/** The edit page's Experience list for a person in one scope. */
-export async function getEditableStints(personId: string, scope: string | null): Promise<{ edited: boolean; stints: EditableStint[] }> {
-  const [edits, sourced] = await Promise.all([getProfileEdits(personId, scope), getSourcedStints(personId)]);
+/** The edit page's Experience list: the coach's stints when the edits have them, else the sourced stints. */
+export async function getEditableStints(personId: string, edits: ProfileEdits | null): Promise<{ edited: boolean; stints: EditableStint[] }> {
+  const sourced = edits?.experienceEdited ? await getSourcedStints(personId) : new Map<number, SourcedStint>();
   if (edits?.experienceEdited) {
     return {
       edited: true,

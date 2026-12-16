@@ -1368,7 +1368,8 @@ _NICK_GROUPS = [
     "jeremiah jeremy", "abraham abe", "isaac ike", "montgomery monty", "randall randy", "rodney rod",
     "roderick rod", "russell russ", "stanley stan", "clifford cliff", "curtis curt", "dennis denny",
     "everett rett", "garrett gary", "gary garry", "jason jay", "joel joe", "marcus marc mark", "martin marty",
-    "mathew matthew matt", "oliver ollie", "solomon sol", "spencer spence", "sylvester sly", "wesley wes",
+    "mathew matthew matt", "oliver ollie", "jackson jack", "jaxon jax", "jordan jordy", "benedict ben",
+    "christian chris", "joshua josh", "kristian kris", "trenton trent", "dakota kody", "cody codey", "colton colt", "solomon sol", "spencer spence", "sylvester sly", "wesley wes",
 ]
 NICKNAMES: dict[str, set[int]] = defaultdict(set)
 for _i, _g in enumerate(_NICK_GROUPS):
@@ -1376,7 +1377,8 @@ for _i, _g in enumerate(_NICK_GROUPS):
         NICKNAMES[_n].add(_i)
 MATCH_RANK = {"exact": 5, "nickname": 4, "middle": 3, "initials": 2, "initial": 1}
 # Payroll title classes
-TITLE_EXCLUDED = re.compile(r"official|referee|umpire|event (?:staff|worker)|\busher\b|camp counselor|tutor|mentor|special payment", re.I)
+TITLE_EXCLUDED = re.compile(r"official|referee|umpire|event (?:staff|worker)|\busher\b|camp counselor|tutor|mentor|special payment|"
+                            r"announcer|facility attendant|ticket|concession", re.I)
 TITLE_TRAINER = re.compile(r"athletic trainer|\bathl?\.? trainer", re.I)
 TITLE_COACH = re.compile(r"coach|football|strength|strgth|conditioning|graduate assistant", re.I)
 TITLE_ATHLETICS = re.compile(r"athl|operations|equip|specialist|director|coordinator|administrator|video|recruit", re.I)
@@ -1420,8 +1422,6 @@ def first_name_match(first_raw: str | None, given: list[str]) -> str | None:
         return "initial" if f[0] == g0 else None
     if NICKNAMES.get(f, set()) & NICKNAMES.get(g0, set()):
         return "nickname"
-    if (len(f) >= 3 and g0.startswith(f)) or (len(g0) >= 3 and f.startswith(g0)):
-        return "nickname"  # Matt / Matthew, Zach / Zachary
     if len(given) > 1 and len(given[1]) > 1 and (f == given[1] or NICKNAMES.get(f, set()) & NICKNAMES.get(given[1], set())):
         return "middle"
     raw = (first_raw or "").strip()
@@ -1606,7 +1606,7 @@ def match_salaries(people: list[dict], tenures: list[dict], observations: list[d
             basis = "extends_known_stint" if windows else "dates_for_undated_stint"
             candidates += _candidate_runs(p, oid, uncovered, basis)
         # ---- employers the bio never mentions
-        others = [o for o in pool if not (o["_orgs"] & person_orgs)
+        others = [o for o in pool if not (o["_orgs"] & person_orgs) and payroll_title_class(o.get("title")) != "excluded"
                   and (o.get("football") or re.search(r"football", o.get("title") or "", re.I))]
         by_emp: dict[str, list[dict]] = defaultdict(list)
         for o in others:

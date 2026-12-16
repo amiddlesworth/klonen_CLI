@@ -23,7 +23,7 @@ export const HISTORY_LEVELS: HistoryLevel[] = ["head", "coord", "pos", "support"
 export const HISTORY_GROUP_LABEL: Record<HistoryLevel, string> = {
   head: "Head coaches",
   coord: "Coordinators",
-  pos: "Position coaches and assistants",
+  pos: "Assistant coaches",
   support: "Support staff",
 };
 
@@ -31,7 +31,7 @@ export const HISTORY_GROUP_LABEL: Record<HistoryLevel, string> = {
 export const HISTORY_LEVEL_LABEL: Record<HistoryLevel, string> = {
   head: "Head coach",
   coord: "Coordinator",
-  pos: "Position coach or assistant",
+  pos: "Position coach or GA",
   support: "Support staff",
 };
 

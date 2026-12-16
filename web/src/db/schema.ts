@@ -105,6 +105,25 @@ export const tenures = pgTable(
     sourceUrl: text("source_url"),
     verified: boolean("verified").notNull().default(false), // corroborated by a second source
     sortOrder: integer("sort_order").notNull().default(0),
+    // Where this stint comes from (pipeline/resolve.py): the person's bio, the program's current staff page,
+    // another coach's bio naming them there, or public payroll rows confirming them at this employer.
+    sources: jsonb("sources")
+      .$type<
+        {
+          type: "bio" | "staff_page" | "other_bio" | "public_salary_record";
+          url: string | null;
+          year?: number; // payroll year as published (see yearBasis) or the staff page's season
+          season?: number; // payroll rows: the football season the pay year covers
+          sourceId?: string; // payroll rows: data/salary_sources.json id
+          title?: string | null; // payroll rows: the job title on the payroll
+          yearBasis?: "calendar" | "fiscal" | "snapshot";
+        }[]
+      >()
+      .notNull()
+      .default([]),
+    // public_record: a payroll row names this person at this employer in (or next to) these seasons with a
+    // compatible title; multi_source: two or more kinds of source; single_source: one kind only.
+    corroboration: text("corroboration").$type<"single_source" | "multi_source" | "public_record">().notNull().default("single_source"),
   },
   (t) => [index("tenures_person_idx").on(t.personId), index("tenures_org_idx").on(t.orgId)],
 );

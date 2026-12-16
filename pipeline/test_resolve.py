@@ -4,7 +4,7 @@ Run: python3 -I pipeline/test_resolve.py
 Covers: role classification (cases from audit 1), sport handling, name cleaning, role and
 title cleaning, semicolon splitting, yearsExplicit, spans and edge intervals, org matching
 (ties, renamed schools, guarded fuzzy matches, state hints), unmatched-org keys, org kinds,
-bio excerpts, crawl.py's robots/429 handling and header-aware staff parsing, and the residual-data
+bio excerpts, public salary record matching and corroboration levels, crawl.py's robots/429 handling and header-aware staff parsing, and the residual-data
 fixes: superseded stints keep an unknown end (no invented continuous tenure), the Hendrix F10 edge,
 support-staff sports, role annotations and placeholders, and stable namesake slugs.
 """
@@ -17,6 +17,10 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import crawl  # noqa: E402
 import resolve as R  # noqa: E402
+from resolve import (  # noqa: E402
+    corroboration_level, first_name_match, match_salaries, name_tokens, payroll_season, split_payroll_name,
+    title_compatible,
+)
 from resolve import (  # noqa: E402
     CURRENT_SEASON, PINNED_SLUGS, apply_staff_title, assign_slugs, assign_unmatched, bio_excerpt, build_edges,
     choose_current, classify, clean_conference_abbr, clean_role, clean_title, current_title_note, normalize_sport,
@@ -677,9 +681,121 @@ def test_parse_staff() -> list[str]:
     return errors
 
 
+def _obs(name, prog, year, title="ASSISTANT COACH", basis="calendar", football=False, state="IA"):
+    return {"source_id": "test", "state": state, "employer": prog.upper(), "program_id": prog, "name": name,
+            "title": title, "year": year, "year_basis": basis, "football": football, "source_url": f"https://pay.example/{prog}"}
+
+
+def _ten(pid, org, rg, s, e, cur=False, role="Coach", sport="football", player=False, sources=None):
+    return {"personId": pid, "orgId": org, "roleGroup": rg, "role": role, "startYear": s, "endYear": e, "isCurrent": cur,
+            "sport": sport, "asPlayer": player, "sources": list(sources or [{"type": "bio", "url": f"https://bio/{pid}"}])}
+
+
+def test_salary_matching() -> list[str]:
+    errors = []
+    # names: tokens, surnames, first-name modes
+    if name_tokens("Patrick J. O'Brien Jr.") != ["patrick", "j", "obrien"]:
+        errors.append("name_tokens drops punctuation and suffixes")
+    if split_payroll_name(["joe", "mc", "donald"], ["mcdonald"]) != ["joe"]:
+        errors.append("'Mc Donald' is the surname McDonald")
+    if split_payroll_name(["joe", "smith"], ["smyth"]) is not None:
+        errors.append("a different surname never matches")
+    for first, given, want in [
+        ("Pat", ["patrick", "j"], "nickname"), ("Patrick", ["patrick"], "exact"), ("Mike", ["michael", "a"], "nickname"),
+        ("Zach", ["joseph", "zachary"], "middle"), ("J.T.", ["john", "thomas"], "initials"), ("Jim", ["j"], "initial"),
+        ("Michael", ["michaela"], None),  # a longer name is not a nickname of a shorter one
+        ("Matt", ["mark"], None), ("Jim", ["k"], None), ("Al", ["albert"], "nickname"),
+    ]:
+        got = first_name_match(first, given)
+        if got != want:
+            errors.append(f"first_name_match({first!r}, {given}) = {got}, want {want}")
+    # seasons: fiscal year Y is season Y-1; calendar pay and snapshots are season Y
+    if payroll_season({"year": 2024, "year_basis": "fiscal"}) != 2023 or payroll_season({"year": 2024, "year_basis": "calendar"}) != 2024:
+        errors.append("payroll_season")
+    # titles
+    pc = _ten("p", "o", "position_coach", 2020, 2022)
+    for title, want in [("ASSISTANT COACH", True), ("SUCoach4", True), ("Athletic Officials", False),
+                        ("Assistant Coach - Womens Basketball", False), ("ATHLETICS PROFESSIONAL", False),
+                        ("ASSISTANT ATHLETIC TRAINER", False), ("Assistant Coach - Football", True)]:
+        if title_compatible(pc, {"title": title}) != want:
+            errors.append(f"title_compatible(position coach, {title!r}) != {want}")
+    if not title_compatible(_ten("p", "o", "ga_analyst", 2020, 2020), {"title": "ATHLETICS PROFESSIONAL"}):
+        errors.append("an analyst can be 'ATHLETICS PROFESSIONAL'")
+    if title_compatible(_ten("p", "o", "player", 2010, 2013, player=True), {"title": "ASSISTANT COACH"}):
+        errors.append("a playing stint is never confirmed by payroll")
+    if not title_compatible(_ten("p", "o", "other", 2010, 2011, sport="basketball"), {"title": "Basketball Asst Coach Men"}):
+        errors.append("a basketball stint is confirmed by a basketball coaching title")
+    # corroboration levels
+    for srcs, want in [([{"type": "bio"}], "single_source"), ([{"type": "bio"}, {"type": "bio"}], "single_source"),
+                       ([{"type": "bio"}, {"type": "staff_page"}], "multi_source"),
+                       ([{"type": "bio"}, {"type": "public_salary_record"}], "public_record"), ([], "single_source")]:
+        if corroboration_level(srcs) != want:
+            errors.append(f"corroboration_level({[x['type'] for x in srcs]}) != {want}")
+    # end to end
+    people = [
+        {"id": "p-pat", "fullName": "Pat Ruley", "firstName": "Pat", "lastName": "Ruley"},
+        {"id": "p-ann", "fullName": "Ann Lee", "firstName": "Ann", "lastName": "Lee"},
+        {"id": "p-bo", "fullName": "Bo Smith", "firstName": "Bo", "lastName": "Smith"},
+        {"id": "p-joe", "fullName": "Joe Hart", "firstName": "Joe", "lastName": "Hart"},
+        {"id": "p-joe2", "fullName": "Joe Hart", "firstName": "Joe", "lastName": "Hart"},
+        {"id": "p-kim", "fullName": "Kim Cho", "firstName": "Kim", "lastName": "Cho"},
+    ]
+    t_pat = _ten("p-pat", "ncaa-1", "position_coach", 2016, 2017)
+    t_pat_player = _ten("p-pat", "ncaa-1", "player", 2010, 2013, player=True)
+    t_ann = _ten("p-ann", "ncaa-1", "position_coach", 2015, 2015)
+    t_bo = _ten("p-bo", "ncaa-1", "position_coach", 2019, 2020)
+    t_kim = _ten("p-kim", "ncaa-1", "position_coach", None, None)
+    tenures = [t_pat, t_pat_player, t_ann, t_bo, t_kim,
+               _ten("p-joe", "ncaa-9", "head_coach", 2020, None, cur=True), _ten("p-joe2", "ncaa-8", "head_coach", 2021, None, cur=True)]
+    obs = [
+        _obs("Patrick J Ruley", "ncaa-1", 2017, basis="fiscal"),   # season 2016: confirms
+        _obs("Patrick J Ruley", "ncaa-1", 2018, basis="fiscal"),   # season 2017: confirms
+        _obs("Patrick J Ruley", "ncaa-1", 2019, basis="fiscal"),   # season 2018: adjacent, confirms
+        _obs("Patrick J Ruley", "ncaa-1", 2021, basis="fiscal"),   # season 2020: the bio omits it -> candidate
+        _obs("Patrick J Ruley", "ncaa-1", 2022, basis="fiscal"),   # season 2021 -> same candidate run
+        _obs("Ann Lee", "ncaa-1", 2015, title="Athletic Officials"),  # not a coaching job: no confirmation
+        _obs("Bo A Smith", "ncaa-1", 2019), _obs("Bo B Smith", "ncaa-1", 2020),  # two payroll identities: ambiguous
+        _obs("Kim Cho", "ncaa-1", 2014), _obs("Kim Cho", "ncaa-1", 2015),  # undated stint: dates go to review
+        _obs("Joseph Hart", "ncaa-5", 2012, title="ASST FOOTBALL COACH", football=True),  # two Joe Harts: no candidate
+        _obs("Pat Ruley", "ncaa-7", 2012, title="ASST FOOTBALL COACH", football=True, state="NJ"),  # no bio stint there
+        _obs("Pat Ruley", "ncaa-6", 2011, title="ASSISTANT COACH", football=False),  # not football-flagged: ignored
+    ]
+    cands, stats = match_salaries(people, tenures, obs, {})
+    seasons = sorted(s["season"] for s in t_pat["sources"] if s["type"] == "public_salary_record")
+    if seasons != [2016, 2017, 2018] or corroboration_level(t_pat["sources"]) != "public_record":
+        errors.append(f"Ruley's 2016-17 stint is confirmed by seasons 2016-18, got {seasons}")
+    if any(s["type"] == "public_salary_record" for s in t_pat_player["sources"]):
+        errors.append("the playing stint got a payroll source")
+    if any(s["type"] == "public_salary_record" for t in (t_ann, t_bo, t_kim) for s in t["sources"]):
+        errors.append("officials title, ambiguous identity or undated stint must not confirm")
+    got = sorted((c["personId"], c["orgId"], c["startYear"], c["endYear"], c["basis"]) for c in cands)
+    want = sorted([("p-pat", "ncaa-1", 2020, 2021, "extends_known_stint"),
+                   ("p-kim", "ncaa-1", 2014, 2015, "dates_for_undated_stint"),
+                   ("p-pat", "ncaa-7", 2012, 2012, "no_bio_stint_at_employer")])
+    if got != want:
+        errors.append(f"candidates {got} != {want}")
+    if any(c["flag"] != "from_public_record" or not c["sources"] for c in cands):
+        errors.append("every candidate is flagged from_public_record and lists its payroll rows")
+    if stats["people_with_public_record"] != 1 or stats["ambiguous_payroll_identity"] != 1:
+        errors.append(f"stats {dict(stats)}")
+    if t_pat["startYear"] != 2016 or t_pat["endYear"] != 2017 or len(tenures) != 7:
+        errors.append("payroll rows never change or add displayed stints")
+    # a JUCO payroll program maps to the org built from bios with the same name
+    orgs = {"org-georgia-military-college-ga": {"id": "org-georgia-military-college-ga", "name": "Georgia Military College",
+                                                "kind": "college", "state": "GA"},
+            "org-georgia-military-college-tx": {"id": "org-georgia-military-college-tx", "name": "Georgia Military College",
+                                                "kind": "college", "state": "TX"}}
+    reg = {"juco-georgia-military": {"name": "Georgia Military College", "short_name": "Georgia Military", "state": "GA"}}
+    m = R.salary_org_ids([{"program_id": "juco-georgia-military"}], reg, orgs)
+    if m != {"juco-georgia-military": {"juco-georgia-military", "org-georgia-military-college-ga"}}:
+        errors.append(f"salary_org_ids: {m}")
+    return errors
+
+
 TESTS = [test_classify, test_sport, test_names, test_roles_and_titles, test_split, test_years_explicit, test_spans_and_edges,
          test_superseded_stints, test_f10_hendrix, test_staff_title, test_slugs,
-         test_org_matching, test_unmatched_keys, test_org_kinds, test_bio_excerpt, test_crawl_politeness, test_parse_staff]
+         test_org_matching, test_unmatched_keys, test_org_kinds, test_bio_excerpt, test_crawl_politeness, test_parse_staff,
+         test_salary_matching]
 
 
 def main() -> int:
