@@ -80,7 +80,8 @@ function WentMarker({ row }: { row: HistoryRow }) {
   const nowLine = now && (!next || now.slug !== next.slug) ? now : null;
   const sentence = wentSentence(row);
   const link = (o: { slug: string; shortName: string }, strong: boolean) => (
-    <Link href={`/programs/${o.slug}`} className={cn("underline-offset-2 hover:underline", strong && "font-medium text-fg-1")}>
+    // min-h-6: a 24px target (WCAG 2.2 target-size); the rows are 32px, or 48px with two lines
+    <Link href={`/programs/${o.slug}`} className={cn("inline-flex min-h-6 items-center underline-offset-2 hover:underline", strong && "font-medium text-fg-1")}>
       {o.shortName}
     </Link>
   );
@@ -168,7 +169,7 @@ function Chart({ history, shortName }: { history: StaffHistory; shortName: strin
     const header = r++;
     heights.push(32);
     const rows = g.rows.map((row) => {
-      heights.push(wentLines(row) > 1 ? 40 : 32);
+      heights.push(wentLines(row) > 1 ? 48 : 32);
       return { row, at: r++ };
     });
     return { ...g, header, rows };

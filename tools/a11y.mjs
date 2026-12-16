@@ -3,6 +3,7 @@
 // Exit code 1 when any serious or critical violation is found (minor/moderate are reported, not failing).
 import { chromium } from 'playwright';
 import { AxeBuilder } from '@axe-core/playwright';
+import { launchChromium } from './chromium.mjs';
 import { existsSync, readdirSync, writeFileSync } from 'node:fs';
 
 const args = process.argv.slice(2);
@@ -17,18 +18,22 @@ const theme = flag('theme', 'light');
 const width = +flag('width', '1440');
 const only = flag('only', null);
 
-// Fixed demo fixtures: the biggest program by staff rows (iowa), the demo coach, the coach with the
-// biggest tree (allen-gaudet), and seeded job 1.
+// Fixed fixtures: the example profile (Pat Ruley) and program (Rowan), the coach demo account
+// (justin-leatherman), the biggest tree (allen-gaudet), an FBS program with a long staff history
+// (texas-a-m), a junior college (hinds), an NAIA program, and seeded job 1.
 const ROUTES = [
   { name: 'landing', path: '/', roles: ['out'] },
   { name: 'feed', path: '/feed', roles: ['coach', 'employer'] },
-  { name: 'profile', path: '/in/justin-leatherman' },
+  { name: 'profile', path: '/in/pat-ruley' },
+  { name: 'profile-demo', path: '/in/justin-leatherman' },
   { name: 'profile-big', path: '/in/allen-gaudet' },
   { name: 'tree', path: '/in/allen-gaudet/tree' },
-  { name: 'program', path: '/programs/iowa' },
-  { name: 'program-history', path: '/programs/iowa?tab=history' },
-  { name: 'program-alumni', path: '/programs/iowa?tab=alumni' },
-  { name: 'program-jobs', path: '/programs/pacific-or?tab=jobs' },
+  { name: 'program', path: '/programs/rowan' },
+  { name: 'program-history', path: '/programs/texas-a-m?tab=history' },
+  { name: 'program-alumni', path: '/programs/rowan?tab=alumni' },
+  { name: 'program-jobs', path: '/programs/rowan?tab=jobs' },
+  { name: 'program-juco', path: '/programs/hinds' },
+  { name: 'program-naia', path: '/programs/kansas-wesleyan' },
   { name: 'search', path: '/search?q=coordinator' },
   { name: 'search-programs', path: '/search?type=programs&division=d3' },
   { name: 'jobs', path: '/jobs' },
@@ -47,14 +52,7 @@ const ROUTES = [
 ];
 const ALL_ROLES = ['out', 'coach', 'employer'];
 
-const exe = (() => {
-  const b = '/opt/pw-browsers';
-  if (!existsSync(b)) return undefined;
-  if (existsSync(b + '/chromium')) return b + '/chromium';
-  const d = readdirSync(b).find((n) => n.startsWith('chromium-'));
-  return d ? `${b}/${d}/chrome-linux/chrome` : undefined;
-})();
-const browser = await chromium.launch().catch(() => chromium.launch({ executablePath: exe }));
+const browser = await launchChromium(chromium);
 const host = new URL(base).hostname;
 
 const results = [];

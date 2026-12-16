@@ -6,6 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
+    "build:prod": "NEXT_DIST_DIR=.next-prod next build",
+    "start:prod": "NEXT_DIST_DIR=.next-prod next start",
     "lint": "eslint",
     "db:push": "drizzle-kit push --force",
     "db:seed": "tsx scripts/seed.ts",

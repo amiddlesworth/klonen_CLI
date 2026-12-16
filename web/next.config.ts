@@ -38,6 +38,9 @@ export const securityHeaders: { key: string; value: string }[] = [
 ];
 
 const nextConfig: NextConfig = {
+  // NEXT_DIST_DIR=.next-prod (npm run build:prod / start:prod) keeps a production build out of the
+  // .next folder that a running `next dev` rewrites (a shared .next made `next start` return 500)
+  distDir: process.env.NEXT_DIST_DIR || ".next",
   devIndicators: false,
   poweredByHeader: false,
   async headers() {

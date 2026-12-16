@@ -28,6 +28,7 @@
 import { existsSync, readdirSync, readFileSync, statSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { launchChromium } from './chromium.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 let WIDTHS = [390, 1280]; // viewport widths for the static Tailwind h1 visibility check (--widths)
@@ -58,7 +59,7 @@ function parseArgs(argv) {
     } else throw new Error(`unknown arg ${a}`);
   }
   if (!o.viewers.length) o.viewers = ['anon=', 'coach=coach', 'employer=employer'];
-  if (!o.seeds.length) o.seeds = ['/', '/feed', '/search?q=coach', '/jobs', '/programs/pacific-or', '/in/ian-falconer', '/employers/pipeline', '/messaging'];
+  if (!o.seeds.length) o.seeds = ['/', '/feed', '/search?q=coach', '/jobs', '/programs/rowan', '/in/pat-ruley', '/programs/texas-a-m', '/programs/hinds', '/employers/pipeline', '/messaging'];
   if (!o.skip.length) o.skip = ['/dev/', '/_next/'];
   o.viewers = o.viewers.map((v) => {
     const [name, ...rest] = v.split('=');
@@ -586,13 +587,7 @@ async function browserPass(viewer, result, opts, limit) {
   } catch {
     return [{ url: '-', problem: 'playwright not installed; browser pass skipped' }];
   }
-  const exe = (() => {
-    const b = '/opt/pw-browsers';
-    if (!existsSync(b)) return undefined;
-    const d = readdirSync(b).find((n) => n.startsWith('chromium-'));
-    return d ? `${b}/${d}/chrome-linux/chrome` : undefined;
-  })();
-  const browser = await chromium.launch().catch(() => chromium.launch({ executablePath: exe }));
+  const browser = await launchChromium(chromium);
   const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
   if (viewer.cookie) await ctx.addCookies([{ name: opts.cookieName, value: viewer.cookie, url: opts.base }]);
   const seedSet = new Set(opts.seeds.map((s) => new URL(s, opts.base + '/').href));

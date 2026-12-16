@@ -3,17 +3,11 @@
 //
 // Usage: node tools/foundation-checks.mjs [baseUrl=http://localhost:3000]
 import { chromium } from 'playwright';
+import { launchChromium } from './chromium.mjs';
 import { existsSync, readdirSync } from 'node:fs';
 
 const BASE = process.argv[2] || 'http://localhost:3000';
-const exe = (() => {
-  const base = '/opt/pw-browsers';
-  if (!existsSync(base)) return undefined;
-  if (existsSync(base + '/chromium')) return base + '/chromium';
-  const d = readdirSync(base).find((n) => n.startsWith('chromium-'));
-  return d ? `${base}/${d}/chrome-linux/chrome` : undefined;
-})();
-const browser = await chromium.launch().catch(() => chromium.launch({ executablePath: exe }));
+const browser = await launchChromium(chromium);
 
 let failures = 0;
 let passes = 0;
