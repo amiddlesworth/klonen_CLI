@@ -1,0 +1,1815 @@
+[
+ {
+  "personId": "p-james-vollono",
+  "personName": "James Vollono",
+  "orgId": "ncaa-257",
+  "programId": "ncaa-257",
+  "employer": "UNIVERSITY OF GEORGIA",
+  "state": "GA",
+  "payrollName": "James P Vollono",
+  "nameMatch": "exact",
+  "startYear": 2015,
+  "endYear": 2016,
+  "titles": [
+   "ATHLETICS PROFESSIONAL"
+  ],
+  "football": false,
+  "basis": "dates_for_undated_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://open.ga.gov/download.html",
+    "year": 2016,
+    "season": 2015,
+    "sourceId": "ga-open-georgia",
+    "title": "ATHLETICS PROFESSIONAL",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://open.ga.gov/download.html",
+    "year": 2017,
+    "season": 2016,
+    "sourceId": "ga-open-georgia",
+    "title": "ATHLETICS PROFESSIONAL",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-adrian-peterson",
+  "personName": "Adrian Peterson",
+  "orgId": "ncaa-253",
+  "programId": "ncaa-253",
+  "employer": "GEORGIA SOUTHERN UNIVERSITY",
+  "state": "GA",
+  "payrollName": "Adrian Nicholas Peterson",
+  "nameMatch": "exact",
+  "startYear": 2017,
+  "endYear": 2024,
+  "titles": [
+   "ASSISTANT COACH"
+  ],
+  "football": false,
+  "basis": "extends_known_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://open.ga.gov/download.html",
+    "year": 2018,
+    "season": 2017,
+    "sourceId": "ga-open-georgia",
+    "title": "ASSISTANT COACH",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://open.ga.gov/download.html",
+    "year": 2019,
+    "season": 2018,
+    "sourceId": "ga-open-georgia",
+    "title": "ASSISTANT COACH",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://open.ga.gov/download.html",
+    "year": 2020,
+    "season": 2019,
+    "sourceId": "ga-open-georgia",
+    "title": "ASSISTANT COACH",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://open.ga.gov/download.html",
+    "year": 2021,
+    "season": 2020,
+    "sourceId": "ga-open-georgia",
+    "title": "ASSISTANT COACH",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://open.ga.gov/download.html",
+    "year": 2022,
+    "season": 2021,
+    "sourceId": "ga-open-georgia",
+    "title": "ASSISTANT COACH",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://open.ga.gov/download.html",
+    "year": 2023,
+    "season": 2022,
+    "sourceId": "ga-open-georgia",
+    "title": "ASSISTANT COACH",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://open.ga.gov/download.html",
+    "year": 2024,
+    "season": 2023,
+    "sourceId": "ga-open-georgia",
+    "title": "ASSISTANT COACH",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://open.ga.gov/download.html",
+    "year": 2025,
+    "season": 2024,
+    "sourceId": "ga-open-georgia",
+    "title": "ASSISTANT COACH",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-brian-bohannon",
+  "personName": "Brian Bohannon",
+  "orgId": "ncaa-255",
+  "programId": "ncaa-255",
+  "employer": "GEORGIA INSTITUTE OF TECHNOLOGY",
+  "state": "GA",
+  "payrollName": "Brian L Bohannon",
+  "nameMatch": "exact",
+  "startYear": 2024,
+  "endYear": 2024,
+  "titles": [
+   "ATHLETICS PROFESSIONAL"
+  ],
+  "football": false,
+  "basis": "extends_known_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://open.ga.gov/download.html",
+    "year": 2025,
+    "season": 2024,
+    "sourceId": "ga-open-georgia",
+    "title": "ATHLETICS PROFESSIONAL",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-tim-mcfarlin",
+  "personName": "Tim McFarlin",
+  "orgId": "ncaa-255",
+  "programId": "ncaa-255",
+  "employer": "GEORGIA INSTITUTE OF TECHNOLOGY",
+  "state": "GA",
+  "payrollName": "Tim McFarlin",
+  "nameMatch": "exact",
+  "startYear": 2022,
+  "endYear": 2024,
+  "titles": [
+   "ATHLETICS PROFESSIONAL"
+  ],
+  "football": false,
+  "basis": "extends_known_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://open.ga.gov/download.html",
+    "year": 2023,
+    "season": 2022,
+    "sourceId": "ga-open-georgia",
+    "title": "ATHLETICS PROFESSIONAL",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://open.ga.gov/download.html",
+    "year": 2024,
+    "season": 2023,
+    "sourceId": "ga-open-georgia",
+    "title": "ATHLETICS PROFESSIONAL",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://open.ga.gov/download.html",
+    "year": 2025,
+    "season": 2024,
+    "sourceId": "ga-open-georgia",
+    "title": "ATHLETICS PROFESSIONAL",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-liam-klein",
+  "personName": "Liam Klein",
+  "orgId": "ncaa-1157",
+  "programId": "ncaa-1157",
+  "employer": "KENNESAW STATE UNIVERSITY",
+  "state": "GA",
+  "payrollName": "Liam R Klein",
+  "nameMatch": "exact",
+  "startYear": 2014,
+  "endYear": 2022,
+  "titles": [
+   "COACH",
+   "ASSISTANT COACH",
+   "ATHLETICS PROFESSIONAL ASST"
+  ],
+  "football": false,
+  "basis": "extends_known_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://open.ga.gov/download.html",
+    "year": 2015,
+    "season": 2014,
+    "sourceId": "ga-open-georgia",
+    "title": "COACH",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://open.ga.gov/download.html",
+    "year": 2016,
+    "season": 2015,
+    "sourceId": "ga-open-georgia",
+    "title": "COACH",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://open.ga.gov/download.html",
+    "year": 2017,
+    "season": 2016,
+    "sourceId": "ga-open-georgia",
+    "title": "ASSISTANT COACH",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://open.ga.gov/download.html",
+    "year": 2018,
+    "season": 2017,
+    "sourceId": "ga-open-georgia",
+    "title": "ASSISTANT COACH",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://open.ga.gov/download.html",
+    "year": 2019,
+    "season": 2018,
+    "sourceId": "ga-open-georgia",
+    "title": "ASSISTANT COACH",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://open.ga.gov/download.html",
+    "year": 2020,
+    "season": 2019,
+    "sourceId": "ga-open-georgia",
+    "title": "ASSISTANT COACH",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://open.ga.gov/download.html",
+    "year": 2021,
+    "season": 2020,
+    "sourceId": "ga-open-georgia",
+    "title": "ATHLETICS PROFESSIONAL ASST",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://open.ga.gov/download.html",
+    "year": 2022,
+    "season": 2021,
+    "sourceId": "ga-open-georgia",
+    "title": "ATHLETICS PROFESSIONAL ASST",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://open.ga.gov/download.html",
+    "year": 2023,
+    "season": 2022,
+    "sourceId": "ga-open-georgia",
+    "title": "ATHLETICS PROFESSIONAL ASST",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-josh-miller",
+  "personName": "Josh Miller",
+  "orgId": "ncaa-518",
+  "programId": "ncaa-518",
+  "employer": "The Ohio State University",
+  "state": "OH",
+  "payrollName": "Josh Miller",
+  "nameMatch": "exact",
+  "startYear": 2021,
+  "endYear": 2024,
+  "titles": [
+   "Program Coordinator",
+   "Videographer 2"
+  ],
+  "football": true,
+  "basis": "no_bio_stint_at_employer",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2021-Earnings-Combined.xlsx",
+    "year": 2021,
+    "season": 2021,
+    "sourceId": "oh-osu-hr",
+    "title": "Program Coordinator",
+    "yearBasis": "calendar"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2022-Salaries-Combined.xlsx",
+    "year": 2022,
+    "season": 2022,
+    "sourceId": "oh-osu-hr",
+    "title": "Program Coordinator",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2022-Earnings-Combined.xlsx",
+    "year": 2022,
+    "season": 2022,
+    "sourceId": "oh-osu-hr",
+    "title": "Videographer 2",
+    "yearBasis": "calendar"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2023-Salaries-Combined.xlsx",
+    "year": 2023,
+    "season": 2023,
+    "sourceId": "oh-osu-hr",
+    "title": "Videographer 2",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2023-Earnings-Combined.xlsx",
+    "year": 2023,
+    "season": 2023,
+    "sourceId": "oh-osu-hr",
+    "title": "Videographer 2",
+    "yearBasis": "calendar"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2024-Earnings-Combined.xlsx",
+    "year": 2024,
+    "season": 2024,
+    "sourceId": "oh-osu-hr",
+    "title": "Videographer 2",
+    "yearBasis": "calendar"
+   }
+  ]
+ },
+ {
+  "personId": "p-patrick-doherty",
+  "personName": "Patrick Doherty",
+  "orgId": "ncaa-257",
+  "programId": "ncaa-257",
+  "employer": "UNIVERSITY OF GEORGIA",
+  "state": "GA",
+  "payrollName": "Patrick M Doherty",
+  "nameMatch": "exact",
+  "startYear": 2018,
+  "endYear": 2020,
+  "titles": [
+   "ATHLETICS PROFESSIONAL"
+  ],
+  "football": false,
+  "basis": "extends_known_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://open.ga.gov/download.html",
+    "year": 2019,
+    "season": 2018,
+    "sourceId": "ga-open-georgia",
+    "title": "ATHLETICS PROFESSIONAL",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://open.ga.gov/download.html",
+    "year": 2020,
+    "season": 2019,
+    "sourceId": "ga-open-georgia",
+    "title": "ATHLETICS PROFESSIONAL",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://open.ga.gov/download.html",
+    "year": 2021,
+    "season": 2020,
+    "sourceId": "ga-open-georgia",
+    "title": "ATHLETICS PROFESSIONAL",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-kyle-hazell",
+  "personName": "Kyle Hazell",
+  "orgId": "ncaa-164",
+  "programId": "ncaa-164",
+  "employer": "University of Connecticut",
+  "state": "CT",
+  "payrollName": "Kyle Hazell",
+  "nameMatch": "exact",
+  "startYear": 2026,
+  "endYear": 2026,
+  "titles": [
+   "Specialist IA"
+  ],
+  "football": true,
+  "basis": "no_bio_stint_at_employer",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://data.ct.gov/d/9m78-yc88",
+    "year": 2026,
+    "season": 2026,
+    "sourceId": "ct-openpayroll",
+    "title": "Specialist IA",
+    "yearBasis": "calendar"
+   }
+  ]
+ },
+ {
+  "personId": "p-kammy-powell",
+  "personName": "Kammy Powell",
+  "orgId": "ncaa-312",
+  "programId": "ncaa-312",
+  "employer": "UNIVERSITY OF IOWA",
+  "state": "IA",
+  "payrollName": "Kammy Jane Powell",
+  "nameMatch": "exact",
+  "startYear": 2017,
+  "endYear": 2024,
+  "titles": [
+   "ATHLETIC TRAINER"
+  ],
+  "football": false,
+  "basis": "extends_known_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2018,
+    "season": 2017,
+    "sourceId": "ia-salary-book",
+    "title": "ATHLETIC TRAINER",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2019,
+    "season": 2018,
+    "sourceId": "ia-salary-book",
+    "title": "ATHLETIC TRAINER",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2020,
+    "season": 2019,
+    "sourceId": "ia-salary-book",
+    "title": "ATHLETIC TRAINER",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2021,
+    "season": 2020,
+    "sourceId": "ia-salary-book",
+    "title": "ATHLETIC TRAINER",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2022,
+    "season": 2021,
+    "sourceId": "ia-salary-book",
+    "title": "ATHLETIC TRAINER",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2023,
+    "season": 2022,
+    "sourceId": "ia-salary-book",
+    "title": "ATHLETIC TRAINER",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2024,
+    "season": 2023,
+    "sourceId": "ia-salary-book",
+    "title": "ATHLETIC TRAINER",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2025,
+    "season": 2024,
+    "sourceId": "ia-salary-book",
+    "title": "ATHLETIC TRAINER",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-jason-vorwerk",
+  "personName": "Jason Vorwerk",
+  "orgId": "ncaa-312",
+  "programId": "ncaa-312",
+  "employer": "UNIVERSITY OF IOWA",
+  "state": "IA",
+  "payrollName": "Jason Edward Vorwerk",
+  "nameMatch": "exact",
+  "startYear": 2021,
+  "endYear": 2024,
+  "titles": [
+   "ASSISTANT ATHLETIC TRAINER"
+  ],
+  "football": false,
+  "basis": "extends_known_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2022,
+    "season": 2021,
+    "sourceId": "ia-salary-book",
+    "title": "ASSISTANT ATHLETIC TRAINER",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2023,
+    "season": 2022,
+    "sourceId": "ia-salary-book",
+    "title": "ASSISTANT ATHLETIC TRAINER",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2024,
+    "season": 2023,
+    "sourceId": "ia-salary-book",
+    "title": "ASSISTANT ATHLETIC TRAINER",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2025,
+    "season": 2024,
+    "sourceId": "ia-salary-book",
+    "title": "ASSISTANT ATHLETIC TRAINER",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-nick-eller",
+  "personName": "Nick Eller",
+  "orgId": "ncaa-312",
+  "programId": "ncaa-312",
+  "employer": "UNIVERSITY OF IOWA",
+  "state": "IA",
+  "payrollName": "Nicholas Eller",
+  "nameMatch": "nickname",
+  "startYear": 2024,
+  "endYear": 2024,
+  "titles": [
+   "ASSISTANT ATHLETIC TRAINER"
+  ],
+  "football": false,
+  "basis": "extends_known_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2025,
+    "season": 2024,
+    "sourceId": "ia-salary-book",
+    "title": "ASSISTANT ATHLETIC TRAINER",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-emma-burley",
+  "personName": "Emma Burley",
+  "orgId": "ncaa-312",
+  "programId": "ncaa-312",
+  "employer": "UNIVERSITY OF IOWA",
+  "state": "IA",
+  "payrollName": "Emma McDaniel Burley",
+  "nameMatch": "exact",
+  "startYear": 2024,
+  "endYear": 2024,
+  "titles": [
+   "ASSISTANT ATHLETIC TRAINER"
+  ],
+  "football": false,
+  "basis": "extends_known_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2025,
+    "season": 2024,
+    "sourceId": "ia-salary-book",
+    "title": "ASSISTANT ATHLETIC TRAINER",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-kevin-foor",
+  "personName": "Kevin Foor",
+  "orgId": "ncaa-312",
+  "programId": "ncaa-312",
+  "employer": "UNIVERSITY OF IOWA",
+  "state": "IA",
+  "payrollName": "Kevin Foor",
+  "nameMatch": "exact",
+  "startYear": 2006,
+  "endYear": 2010,
+  "titles": [
+   "ATHLETIC EQUIPMENT MANAGER"
+  ],
+  "football": false,
+  "basis": "extends_known_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2007,
+    "season": 2006,
+    "sourceId": "ia-salary-book",
+    "title": "ATHLETIC EQUIPMENT MANAGER",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2008,
+    "season": 2007,
+    "sourceId": "ia-salary-book",
+    "title": "ATHLETIC EQUIPMENT MANAGER",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2009,
+    "season": 2008,
+    "sourceId": "ia-salary-book",
+    "title": "ATHLETIC EQUIPMENT MANAGER",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2010,
+    "season": 2009,
+    "sourceId": "ia-salary-book",
+    "title": "ATHLETIC EQUIPMENT MANAGER",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2011,
+    "season": 2010,
+    "sourceId": "ia-salary-book",
+    "title": "ATHLETIC EQUIPMENT MANAGER",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-joel-reinhardt",
+  "personName": "Joel Reinhardt",
+  "orgId": "ncaa-400",
+  "programId": "ncaa-400",
+  "employer": "U Mass Amherst",
+  "state": "MA",
+  "payrollName": "Joel Reinhardt",
+  "nameMatch": "exact",
+  "startYear": 2019,
+  "endYear": 2022,
+  "titles": [
+   "Assistant Athletic Coach"
+  ],
+  "football": false,
+  "basis": "dates_for_undated_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://cthru.data.socrata.com/d/9ttk-7vz6",
+    "year": 2019,
+    "season": 2019,
+    "sourceId": "ma-cthru",
+    "title": "Assistant Athletic Coach",
+    "yearBasis": "calendar"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://cthru.data.socrata.com/d/9ttk-7vz6",
+    "year": 2020,
+    "season": 2020,
+    "sourceId": "ma-cthru",
+    "title": "Assistant Athletic Coach",
+    "yearBasis": "calendar"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://cthru.data.socrata.com/d/9ttk-7vz6",
+    "year": 2021,
+    "season": 2021,
+    "sourceId": "ma-cthru",
+    "title": "Assistant Athletic Coach",
+    "yearBasis": "calendar"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://cthru.data.socrata.com/d/9ttk-7vz6",
+    "year": 2022,
+    "season": 2022,
+    "sourceId": "ma-cthru",
+    "title": "Assistant Athletic Coach",
+    "yearBasis": "calendar"
+   }
+  ]
+ },
+ {
+  "personId": "p-tony-washington",
+  "personName": "Tony Washington",
+  "orgId": "ncaa-518",
+  "programId": "ncaa-518",
+  "employer": "The Ohio State University",
+  "state": "OH",
+  "payrollName": "Tony Washington Jr",
+  "nameMatch": "exact",
+  "startYear": 2025,
+  "endYear": 2025,
+  "titles": [
+   "Athletic Operations Specialist 1"
+  ],
+  "football": true,
+  "basis": "no_bio_stint_at_employer",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2025-Salaries-Combined-v3.xlsx",
+    "year": 2025,
+    "season": 2025,
+    "sourceId": "oh-osu-hr",
+    "title": "Athletic Operations Specialist 1",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2025-Earnings-Combined.xlsx",
+    "year": 2025,
+    "season": 2025,
+    "sourceId": "oh-osu-hr",
+    "title": "Athletic Operations Specialist 1",
+    "yearBasis": "calendar"
+   }
+  ]
+ },
+ {
+  "personId": "p-sam-petitto",
+  "personName": "Sam Petitto",
+  "orgId": "ncaa-518",
+  "programId": "ncaa-518",
+  "employer": "The Ohio State University",
+  "state": "OH",
+  "payrollName": "Sam Petitto",
+  "nameMatch": "exact",
+  "startYear": 2024,
+  "endYear": 2025,
+  "titles": [
+   "Athletic Operations Specialist 5"
+  ],
+  "football": true,
+  "basis": "no_bio_stint_at_employer",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2024-Salaries-Combined.xlsx",
+    "year": 2024,
+    "season": 2024,
+    "sourceId": "oh-osu-hr",
+    "title": "Athletic Operations Specialist 5",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2024-Earnings-Combined.xlsx",
+    "year": 2024,
+    "season": 2024,
+    "sourceId": "oh-osu-hr",
+    "title": "Athletic Operations Specialist 5",
+    "yearBasis": "calendar"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2025-Earnings-Combined.xlsx",
+    "year": 2025,
+    "season": 2025,
+    "sourceId": "oh-osu-hr",
+    "title": "Athletic Operations Specialist 5",
+    "yearBasis": "calendar"
+   }
+  ]
+ },
+ {
+  "personId": "p-nick-humphrey",
+  "personName": "Nick Humphrey",
+  "orgId": "ncaa-164",
+  "programId": "ncaa-164",
+  "employer": "University of Connecticut",
+  "state": "CT",
+  "payrollName": "Nicholas Arthur Humphrey",
+  "nameMatch": "nickname",
+  "startYear": 2025,
+  "endYear": 2025,
+  "titles": [
+   "Specialist IA"
+  ],
+  "football": true,
+  "basis": "no_bio_stint_at_employer",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://data.ct.gov/d/9m78-yc88",
+    "year": 2025,
+    "season": 2025,
+    "sourceId": "ct-openpayroll",
+    "title": "Specialist IA",
+    "yearBasis": "calendar"
+   }
+  ]
+ },
+ {
+  "personId": "p-quinn-tempel",
+  "personName": "Quinn Tempel",
+  "orgId": "ncaa-518",
+  "programId": "ncaa-518",
+  "employer": "The Ohio State University",
+  "state": "OH",
+  "payrollName": "Quinn Tempel",
+  "nameMatch": "exact",
+  "startYear": 2021,
+  "endYear": 2022,
+  "titles": [
+   "Director-Football Operations",
+   "Manager 4, Athletics Administration"
+  ],
+  "football": true,
+  "basis": "extends_known_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2021-Earnings-Combined.xlsx",
+    "year": 2021,
+    "season": 2021,
+    "sourceId": "oh-osu-hr",
+    "title": "Director-Football Operations",
+    "yearBasis": "calendar"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2022-Salaries-Combined.xlsx",
+    "year": 2022,
+    "season": 2022,
+    "sourceId": "oh-osu-hr",
+    "title": "Director-Football Operations",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2022-Earnings-Combined.xlsx",
+    "year": 2022,
+    "season": 2022,
+    "sourceId": "oh-osu-hr",
+    "title": "Manager 4, Athletics Administration",
+    "yearBasis": "calendar"
+   }
+  ]
+ },
+ {
+  "personId": "p-shaun-barnhouse",
+  "personName": "Shaun Barnhouse",
+  "orgId": "ncaa-518",
+  "programId": "ncaa-518",
+  "employer": "The Ohio State University",
+  "state": "OH",
+  "payrollName": "Shaun Barnhouse",
+  "nameMatch": "exact",
+  "startYear": 2021,
+  "endYear": 2024,
+  "titles": [
+   "Assistant Director-Athletics",
+   "Manager 4, Collegiate Athletic Training"
+  ],
+  "football": false,
+  "basis": "extends_known_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2021-Earnings-Combined.xlsx",
+    "year": 2021,
+    "season": 2021,
+    "sourceId": "oh-osu-hr",
+    "title": "Assistant Director-Athletics",
+    "yearBasis": "calendar"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2022-Salaries-Combined.xlsx",
+    "year": 2022,
+    "season": 2022,
+    "sourceId": "oh-osu-hr",
+    "title": "Assistant Director-Athletics",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2022-Earnings-Combined.xlsx",
+    "year": 2022,
+    "season": 2022,
+    "sourceId": "oh-osu-hr",
+    "title": "Manager 4, Collegiate Athletic Training",
+    "yearBasis": "calendar"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2023-Salaries-Combined.xlsx",
+    "year": 2023,
+    "season": 2023,
+    "sourceId": "oh-osu-hr",
+    "title": "Manager 4, Collegiate Athletic Training",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2023-Earnings-Combined.xlsx",
+    "year": 2023,
+    "season": 2023,
+    "sourceId": "oh-osu-hr",
+    "title": "Manager 4, Collegiate Athletic Training",
+    "yearBasis": "calendar"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2024-Salaries-Combined.xlsx",
+    "year": 2024,
+    "season": 2024,
+    "sourceId": "oh-osu-hr",
+    "title": "Manager 4, Collegiate Athletic Training",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2024-Earnings-Combined.xlsx",
+    "year": 2024,
+    "season": 2024,
+    "sourceId": "oh-osu-hr",
+    "title": "Manager 4, Collegiate Athletic Training",
+    "yearBasis": "calendar"
+   }
+  ]
+ },
+ {
+  "personId": "p-adam-stewart",
+  "personName": "Adam Stewart",
+  "orgId": "ncaa-518",
+  "programId": "ncaa-518",
+  "employer": "The Ohio State University",
+  "state": "OH",
+  "payrollName": "Adam Stewart",
+  "nameMatch": "exact",
+  "startYear": 2021,
+  "endYear": 2024,
+  "titles": [
+   "Head Athletic Trainer",
+   "Collegiate Athletic Trainer 4"
+  ],
+  "football": false,
+  "basis": "extends_known_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2021-Earnings-Combined.xlsx",
+    "year": 2021,
+    "season": 2021,
+    "sourceId": "oh-osu-hr",
+    "title": "Head Athletic Trainer",
+    "yearBasis": "calendar"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2022-Salaries-Combined.xlsx",
+    "year": 2022,
+    "season": 2022,
+    "sourceId": "oh-osu-hr",
+    "title": "Head Athletic Trainer",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2022-Earnings-Combined.xlsx",
+    "year": 2022,
+    "season": 2022,
+    "sourceId": "oh-osu-hr",
+    "title": "Collegiate Athletic Trainer 4",
+    "yearBasis": "calendar"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2023-Salaries-Combined.xlsx",
+    "year": 2023,
+    "season": 2023,
+    "sourceId": "oh-osu-hr",
+    "title": "Collegiate Athletic Trainer 4",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2023-Earnings-Combined.xlsx",
+    "year": 2023,
+    "season": 2023,
+    "sourceId": "oh-osu-hr",
+    "title": "Collegiate Athletic Trainer 4",
+    "yearBasis": "calendar"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2024-Salaries-Combined.xlsx",
+    "year": 2024,
+    "season": 2024,
+    "sourceId": "oh-osu-hr",
+    "title": "Collegiate Athletic Trainer 4",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2024-Earnings-Combined.xlsx",
+    "year": 2024,
+    "season": 2024,
+    "sourceId": "oh-osu-hr",
+    "title": "Collegiate Athletic Trainer 4",
+    "yearBasis": "calendar"
+   }
+  ]
+ },
+ {
+  "personId": "p-kelly-weller",
+  "personName": "Kelly Weller",
+  "orgId": "ncaa-518",
+  "programId": "ncaa-518",
+  "employer": "The Ohio State University",
+  "state": "OH",
+  "payrollName": "Kelly Weller",
+  "nameMatch": "exact",
+  "startYear": 2024,
+  "endYear": 2024,
+  "titles": [
+   "Athletic Trainer 1"
+  ],
+  "football": false,
+  "basis": "extends_known_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2024-Salaries-Combined.xlsx",
+    "year": 2024,
+    "season": 2024,
+    "sourceId": "oh-osu-hr",
+    "title": "Athletic Trainer 1",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2024-Earnings-Combined.xlsx",
+    "year": 2024,
+    "season": 2024,
+    "sourceId": "oh-osu-hr",
+    "title": "Athletic Trainer 1",
+    "yearBasis": "calendar"
+   }
+  ]
+ },
+ {
+  "personId": "p-matt-caponi",
+  "personName": "Matt Caponi",
+  "orgId": "ncaa-311",
+  "programId": "ncaa-311",
+  "employer": "IOWA STATE UNIVERSITY",
+  "state": "IA",
+  "payrollName": "Matthew David Caponi",
+  "nameMatch": "nickname",
+  "startYear": 2020,
+  "endYear": 2021,
+  "titles": [
+   "ASSISTANT FOOTBALL COACH"
+  ],
+  "football": true,
+  "basis": "no_bio_stint_at_employer",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2021,
+    "season": 2020,
+    "sourceId": "ia-salary-book",
+    "title": "ASSISTANT FOOTBALL COACH",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2022,
+    "season": 2021,
+    "sourceId": "ia-salary-book",
+    "title": "ASSISTANT FOOTBALL COACH",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-jake-landry",
+  "personName": "Jake Landry",
+  "orgId": "ncaa-311",
+  "programId": "ncaa-311",
+  "employer": "IOWA STATE UNIVERSITY",
+  "state": "IA",
+  "payrollName": "Jacob Landry",
+  "nameMatch": "nickname",
+  "startYear": 2024,
+  "endYear": 2024,
+  "titles": [
+   "ASSISTANT FOOTBALL COACH"
+  ],
+  "football": true,
+  "basis": "no_bio_stint_at_employer",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2025,
+    "season": 2024,
+    "sourceId": "ia-salary-book",
+    "title": "ASSISTANT FOOTBALL COACH",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-reid-kagy",
+  "personName": "Reid Kagy",
+  "orgId": "ncaa-311",
+  "programId": "ncaa-311",
+  "employer": "IOWA STATE UNIVERSITY",
+  "state": "IA",
+  "payrollName": "Reid Eugene Kagy",
+  "nameMatch": "exact",
+  "startYear": 2023,
+  "endYear": 2024,
+  "titles": [
+   "DIRECTOR OF FOOTBALL STRENGTH & CONDITIONING"
+  ],
+  "football": true,
+  "basis": "no_bio_stint_at_employer",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2024,
+    "season": 2023,
+    "sourceId": "ia-salary-book",
+    "title": "DIRECTOR OF FOOTBALL STRENGTH & CONDITIONING",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2025,
+    "season": 2024,
+    "sourceId": "ia-salary-book",
+    "title": "DIRECTOR OF FOOTBALL STRENGTH & CONDITIONING",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-brandon-pietrzyk",
+  "personName": "Brandon Pietrzyk",
+  "orgId": "ncaa-311",
+  "programId": "ncaa-311",
+  "employer": "IOWA STATE UNIVERSITY",
+  "state": "IA",
+  "payrollName": "Brandon Pietrzyk",
+  "nameMatch": "exact",
+  "startYear": 2024,
+  "endYear": 2024,
+  "titles": [
+   "ASSISTANT STRENGTH COACH FOR FOOTBALL"
+  ],
+  "football": true,
+  "basis": "no_bio_stint_at_employer",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2025,
+    "season": 2024,
+    "sourceId": "ia-salary-book",
+    "title": "ASSISTANT STRENGTH COACH FOR FOOTBALL",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-jalyn-baker",
+  "personName": "Jalyn Baker",
+  "orgId": "ncaa-311",
+  "programId": "ncaa-311",
+  "employer": "IOWA STATE UNIVERSITY",
+  "state": "IA",
+  "payrollName": "Jalyn Baker",
+  "nameMatch": "exact",
+  "startYear": 2024,
+  "endYear": 2024,
+  "titles": [
+   "ASSISTANT STRENGTH COACH FOR FOOTBALL"
+  ],
+  "football": true,
+  "basis": "no_bio_stint_at_employer",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2025,
+    "season": 2024,
+    "sourceId": "ia-salary-book",
+    "title": "ASSISTANT STRENGTH COACH FOR FOOTBALL",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-lucas-white",
+  "personName": "Lucas White",
+  "orgId": "ncaa-311",
+  "programId": "ncaa-311",
+  "employer": "IOWA STATE UNIVERSITY",
+  "state": "IA",
+  "payrollName": "Lucas White",
+  "nameMatch": "exact",
+  "startYear": 2024,
+  "endYear": 2024,
+  "titles": [
+   "ASSISTANT STRENGTH COACH FOR FOOTBALL"
+  ],
+  "football": true,
+  "basis": "no_bio_stint_at_employer",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2025,
+    "season": 2024,
+    "sourceId": "ia-salary-book",
+    "title": "ASSISTANT STRENGTH COACH FOR FOOTBALL",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-brooke-anderson",
+  "personName": "Brooke Anderson",
+  "orgId": "ncaa-311",
+  "programId": "ncaa-311",
+  "employer": "IOWA STATE UNIVERSITY",
+  "state": "IA",
+  "payrollName": "Brooke Anderson",
+  "nameMatch": "exact",
+  "startYear": 2023,
+  "endYear": 2023,
+  "titles": [
+   "ATHL - FOOTBALL OFFICE"
+  ],
+  "football": true,
+  "basis": "no_bio_stint_at_employer",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2024,
+    "season": 2023,
+    "sourceId": "ia-salary-book",
+    "title": "ATHL - FOOTBALL OFFICE",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-justin-cummings-morrow",
+  "personName": "Justin Cummings-Morrow",
+  "orgId": "ncaa-164",
+  "programId": "ncaa-164",
+  "employer": "University of Connecticut",
+  "state": "CT",
+  "payrollName": "Justin Ross Cummings Morrow",
+  "nameMatch": "exact",
+  "startYear": 2024,
+  "endYear": 2026,
+  "titles": [
+   "Specialist IA"
+  ],
+  "football": true,
+  "basis": "no_bio_stint_at_employer",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://data.ct.gov/d/9m78-yc88",
+    "year": 2024,
+    "season": 2024,
+    "sourceId": "ct-openpayroll",
+    "title": "Specialist IA",
+    "yearBasis": "calendar"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://data.ct.gov/d/9m78-yc88",
+    "year": 2025,
+    "season": 2025,
+    "sourceId": "ct-openpayroll",
+    "title": "Specialist IA",
+    "yearBasis": "calendar"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://data.ct.gov/d/9m78-yc88",
+    "year": 2026,
+    "season": 2026,
+    "sourceId": "ct-openpayroll",
+    "title": "Specialist IA",
+    "yearBasis": "calendar"
+   }
+  ]
+ },
+ {
+  "personId": "p-kelli-fogt",
+  "personName": "Kelli Fogt",
+  "orgId": "ncaa-311",
+  "programId": "ncaa-311",
+  "employer": "IOWA STATE UNIVERSITY",
+  "state": "IA",
+  "payrollName": "Kelli Nichole Fogt",
+  "nameMatch": "exact",
+  "startYear": 2019,
+  "endYear": 2019,
+  "titles": [
+   "ATHL - FOOTBALL OFFICE"
+  ],
+  "football": true,
+  "basis": "no_bio_stint_at_employer",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2020,
+    "season": 2019,
+    "sourceId": "ia-salary-book",
+    "title": "ATHL - FOOTBALL OFFICE",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-kelli-fogt",
+  "personName": "Kelli Fogt",
+  "orgId": "ncaa-311",
+  "programId": "ncaa-311",
+  "employer": "IOWA STATE UNIVERSITY",
+  "state": "IA",
+  "payrollName": "Kelli Nichole Fogt",
+  "nameMatch": "exact",
+  "startYear": 2022,
+  "endYear": 2024,
+  "titles": [
+   "FOOTBALL ON-CAMPUS RECRUITING",
+   "DIRECTOR FOOTBALL RECRUITING"
+  ],
+  "football": true,
+  "basis": "no_bio_stint_at_employer",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2023,
+    "season": 2022,
+    "sourceId": "ia-salary-book",
+    "title": "FOOTBALL ON-CAMPUS RECRUITING",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2024,
+    "season": 2023,
+    "sourceId": "ia-salary-book",
+    "title": "FOOTBALL ON-CAMPUS RECRUITING",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2025,
+    "season": 2024,
+    "sourceId": "ia-salary-book",
+    "title": "DIRECTOR FOOTBALL RECRUITING",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-brad-frandsen",
+  "personName": "Brad Frandsen",
+  "orgId": "ncaa-311",
+  "programId": "ncaa-311",
+  "employer": "IOWA STATE UNIVERSITY",
+  "state": "IA",
+  "payrollName": "Bradley Frandsen",
+  "nameMatch": "nickname",
+  "startYear": 2023,
+  "endYear": 2024,
+  "titles": [
+   "FOOTBALL CREATIVE VIDEO COORDINATOR"
+  ],
+  "football": true,
+  "basis": "no_bio_stint_at_employer",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2024,
+    "season": 2023,
+    "sourceId": "ia-salary-book",
+    "title": "FOOTBALL CREATIVE VIDEO COORDINATOR",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2025,
+    "season": 2024,
+    "sourceId": "ia-salary-book",
+    "title": "FOOTBALL CREATIVE VIDEO COORDINATOR",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-trent-slattenow",
+  "personName": "Trent Slattenow",
+  "orgId": "ncaa-311",
+  "programId": "ncaa-311",
+  "employer": "IOWA STATE UNIVERSITY",
+  "state": "IA",
+  "payrollName": "Trent Warren Slattenow",
+  "nameMatch": "exact",
+  "startYear": 2019,
+  "endYear": 2019,
+  "titles": [
+   "ATHL - FOOTBALL OFFICE"
+  ],
+  "football": true,
+  "basis": "no_bio_stint_at_employer",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2020,
+    "season": 2019,
+    "sourceId": "ia-salary-book",
+    "title": "ATHL - FOOTBALL OFFICE",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-butler-benton",
+  "personName": "Butler Benton",
+  "orgId": "ncaa-253",
+  "programId": "ncaa-253",
+  "employer": "GEORGIA SOUTHERN UNIVERSITY",
+  "state": "GA",
+  "payrollName": "Butler Benton III",
+  "nameMatch": "exact",
+  "startYear": 2020,
+  "endYear": 2020,
+  "titles": [
+   "ASSISTANT COACH"
+  ],
+  "football": false,
+  "basis": "dates_for_undated_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://open.ga.gov/download.html",
+    "year": 2021,
+    "season": 2020,
+    "sourceId": "ga-open-georgia",
+    "title": "ASSISTANT COACH",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-tylan-martin",
+  "personName": "Tylan Martin",
+  "orgId": "ncaa-766",
+  "programId": "ncaa-766",
+  "employer": "UNIVERSITY OF WEST GEORGIA",
+  "state": "GA",
+  "payrollName": "Tylan Grant Martin",
+  "nameMatch": "exact",
+  "startYear": 2019,
+  "endYear": 2019,
+  "titles": [
+   "COACH (HOURLY)"
+  ],
+  "football": false,
+  "basis": "dates_for_undated_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://open.ga.gov/download.html",
+    "year": 2020,
+    "season": 2019,
+    "sourceId": "ga-open-georgia",
+    "title": "COACH (HOURLY)",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-michael-good",
+  "personName": "Michael Good",
+  "orgId": "ncaa-518",
+  "programId": "ncaa-518",
+  "employer": "The Ohio State University",
+  "state": "OH",
+  "payrollName": "Michael Good",
+  "nameMatch": "exact",
+  "startYear": 2023,
+  "endYear": 2025,
+  "titles": [
+   "Videographer 3"
+  ],
+  "football": true,
+  "basis": "no_bio_stint_at_employer",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2023-Salaries-Combined.xlsx",
+    "year": 2023,
+    "season": 2023,
+    "sourceId": "oh-osu-hr",
+    "title": "Videographer 3",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2023-Earnings-Combined.xlsx",
+    "year": 2023,
+    "season": 2023,
+    "sourceId": "oh-osu-hr",
+    "title": "Videographer 3",
+    "yearBasis": "calendar"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2024-Salaries-Combined.xlsx",
+    "year": 2024,
+    "season": 2024,
+    "sourceId": "oh-osu-hr",
+    "title": "Videographer 3",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2024-Earnings-Combined.xlsx",
+    "year": 2024,
+    "season": 2024,
+    "sourceId": "oh-osu-hr",
+    "title": "Videographer 3",
+    "yearBasis": "calendar"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2025-Salaries-Combined-v3.xlsx",
+    "year": 2025,
+    "season": 2025,
+    "sourceId": "oh-osu-hr",
+    "title": "Videographer 3",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2025-Earnings-Combined.xlsx",
+    "year": 2025,
+    "season": 2025,
+    "sourceId": "oh-osu-hr",
+    "title": "Videographer 3",
+    "yearBasis": "calendar"
+   }
+  ]
+ },
+ {
+  "personId": "p-zachary-hill",
+  "personName": "Zachary Hill",
+  "orgId": "ncaa-207",
+  "programId": "ncaa-207",
+  "employer": "Eastern Washington University",
+  "state": "WA",
+  "payrollName": "Zak Thomas Hill",
+  "nameMatch": "nickname",
+  "startYear": 2011,
+  "endYear": 2013,
+  "titles": [
+   "ASST FOOTBALL COACH"
+  ],
+  "football": true,
+  "basis": "no_bio_stint_at_employer",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://data.wa.gov/d/y3ds-rkew",
+    "year": 2011,
+    "season": 2011,
+    "sourceId": "wa-salaries-2010",
+    "title": "ASST FOOTBALL COACH",
+    "yearBasis": "calendar"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://data.wa.gov/d/y3ds-rkew",
+    "year": 2012,
+    "season": 2012,
+    "sourceId": "wa-salaries-2010",
+    "title": "ASST FOOTBALL COACH",
+    "yearBasis": "calendar"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://data.wa.gov/d/y3ds-rkew",
+    "year": 2013,
+    "season": 2013,
+    "sourceId": "wa-salaries-2010",
+    "title": "ASST FOOTBALL COACH",
+    "yearBasis": "calendar"
+   }
+  ]
+ },
+ {
+  "personId": "p-zach-shaw",
+  "personName": "Zach Shaw",
+  "orgId": "ncaa-227",
+  "programId": "ncaa-227",
+  "employer": "FITCHBURG STATE UNIVERSITY (FSC)",
+  "state": "MA",
+  "payrollName": "Zachary Shaw",
+  "nameMatch": "nickname",
+  "startYear": 2023,
+  "endYear": 2024,
+  "titles": [
+   "Head Football Coach"
+  ],
+  "football": true,
+  "basis": "no_bio_stint_at_employer",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://cthru.data.socrata.com/d/9ttk-7vz6",
+    "year": 2023,
+    "season": 2023,
+    "sourceId": "ma-cthru",
+    "title": "Head Football Coach",
+    "yearBasis": "calendar"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://cthru.data.socrata.com/d/9ttk-7vz6",
+    "year": 2024,
+    "season": 2024,
+    "sourceId": "ma-cthru",
+    "title": "Head Football Coach",
+    "yearBasis": "calendar"
+   }
+  ]
+ },
+ {
+  "personId": "p-kurt-hunsaker",
+  "personName": "Kurt Hunsaker",
+  "orgId": "ncaa-311",
+  "programId": "ncaa-311",
+  "employer": "IOWA STATE UNIVERSITY",
+  "state": "IA",
+  "payrollName": "Kurt Warren Hunsaker",
+  "nameMatch": "exact",
+  "startYear": 2020,
+  "endYear": 2020,
+  "titles": [
+   "MANAGER ATHLETICS COMPLIANCE"
+  ],
+  "football": false,
+  "basis": "dates_for_undated_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2021,
+    "season": 2020,
+    "sourceId": "ia-salary-book",
+    "title": "MANAGER ATHLETICS COMPLIANCE",
+    "yearBasis": "fiscal"
+   }
+  ]
+ }
+]
