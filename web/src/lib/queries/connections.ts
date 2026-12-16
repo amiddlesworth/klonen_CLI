@@ -1,10 +1,13 @@
 import "server-only";
-import { and, eq, inArray, max, count } from "drizzle-orm";
+import { createHash } from "node:crypto";
+import { cache } from "react";
+import { and, eq, inArray, isNull, max, count, ne, or } from "drizzle-orm";
 import { db } from "@/db";
-import { organizations, people, tenures, treeEdges } from "@/db/schema";
+import { coachStints, organizations, people, tenures, treeEdges } from "@/db/schema";
 import { CURRENT_SEASON } from "@/lib/brand";
-import type { YearStint } from "@/components/profile/linkYears";
-import { compactParts, treeEdgeYears, yearsDisplay, yearsInWords } from "@/components/tree/years";
+import { currentDemoScope } from "@/lib/demo-scope";
+import { coverage, edgeEligible, type YearStint } from "@/components/profile/linkYears";
+import { fullParts, treeEdgeYears, yearsDisplay, yearsInWords, type RunBounds } from "@/components/tree/years";
 import {
   allFilters,
   bestRun,
@@ -19,20 +22,36 @@ import {
   type RawEdge,
   type Reach,
 } from "@/components/connections/graph";
-import type { Degree, HopView, HowConnected, PersonView, RouteView, WayIn, WayInTarget } from "@/components/connections/types";
+import type {
+  Degree,
+  FormerTarget,
+  HopView,
+  HowConnected,
+  PersonView,
+  RouteView,
+  StaffReferences,
+  WayIn,
+  WayInTarget,
+  WayInTie,
+  YearsView,
+} from "@/components/connections/types";
 import { hopRelation } from "@/components/connections/copy";
 import type { NetHop, NetNode, NetOrg, NetSide, NetworkData } from "@/components/tree/network/types";
 import type { NetworkOptions } from "@/components/tree/network/url";
 
 /*
- * Connections between coaches over the tree edges (worked under / worked alongside, both directions), up
- * to three steps: "Your way in" on program and job pages, "How you're connected" on profiles and the
+ * Connections between coaches over the tree edges (worked under / worked alongside, both directions) and
+ * playing ties (one played at a program while the other was its head coach), up to three steps: "Your way in" on program and job pages, "How you're connected" on profiles and the
  * network explorer at /in/[slug]/tree?view=network.
  *
  * Speed: the whole edge list is small (one row per overlap), so it is read once into memory and kept for
  * ten minutes (and re-read sooner when the table's size or newest row changes, checked at most once a
  * minute). Each viewer's reach (everyone within three steps and their best paths) is computed once per
  * graph and kept in a small LRU, so a 60-person FBS staff costs one map lookup per staff member.
+ *
+ * Hidden stints: a stint a coach hides on their profile (coach_stints.hidden) forms no links. Hides by a
+ * claimed coach apply for everyone; hides made from the shared demo account apply in that browser only
+ * (the same rule as the profile). The graph and reach caches are keyed by the set of hides.
  *
  * Honesty: a hop says where and when two people were on the same staff, with the years both people's
  * stints can honestly show (the tree explorer's rules: undated current stints pin no start; inferred
@@ -54,8 +73,74 @@ const globalStore = globalThis as unknown as { __coachConnections?: Store };
 const store: Store = (globalStore.__coachConnections ??= { graphs: new Map(), reaches: new Map() });
 
 async function edgeVersion(): Promise<string> {
-  const [row] = await db.select({ n: count(), top: max(treeEdges.id) }).from(treeEdges);
-  return `${row?.n ?? 0}:${row?.top ?? 0}`;
+  const [[row], [ten]] = await Promise.all([
+    db.select({ n: count(), top: max(treeEdges.id) }).from(treeEdges),
+    db.select({ n: count(), top: max(tenures.id) }).from(tenures),
+  ]);
+  return `${row?.n ?? 0}:${row?.top ?? 0}:${ten?.n ?? 0}:${ten?.top ?? 0}`;
+}
+
+const STINT_COLS = {
+  personId: tenures.personId,
+  orgId: tenures.orgId,
+  roleGroup: tenures.roleGroup,
+  sport: tenures.sport,
+  startYear: tenures.startYear,
+  endYear: tenures.endYear,
+  isCurrent: tenures.isCurrent,
+  asPlayer: tenures.asPlayer,
+  yearsExplicit: tenures.yearsExplicit,
+  evidence: tenures.evidence,
+};
+
+/** Contiguous runs of a sorted list of seasons: [2014, 2015, 2017] → [[2014, 2015], [2017, 2017]]. */
+function runsOf(years: number[]): [number, number][] {
+  const out: [number, number][] = [];
+  for (const y of years) {
+    const last = out[out.length - 1];
+    if (last && y === last[1] + 1) last[1] = y;
+    else out.push([y, y]);
+  }
+  return out;
+}
+
+/**
+ * "Played for" runs: a football playing stint at a program overlapping someone's head-coach stint there
+ * (the profile tree's playedUnder rule, linkYears.ts), one edge per contiguous run of shared seasons.
+ */
+async function playedForEdges(skip: Set<string>): Promise<RawEdge[]> {
+  const rows = await db
+    .select(STINT_COLS)
+    .from(tenures)
+    .where(or(eq(tenures.asPlayer, true), eq(tenures.roleGroup, "head_coach")));
+  const byOrg = new Map<string, { players: Map<string, Set<number>>; heads: Map<string, Set<number>> }>();
+  const add = (m: Map<string, Set<number>>, id: string, c: [number, number]) => {
+    let set = m.get(id);
+    if (!set) m.set(id, (set = new Set()));
+    for (let y = c[0]; y <= c[1]; y++) set.add(y);
+  };
+  for (const r of rows as YearStint[]) {
+    if (skip.has(r.personId)) continue;
+    const c = coverage(r);
+    // A playing career is a handful of seasons; anything longer is not a playing stint we can trust.
+    if (!c || (r.asPlayer && c[1] - c[0] > 6)) continue;
+    let o = byOrg.get(r.orgId);
+    if (!o) byOrg.set(r.orgId, (o = { players: new Map(), heads: new Map() }));
+    if (r.asPlayer && r.sport === "football") add(o.players, r.personId, c);
+    else if (!r.asPlayer && edgeEligible(r) && r.roleGroup === "head_coach") add(o.heads, r.personId, c);
+  }
+  const out: RawEdge[] = [];
+  for (const [orgId, o] of byOrg) {
+    if (!o.players.size || !o.heads.size) continue;
+    for (const [player, py] of o.players) {
+      for (const [head, hy] of o.heads) {
+        if (player === head) continue;
+        const shared = [...py].filter((y) => hy.has(y)).sort((a, b) => a - b);
+        for (const [lo, hi] of runsOf(shared)) out.push({ kind: "played_for", mentorId: head, menteeId: player, orgId, startYear: lo, endYear: hi });
+      }
+    }
+  }
+  return out;
 }
 
 async function loadBase(): Promise<Base> {
@@ -75,7 +160,8 @@ async function loadBase(): Promise<Base> {
   ]);
   // A fictional demo candidate is in no real coach's network.
   const fictional = new Set(demo.map((d) => d.id));
-  const edges = rows.filter((r) => !fictional.has(r.mentorId) && !fictional.has(r.menteeId));
+  const played = await playedForEdges(fictional);
+  const edges = [...rows.filter((r) => !fictional.has(r.mentorId) && !fictional.has(r.menteeId)), ...played];
   const now = Date.now();
   return { edges, version, at: now, checkedAt: now };
 }
@@ -121,12 +207,87 @@ function lruSet<T>(map: Map<string, T>, key: string, value: T) {
 export type GraphFilter = { key: string; fn?: EdgeFilter };
 const NO_FILTER: GraphFilter = { key: "" };
 
+/** One hidden stint: its person, program and the seasons it covered (null: every season there). */
+type HiddenRule = { personId: string; orgId: string; lo: number | null; hi: number | null };
+type Hidden = { key: string; byPerson: Map<string, HiddenRule[]> };
+
+/**
+ * The stints hidden for this request: a claimed coach's own hides (no demo scope) and this browser's demo
+ * hides. Read once per request; the key changes whenever a coach hides, shows or edits a hidden stint.
+ */
+const hiddenStints = cache(async (): Promise<Hidden> => {
+  const scope = await currentDemoScope();
+  const rows = await db
+    .select({
+      id: coachStints.id,
+      personId: coachStints.personId,
+      orgId: coachStints.orgId,
+      startYear: coachStints.startYear,
+      endYear: coachStints.endYear,
+      isCurrent: coachStints.isCurrent,
+      updatedAt: coachStints.updatedAt,
+      tStart: tenures.startYear,
+      tEnd: tenures.endYear,
+      tCurrent: tenures.isCurrent,
+      tOrg: tenures.orgId,
+    })
+    .from(coachStints)
+    .leftJoin(tenures, eq(tenures.id, coachStints.fromTenureId))
+    .where(and(eq(coachStints.hidden, true), scope ? or(isNull(coachStints.demoScope), eq(coachStints.demoScope, scope)) : isNull(coachStints.demoScope)))
+    .catch(() => []);
+  const byPerson = new Map<string, HiddenRule[]>();
+  for (const r of rows) {
+    const orgId = r.orgId ?? r.tOrg;
+    if (!orgId) continue;
+    // The seasons the stint covered as the coach shows it and as the source had it (whichever is wider).
+    const own = coverage({ startYear: r.startYear, endYear: r.endYear, isCurrent: r.isCurrent });
+    const src = r.tOrg ? coverage({ startYear: r.tStart, endYear: r.tEnd, isCurrent: !!r.tCurrent }) : null;
+    const both = [own, src].filter((c): c is [number, number] => !!c);
+    const rule: HiddenRule = both.length
+      ? { personId: r.personId, orgId, lo: Math.min(...both.map((c) => c[0])), hi: Math.max(...both.map((c) => c[1])) }
+      : { personId: r.personId, orgId, lo: null, hi: null };
+    byPerson.set(r.personId, [...(byPerson.get(r.personId) ?? []), rule]);
+  }
+  const key = rows.length
+    ? createHash("sha1")
+        .update(rows.map((r) => `${r.id}:${r.updatedAt?.getTime?.() ?? 0}`).sort().join(","))
+        .digest("hex")
+        .slice(0, 12)
+    : "";
+  return { key, byPerson };
+});
+
+/** True when a run falls in a stint one of its two people has hidden. */
+function hiddenBy(hidden: Hidden, personId: string, orgId: string, lo: number | null, hi: number | null): boolean {
+  for (const r of hidden.byPerson.get(personId) ?? []) {
+    if (r.orgId !== orgId) continue;
+    if (r.lo === null || r.hi === null || lo === null || hi === null) return true;
+    if (lo <= r.hi && hi >= r.lo) return true;
+  }
+  return false;
+}
+
+function hiddenFilter(hidden: Hidden): EdgeFilter | undefined {
+  if (!hidden.byPerson.size) return undefined;
+  return (e) => {
+    const lo = e.startYear ?? e.endYear;
+    const hi = e.endYear ?? e.startYear;
+    return !hiddenBy(hidden, e.mentorId, e.orgId, lo, hi) && !hiddenBy(hidden, e.menteeId, e.orgId, lo, hi);
+  };
+}
+
+/** A stint row is hidden by its own person. */
+function stintHidden(hidden: Hidden, t: Pick<YearStint, "personId" | "orgId" | "startYear" | "endYear" | "isCurrent">): boolean {
+  const c = coverage(t);
+  return hiddenBy(hidden, t.personId, t.orgId, c?.[0] ?? null, c?.[1] ?? null);
+}
+
 export async function getGraph(filter: GraphFilter = NO_FILTER): Promise<Graph> {
-  const base = await getBase();
-  const key = `${base.version}|${filter.key}`;
+  const [base, hidden] = await Promise.all([getBase(), hiddenStints()]);
+  const key = `${base.version}|h${hidden.key}|${filter.key}`;
   const hit = lruGet(store.graphs, key);
   if (hit) return hit;
-  const graph = buildGraph(base.edges, CURRENT_SEASON, filter.fn);
+  const graph = buildGraph(base.edges, CURRENT_SEASON, allFilters(filter.fn, hiddenFilter(hidden)));
   lruSet(store.graphs, key, graph);
   return graph;
 }
@@ -134,8 +295,8 @@ export async function getGraph(filter: GraphFilter = NO_FILTER): Promise<Graph> 
 /** Everyone within three steps of a person and the three strongest routes to each, cached per graph. */
 export async function getReach(personId: string, filter: GraphFilter = NO_FILTER): Promise<{ graph: Graph; reach: Reach }> {
   const graph = await getGraph(filter);
-  const base = await getBase();
-  const key = `${base.version}|${filter.key}|${personId}`;
+  const [base, hidden] = await Promise.all([getBase(), hiddenStints()]);
+  const key = `${base.version}|h${hidden.key}|${filter.key}|${personId}`;
   let reach = lruGet(store.reaches, key);
   if (!reach) {
     reach = reachFrom(graph, personId, { k: 3 });
@@ -189,18 +350,7 @@ export async function fetchPersonViews(ids: string[]): Promise<Map<string, Perso
 async function fetchStints(personIds: string[], orgIds: string[]): Promise<YearStint[]> {
   if (!personIds.length || !orgIds.length) return [];
   return db
-    .select({
-      personId: tenures.personId,
-      orgId: tenures.orgId,
-      roleGroup: tenures.roleGroup,
-      sport: tenures.sport,
-      startYear: tenures.startYear,
-      endYear: tenures.endYear,
-      isCurrent: tenures.isCurrent,
-      asPlayer: tenures.asPlayer,
-      yearsExplicit: tenures.yearsExplicit,
-      evidence: tenures.evidence,
-    })
+    .select(STINT_COLS)
     .from(tenures)
     .where(and(inArray(tenures.personId, [...new Set(personIds)]), inArray(tenures.orgId, [...new Set(orgIds)])));
 }
@@ -230,6 +380,24 @@ function inferredReason(evidence: string | null, whose: string | undefined): str
   return `from ${bio}, which says “${q.length > 160 ? `${q.slice(0, 157).trimEnd()}…` : q}”`;
 }
 
+/** A run's years for a card: full pieces ("2025–Present", the staff list's words), in words, and why any is dotted. */
+function yearsView(y: RunBounds, reasons: string[]): YearsView {
+  return { kind: yearsDisplay(y), parts: fullParts(y), label: yearsInWords(y), reasons };
+}
+
+/** One stint's own years as a card shows them (an undated current stint reads "Current"). */
+function stintYearsView(t: YearStint, whose: string | undefined): YearsView {
+  const ongoing = t.isCurrent;
+  const start = t.startYear ?? (ongoing ? null : t.endYear);
+  const end = ongoing ? null : (t.endYear ?? t.startYear);
+  const inferred = !t.yearsExplicit;
+  const y: RunBounds = { ongoing, startYear: start, endYear: end, startInferred: inferred && start !== null, endInferred: inferred && end !== null };
+  return yearsView(y, inferred && (start !== null || end !== null) ? [inferredReason(t.evidence, whose)] : []);
+}
+
+/** The latest stint first (by the last season it covers). */
+const latestFirst = (a: YearStint, b: YearStint) => (coverage(b)?.[1] ?? 0) - (coverage(a)?.[1] ?? 0);
+
 /** A hop to view: one pair, the run shown for it, and how many more runs they share. */
 export type HopRef = { a: string; b: string; link: PairLink };
 
@@ -249,18 +417,12 @@ export async function hopViews(hops: HopRef[], names: Map<string, string>): Prom
     const run = runs[i];
     const pair = (byOrg.get(run.orgId) ?? []).filter((t) => t.personId === run.mentorId || t.personId === run.menteeId);
     const y = treeEdgeYears(run, pair);
-    const display = yearsDisplay(y);
     const org = orgs.get(run.orgId) ?? { id: run.orgId, slug: run.orgId, shortName: run.orgId, name: run.orgId, inRegistry: false };
     return {
       org,
       kind: run.kind,
-      headId: run.kind === "worked_under" ? run.mentorId : null,
-      years: {
-        kind: display,
-        parts: compactParts(y),
-        label: yearsInWords(y),
-        reasons: [...new Set(y.inferredFrom.map((f) => inferredReason(f.evidence, names.get(f.personId))))],
-      },
+      headId: run.kind === "worked_alongside" ? null : run.mentorId,
+      years: yearsView(y, [...new Set(y.inferredFrom.map((f) => inferredReason(f.evidence, names.get(f.personId))))]),
       moreRuns: h.link.edges.length - 1,
     };
   });
