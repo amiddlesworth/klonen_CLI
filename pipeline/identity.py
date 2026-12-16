@@ -709,7 +709,8 @@ def load_all(orgs: Orgs | None = None, warnings: list[str] | None = None) -> tup
     tenures = json.loads((DATA / "tenures.json").read_text())
     mentions = load_people(people, tenures, orgs)
     counts = {"people": len(mentions)}
-    files = sorted((WORK / "extract").glob("*.json")) if (WORK / "extract").exists() else []
+    ext_dir = ROOT / "extracts" if (ROOT / "extracts").exists() else WORK / "extract"  # tracked resolve input
+    files = sorted(ext_dir.glob("*.json")) if ext_dir.exists() else []
     ext = load_extract(files, orgs, warnings)
     counts["extract"] = len(ext)
     mentions += ext
@@ -717,7 +718,8 @@ def load_all(orgs: Orgs | None = None, warnings: list[str] | None = None) -> tup
     st = load_staff(staff, orgs)
     counts["staff"] = len(st)
     mentions += st
-    arch = _read_json(DATA / "archive_staffs.json", warnings) or []
+    arch = (_read_json(DATA / "archive_staffs.json", warnings) or []) + [
+        {**r, "snapshot_url": r.get("url")} for r in (_read_json(DATA / "season_staffs.json", warnings) or [])]
     ar = load_archive(arch, orgs)
     counts["archive"] = len(ar)
     mentions += ar

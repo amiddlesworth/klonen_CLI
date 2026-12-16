@@ -103,20 +103,22 @@ export const tenures = pgTable(
     yearsExplicit: boolean("years_explicit").notNull().default(false),
     evidence: text("evidence"),
     sourceUrl: text("source_url"),
-    verified: boolean("verified").notNull().default(false), // corroborated by a second source
+    verified: boolean("verified").notNull().default(false), // bio matches the same program's staff page, or another coach's bio names them there (not necessarily independent)
     sortOrder: integer("sort_order").notNull().default(0),
     // Where this stint comes from (pipeline/resolve.py): the person's bio, the program's current staff page,
     // another coach's bio naming them there, or public payroll rows confirming them at this employer.
     sources: jsonb("sources")
       .$type<
         {
-          type: "bio" | "staff_page" | "other_bio" | "public_salary_record";
+          type: "bio" | "staff_page" | "other_bio" | "public_salary_record" | "season_staff_page";
           url: string | null;
           year?: number; // payroll year as published (see yearBasis) or the staff page's season
           season?: number; // payroll rows: the football season the pay year covers
           sourceId?: string; // payroll rows: data/salary_sources.json id
           title?: string | null; // payroll rows: the job title on the payroll
           yearBasis?: "calendar" | "fiscal" | "snapshot";
+          name?: string; // season staff lists: the name as listed
+          dates?: boolean; // season staff lists: this list supplied the stint's years
         }[]
       >()
       .notNull()
