@@ -177,14 +177,21 @@ export type ValueFacet = "division" | "conference" | "state";
 
 export const VALUE_FACET_LABEL: Record<ValueFacet, string> = { division: "Division", conference: "Conference", state: "State" };
 
-/** Known values for the data facets: divisions as in the URL ("D-III"), conference abbreviations with their full names. */
+/** Known values for the data facets: divisions as in the URL ("FBS", "D-III"), conference abbreviations with their full names. */
 export type KnownFacetValues = { division: string[]; conference: Record<string, string> };
 
 const squash = (v: string) => v.toLowerCase().replace(/[^a-z0-9]/g, "");
 
-/** "d3", "DIII", "Division III", "NCAA D-III", "3" → "d3": one key per division, however it is written. */
-function divisionKey(v: string): string {
+/**
+ * "d3", "DIII", "Division III", "NCAA D-III", "3" → "d3"; "D-I FBS", "fbs" → "fbs"; "NJCAA", "JUCO",
+ * "junior college" → "juco": one key per division, however it is written.
+ */
+export function divisionKey(v: string): string {
   const t = squash(v.replace(/ncaa/gi, "").replace(/division/gi, "d"));
+  if (/fbs/.test(t)) return "fbs";
+  if (/fcs/.test(t)) return "fcs";
+  if (/naia/.test(t)) return "naia";
+  if (/juco|njcaa|juniorcollege/.test(t)) return "juco";
   return t.replace(/^d?(iii|3)$/, "d3").replace(/^d?(ii|2)$/, "d2").replace(/^d?(i|1)$/, "d1");
 }
 
