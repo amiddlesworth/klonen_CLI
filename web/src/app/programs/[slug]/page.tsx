@@ -21,6 +21,7 @@ import {
 import { ProgramListSkeleton } from "@/components/program/ProgramSkeleton";
 import { isCanonicalSlug, redirectToCanonicalSlug, resolveProgramSlug } from "@/components/program/resolve";
 import { rangeHasInferred } from "@/components/program/LedgerRange";
+import { StaffHistoryTab } from "@/components/program/StaffHistoryTab";
 import { StaffTab } from "@/components/program/StaffTab";
 import { ButtonLink } from "@/components/ui/Button";
 import { SampleChip } from "@/components/ui/Chip";
@@ -39,11 +40,12 @@ import {
   type ProgramCounts,
   type ProgramOrg,
 } from "@/lib/queries/program";
+import { getStaffHistory } from "@/lib/queries/staffHistory";
 import { getSession } from "@/lib/session";
 import { SITE_URL } from "@/lib/site";
 
-type Tab = "staff" | "alumni" | "jobs";
-const TABS: Tab[] = ["staff", "alumni", "jobs"];
+type Tab = "staff" | "history" | "alumni" | "jobs";
+const TABS: Tab[] = ["staff", "history", "alumni", "jobs"];
 
 type PageProps = {
   params: Promise<{ slug: string }>;
@@ -97,7 +99,7 @@ export async function generateMetadata({ params, searchParams }: PageProps): Pro
   const tab = org.inRegistry ? parseTab(sp.tab) : "staff";
   const [counts, origin] = await Promise.all([getProgramCounts(org.id), siteOrigin()]);
   const base = org.inRegistry ? `${org.name} football` : org.name;
-  const title = tab === "alumni" ? `Alumni coaches · ${base}` : tab === "jobs" ? `Jobs · ${base}` : org.inRegistry ? `${base} staff` : base;
+  const title = tab === "history" ? `Staff history · ${base}` : tab === "alumni" ? `Alumni coaches · ${base}` : tab === "jobs" ? `Jobs · ${base}` : org.inRegistry ? `${base} staff` : base;
   const description = describe(org, counts);
   // Paginated lists (Alumni coaches tab, light pages) keep their page in the canonical URL.
   const pages = Math.max(1, Math.ceil(counts.coached / ALUMNI_PAGE_SIZE));
@@ -170,13 +172,16 @@ export default async function ProgramPage({ params, searchParams }: PageProps) {
   ];
   const tabs = [
     { href: tabHref(org.slug, "staff"), label: "Staff", count: staffRead ? counts.staff : null, active: tab === "staff" },
+    { href: tabHref(org.slug, "history"), label: "Staff history", active: tab === "history" },
     { href: tabHref(org.slug, "alumni"), label: "Alumni coaches", count: counts.coached, active: tab === "alumni" },
     { href: tabHref(org.slug, "jobs"), label: "Jobs", count: counts.jobs, active: tab === "jobs" },
   ];
-  const tabLabel = tab === "alumni" ? "Alumni coaches" : tab === "jobs" ? "Jobs" : "Staff";
+  const tabLabel = tab === "history" ? "Staff history" : tab === "alumni" ? "Alumni coaches" : tab === "jobs" ? "Jobs" : "Staff";
 
   // Dotted years are explained once per page: by the staff list when it shows one, else by the rail card.
   const staffExplains = tab === "staff" && staff.some((u) => u.people.some((p) => staffLedger(staffStints.get(p.id) ?? []).inferred));
+  // The Staff history legend explains the dotted mark whenever its chart shows one.
+  const historyExplains = tab === "history" && (await getStaffHistory(org.id)).hasInferred;
   const railShowsInferred = players.slice(0, COACHES_FROM_HERE_LIMIT).some((e) => rangeHasInferred(e.stints, "compact"));
 
   const rail = (
@@ -191,7 +196,7 @@ export default async function ProgramPage({ params, searchParams }: PageProps) {
           players={players}
           shortName={org.shortName}
           allHref={`${tabHref(org.slug, "alumni")}#played`}
-          explainInferred={railShowsInferred && !staffExplains}
+          explainInferred={railShowsInferred && !staffExplains && !historyExplains}
         />
       )}
       {!isOwnProgram && (!session || isEmployer) && <HiringCard />}
@@ -226,8 +231,9 @@ export default async function ProgramPage({ params, searchParams }: PageProps) {
         }
       />
       <div role="tabpanel" aria-label={`${tabLabel}, ${org.shortName}`} className="flex min-w-0 flex-col gap-2 md:gap-3">
-        <Suspense key={`${tab}-${page}`} fallback={<ProgramListSkeleton shape={tab === "jobs" ? "tile" : "circle"} title={tab === "jobs" ? "Open jobs" : tab === "alumni" ? "Alumni coaches" : "Head coach"} />}>
+        <Suspense key={`${tab}-${page}`} fallback={<ProgramListSkeleton shape={tab === "jobs" ? "tile" : "circle"} title={tab === "jobs" ? "Open jobs" : tab === "alumni" ? "Alumni coaches" : tab === "history" ? "Staff history" : "Head coach"} />}>
           {tab === "staff" && <StaffTab org={org} viewerPersonId={isOwnCoach ? session?.person?.id : null} />}
+          {tab === "history" && <StaffHistoryTab org={org} />}
           {tab === "alumni" && <AlumniTab org={org} page={page} />}
           {tab === "jobs" && <JobsTab org={org} canPost={isOwnEmployer} userId={session?.user.id} />}
         </Suspense>

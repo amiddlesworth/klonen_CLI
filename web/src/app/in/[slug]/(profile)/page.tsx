@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { AboutCard } from "@/components/profile/AboutCard";
 import { EducationCard, PlayingCard, playingDottedYear } from "@/components/profile/CareerEntries";
+import { editedRows } from "@/components/profile/edits";
 import { ExperienceCard, ledgerDottedYear } from "@/components/profile/ExperienceCard";
 import {
   buildLedger,
@@ -32,6 +33,7 @@ import {
   getSameTree,
   type ConnectionState,
 } from "@/lib/queries/profile";
+import { getSourcedStints, getVisibleProfileEdits } from "@/lib/queries/profileEdits";
 import { getSession } from "@/lib/session";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -93,14 +95,22 @@ export default async function ProfilePage({ params }: Props) {
   // Rows from the source, newest first (getProfile orders by the pipeline's sort order), each with its
   // sport: every coaching number and the strip count football coaching only (model.ts isFootballCoaching);
   // roles in other sports are listed under their sport.
-  const rows = [...profile.experience.flatMap((g) => g.roles), ...playing];
+  //
+  // Coach-provided data (Edit profile) replaces the sourced About, headline and Experience rows for the
+  // viewers who see it (lib/queries/profileEdits.ts: only the owner's own browser in the demo); the sourced
+  // record itself is never changed. Playing career stays sourced.
+  const edits = await getVisibleProfileEdits(person, { owner: isOwner, demoAccount: !!session?.user.isDemo }).catch(() => null);
+  const coachRows = edits?.experienceEdited ? editedRows(edits.stints, await getSourcedStints(person.id)) : null;
+  const rows = [...(coachRows ?? profile.experience.flatMap((g) => g.roles)), ...playing];
   // The current role shows the header's title (the staff directory's); the bio's wording stays in its Source.
-  const ledger = buildLedger(rows, { orgId: currentOrg?.id ?? null, directoryTitle: person.currentTitle });
+  // A coach's own titles are shown as written.
+  const directoryTitle = coachRows ? null : person.currentTitle;
+  const ledger = buildLedger(rows, { orgId: currentOrg?.id ?? null, directoryTitle });
   const shownTitle = new Map(ledger.flatMap((g) => g.items.flatMap((i) => (i.kind === "role" ? [[i.role.id, i.title] as const] : []))));
   const seasons = coachingSeasons(rows);
   const first = firstSeason(rows);
   const treeModel = buildTree(tree, firstName, currentOrg?.slug ?? null, { id: person.id, fullName: person.fullName });
-  const headline = currentHeadline(rows, currentOrg?.id ?? null, person.currentTitle);
+  const headline = edits?.headline ?? currentHeadline(rows, currentOrg?.id ?? null, directoryTitle);
   const undatedRoles = undatedRoleCount(rows);
   const strip = stripStints(rows, (r) => shownTitle.get(r.id) ?? r.role);
   // Each card explains the dotted years it shows (§6.2, audit C03). The Experience legend covers Experience
@@ -157,10 +167,19 @@ export default async function ProfilePage({ params }: Props) {
         stats={{ seasons: seasons.length || null, seasonsPlus: undatedRoles > 0, stops: coachingStops(rows), treeSize: treeModel.unique, first }}
         sources={sources}
         hasRoles={rows.length > 0}
+        edited={!!edits && (!!edits.about || !!edits.headline || edits.experienceEdited)}
       />
       {/* A demo candidate's About only repeats the Demo banner in the header, so it has none. */}
       {!person.isDemo && (
-        <AboutCard about={person.about} excerpt={person.bioExcerpt} sourceUrl={person.sourceUrl ?? sources[0] ?? null} firstName={firstName} slug={slug} owner={isOwner} />
+        <AboutCard
+          about={edits?.about ?? person.about}
+          excerpt={person.bioExcerpt}
+          sourceUrl={person.sourceUrl ?? sources[0] ?? null}
+          firstName={firstName}
+          slug={slug}
+          owner={isOwner}
+          edited={!!edits?.about}
+        />
       )}
       <ExperienceCard
         groups={ledger}
@@ -175,6 +194,8 @@ export default async function ProfilePage({ params }: Props) {
         otherSportRoles={otherSportRoleCount(rows)}
         staffOnlyRoles={staffOnlyRoleCount(rows)}
         isDemo={person.isDemo}
+        coachProvided={coachRows?.filter((r) => r.coachProvided).map((r) => r.id)}
+        editedBy={coachRows ? firstName : null}
       />
       <PlayingCard rows={playing} personName={person.fullName} explainInferred={playingExplains} />
       <TreeCard model={treeModel} slug={slug} firstName={firstName} personName={person.fullName} explainInferred={treeExplains} isDemo={person.isDemo} />

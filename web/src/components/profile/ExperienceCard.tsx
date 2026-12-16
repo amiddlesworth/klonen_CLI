@@ -1,15 +1,17 @@
 import Link from "next/link";
-import { BriefcaseBusiness } from "lucide-react";
+import { BriefcaseBusiness, PenLine } from "lucide-react";
 import { ProgramBadges } from "@/components/data/Badges";
 import { InferredKey } from "@/components/data/InferredYear";
 import { SeasonStrip, type StripStint } from "@/components/data/SeasonStrip";
 import { SectionCard } from "@/components/data/SectionCard";
 import { SourceDisclosure } from "@/components/data/SourceDisclosure";
 import { keepParen } from "@/components/data/TitleOrg";
+import { Icon } from "@/components/ui/Icon";
 import { OrgMark } from "@/components/ui/OrgMark";
 import { TextLink } from "@/components/ui/TextLink";
 import { cn } from "@/lib/cn";
 import type { OrgSummary } from "@/lib/queries/people";
+import { editedByNote } from "./edits";
 import { ExperienceList } from "./ExperienceList";
 import { LedgerRange, dottedYear } from "./LedgerRange";
 import { levelLine, stateName, type LedgerGroup, type LedgerItem, type RangeText } from "./model";
@@ -36,6 +38,10 @@ type ExperienceCardProps = {
   staffOnlyRoles?: number;
   /** A fictional demo candidate: its stints have no source, so each says so instead of a Source disclosure. */
   isDemo?: boolean;
+  /** Rows the coach added or corrected (edits.ts): each says "Coach-provided" instead of a Source disclosure. */
+  coachProvided?: number[];
+  /** The list comes from the coach's edits: the footer says "Edited by {first name}". */
+  editedBy?: string | null;
 };
 
 /** Long careers start with the newest programs and a "Show all {n} programs" button (§8.1 ShowMore). */
@@ -92,12 +98,15 @@ export function ExperienceCard({
   otherSportRoles = 0,
   staffOnlyRoles = 0,
   isDemo = false,
+  coachProvided = [],
+  editedBy = null,
 }: ExperienceCardProps) {
   const claimLink = owner ? (
-    <TextLink href={`/claim/${slug}`} arrow target24 className="text-small">
-      Claim profile
+    <TextLink href={`/in/${slug}/edit#experience`} arrow target24 className="text-small">
+      Edit experience
     </TextLink>
   ) : undefined;
+  const provided = new Set(coachProvided);
 
   if (!groups.length) {
     return (
@@ -107,8 +116,8 @@ export function ExperienceCard({
         action={claimLink}
         empty={{
           icon: BriefcaseBusiness,
-          title: "No coaching history in the source.",
-          description: `${owner ? "You" : firstName} can add a coaching career after claiming the profile.`,
+          title: editedBy ? "No stints shown." : "No coaching history in the source.",
+          description: owner ? "You can add your coaching career in Edit profile." : `${firstName} can add a coaching career after claiming the profile.`,
         }}
       />
     );
@@ -120,7 +129,7 @@ export function ExperienceCard({
   const hasPast = roles.some((r) => !r.role.isCurrent);
   const hasAway = items.some((i) => i.kind === "away");
   const meta = [`${groups.length} ${groups.length === 1 ? "program" : "programs"}`, seasons > 0 && seasonsText(seasons, undatedRoles)].filter(Boolean).join(" · ");
-  const item = (g: LedgerGroup) => ({ key: g.org.id, node: <ExperienceGroup group={g} personName={personName} isDemo={isDemo} /> });
+  const item = (g: LedgerGroup) => ({ key: g.org.id, node: <ExperienceGroup group={g} personName={personName} isDemo={isDemo} provided={provided} /> });
 
   return (
     // The owner's "Claim profile" link sits in the legend row, so the title row keeps one right-aligned item at every width.
@@ -168,6 +177,12 @@ export function ExperienceCard({
           </span>
         )}
         {inferredKeyYear != null && <InferredKey year={inferredKeyYear} />}
+        {editedBy && (
+          <span className="inline-flex items-center gap-1.5">
+            <Icon icon={PenLine} size={12} />
+            {editedByNote(editedBy)}
+          </span>
+        )}
         {claimLink && <span className="ml-auto">{claimLink}</span>}
       </div>
     </SectionCard>
@@ -195,7 +210,7 @@ export function ledgerDottedYear(groups: LedgerGroup[]): number | null {
 }
 
 /** One program group's content; ExperienceList wraps it in its list item. */
-function ExperienceGroup({ group, personName, isDemo }: { group: LedgerGroup; personName: string; isDemo: boolean }) {
+function ExperienceGroup({ group, personName, isDemo, provided }: { group: LedgerGroup; personName: string; isDemo: boolean; provided: Set<number> }) {
   const { org } = group;
   const multi = group.roleCount > 1;
   const place = stateName(org.state);
@@ -257,7 +272,10 @@ function ExperienceGroup({ group, personName, isDemo }: { group: LedgerGroup; pe
                 />
               )}
               <p className={cn("col-start-2 text-small text-fg-2", rowRange ? "row-start-3 md:row-start-2" : "row-start-2")}>{levelLine(role)}</p>
-              {isDemo ? (
+              {provided.has(role.id) ? (
+                // Added or corrected by the coach: kept apart from what the sources say, and labelled so.
+                <p className={cn("col-start-2 mt-0.5 text-caption text-fg-3", rowRange ? "row-start-4 md:row-start-3" : "row-start-3")}>Coach-provided</p>
+              ) : isDemo ? (
                 // A demo stint has no source: say so plainly (no quote marks, nothing styled as evidence).
                 <p className={cn("col-start-2 mt-0.5 text-caption text-fg-3", rowRange ? "row-start-4 md:row-start-3" : "row-start-3")}>
                   Demo record, not from a source

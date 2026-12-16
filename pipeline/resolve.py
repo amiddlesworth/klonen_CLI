@@ -11,6 +11,7 @@ Inputs
 Outputs (committed, loaded by `npm run db:seed`)
   data/organizations.json  data/people.json  data/tenures.json
   data/tree_edges.json     data/stats.json
+  data/salary_candidate_stints.json  (review only; not seeded)
 
 Rules this file enforces (see pipeline/audits/audit1_pipeline_findings.json):
   - Orgs: exact alias matches first; query-side variants mirror the alias rules
@@ -41,7 +42,13 @@ Rules this file enforces (see pipeline/audits/audit1_pipeline_findings.json):
     only in seasons the mentor was head coach and the mentee was on staff,
     worked_alongside never in the same seasons as worked_under, no self edges.
 
-Usage: python3 -I pipeline/resolve.py [extract_dir]
+  - Sources: every tenure lists its sources (bio, staff_page, other_bio, public_salary_record) and a
+    corroboration level (corroboration_level). Public payroll rows (data/salary_observations.json)
+    confirm a stint only by name + employer + season in or next to the span + compatible title
+    (match_salaries); seasons the bio omits go to data/salary_candidate_stints.json for review and
+    are never merged into the displayed stints.
+
+Usage: python3 -I pipeline/resolve.py [extract_dir] [--out DIR]
 """
 import json
 import re
@@ -1313,8 +1320,370 @@ def apply_staff_title(current: dict, title: str) -> list[str]:
     return reasons
 
 
+# ------------------------------------------------------------------ sources and corroboration
+# Every tenure carries 'sources' ([{type, url, year?}]) and a 'corroboration' level:
+#   public_record  a public payroll record names this person at this employer, in a season inside the
+#                  stint's span or next to it, with a title compatible with the stint's role
+#   multi_source   two or more independent kinds of source: the person's own bio ('bio'), the program's
+#                  current staff page ('staff_page'), another coach's bio naming them there ('other_bio')
+#   single_source  one kind of source only (two copies of the person's own bio are still one kind)
+SOURCE_TYPES = ("bio", "staff_page", "other_bio", "public_salary_record")
+
+
+def corroboration_level(sources: list[dict]) -> str:
+    kinds = {s["type"] for s in sources}
+    if "public_salary_record" in kinds:
+        return "public_record"
+    return "multi_source" if len(kinds) >= 2 else "single_source"
+
+
+def add_source(t: dict, src: dict) -> None:
+    """Append a source unless the same (type, url, year) is already listed."""
+    key = (src["type"], src.get("url"), src.get("year"))
+    if all((s["type"], s.get("url"), s.get("year")) != key for s in t.setdefault("sources", [])):
+        t["sources"].append(src)
+
+
+# ------------------------------------------------------------------ public salary records
+# data/salary_observations.json (pipeline/salaries.py): payroll rows at registry programs. A row is matched
+# to a person by name (nickname and initial aware), at the stint's organization, in a season within the
+# stint's span or adjacent to it. Rows that place a person at a program in seasons the bio omits become
+# review candidates (data/salary_candidate_stints.json); they are never merged into displayed stints.
+NAME_SUFFIXES = {"jr", "sr", "ii", "iii", "iv", "v"}
+_NICK_GROUPS = [
+    "william will bill billy willie liam", "robert rob robbie bob bobby", "richard rich richie rick ricky dick",
+    "michael mike mikey mick", "james jim jimmy jamie", "john jack johnny", "jonathan jon jonny",
+    "thomas tom tommy", "patrick pat patty", "edward ed eddie ted", "theodore ted teddy theo",
+    "charles charlie chuck chas", "christopher chris", "daniel dan danny", "david dave davey",
+    "joseph joe joey", "anthony tony", "andrew andy drew", "matthew matt", "nicholas nick nicky",
+    "stephen steven steve stevie", "gregory greg", "jeffrey jeffery geoffrey jeff", "kenneth ken kenny",
+    "lawrence larry", "leonard len lenny leo", "ronald ron ronnie", "donald don donnie", "gerald jerry gerry",
+    "jerome jerry", "timothy tim timmy", "benjamin ben benny", "samuel sam sammy", "zachary zachariah zach zack zak",
+    "joshua josh", "jacob jake", "alexander alex xander", "frederick fredrick fred freddie", "henry hank",
+    "harold hal", "raymond ray", "eugene gene", "douglas doug", "francis frank frankie", "franklin frank",
+    "peter pete", "philip phillip phil", "terrence terence terry", "walter walt", "vincent vince vinny",
+    "nathaniel nathan nate", "bradley brad", "bradford brad", "gabriel gabe", "mitchell mitch", "maxwell max",
+    "tyler ty", "dominic dominick dom", "cameron cam", "calvin cal", "sean shawn shaun", "eric erik",
+    "ernest ernie", "dwayne duane", "allen alan allan al", "albert al", "louis lou", "kristopher kris chris",
+    "jeremiah jeremy", "abraham abe", "isaac ike", "montgomery monty", "randall randy", "rodney rod",
+    "roderick rod", "russell russ", "stanley stan", "clifford cliff", "curtis curt", "dennis denny",
+    "everett rett", "garrett gary", "gary garry", "jason jay", "joel joe", "marcus marc mark", "martin marty",
+    "mathew matthew matt", "oliver ollie", "solomon sol", "spencer spence", "sylvester sly", "wesley wes",
+]
+NICKNAMES: dict[str, set[int]] = defaultdict(set)
+for _i, _g in enumerate(_NICK_GROUPS):
+    for _n in _g.split():
+        NICKNAMES[_n].add(_i)
+MATCH_RANK = {"exact": 5, "nickname": 4, "middle": 3, "initials": 2, "initial": 1}
+# Payroll title classes
+TITLE_EXCLUDED = re.compile(r"official|referee|umpire|event (?:staff|worker)|\busher\b|camp counselor|tutor|mentor|special payment", re.I)
+TITLE_TRAINER = re.compile(r"athletic trainer|\bathl?\.? trainer", re.I)
+TITLE_COACH = re.compile(r"coach|football|strength|strgth|conditioning|graduate assistant", re.I)
+TITLE_ATHLETICS = re.compile(r"athl|operations|equip|specialist|director|coordinator|administrator|video|recruit", re.I)
+NOT_FOOTBALL_TITLE = re.compile(
+    r"basketball|baseball|softball|soccer|hockey|lacrosse|track|cross country|wrestling|volleyball|swim|diving|tennis|"
+    r"golf|rowing|crew\b|bowling|rugby|gymnastic|field hockey|rifle|fencing|equestrian|cheer|dance|spirit|women|"
+    r"\bmbb\b|\bwbb\b|\bxc\b|\bvb\b|\bsb\b|\bbsb\b", re.I)
+
+
+def name_tokens(s: str | None) -> list[str]:
+    """'Patrick J. O'Brien-Smith Jr.' -> ['patrick', 'j', 'obrien', 'smith'] (no suffixes)."""
+    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
+    s = re.sub(r"[.'’`]", "", s)
+    toks = [t for t in re.split(r"[^a-z]+", s) if t]
+    while len(toks) > 2 and toks[-1] in NAME_SUFFIXES:
+        toks.pop()
+    return toks
+
+
+def split_payroll_name(toks: list[str], last: list[str]) -> list[str] | None:
+    """Given names of a payroll name whose surname is `last` (tokens), or None when the surname differs.
+    'Mc Donald' matches 'McDonald' and 'Van Horn' matches 'VanHorn'."""
+    lj = "".join(last)
+    for k in range(1, min(3, len(toks) - 1) + 1):
+        if "".join(toks[-k:]) == lj:
+            return toks[:-k]
+    return None
+
+
+def first_name_match(first_raw: str | None, given: list[str]) -> str | None:
+    """How a person's first name matches a payroll name's given names: 'exact', 'nickname' (Pat / Patrick,
+    Chris / Christopher), 'middle' (goes by the middle name), 'initials' ('J.T.' / 'John Thomas') or
+    'initial' (payroll gives only 'J'); None when they disagree."""
+    ft = name_tokens(first_raw)
+    if not ft or not given:
+        return None
+    f, g0 = ft[0], given[0]
+    if f == g0:
+        return "exact"
+    if len(g0) == 1:
+        return "initial" if f[0] == g0 else None
+    if NICKNAMES.get(f, set()) & NICKNAMES.get(g0, set()):
+        return "nickname"
+    if (len(f) >= 3 and g0.startswith(f)) or (len(g0) >= 3 and f.startswith(g0)):
+        return "nickname"  # Matt / Matthew, Zach / Zachary
+    if len(given) > 1 and len(given[1]) > 1 and (f == given[1] or NICKNAMES.get(f, set()) & NICKNAMES.get(given[1], set())):
+        return "middle"
+    raw = (first_raw or "").strip()
+    if 2 <= len(f) <= 3 and (re.fullmatch(r"(?:[A-Z]\.){2,3}|[A-Z]{2,3}", raw.replace(" ", ""))):
+        if "".join(x[0] for x in given).startswith(f):
+            return "initials"
+    return None
+
+
+def payroll_season(o: dict) -> int:
+    """Football season a payroll row covers: a fiscal year (or budget) Y runs July Y-1 to June Y, so its
+    season is Y-1; calendar-year pay and snapshots taken in Y are season Y."""
+    return o["year"] - 1 if o.get("year_basis") == "fiscal" else o["year"]
+
+
+def payroll_title_class(title: str | None) -> str:
+    t = title or ""
+    if TITLE_EXCLUDED.search(t):
+        return "excluded"
+    if TITLE_TRAINER.search(t):
+        return "trainer"
+    if TITLE_COACH.search(t):
+        return "coach"
+    if TITLE_ATHLETICS.search(t):
+        return "athletics"
+    return "excluded"
+
+
+def title_compatible(t: dict, o: dict) -> bool:
+    """A payroll title is compatible with a stint when it could be the same job: coaching titles for
+    coaching roles (never another sport's coach for a football stint), athletics staff titles for analysts,
+    support and placeholder roles, athletic trainer titles only for support roles. Playing stints never are."""
+    if t.get("asPlayer"):
+        return False
+    cls = payroll_title_class(o.get("title"))
+    if cls == "excluded":
+        return False
+    title = o.get("title") or ""
+    if t.get("sport", "football") != "football":
+        sport = t["sport"].split()[0] if t.get("sport") else ""
+        return cls == "coach" and (not NOT_FOOTBALL_TITLE.search(title) or bool(sport and sport in title.lower()))
+    if NOT_FOOTBALL_TITLE.search(title) and not re.search(r"football", title, re.I):
+        return False
+    g = t.get("roleGroup")
+    if g in ("head_coach", "coordinator", "position_coach"):
+        return cls == "coach"
+    if g == "ga_analyst":
+        return cls in ("coach", "athletics")
+    if g == "support":
+        return cls in ("coach", "athletics") or (cls == "trainer" and bool(re.search(r"train", t.get("role") or "", re.I)))
+    return cls in ("coach", "athletics")
+
+
+def stint_window(t: dict) -> tuple[int, int] | None:
+    """Seasons a payroll row may fall in to confirm the stint: its span, one season either side."""
+    sp = span(t)
+    return (sp[0] - 1, sp[1] + 1) if sp else None
+
+
+def load_salary_observations(path: Path) -> list[dict]:
+    if not path.exists():
+        return []
+    text = path.read_text()
+    try:
+        return json.loads(text)
+    except json.JSONDecodeError:  # one record per line inside '[' ... ']'
+        return [json.loads(l.rstrip().rstrip(",")) for l in text.splitlines() if l.startswith("{")]
+
+
+def salary_source(o: dict) -> dict:
+    return {"type": "public_salary_record", "url": o.get("source_url"), "year": o["year"],
+            "season": payroll_season(o), "sourceId": o.get("source_id"), "title": o.get("title"),
+            "yearBasis": o.get("year_basis")}
+
+
+def _identity_conflict(a: list[str], b: list[str]) -> bool:
+    """Two payroll given-name lists name different people: different first names, or different middle initials."""
+    if a[0][0] != b[0][0] or (len(a[0]) > 1 and len(b[0]) > 1 and a[0] != b[0]):
+        return True
+    return len(a) > 1 and len(b) > 1 and a[1][0] != b[1][0]
+
+
+def match_salaries(people: list[dict], tenures: list[dict], observations: list[dict],
+                   org_ids_for_program: dict[str, set[str]]) -> tuple[list[dict], Counter]:
+    """Attach public_salary_record sources to the tenures payroll rows confirm, and return candidate stints
+    for seasons the bios omit (flag 'from_public_record'; never merged into the tenures).
+
+    A row confirms a tenure when its name matches the person (first_name_match; at one employer only the
+    best-matching payroll identity counts, and two conflicting identities at that level is ambiguous: no
+    match), its employer is the tenure's organization, its season is in the tenure's span or adjacent
+    (stint_window) and its title is compatible (title_compatible). Candidates:
+      - 'extends_known_stint': the person has a dated stint at that employer; the rows' seasons fall outside
+        every window of their stints there
+      - 'dates_for_undated_stint': the person's only stints there carry no years
+      - 'no_bio_stint_at_employer': no bio stint there at all; only exact or nickname first-name matches on
+        football-flagged rows, and only when no other person in the data matches that payroll name."""
+    stats: Counter = Counter()
+    obs_by_org: dict[str, list[dict]] = defaultdict(list)
+    by_last: dict[str, list[dict]] = defaultdict(list)
+    for o in observations:
+        toks = name_tokens(o.get("name"))
+        if len(toks) < 2:
+            continue
+        o = dict(o, _toks=toks, _season=payroll_season(o))
+        orgs = org_ids_for_program.get(o["program_id"], {o["program_id"]})
+        o["_orgs"] = orgs
+        for oid in orgs:
+            obs_by_org[oid].append(o)
+        for k in range(1, min(3, len(toks) - 1) + 1):
+            by_last["".join(toks[-k:])].append(o)
+    tenures_by_person: dict[str, list[dict]] = defaultdict(list)
+    for t in tenures:
+        tenures_by_person[t["personId"]].append(t)
+
+    def hits_for(p: dict, rows: list[dict]) -> list[tuple[dict, str]]:
+        last = name_tokens(p.get("lastName"))
+        if not last:
+            return []
+        out = []
+        for o in rows:
+            given = split_payroll_name(o["_toks"], last)
+            if given:
+                mode = first_name_match(p.get("firstName"), given)
+                if mode:
+                    out.append((o, mode))
+        return out
+
+    def best_identity(hits: list[tuple[dict, str]]) -> list[tuple[dict, str]] | None:
+        """Rows of the single best-matching payroll identity, or None when two conflicting identities tie."""
+        if not hits:
+            return []
+        top = max(MATCH_RANK[m] for _, m in hits)
+        best = [(o, m) for o, m in hits if MATCH_RANK[m] == top]
+        givens = {tuple(o["_toks"][:-1]) for o, _ in best}
+        gl = [list(g) for g in givens if g]
+        if any(_identity_conflict(a, b) for i, a in enumerate(gl) for b in gl[i + 1:]):
+            return None
+        return best
+
+    # who in the data could a payroll name be (for the no-bio-stint candidates)
+    lastname_people: dict[str, list[dict]] = defaultdict(list)
+    for p in people:
+        lt = name_tokens(p.get("lastName"))
+        if lt:
+            lastname_people["".join(lt)].append(p)
+
+    candidates: list[dict] = []
+    confirmed_people_states: dict[str, set[str]] = defaultdict(set)
+    for p in people:
+        ts = tenures_by_person[p["id"]]
+        last = name_tokens(p.get("lastName"))
+        if not last:
+            continue
+        pool = by_last.get("".join(last), [])
+        if not pool:
+            continue
+        person_orgs = {t["orgId"] for t in ts}
+        # ---- employers where the bio places the person
+        for oid in sorted(person_orgs & set(obs_by_org)):
+            rows = [o for o in pool if oid in o["_orgs"]]
+            best = best_identity(hits_for(p, rows))
+            if best is None:
+                stats["ambiguous_payroll_identity"] += 1
+                continue
+            if not best:
+                continue
+            at_org = [t for t in ts if t["orgId"] == oid]
+            windows = [w for w in (stint_window(t) for t in at_org) if w]
+            uncovered = []
+            for o, mode in best:
+                hit = False
+                for t in at_org:
+                    w = stint_window(t)
+                    if w and w[0] <= o["_season"] <= w[1] and title_compatible(t, o):
+                        add_source(t, salary_source(o))
+                        t["_salaryMatch"] = max(t.get("_salaryMatch", ""), mode, key=lambda m: MATCH_RANK.get(m, 0))
+                        confirmed_people_states[p["id"]].add(o["state"])
+                        hit = True
+                if not hit and payroll_title_class(o.get("title")) != "excluded" and not any(
+                        w[0] <= o["_season"] <= w[1] for w in windows):
+                    uncovered.append((o, mode))
+            basis = "extends_known_stint" if windows else "dates_for_undated_stint"
+            candidates += _candidate_runs(p, oid, uncovered, basis)
+        # ---- employers the bio never mentions
+        others = [o for o in pool if not (o["_orgs"] & person_orgs)
+                  and (o.get("football") or re.search(r"football", o.get("title") or "", re.I))]
+        by_emp: dict[str, list[dict]] = defaultdict(list)
+        for o in others:
+            by_emp[sorted(o["_orgs"])[0]].append(o)
+        for oid, rows in sorted(by_emp.items()):
+            best = best_identity([(o, m) for o, m in hits_for(p, rows) if m in ("exact", "nickname")])
+            if not best:
+                continue
+            # the payroll name must point to this person only
+            rivals = [q for q in lastname_people["".join(last)] if q["id"] != p["id"]
+                      and any(first_name_match(q.get("firstName"), split_payroll_name(o["_toks"], last) or []) in ("exact", "nickname")
+                              for o, _ in best)]
+            if rivals:
+                stats["no_bio_stint_name_shared"] += 1
+                continue
+            candidates += _candidate_runs(p, oid, best, "no_bio_stint_at_employer")
+    for t in tenures:
+        if any(s["type"] == "public_salary_record" for s in t.get("sources", [])):
+            stats["tenures_confirmed_by_public_record"] += 1
+    stats["people_with_public_record"] = len(confirmed_people_states)
+    stats["people_with_public_record_by_state"] = dict(Counter(st for sts in confirmed_people_states.values() for st in sts))  # type: ignore[assignment]
+    stats["candidate_stints"] = len(candidates)
+    for c in candidates:
+        stats[f"candidate_stints_{c['basis']}"] += 1
+    return candidates, stats
+
+
+def _candidate_runs(p: dict, oid: str, rows: list[tuple[dict, str]], basis: str) -> list[dict]:
+    """One review candidate per contiguous run of seasons in the payroll rows."""
+    by_season: dict[int, list[tuple[dict, str]]] = defaultdict(list)
+    for o, m in rows:
+        by_season[o["_season"]].append((o, m))
+    out = []
+    for lo, hi in intervals(set(by_season)):
+        rs = [x for s in range(lo, hi + 1) for x in by_season.get(s, [])]
+        titles = list(dict.fromkeys(o.get("title") for o, _ in rs if o.get("title")))
+        srcs = []
+        for o, _ in sorted(rs, key=lambda x: (x[0]["year"], x[0].get("source_id") or "")):
+            s = salary_source(o)
+            if all((x["url"], x["year"], x["sourceId"], x["title"]) != (s["url"], s["year"], s["sourceId"], s["title"]) for x in srcs):
+                srcs.append(s)
+        o0 = rs[0][0]
+        out.append({
+            "personId": p["id"], "personName": p.get("fullName"), "orgId": oid, "programId": o0["program_id"],
+            "employer": o0.get("employer"), "state": o0.get("state"), "payrollName": o0.get("name"),
+            "nameMatch": max((m for _, m in rs), key=lambda m: MATCH_RANK[m]),
+            "startYear": lo, "endYear": hi, "titles": titles,
+            "football": any(o.get("football") for o, _ in rs), "basis": basis, "flag": "from_public_record",
+            "sources": srcs,
+        })
+    return out
+
+
+def salary_org_ids(observations: list[dict], reg_by_id: dict[str, dict], orgs: dict[str, dict]) -> dict[str, set[str]]:
+    """Organization ids a payroll program id stands for: itself (NCAA members share ids with the registry)
+    plus any org built from bios whose normalized name is the program's name (JUCOs outside the NCAA list)."""
+    by_name: dict[str, set[str]] = defaultdict(set)
+    for o in orgs.values():
+        if o.get("kind") in (None, "college"):
+            by_name[norm_org(re.sub(r"\s*\(.*?\)", "", o["name"]))].add(o["id"])
+    out: dict[str, set[str]] = {}
+    for pid in {o["program_id"] for o in observations if o.get("program_id")}:
+        ids = {pid}
+        reg = reg_by_id.get(pid)
+        if reg and pid not in orgs:
+            for n in (reg.get("name"), reg.get("short_name")):
+                if n:
+                    ids |= {i for i in by_name.get(norm_org(n), set())
+                            if not orgs[i].get("state") or not reg.get("state") or orgs[i]["state"].upper() == reg["state"].upper()}
+        out[pid] = ids
+    return out
+
+
 # ------------------------------------------------------------------ main
-def main(extract_dir: Path) -> dict:
+def main(extract_dir: Path, out_dir: Path | None = None, salary_file: Path | None = None) -> dict:
+    out_dir = out_dir or DATA
+    salary_file = salary_file or (DATA / "salary_observations.json")
     registry = json.loads((WORK / "registry.json").read_text())
     for p in registry:
         p["conference_abbr"] = clean_conference_abbr(p.get("conference_abbr"))
@@ -1326,6 +1695,7 @@ def main(extract_dir: Path) -> dict:
     staff_rows = json.loads((WORK / "staff.json").read_text()) if (WORK / "staff.json").exists() else []
     staff_title = {s["url"]: s["title"] for r in staff_rows for s in r["staff"]}
     staff_listed = {(r["program_id"], s["url"]) for r in staff_rows for s in r["staff"]}
+    staff_page_url = {r["program_id"]: r.get("url") for r in staff_rows if r.get("url")}
     idx = OrgIndex(registry, members, mfb)
     stats_extra: Counter = Counter()
 
@@ -1338,6 +1708,8 @@ def main(extract_dir: Path) -> dict:
                 duplicate_urls.append(url)  # validate_extract reports these; keep the first, but say so
                 continue
             seen_urls.add(url)
+            # each stint remembers the bio page that states it (merged records keep it)
+            c = dict(c, stints=[dict(s, _src=url) for s in c.get("stints") or []])
             coaches.append(c)
     if duplicate_urls:
         print(f"warning: {len(duplicate_urls)} duplicate coach objects for one bio_url were skipped: {duplicate_urls[:5]}", file=sys.stderr)
@@ -1518,10 +1890,13 @@ def main(extract_dir: Path) -> dict:
                 "startYear": s.get("start_year"), "endYear": s.get("end_year"), "isCurrent": False, "asPlayer": as_player,
                 "yearsExplicit": ye, "evidence": s.get("evidence"), "sourceUrl": url, "verified": False,
                 "_fromBio": True, "_splitFrom": s.get("split_from"), "_titleNote": current_title_note(s.get("role") or ""),
+                "sources": [{"type": "bio", "url": s.get("_src") or url}],
             })
         current, staff_only = choose_current(rows, prog["id"], title, pid, url)
+        staff_src = {"type": "staff_page", "url": staff_page_url.get(prog["id"]) or url, "year": CURRENT_SEASON}
         if staff_only:
             stats_extra["current_from_staff_page_only"] += 1
+            current["sources"] = [staff_src]
         if title and is_head_coach(title) != (current["roleGroup"] == "head_coach"):
             hc_title_conflicts.append({"personId": pid, "title": title, "currentRole": current["role"], "roleGroup": current["roleGroup"]})
         for reason in apply_staff_title(current, title):
@@ -1529,6 +1904,7 @@ def main(extract_dir: Path) -> dict:
         # corroboration: the bio's current stint and the program's staff page agree
         if current["_fromBio"] and ((prog["id"], url) in staff_listed or any((prog["id"], u) in staff_listed for u in c.get("merged_urls") or [])):
             current["verified"] = True
+            add_source(current, staff_src)
         rows.sort(key=lambda r: (not r["isCurrent"], -(r["startYear"] or 0)))
         for i, r in enumerate(rows):
             r["sortOrder"] = i
@@ -1555,10 +1931,11 @@ def main(extract_dir: Path) -> dict:
         for a in ts:
             p = names[a["personId"]]
             sa = span(a)
-            if a["verified"] or not p["lastName"] or a["asPlayer"] or a["sport"] != "football" or not sa:
+            if not p["lastName"] or a["asPlayer"] or a["sport"] != "football" or not sa:
                 continue
             full = re.compile(rf"\b{re.escape(p['firstName'])}\s+(?:\w\.\s+)?{re.escape(p['lastName'])}\b", re.I)
             last = re.compile(rf"\b{re.escape(p['lastName'])}\b(?!['\u2019]s? (?:son|daughter|brother|father))")
+            named_by = []  # every other coach's bio that names this person here (the first one verifies)
             for b in ts:
                 if b["personId"] == a["personId"] or not b.get("evidence"):
                     continue
@@ -1567,17 +1944,30 @@ def main(extract_dir: Path) -> dict:
                     continue
                 ev = b["evidence"]
                 if full.search(ev):
-                    a["verified"] = True
+                    named_by.append(b)
                 elif len(p["lastName"]) >= 4 and last.search(ev) and names[b["personId"]]["lastName"] != p["lastName"]:
                     lo, hi = max(sa[0], sb[0]), min(sa[1], sb[1])
                     namesakes = {t["personId"] for t in ts if names[t["personId"]]["lastName"] == p["lastName"]
                                  and span(t) and max(span(t)[0], lo) <= min(span(t)[1], hi)}
-                    a["verified"] = namesakes == {a["personId"]}
-                if a["verified"]:
+                    if namesakes == {a["personId"]}:
+                        named_by.append(b)
+            if named_by:
+                if not a["verified"]:
                     stats_extra["verified_by_other_bio"] += 1
-                    break
+                a["verified"] = True
+                for b in named_by:
+                    if b.get("sourceUrl") and b["sourceUrl"] != a.get("sourceUrl"):
+                        add_source(a, {"type": "other_bio", "url": b["sourceUrl"]})
     for t in tenures:
         t.pop("_fromBio", None)
+
+    # ------------------------------------------------------------ public salary records
+    observations = load_salary_observations(salary_file)
+    salary_candidates, salary_stats = match_salaries(
+        people, tenures, observations, salary_org_ids(observations, reg_by_id, idx.orgs)) if observations else ([], Counter())
+    for t in tenures:
+        t.setdefault("sources", [])
+        t["corroboration"] = corroboration_level(t["sources"])
 
     # ------------------------------------------------------------ org flags, kinds and levels
     org_sports = defaultdict(set)
@@ -1612,12 +2002,13 @@ def main(extract_dir: Path) -> dict:
     # ------------------------------------------------------------ write
     used_orgs = {t["orgId"] for t in tenures} | {p["currentOrgId"] for p in people}
     orgs = [o for o in idx.orgs.values() if o["id"] in used_orgs or o["inRegistry"]]
-    DATA.mkdir(exist_ok=True)
+    out_dir.mkdir(parents=True, exist_ok=True)
     tenure_keys = ["personId", "orgId", "role", "roleGroup", "unit", "sport", "startYear", "endYear", "isCurrent", "asPlayer",
-                   "yearsExplicit", "evidence", "sourceUrl", "verified", "sortOrder"]
+                   "yearsExplicit", "evidence", "sourceUrl", "verified", "sortOrder", "sources", "corroboration"]
     tenures_out = [{k: t[k] for k in tenure_keys} for t in tenures]
-    for name, rows in (("organizations", orgs), ("people", people), ("tenures", tenures_out), ("tree_edges", tree)):
-        (DATA / f"{name}.json").write_text(json.dumps(rows, indent=1, ensure_ascii=False))
+    for name, rows in (("organizations", orgs), ("people", people), ("tenures", tenures_out), ("tree_edges", tree),
+                       ("salary_candidate_stints", salary_candidates)):
+        (out_dir / f"{name}.json").write_text(json.dumps(rows, indent=1, ensure_ascii=False))
     coach_t = [t for t in tenures if not t["asPlayer"]]
     prior = Counter(t["personId"] for t in coach_t)
     stats = {
@@ -1643,14 +2034,22 @@ def main(extract_dir: Path) -> dict:
         "duplicate_bio_objects_skipped": len(duplicate_urls),
         **dict(stats_extra),
         "verified_tenures": sum(1 for t in tenures if t["verified"]),
+        "tenures_by_corroboration": dict(Counter(t["corroboration"] for t in tenures)),
+        "salary": {"observations": len(observations), **dict(salary_stats)},
         "bio_quality": dict(Counter(p["bioQuality"] for p in people)),
         "people_with_bio_excerpt": sum(1 for p in people if p["bioExcerpt"]),
         "current_season": CURRENT_SEASON,
     }
-    (DATA / "stats.json").write_text(json.dumps(stats, indent=1))
+    (out_dir / "stats.json").write_text(json.dumps(stats, indent=1))
     print(json.dumps(stats, indent=1))
     return stats
 
 
 if __name__ == "__main__":
-    main(Path(sys.argv[1]) if len(sys.argv) > 1 else WORK / "extract")
+    args = sys.argv[1:]
+    out = None
+    if "--out" in args:  # write the outputs elsewhere (a trial run that leaves data/ alone)
+        i = args.index("--out")
+        out = Path(args[i + 1])
+        del args[i:i + 2]
+    main(Path(args[0]) if args else WORK / "extract", out)
