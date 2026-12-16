@@ -96,7 +96,7 @@ export default async function EditProfilePage({ params }: Params) {
             </div>
           </div>
           {demo && (
-            <div role="note" className="-mx-4 -mb-4 mt-4 flex items-start gap-x-3 border-t border-divider bg-surface-2 px-4 py-3 text-small leading-5 text-fg-2 md:-mx-6 md:-mb-6 md:px-6">
+            <div role="note" className="-mx-4 -mb-4 mt-4 flex items-start gap-x-3 border-t border-divider bg-surface-2 px-4 py-3 text-small leading-5 text-fg-2 md:-mx-6 md:-mb-5 md:rounded-b-md md:px-6">
               <SampleChip label="Demo" className="mt-px shrink-0" />
               <p className="min-w-0 flex-1">
                 Your edits show only in this browser, on your profile&apos;s owner view. Everyone else still sees the record built from public
