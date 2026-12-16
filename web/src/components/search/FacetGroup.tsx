@@ -3,7 +3,8 @@ import { Checkbox, ChoiceGroup } from "@/components/ui/Checkbox";
 import { cn } from "@/lib/cn";
 import { FacetRows } from "./FacetRows";
 
-export type FacetOption = { value: string; label: ReactNode; count: number; title?: string };
+/** `group`: the level a conference plays at ("Division III"); rows come pre-sorted by group, and labels show when there are two or more. */
+export type FacetOption = { value: string; label: ReactNode; count: number; title?: string; group?: string };
 
 type FacetGroupProps = {
   /** URL parameter the checkboxes submit. */
@@ -66,7 +67,7 @@ export function FacetGroup({ name, label, options, selected, total, limit = 6, c
 
   return (
     <ChoiceGroup label={label}>
-      <FacetRows limit={collapseEmpty && !anyMatch ? 0 : limit} items={visible.map((o) => ({ key: o.value, node: row(o), selected: isSel(o) }))} />
+      <FacetRows limit={collapseEmpty && !anyMatch ? 0 : limit} items={visible.map((o) => ({ key: o.value, node: row(o), selected: isSel(o), group: o.group }))} />
     </ChoiceGroup>
   );
 }

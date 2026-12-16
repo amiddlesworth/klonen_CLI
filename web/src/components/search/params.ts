@@ -5,6 +5,8 @@
  * and in client components.
  */
 
+import { levelFromShort, levelFull, levelProse, levelRank } from "@/lib/format";
+
 export type SearchType = "people" | "programs";
 
 export type FacetKey = "role" | "division" | "conference" | "state";
@@ -160,7 +162,7 @@ export function describeFilters(s: SearchState, names: { workedAt?: string | nul
   else noun = one ? "coach" : "coaches";
   const where: string[] = [];
   if (s.conference.length === 1) where.push(`the ${s.conference[0]}`);
-  else if (s.division.length === 1 && s.conference.length === 0) where.push(s.division[0].replace(/^D-/, "Division "));
+  else if (s.division.length === 1 && s.conference.length === 0) where.push(divisionProse(s.division[0]));
   if (s.state.length === 1) where.push(stateName(s.state[0]));
   let phrase = where.length ? `${noun} in ${where.join(", ")}` : noun;
   if (s.type === "people" && names.workedUnder && names.workedAt) phrase += ` who worked under ${names.workedUnder} and at ${names.workedAt}`;
@@ -175,7 +177,23 @@ export const possessive = (name: string) => (/s$/i.test(name) ? `${name}'` : `${
 /** The facets whose values come from the data (role values are a fixed list, filtered at parse time). */
 export type ValueFacet = "division" | "conference" | "state";
 
-export const VALUE_FACET_LABEL: Record<ValueFacet, string> = { division: "Division", conference: "Conference", state: "State" };
+export const VALUE_FACET_LABEL: Record<ValueFacet, string> = { division: "Level", conference: "Conference", state: "State" };
+
+/** A level facet value ("FBS", "D-III") as a facet row or filter chip reads: "Division I FBS", "Division III", "NAIA". */
+export function divisionLabel(v: string): string {
+  const level = levelFromShort(v);
+  return level ? levelFull(level)!.replace(/^NCAA /, "") : v.replace(/^D-/, "Division ");
+}
+
+/** A level facet value inside a sentence ("coaches in Division III", "programs in FBS"). */
+export function divisionProse(v: string): string {
+  return levelProse(levelFromShort(v)) ?? v.replace(/^D-/, "Division ");
+}
+
+/** Sort key for level facet values ("FBS" first, "JUCO" last: COLLEGE_LEVELS order). */
+export function divisionRank(v: string): number {
+  return levelRank(levelFromShort(v));
+}
 
 /** Known values for the data facets: divisions as in the URL ("FBS", "D-III"), conference abbreviations with their full names. */
 export type KnownFacetValues = { division: string[]; conference: Record<string, string> };

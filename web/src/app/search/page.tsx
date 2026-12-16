@@ -43,9 +43,10 @@ import { Pagination } from "@/components/ui/Pagination";
 import { Tabs } from "@/components/ui/Tabs";
 import { TextLink } from "@/components/ui/TextLink";
 import { BRAND } from "@/lib/brand";
-import { levelShort } from "@/lib/format";
+import { levelShort, levelsPhrase } from "@/lib/format";
 import {
   SEARCH_PAGE_SIZE,
+  conferenceLevels,
   conferenceNames,
   countPeople,
   countPrograms,
@@ -96,7 +97,7 @@ export async function generateMetadata({ searchParams }: PageProps): Promise<Met
   if (!hasCriteria(s)) {
     return {
       title: "Search",
-      description: `Search Division III football coaches and programs on ${BRAND.name}: filter by conference, state, role and coaching tree.`,
+      description: `Search ${levelsPhrase((await searchTotals().catch(() => null))?.levels ?? [])} football coaches and programs on ${BRAND.name}: filter by level, conference, state, role and coaching tree.`,
     };
   }
   const [at, under] = await Promise.all([
@@ -104,7 +105,8 @@ export async function generateMetadata({ searchParams }: PageProps): Promise<Met
     s.type === "people" && s.workedUnder ? getPersonRef(s.workedUnder).catch(() => null) : null,
   ]);
   const phrase = describeFilters(s, { workedAt: at?.shortName, workedUnder: under?.fullName });
-  const title = s.q ? `Search results for ‘${s.q}’` : capitalize(phrase === "programs" ? "Division III football programs" : phrase);
+  const levels = phrase === "programs" ? levelsPhrase((await searchTotals().catch(() => null))?.levels ?? []) : "";
+  const title = s.q ? `Search results for ‘${s.q}’` : capitalize(phrase === "programs" ? `${levels} football programs` : phrase);
   return {
     title,
     description: s.q ? `${capitalize(phrase)} matching ‘${s.q}’ on ${BRAND.name}.` : `${capitalize(phrase)} on ${BRAND.name}, built from public staff pages.`,
@@ -170,8 +172,8 @@ export default async function SearchPage({ searchParams }: PageProps) {
 
 async function StartPage({ s }: { s: SearchState }) {
   const session = await getSession().catch(() => null);
-  const [counts, confNames, totals, popular] = await Promise.all([peopleFacetCounts({}), conferenceNames(), searchTotals(), getPopularSearches(session)]);
-  const facetProps = { state: s, counts, total: totals.people, conferenceNames: confNames, workedAt: null, workedUnder: null, unmatched: { workedAt: null, workedUnder: null }, keywords: false };
+  const [counts, confNames, confLevels, totals, popular] = await Promise.all([peopleFacetCounts({}), conferenceNames(), conferenceLevels(), searchTotals(), getPopularSearches(session)]);
+  const facetProps = { state: s, counts, total: totals.people, conferenceNames: confNames, conferenceLevels: confLevels, workedAt: null, workedUnder: null, unmatched: { workedAt: null, workedUnder: null }, keywords: false };
   return (
     <SidebarLayout sidebarLabel="Search filters" sidebar={<FacetPanel variant="rail" formId="facets-rail" {...facetProps} />}>
       <NoQuery
@@ -179,6 +181,7 @@ async function StartPage({ s }: { s: SearchState }) {
         popular={popular}
         conferences={counts.conference}
         conferenceNames={confNames}
+        conferenceLevels={confLevels}
         filters={
           <FilterSheet
             applied={0}
@@ -207,12 +210,13 @@ async function Results({ s, at, under, unmatched, unknown }: { s: SearchState; a
   const peopleCriteria = { q: s.q, role: s.role, division: s.division, conference: s.conference, state: s.state, workedAtOrgId: at?.id ?? null, workedUnderId: under?.id ?? null };
   const programCriteria = { q: s.q, division: s.division, conference: s.conference, state: s.state };
 
-  const [peopleRes, programRes, otherCount, counts, confNames] = await Promise.all([
+  const [peopleRes, programRes, otherCount, counts, confNames, confLevels] = await Promise.all([
     isPeople ? searchPeopleX(peopleCriteria, s.page) : null,
     isPeople ? null : searchProgramsX(programCriteria, s.page),
     isPeople ? countPrograms(programCriteria) : countPeople(programCriteria),
     isPeople ? peopleFacetCounts(peopleCriteria) : programFacetCounts(programCriteria),
     conferenceNames(),
+    conferenceLevels(),
   ]);
   const total = (peopleRes ?? programRes)!.total;
   const peopleTotal = isPeople ? total : otherCount;
@@ -245,7 +249,7 @@ async function Results({ s, at, under, unmatched, unknown }: { s: SearchState; a
     : at
       ? `Coaches with a stint at ${at.shortName}, current or past.`
       : null;
-  const facetProps = { state: s, counts, total, allValues, conferenceNames: confNames, workedAt: picked.workedAt, workedUnder: picked.workedUnder, unmatched, keywords: false };
+  const facetProps = { state: s, counts, total, allValues, conferenceNames: confNames, conferenceLevels: confLevels, workedAt: picked.workedAt, workedUnder: picked.workedUnder, unmatched, keywords: false };
   // The header's search field submits a new query with the current tab and facets (audit X20: one
   // in-page search style; the query lives in the header, not in a Keywords facet).
   const keep = [...new URLSearchParams(searchHref(s, { q: "" }).split("?")[1] ?? "").entries()];
@@ -255,7 +259,7 @@ async function Results({ s, at, under, unmatched, unknown }: { s: SearchState; a
   // and keeps every other value (dropped ones included, so each note goes away on its own).
   const kept = withDropped(s, unknown, unmatched);
   type Note = { key: string; facet: string; value: string; text: string; removeHref: string };
-  const NOUN: Record<ValueFacet, string> = { division: "division", conference: "conference", state: "state" };
+  const NOUN: Record<ValueFacet, string> = { division: "level", conference: "conference", state: "state" };
   const notes: Note[] = [
     ...(["division", "conference", "state"] as const).flatMap((k) =>
       unknown[k].map((v) => ({

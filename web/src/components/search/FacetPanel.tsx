@@ -4,11 +4,12 @@ import { CONTROL_CLASSES } from "@/components/ui/Field";
 import { Icon } from "@/components/ui/Icon";
 import { TextLink } from "@/components/ui/TextLink";
 import { cn } from "@/lib/cn";
+import { levelRank, levelShort } from "@/lib/format";
 import type { FacetCounts } from "@/lib/queries/searchx";
 import { EntityPicker, type PickedEntity } from "./EntityPicker";
 import { FacetForm } from "./FacetForm";
 import { FacetGroup } from "./FacetGroup";
-import { ROLE_FACET, ROLE_FACET_LABEL, appliedCount, cleared, searchHref, stateName, type SearchState } from "./params";
+import { ROLE_FACET, ROLE_FACET_LABEL, appliedCount, cleared, divisionLabel, divisionRank, searchHref, stateName, type SearchState } from "./params";
 
 export type FacetPanelProps = {
   state: SearchState;
@@ -18,6 +19,8 @@ export type FacetPanelProps = {
   /** Every value of each facet, for groups the current filters leave empty (shown as disabled 0 rows). */
   allValues?: FacetCounts | null;
   conferenceNames: Record<string, string>;
+  /** The level each conference plays at ("NWC" → "NCAA D-III"): the Conference facet is grouped by it. */
+  conferenceLevels?: Record<string, string>;
   workedAt: PickedEntity | null;
   workedUnder: PickedEntity | null;
   unmatched: { workedAt: string | null; workedUnder: string | null };
@@ -30,10 +33,12 @@ export type FacetPanelProps = {
 };
 
 /**
- * Search facets (§8.7): Keywords, Role group, Conference, State, Division, Worked at, Worked under.
- * Programs search shows only Keywords, Conference, State and Division.
+ * Search facets (§8.7): Keywords, Role group, Level, Conference, State, Worked at, Worked under.
+ * Programs search shows only Keywords, Level, Conference and State. Level values keep the fixed
+ * order (FBS, FCS, D-II, D-III, NAIA, JUCO); conferences are grouped under their level, each group
+ * by count, with the level named above it once two or more levels have values.
  */
-export function FacetPanel({ state, counts, total, allValues, conferenceNames, workedAt, workedUnder, unmatched, variant, formId, keywords = true }: FacetPanelProps) {
+export function FacetPanel({ state, counts, total, allValues, conferenceNames, conferenceLevels = {}, workedAt, workedUnder, unmatched, variant, formId, keywords = true }: FacetPanelProps) {
   const values = (key: "conference" | "state" | "division", selected: string[]) => withSelected(withAll(counts[key], allValues?.[key]), selected);
   const people = state.type === "people";
   const applied = appliedCount(state);
@@ -91,12 +96,32 @@ export function FacetPanel({ state, counts, total, allValues, conferenceNames, w
         />
       )}
       <FacetGroup
+        name="division"
+        label="Level"
+        selected={state.division}
+        total={total}
+        collapseEmpty={collapseEmpty}
+        options={values("division", state.division)
+          .map((c, i) => ({ c, i }))
+          .sort((a, b) => divisionRank(a.c.value) - divisionRank(b.c.value) || a.i - b.i)
+          .map(({ c }) => ({ value: c.value, label: divisionLabel(c.value), count: c.count }))}
+      />
+      <FacetGroup
         name="conference"
         label="Conference"
         selected={state.conference}
         total={total}
         collapseEmpty={collapseEmpty}
-        options={values("conference", state.conference).map((c) => ({ value: c.value, label: c.value, title: conferenceNames[c.value], count: c.count }))}
+        options={values("conference", state.conference)
+          .map((c, i) => ({ c, i, level: conferenceLevels[c.value] ?? null }))
+          .sort((a, b) => levelRank(a.level) - levelRank(b.level) || a.i - b.i)
+          .map(({ c, level }) => ({
+            value: c.value,
+            label: c.value,
+            title: conferenceNames[c.value],
+            count: c.count,
+            group: level ? divisionLabel(levelShort(level)!) : "Other",
+          }))}
       />
       <FacetGroup
         name="state"
@@ -105,14 +130,6 @@ export function FacetPanel({ state, counts, total, allValues, conferenceNames, w
         total={total}
         collapseEmpty={collapseEmpty}
         options={values("state", state.state).map((c) => ({ value: c.value, label: stateName(c.value), count: c.count }))}
-      />
-      <FacetGroup
-        name="division"
-        label="Division"
-        selected={state.division}
-        total={total}
-        collapseEmpty={collapseEmpty}
-        options={values("division", state.division).map((c) => ({ value: c.value, label: c.value.replace(/^D-/, "Division "), count: c.count }))}
       />
       {people && (
         <>
