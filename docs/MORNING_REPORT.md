@@ -89,7 +89,8 @@ Fixes from the audit have shipped, along with the long-bio re-extraction.
 4. **USAJOBS:** skipped, per your decision. No key was requested.
 5. **Demo coach routes:** the demo coach (Justin Leatherman, Pacific (OR)) has no route into Rowan within three steps. The way-in card lists staffs the demo coach can reach instead. Should we switch to a demo account with real 1st- or 2nd-degree routes into Rowan?
 6. **Identity matching** was rerun on the final data: 140,057 links across bios, staff pages, season lists and payroll, 0 ambiguous, 4 possible duplicate people flagged. The app does not use it yet; fold it into the next resolve.
-7. **Unchanged from night 1:** product name, legal review before any public launch (publicity rights, site terms, takedown flow), and hosting secrets.
+7. **School logos:** 44 schools now show their own logo (mostly FBS, from sites on the WMT platform); everyone else keeps the initials. Logos come only from each school's own athletics site. Most SIDEARM sites disallow /images/ for crawlers, and that is where their logo lives, so those schools (Rowan among them) have no logo. Logos are school trademarks: fine for the private demo, but get licensing/legal review (the schools or their licensing agent) before any public launch. A licence would also cover the SIDEARM schools.
+8. **Unchanged from night 1:** product name, legal review before any public launch (publicity rights, site terms, takedown flow), and hosting secrets.
 
 ## How to run things
 
@@ -105,6 +106,7 @@ python3 -I pipeline/jobs.py                                      # refresh real 
 python3 -I pipeline/salaries.py --cache-only                     # payroll matching
 python3 -I pipeline/season_staffs.py report                      # past season staffs
 python3 -I pipeline/staff_changes.py refresh --write-staff       # weekly re-crawl (see docs/RECRAWL.md)
+python3 -I pipeline/logos.py build                               # school logos -> data/logos.json, web/public/logos
 
 # Demo snapshot (with the app running)
 node tools/snapshot.mjs http://localhost:3300 <outDir> <pages.json>
