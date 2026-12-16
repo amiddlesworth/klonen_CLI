@@ -608,6 +608,11 @@ def test_org_kinds() -> list[str]:
         ("Phillips Academy", [], "high_school"),
     ]
     errors = [f"org_kind({n!r}) = {org_kind(n, l)}, want {w}" for n, l, w in cases if org_kind(n, l) != w]
+    reg = [{"id": "x-nd", "ncaa_org_id": None, "name": "Notre Dame Test", "short_name": "ND Test", "nickname": None, "conference": "Independent",
+            "conference_abbr": "Independent", "state": "IN", "division": "NJCAA/JUCO", "athletics_url": None, "slug": "nd-test"}]
+    o = R.OrgIndex(reg, [], []).orgs["x-nd"]
+    if (o["conferenceAbbr"], o["conference"]) != ("JUCO Independent", "JUCO Independent"):
+        errors.append(f"independents are grouped per level: {o['conferenceAbbr']}")
     if clean_conference_abbr("Mississippi Association of Community & Junior Colleges") != "MACJC" or clean_conference_abbr("Independent") != "Independent":
         errors.append("NAIA/JUCO conferences get their short name")
     if clean_conference_abbr("NACC[g]") != "NACC" or clean_conference_abbr("SAA[m]") != "SAA" or crawl.clean_conference_abbr("NJAC[r]") != "NJAC":

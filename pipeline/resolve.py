@@ -190,13 +190,16 @@ CONFERENCE_SHORT = {
     "Appalachian Athletic Conference": "AAC", "Frontier Conference": "Frontier", "Great Plains Athletic Conference": "GPAC",
     "Heart of America Athletic Conference": "Heart", "Kansas Collegiate Athletic Conference": "KCAC",
     "Mid-South Conference": "Mid-South", "Mid-States Football Association": "MSFA", "Sooner Athletic Conference": "SAC",
-    "The Sun Conference": "Sun", "Bay 6 League": "Bay 6", "Central League": "Central", "Golden Coast League": "Golden Coast",
-    "Metro League": "Metro", "Norcal League": "Norcal", "Northern League": "Northern", "Pacific 7 League": "Pacific 7",
-    "Pacific League": "Pacific", "Southern League": "Southern", "Valley League": "Valley",
+    "The Sun Conference": "Sun",  # California 'X League' names are short already and stay whole ('Pacific' would match Pacific (OR))
     "Georgia Collegiate Athletic Association": "GCAA", "Iowa Community College Athletic Conference": "ICCAC",
     "Kansas Jayhawk Community College Conference": "KJCCC", "Minnesota College Athletic Conference": "MCAC",
     "Mississippi Association of Community & Junior Colleges": "MACJC", "Southwest Junior College Football Conference": "SWJCFC",
 }
+
+
+# Independents play at every level; one 'Independent' group pooled FBS Notre Dame with junior colleges.
+INDEPENDENT_TAG = {"NCAA D-I FBS": "FBS", "NCAA D-I FCS": "FCS", "NCAA D-II": "D-II", "NCAA D-III": "D-III", "NAIA": "NAIA",
+                   "NJCAA/JUCO": "JUCO"}
 
 
 def clean_conference_abbr(abbr: str | None) -> str | None:
@@ -1037,6 +1040,10 @@ class OrgIndex:
             n = norm_org(re.sub(r"\s*\(.*?\)", "", name))
             if distinctive(n):
                 self.by_tokens[distinctive(n)].add(p["id"])
+        for o in self.orgs.values():  # football independents, one group per level ('FBS Independent', 'JUCO Independent')
+            if (o["conferenceAbbr"] or "").lower() in ("independent", "independents") and o["level"] in INDEPENDENT_TAG:
+                o["conferenceAbbr"] = f"{INDEPENDENT_TAG[o['level']]} Independent"
+                o["conference"] = o["conferenceAbbr"]
         for alias, official in MANUAL_ALIASES.items():
             for o in list(self.orgs.values()):
                 if o["name"] == official:
