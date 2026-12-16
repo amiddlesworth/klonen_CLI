@@ -1,5 +1,6 @@
 import type { OrgSummary } from "@/lib/queries/people";
-import type { SportRow } from "./model";
+import { seasonRange } from "@/lib/format";
+import { currentStint, type SportRow } from "./model";
 
 /*
  * Coach-provided profile data (the owner's "Edit profile"), as the profile renders it. Pure: the queries
@@ -32,6 +33,8 @@ export type CoachStint = {
 export type SourcedStint = {
   id: number;
   orgId: string;
+  /** The sourced organization's name, for "Source says …" when the coach changed the program. */
+  orgName: string | null;
   role: string;
   startYear: number | null;
   endYear: number | null;
@@ -103,26 +106,55 @@ export function stintOrg(s: Pick<CoachStint, "org" | "orgName">): OrgSummary {
 }
 
 /**
+ * Whether a coach's edits are kept to the browser that made them (lib/demo-scope.ts) rather than being
+ * the coach's public profile: edits from a demo account, or from a coach whose public record is still
+ * unclaimed. The one rule the edit page, the profile page and the edit actions all apply.
+ */
+export function editsAreDemoScoped(user: { isDemo: boolean }, person: { claimed: boolean }): boolean {
+  return user.isDemo || !person.claimed;
+}
+
+/** Same first and last season (and current or not) as the sourced stint. */
+export function sameYears(s: Pick<CoachStint, "startYear" | "endYear" | "isCurrent">, src: Pick<SourcedStint, "startYear" | "endYear" | "isCurrent">): boolean {
+  return s.startYear === src.startYear && (s.isCurrent ? src.isCurrent : !src.isCurrent && s.endYear === src.endYear);
+}
+
+/**
  * Whether a coach stint still says exactly what its sourced stint says (same organization, title and
- * years): such a row keeps its Source disclosure; anything else is coach-provided.
+ * years): such a row is shown as sourced; anything else is coach-provided.
  */
 export function unchangedFromSource(s: CoachStint, src: SourcedStint | undefined): src is SourcedStint {
-  return (
-    !!src &&
-    s.orgId === src.orgId &&
-    s.role.trim() === src.role.trim() &&
-    s.startYear === src.startYear &&
-    (s.isCurrent ? src.isCurrent : !src.isCurrent && s.endYear === src.endYear)
-  );
+  return !!src && s.orgId === src.orgId && s.role.trim() === src.role.trim() && sameYears(s, src);
+}
+
+/**
+ * What the source says where a corrected copy differs from it, next to the coach's value:
+ * "Source says 2015–2022", "Source says Linebackers Coach · 2015–2022". Null when nothing differs.
+ */
+export function sourceSays(s: CoachStint, src: SourcedStint): string | null {
+  const parts: string[] = [];
+  if (s.orgId !== src.orgId) parts.push(src.orgName ?? "another program");
+  if (s.role.trim() !== src.role.trim()) parts.push(src.role.trim());
+  if (!sameYears(s, src)) parts.push(seasonRange(src.startYear, src.endYear, src.isCurrent).range);
+  return parts.length ? `Source says ${parts.join(" · ")}` : null;
 }
 
 /** A profile row for a coach stint. Ids are negative so they never collide with sourced (playing) rows. */
-export type EditedRow = SportRow & { sport: string; coachProvided: boolean };
+export type EditedRow = SportRow & {
+  sport: string;
+  /** Added or changed by the coach (labelled "Coach-provided"). */
+  coachProvided: boolean;
+  /** The title is the coach's own (an added stint, or a changed title), not the source's. */
+  ownTitle: boolean;
+  /** On a corrected copy of a sourced stint: what the source says where it differs. */
+  sourceSays: string | null;
+};
 
 /**
  * The Experience rows a coach's edits show: the visible coach stints in the coach's order. An unchanged
- * copy of a sourced stint keeps its evidence and source; a corrected or added one is coach-provided
- * (no evidence, no source, years as the coach gave them).
+ * copy of a sourced stint is shown as sourced. A corrected copy is coach-provided but keeps its receipt
+ * (§11 rule 5): the evidence and source link, plus what the source says where it differs; its years stay
+ * marked inferred while they are still the source's. An added stint is coach-provided with no source.
  */
 export function editedRows(stints: CoachStint[], sourced: Map<number, SourcedStint>): EditedRow[] {
   return [...stints]
@@ -141,14 +173,37 @@ export function editedRows(stints: CoachStint[], sourced: Map<number, SourcedSti
         endYear: s.isCurrent ? null : s.endYear,
         isCurrent: s.isCurrent,
         asPlayer: false,
-        yearsExplicit: same ? src.yearsExplicit : true,
-        evidence: same ? src.evidence : null,
-        sourceUrl: same ? src.sourceUrl : null,
+        yearsExplicit: src && sameYears(s, src) ? src.yearsExplicit : true,
+        evidence: src?.evidence ?? null,
+        sourceUrl: src?.sourceUrl ?? null,
         verified: same ? src.verified : false,
         org: stintOrg(s),
         coachProvided: !same,
+        ownTitle: !src || s.role.trim() !== src.role.trim(),
+        sourceSays: src && !same ? sourceSays(s, src) : null,
       };
     });
+}
+
+/**
+ * The title the profile shows for the current role (header and Experience row) when it isn't the coach's
+ * own headline: the staff directory's title, as on the sourced profile, unless the coach rewrote the
+ * current role's title in Experience (then that row's title). An unchanged copy, a years-only correction
+ * or a hidden current role keeps the directory's title.
+ */
+export function profileDirectoryTitle(coachRows: EditedRow[] | null, currentOrgId: string | null, directoryTitle: string | null): string | null {
+  if (!coachRows) return directoryTitle;
+  const current = currentStint(coachRows, currentOrgId);
+  return current?.ownTitle ? null : directoryTitle;
+}
+
+/**
+ * Whether the coach's Experience list no longer shows the role the header describes (the current role at
+ * the sourced current program): hidden, moved to the past or to another organization. The header, the
+ * Current program card and Same tree still follow the sources, so the edit page says so.
+ */
+export function currentRoleMissing(coachRows: EditedRow[] | null, currentOrgId: string | null): boolean {
+  return !!coachRows && !!currentOrgId && currentStint(coachRows, currentOrgId) == null;
 }
 
 /** "Edited by Justin" for the Experience card's footer. */

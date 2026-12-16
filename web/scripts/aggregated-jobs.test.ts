@@ -67,7 +67,7 @@ describe("aggregated jobs", () => {
   });
 
   it("skips postings it cannot show honestly", () => {
-    const { jobs, skipped } = toAggregatedJobs([{ ...base, source_url: "" }, { ...base, role_group: "volleyball" }, { ...base, org_id: null, org_name: null }], orgs);
+    const { jobs, skipped } = toAggregatedJobs([{ ...base, source_url: "" }, { ...base, role_group: "volleyball" }, { ...base, org_id: null, program_id: "juco-x", org_name: null }], orgs);
     expect(jobs).toHaveLength(0);
     expect(skipped).toHaveLength(3);
   });

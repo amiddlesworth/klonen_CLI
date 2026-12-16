@@ -2,7 +2,8 @@ import "server-only";
 import { and, asc, eq, ilike, isNull, or, sql, desc } from "drizzle-orm";
 import { db } from "@/db";
 import { coachStints, organizations, profileEdits, tenures } from "@/db/schema";
-import { stintOrg, unchangedFromSource, type CoachStint, type ProfileEdits, type SourcedStint } from "@/components/profile/edits";
+import { editsAreDemoScoped, sameYears, sourceSays, stintOrg, unchangedFromSource, type CoachStint, type ProfileEdits, type SourcedStint } from "@/components/profile/edits";
+import { inferredReason } from "@/components/profile/model";
 import { currentDemoScope } from "@/lib/demo-scope";
 import type { OrgSummary } from "./people";
 
@@ -69,14 +70,13 @@ export async function getCoachStints(personId: string, scope: string | null): Pr
 }
 
 /**
- * The edits a viewer sees on a profile, or null for the sourced profile. The owner of a demo account sees
- * this browser's demo edits; everyone sees a claimed coach's own edits.
+ * The edits a viewer sees on a profile, or null for the sourced profile. An owner whose edits are
+ * browser-scoped (editsAreDemoScoped: a demo account, or a coach whose record is unclaimed) sees this
+ * browser's edits; everyone sees a claimed coach's own edits. `owner` is the signed-in user when they own
+ * the profile, else null.
  */
-export async function getVisibleProfileEdits(
-  person: { id: string; claimed: boolean },
-  viewer: { owner: boolean; demoAccount: boolean },
-): Promise<ProfileEdits | null> {
-  if (viewer.owner && viewer.demoAccount) {
+export async function getVisibleProfileEdits(person: { id: string; claimed: boolean }, owner: { isDemo: boolean } | null): Promise<ProfileEdits | null> {
+  if (owner && editsAreDemoScoped(owner, person)) {
     const scope = await currentDemoScope();
     return scope ? getProfileEdits(person.id, scope) : null;
   }
@@ -89,6 +89,7 @@ export async function getSourcedStints(personId: string): Promise<Map<number, So
     .select({
       id: tenures.id,
       orgId: tenures.orgId,
+      orgName: organizations.name,
       role: tenures.role,
       startYear: tenures.startYear,
       endYear: tenures.endYear,
@@ -99,6 +100,7 @@ export async function getSourcedStints(personId: string): Promise<Map<number, So
       verified: tenures.verified,
     })
     .from(tenures)
+    .leftJoin(organizations, eq(organizations.id, tenures.orgId))
     .where(and(eq(tenures.personId, personId), eq(tenures.asPlayer, false), sql`${tenures.roleGroup} <> 'player'`));
   return new Map(rows.map((r) => [r.id, r]));
 }
@@ -118,8 +120,14 @@ export type EditableStint = {
   provenance: "source" | "coach";
   /** A coach-added stint (no sourced stint behind it) can be deleted; the rest can be hidden. */
   added: boolean;
+  /** False when the years are the source's and inferred (§6.2): the row dots them, with this reason. */
+  yearsExplicit: boolean;
+  inferredReason: string | null;
+  /** The sourced stint's quote and link: on a sourced row, and on a coach's correction of one (§11 rule 5). */
   evidence: string | null;
   sourceUrl: string | null;
+  /** On a corrected copy: what the source says where it differs ("Source says 2015–2022"). */
+  sourceSays: string | null;
 };
 
 /** The edit page's Experience list: the coach's stints when the edits have them, else the sourced stints. */
@@ -131,6 +139,7 @@ export async function getEditableStints(personId: string, edits: ProfileEdits | 
       stints: edits.stints.map((s) => {
         const src = s.fromTenureId != null ? sourced.get(s.fromTenureId) : undefined;
         const same = unchangedFromSource(s, src);
+        const yearsExplicit = src && sameYears(s, src) ? src.yearsExplicit : true;
         return {
           ref: { kind: "coach", id: s.id },
           org: stintOrg(s),
@@ -142,8 +151,11 @@ export async function getEditableStints(personId: string, edits: ProfileEdits | 
           hidden: s.hidden,
           provenance: same ? "source" : "coach",
           added: s.fromTenureId == null,
-          evidence: same ? src.evidence : null,
-          sourceUrl: same ? src.sourceUrl : null,
+          yearsExplicit,
+          inferredReason: yearsExplicit ? null : inferredReason(src?.evidence ?? null),
+          evidence: src?.evidence ?? null,
+          sourceUrl: src?.sourceUrl ?? null,
+          sourceSays: src && !same ? sourceSays(s, src) : null,
         };
       }),
     };
@@ -155,6 +167,7 @@ export async function getEditableStints(personId: string, edits: ProfileEdits | 
       startYear: tenures.startYear,
       endYear: tenures.endYear,
       isCurrent: tenures.isCurrent,
+      yearsExplicit: tenures.yearsExplicit,
       evidence: tenures.evidence,
       sourceUrl: tenures.sourceUrl,
       org: orgCols,
@@ -176,8 +189,11 @@ export async function getEditableStints(personId: string, edits: ProfileEdits | 
       hidden: false,
       provenance: "source",
       added: false,
+      yearsExplicit: r.yearsExplicit,
+      inferredReason: r.yearsExplicit ? null : inferredReason(r.evidence),
       evidence: r.evidence,
       sourceUrl: r.sourceUrl,
+      sourceSays: null,
     })),
   };
 }
@@ -210,6 +226,21 @@ export async function searchOrganizations(q: string, limit = 8): Promise<OrgOpti
       asc(organizations.name),
     )
     .limit(limit);
+}
+
+/**
+ * The one organization whose name or short name is exactly this (ignoring case and extra spaces), or null when none or
+ * several are: a name typed without picking from the list still links to the program it names.
+ */
+export async function findOrganizationByExactName(name: string): Promise<{ id: string; name: string } | null> {
+  const clean = name.trim().replace(/\s+/g, " ");
+  if (clean.length < 2) return null;
+  const rows = await db
+    .select({ id: organizations.id, name: organizations.name })
+    .from(organizations)
+    .where(sql`lower(${organizations.name}) = lower(${clean}) or lower(${organizations.shortName}) = lower(${clean})`)
+    .limit(2);
+  return rows.length === 1 ? rows[0] : null;
 }
 
 /** An organization by id, for validating a picked organization. */

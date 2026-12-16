@@ -4,10 +4,10 @@ import { and, asc, count, eq, isNotNull, isNull, lt, sql } from "drizzle-orm";
 import { z } from "zod";
 import { db } from "@/db";
 import { coachStints, profileEdits, tenures } from "@/db/schema";
-import { roleGroupFor, unitFor } from "@/components/profile/edits";
+import { editsAreDemoScoped, roleGroupFor, unitFor } from "@/components/profile/edits";
 import { CURRENT_SEASON } from "@/lib/brand";
 import { ensureDemoScope } from "@/lib/demo-scope";
-import { getOrganizationRef, searchOrganizations as searchOrgs, type OrgOption } from "@/lib/queries/profileEdits";
+import { findOrganizationByExactName, getOrganizationRef, searchOrganizations as searchOrgs, type OrgOption } from "@/lib/queries/profileEdits";
 import { getSession } from "@/lib/session";
 
 /*
@@ -35,7 +35,7 @@ async function owner(): Promise<Owner | { error: string }> {
   const session = await getSession();
   if (session?.user.kind !== "coach" || !session.person) return { error: "Switch to the coach demo account to edit this profile." };
   const { person, user } = session;
-  const scope = user.isDemo || !person.claimed ? await ensureDemoScope() : null;
+  const scope = editsAreDemoScoped(user, person) ? await ensureDemoScope() : null;
   return { personId: person.id, slug: person.slug, userId: user.id, scope };
 }
 
@@ -231,6 +231,12 @@ export async function saveStint(input: z.input<typeof StintInput>): Promise<Edit
   }
   const v = parsed.data;
   if (v.orgId && !(await getOrganizationRef(v.orgId))) return { ok: false, field: "org", error: "That program couldn't be found. Choose another or type its name." };
+  // A name typed exactly as a listed program's, without picking it from the list, links to that program
+  // (its page, badges and grouping) rather than being saved as free text.
+  if (!v.orgId) {
+    const match = await findOrganizationByExactName(v.orgName).catch(() => null);
+    if (match) v.orgId = match.id;
+  }
   const values = {
     orgId: v.orgId,
     orgName: v.orgId ? null : v.orgName.replace(/\s+/g, " "),

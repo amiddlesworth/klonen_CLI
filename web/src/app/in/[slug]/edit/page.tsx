@@ -4,6 +4,8 @@ import { PenLine } from "lucide-react";
 import { CoachOnlyNotice } from "@/components/claim/CoachOnlyNotice";
 import { ExperienceEditor } from "@/components/profile/edit/ExperienceEditor";
 import { IntroForm } from "@/components/profile/edit/IntroForm";
+import { currentRoleMissing, editedRows, editsAreDemoScoped, profileDirectoryTitle } from "@/components/profile/edits";
+import { currentHeadline } from "@/components/profile/model";
 import { SingleColumnLayout } from "@/components/shell/Layouts";
 import { Avatar } from "@/components/ui/Avatar";
 import { Breadcrumb } from "@/components/ui/Breadcrumb";
@@ -15,7 +17,7 @@ import { PAGE_TITLE } from "@/components/ui/PageHeader";
 import { TextLink } from "@/components/ui/TextLink";
 import { currentDemoScope } from "@/lib/demo-scope";
 import { getProfileCached } from "@/lib/queries/profile";
-import { getEditableStints, getProfileEdits } from "@/lib/queries/profileEdits";
+import { getEditableStints, getProfileEdits, getSourcedStints } from "@/lib/queries/profileEdits";
 import { getDemoAccounts } from "@/lib/queries/shell";
 import { getSession } from "@/lib/session";
 
@@ -71,11 +73,21 @@ export default async function EditProfilePage({ params }: Params) {
     );
   }
 
-  const demo = !!session?.user.isDemo || !person.claimed;
+  const demo = editsAreDemoScoped(session.user, person);
   const scope = demo ? await currentDemoScope() : null;
   // A demo browser with no scope cookie yet has made no edits.
   const edits = demo && !scope ? null : await getProfileEdits(person.id, scope);
-  const editable = await getEditableStints(person.id, edits);
+  const [editable, sourced] = await Promise.all([
+    getEditableStints(person.id, edits),
+    edits?.experienceEdited ? getSourcedStints(person.id) : Promise.resolve(null),
+  ]);
+  // The headline an empty field falls back to, worked out exactly as the profile does (page.tsx).
+  const coachRows = edits?.experienceEdited && sourced ? editedRows(edits.stints, sourced) : null;
+  const orgId = currentOrg?.id ?? null;
+  const directoryTitle = profileDirectoryTitle(coachRows, orgId, person.currentTitle);
+  const fallbackTitle = currentHeadline(coachRows ?? profile.experience.flatMap((g) => g.roles), orgId, directoryTitle);
+  const fallbackFrom = !fallbackTitle ? null : directoryTitle?.trim() ? "directory" : "experience";
+  const headerStale = currentOrg && currentRoleMissing(coachRows, orgId) ? currentOrg : null;
 
   return (
     <SingleColumnLayout breadcrumb={crumb}>
@@ -111,7 +123,7 @@ export default async function EditProfilePage({ params }: Params) {
           <IntroForm
             initial={{ about: edits?.about ?? "", headline: edits?.headline ?? "" }}
             programSuffix={currentOrg ? `at ${currentOrg.name}` : null}
-            sourcedHeadline={person.currentTitle}
+            fallback={{ title: fallbackTitle, from: fallbackFrom }}
             hasBioQuote={!!person.bioExcerpt}
           />
         </Card>
@@ -122,6 +134,13 @@ export default async function EditProfilePage({ params }: Params) {
             title="Experience"
             subtitle="Change a title or years, add a stint, hide one or change the order. Playing career and the coaching tree stay as the sources say."
           />
+          {headerStale && (
+            // The header, the Current program card and Same tree follow the sources, not this list.
+            <p role="note" className="-mx-4 mb-3 border-y border-divider bg-surface-2 px-4 py-3 text-small leading-5 text-fg-2 md:-mx-6 md:px-6">
+              Your header still shows {headerStale.shortName} from the sources, and so do the Current program card and Same tree. Your list
+              below has no current role there. To match them, show that role again or mark it as a current role.
+            </p>
+          )}
           <ExperienceEditor stints={editable.stints} edited={editable.edited} sourceDetail={`${person.fullName} bio`} />
         </Card>
 

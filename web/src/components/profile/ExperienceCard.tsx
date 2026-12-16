@@ -38,8 +38,11 @@ type ExperienceCardProps = {
   staffOnlyRoles?: number;
   /** A fictional demo candidate: its stints have no source, so each says so instead of a Source disclosure. */
   isDemo?: boolean;
-  /** Rows the coach added or corrected (edits.ts): each says "Coach-provided" instead of a Source disclosure. */
-  coachProvided?: number[];
+  /**
+   * Rows the coach added or corrected (edits.ts): each says "Coach-provided", with what the source says
+   * where a correction differs from it ("Source says 2015–2022") and the stint's Source disclosure.
+   */
+  coachProvided?: { id: number; sourceSays: string | null }[];
   /** The list comes from the coach's edits: the footer says "Edited by {first name}". */
   editedBy?: string | null;
 };
@@ -106,7 +109,7 @@ export function ExperienceCard({
       Edit experience
     </TextLink>
   ) : undefined;
-  const provided = new Set(coachProvided);
+  const provided = new Map(coachProvided.map((c) => [c.id, c.sourceSays]));
 
   if (!groups.length) {
     return (
@@ -210,7 +213,7 @@ export function ledgerDottedYear(groups: LedgerGroup[]): number | null {
 }
 
 /** One program group's content; ExperienceList wraps it in its list item. */
-function ExperienceGroup({ group, personName, isDemo, provided }: { group: LedgerGroup; personName: string; isDemo: boolean; provided: Set<number> }) {
+function ExperienceGroup({ group, personName, isDemo, provided }: { group: LedgerGroup; personName: string; isDemo: boolean; provided: Map<number, string | null> }) {
   const { org } = group;
   const multi = group.roleCount > 1;
   const place = stateName(org.state);
@@ -273,8 +276,15 @@ function ExperienceGroup({ group, personName, isDemo, provided }: { group: Ledge
               )}
               <p className={cn("col-start-2 text-small text-fg-2", rowRange ? "row-start-3 md:row-start-2" : "row-start-2")}>{levelLine(role)}</p>
               {provided.has(role.id) ? (
-                // Added or corrected by the coach: kept apart from what the sources say, and labelled so.
-                <p className={cn("col-start-2 mt-0.5 text-caption text-fg-3", rowRange ? "row-start-4 md:row-start-3" : "row-start-3")}>Coach-provided</p>
+                // Added or corrected by the coach: kept apart from what the sources say, and labelled so. A
+                // corrected copy keeps its receipt: what the source says where it differs, and its quote.
+                <div className={cn("col-start-2 mt-0.5", rowRange ? "row-start-4 md:row-start-3" : "row-start-3")}>
+                  <p className="text-caption text-fg-3">
+                    Coach-provided
+                    {provided.get(role.id) && <> · {provided.get(role.id)}</>}
+                  </p>
+                  <SourceDisclosure evidence={role.evidence} sourceUrl={role.sourceUrl} sourceDetail={`${personName} bio`} className="mt-0.5" />
+                </div>
               ) : isDemo ? (
                 // A demo stint has no source: say so plainly (no quote marks, nothing styled as evidence).
                 <p className={cn("col-start-2 mt-0.5 text-caption text-fg-3", rowRange ? "row-start-4 md:row-start-3" : "row-start-3")}>

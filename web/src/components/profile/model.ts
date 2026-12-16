@@ -329,7 +329,7 @@ export function currentHeadline(rows: SportRow[], currentOrgId: string | null, d
 }
 
 /** The current football coaching stint at the current program: the role the header's title describes. */
-export function currentStint(rows: SportRow[], currentOrgId: string | null): SportRow | null {
+export function currentStint<R extends SportRow>(rows: R[], currentOrgId: string | null): R | null {
   return rows.find((r) => r.isCurrent && isFootballCoaching(r) && (!currentOrgId || r.org.id === currentOrgId)) ?? null;
 }
 

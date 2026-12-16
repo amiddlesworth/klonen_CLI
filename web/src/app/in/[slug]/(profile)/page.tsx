@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { AboutCard } from "@/components/profile/AboutCard";
 import { EducationCard, PlayingCard, playingDottedYear } from "@/components/profile/CareerEntries";
-import { editedRows } from "@/components/profile/edits";
+import { editedRows, profileDirectoryTitle } from "@/components/profile/edits";
 import { ExperienceCard, ledgerDottedYear } from "@/components/profile/ExperienceCard";
 import {
   buildLedger,
@@ -100,12 +100,12 @@ export default async function ProfilePage({ params }: Props) {
   // Coach-provided data (Edit profile) replaces the sourced About, headline and Experience rows for the
   // viewers who see it (lib/queries/profileEdits.ts: only the owner's own browser in the demo); the sourced
   // record itself is never changed. Playing career stays sourced.
-  const edits = await getVisibleProfileEdits(person, { owner: isOwner, demoAccount: !!session?.user.isDemo }).catch(() => null);
+  const edits = await getVisibleProfileEdits(person, isOwner && session ? session.user : null).catch(() => null);
   const coachRows = edits?.experienceEdited ? editedRows(edits.stints, await getSourcedStints(person.id)) : null;
   const rows = [...(coachRows ?? profile.experience.flatMap((g) => g.roles)), ...playing];
   // The current role shows the header's title (the staff directory's); the bio's wording stays in its Source.
-  // A coach's own titles are shown as written.
-  const directoryTitle = coachRows ? null : person.currentTitle;
+  // A title the coach rewrote for the current role is shown as written (edits.ts profileDirectoryTitle).
+  const directoryTitle = profileDirectoryTitle(coachRows, currentOrg?.id ?? null, person.currentTitle);
   const ledger = buildLedger(rows, { orgId: currentOrg?.id ?? null, directoryTitle });
   const shownTitle = new Map(ledger.flatMap((g) => g.items.flatMap((i) => (i.kind === "role" ? [[i.role.id, i.title] as const] : []))));
   const seasons = coachingSeasons(rows);
@@ -196,7 +196,7 @@ export default async function ProfilePage({ params }: Props) {
         otherSportRoles={otherSportRoleCount(rows)}
         staffOnlyRoles={staffOnlyRoleCount(rows)}
         isDemo={person.isDemo}
-        coachProvided={coachRows?.filter((r) => r.coachProvided).map((r) => r.id)}
+        coachProvided={coachRows?.filter((r) => r.coachProvided).map((r) => ({ id: r.id, sourceSays: r.sourceSays }))}
         editedBy={coachRows ? firstName : null}
       />
       <PlayingCard rows={playing} personName={person.fullName} explainInferred={playingExplains} />
