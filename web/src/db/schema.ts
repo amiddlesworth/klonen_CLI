@@ -170,7 +170,23 @@ export const jobs = pgTable(
     closesAt: timestamp("closes_at"),
     status: text("status").notNull().default("open"),
     source: jobSource("source").notNull().default("native"),
+    /** The official posting (aggregated listings): the Apply action opens it. */
     sourceUrl: text("source_url"),
+    /**
+     * Aggregated listings (source "aggregated", from data/jobs_public.json): the school's own posting
+     * ID, the careers platform it was read from ("workday", "pageup", "custom"…) and when it was read.
+     * Description text is never stored for them; the page shows the facts and links to the posting.
+     */
+    postingId: text("posting_id"),
+    platform: text("platform"),
+    fetchedAt: timestamp("fetched_at"),
+    /**
+     * False when the careers site lists no posted date: posted_at then holds fetched_at (for ordering
+     * only) and the UI says "Not listed" rather than showing it as a posted date.
+     */
+    postedAtKnown: boolean("posted_at_known").notNull().default(true),
+    /** Pay period of salary_min/max as posted: "year" | "month" | "hour" (null: not posted or yearly). */
+    salaryUnit: text("salary_unit"),
     createdByUserId: text("created_by_user_id").references(() => users.id),
     isDemo: boolean("is_demo").notNull().default(false),
     /**
