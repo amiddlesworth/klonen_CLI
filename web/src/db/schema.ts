@@ -268,3 +268,58 @@ export const profileViews = pgTable("profile_views", {
   viewerUserId: text("viewer_user_id").references(() => users.id),
   viewedAt: timestamp("viewed_at").notNull().defaultNow(),
 });
+
+/*
+ * Coach-provided profile data (the owner's "Edit profile", /in/[slug]/edit). Kept apart from the sourced
+ * record: `people` and `tenures` are never written by an edit, so what the sources say is always there to
+ * compare with and to fall back to. Once a coach owns the profile, the profile shows these in place of the
+ * sourced About, headline and Experience list.
+ *
+ * demo_scope: edits made from the shared coach demo account belong to one browser (lib/demo-scope.ts) and
+ * are shown only there, in the owner view; the demo coach is a real person whose public record stays
+ * unclaimed. Null = the claimed coach's own edits, shown to everyone.
+ */
+export const profileEdits = pgTable(
+  "profile_edits",
+  {
+    id: serial("id").primaryKey(),
+    personId: text("person_id").notNull().references(() => people.id, { onDelete: "cascade" }),
+    demoScope: text("demo_scope"),
+    /** Coach-written About; replaces the quoted staff bio. Null = not set. */
+    about: text("about"),
+    /** Coach-written headline ("Special Teams Coordinator"), shown before "at {program}". Null = not set. */
+    headline: text("headline"),
+    /** The Experience list comes from coach_stints (copied from the sourced stints on the first edit). */
+    experienceEdited: boolean("experience_edited").notNull().default(false),
+    editedByUserId: text("edited_by_user_id").references(() => users.id),
+    updatedAt: timestamp("updated_at").notNull().defaultNow(),
+  },
+  (t) => [uniqueIndex("profile_edits_person_scope_idx").on(t.personId, t.demoScope)],
+);
+
+/** A coach-provided stint. source is always "coach"; from_tenure_id names the sourced stint it started as. */
+export const coachStints = pgTable(
+  "coach_stints",
+  {
+    id: serial("id").primaryKey(),
+    personId: text("person_id").notNull().references(() => people.id, { onDelete: "cascade" }),
+    demoScope: text("demo_scope"),
+    /** A known organization, or null with org_name for one typed in free text. */
+    orgId: text("org_id").references(() => organizations.id),
+    orgName: text("org_name"),
+    role: text("role").notNull(),
+    roleGroup: roleGroup("role_group").notNull().default("other"),
+    unit: unit("unit"),
+    sport: text("sport").notNull().default("football"),
+    startYear: integer("start_year"),
+    endYear: integer("end_year"),
+    isCurrent: boolean("is_current").notNull().default(false),
+    hidden: boolean("hidden").notNull().default(false),
+    position: integer("position").notNull().default(0),
+    source: text("source").notNull().default("coach"),
+    fromTenureId: integer("from_tenure_id").references(() => tenures.id, { onDelete: "set null" }),
+    createdAt: timestamp("created_at").notNull().defaultNow(),
+    updatedAt: timestamp("updated_at").notNull().defaultNow(),
+  },
+  (t) => [index("coach_stints_person_scope_idx").on(t.personId, t.demoScope)],
+);

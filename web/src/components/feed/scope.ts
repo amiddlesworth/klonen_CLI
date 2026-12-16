@@ -1,4 +1,4 @@
-import { isCollegeLevel, levelFromShort, levelProse, levelShort } from "@/lib/format";
+import { isCollegeLevel, levelFromAlias, levelProse, levelShort } from "@/lib/format";
 
 /*
  * The feed's scope (§8.5 "Showing Division III ▾"): one college level, one conference, or every
@@ -17,6 +17,8 @@ export type FeedScope = {
   conference: string | null;
   /** True when the URL named no scope and the viewer's level applies (the URL then stays clean). */
   isDefault: boolean;
+  /** The ?level= text when it named no college level (the viewer's level applies instead, and the page says so). */
+  unknownLevel?: string;
 };
 
 /** The viewer's own level when it is a college level; every level otherwise (no program, a high school). */
@@ -27,17 +29,19 @@ export function defaultScope(viewerLevel: string | null | undefined): FeedScope 
 const one = (v: string | string[] | undefined) => (Array.isArray(v) ? v[0] : v)?.trim() || null;
 
 /**
- * Reads ?level= and ?conference=. Unknown levels fall back to the viewer's default; a conference is
- * kept as written (abbreviations are upper case) and only applies with a level or alone.
+ * Reads ?level= and ?conference=. A level is read however it is written ("FBS", "fbs", "d3",
+ * "Division III", "juco": the same aliases search accepts, via divisionKey()). Unknown levels fall
+ * back to the viewer's default and set `unknownLevel`, so the page can say so; a conference is kept
+ * as written (abbreviations are upper case) and only applies with a level or alone.
  */
 export function parseScope(sp: Record<string, string | string[] | undefined>, viewerLevel: string | null | undefined): FeedScope {
   const rawLevel = one(sp.level);
   const conference = one(sp.conference)?.toUpperCase() ?? null;
   const fallback = defaultScope(viewerLevel);
   if (!rawLevel && !conference) return fallback;
-  if (rawLevel === "all") return { level: null, conference, isDefault: false };
-  const level = rawLevel ? levelFromShort(rawLevel) : fallback.level;
-  if (rawLevel && !isCollegeLevel(level)) return conference ? { ...fallback, conference, isDefault: false } : fallback;
+  if (rawLevel?.toLowerCase() === "all") return { level: null, conference, isDefault: false };
+  const level = rawLevel ? levelFromAlias(rawLevel) : fallback.level;
+  if (rawLevel && !isCollegeLevel(level)) return conference ? { ...fallback, conference, isDefault: false, unknownLevel: rawLevel } : { ...fallback, unknownLevel: rawLevel };
   return { level, conference, isDefault: false };
 }
 

@@ -275,7 +275,8 @@ _NON_ATHLETIC_COACH = re.compile(
     r"\b(life|academic|success|career|wellness|health|instructional|instruction|literacy|math|reading|"
     r"data|peer|graduation|job|technology|retention|transfer|financial|finance|leadership|"
     r"completion|enrollment|loan|writing|language|language arts|science|teacher|teaching|learning|"
-    r"curriculum|behavior|behaviour|recovery|employment|benefits?|navigation)\s+coach",
+    r"curriculum|behavior|behaviour|recovery|employment|benefits?|navigation|apprenticeship|nutrition|fitness|"
+    r"wellbeing|well-being|advising|tutoring|parent|family|housing|residence|it)\s+coach",
     re.I,
 )
 _ATHLETIC = re.compile(
@@ -291,6 +292,8 @@ def athletic_title(title: str | None, department: str | None = None) -> bool:
     if department and _FOOTBALL.search(department):
         return True
     if not _ATHLETIC.search(t):
+        return False
+    if re.match(r"\s*student\b", t, re.I):  # student-worker jobs ("Student Athl Fac Monitor")
         return False
     if _NON_ATHLETIC_COACH.search(t) and not re.search(r"athlet|football|sport", t, re.I):
         return False
@@ -485,7 +488,7 @@ def _xlsx_rows(path: Path, header_contains: str):
         for row in ws.iter_rows(values_only=True):
             if header is None:
                 cells = [str(c or "").replace("\n", " ").strip() for c in row]
-                if any(header_contains.lower() in c.lower() for c in cells):
+                if any(header_contains.lower() == c.lower() for c in cells):
                     header = cells
                 continue
             if not any(row):
@@ -684,6 +687,8 @@ SOURCES: list[dict] = [
 
 # --------------------------------------------------------------------------- build
 
+PLACEHOLDER_NAME = re.compile(r"\b(undisclosed|redacted|withheld|confidential|not disclosed)\b", re.I)
+
 def build(only: set[str] | None, f: Fetcher) -> tuple[list[dict], list[dict]]:
     registry = json.loads(REGISTRY.read_text())
     matcher = EmployerMatcher(registry)
@@ -703,7 +708,7 @@ def build(only: set[str] | None, f: Fetcher) -> tuple[list[dict], list[dict]]:
         kept = []
         seen = set()
         for r in raw:
-            if not r.get("year") or not r.get("name"):
+            if not r.get("year") or not r.get("name") or PLACEHOLDER_NAME.search(r["name"]):
                 continue
             if not athletic_title(r.get("title"), r.get("department")):
                 continue
@@ -711,6 +716,8 @@ def build(only: set[str] | None, f: Fetcher) -> tuple[list[dict], list[dict]]:
             if not pid:
                 unmatched[r.get("employer")] += 1
                 continue
+            if not r.get("annual_rate"):
+                r["annual_rate"] = None
             obs = {
                 "source_id": src["id"], "state": src["state"], "employer": r["employer"], "program_id": pid,
                 "name": r["name"], "title": r.get("title"), "department": r.get("department"),

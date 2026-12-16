@@ -1,7 +1,8 @@
 import { describe, expect, it } from "vitest";
 import { defaultScope, feedHref, inScope, parseScope, scopeLabel, scopeProse } from "@/components/feed/scope";
 import { divisionKey, divisionLabel, divisionProse, divisionRank } from "@/components/search/params";
-import { COLLEGE_LEVELS, isCollegeLevel, levelFromShort, levelFull, levelProse, levelRank, levelShort, levelsPhrase } from "@/lib/format";
+import { coverageSentence } from "@/app/about/coverage";
+import { COLLEGE_LEVELS, isCollegeLevel, levelFromAlias, levelFromShort, levelFull, levelProse, levelRank, levelShort, levelsPhrase } from "@/lib/format";
 
 describe("level helpers", () => {
   it("badges every college level", () => {
@@ -77,5 +78,50 @@ describe("feed scope", () => {
     expect(scopeProse({ level: "NCAA D-III", conference: "NWC", isDefault: false })).toBe("the NWC");
     expect(feedHref("moves", { scope: defaultScope("NCAA D-III") })).toBe("/feed?filter=moves");
     expect(feedHref("moves", { kind: "hires", page: 2, scope: { level: "NCAA D-I FBS", conference: "SEC", isDefault: false } })).toBe("/feed?filter=moves&kind=hires&level=FBS&conference=SEC&page=2");
+  });
+});
+
+describe("feed ?level= aliases (the same spellings search accepts)", () => {
+  it("reads a level however it is written", () => {
+    for (const [raw, level] of [
+      ["fbs", "NCAA D-I FBS"],
+      ["FBS", "NCAA D-I FBS"],
+      ["fcs", "NCAA D-I FCS"],
+      ["d2", "NCAA D-II"],
+      ["d3", "NCAA D-III"],
+      ["Division III", "NCAA D-III"],
+      ["d-iii", "NCAA D-III"],
+      ["naia", "NAIA"],
+      ["juco", "NJCAA/JUCO"],
+      ["NJCAA", "NJCAA/JUCO"],
+    ] as const) {
+      expect(levelFromAlias(raw), raw).toBe(level);
+      const s = parseScope({ level: raw }, "NCAA D-III");
+      expect(s.level, raw).toBe(level);
+      expect(s.isDefault).toBe(false);
+      expect(s.unknownLevel).toBeUndefined();
+    }
+    expect(parseScope({ level: "ALL" }, "NCAA D-III").level).toBeNull();
+  });
+  it("flags a level it can't read instead of falling back silently", () => {
+    const s = parseScope({ level: "d9" }, "NCAA D-III");
+    expect(s.level).toBe("NCAA D-III");
+    expect(s.unknownLevel).toBe("d9");
+    expect(levelFromAlias("high school")).toBeNull();
+    expect(levelFromAlias("d1")).toBeNull();
+  });
+});
+
+describe("About coverage sentence", () => {
+  it("names only the levels with a registry, with staff counts", () => {
+    const text = coverageSentence([{ level: "NCAA D-III", programs: 244, withStaff: 196 }]);
+    expect(text).toContain("public directory of Division III football programs");
+    expect(text).toContain("244 Division III programs (196 of them with staff listed)");
+    expect(text).toContain("FBS, FCS, Division II, NAIA and junior college programs are added as their staff pages are read.");
+    expect(text).not.toMatch(/every level|NJCAA \(junior college\)/);
+  });
+  it("makes no directory claim without registry data", () => {
+    expect(coverageSentence(null)).not.toMatch(/director/);
+    expect(coverageSentence([])).not.toMatch(/director/);
   });
 });

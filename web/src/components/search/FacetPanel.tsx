@@ -101,6 +101,7 @@ export function FacetPanel({ state, counts, total, allValues, conferenceNames, c
         selected={state.division}
         total={total}
         collapseEmpty={collapseEmpty}
+        keepSingle
         options={values("division", state.division)
           .map((c, i) => ({ c, i }))
           .sort((a, b) => divisionRank(a.c.value) - divisionRank(b.c.value) || a.i - b.i)

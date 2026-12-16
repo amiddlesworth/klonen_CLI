@@ -1,0 +1,219 @@
+import "server-only";
+import { and, asc, eq, ilike, isNull, or, sql, desc } from "drizzle-orm";
+import { db } from "@/db";
+import { coachStints, organizations, profileEdits, tenures } from "@/db/schema";
+import { stintOrg, unchangedFromSource, type CoachStint, type ProfileEdits, type SourcedStint } from "@/components/profile/edits";
+import { currentDemoScope } from "@/lib/demo-scope";
+import type { OrgSummary } from "./people";
+
+/*
+ * Coach-provided profile data (components/profile/edits.ts). Who sees which edits:
+ * - a claimed coach's own edits (demo_scope null) are the profile, for everyone;
+ * - edits made from the shared coach demo account belong to the browser that made them and show only in
+ *   that browser's owner view (the demo coach is a real person whose public record stays unclaimed).
+ */
+
+const orgCols = {
+  id: organizations.id,
+  slug: organizations.slug,
+  name: organizations.name,
+  shortName: organizations.shortName,
+  nickname: organizations.nickname,
+  level: organizations.level,
+  conference: organizations.conference,
+  conferenceAbbr: organizations.conferenceAbbr,
+  state: organizations.state,
+  inRegistry: organizations.inRegistry,
+  kind: organizations.kind,
+};
+
+const scopeIs = (scope: string | null) => (scope ? eq(profileEdits.demoScope, scope) : isNull(profileEdits.demoScope));
+const stintScopeIs = (scope: string | null) => (scope ? eq(coachStints.demoScope, scope) : isNull(coachStints.demoScope));
+
+/** A person's edits in one scope (null = the claimed coach's own), with every coach stint; null when there are none. */
+export async function getProfileEdits(personId: string, scope: string | null): Promise<ProfileEdits | null> {
+  const [row] = await db
+    .select()
+    .from(profileEdits)
+    .where(and(eq(profileEdits.personId, personId), scopeIs(scope)))
+    .limit(1);
+  if (!row) return null;
+  const stints = row.experienceEdited ? await getCoachStints(personId, scope) : [];
+  return { about: row.about, headline: row.headline, experienceEdited: row.experienceEdited, stints, updatedAt: row.updatedAt };
+}
+
+/** Every coach stint of a person in one scope, hidden ones included, in the coach's order. */
+export async function getCoachStints(personId: string, scope: string | null): Promise<CoachStint[]> {
+  const rows = await db
+    .select({
+      id: coachStints.id,
+      orgId: coachStints.orgId,
+      orgName: coachStints.orgName,
+      role: coachStints.role,
+      roleGroup: coachStints.roleGroup,
+      unit: coachStints.unit,
+      sport: coachStints.sport,
+      startYear: coachStints.startYear,
+      endYear: coachStints.endYear,
+      isCurrent: coachStints.isCurrent,
+      hidden: coachStints.hidden,
+      position: coachStints.position,
+      fromTenureId: coachStints.fromTenureId,
+      org: orgCols,
+    })
+    .from(coachStints)
+    .leftJoin(organizations, eq(organizations.id, coachStints.orgId))
+    .where(and(eq(coachStints.personId, personId), stintScopeIs(scope)))
+    .orderBy(asc(coachStints.position), asc(coachStints.id));
+  return rows.map((r) => ({ ...r, org: r.org?.id ? (r.org as OrgSummary) : null }));
+}
+
+/**
+ * The edits a viewer sees on a profile, or null for the sourced profile. The owner of a demo account sees
+ * this browser's demo edits; everyone sees a claimed coach's own edits.
+ */
+export async function getVisibleProfileEdits(
+  person: { id: string; claimed: boolean },
+  viewer: { owner: boolean; demoAccount: boolean },
+): Promise<ProfileEdits | null> {
+  if (viewer.owner && viewer.demoAccount) {
+    const scope = await currentDemoScope();
+    return scope ? getProfileEdits(person.id, scope) : null;
+  }
+  return person.claimed ? getProfileEdits(person.id, null) : null;
+}
+
+/** A person's sourced coaching stints (never playing), by id, as edits.ts compares them. */
+export async function getSourcedStints(personId: string): Promise<Map<number, SourcedStint>> {
+  const rows = await db
+    .select({
+      id: tenures.id,
+      orgId: tenures.orgId,
+      role: tenures.role,
+      startYear: tenures.startYear,
+      endYear: tenures.endYear,
+      isCurrent: tenures.isCurrent,
+      yearsExplicit: tenures.yearsExplicit,
+      evidence: tenures.evidence,
+      sourceUrl: tenures.sourceUrl,
+      verified: tenures.verified,
+    })
+    .from(tenures)
+    .where(and(eq(tenures.personId, personId), eq(tenures.asPlayer, false), sql`${tenures.roleGroup} <> 'player'`));
+  return new Map(rows.map((r) => [r.id, r]));
+}
+
+/** One row of the edit page's Experience list: a coach stint, or a sourced stint before the first edit. */
+export type EditableStint = {
+  ref: { kind: "coach" | "tenure"; id: number };
+  org: OrgSummary;
+  /** The organization's id when it is a known organization (null for free text). */
+  orgId: string | null;
+  role: string;
+  startYear: number | null;
+  endYear: number | null;
+  isCurrent: boolean;
+  hidden: boolean;
+  /** "source": says what the staff bio says (with its evidence); "coach": added or corrected by the coach. */
+  provenance: "source" | "coach";
+  /** A coach-added stint (no sourced stint behind it) can be deleted; the rest can be hidden. */
+  added: boolean;
+  evidence: string | null;
+  sourceUrl: string | null;
+};
+
+/** The edit page's Experience list for a person in one scope. */
+export async function getEditableStints(personId: string, scope: string | null): Promise<{ edited: boolean; stints: EditableStint[] }> {
+  const [edits, sourced] = await Promise.all([getProfileEdits(personId, scope), getSourcedStints(personId)]);
+  if (edits?.experienceEdited) {
+    return {
+      edited: true,
+      stints: edits.stints.map((s) => {
+        const src = s.fromTenureId != null ? sourced.get(s.fromTenureId) : undefined;
+        const same = unchangedFromSource(s, src);
+        return {
+          ref: { kind: "coach", id: s.id },
+          org: stintOrg(s),
+          orgId: s.orgId,
+          role: s.role,
+          startYear: s.startYear,
+          endYear: s.endYear,
+          isCurrent: s.isCurrent,
+          hidden: s.hidden,
+          provenance: same ? "source" : "coach",
+          added: s.fromTenureId == null,
+          evidence: same ? src.evidence : null,
+          sourceUrl: same ? src.sourceUrl : null,
+        };
+      }),
+    };
+  }
+  const rows = await db
+    .select({
+      id: tenures.id,
+      role: tenures.role,
+      startYear: tenures.startYear,
+      endYear: tenures.endYear,
+      isCurrent: tenures.isCurrent,
+      evidence: tenures.evidence,
+      sourceUrl: tenures.sourceUrl,
+      org: orgCols,
+    })
+    .from(tenures)
+    .innerJoin(organizations, eq(organizations.id, tenures.orgId))
+    .where(and(eq(tenures.personId, personId), eq(tenures.asPlayer, false), sql`${tenures.roleGroup} <> 'player'`))
+    .orderBy(asc(tenures.sortOrder));
+  return {
+    edited: false,
+    stints: rows.map((r) => ({
+      ref: { kind: "tenure", id: r.id },
+      org: r.org as OrgSummary,
+      orgId: r.org.id,
+      role: r.role,
+      startYear: r.startYear,
+      endYear: r.endYear,
+      isCurrent: r.isCurrent,
+      hidden: false,
+      provenance: "source",
+      added: false,
+      evidence: r.evidence,
+      sourceUrl: r.sourceUrl,
+    })),
+  };
+}
+
+/** An organization the stint form's picker offers. */
+export type OrgOption = Pick<OrgSummary, "id" | "name" | "shortName" | "level" | "conferenceAbbr" | "conference" | "state" | "inRegistry">;
+
+/** Organizations whose name or short name matches, programs with pages first. */
+export async function searchOrganizations(q: string, limit = 8): Promise<OrgOption[]> {
+  const text = q.trim().replace(/[%_\\]/g, "").slice(0, 80);
+  if (text.length < 2) return [];
+  const starts = `${text}%`;
+  const anywhere = `%${text}%`;
+  return db
+    .select({
+      id: organizations.id,
+      name: organizations.name,
+      shortName: organizations.shortName,
+      level: organizations.level,
+      conferenceAbbr: organizations.conferenceAbbr,
+      conference: organizations.conference,
+      state: organizations.state,
+      inRegistry: organizations.inRegistry,
+    })
+    .from(organizations)
+    .where(or(ilike(organizations.name, anywhere), ilike(organizations.shortName, anywhere)))
+    .orderBy(
+      desc(sql`(${organizations.name} ilike ${starts} or ${organizations.shortName} ilike ${starts})`),
+      desc(organizations.inRegistry),
+      asc(organizations.name),
+    )
+    .limit(limit);
+}
+
+/** An organization by id, for validating a picked organization. */
+export async function getOrganizationRef(id: string): Promise<{ id: string } | null> {
+  const [row] = await db.select({ id: organizations.id }).from(organizations).where(eq(organizations.id, id)).limit(1);
+  return row ?? null;
+}

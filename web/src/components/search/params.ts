@@ -5,7 +5,9 @@
  * and in client components.
  */
 
-import { levelFromShort, levelFull, levelProse, levelRank } from "@/lib/format";
+import { divisionKey, levelFromShort, levelFull, levelProse, levelRank } from "@/lib/format";
+
+export { divisionKey };
 
 export type SearchType = "people" | "programs";
 
@@ -199,19 +201,6 @@ export function divisionRank(v: string): number {
 export type KnownFacetValues = { division: string[]; conference: Record<string, string> };
 
 const squash = (v: string) => v.toLowerCase().replace(/[^a-z0-9]/g, "");
-
-/**
- * "d3", "DIII", "Division III", "NCAA D-III", "3" → "d3"; "D-I FBS", "fbs" → "fbs"; "NJCAA", "JUCO",
- * "junior college" → "juco": one key per division, however it is written.
- */
-export function divisionKey(v: string): string {
-  const t = squash(v.replace(/ncaa/gi, "").replace(/division/gi, "d"));
-  if (/fbs/.test(t)) return "fbs";
-  if (/fcs/.test(t)) return "fcs";
-  if (/naia/.test(t)) return "naia";
-  if (/juco|njcaa|juniorcollege/.test(t)) return "juco";
-  return t.replace(/^d?(iii|3)$/, "d3").replace(/^d?(ii|2)$/, "d2").replace(/^d?(i|1)$/, "d1");
-}
 
 /**
  * Checks hand-edited or stale facet values against the known ones. Obvious aliases resolve to the

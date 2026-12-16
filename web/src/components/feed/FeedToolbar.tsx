@@ -2,7 +2,7 @@ import Link from "next/link";
 import { SegmentedControl } from "@/components/ui/SegmentedControl";
 import type { FeedFilter, MoveFilterKind } from "@/lib/queries/feedx";
 import { cn } from "@/lib/cn";
-import { feedHref, scopeLabel, type FeedScope } from "./scope";
+import { feedHref, scopeLabel, scopeProse, type FeedScope } from "./scope";
 import { ScopeMenu, type ScopeMenuProps } from "./ScopeMenu";
 
 const OPTIONS: { value: FeedFilter; label: string }[] = [
@@ -50,6 +50,21 @@ export function FeedKindNote({ kind, scope }: { kind: MoveFilterKind; scope: Fee
       <span aria-hidden="true">·</span>
       <Link href={feedHref("moves", { scope })} className="target-24 font-medium text-link underline-offset-2 hover:underline">
         Show all moves
+      </Link>
+    </p>
+  );
+}
+
+/** ?level= named no college level: the viewer's level shows instead, and the page says so (search does the same for ?division=). */
+export function FeedUnknownLevelNote({ value, scope }: { value: string; scope: FeedScope }) {
+  return (
+    <p role="note" className="flex flex-wrap items-center gap-x-2 text-small text-fg-2 max-md:px-4">
+      <span>
+        No level matches ‘{value}’, so the feed shows {scope.level ? scopeProse(scope) : "every college level"}.
+      </span>
+      <span aria-hidden="true">·</span>
+      <Link href={feedHref("all", { scope: { level: null, conference: null, isDefault: false } })} className="target-24 font-medium text-link underline-offset-2 hover:underline">
+        Show all levels
       </Link>
     </p>
   );

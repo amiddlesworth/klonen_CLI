@@ -23,6 +23,11 @@ type FacetGroupProps = {
    * the full disabled list, where its footer explains it.
    */
   collapseEmpty?: boolean;
+  /**
+   * Keep the group when its one value covers every result. Level uses it: while only one level has
+   * data the group is a single row, so it does not appear and vanish as other filters change.
+   */
+  keepSingle?: boolean;
 };
 
 /**
@@ -34,12 +39,12 @@ type FacetGroupProps = {
  * "Show more" in the rail: collapseEmpty). A group with one value that covers every result is hidden
  * (it can't narrow anything).
  */
-export function FacetGroup({ name, label, options, selected, total, limit = 6, collapseEmpty }: FacetGroupProps) {
+export function FacetGroup({ name, label, options, selected, total, limit = 6, collapseEmpty, keepSingle }: FacetGroupProps) {
   const isSel = (o: FacetOption) => selected.includes(o.value);
   const anyMatch = options.some((o) => o.count > 0);
   const visible = anyMatch ? options.filter((o) => o.count > 0 || isSel(o)) : options;
   if (!visible.length) return null;
-  if (!selected.length && visible.length === 1 && visible[0].count === total) return null;
+  if (!keepSingle && !selected.length && visible.length === 1 && visible[0].count === total) return null;
 
   const row = (o: FacetOption) => {
     const checked = isSel(o);

@@ -176,6 +176,8 @@ def diff_snapshots(prev: list[dict], cur: list[dict], detected_on: str) -> dict:
         for o, n, how in pairs:
             if norm_title(o.get("title")) == norm_title(n.get("title")):
                 continue
+            if not norm_title(o.get("title")) or not norm_title(n.get("title")):
+                continue  # a blank title is a parse gap on one side, not a real title change
             change, og, ng = title_change_kind(o.get("title"), n.get("title"))
             changes.append({"program_id": pid, "kind": "title_change", "name": n.get("name") or o.get("name"),
                             "old_title": o.get("title"), "new_title": n.get("title"), "detected_on": detected_on,

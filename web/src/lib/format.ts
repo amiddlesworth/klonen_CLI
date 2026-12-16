@@ -131,6 +131,31 @@ export function levelFromShort(short: string | null | undefined): string | null 
   return Object.keys(LEVEL_SHORT).find((k) => LEVEL_SHORT[k] === short) ?? null;
 }
 
+/**
+ * "d3", "DIII", "Division III", "NCAA D-III", "3" → "d3"; "D-I FBS", "fbs" → "fbs"; "NJCAA", "JUCO",
+ * "junior college" → "juco": one key per division, however it is written. Search (?division=) and
+ * the feed (?level=) both read URLs through it, so the two accept the same spellings.
+ */
+export function divisionKey(v: string): string {
+  const t = v
+    .replace(/ncaa/gi, "")
+    .replace(/division/gi, "d")
+    .toLowerCase()
+    .replace(/[^a-z0-9]/g, "");
+  if (/fbs/.test(t)) return "fbs";
+  if (/fcs/.test(t)) return "fcs";
+  if (/naia/.test(t)) return "naia";
+  if (/juco|njcaa|juniorcollege/.test(t)) return "juco";
+  return t.replace(/^d?(iii|3)$/, "d3").replace(/^d?(ii|2)$/, "d2").replace(/^d?(i|1)$/, "d1");
+}
+
+/** The college level a URL value names, however it is written ("fbs", "d3", "Division III", "juco"); null when it names none. */
+export function levelFromAlias(v: string | null | undefined): CollegeLevel | null {
+  if (!v) return null;
+  const key = divisionKey(v);
+  return COLLEGE_LEVELS.find((l) => divisionKey(l) === key) ?? null;
+}
+
 /** A level inside a sentence: "Division III", "FBS", "NAIA", "junior college". */
 export function levelProse(level: string | null | undefined): string | null {
   if (!level) return null;

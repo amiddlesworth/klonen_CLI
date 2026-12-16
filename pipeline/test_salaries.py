@@ -144,7 +144,8 @@ def test_athletic_titles():
            "ASST STRGTH COACH", "Director of Athletics", "ATHLETIC COACH", "GRADUATE STUDENT COACH",
            "Assistant Coach - Football", "Strength and Conditioning Coach", "ASSOC HEAD COACH OFFEN"]
     no = ["LIFE COACH", "Academic Success Coach", "LITERACY COACH", "Instructional Coach", "Career Coach",
-          "PROFESSOR", "CUSTODIAL ASSISTANT", "Bus Coach Operator", "", None]
+          "PROFESSOR", "CUSTODIAL ASSISTANT", "Bus Coach Operator", "Apprenticeship Coach - CEI",
+          "Student Athl Fac Monitor Asst", "Fitness Coach", "", None]
     for t in yes:
         assert S.athletic_title(t), t
     for t in no:
@@ -152,6 +153,28 @@ def test_athletic_titles():
     # any title in a football department counts; an athletics department alone does not
     assert S.athletic_title("Director of Player Personnel", "Athletics | Football")
     assert not S.athletic_title("Ticket Office Manager", "Athletics | Ticket Office")
+
+
+def test_placeholder_names():
+    assert S.PLACEHOLDER_NAME.search("Undisclosed Undisclosed Undisclosed")
+    assert S.PLACEHOLDER_NAME.search("REDACTED")
+    assert not S.PLACEHOLDER_NAME.search("Pat Ruley")
+
+
+def test_xlsx_header_must_match_a_cell_exactly():
+    import openpyxl
+    with tempfile.TemporaryDirectory() as d:
+        p = Path(d) / "ne.xlsx"
+        wb = openpyxl.Workbook()
+        ws = wb.active
+        ws.append(["University of Nebraska\nBudgeted Employees\nFY 2026 - 2027"])
+        ws.append([])
+        ws.append(["Employee", "Position", "Campus", "Department", "Budgeted \nAnnual\nSalary"])
+        ws.append(["Doe, John A", "Assistant Coach-Football", "UNL", "Athletics", 250000])
+        wb.save(p)
+        rows = list(S._xlsx_rows(p, "Employee"))
+    assert rows == [{"Employee": "Doe, John A", "Position": "Assistant Coach-Football", "Campus": "UNL",
+                     "Department": "Athletics", "Budgeted  Annual Salary": 250000}], rows
 
 
 def test_football_flag():

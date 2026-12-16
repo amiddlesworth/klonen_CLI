@@ -5,8 +5,8 @@ import { Briefcase, Flag, Repeat } from "lucide-react";
 import { CarouselTracker, PhoneTrackerSummary } from "@/components/feed/CarouselTracker";
 import type { HideKind } from "@/components/feed/feedPrefs";
 import { FeedSkeleton } from "@/components/feed/FeedSkeleton";
-import { FeedKindNote, FeedPageNote, FeedToolbar } from "@/components/feed/FeedToolbar";
-import { feedHref as scopedFeedHref, parseScope, scopeLabel, scopeProse, type FeedScope } from "@/components/feed/scope";
+import { FeedKindNote, FeedPageNote, FeedToolbar, FeedUnknownLevelNote } from "@/components/feed/FeedToolbar";
+import { feedHref as scopedFeedHref, parseScope, scopeLabel, scopeProse, scopeQuery, type FeedScope } from "@/components/feed/scope";
 import { GroupCard } from "@/components/feed/GroupCard";
 import { JobCard } from "@/components/feed/JobCard";
 import { MilestoneCard, milestoneInferred } from "@/components/feed/MilestoneCard";
@@ -97,6 +97,10 @@ export default async function FeedPage({ searchParams }: { searchParams: SearchP
   const kind = filter === "moves" ? parseMoveKind(sp.kind) : null;
   // Scope: ?level= and ?conference=, else the viewer's own level (the session's program).
   const scope = parseScope(sp, session.org?.level);
+  // Aliases ("fbs", "d3", "Division III", "juco") redirect to the canonical URL (?level=FBS), as search does for ?division=.
+  const rawLevel = (Array.isArray(sp.level) ? sp.level[0] : sp.level)?.trim();
+  const canonicalLevel = scopeQuery(scope).find(([k]) => k === "level")?.[1];
+  if (rawLevel && canonicalLevel && rawLevel !== canonicalLevel && !scope.unknownLevel) redirect(feedHref(filter, page, kind, scope));
 
   if (page > 1) {
     const viewer = await getFeedViewer(session);
@@ -191,6 +195,7 @@ async function FeedView({ session, filter, page, kind, scope }: FeedViewProps) {
       </MeMenuSummary>
       <h1 className="sr-only">Home feed</h1>
       <FeedToolbar filter={filter} scope={scope} scopeMenu={scopeMenu} />
+      {scope.unknownLevel && <FeedUnknownLevelNote value={scope.unknownLevel} scope={scope} />}
       {feed.kind && <FeedKindNote kind={feed.kind} scope={scope} />}
       {page > 1 && <FeedPageNote page={page} totalPages={feed.totalPages} topHref={feedHref(filter, 1, kind, scope)} />}
       {page === 1 && filter === "all" && !empty && <PhoneTrackerSummary tracker={tracker} scope={scope} />}
@@ -201,7 +206,8 @@ async function FeedView({ session, filter, page, kind, scope }: FeedViewProps) {
           <EmptyState
             icon={filter === "jobs" ? Briefcase : filter === "milestones" ? Flag : Repeat}
             title={`No ${noun} in ${scopeProse(scope)} for ${CURRENT_SEASON} yet.`}
-            description={`New ${noun} show up here first.`}
+            // A scope with no staff pages read can't show activity yet: say so instead of promising it (the scope menu's wording).
+            description={tracker.programs === 0 ? `No staff pages in ${scopeProse(scope)} have been read yet. Programs are added as their staff pages are read.` : `New ${noun} show up here first.`}
             action={
               filter !== "all" || !scope.isDefault ? (
                 <ButtonLink href="/feed" phone="large">

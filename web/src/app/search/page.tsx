@@ -43,7 +43,7 @@ import { Pagination } from "@/components/ui/Pagination";
 import { Tabs } from "@/components/ui/Tabs";
 import { TextLink } from "@/components/ui/TextLink";
 import { BRAND } from "@/lib/brand";
-import { levelShort, levelsPhrase } from "@/lib/format";
+import { levelFromAlias, levelProse, levelShort, levelsPhrase } from "@/lib/format";
 import {
   SEARCH_PAGE_SIZE,
   conferenceLevels,
@@ -260,13 +260,19 @@ async function Results({ s, at, under, unmatched, unknown }: { s: SearchState; a
   const kept = withDropped(s, unknown, unmatched);
   type Note = { key: string; facet: string; value: string; text: string; removeHref: string };
   const NOUN: Record<ValueFacet, string> = { division: "level", conference: "conference", state: "state" };
+  // A real level with no programs yet ("fbs" today) is not a typo: say it is coming, in the feed scope menu's words.
+  const noteText = (k: ValueFacet, v: string) => {
+    const level = k === "division" ? levelFromAlias(v) : null;
+    if (level) return `No ${levelProse(level)} programs are listed yet, so this list isn't filtered by Level. Programs are added as their staff pages are read.`;
+    return `No ${NOUN[k]} matches ‘${v}’, so this list isn't filtered by ${VALUE_FACET_LABEL[k]}.`;
+  };
   const notes: Note[] = [
     ...(["division", "conference", "state"] as const).flatMap((k) =>
       unknown[k].map((v) => ({
         key: `${k}:${v}`,
         facet: VALUE_FACET_LABEL[k],
         value: v,
-        text: `No ${NOUN[k]} matches ‘${v}’, so this list isn't filtered by ${VALUE_FACET_LABEL[k]}.`,
+        text: noteText(k, v),
         removeHref: searchHref(without(kept, k, v)),
       })),
     ),

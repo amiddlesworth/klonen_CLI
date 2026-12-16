@@ -2,32 +2,10 @@ import type { Metadata } from "next";
 import { SingleColumnLayout } from "@/components/shell/Layouts";
 import { Card } from "@/components/ui/Card";
 import { BRAND } from "@/lib/brand";
-import { COLLEGE_LEVELS, levelProse } from "@/lib/format";
 import { getLevelCoverage, type LevelCoverage } from "@/lib/queries/levels";
+import { coverageSentence } from "./coverage";
 
 export const metadata: Metadata = { title: "About" };
-
-/**
- * Which levels the program list covers, from the data: "Program pages cover 244 Division III
- * programs so far; FBS, FCS, Division II, NAIA and junior college programs are added as their staff
- * pages are read."
- */
-function coverageSentence(coverage: LevelCoverage[] | null): string {
-  const scope =
-    "Programs come from the public directories of college football programs at every level: NCAA Division I FBS and FCS, Division II and Division III, the NAIA and the NJCAA (junior college).";
-  const sources = "Coaches and their coaching stints are read from public athletics staff pages and staff bios.";
-  if (!coverage?.length) return `${scope} ${sources}`;
-  const covered = coverage.map((c) => c.level);
-  const list = join(coverage.map((c) => `${c.programs.toLocaleString("en-US")} ${levelProse(c.level)}`));
-  const missing = COLLEGE_LEVELS.filter((l) => !covered.includes(l)).map((l) => levelProse(l)!);
-  const later = missing.length ? `; ${join(missing)} programs are added as their staff pages are read` : "";
-  return `${scope} Program pages cover ${list} programs so far${later}. ${sources}`;
-}
-
-/** "a", "a and b", "a, b and c". */
-function join(words: string[]): string {
-  return words.length < 2 ? (words[0] ?? "") : `${words.slice(0, -1).join(", ")} and ${words[words.length - 1]}`;
-}
 
 const sections = (coverage: LevelCoverage[] | null) => [
   {
