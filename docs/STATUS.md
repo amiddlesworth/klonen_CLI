@@ -44,3 +44,4 @@ The source of truth if the conversation is summarized. Read with `docs/PROGRESS.
 - Salary expansion workflow launched (more states: South/Southeast, Midwest/Plains, West/Northeast; retry UT, IN, PA). Then rerun full resolve.
 - Extraction shard 3 done (92 programs, 6,005 stints, 0 failed). 324/372 extract files present, all pass validate_extract.py. Perkovich (ncaa-14) extracted: Susquehanna HC 2015–2025.
 - Extraction shard 0 done (94 programs, 6,126 stints, 0 failed).
+- Extraction shard 1 done (94 programs, 6,300 stints, 0 failed).

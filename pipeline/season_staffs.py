@@ -358,6 +358,23 @@ def pilot_sample(programs: list[dict], staff: dict, n: int, must: tuple = ()) ->
     return out
 
 
+def run_order(programs: list[dict], staff: dict) -> list[dict]:
+    """Programs whose live staff page parsed first, levels interleaved, so a run cut short by
+    its budget still covers every level."""
+    by_level: dict[tuple, list[dict]] = defaultdict(list)
+    for p in sorted(programs, key=lambda p: p["id"]):
+        has = bool((staff.get(p["id"]) or {}).get("staff"))
+        by_level[(not has, p.get("division") or "?")].append(p)
+    out = []
+    for tier in (False, True):
+        queues = [q for (t, _), q in sorted(by_level.items()) if t == tier]
+        while any(queues):
+            for q in queues:
+                if q:
+                    out.append(q.pop(0))
+    return out
+
+
 def run(programs: list[dict], staff: dict, budget: float, progress: dict, workers: int) -> str:
     start = time.time()
     todo = [p for p in programs if p["id"] not in progress]
@@ -455,7 +472,7 @@ def main(argv: list[str]) -> int:
     ids = None
     if a.cmd in ("pilot", "run"):
         print(f"{len(programs)} eligible; skipping {len(skipped)} programs whose live site refused our crawler")
-        chosen = pilot_sample(programs, staff, a.n, PILOT_MUST) if a.cmd == "pilot" else programs
+        chosen = pilot_sample(programs, staff, a.n, PILOT_MUST) if a.cmd == "pilot" else run_order(programs, staff)
         ids = [p["id"] for p in chosen] if a.cmd == "pilot" else None
         print("outcome:", run(chosen, staff, a.budget, progress, a.workers))
     if a.cmd == "write" and progress:

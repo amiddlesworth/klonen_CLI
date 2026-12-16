@@ -1,7 +1,8 @@
 /**
- * Load the committed dataset in ../data into Postgres, then add clearly
- * labeled demo records (demo accounts, sample job listings, fictional pipeline
- * candidates, demo messages).
+ * Load the committed dataset in ../data into Postgres (including the open football
+ * postings read from schools' own careers sites, data/jobs_public.json), then add
+ * clearly labeled demo records (demo accounts, fictional pipeline candidates, demo
+ * messages).
  *
  * Usage: npm run db:seed
  */
@@ -33,19 +34,6 @@ function rng(seed: number) {
     return seed / 4294967296;
   };
 }
-
-const SAMPLE_ROLES: { title: string; roleGroup: Tenure["roleGroup"]; unit: Tenure["unit"]; min: number; max: number }[] = [
-  { title: "Defensive Coordinator", roleGroup: "coordinator", unit: "defense", min: 52000, max: 64000 },
-  { title: "Offensive Coordinator / Quarterbacks Coach", roleGroup: "coordinator", unit: "offense", min: 54000, max: 66000 },
-  { title: "Offensive Line Coach", roleGroup: "position_coach", unit: "offense", min: 42000, max: 50000 },
-  { title: "Defensive Backs Coach", roleGroup: "position_coach", unit: "defense", min: 40000, max: 48000 },
-  { title: "Linebackers Coach / Recruiting Coordinator", roleGroup: "position_coach", unit: "defense", min: 41000, max: 49000 },
-  { title: "Wide Receivers Coach", roleGroup: "position_coach", unit: "offense", min: 38000, max: 46000 },
-  { title: "Special Teams Coordinator / Tight Ends", roleGroup: "coordinator", unit: "special_teams", min: 43000, max: 52000 },
-  { title: "Graduate Assistant – Defense", roleGroup: "ga_analyst", unit: "defense", min: 12000, max: 16000 },
-  { title: "Director of Football Operations", roleGroup: "support", unit: "staff", min: 45000, max: 55000 },
-  { title: "Assistant Strength & Conditioning Coach", roleGroup: "support", unit: "staff", min: 36000, max: 44000 },
-];
 
 type Stage = (typeof schema.pipelineStage.enumValues)[number];
 type DemoStint = { role: string; roleGroup: Tenure["roleGroup"]; start: number; end: number | null };
@@ -95,22 +83,7 @@ const DEMO_ABOUT =
   "Demo candidate. A fictional coach created for the hiring pipeline demo: the name and career are invented, and the programs are real schools used only as a setting.";
 const DEMO_TENURE_EVIDENCE = "Demo tenure: invented for the hiring pipeline demo, not taken from any source.";
 
-function jobDescription(title: string, org: Org) {
-  return [
-    `${org.name} is hiring a ${title} for the ${org.nickname ? `${org.shortName} ${org.nickname}` : org.shortName} football program, a member of the ${org.conference ?? "NCAA Division III"}.`,
-    "",
-    "**Responsibilities**",
-    "- Coach, develop and evaluate position players in practice, film study and games",
-    "- Recruit prospective student-athletes within NCAA Division III rules",
-    "- Support academic success, community service and the department's mission",
-    "",
-    "**Qualifications**",
-    "- Bachelor's degree required; college coaching experience preferred",
-    "- Working knowledge of NCAA compliance",
-    "",
-    "_This is a sample listing created for the demo. It is not a real opening._",
-  ].join("\n");
-}
+@@AGG@@
 
 async function main() {
   const orgs = load<Org>("organizations");
@@ -150,45 +123,25 @@ async function main() {
   // Private and off by default, as in the reference ("Off · only you see this").
   await db.insert(schema.availability).values({ personId: DEMO_COACH_ID, open: false, audience: "all_except_current", roles: [], regions: [] });
 
-  // Programs with staff on the network (anyone currently there) vs. registry D-III programs without:
-  // the ~48 whose staff pages we could not read.
+  // Open football postings from the schools' own careers sites (pipeline/jobs.py): real listings,
+  // shown with the official link. No sample listings are seeded.
+  const now = Date.now();
+  const postings = loadAggregatedJobs(orgs);
+  if (postings.newOrgs.length) await db.insert(schema.organizations).values(postings.newOrgs);
+  if (postings.jobs.length) await db.insert(schema.jobs).values(postings.jobs);
+  console.log(`aggregated jobs: ${postings.jobs.length} (${postings.newOrgs.length} employer orgs added)${postings.skipped.length ? `; skipped ${postings.skipped.join("; ")}` : ""}`);
+
+  // Staffed D-III programs (anyone currently there): the demo candidates' stints go to these.
   const staffed = new Set<string>([
     ...people.map((p) => p.currentOrgId).filter((id): id is string => !!id),
     ...tenures.filter((t) => t.isCurrent && !t.asPlayer).map((t) => t.orgId),
   ]);
   const d3 = registry.filter((o) => o.level === "NCAA D-III");
-  const unreadPrograms = d3.filter((o) => !staffed.has(o.id!));
-  if (!unreadPrograms.length) throw new Error("sample jobs: no registry program without staff on the network");
-
-  // Sample job listings, labeled "Sample listing" in the UI. They go only to programs with no staff on
-  // the network, so no listing reads as a real coach's job coming open.
-  const now = Date.now();
-  const jobRows: (typeof schema.jobs.$inferInsert)[] = [];
-  for (let i = 0; i < 28; i++) {
-    const org = pick(unreadPrograms);
-    const role = pick(SAMPLE_ROLES);
-    jobRows.push({
-      orgId: org.id!,
-      title: role.title,
-      roleGroup: role.roleGroup!,
-      unit: role.unit,
-      description: jobDescription(role.title, org),
-      location: org.state ? `${org.state}` : null,
-      employmentType: role.roleGroup === "ga_analyst" ? "Graduate assistantship" : "Full-time",
-      salaryMin: role.min,
-      salaryMax: role.max,
-      postedAt: new Date(now - Math.floor(rand() * 21) * 86400000 - Math.floor(rand() * 86400000)),
-      source: "sample",
-      isDemo: true,
-      createdByUserId: org.id === employerOrg.id ? "u-demo-ad" : null,
-    });
-  }
-  await db.insert(schema.jobs).values(jobRows);
 
   // Hiring pipeline for the demo AD: fictional candidates only (DEMO_CANDIDATES), never real coaches.
   // An analyst search, because a coordinator search at Pacific (OR) would imply its real coordinator is leaving.
-  // Each demo stint goes to a different staffed D-III program (not Pacific, not the unread ones that hold the
-  // sample jobs), and a current demo title never repeats one a real coach holds at that program.
+  // Each demo stint goes to a different staffed D-III program (not Pacific), and a current demo title never
+  // repeats one a real coach holds at that program.
   const titlesAt = new Map<string, Set<string>>();
   const holdTitle = (orgId: string | null | undefined, title: string | null | undefined) => {
     if (!orgId || !title) return;
@@ -238,7 +191,8 @@ async function main() {
   // Notifications for the demo coach. Tree notifications name a real, sourced move: someone in the
   // coach's tree (tree_edges) whose football stint started in CURRENT_SEASON, so the row reads
   // "{Name} joined {Program} as {title}" with "2026 season" and the source, as the feed does (audit X09).
-  // The profile-view count and the job match (a sample listing) are labeled sample data in the UI.
+  // The profile-view count is labeled sample data in the UI. There is no job-match notification: with no
+  // sample listings, a match would name a real school's opening as if the demo coach were being targeted.
   const treeIds = new Set(edges.flatMap((e) => (e.mentorId === DEMO_COACH_ID ? [e.menteeId] : e.menteeId === DEMO_COACH_ID ? [e.mentorId] : [])));
   const treeMoveSlugs = [
     ...new Set(
@@ -250,7 +204,6 @@ async function main() {
   ].slice(0, 2);
   await db.insert(schema.notifications).values([
     { userId: "u-demo-coach", kind: "profile_view", payload: { count: 14 } },
-    { userId: "u-demo-coach", kind: "job_match", payload: { jobTitle: jobRows[0].title } },
     ...(treeMoveSlugs.length ? treeMoveSlugs : [null]).map((personSlug) => ({
       userId: "u-demo-coach",
       kind: "tree",
