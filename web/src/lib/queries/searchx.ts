@@ -6,8 +6,9 @@ import type { YearStint } from "@/components/profile/linkYears";
 import { treeEdgeYears } from "@/components/tree/years";
 import { possessive } from "@/components/search/params";
 import { CURRENT_SEASON } from "@/lib/brand";
-import { levelShort, seasonSpans } from "@/lib/format";
+import { levelRank, levelShort, seasonSpans } from "@/lib/format";
 import { getLandingStatsCached } from "./landing";
+import { levelLabelSql } from "./levels";
 import { conferenceKey, escapeLike } from "./orgs";
 import { getProgramListCounts } from "./program";
 
@@ -28,8 +29,8 @@ export const SEARCH_PAGE_SIZE = 20;
 const CONF = conferenceKey;
 /** Real people only: demo candidates never appear in search. */
 const REAL = eq(people.isDemo, false);
-/** Division as shown in chips and the URL: "NCAA D-III" → "D-III". */
-const DIV = sql<string>`replace(${organizations.level}, 'NCAA ', '')`;
+/** Division as shown in chips and the URL: "NCAA D-III" → "D-III", "NCAA D-I FBS" → "FBS" (levelShort()). */
+const DIV = levelLabelSql();
 /** Head coaches first, then coordinators, position coaches, everyone else. */
 const ROLE_ORDER = sql`case ${people.roleGroup} when 'head_coach' then 0 when 'coordinator' then 1 when 'position_coach' then 2 when 'ga_analyst' then 3 when 'support' then 4 else 5 end`;
 
@@ -411,10 +412,43 @@ function conferenceName(abbr: string, names: { name: string; n: number }[]): str
   return shared.length >= 2 ? shared.join(" ") : abbr;
 }
 
-/** Divisions as the URL and chips write them ("D-III"), from the registry. */
+/**
+ * Divisions as the URL and chips write them ("FBS", "D-III"), from the registry and from where
+ * listed coaches work now (the People facet counts current programs), in the fixed level order.
+ */
 export async function divisionValues(): Promise<string[]> {
-  const rows = await db.selectDistinct({ d: DIV }).from(organizations).where(and(eq(organizations.inRegistry, true), sql`${organizations.level} is not null`));
-  return rows.map((r) => r.d).filter(Boolean);
+  const rows = await db
+    .selectDistinct({ level: organizations.level, d: DIV })
+    .from(organizations)
+    .where(
+      and(
+        sql`${organizations.level} is not null`,
+        or(eq(organizations.inRegistry, true), sql`exists (select 1 from ${people} p where p.current_org_id = ${organizations.id} and p.is_demo = false)`),
+      ),
+    );
+  return rows
+    .filter((r) => r.d)
+    .sort((a, b) => levelRank(a.level) - levelRank(b.level) || a.d.localeCompare(b.d))
+    .map((r) => r.d);
+}
+
+/**
+ * The level each conference plays at ("NWC" → "NCAA D-III"), for grouping the Conference facet by
+ * level. A conference whose programs sit at several levels takes the most common one.
+ */
+export async function conferenceLevels(): Promise<Record<string, string>> {
+  const rows = await db
+    .select({ abbr: CONF, level: organizations.level, n: sql<number>`count(*)::int` })
+    .from(organizations)
+    .where(and(sql`${organizations.conferenceAbbr} is not null`, sql`${organizations.level} is not null`))
+    .groupBy(CONF, organizations.level);
+  const out: Record<string, { level: string; n: number }> = {};
+  for (const r of rows) {
+    if (!r.abbr || !r.level) continue;
+    const had = out[r.abbr];
+    if (!had || r.n > had.n || (r.n === had.n && levelRank(r.level) < levelRank(had.level))) out[r.abbr] = { level: r.level, n: r.n };
+  }
+  return Object.fromEntries(Object.entries(out).map(([k, v]) => [k, v.level]));
 }
 
 /* ---------- Worked at / worked under ---------- */
@@ -902,8 +936,10 @@ export type SearchTotals = {
   sourced: number;
   /** Demo profiles listed (none: demo candidates stay out of search). */
   demo: number;
-  /** Division III programs in the registry. */
+  /** Programs in the registry, at every covered level. */
   programs: number;
+  /** The covered levels ("NCAA D-III"), for levelsPhrase(). */
+  levels: string[];
   /** Registry programs whose staff page was read (at least one coach lists it as the current program). */
   programsRead: number;
 };
@@ -914,7 +950,7 @@ export type SearchTotals = {
  */
 export async function searchTotals(): Promise<SearchTotals> {
   const s = await getLandingStatsCached();
-  return { people: s.coaches, sourced: s.coaches, demo: 0, programs: s.registryPrograms, programsRead: s.programs };
+  return { people: s.coaches, sourced: s.coaches, demo: 0, programs: s.registryPrograms, programsRead: s.programs, levels: s.levels };
 }
 
 export type PickerOrg = { slug: string; name: string; shortName: string; meta: string | null };
