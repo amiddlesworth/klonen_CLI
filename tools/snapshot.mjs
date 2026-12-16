@@ -5,8 +5,10 @@
 // Links to pages outside the snapshot point to not-in-demo.html.
 //
 // Usage: node tools/snapshot.mjs <baseUrl> <outDir> <pages.json>
-//   pages.json: [{ "path": "/in/jane-doe", "as": "coach" | "employer" | null }, ...]
-//   The first entry becomes index.html.
+//   pages.json: [{ "path": "/in/jane-doe", "as": "coach" | "employer" | null, "file"?: "name.html" }, ...]
+//   The first entry becomes index.html unless it names a file. A "file" lets the same
+//   path appear twice (e.g. signed out and as the demo coach); links to a path go to
+//   its first entry.
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { chromium } from 'playwright';
@@ -16,11 +18,13 @@ const pages = JSON.parse(readFileSync(listFile, 'utf8'));
 mkdirSync(out, { recursive: true });
 
 const fileFor = (path, i) => {
+  if (pages[i]?.file) return pages[i].file;
   if (i === 0) return 'index.html';
   const clean = path.replace(/^\//, '').replace(/[?&=]/g, '_').replace(/[^a-zA-Z0-9_\-/.]/g, '');
   return (clean.replace(/\//g, '--') || 'home') + '.html';
 };
-const known = new Map(pages.map((p, i) => [p.path, fileFor(p.path, i)]));
+const known = new Map();
+pages.forEach((p, i) => { if (!known.has(p.path)) known.set(p.path, fileFor(p.path, i)); });
 
 const cssCache = new Map();
 async function inlineCss(href) {
@@ -69,7 +73,7 @@ async function snapOne(p, i) {
   html = html.replace(/<script[\s\S]*?<\/script>/g, '');
   html = html.replace('</head>', '<link rel="stylesheet" href="app.css"><meta name="robots" content="noindex"></head>');
   html = html.replace(/href="(\/[^"]*)"/g, (_m, href) => {
-    const path = href.split('#')[0];
+    const path = href.split('#')[0].replace(/&amp;/g, '&');
     const hash = href.includes('#') ? '#' + href.split('#')[1] : '';
     const target = known.get(path) ?? known.get(path.split('?')[0]);
     return `href="${target ? target + hash : 'not-in-demo.html'}"`;
