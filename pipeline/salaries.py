@@ -159,6 +159,50 @@ class Fetcher:
                 self._last[host] = time.time()
         return None
 
+    def request(self, method: str, url: str, dest: Path, *, data=None, json_body=None, headers=None,
+                timeout: int = 600, ok=(200,)) -> Path | None:
+        """Like get(), for a form or JSON POST (or a GET that must not be streamed). Robots-checked,
+        rate-limited and cached at dest; the session keeps cookies, so a form token fetched first is sent back."""
+        if dest.exists() and dest.stat().st_size > 0 and not self.refresh:
+            return dest
+        if self.cache_only:
+            print(f"  not cached: {method} {url}", file=sys.stderr)
+            return None
+        if not self.allowed(url):
+            print(f"  robots.txt disallows (or is unreachable for) {url}", file=sys.stderr)
+            return None
+        host = urlparse(url).netloc.lower()
+        for attempt in range(3):
+            self._wait(host, self._interval(host))
+            try:
+                r = self.session.request(method, url, data=data, json=json_body, headers=headers, timeout=timeout)
+                if r.status_code == 429 or r.status_code >= 500:
+                    retry = r.headers.get("Retry-After", "")
+                    delay = float(retry) if retry.isdigit() else 5.0 * (2 ** attempt)
+                    if delay > 120:
+                        break
+                    self._last[host] = time.time()
+                    time.sleep(delay)
+                    continue
+                if r.status_code not in ok:
+                    print(f"  HTTP {r.status_code} for {method} {url}", file=sys.stderr)
+                    return None
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                tmp = dest.with_suffix(dest.suffix + ".part")
+                tmp.write_bytes(r.content)
+                tmp.replace(dest)
+                return dest
+            except requests.RequestException as e:
+                print(f"  {type(e).__name__} for {url}", file=sys.stderr)
+            finally:
+                self._last[host] = time.time()
+        return None
+
+    def text(self, url: str, key: str, suffix: str = ".html", **kw) -> str | None:
+        """GET url (cached under key) and return its text, or None."""
+        p = self.get(url, self.path_for(key, suffix), **kw)
+        return p.read_text(errors="replace") if p else None
+
     def soda(self, base: str, params: dict, key: str) -> list[dict] | None:
         """All pages of a Socrata SoQL query, cached page by page."""
         rows: list[dict] = []
