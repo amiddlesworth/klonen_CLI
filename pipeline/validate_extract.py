@@ -5,7 +5,8 @@ has exactly one coach object (a missing object and a second object for the same
 bio_url are both problems), and that every evidence quote appears in that bio's
 text. Prints problems and exits non-zero if any are found.
 
-Usage: python3 -I pipeline/validate_extract.py work/extract/<program_id>.json
+Usage: python3 -I pipeline/validate_extract.py work/extract/<program_id>.json [--bundles work/bundles_long]
+A partial re-extraction (work/bundles_long) has one object per bio in that bundle only.
 """
 import json
 import re
@@ -20,9 +21,9 @@ def norm(s: str) -> str:
     return re.sub(r"[^a-z0-9]+", " ", (s or "").lower()).strip()
 
 
-def main(path: Path) -> int:
+def main(path: Path, bundles: Path | None = None) -> int:
     pid = path.stem
-    bundle = (ROOT / "work" / "bundles" / f"{pid}.txt").read_text()
+    bundle = ((bundles or ROOT / "work" / "bundles") / f"{pid}.txt").read_text()
     bios = {}
     for chunk in bundle.split("\n=== BIO ")[1:]:
         head, _, body = chunk.partition("\n")
@@ -80,4 +81,6 @@ def main(path: Path) -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main(Path(sys.argv[1])))
+    a = sys.argv[1:]
+    b = Path(a[a.index("--bundles") + 1]) if "--bundles" in a else None
+    sys.exit(main(Path(a[0]), b))

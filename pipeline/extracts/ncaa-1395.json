@@ -567,7 +567,7 @@
   "bio_url": "https://tarletonsports.com/staff-directory/pepe-pearson/314",
   "exclude": false,
   "bio_quality": "full",
-  "alma_mater": null,
+  "alma_mater": "Ohio State University",
   "stints": [
    {
     "org": "Tarleton State University",
@@ -579,9 +579,130 @@
     "as_player": false,
     "years_explicit": false,
     "evidence": "Pepe Pearson is entering his fourth season at Tarleton State as the running backs coach in 2026."
+   },
+   {
+    "org": "Tennessee State University",
+    "level": "NCAA D-I FCS",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "stops at Tennessee State (2021-22), Marshall (2016-20), Youngstown State (2015) and Ohio Dominican (2001-14)"
+   },
+   {
+    "org": "Marshall University",
+    "level": "NCAA D-I FBS",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Pearson spent five years as the running backs coach at Marshall prior to his stint at Tennessee State."
+   },
+   {
+    "org": "Youngstown State University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In his lone season at Youngstown State in 2015, Pearson guided the FCS Penguins to over 2,000 rushing yards."
+   },
+   {
+    "org": "Ohio Dominican University",
+    "level": "NCAA D-II",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Before the one season spent at Youngstown State, Pearson served 14 seasons at Ohio Dominican"
+   },
+   {
+    "org": "Ohio Dominican University",
+    "level": "NCAA D-II",
+    "role": "Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "added the title of special teams coordinator throughout his final four seasons"
+   },
+   {
+    "org": "Ohio State University",
+    "level": "NCAA D-I FBS",
+    "role": "Running Back",
+    "sport": "football",
+    "start_year": 1993,
+    "end_year": 1996,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Across his four-year career at Ohio State, Pearson was twice All-Big Ten"
+   },
+   {
+    "org": "Detroit Lions",
+    "level": "pro/semi-pro",
+    "role": "Running Back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Pearson spent time with the Detroit Lions, San Francisco 49ers, Chicago Bears, Pittsburgh Steelers and Cleveland Browns"
+   },
+   {
+    "org": "San Francisco 49ers",
+    "level": "pro/semi-pro",
+    "role": "Running Back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Pearson spent time with the Detroit Lions, San Francisco 49ers, Chicago Bears, Pittsburgh Steelers and Cleveland Browns"
+   },
+   {
+    "org": "Chicago Bears",
+    "level": "pro/semi-pro",
+    "role": "Running Back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Pearson spent time with the Detroit Lions, San Francisco 49ers, Chicago Bears, Pittsburgh Steelers and Cleveland Browns"
+   },
+   {
+    "org": "Pittsburgh Steelers",
+    "level": "pro/semi-pro",
+    "role": "Running Back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Pearson spent time with the Detroit Lions, San Francisco 49ers, Chicago Bears, Pittsburgh Steelers and Cleveland Browns"
+   },
+   {
+    "org": "Cleveland Browns",
+    "level": "pro/semi-pro",
+    "role": "Running Back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Pearson spent time with the Detroit Lions, San Francisco 49ers, Chicago Bears, Pittsburgh Steelers and Cleveland Browns"
    }
   ],
-  "notes": "Hired June 23, 2023. Described as a decorated player in the mid-90s; school not named. Bio truncated."
+  "notes": "Re-extracted from the full bio (the 7,000-character bundle cut had dropped the career summary). Hired June 23, 2023."
  },
  {
   "name": "Devante Sims",
