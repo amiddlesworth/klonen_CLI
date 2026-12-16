@@ -4,7 +4,7 @@ Wednesday 2026-12-16. Branch `coach-network-mvp` on [amiddlesworth/klonen_CLI](h
 
 ## Start here
 
-- **Demo (phone friendly, private to you):** DEMO_URL. This is a read-only snapshot of about 390 real pages. Start with Pat Ruley.
+- **Demo (phone friendly, private to you):** https://claude.ai/artifact/ABcGxBrouh6QBxD3verZgw. This is a read-only snapshot of about 390 real pages. Start with Pat Ruley.
 - **Example profile:** Pat Ruley, Rowan head coach. The record covers Towson 2013, Muhlenberg 2014–15, Alderson Broaddus 2016, Susquehanna 2017–23 (defensive coordinator, associate head coach in 2023), Rowan head coach since 2024, and playing at Rowan 2009–12. The coaching tree shows **worked under Tom Perkovich at Susquehanna, 2017–2023**. Perkovich is now head coach at Albany.
 
 ## What changed overnight
