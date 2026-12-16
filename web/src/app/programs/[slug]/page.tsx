@@ -23,6 +23,7 @@ import { isCanonicalSlug, redirectToCanonicalSlug, resolveProgramSlug } from "@/
 import { rangeHasInferred } from "@/components/program/LedgerRange";
 import { StaffHistoryTab } from "@/components/program/StaffHistoryTab";
 import { StaffTab } from "@/components/program/StaffTab";
+import { WayInCard } from "@/components/connections/WayInCard";
 import { ButtonLink } from "@/components/ui/Button";
 import { SampleChip } from "@/components/ui/Chip";
 import { TwoColumnLayout } from "@/components/shell/Layouts";
@@ -186,6 +187,7 @@ export default async function ProgramPage({ params, searchParams }: PageProps) {
 
   const rail = (
     <>
+      <WayInCard org={org} session={session} />
       {isOwnEmployer && (
         <YourHiringCard jobs={counts.jobs} sampleJobs={counts.sampleJobs} jobsHref={tabHref(org.slug, "jobs")} />
       )}

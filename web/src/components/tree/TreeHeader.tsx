@@ -11,7 +11,7 @@ import { SegmentedControl } from "@/components/ui/SegmentedControl";
 import { TextLink } from "@/components/ui/TextLink";
 import { cn } from "@/lib/cn";
 import type { TreeExplorer } from "@/lib/queries/tree";
-import { GROUP_LABEL, peopleCount, possessive, treeHref } from "./copy";
+import { GROUP_LABEL, peopleCount, possessive, treeHref, type TreeView } from "./copy";
 
 /** "Pacific (OR) › Staff › Ian Falconer › Coaching tree" (md and up; the phone header has a back link). */
 export function TreeBreadcrumb({ data }: { data: TreeExplorer }) {
@@ -44,11 +44,11 @@ export function TreeBreadcrumb({ data }: { data: TreeExplorer }) {
 
 type TreeHeaderProps = {
   data: TreeExplorer;
-  view: "diagram" | "list";
+  view: TreeView;
   depth: 1 | 2;
   /**
    * "explicit": the URL names the view (it holds at every width). "phone": a phone, defaulted to the list.
-   * "default": no view in the URL; the diagram shows from md up and the list below md.
+   * "default": no view in the URL; the network shows from md up and the list below md.
    */
   mode: "explicit" | "phone" | "default";
 };
@@ -73,14 +73,15 @@ export function TreeHeader({ data, view, depth, mode }: TreeHeaderProps) {
   ];
   if (data.second) stats.push({ value: data.second.uniqueCount, label: "Two steps away", hideOnPhone: true });
 
-  const control = (value: "diagram" | "list", className?: string, explicitDiagram = true) => (
+  const control = (value: TreeView, className?: string, explicitNetwork = true) => (
     <SegmentedControl
       label="View"
       value={value}
       fullWidthOnPhone={false}
-      className={cn("max-md:grid max-md:w-44 max-md:grid-cols-2", className)}
+      className={cn("max-md:grid max-md:w-full max-md:grid-cols-3", className)}
       options={[
-        { value: "diagram", label: "Diagram", href: treeHref(focal.slug, { view: "diagram", depth, explicit: explicitDiagram }) },
+        { value: "network", label: "Network", href: treeHref(focal.slug, { view: "network", explicit: explicitNetwork }) },
+        { value: "diagram", label: "Diagram", href: treeHref(focal.slug, { view: "diagram", depth }) },
         { value: "list", label: "List", href: treeHref(focal.slug, { view: "list", depth }) },
       ]}
     />
@@ -132,16 +133,19 @@ export function TreeHeader({ data, view, depth, mode }: TreeHeaderProps) {
           <div className="flex shrink-0 flex-wrap items-center gap-2 max-md:pb-1 md:pl-[72px] lg:pl-0">
             {mode === "default" ? (
               <>
-                {/* No view in the URL: md and up show the diagram, phone widths the list. */}
-                {control("diagram", "max-md:hidden", false)}
+                {/* No view in the URL: md and up show the network, phone widths the list. */}
+                {control("network", "max-md:hidden", false)}
                 {control("list", "md:hidden")}
               </>
             ) : (
               control(view)
             )}
-            <FilterChip href={treeHref(focal.slug, { view, depth: depth === 2 ? 1 : 2, explicit: mode !== "default" })} selected={depth === 2}>
-              Two steps away
-            </FilterChip>
+            {/* The network always reaches three steps; "Two steps away" belongs to the diagram and the list. */}
+            {view !== "network" && (
+              <FilterChip href={treeHref(focal.slug, { view, depth: depth === 2 ? 1 : 2, explicit: mode !== "default" })} selected={depth === 2}>
+                Two steps away
+              </FilterChip>
+            )}
           </div>
         )}
       </div>

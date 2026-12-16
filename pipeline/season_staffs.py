@@ -65,6 +65,7 @@ OUT = ROOT.parent / "data" / "season_staffs.json"
 
 FIRST_SEASON = 2010
 LAST_SEASON = 2025
+MAX_CONSECUTIVE_MISSES = 3  # seasons in a row without staff: stop walking back
 SPORT_SLUGS = ["football", "fball", "m-footbl", "fb"]
 
 # Fetch outcomes that mean the site does not want us: stop the program (its host).
@@ -83,6 +84,9 @@ PLAYER_LINK = re.compile(r"/roster/(?!coaches/|staff/|season/)[^/?#]+/\d+/?$|/pl
 # small-college staff pages list position coaches as "OL" or "DB".
 PLAYER_TITLE = re.compile(
     r"^(\d-\d{1,2}|\d{3}( lbs\.?)?|(R-|RS\s*)?(Fr|So|Jr|Sr|Gr)\.?|Freshman|Sophomore|Junior|Senior|Graduate|Redshirt.*)$", re.I)
+
+# Link text that names a page or a unit rather than a person ("About the AD", "Football Department").
+NOT_A_PERSON = re.compile(r"\b(about|department|staff|directory|athletics|football|coaches|roster|the ad)\b", re.I)
 
 _coach_link_lock = threading.Lock()
 
@@ -117,13 +121,17 @@ def parse_season_staff(html: str, base: str) -> list[dict]:
             crawl.COACH_LINK = saved
     out, seen = [], set()
     for s in parsed:
-        url, name, title = s["url"], (s["name"] or "").strip(), (s.get("title") or "").strip()
+        url = s["url"]
+        name = re.sub(r"\s+", " ", s["name"] or "").strip()
+        title = re.sub(r"\s+", " ", s.get("title") or "").strip()
         if PLAYER_LINK.search(urlparse(url).path):
             continue
         if title and PLAYER_TITLE.match(title):
             continue
-        if not name or len(name) > 60 or re.search(r"\d", name):
+        if not name or len(name) > 60 or re.search(r"\d", name) or NOT_A_PERSON.search(name):
             continue
+        if "/staff-directory/" in url and not title:
+            continue  # site chrome ("About the AD"), not a row of the staff list
         key = (name.lower(), title.lower())
         if key in seen:
             continue
@@ -243,9 +251,13 @@ def crawl_program(program: dict, staff_row: dict | None) -> dict:
         if FIRST_SEASON <= s <= LAST_SEASON and s not in by_season:
             by_season[s] = (lab, info)
     coaches_twin = True
-    twin_failures = 0
+    twin_failures = 0  # consecutive
+    misses = 0  # consecutive seasons with no staff, walking back from the newest
     try:
         for season in sorted(by_season, reverse=True):
+            if misses >= MAX_CONSECUTIVE_MISSES:
+                res["stopped_at"] = season  # older seasons of this site list no staff either
+                break
             lab, info = by_season[season]
             reasons = []
             for url in candidates_for(prefix, lab, info, coaches_twin):
@@ -258,16 +270,18 @@ def crawl_program(program: dict, staff_row: dict | None) -> dict:
                     ok = bool(staff) and page_says_season(html, final, lab)
                     if not ok:
                         reasons.append(f"{url}:{'no-staff-parsed' if not staff else 'not-season-page'}")
-                is_twin = info["kind"] == "sidearm" and "/coaches/" in url
-                if is_twin and not ok:
-                    twin_failures += 1
-                    if twin_failures >= 2 and not any("/coaches/" in s["url"] for s in res["seasons"]):
-                        coaches_twin = False  # this site has no /coaches/<year>: roster pages only
+                if info["kind"] == "sidearm" and "/coaches/" in url:
+                    twin_failures = 0 if ok else twin_failures + 1
+                    if twin_failures >= 2:
+                        coaches_twin = False  # no /coaches/<year> here (any more): roster pages only
                 if ok:
-                    res["seasons"].append({"program_id": program["id"], "season": season, "url": final, "staff": staff})
+                    res["seasons"].append({"program_id": program["id"], "season": season, "url": final,
+                                           "fetched": url, "staff": staff})
+                    misses = 0
                     break
             else:
                 res["failed_seasons"][str(season)] = reasons
+                misses += 1
     except Blocked as e:
         res["status"], res["blocked"] = "blocked-midway", str(e)
     flag_ignored_season(res, staff_row)
@@ -368,6 +382,26 @@ def run(programs: list[dict], staff: dict, budget: float, progress: dict, worker
     return "budget" if stop.is_set() else "complete"
 
 
+def reparse(progress: dict) -> int:
+    """Re-parse every kept season page from the disk cache (no network) with the current
+    parser, so parser fixes reach pages fetched by an earlier run. Returns pages changed."""
+    saved, crawl.CACHE_ONLY = crawl.CACHE_ONLY, True
+    changed = 0
+    try:
+        for r in progress.values():
+            for s in r["seasons"]:
+                status, final, html = crawl.fetch(s.get("fetched") or s["url"])
+                if status != 200 or not html:
+                    continue
+                staff = parse_season_staff(html, final)
+                if staff and staff != s["staff"]:
+                    s["staff"] = staff
+                    changed += 1
+    finally:
+        crawl.CACHE_ONLY = saved
+    return changed
+
+
 def build_output(progress: dict) -> list[dict]:
     rows = [{"program_id": s["program_id"], "season": s["season"], "url": s["url"], "staff": s["staff"]}
             for r in progress.values() for s in r["seasons"]]
@@ -424,6 +458,9 @@ def main(argv: list[str]) -> int:
         chosen = pilot_sample(programs, staff, a.n, PILOT_MUST) if a.cmd == "pilot" else programs
         ids = [p["id"] for p in chosen] if a.cmd == "pilot" else None
         print("outcome:", run(chosen, staff, a.budget, progress, a.workers))
+    if a.cmd == "write" and progress:
+        print(f"re-parsed from cache: {reparse(progress)} season pages changed")
+        save_progress(progress)
     if a.cmd != "report" and progress:
         rows = write_output(progress)
         print(f"wrote {OUT} ({len(rows)} program-seasons)")

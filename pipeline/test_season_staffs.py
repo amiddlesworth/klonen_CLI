@@ -87,6 +87,14 @@ def test_players_with_coach_like_markup_dropped():
     assert [r["name"] for r in rows] == ["Real Coach", "Line Coach"], rows
 
 
+def test_site_chrome_not_staff():
+    html = """<header><a href="/staff-directory/dr-wendy-snodgrass/64">About the AD</a></header>
+    <div class="card"><a href="/staff-directory/football-department/13">Football Department</a><span class="title">Coaches</span></div>
+    <div class="card"><a href="/sports/football/roster/coaches/jay-foster/3">Jay  Foster</a><span class="title">Head  Coach</span></div>"""
+    rows = S.parse_season_staff(html, "https://goteam.com/sports/football/coaches/2014")
+    assert [(r["name"], r["title"]) for r in rows] == [("Jay Foster", "Head Coach")], rows
+
+
 def test_wmt_and_nextgen_links():
     html = """<div><a href="/sports/m-footbl/roster/season/2019-20/staff/jane-doe">Jane Doe</a><span class="position">Head Coach</span></div>
     <div><a href="/sports/m-footbl/roster/season/2019-20/player/joe-player">Joe Player</a><span class="position">QB</span></div>
@@ -157,6 +165,18 @@ def test_not_season_page_rejected():
                                                             sidearm_roster("2026", [("Now Coach", "Head Coach")], []))
     res = with_fetch(r, lambda f: S.crawl_program(PROGRAM, LIVE))
     assert res["seasons"] == [] and "2019" in res["failed_seasons"], res
+
+
+def test_stops_after_consecutive_empty_seasons():
+    base = "https://goteam.com/sports/football"
+    drop = "".join(f'<option value="/sports/football/roster/{y}">{y}</option>' for y in range(2010, 2026))
+    r = {LIVE["url"]: "<html></html>", base + "/roster": f"<html><select>{drop}</select></html>",
+         base + "/coaches/2025": sidearm_coaches("2025", [("New Coach", "Head Coach")])}
+    res = with_fetch(r, lambda f: (S.crawl_program(PROGRAM, LIVE), f.calls))
+    res, calls = res
+    assert [s["season"] for s in res["seasons"]] == [2025]
+    assert sorted(res["failed_seasons"]) == ["2022", "2023", "2024"] and res["stopped_at"] == 2021, res
+    assert sum(1 for c in calls if "/coaches/20" in c) == 3, "twin dropped after two misses in a row"
 
 
 def test_blocked_stops_program():

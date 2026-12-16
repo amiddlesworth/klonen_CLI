@@ -17,6 +17,7 @@ import {
   undatedRoleCount,
 } from "@/components/profile/model";
 import type { ProfileViewer } from "@/components/profile/ProfileActions";
+import { HowConnectedCard } from "@/components/connections/HowConnectedCard";
 import { ProfileHeader } from "@/components/profile/ProfileHeader";
 import { AlsoViewedCard, CurrentProgramCard, ProfileBreadcrumb, SameTreeCard, sameTreeInferred } from "@/components/profile/RailCards";
 import { TreeCard } from "@/components/profile/TreeCard";
@@ -169,6 +170,7 @@ export default async function ProfilePage({ params }: Props) {
         hasRoles={rows.length > 0}
         edited={!!edits && (!!edits.about || !!edits.headline || edits.experienceEdited)}
       />
+      <HowConnectedCard person={{ id: person.id, slug: person.slug, fullName: person.fullName, firstName, isDemo: person.isDemo }} session={session} />
       {/* A demo candidate's About only repeats the Demo banner in the header, so it has none. */}
       {!person.isDemo && (
         <AboutCard

@@ -6,6 +6,11 @@ import { peopleCount, possessive } from "@/components/tree/copy";
 import { TreeDiagramCard, TreeEmptyCard, TreeListCard } from "@/components/tree/TreeCards";
 import { TreeBreadcrumb, TreeHeader } from "@/components/tree/TreeHeader";
 import { BRAND } from "@/lib/brand";
+import { NetworkCard } from "@/components/tree/network/NetworkCard";
+import { readNetworkOptions, type NetworkOptions } from "@/components/tree/network/url";
+import type { TreeView } from "@/components/tree/copy";
+import { getNetworkExplorer } from "@/lib/queries/connections";
+import { getDemoAccounts } from "@/lib/queries/shell";
 import { getTreeExplorer } from "@/lib/queries/tree";
 import { getSession } from "@/lib/session";
 import { absoluteUrl } from "@/lib/site";
@@ -13,12 +18,17 @@ import { absoluteUrl } from "@/lib/site";
 type Params = Promise<{ slug: string }>;
 type SearchParams = Promise<Record<string, string | string[] | undefined>>;
 
-type Options = { view: "diagram" | "list" | null; depth: 1 | 2; all: boolean };
+type Options = { view: TreeView | null; depth: 1 | 2; all: boolean; network: NetworkOptions };
 
 function readOptions(sp: Record<string, string | string[] | undefined>): Options {
   const one = (v: string | string[] | undefined) => (Array.isArray(v) ? v[0] : v);
   const view = one(sp.view);
-  return { view: view === "list" || view === "diagram" ? view : null, depth: one(sp.depth) === "2" ? 2 : 1, all: one(sp.all) === "1" };
+  return {
+    view: view === "list" || view === "diagram" || view === "network" ? view : null,
+    depth: one(sp.depth) === "2" ? 2 : 1,
+    all: one(sp.all) === "1",
+    network: readNetworkOptions(sp),
+  };
 }
 
 /** Phones (not tablets) get the list by default (DESIGN.md §8.8), so they don't download the hidden diagrams. */
@@ -67,10 +77,18 @@ export default async function TreePage({ params, searchParams }: { params: Param
   // The signed-in coach's own node is marked "you" (from the session, never hard-coded).
   const viewerId = session?.person?.id ?? null;
   // The view: what the URL says, at every width (?view=diagram on a phone scrolls and zooms the diagram).
-  // Without one, phones get the list and skip the diagram's markup; other devices get the diagram from md up
-  // and the list at phone widths.
+  // Without one, phones get the list and skip the network's markup; other devices get the network (the
+  // degree rings) from md up and the list at phone widths.
   const mode = options.view !== null ? "explicit" : isPhone(h.get("user-agent")) ? "phone" : "default";
-  const view = options.view ?? (mode === "phone" ? "list" : "diagram");
+  const view: TreeView = options.view ?? (mode === "phone" ? "list" : "network");
+  const network =
+    view === "network" && !empty
+      ? await Promise.all([
+          getNetworkExplorer(data.focal.id, session?.user.kind === "coach" ? viewerId : null, options.network),
+          session ? Promise.resolve(null) : getDemoAccounts().then((a) => a.find((x) => x.role === "coach") ?? null).catch(() => null),
+        ])
+      : null;
+  const coachViewer = session?.user.kind === "coach" && session.person ? { slug: session.person.slug, name: session.person.fullName } : null;
 
   return (
     <PageContainer breadcrumb={<TreeBreadcrumb data={data} />}>
@@ -79,9 +97,19 @@ export default async function TreePage({ params, searchParams }: { params: Param
         <TreeEmptyCard data={data} inviteHref={inviteHref(slug, data.focal.fullName)} />
       ) : (
         <>
-          {view === "diagram" && <TreeDiagramCard data={data} depth={options.depth} viewerId={viewerId} className={mode === "default" ? "max-md:hidden" : undefined} />}
+          {network && (
+            <NetworkCard
+              data={network[0]}
+              center={{ slug: data.focal.slug, name: data.focal.fullName, firstName: data.focal.firstName }}
+              viewer={coachViewer}
+              signedOut={!session}
+              coachDemo={network[1]}
+              className={mode === "default" ? "max-md:hidden" : undefined}
+            />
+          )}
+          {view === "diagram" && <TreeDiagramCard data={data} depth={options.depth} viewerId={viewerId} />}
           {(view === "list" || mode === "default") && (
-            <TreeListCard data={data} viewerId={viewerId} depth={options.depth} view={view} showAll={options.all} className={view === "diagram" ? "md:hidden" : undefined} />
+            <TreeListCard data={data} viewerId={viewerId} depth={options.depth} view={view} showAll={options.all} className={view !== "list" ? "md:hidden" : undefined} />
           )}
         </>
       )}

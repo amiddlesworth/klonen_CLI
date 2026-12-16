@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ChevronRight } from "lucide-react";
+import { WayInCard } from "@/components/connections/WayInCard";
 import { CurrentProgramCard } from "@/components/data/CurrentProgramCard";
 import { TwoColumnLayout } from "@/components/shell/Layouts";
 import { Icon } from "@/components/ui/Icon";
@@ -79,6 +80,7 @@ export default async function JobPage({ params }: PageProps) {
       }
       rail={
         <>
+          <WayInCard org={job.org} session={session} context="job" />
           <CurrentProgramCard org={job.org} counts={counts} title="Program" />
           <SimilarJobs jobs={similar} roleGroup={job.roleGroup} />
         </>

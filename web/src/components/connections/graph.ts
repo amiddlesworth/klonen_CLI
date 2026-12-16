@@ -191,17 +191,21 @@ export type TreeNode = {
 
 export type TreeCaps = { perDegree: number[]; perParent: number[] };
 
-/** Ring 1: up to 60 people; ring 2: 12 per ring-1 coach, 360 in all; ring 3: 8 per ring-2 coach, 600 in all. */
-export const DEFAULT_CAPS: TreeCaps = { perDegree: [1, 60, 360, 600], perParent: [60, 12, 8, 0] };
+/** Ring 1: up to 60 people; ring 2: 10 per ring-1 coach, 240 in all; ring 3: 6 per ring-2 coach, 360 in all. */
+export const DEFAULT_CAPS: TreeCaps = { perDegree: [1, 60, 240, 360], perParent: [60, 10, 6, 0] };
 
 /**
  * The explorer's tree: every person within reach of the centre once, hanging from the neighbour on their
  * strongest shortest path, siblings strongest first, trimmed by the caps (the strongest links stay). The
  * same rule as reachFrom with k = 1, so a route read off this tree is the route "Your way in" shows.
  */
-export function spanningTree(graph: Graph, root: string, opts: { maxHops?: number; caps?: TreeCaps } = {}): Map<string, TreeNode> {
+export function spanningTree(
+  graph: Graph,
+  root: string,
+  opts: { maxHops?: number; caps?: TreeCaps; reach?: Reach; include?: string[] } = {},
+): Map<string, TreeNode> {
   const caps = opts.caps ?? DEFAULT_CAPS;
-  const reach = reachFrom(graph, root, { maxHops: opts.maxHops ?? MAX_HOPS, k: 1 });
+  const reach = opts.reach?.source === root ? opts.reach : reachFrom(graph, root, { maxHops: opts.maxHops ?? MAX_HOPS, k: 1 });
   const all = new Map<string, TreeNode>();
   for (const [id, d] of reach.dist) {
     const p = reach.paths.get(id)?.[0];
@@ -239,6 +243,12 @@ export function spanningTree(graph: Graph, root: string, opts: { maxHops?: numbe
         }
       }
       if (!any) break;
+    }
+    // People the caller must show (a route's target and the people on the way) stay, past the caps.
+    for (const id of opts.include ?? []) {
+      let cur = all.get(id);
+      while (cur && cur.degree > d) cur = cur.parent ? all.get(cur.parent) : undefined;
+      if (cur && cur.degree === d && !next.includes(cur.id) && frontier.includes(cur.parent ?? "")) next.push(cur.id);
     }
     const keep = new Set(next);
     for (const pid of frontier) {

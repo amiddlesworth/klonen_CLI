@@ -7,7 +7,7 @@ import { TextLink } from "@/components/ui/TextLink";
 import { BRAND } from "@/lib/brand";
 import { cn } from "@/lib/cn";
 import type { TreeExplorer } from "@/lib/queries/tree";
-import { COVERAGE_NOTE, anyInferred, emptySecondLevel, listNames, peopleCount, possessive, treeFootnote, treeHref } from "./copy";
+import { COVERAGE_NOTE, anyInferred, emptySecondLevel, listNames, peopleCount, possessive, treeFootnote, treeHref, type TreeView } from "./copy";
 import { DiagramInteractions } from "./DiagramInteractions";
 import { buildDiagram } from "./diagramInput";
 import { layoutTree, toClientLayout } from "./layout";
@@ -114,7 +114,7 @@ export function TreeListCard({
   data: TreeExplorer;
   viewerId: string | null;
   depth: 1 | 2;
-  view: "diagram" | "list";
+  view: TreeView;
   showAll: boolean;
   className?: string;
 }) {

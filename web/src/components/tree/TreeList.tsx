@@ -9,7 +9,7 @@ import { Icon } from "@/components/ui/Icon";
 import { cn } from "@/lib/cn";
 import { titleShort } from "@/lib/format";
 import type { SecondLevelMember, TreeExplorer, TreeMember, TreePerson } from "@/lib/queries/tree";
-import { GROUP_LABEL, alsoVia, emptySecondLevel, possessive, rangeView, rowContext, treeHref, viaGroups, type ContextView, type GroupKey, type RangeView } from "./copy";
+import { GROUP_LABEL, alsoVia, emptySecondLevel, possessive, rangeView, rowContext, treeHref, viaGroups, type ContextView, type GroupKey, type RangeView, type TreeView } from "./copy";
 import { ContextText, RangeText } from "./TreeRange";
 
 type Row = { key: string; person: TreePerson; range: RangeView; context: ContextView | null };
@@ -28,7 +28,7 @@ const GRID: Record<Columns, string> = {
 
 const CONTEXT_ICON: Record<ContextView["kind"], LucideIcon> = { player: Flag, joined: Network, support: Info, at: Building2, also: Network };
 
-type TreeListProps = { data: TreeExplorer; viewerId: string | null; depth: 1 | 2; view: "diagram" | "list"; showAll: boolean };
+type TreeListProps = { data: TreeExplorer; viewerId: string | null; depth: 1 | 2; view: TreeView; showAll: boolean };
 
 /**
  * Every person in the tree, grouped exactly as the profile's tree card (DESIGN.md §8.4): Worked under

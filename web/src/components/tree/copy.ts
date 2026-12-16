@@ -276,13 +276,17 @@ export function anyInferred(data: TreeExplorer): boolean {
   return first || second;
 }
 
+/** The tree page's views: the network (degree rings, the default from md up), the layered diagram and the list. */
+export type TreeView = "network" | "diagram" | "list";
+
 /**
- * Tree explorer URL with its view, depth and "show all rows" parameters. The diagram is the default
- * view, except for phones (list), so `explicit` spells out view=diagram where the default would be the list.
+ * Tree explorer URL with its view, depth and "show all rows" parameters. The network is the default
+ * view, except for phones (list), so `explicit` spells out view=network where the default would be the
+ * list. The diagram and the list are always named.
  */
-export function treeHref(slug: string, opts: { view?: "diagram" | "list"; depth?: 1 | 2; all?: boolean; hash?: string; explicit?: boolean } = {}): string {
+export function treeHref(slug: string, opts: { view?: TreeView; depth?: 1 | 2; all?: boolean; hash?: string; explicit?: boolean } = {}): string {
   const q = new URLSearchParams();
-  if (opts.view === "list" || (opts.view === "diagram" && opts.explicit)) q.set("view", opts.view);
+  if (opts.view === "list" || opts.view === "diagram" || (opts.view === "network" && opts.explicit)) q.set("view", opts.view);
   if (opts.depth === 2) q.set("depth", "2");
   if (opts.all) q.set("all", "1");
   const qs = q.toString();
