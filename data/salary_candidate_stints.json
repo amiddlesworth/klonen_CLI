@@ -1235,6 +1235,53 @@
   ]
  },
  {
+  "personId": "p-drew-heitland",
+  "personName": "Drew Heitland",
+  "orgId": "ncaa-312",
+  "programId": "ncaa-312",
+  "employer": "UNIVERSITY OF IOWA",
+  "state": "IA",
+  "payrollName": "Drew M Heitland",
+  "nameMatch": "exact",
+  "startYear": 2022,
+  "endYear": 2024,
+  "titles": [
+   "ASSISTANT COACH"
+  ],
+  "football": false,
+  "basis": "extends_known_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2023,
+    "season": 2022,
+    "sourceId": "ia-salary-book",
+    "title": "ASSISTANT COACH",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2024,
+    "season": 2023,
+    "sourceId": "ia-salary-book",
+    "title": "ASSISTANT COACH",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2025,
+    "season": 2024,
+    "sourceId": "ia-salary-book",
+    "title": "ASSISTANT COACH",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
   "personId": "p-kammy-powell",
   "personName": "Kammy Powell",
   "orgId": "ncaa-312",
@@ -3453,6 +3500,214 @@
     "season": 2021,
     "sourceId": "ma-cthru",
     "title": "Head Football Coach",
+    "yearBasis": "calendar"
+   }
+  ]
+ },
+ {
+  "personId": "p-clay-helton",
+  "personName": "Clay Helton",
+  "orgId": "ncaa-253",
+  "programId": "ncaa-253",
+  "employer": "GEORGIA SOUTHERN UNIVERSITY",
+  "state": "GA",
+  "payrollName": "Clay C Helton",
+  "nameMatch": "exact",
+  "startYear": 2021,
+  "endYear": 2024,
+  "titles": [
+   "HEAD COACH"
+  ],
+  "football": false,
+  "basis": "extends_known_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://open.ga.gov/download.html",
+    "year": 2022,
+    "season": 2021,
+    "sourceId": "ga-open-georgia",
+    "title": "HEAD COACH",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://open.ga.gov/download.html",
+    "year": 2023,
+    "season": 2022,
+    "sourceId": "ga-open-georgia",
+    "title": "HEAD COACH",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://open.ga.gov/download.html",
+    "year": 2024,
+    "season": 2023,
+    "sourceId": "ga-open-georgia",
+    "title": "HEAD COACH",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://open.ga.gov/download.html",
+    "year": 2025,
+    "season": 2024,
+    "sourceId": "ga-open-georgia",
+    "title": "HEAD COACH",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-jeff-choate",
+  "personName": "Jeff Choate",
+  "orgId": "ncaa-754",
+  "programId": "ncaa-754",
+  "employer": "Washington State University",
+  "state": "WA",
+  "payrollName": "Jeffrey Phillip Choate",
+  "nameMatch": "nickname",
+  "startYear": 2012,
+  "endYear": 2012,
+  "titles": [
+   "FOOTBALL ASSISTANT"
+  ],
+  "football": true,
+  "basis": "no_bio_stint_at_employer",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://data.wa.gov/d/y3ds-rkew",
+    "year": 2012,
+    "season": 2012,
+    "sourceId": "wa-salaries-2010",
+    "title": "FOOTBALL ASSISTANT",
+    "yearBasis": "calendar"
+   }
+  ]
+ },
+ {
+  "personId": "p-jeff-choate",
+  "personName": "Jeff Choate",
+  "orgId": "ncaa-756",
+  "programId": "ncaa-756",
+  "employer": "University of Washington",
+  "state": "WA",
+  "payrollName": "Jeffrey P Choate",
+  "nameMatch": "nickname",
+  "startYear": 2013,
+  "endYear": 2013,
+  "titles": [
+   "ASSISTANT COACH-FOOTBALL"
+  ],
+  "football": true,
+  "basis": "no_bio_stint_at_employer",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://data.wa.gov/d/y3ds-rkew",
+    "year": 2013,
+    "season": 2013,
+    "sourceId": "wa-salaries-2010",
+    "title": "ASSISTANT COACH-FOOTBALL",
+    "yearBasis": "calendar"
+   }
+  ]
+ },
+ {
+  "personId": "p-todd-stepsis",
+  "personName": "Todd Stepsis",
+  "orgId": "ncaa-504",
+  "programId": "ncaa-504",
+  "employer": "UNIVERSITY OF NORTHERN IOWA",
+  "state": "IA",
+  "payrollName": "Todd Stepsis",
+  "nameMatch": "exact",
+  "startYear": 2024,
+  "endYear": 2024,
+  "titles": [
+   "HEAD ATHLETICS COACH"
+  ],
+  "football": false,
+  "basis": "extends_known_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2025,
+    "season": 2024,
+    "sourceId": "ia-salary-book",
+    "title": "HEAD ATHLETICS COACH",
+    "yearBasis": "fiscal"
+   }
+  ]
+ },
+ {
+  "personId": "p-ryan-day",
+  "personName": "Ryan Day",
+  "orgId": "ncaa-518",
+  "programId": "ncaa-518",
+  "employer": "The Ohio State University",
+  "state": "OH",
+  "payrollName": "Ryan Day",
+  "nameMatch": "exact",
+  "startYear": 2021,
+  "endYear": 2024,
+  "titles": [
+   "Head Coach-Major Sports"
+  ],
+  "football": true,
+  "basis": "extends_known_stint",
+  "flag": "from_public_record",
+  "sources": [
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2021-Earnings-Combined.xlsx",
+    "year": 2021,
+    "season": 2021,
+    "sourceId": "oh-osu-hr",
+    "title": "Head Coach-Major Sports",
+    "yearBasis": "calendar"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2022-Earnings-Combined.xlsx",
+    "year": 2022,
+    "season": 2022,
+    "sourceId": "oh-osu-hr",
+    "title": "Head Coach-Major Sports",
+    "yearBasis": "calendar"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2023-Earnings-Combined.xlsx",
+    "year": 2023,
+    "season": 2023,
+    "sourceId": "oh-osu-hr",
+    "title": "Head Coach-Major Sports",
+    "yearBasis": "calendar"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2024-Salaries-Combined.xlsx",
+    "year": 2024,
+    "season": 2024,
+    "sourceId": "oh-osu-hr",
+    "title": "Head Coach-Major Sports",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2024-Earnings-Combined.xlsx",
+    "year": 2024,
+    "season": 2024,
+    "sourceId": "oh-osu-hr",
+    "title": "Head Coach-Major Sports",
     "yearBasis": "calendar"
    }
   ]

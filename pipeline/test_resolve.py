@@ -6,7 +6,9 @@ title cleaning, semicolon splitting, yearsExplicit, spans and edge intervals, or
 (ties, renamed schools, guarded fuzzy matches, state hints), unmatched-org keys, org kinds,
 bio excerpts, public salary record matching and corroboration levels, crawl.py's robots/429 handling and header-aware staff parsing, and the residual-data
 fixes: superseded stints keep an unknown end (no invented continuous tenure), the Hendrix F10 edge,
-support-staff sports, role annotations and placeholders, and stable namesake slugs.
+support-staff sports, role annotations and placeholders, and stable namesake slugs; head-coach
+selection (named/endowed titles, name-only staff titles, staff-page-only head coaches, interim beside
+a head coach), next-season starts, and '/ coach' and placeholder role cleanup.
 """
 import json
 import sys
@@ -792,10 +794,161 @@ def test_salary_matching() -> list[str]:
     return errors
 
 
+# ------------------------------------------------------------------ head-coach selection fixes
+HC_TITLES = [  # (title, is the varsity head coach)
+    ("Moon Family Head Football Coach", True), ("Fish Family Head Coach of Football", True),
+    ("George A. Munger Head Coach", True), ("Thurmond Family ODU Head Football Coach", True),
+    ("Angelo M. Mazzone III UCLA Head Football Coach", True), ("Fred M. Kirby II '42 Head Football Coach", True),
+    ("Director of Athletics, Head Coach", True), ("Head Fooball Coach", True), ("Founding Head Coach", True),
+    ("Interim Head Coach", True), ("Head Football Coach (7th)", True),
+    ("Director of Head Football Coach Operations", False), ("Administrative Assistant / Head Coach", False),
+    ("Head Coach of Athletic Performance - Football", False), ("Head Coach Assistant / Recruiting Assistant", False),
+    ("Special Asst. to the HC / Video Coordinator", False), ("Director of Internal Operations & Head Coach Logistics", False),
+    ("Executive Director of Acquisition & Retention, Special Assistant to the Head Coach", False),
+    ("Head Coach of Defense/LB", False), ("Head Coach for Sports Performance", False),
+    ("Associate HC / Co-Defensive Coordinator / Defensive Line Coach", False), ("Specialist Head Coach", False),
+    ("Camp Head Coach", False), ("track and field head coach", False), ("Executive Assistant to the Head Coach", False),
+]
+
+
+def test_head_coach_titles() -> list[str]:
+    """Fix 1a: named and endowed head coach titles count, titles that only mention the head coach's
+    office do not; 'Associate HC' is a coordinator; 'Director of Football (head coach)' is the head coach."""
+    errors = [f"is_head_coach({t!r}) should be {w}" for t, w in HC_TITLES if R.is_head_coach(t) != w]
+    if classify("Associate HC / Co-Defensive Coordinator / Defensive Line Coach") != ("coordinator", "defense"):
+        errors.append(f"Associate HC is a coordinator: {classify('Associate HC / Co-Defensive Coordinator / Defensive Line Coach')}")
+    if classify("Bradford M. Freeman Director of Football (head coach)")[0] != "head_coach":
+        errors.append("a program's 'Director of Football' glossed as head coach is the head coach")
+    if classify("Director of Football Operations (head coach)")[0] == "head_coach":
+        errors.append("only 'Director of Football' itself takes the head-coach gloss")
+    # a title that names no job never overrides the bio's head-coach role
+    for t in ("E. Bronson Ingram Chair in Football", "Bradford M. Freeman Director of Football"):
+        cur = _row("Head Coach (E. Bronson Ingram Chair in Football)", 2021, None)
+        if R.title_names_job(t) or apply_staff_title(cur, t) or cur["roleGroup"] != "head_coach":
+            errors.append(f"{t!r} names no job; the bio's head coach role stands: {cur['role']!r} {cur['roleGroup']}")
+    if not R.title_names_job("Wide Receivers Coach") or not R.title_names_job("Director of Football Operations"):
+        errors.append("ordinary titles name a job")
+    hc, dc = _row("Head Coach", 2023, None), _row("Defensive Coordinator", 2021, None)
+    if choose_current([hc, dc], "prog", "E. Bronson Ingram Chair in Football", "p", None)[0] is not hc:
+        errors.append("a chair title does not steer the current stint away from the head coach role")
+    return errors
+
+
+def test_staff_title_fallback() -> list[str]:
+    """Fix 1b: roster-style staff pages put the name in the title cell; that is no title, so the extract's
+    current title (or the bio's current stint) gives it. A head coach whose bio was not extracted enters
+    from the staff page alone; nobody the page does not title head coach is added."""
+    errors = []
+    for t, n, w in [("Kirk Ferentz", "Kirk Ferentz", True), ("Alex Golesh Alex Golesh Twitter Opens in a new window", "Alex Golesh", True),
+                    ("Mark  Carney", "Mark Carney", True), ("Head Coach", "Mark Carney", False), ("", "Mark Carney", False),
+                    ("Carney Family Head Coach", "Mark Carney", False)]:
+        if R.title_is_name(t, n) != w:
+            errors.append(f"title_is_name({t!r}, {n!r}) should be {w}")
+    staff = [{"program_id": "ncaa-1", "url": "https://x/coaches", "staff": [
+        {"name": "Tony Trisciani", "title": "Head Coach", "url": "https://x/tony"},             # bio 403, no extract: added
+        {"name": "Ann Aide", "title": "Executive Assistant to the Head Coach", "url": "https://x/ann"},
+        {"name": "Kirk Ferentz", "title": "Kirk Ferentz", "url": "https://x/kirk"},             # no title on the page
+        {"name": "Pat Known", "title": "Head Coach", "url": "https://x/pat-2"}]},               # extract under another url
+        {"program_id": "ncaa-2", "url": "https://y/coaches", "staff": [
+            {"name": "Lee Elsewhere", "title": "Head Coach", "url": "https://y/lee"}]}]          # program without extracts
+    coaches = [{"name": "Pat Known", "program_id": "ncaa-1", "bio_url": "https://x/pat", "stints": []}]
+    reg = {"ncaa-1": {}, "ncaa-2": {}}
+    out = R.staff_only_head_coaches(staff, coaches, {"ncaa-1"}, reg, {"https://x/tony": {"status": 403, "program_id": "ncaa-1"}})
+    if [(c["name"], c["current_title"], c["_bio_status"], c["stints"]) for c in out] != [("Tony Trisciani", "Head Coach", 403, [])]:
+        errors.append(f"staff-page-only head coaches: {out}")
+    cur, staff_only = choose_current([], "ncaa-1", "Head Coach", "p-tony-trisciani", "https://x/tony")
+    if not staff_only or cur["roleGroup"] != "head_coach" or cur["startYear"] is not None or "staff page" not in (cur["evidence"] or ""):
+        errors.append(f"a staff-page-only head coach has an undated current stint from the page: {cur}")
+    return errors
+
+
+def test_interim_beside_head_coach() -> list[str]:
+    """Fix 1c: a staff page with a head coach and an interim head coach: the head coach counts; the
+    interim coach keeps the bio's job there, else the rest of the title, else 'other'."""
+    errors = []
+
+    def person(pid, title, role, rg, bio=None):
+        t = {"personId": pid, "orgId": "o", "role": role, "roleGroup": rg, "unit": None, "isCurrent": True, "_bio": bio}
+        return {"id": pid, "currentOrgId": "o", "currentTitle": title, "roleGroup": rg, "unit": None}, t
+    hc, t_hc = person("hc", "Head Football Coach", "Head Football Coach", "head_coach")
+    ellis, t_e = person("ellis", "Interim Head Football Coach", "Interim Head Football Coach", "head_coach",
+                        bio=("Defensive Coordinator / Defensive Backs", "coordinator", "defense"))
+    lb, t_lb = person("lb", "Interim Head Coach / Linebackers", "Interim Head Coach / Linebackers", "head_coach")
+    bare, t_b = person("bare", "Interim Head Coach", "Interim Head Coach", "head_coach")
+    changed = R.resolve_interim_head_coaches([hc, ellis, lb, bare], [t_hc, t_e, t_lb, t_b])
+    got = {p["id"]: (p["roleGroup"], p["unit"]) for p in (hc, ellis, lb, bare)}
+    want = {"hc": ("head_coach", None), "ellis": ("coordinator", "defense"), "lb": ("position_coach", "defense"), "bare": ("other", None)}
+    if got != want or t_e["role"] != "Defensive Coordinator / Defensive Backs" or ellis["currentTitle"] != "Interim Head Football Coach":
+        errors.append(f"interim beside head coach: {got} role={t_e['role']!r}")
+    if sorted(c["personId"] for c in changed) != ["bare", "ellis", "lb"] or {c["headCoach"] for c in changed} != {"hc"}:
+        errors.append(f"changes reported: {changed}")
+    # an interim head coach alone is the head coach; two permanent head coaches stay an exception
+    solo, t_s = person("solo", "Interim Head Coach", "Interim Head Coach", "head_coach")
+    a, t_a = person("a", "Head Coach", "Head Coach", "head_coach")
+    b, t_b2 = person("b", "Head Coach", "Head Coach", "head_coach")
+    for p, t in ((solo, t_s), (a, t_a), (b, t_b2)):
+        p["currentOrgId"] = t["orgId"] = "solo" if p is solo else "two"
+    if R.resolve_interim_head_coaches([solo, a, b], [t_s, t_a, t_b2]) or {solo["roleGroup"], a["roleGroup"], b["roleGroup"]} != {"head_coach"}:
+        errors.append("an interim head coach alone, or two head coaches, are left as they are")
+    return errors
+
+
+def test_next_season_starts() -> list[str]:
+    """Fix 2: a December hire for next season keeps its start (CURRENT_SEASON + 1) only when the evidence
+    states that year; it can be the current stint and covers no season yet (no edges)."""
+    errors = []
+    nxt = CURRENT_SEASON + 1
+    stated = {"role": "Offensive coordinator", "start_year": nxt, "end_year": None, "years_explicit": True,
+              "evidence": f"{nxt} Georgia Tech Offensive coordinator"}
+    if R.drop_unstated_future_start(stated) is not stated:
+        errors.append("a next-season start the evidence states is kept")
+    for ev, y in (("is entering his 1st season as the Head Coach", nxt), ("as the next head coach of the program", nxt),
+                  (f"named head coach for the {nxt + 1} season", nxt + 1)):
+        got = R.drop_unstated_future_start({"role": "Head Coach", "start_year": y, "end_year": None, "years_explicit": True, "evidence": ev})
+        if got["start_year"] is not None or got["years_explicit"]:
+            errors.append(f"an unstated or far-future start becomes unknown: {ev!r} -> {got['start_year']}")
+    prev = _row("Offensive coordinator/quarterbacks", CURRENT_SEASON, CURRENT_SEASON, org="toledo")
+    oc = _row("Offensive coordinator", nxt, None, evidence=stated["evidence"])
+    cur, staff_only = choose_current([prev, oc], "prog", "Offensive Coordinator", "p", None)
+    if cur is not oc or staff_only or oc["startYear"] != nxt:
+        errors.append(f"the next-season stint at the program is current: {cur}")
+    if span(oc) is not None:
+        errors.append(f"a stint starting next season covers no season yet: {span(oc)}")
+    hc = _t("hc", "prog", "head_coach", 2015, None, cur=True)
+    if [e for e in build_edges([hc, oc]) if "p" in (e["mentorId"], e["menteeId"])]:
+        errors.append("no edges before a next-season start")
+    return errors
+
+
+def test_role_artifacts() -> list[str]:
+    """Fix 3: 'player/coach' is a player-coach; 'X/Coach' is two jobs; a role that names no job is the
+    placeholder 'Coach' in group 'other' unless the source gives a side of the ball."""
+    errors = []
+    for raw, want in [("player/coach", "Player-coach"), ("graduate student player/coach", "Graduate student player-coach"),
+                      ("Player/Coach (secondary)", "Player-Coach (secondary)"), ("Event Coordinator/Coach", "Event Coordinator and Coach"),
+                      ("intern / coach", "Intern and coach"), ("Head Football Coach / coach", "Head Football Coach")]:
+        got = clean_role(raw)
+        if got != want:
+            errors.append(f"clean_role({raw!r}) = {got!r}, want {want!r}")
+    for raw in ("unspecified coaching role", "unknown coaching position", "coaching role"):
+        if classify(raw) != ("other", None):
+            errors.append(f"{raw!r} names no job: {classify(raw)}")
+    for raw, want in [("unspecified coaching role", ("Coach", "other", None)),
+                      ("not stated (defensive line)", ("Coach (defense)", "position_coach", "defense")),
+                      ("unspecified (offensive staff)", ("Coach (offense)", "position_coach", "offense"))]:
+        if clean_role(raw):
+            errors.append(f"{raw!r} cleans to a placeholder")
+        got = R.placeholder_role(raw, *classify(raw))
+        if got != want:
+            errors.append(f"placeholder_role({raw!r}) = {got}, want {want}")
+    return errors
+
+
 TESTS = [test_classify, test_sport, test_names, test_roles_and_titles, test_split, test_years_explicit, test_spans_and_edges,
          test_superseded_stints, test_f10_hendrix, test_staff_title, test_slugs,
          test_org_matching, test_unmatched_keys, test_org_kinds, test_bio_excerpt, test_crawl_politeness, test_parse_staff,
-         test_salary_matching]
+         test_salary_matching, test_head_coach_titles, test_staff_title_fallback, test_interim_beside_head_coach,
+         test_next_season_starts, test_role_artifacts]
 
 
 def main() -> int:

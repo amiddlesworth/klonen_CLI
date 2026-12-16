@@ -5,7 +5,9 @@ resolve.py's internals:
   - every staffed program has exactly one current varsity head coach, or is listed in
     stats.json head_coach_exceptions with a reason
   - no self edges; no duplicate person names within a program
-  - no stint with endYear < startYear or a year after the current season
+  - no stint with endYear < startYear or a year after the current season, except an open stint
+    that starts the next season when its evidence states that year (a December hire for next
+    season: '2027 Georgia Tech Offensive coordinator'); such a stint covers no season yet
   - every edge season is covered by both people's football stints at that org (no edge
     between non-overlapping spans); worked_under only while the mentor was head coach
     and the mentee was on staff; never both edge kinds for one pair, org and season;
@@ -96,6 +98,8 @@ def load(name: str):
 
 def span(t: dict, season: int) -> tuple[int, int] | None:
     s, e = t["startYear"], t["endYear"]
+    if s is not None and s > season:
+        return None  # starts next season: no season on staff yet
     if t["isCurrent"]:
         return (season if s is None else min(s, season)), season
     if s is None and e is None:
@@ -148,7 +152,8 @@ def main() -> int:
         s, e = t["startYear"], t["endYear"]
         if s is not None and e is not None and e < s:
             fail("no stint with end < start", (t["personId"], t["orgId"], s, e))
-        if (s is not None and s > season) or (e is not None and e > season):
+        next_season_hire = s == season + 1 and e is None and str(s) in (t.get("evidence") or "")
+        if (s is not None and s > season and not next_season_hire) or (e is not None and e > season):
             fail(f"no stint after {season}", (t["personId"], t["orgId"], s, e))
         if t["isCurrent"]:
             current[t["personId"]].append(t)

@@ -36,6 +36,21 @@ Rules this file enforces (see pipeline/audits/audit1_pipeline_findings.json):
     person's program (title match breaks ties); concurrent roles the title names
     stay open; superseded ones keep the source's end year, which is unknown (None)
     when the source gives none: never an invented end the season before.
+    A start in the next season stays only when the evidence states that year (a
+    December hire for next season); it covers no season yet. An unstated future
+    start ('entering his first season') becomes unknown (drop_unstated_future_start).
+  - Head coaches: staff-page titles that are only the person's name (roster-style
+    pages) are no title; the extract's current title, else the bio's current stint,
+    names the job. Named chairs ('George A. Munger Head Coach') and dual titles
+    ('Director of Athletics, Head Coach') are head coaches; titles that only name
+    the office ('Director of Head Football Coach Operations', 'Administrative
+    Assistant / Head Coach', 'Head Coach of Athletic Performance') are not. A title
+    that names no job ('E. Bronson Ingram Chair in Football') never overrides the
+    bio's role. A head coach the staff page names whose bio was not extracted enters
+    from the staff page alone (staff_only_head_coaches). An interim head coach listed
+    beside a head coach keeps the bio's job there; the head coach counts
+    (resolve_interim_head_coaches). Programs still without exactly one are listed in
+    stats.json head_coach_exceptions with a cause.
   - Slugs (assign_slugs): bare when the name is unique; every namesake gets a
     program suffix; pinned slugs (the demo account) never change.
   - Tree edges: per-season sets, one row per contiguous interval, worked_under
@@ -285,16 +300,23 @@ ST = r"special teams|kicker|punter|kicking|\bst coordinator|\bspecialists?\b|lon
 SUPPORT = (r"strength|conditioning|performance|operations|\bops\b|director of|equipment|video|\bfilm|athletic train|manager|"
            r"personnel|recruiting|administrative|nutrition|creative|social media|chaplain|academic|athletic director|"
            r"athletics director|\bad\b|consultant|advis[eo]r|chief of staff|turf|facilit")
-HC_PHRASE = re.compile(r"\bhead (football )?coach\b|\bhc\b")
+HC_PHRASE = re.compile(r"\bhead (foo?t?ball )?coach\b|\bhc\b")  # 'Head Fooball Coach' (a staff-page typo) too
 # Qualifiers that make a "head coach" phrase something other than the varsity football head coach
 HC_NOT = re.compile(
-    r"\b(assistant|associate|asst\.?|assoc\.?|deputy|vice)[\s-]+head\b"
-    r"|\b(to|for|under|with) (the )?head (football )?coach"
+    r"\b(assistant|associate|asst\.?|assoc\.?|deputy|vice)[\s-]+(head|hc\b)"
+    r"|\b(to|for|under|with) (the )?(head (football )?coach|hc\b)"
     r"|\bj\.?v\.?\d*\b|\b(junior varsity|freshmen|freshman|frosh|sophomore|middle school|junior high|youth|grade|b-team|scout team|reserve|developmental|futures)\b"
     r"|\b(flag|touch|7v7|women'?s|girls)\b"
     r"|\binterim\b.*\bfor\b.*\b(games?|weeks?|contests?)\b|\bfor (one|two|three|four|five|six|\d+) (games?|weeks?)\b"
     r"|\b(likely|probably|presumably)\b"
+    # the phrase names someone else's job: 'Head Coach Assistant', 'Director of Head Football Coach Operations',
+    # 'Head Coach of Athletic Performance', 'Head Coach of Defense' ('Head Coach of Football' is the head coach)
+    r"|\b(head (football )?coach|hc)(['\u2019]s)?\s+(assistant|asst\b|operations|ops\b|logistics|administration|relations|liaison|"
+    r"support|office|affairs|communications|initiatives|projects|(of|for) (?!(the )?football\b))"
 )
+# An assistant's title that also names the head coach is an assistant to the head coach:
+# 'Administrative Assistant / Head Coach', 'Executive Assistant, Head Coach'.
+HC_ASSISTANT = re.compile(r"\b(administrative|executive|admin\.?|office|personal|special)\s+(assistant|asst\b)")
 LEVEL_QUAL = re.compile(r"\bj\.?v\.?\d*\b|\b(junior varsity|freshmen|freshman|frosh|sophomore|middle school|junior high|youth|grade)\b")
 # Words that may stand right before "head coach" in a varsity head coach's title; any other
 # word qualifies it into a different job ("Specialist Head Coach", "Futures Head Coach").
@@ -310,7 +332,7 @@ COORD = re.compile(
     r"\b(offensive|defensive|special teams|run(ning)?( game)?|pass(ing)?( game)?)\s*coordinator"
     r"|\bco-?(offensive|defensive)?[\s-]*coordinator"
     r"|\b(oc|dc|stc|co-?oc|co-?dc)\b"
-    r"|\b(assistant|associate|asst\.?|assoc\.?)[\s-]+head (football )?coach"
+    r"|\b(assistant|associate|asst\.?|assoc\.?)[\s-]+(head (football )?coach|hc\b)"
 )
 NON_UNIT_COORD = re.compile(r"\b(video|recruiting|academic|camp|community|social media|operations|equipment|travel|personnel|on-campus|game day|instant replay)\b")
 GA = re.compile(r"graduate assistant|\bga\b|\bg\.a\.|analyst|quality control|\bqc\b|\bintern\b|internship|student assistant|student coach|volunteer|\bfellow\b")
@@ -396,28 +418,48 @@ def current_title_note(role: str) -> str | None:
 # A role that names no job at all: 'Coach', 'Staff', 'Staff member', 'Coaching staff (under X)',
 # 'unspecified'. Kept as roleGroup 'other' (never upgraded to a position coach).
 PLACEHOLDER_ONLY = re.compile(
-    r"^(?:(?:football|coaching|team|program)\s+)*"
+    r"^(?:(?:unspecified|unknown|unnamed|undisclosed|unstated)\s+)?(?:(?:football|coaching|team|program)\s+)*"
     r"(?:coach(?:ing)?|staff(?:\s+member)?|member|role|position|unspecified|unknown|not stated|(?:role|position|title) not stated|n/?a)"
     r"(?:\s+(?:role|position|staff|member))?(?:\s+under\s+.+)?$",
     re.I,
 )
 
 
+# Words that may not stand in a named chair before "head coach" ('George A. Munger Head Coach',
+# 'Thurmond Family ODU Head Football Coach'): any job or program word makes it a different job
+# ('Specialist Head Coach', 'Camp Head Coach', 'Director of Head Football Coach Operations').
+NAMED_CHAIR_BAD = re.compile(
+    r"\b(camp|club|clinic|all-?star|bowl|showcase|games?|league|tournament|intramural|summer|spring|position|unit|"
+    r"kicking|skills?|school|prep|academy|team|program|sprint|arena|indoor|8-man|six-man|of|for|to|in|at)\b")
+
+
+def _named_chair(before: str) -> bool:
+    """The words before 'head coach' are a donor or chair name (no job or program word)."""
+    words = re.findall(r"[a-z&]+", before)
+    return bool(words) and not ROLE_WORDS.search(before) and not NAMED_CHAIR_BAD.search(before) \
+        and not OTHER_SPORT.search(before) and not LEVEL_QUAL.search(before)
+
+
 def is_head_coach(role: str) -> bool:
     """Varsity football head coach. The phrase must sit in the title itself, not in a
     parenthetical note, and not be qualified (assistant/associate head coach, JV,
-    freshman, flag football, 'to the head coach', 'interim for two games')."""
-    r = (role or "").lower()
+    freshman, flag football, 'to the head coach', 'Head Coach Assistant', 'interim for two games').
+    Named chairs count ('Fish Family Head Coach of Football', 'George A. Munger Head Coach'), and so
+    does a dual title ('Director of Athletics, Head Coach'); an assistant's title that also names the
+    head coach ('Administrative Assistant / Head Coach') does not."""
+    r = (role or "").lower().replace("\xa0", " ")
     if re.search(r"flag football|touch football|women'?s (tackle )?football|women'?s flag", r):
         return False  # a different football program
+    if HC_ASSISTANT.search(_outside_parens(r)):
+        return False
     for seg in _top_level_split(r):
         out = _outside_parens(seg)
         m = HC_PHRASE.search(out)
         if not m or HC_NOT.search(out):
             continue
-        before = re.findall(r"[a-z&]+", out[: m.start()].replace("co-", "co "))
-        explicit = re.search(r"head football coach|head coach of football", out)  # named chairs: "Fish Family Head Coach of Football"
-        if before and before[-1] not in HC_PRECEDING_OK and not explicit:
+        lead = re.split(r"[,\u2022\u00b7:]", out[: m.start()])[-1]  # 'Director of Athletics, Head Coach'
+        before = re.findall(r"[a-z&]+", lead.replace("co-", "co "))
+        if before and before[-1] not in HC_PRECEDING_OK and not _named_chair(lead):
             continue
         if LEVEL_QUAL.search(_paren_text(seg)) or re.search(r"\bfor (one|two|three|four|five|six|\d+) (games?|weeks?)", _paren_text(seg)):
             continue
@@ -453,6 +495,9 @@ def classify(role: str, as_player: bool = False) -> tuple[str, str | None]:
     if re.search(OFF, r2) and not re.search(r"defens", r2):
         unit = "offense"
     if is_head_coach(r):
+        return "head_coach", None
+    if re.search(r"\((?:the )?head (?:football )?coach\)", r) and re.search(r"\bdirector of football$", _outside_parens(r).strip()):
+        # 'Bradford M. Freeman Director of Football (head coach)': the program's name for its head coach
         return "head_coach", None
     core = _outside_parens(r2).strip(" .,;:-–")
     if (not core or PLACEHOLDER_ONLY.match(core)) and not unit and not (
@@ -541,11 +586,45 @@ def clean_role(raw: str | None) -> str:
     s = _tidy(s)
     if re.search(r"coach", re.sub(r"[/|]\s*coach\.?\s*$", "", s, flags=re.I), re.I):
         s = re.sub(r"\s*[/|]\s*coach\.?\s*$", "", s, flags=re.I)  # 'Head Football Coach / coach'
+    # 'player/coach' is one job (a player-coach); 'Event Coordinator/Coach' is two jobs held together
+    s = re.sub(r"\b(player)\s*[/|]\s*(coach)\b", r"\1-\2", s, flags=re.I)
+    s = re.sub(r"\s*[/|]\s*(coach)\.?\s*$", r" and \1", s, flags=re.I)
     s = re.sub(r",\s*(?=/)", " ", s)
     s = _tidy(re.sub(r"\s*,\s*$", "", s))
     if not s or PLACEHOLDER_ROLE.match(s):
         return ""
     return s[0].upper() + s[1:] if s[0].islower() else s
+
+
+UNIT_LABEL = {"offense": "offense", "defense": "defense", "special_teams": "special teams", "staff": "staff"}
+
+
+SOCIAL_NOISE = re.compile(r"\b(?:twitter|instagram|facebook|linkedin|x|opens? in (?:a )?new (?:window|tab)|email|e mail)\b")
+
+
+def title_is_name(title: str | None, name: str | None) -> bool:
+    """A staff-page 'title' that is only the person's name (WMT roster staff pages: 'Kirk Ferentz'),
+    possibly repeated with social-link text ('Alex Golesh Alex Golesh Twitter Opens in a new window')."""
+    t = re.sub(r"[^a-z0-9]+", " ", (title or "").lower()).strip()
+    n = re.sub(r"[^a-z0-9]+", " ", (name or "").lower()).strip()
+    if not t or not n:
+        return False
+    if t == n:
+        return True
+    return t.startswith(n) and not re.sub(r"\s+", " ", SOCIAL_NOISE.sub(" ", t.replace(n, " "))).strip()
+
+
+def title_names_job(title: str | None) -> bool:
+    """A staff-page title that names a job. A named chair alone ('E. Bronson Ingram Chair in Football')
+    or 'Director of Football' (the head coach's title at some programs) names none, so it never
+    contradicts the bio's own current role."""
+    t = re.sub(r"\s+", " ", (title or "").strip())
+    return bool(t) and classify(t, False)[0] != "other" and not re.search(r"\bdirector of football$", t, re.I)
+
+
+def is_interim_title(title: str | None) -> bool:
+    """An interim (or acting) head coach title."""
+    return bool(re.search(r"\b(interim|acting)\b[^/|;]*\b(head (football )?coach|hc)\b", (title or "").lower()))
 
 
 def clean_title(raw: str | None) -> str:
@@ -1122,6 +1201,8 @@ def span(t: dict) -> tuple[int, int] | None:
     """Seasons a tenure covers. Being on the current staff page means the current season even
     when the start year is unknown; a past stint with only one year covers that year."""
     s, e = t.get("startYear"), t.get("endYear")
+    if s is not None and s > CURRENT_SEASON:
+        return None  # starts next season (a hire announced for it): no season on staff yet
     if t.get("isCurrent"):
         s = CURRENT_SEASON if s is None else min(s, CURRENT_SEASON)
         return s, CURRENT_SEASON
@@ -1282,12 +1363,14 @@ def choose_current(rows: list[dict], prog_id: str, title: str, pid: str, url: st
     states; when the source gives none, its end stays unknown (None): we never invent continuous tenure
     up to the season before the current role, so its span is only its known season(s).
     Without an open bio stint, the staff page alone gives an undated current stint."""
+    # a start in the next season is kept only where the evidence states that year (a December hire
+    # for next season: '2027 Georgia Tech Offensive coordinator'); main() drops unstated future starts
     open_rows = [r for r in rows if r["orgId"] == prog_id and not r["asPlayer"] and r["sport"] == "football"
                  and r["roleGroup"] != "other" and r["endYear"] in (None, CURRENT_SEASON)
-                 and (r["startYear"] is None or r["startYear"] <= CURRENT_SEASON)]
+                 and (r["startYear"] is None or r["startYear"] <= CURRENT_SEASON + 1)]
     if not open_rows:  # e.g. only 'Staff (role not stated)': still listed on the staff page
         open_rows = [r for r in rows if r["orgId"] == prog_id and not r["asPlayer"] and r["sport"] == "football"
-                     and r["endYear"] in (None, CURRENT_SEASON) and (r["startYear"] is None or r["startYear"] <= CURRENT_SEASON)]
+                     and r["endYear"] in (None, CURRENT_SEASON) and (r["startYear"] is None or r["startYear"] <= CURRENT_SEASON + 1)]
     if not open_rows:
         g, u = classify(title, False)
         current = {"personId": pid, "orgId": prog_id, "role": title or "Coach", "roleGroup": g, "unit": u,
@@ -1297,8 +1380,9 @@ def choose_current(rows: list[dict], prog_id: str, title: str, pid: str, url: st
         rows.append(current)
         return current, True
     title_is_hc = is_head_coach(title)
+    judge = bool(title) and (title_is_hc or title_names_job(title))
     current = max(open_rows, key=lambda r: (
-        (r["roleGroup"] == "head_coach") == title_is_hc if title else True,  # agrees with the staff page on head coach
+        (r["roleGroup"] == "head_coach") == title_is_hc if judge else True,  # agrees with the staff page on head coach
         _title_overlap(r["role"], title) >= 0.5,  # names the current title
         r["startYear"] is not None, r["startYear"] or 0, _title_overlap(r["role"], title),
         len(_title_tokens(r["role"]) & _title_tokens(title))))
@@ -1335,7 +1419,7 @@ def apply_staff_title(current: dict, title: str) -> list[str]:
         if g != "other" and (g, u) != (current["roleGroup"], current["unit"]):
             current["role"], current["roleGroup"], current["unit"] = title, g, u
             reasons.append("noted")
-    hc_conflict = is_head_coach(title) != (current["roleGroup"] == "head_coach")
+    hc_conflict = is_head_coach(title) != (current["roleGroup"] == "head_coach") and (is_head_coach(title) or title_names_job(title))
     placeholder = current["roleGroup"] == "other" and classify(title, False)[0] != "other"
     if hc_conflict or placeholder:
         current["role"] = title
@@ -1704,6 +1788,88 @@ def salary_org_ids(observations: list[dict], reg_by_id: dict[str, dict], orgs: d
     return out
 
 
+def staff_only_head_coaches(staff_rows: list[dict], coaches: list[dict], extract_progs: set[str],
+                            reg_by_id: dict[str, dict], bios: dict[str, dict]) -> list[dict]:
+    """Head coaches a staff page names whose bio page was not extracted (blocked with 403, or never
+    fetched): the staff page is the source, so they enter as staff-page-only coach objects (name and
+    current title, no career). Only head coaches: the program's head coach anchors its tree; other
+    unextracted staff stay out as before. Never one the staff page does not title head coach, and
+    never a second object for a coach the program's extracts already hold (same name)."""
+    seen = {c.get("bio_url") for c in coaches}
+    known = {(bios.get(c.get("bio_url"), {}).get("program_id") or c.get("program_id"), parse_name(c["name"])["slug"]) for c in coaches}
+    out = []
+    for r in staff_rows:
+        if r["program_id"] not in extract_progs or r["program_id"] not in reg_by_id:
+            continue
+        for st in r["staff"]:
+            t = clean_title(st.get("title") or "")
+            if st.get("url") in seen or title_is_name(t, st.get("name")) or not is_head_coach(t) or EXCLUDE_TITLES.search(t):
+                continue
+            key = (r["program_id"], parse_name(st["name"])["slug"])
+            if key in known:
+                continue
+            known.add(key)
+            seen.add(st.get("url"))
+            b = bios.get(st.get("url"))
+            out.append({"name": st["name"], "bio_url": st.get("url"), "program_id": r["program_id"], "current_title": t,
+                        "stints": [], "bio_quality": "none", "_staff_only": True,
+                        "_bio_status": b.get("status") if b else "not fetched"})
+    return out
+
+
+def drop_unstated_future_start(stint: dict) -> dict:
+    """A start after the current season stays only when it is the next season and the evidence states
+    that year (a December hire for next season: '2027 Georgia Tech Offensive coordinator'). Otherwise
+    ('entering his first season', 'the next head coach') when it starts is not in the source: unknown."""
+    fy = stint.get("start_year")
+    if fy and fy > CURRENT_SEASON and not (fy == CURRENT_SEASON + 1 and evidence_has_year(stint.get("evidence"), fy)):
+        return dict(stint, start_year=None, years_explicit=False)
+    return stint
+
+
+def placeholder_role(raw: str | None, g: str, u: str | None) -> tuple[str, str, str | None]:
+    """(role, roleGroup, unit) for a stint whose source names no job ('unspecified coaching role',
+    'not stated (defensive line)'): the placeholder 'Coach' keeps only the side of the ball the source
+    gives, if any ('Coach (defense)', a position coach); with none it is 'other'."""
+    if u:
+        return f"Coach ({UNIT_LABEL[u]})", g, u
+    return "Coach", "other", None
+
+
+def resolve_interim_head_coaches(people: list[dict], tenures: list[dict]) -> list[dict]:
+    """When a staff page lists a head coach and an interim head coach, the head coach (the permanent
+    title) is the program's current head coach. The interim coach's current stint keeps the job the
+    coach's own bio gives there (Rhodes: 'Defensive Coordinator / ...'); without one, the rest of the
+    staff title ('Interim Head Coach / Linebackers'); without that it names no job we classify
+    ('other'). The person's currentTitle still shows the staff-page title. Returns what changed."""
+    cur_by_pid = {t["personId"]: t for t in tenures if t["isCurrent"]}
+    by_prog = defaultdict(list)
+    for p in people:
+        by_prog[p["currentOrgId"]].append(p)
+    changed = []
+    for oid, ppl in by_prog.items():
+        hcs = [p for p in ppl if p["roleGroup"] == "head_coach"]
+        if len(hcs) < 2:
+            continue
+        interim = [p for p in hcs if is_interim_title(p["currentTitle"]) or is_interim_title(cur_by_pid[p["id"]]["role"])]
+        permanent = [p for p in hcs if p not in interim]
+        if len(permanent) != 1 or not interim:
+            continue
+        for p in interim:
+            cur = cur_by_pid[p["id"]]
+            bio = cur.get("_bio")
+            if bio and bio[1] not in ("head_coach", "other"):
+                cur["role"], cur["roleGroup"], cur["unit"] = bio
+            else:
+                rest = " / ".join(x for x in _top_level_split(p["currentTitle"] or "") if not is_head_coach(x))
+                g, u = classify(rest, False) if rest else ("other", None)
+                cur["roleGroup"], cur["unit"] = (g, u) if g != "head_coach" else ("other", None)
+            p["roleGroup"], p["unit"] = cur["roleGroup"], cur["unit"]
+            changed.append({"personId": p["id"], "programId": oid, "title": p["currentTitle"], "role": cur["role"],
+                            "roleGroup": cur["roleGroup"], "headCoach": permanent[0]["id"]})
+    return changed
+
+
 # ------------------------------------------------------------------ main
 def main(extract_dir: Path, out_dir: Path | None = None, salary_file: Path | None = None) -> dict:
     out_dir = out_dir or DATA
@@ -1738,11 +1904,22 @@ def main(extract_dir: Path, out_dir: Path | None = None, salary_file: Path | Non
     if duplicate_urls:
         print(f"warning: {len(duplicate_urls)} duplicate coach objects for one bio_url were skipped: {duplicate_urls[:5]}", file=sys.stderr)
 
+    extract_progs = {f.stem for f in extract_dir.glob("*.json")}
+    added = staff_only_head_coaches(staff_rows, coaches, extract_progs, reg_by_id, bios)
+    seen_urls |= {c["bio_url"] for c in added}
+    coaches += added
+    stats_extra["head_coaches_from_staff_page_only"] = len(added)
+
     excluded = 0
     records = []
     for c in coaches:
         url = c.get("bio_url")
-        title = clean_title(staff_title.get(url) or c.get("current_title") or "")
+        staff_t = staff_title.get(url) or ""
+        if staff_t and title_is_name(staff_t, c.get("name")):
+            staff_t = ""  # roster-style staff pages put the name in the title cell: the page gives no title
+            stats_extra["staff_title_is_name"] += 1
+        ct = c.get("current_title") or ""
+        title = clean_title(staff_t or ("" if title_is_name(ct, c.get("name")) else ct))
         if EXCLUDE_TITLES.search(title) or c.get("exclude"):
             excluded += 1
             continue
@@ -1807,6 +1984,10 @@ def main(extract_dir: Path, out_dir: Path | None = None, salary_file: Path | Non
         for s in c.get("stints", []):
             if not s.get("org"):
                 continue
+            s2 = drop_unstated_future_start(s)
+            if s2 is not s:
+                stats_extra["future_start_year_not_in_evidence"] += 1
+                s = s2
             if not s.get("as_player") and PLAYER_ROLE.match(s.get("role") or ""):
                 s = dict(s, as_player=True)
             for part in split_stint(s):
@@ -1906,6 +2087,8 @@ def main(extract_dir: Path, out_dir: Path | None = None, salary_file: Path | Non
                 g, u = "other", None  # kept, but never a football role, edge or head coach
             else:
                 g, u = classify(role_raw, False)
+                if not clean_role(s.get("role") or ""):
+                    role, g, u = placeholder_role(role_raw, g, u)
             ye = years_explicit(s)
             if bool(s.get("years_explicit")) and not ye:
                 stats_extra["years_explicit_downgraded"] += 1
@@ -1921,6 +2104,7 @@ def main(extract_dir: Path, out_dir: Path | None = None, salary_file: Path | Non
         if staff_only:
             stats_extra["current_from_staff_page_only"] += 1
             current["sources"] = [staff_src]
+        current["_bio"] = (current["role"], current["roleGroup"], current["unit"]) if current["_fromBio"] else None
         if title and is_head_coach(title) != (current["roleGroup"] == "head_coach"):
             hc_title_conflicts.append({"personId": pid, "title": title, "currentRole": current["role"], "roleGroup": current["roleGroup"]})
         for reason in apply_staff_title(current, title):
@@ -1929,6 +2113,11 @@ def main(extract_dir: Path, out_dir: Path | None = None, salary_file: Path | Non
         if current["_fromBio"] and ((prog["id"], url) in staff_listed or any((prog["id"], u) in staff_listed for u in c.get("merged_urls") or [])):
             current["verified"] = True
             add_source(current, staff_src)
+        if not title and current["_fromBio"]:
+            # the staff page gives no title (blank, or only the name) and the extract has no current
+            # title: the bio's own current-role stint names the job
+            title = current["role"]
+            stats_extra["current_title_from_bio_stint"] += 1
         rows.sort(key=lambda r: (not r["isCurrent"], -(r["startYear"] or 0)))
         for i, r in enumerate(rows):
             r["sortOrder"] = i
@@ -1936,10 +2125,14 @@ def main(extract_dir: Path, out_dir: Path | None = None, salary_file: Path | Non
             "id": pid, "slug": slug, "fullName": nm["fullName"], "firstName": nm["firstName"], "lastName": nm["lastName"],
             "currentOrgId": prog["id"], "currentTitle": title or None, "roleGroup": current["roleGroup"], "unit": current["unit"],
             "almaMater": c.get("alma_mater"), "hometown": None, "about": None,
-            "bioExcerpt": bio_excerpt(ROOT / bios[url]["file"], nm["firstName"], nm["lastName"]) if url in bios else None,
-            "bioQuality": c.get("bio_quality"), "sourceUrl": url, "claimed": False, "isDemo": False,
+            "bioExcerpt": bio_excerpt(ROOT / bios[url]["file"], nm["firstName"], nm["lastName"]) if url in bios and bios[url].get("chars") else None,
+            "bioQuality": c.get("bio_quality"), "claimed": False, "isDemo": False,
+            "sourceUrl": (staff_page_url.get(prog["id"]) or url) if c.get("_staff_only") else url,
         })
         tenures += rows
+
+    # ------------------------------------------------------------ interim head coach next to a head coach
+    interim_demoted = resolve_interim_head_coaches(people, tenures)
 
     # ------------------------------------------------------------ cross-bio corroboration
     # A stint is also verified when another coach's evidence at the same org, in overlapping
@@ -1984,6 +2177,7 @@ def main(extract_dir: Path, out_dir: Path | None = None, salary_file: Path | Non
                         add_source(a, {"type": "other_bio", "url": b["sourceUrl"]})
     for t in tenures:
         t.pop("_fromBio", None)
+        t.pop("_bio", None)
 
     # ------------------------------------------------------------ public salary records
     observations = load_salary_observations(salary_file)
@@ -2009,6 +2203,12 @@ def main(extract_dir: Path, out_dir: Path | None = None, salary_file: Path | Non
     staffed = defaultdict(list)
     for p in people:
         staffed[p["currentOrgId"]].append(p)
+    pid_by_url = {}
+    for c, slug in zip(people_src, slugs):
+        for u in [c.get("bio_url")] + list(c.get("merged_urls") or []):
+            pid_by_url[u] = "p-" + slug
+    person_by_id = {p["id"]: p for p in people}
+    staff_by_prog = {r["program_id"]: r for r in staff_rows}
     exceptions = []
     for oid, ppl in sorted(staffed.items()):
         hcs = [p for p in ppl if p["roleGroup"] == "head_coach"]
@@ -2016,12 +2216,36 @@ def main(extract_dir: Path, out_dir: Path | None = None, salary_file: Path | Non
             continue
         if not hcs:
             near = [p["currentTitle"] for p in ppl if p["currentTitle"] and re.search(r"head (football )?coach", p["currentTitle"], re.I)]
-            reason = ("no varsity head coach on the staff page" + (f"; head-coach-like titles that are not the varsity head coach: {near}" if near else ""))
+            page = staff_by_prog.get(oid) or {"staff": []}
+            listed = [st for st in page["staff"] if is_head_coach(clean_title(st.get("title") or ""))]
+            moved = [(st, person_by_id.get(pid_by_url.get(st.get("url")))) for st in listed]
+            moved = [(st, q) for st, q in moved if q and q["currentOrgId"] != oid]
+            names_only = page["staff"] and all(title_is_name(st.get("title"), st.get("name")) or not (st.get("title") or "").strip()
+                                               for st in page["staff"])
+            if moved:
+                cause = "head_coach_current_elsewhere"
+                reason = ("the staff page's head coach has a later current role elsewhere per the coach's bio: "
+                          + "; ".join(f"{q['fullName']} ({st.get('title')} here; now {q['currentTitle']} at {idx.orgs[q['currentOrgId']]['name']})"
+                                      for st, q in moved))
+            elif listed:
+                cause = "head_coach_not_extracted"
+                reason = "the staff page's head coach was not extracted: " + "; ".join(st["name"] for st in listed)
+            elif names_only:
+                cause = "staff_page_gives_no_titles"
+                reason = "the staff page gives no titles and no coach's own bio names a current head coach role"
+            else:
+                cause = "head_coach_not_on_parsed_staff_page"
+                reason = "no varsity head coach on the parsed staff page"
+            if near:
+                reason += f"; head-coach-like titles that are not the varsity head coach: {near}"
         elif any(re.search(r"\bco-?head\b", (p["currentTitle"] or "") + " " + next((t["role"] for t in tenures if t["personId"] == p["id"] and t["isCurrent"]), ""), re.I) for p in hcs):
+            cause = "co_head_coaches"
             reason = "co-head coaches: " + "; ".join(f"{p['fullName']} ({p['currentTitle']})" for p in hcs)
         else:
+            cause = "staff_page_lists_more_than_one_head_coach"
             reason = "staff page lists more than one head coach: " + "; ".join(f"{p['fullName']} ({p['currentTitle']})" for p in hcs)
-        exceptions.append({"programId": oid, "program": idx.orgs[oid]["name"], "headCoaches": [p["id"] for p in hcs], "count": len(hcs), "reason": reason})
+        exceptions.append({"programId": oid, "program": idx.orgs[oid]["name"], "headCoaches": [p["id"] for p in hcs], "count": len(hcs),
+                           "cause": cause, "reason": reason})
 
     # ------------------------------------------------------------ write
     used_orgs = {t["orgId"] for t in tenures} | {p["currentOrgId"] for p in people}
@@ -2054,7 +2278,9 @@ def main(extract_dir: Path, out_dir: Path | None = None, salary_file: Path | Non
         "role_groups_people": dict(Counter(p["roleGroup"] for p in people)),
         "programs_with_one_current_head_coach": sum(1 for oid, ppl in staffed.items() if sum(p["roleGroup"] == "head_coach" for p in ppl) == 1),
         "head_coach_exceptions": exceptions,
+        "head_coach_exceptions_by_cause": dict(Counter(x["cause"] for x in exceptions)),
         "staff_title_vs_bio_head_coach_conflicts": hc_title_conflicts,
+        "interim_head_coach_beside_head_coach": interim_demoted,
         "duplicate_bio_objects_skipped": len(duplicate_urls),
         **dict(stats_extra),
         "verified_tenures": sum(1 for t in tenures if t["verified"]),

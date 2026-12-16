@@ -32679,7 +32679,7 @@
  {
   "personId": "p-chris-snyder",
   "orgId": "org-baden-bruins-vienna-austria",
-  "role": "Player / coach",
+  "role": "Player-coach",
   "roleGroup": "player",
   "unit": null,
   "sport": "football",
@@ -50366,9 +50366,9 @@
  {
   "personId": "p-corey-fipps",
   "orgId": "naia-pikeville",
-  "role": "Director of Athletics, Head Coach",
-  "roleGroup": "support",
-  "unit": "staff",
+  "role": "Head Football Coach",
+  "roleGroup": "head_coach",
+  "unit": null,
   "sport": "football",
   "startYear": 2021,
   "endYear": null,
@@ -62050,42 +62050,22 @@
   "isCurrent": true,
   "asPlayer": false,
   "yearsExplicit": false,
-  "evidence": "Listed on the current staff page as Head Coach",
+  "evidence": "Jay Bright is entering his 1 st season as the Head Coach at University of the Cumberlands",
   "sourceUrl": "https://cumberlandspatriots.com/sports/football/roster/coaches/jay-bright/2042",
-  "verified": false,
+  "verified": true,
   "sortOrder": 0,
   "sources": [
+   {
+    "type": "bio",
+    "url": "https://cumberlandspatriots.com/sports/football/roster/coaches/jay-bright/2042"
+   },
    {
     "type": "staff_page",
     "url": "https://cumberlandspatriots.com/sports/football/coaches",
     "year": 2026
    }
   ],
-  "corroboration": "single_source"
- },
- {
-  "personId": "p-jay-bright",
-  "orgId": "naia-the-cumberlands",
-  "role": "Head Coach",
-  "roleGroup": "head_coach",
-  "unit": null,
-  "sport": "football",
-  "startYear": 2027,
-  "endYear": null,
-  "isCurrent": false,
-  "asPlayer": false,
-  "yearsExplicit": false,
-  "evidence": "Jay Bright is entering his 1 st season as the Head Coach at University of the Cumberlands",
-  "sourceUrl": "https://cumberlandspatriots.com/sports/football/roster/coaches/jay-bright/2042",
-  "verified": false,
-  "sortOrder": 1,
-  "sources": [
-   {
-    "type": "bio",
-    "url": "https://cumberlandspatriots.com/sports/football/roster/coaches/jay-bright/2042"
-   }
-  ],
-  "corroboration": "single_source"
+  "corroboration": "multi_source"
  },
  {
   "personId": "p-jay-bright",
@@ -62102,7 +62082,7 @@
   "evidence": "2025-2026: Assistant Head Coach I Offensive Coordinator",
   "sourceUrl": "https://cumberlandspatriots.com/sports/football/roster/coaches/jay-bright/2042",
   "verified": false,
-  "sortOrder": 2,
+  "sortOrder": 1,
   "sources": [
    {
     "type": "bio",
@@ -62126,7 +62106,7 @@
   "evidence": "Lindsey Wilson College: Assistant Coach (2025-present)",
   "sourceUrl": "https://cumberlandspatriots.com/sports/football/roster/coaches/jay-bright/2042",
   "verified": false,
-  "sortOrder": 3,
+  "sortOrder": 2,
   "sources": [
    {
     "type": "bio",
@@ -62150,7 +62130,7 @@
   "evidence": "Bethel University (TN): Offensive Coordinator (2022-24)",
   "sourceUrl": "https://cumberlandspatriots.com/sports/football/roster/coaches/jay-bright/2042",
   "verified": false,
-  "sortOrder": 4,
+  "sortOrder": 3,
   "sources": [
    {
     "type": "bio",
@@ -62174,7 +62154,7 @@
   "evidence": "Bright comes to Lindsey Wilson after four seasons at Bethel (Tenn.)",
   "sourceUrl": "https://cumberlandspatriots.com/sports/football/roster/coaches/jay-bright/2042",
   "verified": false,
-  "sortOrder": 5,
+  "sortOrder": 4,
   "sources": [
    {
     "type": "bio",
@@ -62198,7 +62178,7 @@
   "evidence": "2020-2024: Offensive Coordinator | Quarterbacks",
   "sourceUrl": "https://cumberlandspatriots.com/sports/football/roster/coaches/jay-bright/2042",
   "verified": false,
-  "sortOrder": 6,
+  "sortOrder": 5,
   "sources": [
    {
     "type": "bio",
@@ -62222,7 +62202,7 @@
   "evidence": "He served as Cumberlands' offensive coordinator and quarterbacks coach from 2018-20",
   "sourceUrl": "https://cumberlandspatriots.com/sports/football/roster/coaches/jay-bright/2042",
   "verified": false,
-  "sortOrder": 7,
+  "sortOrder": 6,
   "sources": [
    {
     "type": "bio",
@@ -62246,7 +62226,7 @@
   "evidence": "University of the Cumberlands: Offensive Coordinator (2018-20)",
   "sourceUrl": "https://cumberlandspatriots.com/sports/football/roster/coaches/jay-bright/2042",
   "verified": false,
-  "sortOrder": 8,
+  "sortOrder": 7,
   "sources": [
    {
     "type": "bio",
@@ -62270,7 +62250,7 @@
   "evidence": "2016-2017: Assistant Coach | Wide Receivers",
   "sourceUrl": "https://cumberlandspatriots.com/sports/football/roster/coaches/jay-bright/2042",
   "verified": false,
-  "sortOrder": 9,
+  "sortOrder": 8,
   "sources": [
    {
     "type": "bio",
@@ -62294,7 +62274,7 @@
   "evidence": "2014-2015: Assistant Coach | Quarterbacks",
   "sourceUrl": "https://cumberlandspatriots.com/sports/football/roster/coaches/jay-bright/2042",
   "verified": false,
-  "sortOrder": 10,
+  "sortOrder": 9,
   "sources": [
    {
     "type": "bio",
@@ -62318,7 +62298,7 @@
   "evidence": "Bright also coached at Mississippi College from 2014-17, first as quarterbacks coach and then as wide receivers coach.",
   "sourceUrl": "https://cumberlandspatriots.com/sports/football/roster/coaches/jay-bright/2042",
   "verified": false,
-  "sortOrder": 11,
+  "sortOrder": 10,
   "sources": [
    {
     "type": "bio",
@@ -62342,7 +62322,7 @@
   "evidence": "beginning his collegiate coaching career as the Patriots' quarterbacks coach in 2013",
   "sourceUrl": "https://cumberlandspatriots.com/sports/football/roster/coaches/jay-bright/2042",
   "verified": false,
-  "sortOrder": 12,
+  "sortOrder": 11,
   "sources": [
    {
     "type": "bio",
@@ -62366,7 +62346,7 @@
   "evidence": "University of the Cumberlands: Quarterbacks Coach (2013)",
   "sourceUrl": "https://cumberlandspatriots.com/sports/football/roster/coaches/jay-bright/2042",
   "verified": false,
-  "sortOrder": 13,
+  "sortOrder": 12,
   "sources": [
    {
     "type": "bio",
@@ -62390,7 +62370,7 @@
   "evidence": "Bright enjoyed a decorated playing career as a quarterback for the Patriots",
   "sourceUrl": "https://cumberlandspatriots.com/sports/football/roster/coaches/jay-bright/2042",
   "verified": false,
-  "sortOrder": 14,
+  "sortOrder": 13,
   "sources": [
    {
     "type": "bio",
@@ -62414,7 +62394,7 @@
   "evidence": "earned All Mid-South Conference honorable mention honors three times as a quarterback",
   "sourceUrl": "https://cumberlandspatriots.com/sports/football/roster/coaches/jay-bright/2042",
   "verified": false,
-  "sortOrder": 15,
+  "sortOrder": 14,
   "sources": [
    {
     "type": "bio",
@@ -80585,7 +80565,7 @@
  {
   "personId": "p-baer-hunter",
   "orgId": "ncaa-31",
-  "role": "Coach",
+  "role": "Coach (offense)",
   "roleGroup": "position_coach",
   "unit": "offense",
   "sport": "football",
@@ -146006,7 +145986,7 @@
  {
   "personId": "p-steve-tu-ikolovatu",
   "orgId": "juco-snow",
-  "role": "Coach",
+  "role": "Coach (defense)",
   "roleGroup": "position_coach",
   "unit": "defense",
   "sport": "football",
@@ -170244,16 +170224,16 @@
  {
   "personId": "p-nic-cardwell",
   "orgId": "ncaa-140",
-  "role": "Co-Offensive Coordinator",
-  "roleGroup": "coordinator",
-  "unit": "offense",
+  "role": "Interim Head Coach",
+  "roleGroup": "head_coach",
+  "unit": null,
   "sport": "football",
   "startYear": 2026,
   "endYear": null,
   "isCurrent": true,
   "asPlayer": false,
-  "yearsExplicit": false,
-  "evidence": "his first as co-offensive coordinator",
+  "yearsExplicit": true,
+  "evidence": "named Cincinnati’s interim head football coach on Nov",
   "sourceUrl": "https://gobearcats.com/sports/football/roster/season/2026/staff/nic-cardwell",
   "verified": true,
   "sortOrder": 0,
@@ -170273,16 +170253,16 @@
  {
   "personId": "p-nic-cardwell",
   "orgId": "ncaa-140",
-  "role": "Interim Head Coach",
-  "roleGroup": "head_coach",
-  "unit": null,
+  "role": "Co-Offensive Coordinator",
+  "roleGroup": "coordinator",
+  "unit": "offense",
   "sport": "football",
   "startYear": 2026,
-  "endYear": null,
+  "endYear": 2026,
   "isCurrent": false,
   "asPlayer": false,
-  "yearsExplicit": true,
-  "evidence": "named Cincinnati’s interim head football coach on Nov",
+  "yearsExplicit": false,
+  "evidence": "his first as co-offensive coordinator",
   "sourceUrl": "https://gobearcats.com/sports/football/roster/season/2026/staff/nic-cardwell",
   "verified": false,
   "sortOrder": 1,
@@ -190345,51 +190325,31 @@
  {
   "personId": "p-drew-thatcher",
   "orgId": "ncaa-1445",
-  "role": "Head Football Coach",
-  "roleGroup": "head_coach",
-  "unit": null,
-  "sport": "football",
-  "startYear": null,
-  "endYear": null,
-  "isCurrent": true,
-  "asPlayer": false,
-  "yearsExplicit": false,
-  "evidence": "Listed on the current staff page as Head Football Coach",
-  "sourceUrl": "https://wnmumustangs.com/sports/football/roster/coaches/drew-thatcher/2120",
-  "verified": false,
-  "sortOrder": 0,
-  "sources": [
-   {
-    "type": "staff_page",
-    "url": "https://wnmumustangs.com/sports/football/coaches",
-    "year": 2026
-   }
-  ],
-  "corroboration": "single_source"
- },
- {
-  "personId": "p-drew-thatcher",
-  "orgId": "ncaa-1445",
   "role": "Head Coach",
   "roleGroup": "head_coach",
   "unit": null,
   "sport": "football",
   "startYear": 2027,
   "endYear": null,
-  "isCurrent": false,
+  "isCurrent": true,
   "asPlayer": false,
   "yearsExplicit": true,
   "evidence": "begin his first season as head coach during the 2027 football season",
   "sourceUrl": "https://wnmumustangs.com/sports/football/roster/coaches/drew-thatcher/2120",
-  "verified": false,
-  "sortOrder": 1,
+  "verified": true,
+  "sortOrder": 0,
   "sources": [
    {
     "type": "bio",
     "url": "https://wnmumustangs.com/sports/football/roster/coaches/drew-thatcher/2120"
+   },
+   {
+    "type": "staff_page",
+    "url": "https://wnmumustangs.com/sports/football/coaches",
+    "year": 2026
    }
   ],
-  "corroboration": "single_source"
+  "corroboration": "multi_source"
  },
  {
   "personId": "p-drew-thatcher",
@@ -190406,7 +190366,7 @@
   "evidence": "offensive coordinator and quarterbacks coach at New Mexico Highlands from 2024–26",
   "sourceUrl": "https://wnmumustangs.com/sports/football/roster/coaches/drew-thatcher/2120",
   "verified": false,
-  "sortOrder": 2,
+  "sortOrder": 1,
   "sources": [
    {
     "type": "bio",
@@ -190430,7 +190390,7 @@
   "evidence": "A former New Mexico State wide receiver",
   "sourceUrl": "https://wnmumustangs.com/sports/football/roster/coaches/drew-thatcher/2120",
   "verified": false,
-  "sortOrder": 3,
+  "sortOrder": 2,
   "sources": [
    {
     "type": "bio",
@@ -190454,7 +190414,7 @@
   "evidence": "Thatcher has coached at New Mexico Highlands, Army West Point",
   "sourceUrl": "https://wnmumustangs.com/sports/football/roster/coaches/drew-thatcher/2120",
   "verified": false,
-  "sortOrder": 4,
+  "sortOrder": 3,
   "sources": [
    {
     "type": "bio",
@@ -190478,7 +190438,7 @@
   "evidence": "Thatcher has coached at New Mexico Highlands, Army West Point",
   "sourceUrl": "https://wnmumustangs.com/sports/football/roster/coaches/drew-thatcher/2120",
   "verified": false,
-  "sortOrder": 5,
+  "sortOrder": 4,
   "sources": [
    {
     "type": "bio",
@@ -190502,7 +190462,7 @@
   "evidence": "the University of Nebraska at Kearney, New Mexico Military Institute and New Mexico State University",
   "sourceUrl": "https://wnmumustangs.com/sports/football/roster/coaches/drew-thatcher/2120",
   "verified": false,
-  "sortOrder": 6,
+  "sortOrder": 5,
   "sources": [
    {
     "type": "bio",
@@ -190526,7 +190486,7 @@
   "evidence": "the University of Nebraska at Kearney, New Mexico Military Institute and New Mexico State University",
   "sourceUrl": "https://wnmumustangs.com/sports/football/roster/coaches/drew-thatcher/2120",
   "verified": false,
-  "sortOrder": 7,
+  "sortOrder": 6,
   "sources": [
    {
     "type": "bio",
@@ -195766,8 +195726,8 @@
  {
   "personId": "p-dabo-swinney",
   "orgId": "ncaa-147",
-  "role": "Dabo Swinney",
-  "roleGroup": "other",
+  "role": "Head Coach",
+  "roleGroup": "head_coach",
   "unit": null,
   "sport": "football",
   "startYear": 2008,
@@ -240052,7 +240012,7 @@
  {
   "personId": "p-larry-williams-florida-a-m",
   "orgId": "org-tallahassee-thunder-afl2",
-  "role": "Player / Coach (Secondary)",
+  "role": "Player-Coach (Secondary)",
   "roleGroup": "player",
   "unit": null,
   "sport": "football",
@@ -255387,51 +255347,31 @@
  {
   "personId": "p-cris-reisert",
   "orgId": "ncaa-255",
-  "role": "Offensive Coordinator",
-  "roleGroup": "coordinator",
-  "unit": "offense",
-  "sport": "football",
-  "startYear": null,
-  "endYear": null,
-  "isCurrent": true,
-  "asPlayer": false,
-  "yearsExplicit": false,
-  "evidence": "Listed on the current staff page as Offensive Coordinator",
-  "sourceUrl": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/cris-reisert",
-  "verified": false,
-  "sortOrder": 0,
-  "sources": [
-   {
-    "type": "staff_page",
-    "url": "https://ramblinwreck.com/sports/m-footbl/roster",
-    "year": 2026
-   }
-  ],
-  "corroboration": "single_source"
- },
- {
-  "personId": "p-cris-reisert",
-  "orgId": "ncaa-255",
   "role": "Offensive coordinator",
   "roleGroup": "coordinator",
   "unit": "offense",
   "sport": "football",
   "startYear": 2027,
   "endYear": null,
-  "isCurrent": false,
+  "isCurrent": true,
   "asPlayer": false,
   "yearsExplicit": true,
   "evidence": "2027 Georgia Tech Offensive coordinator",
   "sourceUrl": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/cris-reisert",
-  "verified": false,
-  "sortOrder": 1,
+  "verified": true,
+  "sortOrder": 0,
   "sources": [
    {
     "type": "bio",
     "url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/cris-reisert"
+   },
+   {
+    "type": "staff_page",
+    "url": "https://ramblinwreck.com/sports/m-footbl/roster",
+    "year": 2026
    }
   ],
-  "corroboration": "single_source"
+  "corroboration": "multi_source"
  },
  {
   "personId": "p-cris-reisert",
@@ -255448,7 +255388,7 @@
   "evidence": "2026 Toledo Offensive coordinator/quarterbacks",
   "sourceUrl": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/cris-reisert",
   "verified": false,
-  "sortOrder": 2,
+  "sortOrder": 1,
   "sources": [
    {
     "type": "bio",
@@ -255472,7 +255412,7 @@
   "evidence": "2024-25 Gardner-Webb Head coach",
   "sourceUrl": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/cris-reisert",
   "verified": false,
-  "sortOrder": 3,
+  "sortOrder": 2,
   "sources": [
    {
     "type": "bio",
@@ -255496,7 +255436,7 @@
   "evidence": "2019-23 Tiffin Head coach",
   "sourceUrl": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/cris-reisert",
   "verified": false,
-  "sortOrder": 4,
+  "sortOrder": 3,
   "sources": [
    {
     "type": "bio",
@@ -255520,7 +255460,7 @@
   "evidence": "2017-18 Ohio Dominican Offensive coordinator/quarterbacks",
   "sourceUrl": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/cris-reisert",
   "verified": false,
-  "sortOrder": 5,
+  "sortOrder": 4,
   "sources": [
    {
     "type": "bio",
@@ -255544,7 +255484,7 @@
   "evidence": "2014-16 Elon Tight ends",
   "sourceUrl": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/cris-reisert",
   "verified": false,
-  "sortOrder": 6,
+  "sortOrder": 5,
   "sources": [
    {
     "type": "bio",
@@ -255568,7 +255508,7 @@
   "evidence": "2013 Ball State Graduate assistant",
   "sourceUrl": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/cris-reisert",
   "verified": false,
-  "sortOrder": 7,
+  "sortOrder": 6,
   "sources": [
    {
     "type": "bio",
@@ -255592,7 +255532,7 @@
   "evidence": "2011-12 Ohio Dominican Wide Receivers",
   "sourceUrl": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/cris-reisert",
   "verified": false,
-  "sortOrder": 8,
+  "sortOrder": 7,
   "sources": [
    {
     "type": "bio",
@@ -255616,7 +255556,7 @@
   "evidence": "2010 Ohio Dominican Quarterbacks",
   "sourceUrl": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/cris-reisert",
   "verified": false,
-  "sortOrder": 9,
+  "sortOrder": 8,
   "sources": [
    {
     "type": "bio",
@@ -255640,7 +255580,7 @@
   "evidence": "2009 Ohio Dominican Graduate assistant",
   "sourceUrl": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/cris-reisert",
   "verified": false,
-  "sortOrder": 10,
+  "sortOrder": 9,
   "sources": [
    {
     "type": "bio",
@@ -255664,7 +255604,7 @@
   "evidence": "2005-08 Ohio Dominican (QB)",
   "sourceUrl": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/cris-reisert",
   "verified": false,
-  "sortOrder": 11,
+  "sortOrder": 10,
   "sources": [
    {
     "type": "bio",
@@ -255688,36 +255628,11 @@
   "evidence": "Archbishop Moeller H.S. in Cincinnati, where he played quarterback",
   "sourceUrl": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/cris-reisert",
   "verified": false,
-  "sortOrder": 12,
+  "sortOrder": 11,
   "sources": [
    {
     "type": "bio",
     "url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/cris-reisert"
-   }
-  ],
-  "corroboration": "single_source"
- },
- {
-  "personId": "p-jordon-hankins",
-  "orgId": "ncaa-255",
-  "role": "Defensive Coordinator",
-  "roleGroup": "coordinator",
-  "unit": "defense",
-  "sport": "football",
-  "startYear": null,
-  "endYear": null,
-  "isCurrent": true,
-  "asPlayer": false,
-  "yearsExplicit": false,
-  "evidence": "Listed on the current staff page as Defensive Coordinator",
-  "sourceUrl": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/jordon-hankins",
-  "verified": false,
-  "sortOrder": 0,
-  "sources": [
-   {
-    "type": "staff_page",
-    "url": "https://ramblinwreck.com/sports/m-footbl/roster",
-    "year": 2026
    }
   ],
   "corroboration": "single_source"
@@ -255731,20 +255646,25 @@
   "sport": "football",
   "startYear": 2027,
   "endYear": null,
-  "isCurrent": false,
+  "isCurrent": true,
   "asPlayer": false,
   "yearsExplicit": true,
   "evidence": "2027 Georgia Tech Defensive coordinator",
   "sourceUrl": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/jordon-hankins",
-  "verified": false,
-  "sortOrder": 1,
+  "verified": true,
+  "sortOrder": 0,
   "sources": [
    {
     "type": "bio",
     "url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/jordon-hankins"
+   },
+   {
+    "type": "staff_page",
+    "url": "https://ramblinwreck.com/sports/m-footbl/roster",
+    "year": 2026
    }
   ],
-  "corroboration": "single_source"
+  "corroboration": "multi_source"
  },
  {
   "personId": "p-jordon-hankins",
@@ -255761,7 +255681,7 @@
   "evidence": "2026 East Carolina Defensive coordinator, linebackers",
   "sourceUrl": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/jordon-hankins",
   "verified": false,
-  "sortOrder": 2,
+  "sortOrder": 1,
   "sources": [
    {
     "type": "bio",
@@ -255785,7 +255705,7 @@
   "evidence": "2024-25 Memphis Defensive coordinator, linebackers",
   "sourceUrl": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/jordon-hankins",
   "verified": false,
-  "sortOrder": 3,
+  "sortOrder": 2,
   "sources": [
    {
     "type": "bio",
@@ -255809,7 +255729,7 @@
   "evidence": "2021-23 Memphis Linebackers, assistant special teams coordinator",
   "sourceUrl": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/jordon-hankins",
   "verified": false,
-  "sortOrder": 4,
+  "sortOrder": 3,
   "sources": [
    {
     "type": "bio",
@@ -255833,7 +255753,7 @@
   "evidence": "2020 Marshall Linebackers, special teams coordinator",
   "sourceUrl": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/jordon-hankins",
   "verified": false,
-  "sortOrder": 5,
+  "sortOrder": 4,
   "sources": [
    {
     "type": "bio",
@@ -255857,7 +255777,7 @@
   "evidence": "2017-19 UT Martin Associate head coach, defensive coordinator, linebackers",
   "sourceUrl": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/jordon-hankins",
   "verified": false,
-  "sortOrder": 6,
+  "sortOrder": 5,
   "sources": [
    {
     "type": "bio",
@@ -255881,7 +255801,7 @@
   "evidence": "2016 UT Martin Linebackers",
   "sourceUrl": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/jordon-hankins",
   "verified": false,
-  "sortOrder": 7,
+  "sortOrder": 6,
   "sources": [
    {
     "type": "bio",
@@ -255905,7 +255825,7 @@
   "evidence": "2015 UT Martin Linebackers, special teams coordinator",
   "sourceUrl": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/jordon-hankins",
   "verified": false,
-  "sortOrder": 8,
+  "sortOrder": 7,
   "sources": [
    {
     "type": "bio",
@@ -255929,7 +255849,7 @@
   "evidence": "2013-14 UT Martin Linebackers, strength and conditioning",
   "sourceUrl": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/jordon-hankins",
   "verified": false,
-  "sortOrder": 9,
+  "sortOrder": 8,
   "sources": [
    {
     "type": "bio",
@@ -255953,7 +255873,7 @@
   "evidence": "2010-12 UT Martin Running backs, strength and conditioning",
   "sourceUrl": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/jordon-hankins",
   "verified": false,
-  "sortOrder": 10,
+  "sortOrder": 9,
   "sources": [
    {
     "type": "bio",
@@ -255977,7 +255897,7 @@
   "evidence": "2006-09 Riverdale (Tenn.) H.S. Assistant coach, head strength and conditioning coach",
   "sourceUrl": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/jordon-hankins",
   "verified": false,
-  "sortOrder": 11,
+  "sortOrder": 10,
   "sources": [
    {
     "type": "bio",
@@ -256001,7 +255921,7 @@
   "evidence": "2001-03 UT Martin (LB)",
   "sourceUrl": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/jordon-hankins",
   "verified": false,
-  "sortOrder": 12,
+  "sortOrder": 11,
   "sources": [
    {
     "type": "bio",
@@ -256025,7 +255945,7 @@
   "evidence": "all-state honoree in both football and baseball at Lewis County H.S.",
   "sourceUrl": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/jordon-hankins",
   "verified": false,
-  "sortOrder": 13,
+  "sortOrder": 12,
   "sources": [
    {
     "type": "bio",
@@ -261472,8 +261392,8 @@
   "personId": "p-ginny-thompson",
   "orgId": "ncaa-255",
   "role": "Director of Head Football Coach Operations",
-  "roleGroup": "head_coach",
-  "unit": null,
+  "roleGroup": "support",
+  "unit": "staff",
   "sport": "football",
   "startYear": null,
   "endYear": null,
@@ -284791,30 +284711,6 @@
  {
   "personId": "p-paul-browning",
   "orgId": "ncaa-2720",
-  "role": "Head Football Coach",
-  "roleGroup": "head_coach",
-  "unit": null,
-  "sport": "football",
-  "startYear": 2027,
-  "endYear": null,
-  "isCurrent": false,
-  "asPlayer": false,
-  "yearsExplicit": false,
-  "evidence": "as the next head coach of the CSU Pueblo football program",
-  "sourceUrl": "https://gothunderwolves.com/sports/football/roster/coaches/paul-browning/687",
-  "verified": false,
-  "sortOrder": 1,
-  "sources": [
-   {
-    "type": "bio",
-    "url": "https://gothunderwolves.com/sports/football/roster/coaches/paul-browning/687"
-   }
-  ],
-  "corroboration": "single_source"
- },
- {
-  "personId": "p-paul-browning",
-  "orgId": "ncaa-2720",
   "role": "Volunteer Assistant (receivers)",
   "roleGroup": "ga_analyst",
   "unit": "offense",
@@ -284827,7 +284723,7 @@
   "evidence": "initially returned to his alma mater as a volunteer assistant working with the receivers",
   "sourceUrl": "https://gothunderwolves.com/sports/football/roster/coaches/paul-browning/687",
   "verified": false,
-  "sortOrder": 2,
+  "sortOrder": 1,
   "sources": [
    {
     "type": "bio",
@@ -284849,6 +284745,30 @@
   "asPlayer": true,
   "yearsExplicit": true,
   "evidence": "enjoyed a standout four-year playing career with the ThunderWolves from 2011-14 after redshirting during the 2010 season",
+  "sourceUrl": "https://gothunderwolves.com/sports/football/roster/coaches/paul-browning/687",
+  "verified": false,
+  "sortOrder": 2,
+  "sources": [
+   {
+    "type": "bio",
+    "url": "https://gothunderwolves.com/sports/football/roster/coaches/paul-browning/687"
+   }
+  ],
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-paul-browning",
+  "orgId": "ncaa-2720",
+  "role": "Head Football Coach",
+  "roleGroup": "head_coach",
+  "unit": null,
+  "sport": "football",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": false,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "as the next head coach of the CSU Pueblo football program",
   "sourceUrl": "https://gothunderwolves.com/sports/football/roster/coaches/paul-browning/687",
   "verified": false,
   "sortOrder": 3,
@@ -325151,8 +325071,8 @@
  {
   "personId": "p-chris-softley",
   "orgId": "ncaa-30088",
-  "role": "Head Fooball Coach",
-  "roleGroup": "position_coach",
+  "role": "Head Football Coach",
+  "roleGroup": "head_coach",
   "unit": null,
   "sport": "football",
   "startYear": 2026,
@@ -336596,7 +336516,7 @@
  {
   "personId": "p-jeremiah-johnson-minot-state",
   "orgId": "org-milano-seamen",
-  "role": "Player / coach",
+  "role": "Player-coach",
   "roleGroup": "player",
   "unit": null,
   "sport": "football",
@@ -364314,8 +364234,8 @@
   "personId": "p-izzy-dunn",
   "orgId": "ncaa-31",
   "role": "Administrative Assistant / Head Coach",
-  "roleGroup": "head_coach",
-  "unit": null,
+  "roleGroup": "support",
+  "unit": "staff",
   "sport": "football",
   "startYear": null,
   "endYear": null,
@@ -367950,8 +367870,8 @@
  {
   "personId": "p-kirk-ferentz",
   "orgId": "ncaa-312",
-  "role": "Kirk Ferentz",
-  "roleGroup": "other",
+  "role": "Moon Family Head Football Coach",
+  "roleGroup": "head_coach",
   "unit": null,
   "sport": "football",
   "startYear": 1999,
@@ -375112,16 +375032,16 @@
  {
   "personId": "p-drew-heitland",
   "orgId": "ncaa-312",
-  "role": "Manager of Nutrition and Performance Analytics",
+  "role": "Assistant Director of Football Sports Performance",
   "roleGroup": "support",
   "unit": "staff",
   "sport": "football",
-  "startYear": 2020,
+  "startYear": null,
   "endYear": null,
   "isCurrent": true,
   "asPlayer": false,
   "yearsExplicit": false,
-  "evidence": "Drew Heitland is in his seventh year with the University of Iowa football program.",
+  "evidence": "He serves as assistant director of football sports performance",
   "sourceUrl": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/drew-heitland",
   "verified": true,
   "sortOrder": 0,
@@ -375138,6 +375058,39 @@
    {
     "type": "public_salary_record",
     "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2026,
+    "season": 2025,
+    "sourceId": "ia-salary-book",
+    "title": "ASSISTANT COACH",
+    "yearBasis": "fiscal"
+   }
+  ],
+  "corroboration": "public_record"
+ },
+ {
+  "personId": "p-drew-heitland",
+  "orgId": "ncaa-312",
+  "role": "Manager of Nutrition and Performance Analytics",
+  "roleGroup": "support",
+  "unit": "staff",
+  "sport": "football",
+  "startYear": 2020,
+  "endYear": null,
+  "isCurrent": false,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Drew Heitland is in his seventh year with the University of Iowa football program.",
+  "sourceUrl": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/drew-heitland",
+  "verified": false,
+  "sortOrder": 1,
+  "sources": [
+   {
+    "type": "bio",
+    "url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/drew-heitland"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
     "year": 2021,
     "season": 2020,
     "sourceId": "ia-salary-book",
@@ -375149,42 +375102,6 @@
     "url": "https://data.iowa.gov/catalog/dataset/1001",
     "year": 2022,
     "season": 2021,
-    "sourceId": "ia-salary-book",
-    "title": "ASSISTANT COACH",
-    "yearBasis": "fiscal"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://data.iowa.gov/catalog/dataset/1001",
-    "year": 2023,
-    "season": 2022,
-    "sourceId": "ia-salary-book",
-    "title": "ASSISTANT COACH",
-    "yearBasis": "fiscal"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://data.iowa.gov/catalog/dataset/1001",
-    "year": 2024,
-    "season": 2023,
-    "sourceId": "ia-salary-book",
-    "title": "ASSISTANT COACH",
-    "yearBasis": "fiscal"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://data.iowa.gov/catalog/dataset/1001",
-    "year": 2025,
-    "season": 2024,
-    "sourceId": "ia-salary-book",
-    "title": "ASSISTANT COACH",
-    "yearBasis": "fiscal"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://data.iowa.gov/catalog/dataset/1001",
-    "year": 2026,
-    "season": 2025,
     "sourceId": "ia-salary-book",
     "title": "ASSISTANT COACH",
     "yearBasis": "fiscal"
@@ -375207,7 +375124,7 @@
   "evidence": "where he was an assistant athletic performance coach in 2019",
   "sourceUrl": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/drew-heitland",
   "verified": false,
-  "sortOrder": 1,
+  "sortOrder": 2,
   "sources": [
    {
     "type": "bio",
@@ -375231,7 +375148,7 @@
   "evidence": "Heitland served as an intern with the Iowa strength and conditioning program from May-August 2018.",
   "sourceUrl": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/drew-heitland",
   "verified": false,
-  "sortOrder": 2,
+  "sortOrder": 3,
   "sources": [
    {
     "type": "bio",
@@ -375253,30 +375170,6 @@
   "asPlayer": false,
   "yearsExplicit": true,
   "evidence": "strength and conditioning intern at Coe College during the 2017-18 academic year",
-  "sourceUrl": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/drew-heitland",
-  "verified": false,
-  "sortOrder": 3,
-  "sources": [
-   {
-    "type": "bio",
-    "url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/drew-heitland"
-   }
-  ],
-  "corroboration": "single_source"
- },
- {
-  "personId": "p-drew-heitland",
-  "orgId": "ncaa-312",
-  "role": "Assistant Director of Football Sports Performance",
-  "roleGroup": "support",
-  "unit": "staff",
-  "sport": "football",
-  "startYear": null,
-  "endYear": null,
-  "isCurrent": false,
-  "asPlayer": false,
-  "yearsExplicit": false,
-  "evidence": "He serves as assistant director of football sports performance",
   "sourceUrl": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/drew-heitland",
   "verified": false,
   "sortOrder": 4,
@@ -378696,7 +378589,7 @@
  {
   "personId": "p-dharia-everett",
   "orgId": "ncaa-312",
-  "role": "Dharia Everett",
+  "role": "Sport Therapist",
   "roleGroup": "other",
   "unit": null,
   "sport": "football",
@@ -378705,7 +378598,7 @@
   "isCurrent": true,
   "asPlayer": false,
   "yearsExplicit": false,
-  "evidence": "Listed on the current staff page as Dharia Everett",
+  "evidence": "Listed on the current staff page as Sport Therapist",
   "sourceUrl": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/dharia-everett",
   "verified": false,
   "sortOrder": 0,
@@ -378803,16 +378696,16 @@
  {
   "personId": "p-kira-blum",
   "orgId": "ncaa-312",
-  "role": "Kira Blum",
-  "roleGroup": "other",
-  "unit": null,
+  "role": "Director, Sports Nutrition",
+  "roleGroup": "support",
+  "unit": "staff",
   "sport": "football",
   "startYear": null,
   "endYear": null,
   "isCurrent": true,
   "asPlayer": false,
   "yearsExplicit": false,
-  "evidence": "Listed on the current staff page as Kira Blum",
+  "evidence": "Listed on the current staff page as Director, Sports Nutrition",
   "sourceUrl": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/kira-blum",
   "verified": false,
   "sortOrder": 0,
@@ -378900,7 +378793,7 @@
  {
   "personId": "p-peyton-arnold",
   "orgId": "ncaa-312",
-  "role": "Peyton Arnold",
+  "role": "Sports Dietician",
   "roleGroup": "other",
   "unit": null,
   "sport": "football",
@@ -378909,7 +378802,7 @@
   "isCurrent": true,
   "asPlayer": false,
   "yearsExplicit": false,
-  "evidence": "Listed on the current staff page as Peyton Arnold",
+  "evidence": "Listed on the current staff page as Sports Dietician",
   "sourceUrl": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/peyton-arnold",
   "verified": false,
   "sortOrder": 0,
@@ -436328,8 +436221,8 @@
  {
   "personId": "p-alex-golesh",
   "orgId": "ncaa-37",
-  "role": "Alex Golesh Alex Golesh Twitter Opens in a new window",
-  "roleGroup": "other",
+  "role": "Head Coach",
+  "roleGroup": "head_coach",
   "unit": null,
   "sport": "football",
   "startYear": 2026,
@@ -466393,7 +466286,7 @@
  {
   "personId": "p-patrick-peluso",
   "orgId": "org-q4-lacrosse-and-elite-exposure-lacrosse-nj",
-  "role": "Event Coordinator / Coach",
+  "role": "Event Coordinator and Coach",
   "roleGroup": "other",
   "unit": null,
   "sport": "lacrosse",
@@ -481118,47 +481011,27 @@
   "roleGroup": "coordinator",
   "unit": "offense",
   "sport": "football",
-  "startYear": null,
+  "startYear": 2027,
   "endYear": null,
   "isCurrent": true,
   "asPlayer": false,
-  "yearsExplicit": false,
-  "evidence": "Listed on the current staff page as Offensive Coordinator",
+  "yearsExplicit": true,
+  "evidence": "2027- Morehouse College.",
   "sourceUrl": "https://morehouseathletics.com/sports/football/roster/coaches/freddie-brown-jr-/510",
-  "verified": false,
+  "verified": true,
   "sortOrder": 0,
   "sources": [
+   {
+    "type": "bio",
+    "url": "https://morehouseathletics.com/sports/football/roster/coaches/freddie-brown-jr-/510"
+   },
    {
     "type": "staff_page",
     "url": "https://morehouseathletics.com/sports/football/coaches",
     "year": 2026
    }
   ],
-  "corroboration": "single_source"
- },
- {
-  "personId": "p-freddie-brown",
-  "orgId": "ncaa-445",
-  "role": "Offensive Coordinator",
-  "roleGroup": "coordinator",
-  "unit": "offense",
-  "sport": "football",
-  "startYear": 2027,
-  "endYear": null,
-  "isCurrent": false,
-  "asPlayer": false,
-  "yearsExplicit": true,
-  "evidence": "2027- Morehouse College.",
-  "sourceUrl": "https://morehouseathletics.com/sports/football/roster/coaches/freddie-brown-jr-/510",
-  "verified": false,
-  "sortOrder": 1,
-  "sources": [
-   {
-    "type": "bio",
-    "url": "https://morehouseathletics.com/sports/football/roster/coaches/freddie-brown-jr-/510"
-   }
-  ],
-  "corroboration": "single_source"
+  "corroboration": "multi_source"
  },
  {
   "personId": "p-freddie-brown",
@@ -481175,7 +481048,7 @@
   "evidence": "2025-2026 Johnson C Smith",
   "sourceUrl": "https://morehouseathletics.com/sports/football/roster/coaches/freddie-brown-jr-/510",
   "verified": false,
-  "sortOrder": 2,
+  "sortOrder": 1,
   "sources": [
    {
     "type": "bio",
@@ -481199,7 +481072,7 @@
   "evidence": "2023-2025 Providence Day School",
   "sourceUrl": "https://morehouseathletics.com/sports/football/roster/coaches/freddie-brown-jr-/510",
   "verified": false,
-  "sortOrder": 3,
+  "sortOrder": 2,
   "sources": [
    {
     "type": "bio",
@@ -481223,7 +481096,7 @@
   "evidence": "2022-2023 Johnson C Smith",
   "sourceUrl": "https://morehouseathletics.com/sports/football/roster/coaches/freddie-brown-jr-/510",
   "verified": false,
-  "sortOrder": 4,
+  "sortOrder": 3,
   "sources": [
    {
     "type": "bio",
@@ -481247,7 +481120,7 @@
   "evidence": "2019-2022 Providence Day School",
   "sourceUrl": "https://morehouseathletics.com/sports/football/roster/coaches/freddie-brown-jr-/510",
   "verified": false,
-  "sortOrder": 5,
+  "sortOrder": 4,
   "sources": [
    {
     "type": "bio",
@@ -481271,7 +481144,7 @@
   "evidence": "2017-2018 Mallard Creek HS",
   "sourceUrl": "https://morehouseathletics.com/sports/football/roster/coaches/freddie-brown-jr-/510",
   "verified": false,
-  "sortOrder": 6,
+  "sortOrder": 5,
   "sources": [
    {
     "type": "bio",
@@ -481295,7 +481168,7 @@
   "evidence": "2011-2013 Byrnes HS RB Coach",
   "sourceUrl": "https://morehouseathletics.com/sports/football/roster/coaches/freddie-brown-jr-/510",
   "verified": false,
-  "sortOrder": 7,
+  "sortOrder": 6,
   "sources": [
    {
     "type": "bio",
@@ -481319,7 +481192,7 @@
   "evidence": "2007-2011 Spartanburg HS Head Coach",
   "sourceUrl": "https://morehouseathletics.com/sports/football/roster/coaches/freddie-brown-jr-/510",
   "verified": false,
-  "sortOrder": 8,
+  "sortOrder": 7,
   "sources": [
    {
     "type": "bio",
@@ -481343,7 +481216,7 @@
   "evidence": "2005-2008 Woodruff HS Head Coach",
   "sourceUrl": "https://morehouseathletics.com/sports/football/roster/coaches/freddie-brown-jr-/510",
   "verified": false,
-  "sortOrder": 9,
+  "sortOrder": 8,
   "sources": [
    {
     "type": "bio",
@@ -481367,7 +481240,7 @@
   "evidence": "In 2001 Brown through the Bill Walsh coaching Fellowship was selected to coach at the Carolina Panthers",
   "sourceUrl": "https://morehouseathletics.com/sports/football/roster/coaches/freddie-brown-jr-/510",
   "verified": false,
-  "sortOrder": 10,
+  "sortOrder": 9,
   "sources": [
    {
     "type": "bio",
@@ -481391,7 +481264,7 @@
   "evidence": "1999-2005 Wofford College RB coach",
   "sourceUrl": "https://morehouseathletics.com/sports/football/roster/coaches/freddie-brown-jr-/510",
   "verified": false,
-  "sortOrder": 11,
+  "sortOrder": 10,
   "sources": [
    {
     "type": "bio",
@@ -481415,7 +481288,7 @@
   "evidence": "1987-1991 Wofford College RB",
   "sourceUrl": "https://morehouseathletics.com/sports/football/roster/coaches/freddie-brown-jr-/510",
   "verified": false,
-  "sortOrder": 12,
+  "sortOrder": 11,
   "sources": [
    {
     "type": "bio",
@@ -481439,7 +481312,7 @@
   "evidence": "1984-1987 Independence HS NC",
   "sourceUrl": "https://morehouseathletics.com/sports/football/roster/coaches/freddie-brown-jr-/510",
   "verified": false,
-  "sortOrder": 13,
+  "sortOrder": 12,
   "sources": [
    {
     "type": "bio",
@@ -540285,8 +540158,8 @@
  {
   "personId": "p-david-braun",
   "orgId": "ncaa-509",
-  "role": "David Braun",
-  "roleGroup": "other",
+  "role": "Dan & Susan Jones Family Head Football Coach",
+  "roleGroup": "head_coach",
   "unit": null,
   "sport": "football",
   "startYear": 2023,
@@ -541929,7 +541802,7 @@
   "personId": "p-aristotle-thompson",
   "orgId": "naia-eastern-oregon",
   "role": "Coach",
-  "roleGroup": "position_coach",
+  "roleGroup": "other",
   "unit": null,
   "sport": "football",
   "startYear": null,
@@ -541953,7 +541826,7 @@
   "personId": "p-aristotle-thompson",
   "orgId": "org-grant-high-school-or",
   "role": "Coach",
-  "roleGroup": "position_coach",
+  "roleGroup": "other",
   "unit": null,
   "sport": "football",
   "startYear": null,
@@ -541977,7 +541850,7 @@
   "personId": "p-aristotle-thompson",
   "orgId": "org-nampa-high-school-id",
   "role": "Coach",
-  "roleGroup": "position_coach",
+  "roleGroup": "other",
   "unit": null,
   "sport": "football",
   "startYear": null,
@@ -548601,7 +548474,7 @@
  {
   "personId": "p-evan-klepec",
   "orgId": "ncaa-509",
-  "role": "Evan Klepec",
+  "role": "Coach",
   "roleGroup": "other",
   "unit": null,
   "sport": "football",
@@ -548610,7 +548483,7 @@
   "isCurrent": true,
   "asPlayer": false,
   "yearsExplicit": false,
-  "evidence": "Listed on the current staff page as Evan Klepec",
+  "evidence": null,
   "sourceUrl": "https://nusports.com/sports/football/roster/season/2026/staff/evan-klepec",
   "verified": false,
   "sortOrder": 0,
@@ -560321,7 +560194,7 @@
  {
   "personId": "p-luke-rose",
   "orgId": "org-spot-athletics-columbus",
-  "role": "Intern / coach",
+  "role": "Intern and coach",
   "roleGroup": "other",
   "unit": null,
   "sport": "multiple sports",
@@ -591571,8 +591444,8 @@
  {
   "personId": "p-barry-odom",
   "orgId": "ncaa-559",
-  "role": "Barry Odom",
-  "roleGroup": "other",
+  "role": "Head Coach",
+  "roleGroup": "head_coach",
   "unit": null,
   "sport": "football",
   "startYear": 2025,
@@ -596483,16 +596356,16 @@
  {
   "personId": "p-adam-kuffner",
   "orgId": "ncaa-559",
-  "role": "Adam Kuffner",
-  "roleGroup": "other",
-  "unit": null,
+  "role": "Director of Strategic Communications (Football / Women's Golf)",
+  "roleGroup": "support",
+  "unit": "staff",
   "sport": "football",
   "startYear": null,
   "endYear": null,
   "isCurrent": true,
   "asPlayer": false,
   "yearsExplicit": false,
-  "evidence": "Listed on the current staff page as Adam Kuffner",
+  "evidence": "Listed on the current staff page as Director of Strategic Communications (Football / Women's Golf)",
   "sourceUrl": "https://purduesports.com/sports/football/roster/season/2026/staff/adam-kuffner",
   "verified": false,
   "sortOrder": 0,
@@ -602585,9 +602458,9 @@
  {
   "personId": "p-matt-ellis",
   "orgId": "ncaa-573",
-  "role": "Interim Head Football Coach",
-  "roleGroup": "head_coach",
-  "unit": null,
+  "role": "Defensive Coordinator / Defensive Backs / Outside Linebackers",
+  "roleGroup": "coordinator",
+  "unit": "defense",
   "sport": "football",
   "startYear": 2025,
   "endYear": null,
@@ -603083,18 +602956,6 @@
     "type": "staff_page",
     "url": "https://richmondspiders.com/sports/football/coaches",
     "year": 2026
-   },
-   {
-    "type": "other_bio",
-    "url": "https://richmondspiders.com/sports/football/roster/coaches/rachid-ibrahim/1425"
-   },
-   {
-    "type": "other_bio",
-    "url": "https://richmondspiders.com/sports/football/roster/coaches/kyle-edwards/1444"
-   },
-   {
-    "type": "other_bio",
-    "url": "https://richmondspiders.com/sports/football/roster/coaches/val-west/1431"
    }
   ],
   "corroboration": "multi_source"
@@ -625155,7 +625016,7 @@
  {
   "personId": "p-paul-tyson",
   "orgId": "ncaa-147",
-  "role": "Graduate student player / coach",
+  "role": "Graduate student player-coach",
   "roleGroup": "position_coach",
   "unit": null,
   "sport": "football",
@@ -625352,8 +625213,8 @@
  {
   "personId": "p-sean-lewis",
   "orgId": "ncaa-626",
-  "role": "Sean Lewis",
-  "roleGroup": "other",
+  "role": "Head Coach",
+  "roleGroup": "head_coach",
   "unit": null,
   "sport": "football",
   "startYear": 2024,
@@ -628469,16 +628330,16 @@
  {
   "personId": "p-pierre-cormier",
   "orgId": "ncaa-626",
-  "role": "Graduate Assistant (defensive backs)",
+  "role": "Special Teams Analyst",
   "roleGroup": "ga_analyst",
-  "unit": "defense",
+  "unit": "special_teams",
   "sport": "football",
-  "startYear": 2021,
+  "startYear": null,
   "endYear": null,
   "isCurrent": true,
   "asPlayer": false,
   "yearsExplicit": false,
-  "evidence": "enters his first season as as a graduate assistant with the Aztec football program",
+  "evidence": "Special Teams Analyst",
   "sourceUrl": "https://goaztecs.com/sports/football/roster/season/2026/staff/pierre-cormier",
   "verified": true,
   "sortOrder": 0,
@@ -628497,6 +628358,30 @@
  },
  {
   "personId": "p-pierre-cormier",
+  "orgId": "ncaa-626",
+  "role": "Graduate Assistant (defensive backs)",
+  "roleGroup": "ga_analyst",
+  "unit": "defense",
+  "sport": "football",
+  "startYear": 2021,
+  "endYear": null,
+  "isCurrent": false,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "enters his first season as as a graduate assistant with the Aztec football program",
+  "sourceUrl": "https://goaztecs.com/sports/football/roster/season/2026/staff/pierre-cormier",
+  "verified": false,
+  "sortOrder": 1,
+  "sources": [
+   {
+    "type": "bio",
+    "url": "https://goaztecs.com/sports/football/roster/season/2026/staff/pierre-cormier"
+   }
+  ],
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-pierre-cormier",
   "orgId": "ncaa-29",
   "role": "Graduate Assistant (defense)",
   "roleGroup": "ga_analyst",
@@ -628510,7 +628395,7 @@
   "evidence": "three seasons in Tucson from 2018-20, serving as a graduate assistant for the Wildcats",
   "sourceUrl": "https://goaztecs.com/sports/football/roster/season/2026/staff/pierre-cormier",
   "verified": false,
-  "sortOrder": 1,
+  "sortOrder": 2,
   "sources": [
    {
     "type": "bio",
@@ -628534,7 +628419,7 @@
   "evidence": "Worked a student assistant during his first two years with the Arizona coaching staff in 2016-17",
   "sourceUrl": "https://goaztecs.com/sports/football/roster/season/2026/staff/pierre-cormier",
   "verified": false,
-  "sortOrder": 2,
+  "sortOrder": 3,
   "sources": [
    {
     "type": "bio",
@@ -628556,30 +628441,6 @@
   "asPlayer": true,
   "yearsExplicit": true,
   "evidence": "Sat out as a redshirt as a freshman in 2013",
-  "sourceUrl": "https://goaztecs.com/sports/football/roster/season/2026/staff/pierre-cormier",
-  "verified": false,
-  "sortOrder": 3,
-  "sources": [
-   {
-    "type": "bio",
-    "url": "https://goaztecs.com/sports/football/roster/season/2026/staff/pierre-cormier"
-   }
-  ],
-  "corroboration": "single_source"
- },
- {
-  "personId": "p-pierre-cormier",
-  "orgId": "ncaa-626",
-  "role": "Special Teams Analyst",
-  "roleGroup": "ga_analyst",
-  "unit": "special_teams",
-  "sport": "football",
-  "startYear": null,
-  "endYear": null,
-  "isCurrent": false,
-  "asPlayer": false,
-  "yearsExplicit": false,
-  "evidence": "Special Teams Analyst",
   "sourceUrl": "https://goaztecs.com/sports/football/roster/season/2026/staff/pierre-cormier",
   "verified": false,
   "sortOrder": 4,
@@ -628873,16 +628734,16 @@
  {
   "personId": "p-parker-houston",
   "orgId": "ncaa-626",
-  "role": "Graduate Assistant (defensive line)",
+  "role": "Offensive Quality Control",
   "roleGroup": "ga_analyst",
-  "unit": "defense",
+  "unit": "offense",
   "sport": "football",
-  "startYear": 2023,
+  "startYear": null,
   "endYear": null,
   "isCurrent": true,
   "asPlayer": false,
-  "yearsExplicit": true,
-  "evidence": "has been named a graduate assistant coach with the Aztecs, head coach Brady Hoke announced on Feb. 8, 2023",
+  "yearsExplicit": false,
+  "evidence": "Offensive Quality Control",
   "sourceUrl": "https://goaztecs.com/sports/football/roster/season/2026/staff/parker-houston",
   "verified": true,
   "sortOrder": 0,
@@ -628901,6 +628762,30 @@
  },
  {
   "personId": "p-parker-houston",
+  "orgId": "ncaa-626",
+  "role": "Graduate Assistant (defensive line)",
+  "roleGroup": "ga_analyst",
+  "unit": "defense",
+  "sport": "football",
+  "startYear": 2023,
+  "endYear": null,
+  "isCurrent": false,
+  "asPlayer": false,
+  "yearsExplicit": true,
+  "evidence": "has been named a graduate assistant coach with the Aztecs, head coach Brady Hoke announced on Feb. 8, 2023",
+  "sourceUrl": "https://goaztecs.com/sports/football/roster/season/2026/staff/parker-houston",
+  "verified": false,
+  "sortOrder": 1,
+  "sources": [
+   {
+    "type": "bio",
+    "url": "https://goaztecs.com/sports/football/roster/season/2026/staff/parker-houston"
+   }
+  ],
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-parker-houston",
   "orgId": "org-bishop-manogue-high-school",
   "role": "Tight Ends Coach, Special Teams Coordinator",
   "roleGroup": "coordinator",
@@ -628914,7 +628799,7 @@
   "evidence": "He has spent the last three years at Nevada powerhouse Bishop Manogue High School",
   "sourceUrl": "https://goaztecs.com/sports/football/roster/season/2026/staff/parker-houston",
   "verified": false,
-  "sortOrder": 1,
+  "sortOrder": 2,
   "sources": [
    {
     "type": "bio",
@@ -628938,7 +628823,7 @@
   "evidence": "After signing with Arizona as a free agent following the 2020 NFL Draft",
   "sourceUrl": "https://goaztecs.com/sports/football/roster/season/2026/staff/parker-houston",
   "verified": false,
-  "sortOrder": 2,
+  "sortOrder": 3,
   "sources": [
    {
     "type": "bio",
@@ -628960,30 +628845,6 @@
   "asPlayer": true,
   "yearsExplicit": true,
   "evidence": "Houston lettered four years with the Aztecs from 2016-19",
-  "sourceUrl": "https://goaztecs.com/sports/football/roster/season/2026/staff/parker-houston",
-  "verified": false,
-  "sortOrder": 3,
-  "sources": [
-   {
-    "type": "bio",
-    "url": "https://goaztecs.com/sports/football/roster/season/2026/staff/parker-houston"
-   }
-  ],
-  "corroboration": "single_source"
- },
- {
-  "personId": "p-parker-houston",
-  "orgId": "ncaa-626",
-  "role": "Offensive Quality Control",
-  "roleGroup": "ga_analyst",
-  "unit": "offense",
-  "sport": "football",
-  "startYear": null,
-  "endYear": null,
-  "isCurrent": false,
-  "asPlayer": false,
-  "yearsExplicit": false,
-  "evidence": "Offensive Quality Control",
   "sourceUrl": "https://goaztecs.com/sports/football/roster/season/2026/staff/parker-houston",
   "verified": false,
   "sortOrder": 4,
@@ -633550,8 +633411,8 @@
   "personId": "p-nu-u-tafisi",
   "orgId": "ncaa-630",
   "role": "Head Coach of Athletic Performance - Football",
-  "roleGroup": "head_coach",
-  "unit": null,
+  "roleGroup": "support",
+  "unit": "staff",
   "sport": "football",
   "startYear": null,
   "endYear": null,
@@ -633575,8 +633436,8 @@
   "personId": "p-nu-u-tafisi",
   "orgId": "org-san-jos-state-university",
   "role": "Head Coach of Athletic Performance - Football",
-  "roleGroup": "head_coach",
-  "unit": null,
+  "roleGroup": "support",
+  "unit": "staff",
   "sport": "football",
   "startYear": 2024,
   "endYear": null,
@@ -656291,8 +656152,8 @@
   "personId": "p-shawn-griswold",
   "orgId": "ncaa-28",
   "role": "Head Coach for Sports Performance",
-  "roleGroup": "head_coach",
-  "unit": null,
+  "roleGroup": "support",
+  "unit": "staff",
   "sport": "football",
   "startYear": 2012,
   "endYear": 2017,
@@ -659079,8 +658940,8 @@
   "personId": "p-alexys-ellis",
   "orgId": "ncaa-665",
   "role": "Head Coach Assistant / Recruiting Assistant",
-  "roleGroup": "head_coach",
-  "unit": null,
+  "roleGroup": "support",
+  "unit": "staff",
   "sport": "football",
   "startYear": null,
   "endYear": null,
@@ -663512,8 +663373,8 @@
   "personId": "p-tavita-pritchard",
   "orgId": "ncaa-674",
   "role": "Bradford M. Freeman Director of Football (head coach)",
-  "roleGroup": "support",
-  "unit": "staff",
+  "roleGroup": "head_coach",
+  "unit": null,
   "sport": "football",
   "startYear": 2025,
   "endYear": null,
@@ -670643,9 +670504,9 @@
  {
   "personId": "p-nick-turchyn",
   "orgId": "ncaa-69",
-  "role": "Interim Head Coach",
-  "roleGroup": "head_coach",
-  "unit": null,
+  "role": "Tight Ends Coach",
+  "roleGroup": "position_coach",
+  "unit": "offense",
   "sport": "football",
   "startYear": 2026,
   "endYear": null,
@@ -672880,8 +672741,8 @@
   "personId": "p-taren-johnson",
   "orgId": "ncaa-692",
   "role": "Special Asst. to the HC / Video Coordinator",
-  "roleGroup": "head_coach",
-  "unit": null,
+  "roleGroup": "support",
+  "unit": "staff",
   "sport": "football",
   "startYear": null,
   "endYear": null,
@@ -716802,8 +716663,8 @@
  {
   "personId": "p-clark-lea",
   "orgId": "ncaa-736",
-  "role": "E. Bronson Ingram Chair in Football",
-  "roleGroup": "other",
+  "role": "Head Coach (E. Bronson Ingram Chair in Football)",
+  "roleGroup": "head_coach",
   "unit": null,
   "sport": "football",
   "startYear": 2021,
@@ -727742,8 +727603,8 @@
  {
   "personId": "p-james-franklin",
   "orgId": "ncaa-742",
-  "role": "James Franklin",
-  "roleGroup": "other",
+  "role": "Head Coach",
+  "roleGroup": "head_coach",
   "unit": null,
   "sport": "football",
   "startYear": 2026,
@@ -727772,6 +727633,10 @@
    {
     "type": "other_bio",
     "url": "https://hokiesports.com/sports/football/roster/season/2026/staff/tolbert-nance"
+   },
+   {
+    "type": "other_bio",
+    "url": "https://hokiesports.com/sports/football/roster/season/2026/staff/faye-domroes"
    }
   ],
   "corroboration": "multi_source"
@@ -736294,9 +736159,9 @@
  {
   "personId": "p-heidi-erb",
   "orgId": "ncaa-742",
-  "role": "Heidi Erb",
-  "roleGroup": "other",
-  "unit": null,
+  "role": "Director of Internal Operations & Head Coach Logistics",
+  "roleGroup": "support",
+  "unit": "staff",
   "sport": "football",
   "startYear": 2025,
   "endYear": null,
@@ -736324,8 +736189,8 @@
   "personId": "p-heidi-erb",
   "orgId": "org-penn-state-university",
   "role": "Director of Internal Operations & Head Coach Logistics",
-  "roleGroup": "head_coach",
-  "unit": null,
+  "roleGroup": "support",
+  "unit": "staff",
   "sport": "football",
   "startYear": 2025,
   "endYear": 2025,
@@ -738424,7 +738289,7 @@
  {
   "personId": "p-mark-rogers-do-caqsm-faafp-faoasm",
   "orgId": "ncaa-742",
-  "role": "Mark Rogers, DO, CAQSM, FAAFP, FAOASM",
+  "role": "Team Physician, Chief Medical Officer",
   "roleGroup": "other",
   "unit": null,
   "sport": "football",
@@ -738433,7 +738298,7 @@
   "isCurrent": true,
   "asPlayer": false,
   "yearsExplicit": false,
-  "evidence": "Listed on the current staff page as Mark Rogers, DO, CAQSM, FAAFP, FAOASM",
+  "evidence": "Listed on the current staff page as Team Physician, Chief Medical Officer",
   "sourceUrl": "https://hokiesports.com/sports/football/roster/season/2026/staff/mark-rogers-do",
   "verified": false,
   "sortOrder": 0,
@@ -738617,7 +738482,7 @@
  {
   "personId": "p-brian-lauer-do-caqsm",
   "orgId": "ncaa-742",
-  "role": "Brian Lauer, DO, CAQSM",
+  "role": "Team Physician",
   "roleGroup": "other",
   "unit": null,
   "sport": "football",
@@ -738626,22 +738491,18 @@
   "isCurrent": true,
   "asPlayer": false,
   "yearsExplicit": false,
-  "evidence": "Listed on the current staff page as Brian Lauer, DO, CAQSM",
+  "evidence": "Listed on the current staff page as Team Physician",
   "sourceUrl": "https://hokiesports.com/sports/football/roster/season/2026/staff/brian-lauer-do-caqsm",
-  "verified": true,
+  "verified": false,
   "sortOrder": 0,
   "sources": [
    {
     "type": "staff_page",
     "url": "https://hokiesports.com/sports/football/roster",
     "year": 2026
-   },
-   {
-    "type": "other_bio",
-    "url": "https://hokiesports.com/sports/football/roster/season/2026/staff/mark-rogers-do"
    }
   ],
-  "corroboration": "multi_source"
+  "corroboration": "single_source"
  },
  {
   "personId": "p-brian-lauer-do-caqsm",
@@ -738718,7 +738579,7 @@
  {
   "personId": "p-chris-catterson-m-d",
   "orgId": "ncaa-742",
-  "role": "Chris Catterson, M.D.",
+  "role": "Team Orthopedic Surgeon",
   "roleGroup": "other",
   "unit": null,
   "sport": "football",
@@ -738727,7 +738588,7 @@
   "isCurrent": true,
   "asPlayer": false,
   "yearsExplicit": false,
-  "evidence": "Listed on the current staff page as Chris Catterson, M.D.",
+  "evidence": "Listed on the current staff page as Team Orthopedic Surgeon",
   "sourceUrl": "https://hokiesports.com/sports/football/roster/season/2026/staff/chris-catterson-md",
   "verified": false,
   "sortOrder": 0,
@@ -740738,16 +740599,16 @@
  {
   "personId": "p-faye-domroes",
   "orgId": "ncaa-742",
-  "role": "Director of Recruiting Operations",
+  "role": "Director of Player Engagement",
   "roleGroup": "support",
   "unit": "staff",
   "sport": "football",
-  "startYear": 2025,
+  "startYear": null,
   "endYear": null,
   "isCurrent": true,
   "asPlayer": false,
-  "yearsExplicit": true,
-  "evidence": "joined Virginia Tech football as Director of Recruiting Operations in September 2025",
+  "yearsExplicit": false,
+  "evidence": "She now serves as Director of Player Engagement under Head Coach James Franklin",
   "sourceUrl": "https://hokiesports.com/sports/football/roster/season/2026/staff/faye-domroes",
   "verified": true,
   "sortOrder": 0,
@@ -740766,17 +740627,17 @@
  },
  {
   "personId": "p-faye-domroes",
-  "orgId": "ncaa-180",
-  "role": "Football Operations and Recruiting Intern / Football Operations and Recruiting Assistant",
-  "roleGroup": "ga_analyst",
-  "unit": null,
+  "orgId": "ncaa-742",
+  "role": "Director of Recruiting Operations",
+  "roleGroup": "support",
+  "unit": "staff",
   "sport": "football",
-  "startYear": 2022,
-  "endYear": 2025,
+  "startYear": 2025,
+  "endYear": null,
   "isCurrent": false,
   "asPlayer": false,
   "yearsExplicit": true,
-  "evidence": "From 2022 to 2025, Faye worked with Delaware football",
+  "evidence": "joined Virginia Tech football as Director of Recruiting Operations in September 2025",
   "sourceUrl": "https://hokiesports.com/sports/football/roster/season/2026/staff/faye-domroes",
   "verified": false,
   "sortOrder": 1,
@@ -740790,17 +740651,17 @@
  },
  {
   "personId": "p-faye-domroes",
-  "orgId": "ncaa-742",
-  "role": "Director of Player Engagement",
-  "roleGroup": "support",
-  "unit": "staff",
+  "orgId": "ncaa-180",
+  "role": "Football Operations and Recruiting Intern / Football Operations and Recruiting Assistant",
+  "roleGroup": "ga_analyst",
+  "unit": null,
   "sport": "football",
-  "startYear": null,
-  "endYear": null,
+  "startYear": 2022,
+  "endYear": 2025,
   "isCurrent": false,
   "asPlayer": false,
-  "yearsExplicit": false,
-  "evidence": "She now serves as Director of Player Engagement under Head Coach James Franklin",
+  "yearsExplicit": true,
+  "evidence": "From 2022 to 2025, Faye worked with Delaware football",
   "sourceUrl": "https://hokiesports.com/sports/football/roster/season/2026/staff/faye-domroes",
   "verified": false,
   "sortOrder": 2,
@@ -755504,7 +755365,7 @@
   "personId": "p-mark-holcomb",
   "orgId": "org-oak-grove-high-school",
   "role": "Founding Head Coach",
-  "roleGroup": "position_coach",
+  "roleGroup": "head_coach",
   "unit": null,
   "sport": "football",
   "startYear": 2017,
@@ -760561,8 +760422,8 @@
  {
   "personId": "p-kirby-moore",
   "orgId": "ncaa-754",
-  "role": "Kirby Moore",
-  "roleGroup": "other",
+  "role": "Head Football Coach",
+  "roleGroup": "head_coach",
   "unit": null,
   "sport": "football",
   "startYear": 2026,
@@ -847350,6 +847211,991 @@
     "type": "staff_page",
     "url": "https://gobstate.com/sports/football/coaches",
     "year": 2026
+   }
+  ],
+  "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-brent-brennan",
+  "orgId": "ncaa-29",
+  "role": "Head Football Coach",
+  "roleGroup": "head_coach",
+  "unit": null,
+  "sport": "football",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Listed on the current staff page as Head Football Coach",
+  "sourceUrl": "https://arizonawildcats.com:443/sports/football/roster/coaches/brent-brennan/6611",
+  "verified": true,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_page",
+    "url": "https://arizonawildcats.com:443/sports/football/coaches",
+    "year": 2026
+   },
+   {
+    "type": "other_bio",
+    "url": "https://arizonawildcats.com:443/sports/football/roster/coaches/joe-salavea/6623"
+   }
+  ],
+  "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-jeff-behrman",
+  "orgId": "ncaa-83",
+  "role": "Head Coach",
+  "roleGroup": "head_coach",
+  "unit": null,
+  "sport": "football",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Listed on the current staff page as Head Coach",
+  "sourceUrl": "https://bucknellbison.com/sports/football/roster/coaches/jeff-behrman/2028",
+  "verified": true,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_page",
+    "url": "https://bucknellbison.com/sports/football/coaches",
+    "year": 2026
+   },
+   {
+    "type": "other_bio",
+    "url": "https://bucknellbison.com/sports/football/roster/coaches/rex-rover/2031"
+   }
+  ],
+  "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-matt-drinkall",
+  "orgId": "ncaa-129",
+  "role": "Head Coach",
+  "roleGroup": "head_coach",
+  "unit": null,
+  "sport": "football",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Listed on the current staff page as Head Coach",
+  "sourceUrl": "https://cmuchippewas.com:443/sports/football/roster/coaches/matt-drinkall/1451",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_page",
+    "url": "https://cmuchippewas.com:443/sports/football/coaches",
+    "year": 2026
+   }
+  ],
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-maurice-drayton",
+  "orgId": "ncaa-141",
+  "role": "Head Coach",
+  "roleGroup": "head_coach",
+  "unit": null,
+  "sport": "football",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Listed on the current staff page as Head Coach",
+  "sourceUrl": "https://citadelsports.com:443/sports/football/roster/coaches/maurice-drayton/1855",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_page",
+    "url": "https://citadelsports.com:443/sports/football/coaches",
+    "year": 2026
+   }
+  ],
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-manny-diaz",
+  "orgId": "ncaa-193",
+  "role": "Head Coach",
+  "roleGroup": "head_coach",
+  "unit": null,
+  "sport": "football",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Listed on the current staff page as Head Coach",
+  "sourceUrl": "https://goduke.com:443/sports/football/roster/coaches/manny-diaz/5388",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_page",
+    "url": "https://goduke.com:443/sports/football/roster/",
+    "year": 2026
+   }
+  ],
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-tony-trisciani",
+  "orgId": "ncaa-1068",
+  "role": "Head Coach",
+  "roleGroup": "head_coach",
+  "unit": null,
+  "sport": "football",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Listed on the current staff page as Head Coach",
+  "sourceUrl": "https://elonphoenix.com/sports/football/roster/coaches/tony-trisciani/1747",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_page",
+    "url": "https://elonphoenix.com/sports/football/coaches",
+    "year": 2026
+   }
+  ],
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-joe-conlin",
+  "orgId": "ncaa-236",
+  "role": "Head Football Coach",
+  "roleGroup": "head_coach",
+  "unit": null,
+  "sport": "football",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Listed on the current staff page as Head Football Coach",
+  "sourceUrl": "https://fordhamsports.com/sports/football/roster/coaches/joe-conlin/3137",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_page",
+    "url": "https://fordhamsports.com/sports/football/coaches",
+    "year": 2026
+   }
+  ],
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-mike-furrey",
+  "orgId": "ncaa-1092",
+  "role": "Head Football Coach",
+  "roleGroup": "head_coach",
+  "unit": null,
+  "sport": "football",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Listed on the current staff page as Head Football Coach",
+  "sourceUrl": "https://gwusports.com/staff-directory/mike-furrey/599",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_page",
+    "url": "https://gwusports.com/sports/football/staff",
+    "year": 2026
+   }
+  ],
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-rob-sgarlata",
+  "orgId": "ncaa-251",
+  "role": "Head Coach",
+  "roleGroup": "head_coach",
+  "unit": null,
+  "sport": "football",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Listed on the current staff page as Head Coach",
+  "sourceUrl": "https://guhoyas.com/staff-directory/rob-sgarlata/155",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_page",
+    "url": "https://guhoyas.com/sports/football/staff",
+    "year": 2026
+   }
+  ],
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-clay-helton",
+  "orgId": "ncaa-253",
+  "role": "Head Coach",
+  "roleGroup": "head_coach",
+  "unit": null,
+  "sport": "football",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Listed on the current staff page as Head Coach",
+  "sourceUrl": "https://gseagles.com/sports/football/roster/coaches/clay-helton/1732",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_page",
+    "url": "https://gseagles.com/sports/football/coaches",
+    "year": 2026
+   }
+  ],
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-timmy-chang",
+  "orgId": "ncaa-277",
+  "role": "Head Coach",
+  "roleGroup": "head_coach",
+  "unit": null,
+  "sport": "football",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Listed on the current staff page as Head Coach",
+  "sourceUrl": "https://hawaiiathletics.com/sports/football/roster/coaches/timmy-chang/2975",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_page",
+    "url": "https://hawaiiathletics.com/sports/football/coaches",
+    "year": 2026
+   }
+  ],
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-brock-spack",
+  "orgId": "ncaa-299",
+  "role": "Head Coach",
+  "roleGroup": "head_coach",
+  "unit": null,
+  "sport": "football",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Listed on the current staff page as Head Coach",
+  "sourceUrl": "https://goredbirds.com/sports/football/roster/coaches/brock-spack/3081",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_page",
+    "url": "https://goredbirds.com/sports/football/coaches",
+    "year": 2026
+   }
+  ],
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-jimmy-rogers",
+  "orgId": "ncaa-311",
+  "role": "Head Coach",
+  "roleGroup": "head_coach",
+  "unit": null,
+  "sport": "football",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Listed on the current staff page as Head Coach",
+  "sourceUrl": "https://cyclones.com:443/sports/football/roster/coaches/jimmy-rogers/2427",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_page",
+    "url": "https://cyclones.com:443/sports/football/coaches",
+    "year": 2026
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2026,
+    "season": 2025,
+    "sourceId": "ia-salary-book",
+    "title": "HEAD COACH",
+    "yearBasis": "fiscal"
+   }
+  ],
+  "corroboration": "public_record"
+ },
+ {
+  "personId": "p-charles-kelly",
+  "orgId": "ncaa-315",
+  "role": "Head Football Coach",
+  "roleGroup": "head_coach",
+  "unit": null,
+  "sport": "football",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Listed on the current staff page as Head Football Coach",
+  "sourceUrl": "https://jaxstatesports.com:443/sports/football/roster/coaches/charles-kelly/1336",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_page",
+    "url": "https://jaxstatesports.com:443/sports/football/coaches",
+    "year": 2026
+   }
+  ],
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-lance-leipold",
+  "orgId": "ncaa-328",
+  "role": "Head Coach",
+  "roleGroup": "head_coach",
+  "unit": null,
+  "sport": "football",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Listed on the current staff page as Head Coach",
+  "sourceUrl": "https://kuathletics.com/sports/football/roster/coaches/lance-leipold/1094",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_page",
+    "url": "https://kuathletics.com/sports/football/coaches",
+    "year": 2026
+   }
+  ],
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-mark-carney",
+  "orgId": "ncaa-331",
+  "role": "Head Coach",
+  "roleGroup": "head_coach",
+  "unit": null,
+  "sport": "football",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Listed on the current staff page as Head Coach",
+  "sourceUrl": "https://kentstatesports.com:443/sports/football/roster/coaches/mark-carney/1509",
+  "verified": true,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_page",
+    "url": "https://kentstatesports.com:443/sports/football/coaches",
+    "year": 2026
+   },
+   {
+    "type": "other_bio",
+    "url": "https://kentstatesports.com:443/sports/football/roster/coaches/isaac-vance/1534"
+   }
+  ],
+  "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-michael-desormeaux",
+  "orgId": "ncaa-671",
+  "role": "Head Coach",
+  "roleGroup": "head_coach",
+  "unit": null,
+  "sport": "football",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Listed on the current staff page as Head Coach",
+  "sourceUrl": "https://ragincajuns.com:443/sports/football/roster/coaches/michael-desormeaux/1869",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_page",
+    "url": "https://ragincajuns.com:443/sports/football/coaches",
+    "year": 2026
+   }
+  ],
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-jeff-brohm",
+  "orgId": "ncaa-367",
+  "role": "Head Coach",
+  "roleGroup": "head_coach",
+  "unit": null,
+  "sport": "football",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Listed on the current staff page as Head Coach",
+  "sourceUrl": "https://gocards.com:443/sports/football/roster/coaches/jeff-brohm/3004",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_page",
+    "url": "https://gocards.com:443/sports/football/coaches",
+    "year": 2026
+   }
+  ],
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-jordan-stevens",
+  "orgId": "ncaa-380",
+  "role": "Head Coach",
+  "roleGroup": "head_coach",
+  "unit": null,
+  "sport": "football",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Listed on the current staff page as Head Coach",
+  "sourceUrl": "https://goblackbears.com/sports/football/roster/coaches/jordan-stevens/1167",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_page",
+    "url": "https://goblackbears.com/sports/football/coaches",
+    "year": 2026
+   }
+  ],
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-mike-willis",
+  "orgId": "ncaa-386",
+  "role": "Head Coach",
+  "roleGroup": "head_coach",
+  "unit": null,
+  "sport": "football",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Listed on the current staff page as Head Coach",
+  "sourceUrl": "https://goredfoxes.com/sports/football/roster/coaches/mike-willis/2084",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_page",
+    "url": "https://goredfoxes.com/sports/football/coaches",
+    "year": 2026
+   }
+  ],
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-pat-fitzgerald",
+  "orgId": "ncaa-416",
+  "role": "Head Coach",
+  "roleGroup": "head_coach",
+  "unit": null,
+  "sport": "football",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Listed on the current staff page as Head Coach",
+  "sourceUrl": "https://msuspartans.com/sports/football/roster/coaches/pat-fitzgerald/1879",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_page",
+    "url": "https://msuspartans.com/sports/football/coaches",
+    "year": 2026
+   }
+  ],
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-drew-folmar",
+  "orgId": "ncaa-423",
+  "role": "Head Coach",
+  "roleGroup": "head_coach",
+  "unit": null,
+  "sport": "football",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Listed on the current staff page as Head Coach",
+  "sourceUrl": "https://millersvilleathletics.com:443/sports/football/roster/coaches/drew-folmar/2162",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_page",
+    "url": "https://millersvilleathletics.com:443/sports/football/coaches",
+    "year": 2026
+   }
+  ],
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-dan-mullen",
+  "orgId": "ncaa-465",
+  "role": "Head Coach",
+  "roleGroup": "head_coach",
+  "unit": null,
+  "sport": "football",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Listed on the current staff page as Head Coach",
+  "sourceUrl": "https://unlvrebels.com/sports/football/roster/coaches/dan-mullen/3980",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_page",
+    "url": "https://unlvrebels.com/sports/football/coaches",
+    "year": 2026
+   }
+  ],
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-jeff-choate",
+  "orgId": "ncaa-466",
+  "role": "Head Coach",
+  "roleGroup": "head_coach",
+  "unit": null,
+  "sport": "football",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Listed on the current staff page as Head Coach",
+  "sourceUrl": "https://nevadawolfpack.com/staff-directory/jeff-choate/2829",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_page",
+    "url": "https://nevadawolfpack.com/sports/football/staff",
+    "year": 2026
+   }
+  ],
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-tim-polasek",
+  "orgId": "ncaa-493",
+  "role": "Head Coach",
+  "roleGroup": "head_coach",
+  "unit": null,
+  "sport": "football",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Listed on the current staff page as Head Coach",
+  "sourceUrl": "https://gobison.com:443/sports/football/roster/coaches/tim-polasek/2449",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_page",
+    "url": "https://gobison.com:443/sports/football/coaches",
+    "year": 2026
+   }
+  ],
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-todd-stepsis",
+  "orgId": "ncaa-504",
+  "role": "Head Coach",
+  "roleGroup": "head_coach",
+  "unit": null,
+  "sport": "football",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Listed on the current staff page as Head Coach",
+  "sourceUrl": "https://unipanthers.com/sports/football/roster/coaches/todd-stepsis/1370",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_page",
+    "url": "https://unipanthers.com/sports/football/coaches",
+    "year": 2026
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2026,
+    "season": 2025,
+    "sourceId": "ia-salary-book",
+    "title": "HEAD ATHLETICS COACH",
+    "yearBasis": "fiscal"
+   }
+  ],
+  "corroboration": "public_record"
+ },
+ {
+  "personId": "p-ryan-day",
+  "orgId": "ncaa-518",
+  "role": "Head Coach",
+  "roleGroup": "head_coach",
+  "unit": null,
+  "sport": "football",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Listed on the current staff page as Head Coach",
+  "sourceUrl": "https://ohiostatebuckeyes.com/sports/football/roster/coaches/ryan-day/2310",
+  "verified": true,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_page",
+    "url": "https://ohiostatebuckeyes.com/sports/football/roster/",
+    "year": 2026
+   },
+   {
+    "type": "other_bio",
+    "url": "https://ohiostatebuckeyes.com/sports/football/roster/coaches/james-laurinaitis/2338"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2025-Salaries-Combined-v3.xlsx",
+    "year": 2025,
+    "season": 2025,
+    "sourceId": "oh-osu-hr",
+    "title": "Head Coach-Major Sports",
+    "yearBasis": "snapshot"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2025-Earnings-Combined.xlsx",
+    "year": 2025,
+    "season": 2025,
+    "sourceId": "oh-osu-hr",
+    "title": "Head Coach-Major Sports",
+    "yearBasis": "calendar"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://apps.hr.osu.edu/public/documents/salaries/2026-Salaries-Combined.xlsx",
+    "year": 2026,
+    "season": 2026,
+    "sourceId": "oh-osu-hr",
+    "title": "Head Coach-Major Sports",
+    "yearBasis": "snapshot"
+   }
+  ],
+  "corroboration": "public_record"
+ },
+ {
+  "personId": "p-brent-venables",
+  "orgId": "ncaa-522",
+  "role": "Head Coach",
+  "roleGroup": "head_coach",
+  "unit": null,
+  "sport": "football",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Listed on the current staff page as Head Coach",
+  "sourceUrl": "https://soonersports.com/sports/football/roster/coaches/brent-venables/1296",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_page",
+    "url": "https://soonersports.com/sports/football/coaches",
+    "year": 2026
+   }
+  ],
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-rick-santos",
+  "orgId": "ncaa-540",
+  "role": "George A. Munger Head Coach",
+  "roleGroup": "head_coach",
+  "unit": null,
+  "sport": "football",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Listed on the current staff page as George A. Munger Head Coach",
+  "sourceUrl": "https://pennathletics.com/sports/football/roster/coaches/rick-santos/4839",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_page",
+    "url": "https://pennathletics.com/sports/football/coaches",
+    "year": 2026
+   }
+  ],
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-russ-huesman",
+  "orgId": "ncaa-575",
+  "role": "Head Coach",
+  "roleGroup": "head_coach",
+  "unit": null,
+  "sport": "football",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Listed on the current staff page as Head Coach",
+  "sourceUrl": "https://richmondspiders.com/sports/football/roster/coaches/russ-huesman/1414",
+  "verified": true,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_page",
+    "url": "https://richmondspiders.com/sports/football/coaches",
+    "year": 2026
+   },
+   {
+    "type": "other_bio",
+    "url": "https://richmondspiders.com/sports/football/roster/coaches/rachid-ibrahim/1425"
+   },
+   {
+    "type": "other_bio",
+    "url": "https://richmondspiders.com/sports/football/roster/coaches/kyle-edwards/1444"
+   },
+   {
+    "type": "other_bio",
+    "url": "https://richmondspiders.com/sports/football/roster/coaches/val-west/1431"
+   }
+  ],
+  "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-mark-nofri",
+  "orgId": "ncaa-590",
+  "role": "Head Coach",
+  "roleGroup": "head_coach",
+  "unit": null,
+  "sport": "football",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Listed on the current staff page as Head Coach",
+  "sourceUrl": "https://sacredheartpioneers.com/sports/football/roster/coaches/mark-nofri/1164",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_page",
+    "url": "https://sacredheartpioneers.com/sports/football/coaches",
+    "year": 2026
+   }
+  ],
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-brandon-moore",
+  "orgId": "ncaa-627",
+  "role": "Head Coach",
+  "roleGroup": "head_coach",
+  "unit": null,
+  "sport": "football",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Listed on the current staff page as Head Coach",
+  "sourceUrl": "https://usdtoreros.com/sports/football/roster/coaches/brandon-moore/6003",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_page",
+    "url": "https://usdtoreros.com/sports/football/coaches",
+    "year": 2026
+   }
+  ],
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-rhett-lashlee",
+  "orgId": "ncaa-663",
+  "role": "Head Coach",
+  "roleGroup": "head_coach",
+  "unit": null,
+  "sport": "football",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Listed on the current staff page as Head Coach",
+  "sourceUrl": "https://smumustangs.com:443/sports/football/roster/coaches/rhett-lashlee/7076",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_page",
+    "url": "https://smumustangs.com:443/sports/football/coaches",
+    "year": 2026
+   }
+  ],
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-travis-bush",
+  "orgId": "ncaa-536",
+  "role": "Head Coach",
+  "roleGroup": "head_coach",
+  "unit": null,
+  "sport": "football",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Listed on the current staff page as Head Coach",
+  "sourceUrl": "https://goutrgv.com/sports/football/roster/coaches/travis-bush/4352",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_page",
+    "url": "https://goutrgv.com/sports/football/coaches",
+    "year": 2026
+   }
+  ],
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-justin-kramer",
+  "orgId": "ncaa-749",
+  "role": "Interim Head Coach",
+  "roleGroup": "head_coach",
+  "unit": null,
+  "sport": "football",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Listed on the current staff page as Interim Head Coach",
+  "sourceUrl": "https://godeacs.com:443/sports/football/roster/coaches/justin-kramer/1617",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_page",
+    "url": "https://godeacs.com:443/sports/football/coaches",
+    "year": 2026
+   }
+  ],
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-eric-kjar",
+  "orgId": "ncaa-758",
+  "role": "Head Coach",
+  "roleGroup": "head_coach",
+  "unit": null,
+  "sport": "football",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Listed on the current staff page as Head Coach",
+  "sourceUrl": "https://weberstatesports.com:443/sports/football/roster/coaches/eric-kjar/1209",
+  "verified": true,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_page",
+    "url": "https://weberstatesports.com:443/sports/football/coaches",
+    "year": 2026
+   },
+   {
+    "type": "other_bio",
+    "url": "https://weberstatesports.com:443/sports/football/roster/coaches/gavin-fowler/1212"
+   },
+   {
+    "type": "other_bio",
+    "url": "https://weberstatesports.com:443/sports/football/roster/coaches/kam-garrett/1218"
+   },
+   {
+    "type": "other_bio",
+    "url": "https://weberstatesports.com:443/sports/football/roster/coaches/tana-vea/1213"
    }
   ],
   "corroboration": "multi_source"

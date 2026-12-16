@@ -1,13 +1,13 @@
 {
  "programs_in_registry": 883,
  "programs_with_staff": 568,
- "people": 7238,
+ "people": 7274,
  "excluded_non_coaches": 150,
  "people_with_prior_stop": 4485,
- "tenures": 33379,
- "coaching_tenures": 27171,
- "coaching_tenures_with_start_year": 19592,
- "football_tenures": 32333,
+ "tenures": 33410,
+ "coaching_tenures": 27202,
+ "coaching_tenures_with_start_year": 19590,
+ "football_tenures": 32364,
  "non_football_tenures": 1046,
  "organizations": 4596,
  "org_match": {
@@ -26,46 +26,26 @@
   "ambiguous": 255,
   "non_football": 53
  },
- "edges_worked_under": 8717,
- "edges_worked_alongside": 83241,
- "people_without_edges": 36,
+ "edges_worked_under": 9314,
+ "edges_worked_alongside": 83471,
+ "people_without_edges": 32,
  "role_groups_people": {
-  "head_coach": 510,
+  "head_coach": 552,
   "position_coach": 3281,
   "coordinator": 1637,
-  "support": 924,
+  "support": 930,
   "ga_analyst": 837,
-  "other": 49
+  "other": 37
  },
- "programs_with_one_current_head_coach": 492,
+ "programs_with_one_current_head_coach": 548,
  "head_coach_exceptions": [
   {
    "programId": "naia-mayville-state",
    "program": "Mayville State University",
    "headCoaches": [],
    "count": 0,
-   "reason": "no varsity head coach on the staff page; head-coach-like titles that are not the varsity head coach: ['Associate Head Coach / Defensive Coordinator (7th)']"
-  },
-  {
-   "programId": "naia-pikeville",
-   "program": "University of Pikeville",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page; head-coach-like titles that are not the varsity head coach: ['Director of Athletics, Head Coach', 'Associate Head Coach / Defensive Coordinator']"
-  },
-  {
-   "programId": "ncaa-1068",
-   "program": "Elon University",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page"
-  },
-  {
-   "programId": "ncaa-1092",
-   "program": "Gardner-Webb University",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page"
+   "cause": "head_coach_current_elsewhere",
+   "reason": "the staff page's head coach has a later current role elsewhere per the coach's bio: Rocky Larson (Head Football Coach (7th) here; now Head Coach at Southwest Minnesota State University); head-coach-like titles that are not the varsity head coach: ['Associate Head Coach / Defensive Coordinator (7th)']"
   },
   {
    "programId": "ncaa-1164",
@@ -75,6 +55,7 @@
     "p-joey-lehto"
    ],
    "count": 2,
+   "cause": "staff_page_lists_more_than_one_head_coach",
    "reason": "staff page lists more than one head coach: Colin Bruton (Head Football Coach); Joey Lehto (Head Football Coach)"
   },
   {
@@ -82,314 +63,80 @@
    "program": "Northeastern State University",
    "headCoaches": [],
    "count": 0,
-   "reason": "no varsity head coach on the staff page"
-  },
-  {
-   "programId": "ncaa-129",
-   "program": "Central Michigan University",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page"
+   "cause": "head_coach_not_on_parsed_staff_page",
+   "reason": "no varsity head coach on the parsed staff page"
   },
   {
    "programId": "ncaa-1314",
    "program": "Pittsburg State University",
    "headCoaches": [],
    "count": 0,
-   "reason": "no varsity head coach on the staff page"
-  },
-  {
-   "programId": "ncaa-140",
-   "program": "University of Cincinnati",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page"
-  },
-  {
-   "programId": "ncaa-141",
-   "program": "The Citadel",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page; head-coach-like titles that are not the varsity head coach: ['Associate Head Coach / Special Teams Coordinator / Game Management']"
-  },
-  {
-   "programId": "ncaa-147",
-   "program": "Clemson University",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page"
-  },
-  {
-   "programId": "ncaa-193",
-   "program": "Duke University",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page; head-coach-like titles that are not the varsity head coach: ['Baxter Family Assistant Head Coach / Special Teams Coordinator / Defensive Line']"
+   "cause": "head_coach_not_on_parsed_staff_page",
+   "reason": "no varsity head coach on the parsed staff page"
   },
   {
    "programId": "ncaa-199",
    "program": "East Texas A&M University",
    "headCoaches": [],
    "count": 0,
-   "reason": "no varsity head coach on the staff page"
+   "cause": "head_coach_not_on_parsed_staff_page",
+   "reason": "no varsity head coach on the parsed staff page"
   },
   {
    "programId": "ncaa-207",
    "program": "Eastern Washington University",
    "headCoaches": [],
    "count": 0,
-   "reason": "no varsity head coach on the staff page; head-coach-like titles that are not the varsity head coach: ['Associate Head Coach / Offensive Coordinator / QB Coach']"
+   "cause": "head_coach_not_on_parsed_staff_page",
+   "reason": "no varsity head coach on the parsed staff page; head-coach-like titles that are not the varsity head coach: ['Associate Head Coach / Offensive Coordinator / QB Coach']"
   },
   {
    "programId": "ncaa-22",
    "program": "American International College",
    "headCoaches": [],
    "count": 0,
-   "reason": "no varsity head coach on the staff page"
-  },
-  {
-   "programId": "ncaa-236",
-   "program": "Fordham University",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page; head-coach-like titles that are not the varsity head coach: ['Associate Head Coach / Off. Coor. / Quarterbacks']"
+   "cause": "head_coach_not_on_parsed_staff_page",
+   "reason": "no varsity head coach on the parsed staff page"
   },
   {
    "programId": "ncaa-237",
    "program": "Fort Valley State University",
    "headCoaches": [],
    "count": 0,
-   "reason": "no varsity head coach on the staff page; head-coach-like titles that are not the varsity head coach: ['Associate Head Coach / Offensive Coordinator']"
+   "cause": "head_coach_not_on_parsed_staff_page",
+   "reason": "no varsity head coach on the parsed staff page; head-coach-like titles that are not the varsity head coach: ['Associate Head Coach / Offensive Coordinator']"
   },
   {
    "programId": "ncaa-246",
    "program": "Gannon University",
    "headCoaches": [],
    "count": 0,
-   "reason": "no varsity head coach on the staff page"
-  },
-  {
-   "programId": "ncaa-251",
-   "program": "Georgetown University",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page"
-  },
-  {
-   "programId": "ncaa-253",
-   "program": "Georgia Southern University",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page; head-coach-like titles that are not the varsity head coach: ['Assistant Head Coach / Defensive Backs Coach']"
-  },
-  {
-   "programId": "ncaa-255",
-   "program": "Georgia Institute of Technology",
-   "headCoaches": [
-    "p-brent-key",
-    "p-ginny-thompson"
-   ],
-   "count": 2,
-   "reason": "staff page lists more than one head coach: Brent Key (Head Coach); Ginny Thompson (Director of Head Football Coach Operations)"
+   "cause": "head_coach_current_elsewhere",
+   "reason": "the staff page's head coach has a later current role elsewhere per the coach's bio: Erik Raeburn (Head Football Coach here; now Head Coach at Westminster College (Pennsylvania))"
   },
   {
    "programId": "ncaa-270",
    "program": "Hampton University",
    "headCoaches": [],
    "count": 0,
-   "reason": "no varsity head coach on the staff page"
-  },
-  {
-   "programId": "ncaa-277",
-   "program": "University of Hawaii, Manoa",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page"
-  },
-  {
-   "programId": "ncaa-29",
-   "program": "University of Arizona",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page; head-coach-like titles that are not the varsity head coach: ['Associate Head Coach / Defensive Line Coach']"
-  },
-  {
-   "programId": "ncaa-299",
-   "program": "Illinois State University",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page"
-  },
-  {
-   "programId": "ncaa-30088",
-   "program": "The University of Texas Permian Basin",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page"
+   "cause": "head_coach_not_on_parsed_staff_page",
+   "reason": "no varsity head coach on the parsed staff page"
   },
   {
    "programId": "ncaa-30202",
    "program": "Oklahoma Baptist University",
    "headCoaches": [],
    "count": 0,
-   "reason": "no varsity head coach on the staff page"
-  },
-  {
-   "programId": "ncaa-31",
-   "program": "University of Arkansas, Fayetteville",
-   "headCoaches": [
-    "p-ryan-silverfield",
-    "p-izzy-dunn"
-   ],
-   "count": 2,
-   "reason": "staff page lists more than one head coach: Ryan Silverfield (Head Coach); Izzy Dunn (Administrative Assistant / Head Coach)"
-  },
-  {
-   "programId": "ncaa-311",
-   "program": "Iowa State University",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page"
-  },
-  {
-   "programId": "ncaa-312",
-   "program": "University of Iowa",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page"
-  },
-  {
-   "programId": "ncaa-315",
-   "program": "Jacksonville State University",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page; head-coach-like titles that are not the varsity head coach: ['Executive Assistant to the Head Coach']"
-  },
-  {
-   "programId": "ncaa-328",
-   "program": "University of Kansas",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page"
-  },
-  {
-   "programId": "ncaa-331",
-   "program": "Kent State University",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page"
-  },
-  {
-   "programId": "ncaa-367",
-   "program": "University of Louisville",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page"
-  },
-  {
-   "programId": "ncaa-37",
-   "program": "Auburn University",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page"
-  },
-  {
-   "programId": "ncaa-380",
-   "program": "University of Maine",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page"
-  },
-  {
-   "programId": "ncaa-386",
-   "program": "Marist University",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page"
-  },
-  {
-   "programId": "ncaa-416",
-   "program": "Michigan State University",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page"
-  },
-  {
-   "programId": "ncaa-423",
-   "program": "Millersville University of Pennsylvania",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page"
-  },
-  {
-   "programId": "ncaa-465",
-   "program": "University of Nevada, Las Vegas",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page"
-  },
-  {
-   "programId": "ncaa-466",
-   "program": "University of Nevada, Reno",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page; head-coach-like titles that are not the varsity head coach: ['Associate Head Coach / Defensive Line']"
+   "cause": "head_coach_not_on_parsed_staff_page",
+   "reason": "no varsity head coach on the parsed staff page"
   },
   {
    "programId": "ncaa-473",
    "program": "University of New Mexico",
    "headCoaches": [],
    "count": 0,
-   "reason": "no varsity head coach on the staff page"
-  },
-  {
-   "programId": "ncaa-493",
-   "program": "North Dakota State University",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page"
-  },
-  {
-   "programId": "ncaa-504",
-   "program": "University of Northern Iowa",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page"
-  },
-  {
-   "programId": "ncaa-509",
-   "program": "Northwestern University",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page"
-  },
-  {
-   "programId": "ncaa-518",
-   "program": "The Ohio State University",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page; head-coach-like titles that are not the varsity head coach: ['Co-Defensive Coordinator / Asst. Head Coach / Secondary Coach']"
-  },
-  {
-   "programId": "ncaa-522",
-   "program": "University of Oklahoma",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page; head-coach-like titles that are not the varsity head coach: ['Associate Head Coach / Co-Defensive Coordinator / Run Defense / Defensive Tackles']"
-  },
-  {
-   "programId": "ncaa-536",
-   "program": "The University of Texas Rio Grande Valley",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page"
-  },
-  {
-   "programId": "ncaa-540",
-   "program": "University of Pennsylvania",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page"
+   "cause": "staff_page_gives_no_titles",
+   "reason": "the staff page gives no titles and no coach's own bio names a current head coach role; head-coach-like titles that are not the varsity head coach: ['Associate Head Coach / Tight Ends']"
   },
   {
    "programId": "ncaa-548",
@@ -399,206 +146,73 @@
     "p-devin-zeman"
    ],
    "count": 2,
+   "cause": "co_head_coaches",
    "reason": "co-head coaches: Paul Castonia (Head Coach (Off. Coordinator)); Devin Zeman (Co-Head Coach (Def. Coordinator / Defensive Backs))"
-  },
-  {
-   "programId": "ncaa-559",
-   "program": "Purdue University",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page"
-  },
-  {
-   "programId": "ncaa-573",
-   "program": "Rhodes College",
-   "headCoaches": [
-    "p-rich-duncan",
-    "p-matt-ellis"
-   ],
-   "count": 2,
-   "reason": "staff page lists more than one head coach: Rich Duncan (Head Football Coach); Matt Ellis (Interim Head Football Coach)"
-  },
-  {
-   "programId": "ncaa-575",
-   "program": "University of Richmond",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page"
-  },
-  {
-   "programId": "ncaa-590",
-   "program": "Sacred Heart University",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page; head-coach-like titles that are not the varsity head coach: ['Offensive Coordinator / Associate Head Coach - Offense']"
-  },
-  {
-   "programId": "ncaa-626",
-   "program": "San Diego State University",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page"
-  },
-  {
-   "programId": "ncaa-627",
-   "program": "University of San Diego",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page; head-coach-like titles that are not the varsity head coach: ['Associate Head Coach / Co-Defensive Coordinator / Defensive Backs Coach / Recruiting Coordinator']"
-  },
-  {
-   "programId": "ncaa-630",
-   "program": "San Jose State University",
-   "headCoaches": [
-    "p-ken-niumatalolo",
-    "p-nu-u-tafisi"
-   ],
-   "count": 2,
-   "reason": "staff page lists more than one head coach: Ken Niumatalolo (Head Coach); Nu'u Tafisi (Head Coach of Athletic Performance - Football)"
-  },
-  {
-   "programId": "ncaa-663",
-   "program": "Southern Methodist University",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page; head-coach-like titles that are not the varsity head coach: ['Associate Head Coach / Chief of Staff / Co-Offensive Coordinator / Wide Receivers']"
-  },
-  {
-   "programId": "ncaa-665",
-   "program": "Southern University, Baton Rouge",
-   "headCoaches": [
-    "p-marshall-faulk-southern",
-    "p-alexys-ellis"
-   ],
-   "count": 2,
-   "reason": "staff page lists more than one head coach: Marshall Faulk (Head Coach); Alexys Ellis (Head Coach Assistant / Recruiting Assistant)"
-  },
-  {
-   "programId": "ncaa-671",
-   "program": "University of Louisiana at Lafayette",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page"
-  },
-  {
-   "programId": "ncaa-674",
-   "program": "Stanford University",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page; head-coach-like titles that are not the varsity head coach: ['Special Assistant to the Head Coach']"
-  },
-  {
-   "programId": "ncaa-69",
-   "program": "Bowdoin College",
-   "headCoaches": [
-    "p-b-j-hammer",
-    "p-nick-turchyn"
-   ],
-   "count": 2,
-   "reason": "staff page lists more than one head coach: B.J. Hammer (Fish Family Head Coach of Football); Nick Turchyn (Interim Head Coach)"
-  },
-  {
-   "programId": "ncaa-692",
-   "program": "Tennessee Technological University",
-   "headCoaches": [
-    "p-bobby-wilder",
-    "p-taren-johnson"
-   ],
-   "count": 2,
-   "reason": "staff page lists more than one head coach: Bobby Wilder (Head Coach); Taren Johnson (Special Asst. to the HC / Video Coordinator)"
   },
   {
    "programId": "ncaa-706",
    "program": "University of Texas at San Antonio",
    "headCoaches": [],
    "count": 0,
-   "reason": "no varsity head coach on the staff page; head-coach-like titles that are not the varsity head coach: ['Assistant Head Coach / Cornerbacks', 'Associate Head Coach for Offense / Tight Ends']"
+   "cause": "head_coach_not_on_parsed_staff_page",
+   "reason": "no varsity head coach on the parsed staff page; head-coach-like titles that are not the varsity head coach: ['Assistant Head Coach / Cornerbacks', 'Associate Head Coach for Offense / Tight Ends']"
   },
   {
    "programId": "ncaa-709",
    "program": "University of Toledo",
    "headCoaches": [],
    "count": 0,
-   "reason": "no varsity head coach on the staff page"
+   "cause": "head_coach_not_on_parsed_staff_page",
+   "reason": "no varsity head coach on the parsed staff page"
   },
   {
    "programId": "ncaa-732",
    "program": "University of Utah",
    "headCoaches": [],
    "count": 0,
-   "reason": "no varsity head coach on the staff page"
-  },
-  {
-   "programId": "ncaa-736",
-   "program": "Vanderbilt University",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page; head-coach-like titles that are not the varsity head coach: ['Chief Consultant to the Head Coach \u2022 Senior Offensive Advisor', 'Executive Assistant to the Head Coach \u2022 Operations Coordinator']"
-  },
-  {
-   "programId": "ncaa-742",
-   "program": "Virginia Polytechnic Institute and State University",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page"
-  },
-  {
-   "programId": "ncaa-749",
-   "program": "Wake Forest University",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page"
-  },
-  {
-   "programId": "ncaa-754",
-   "program": "Washington State University",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page"
-  },
-  {
-   "programId": "ncaa-758",
-   "program": "Weber State University",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page; head-coach-like titles that are not the varsity head coach: ['Associate Head Coach / Special Teams Coordinator / Linebackers']"
+   "cause": "staff_page_gives_no_titles",
+   "reason": "the staff page gives no titles and no coach's own bio names a current head coach role"
   },
   {
    "programId": "ncaa-767",
    "program": "West Texas A&M University",
    "headCoaches": [],
    "count": 0,
-   "reason": "no varsity head coach on the staff page; head-coach-like titles that are not the varsity head coach: ['Associate Head Coach / Defensive Line / Recruiting Coordinator']"
+   "cause": "head_coach_not_on_parsed_staff_page",
+   "reason": "no varsity head coach on the parsed staff page; head-coach-like titles that are not the varsity head coach: ['Associate Head Coach / Defensive Line / Recruiting Coordinator']"
   },
   {
    "programId": "ncaa-813",
    "program": "Yale University",
    "headCoaches": [],
    "count": 0,
-   "reason": "no varsity head coach on the staff page"
-  },
-  {
-   "programId": "ncaa-83",
-   "program": "Bucknell University",
-   "headCoaches": [],
-   "count": 0,
-   "reason": "no varsity head coach on the staff page"
+   "cause": "head_coach_not_on_parsed_staff_page",
+   "reason": "no varsity head coach on the parsed staff page"
   },
   {
    "programId": "ncaa-9012",
    "program": "Missouri Southern State University",
    "headCoaches": [],
    "count": 0,
-   "reason": "no varsity head coach on the staff page"
+   "cause": "head_coach_not_on_parsed_staff_page",
+   "reason": "no varsity head coach on the parsed staff page"
   },
   {
    "programId": "ncaa-9223",
    "program": "North Greenville University",
    "headCoaches": [],
    "count": 0,
-   "reason": "no varsity head coach on the staff page"
+   "cause": "head_coach_not_on_parsed_staff_page",
+   "reason": "no varsity head coach on the parsed staff page"
   }
  ],
+ "head_coach_exceptions_by_cause": {
+  "head_coach_current_elsewhere": 2,
+  "staff_page_lists_more_than_one_head_coach": 1,
+  "head_coach_not_on_parsed_staff_page": 14,
+  "staff_page_gives_no_titles": 2,
+  "co_head_coaches": 1
+ },
  "staff_title_vs_bio_head_coach_conflicts": [
   {
    "personId": "p-oscar-olejniczak",
@@ -607,34 +221,10 @@
    "roleGroup": "coordinator"
   },
   {
-   "personId": "p-corey-fipps",
-   "title": "Director of Athletics, Head Coach",
-   "currentRole": "Head Football Coach",
-   "roleGroup": "head_coach"
-  },
-  {
    "personId": "p-joey-lehto",
    "title": "Head Football Coach",
    "currentRole": "Defensive Coordinator / Linebackers",
    "roleGroup": "coordinator"
-  },
-  {
-   "personId": "p-dabo-swinney",
-   "title": "Dabo Swinney",
-   "currentRole": "Head Coach",
-   "roleGroup": "head_coach"
-  },
-  {
-   "personId": "p-chris-softley",
-   "title": "Head Fooball Coach",
-   "currentRole": "Head Football Coach",
-   "roleGroup": "head_coach"
-  },
-  {
-   "personId": "p-kirk-ferentz",
-   "title": "Kirk Ferentz",
-   "currentRole": "Moon Family Head Football Coach",
-   "roleGroup": "head_coach"
   },
   {
    "personId": "p-dan-sharp",
@@ -643,28 +233,10 @@
    "roleGroup": "coordinator"
   },
   {
-   "personId": "p-alex-golesh",
-   "title": "Alex Golesh Alex Golesh Twitter Opens in a new window",
-   "currentRole": "Head Coach",
-   "roleGroup": "head_coach"
-  },
-  {
    "personId": "p-norman-joseph",
    "title": "interim Head Coach - Quarterbacks",
    "currentRole": "Assistant head coach / quarterbacks coach",
    "roleGroup": "coordinator"
-  },
-  {
-   "personId": "p-david-braun",
-   "title": "David Braun",
-   "currentRole": "Dan & Susan Jones Family Head Football Coach",
-   "roleGroup": "head_coach"
-  },
-  {
-   "personId": "p-barry-odom",
-   "title": "Barry Odom",
-   "currentRole": "Head Coach",
-   "roleGroup": "head_coach"
   },
   {
    "personId": "p-matt-ellis",
@@ -673,9 +245,9 @@
    "roleGroup": "coordinator"
   },
   {
-   "personId": "p-sean-lewis",
-   "title": "Sean Lewis",
-   "currentRole": "Head Coach",
+   "personId": "p-tavita-pritchard",
+   "title": "Bradford M. Freeman Director of Football",
+   "currentRole": "Bradford M. Freeman Director of Football (head coach)",
    "roleGroup": "head_coach"
   },
   {
@@ -689,66 +261,70 @@
    "title": "E. Bronson Ingram Chair in Football",
    "currentRole": "Head Coach (E. Bronson Ingram Chair in Football)",
    "roleGroup": "head_coach"
+  }
+ ],
+ "interim_head_coach_beside_head_coach": [
+  {
+   "personId": "p-matt-ellis",
+   "programId": "ncaa-573",
+   "title": "Interim Head Football Coach",
+   "role": "Defensive Coordinator / Defensive Backs / Outside Linebackers",
+   "roleGroup": "coordinator",
+   "headCoach": "p-rich-duncan"
   },
   {
-   "personId": "p-james-franklin",
-   "title": "James Franklin",
-   "currentRole": "Head Coach",
-   "roleGroup": "head_coach"
-  },
-  {
-   "personId": "p-heidi-erb",
-   "title": "Heidi Erb",
-   "currentRole": "Director of Internal Operations & Head Coach Logistics",
-   "roleGroup": "head_coach"
-  },
-  {
-   "personId": "p-kirby-moore",
-   "title": "Kirby Moore",
-   "currentRole": "Head Football Coach",
-   "roleGroup": "head_coach"
+   "personId": "p-nick-turchyn",
+   "programId": "ncaa-69",
+   "title": "Interim Head Coach",
+   "role": "Tight Ends Coach",
+   "roleGroup": "position_coach",
+   "headCoach": "p-b-j-hammer"
   }
  ],
  "duplicate_bio_objects_skipped": 0,
+ "head_coaches_from_staff_page_only": 36,
+ "staff_title_is_name": 439,
  "people_merged_across_programs": 5,
  "stints_split_from_semicolon_roles": 290,
+ "future_start_year_not_in_evidence": 2,
  "people_with_program_suffixed_slug": 126,
  "years_explicit_downgraded": 3442,
  "current_role_from_staff_title_noted": 5,
- "current_role_from_staff_title_head_coach": 18,
- "current_from_staff_page_only": 60,
+ "current_role_from_staff_title_head_coach": 6,
+ "current_from_staff_page_only": 91,
+ "current_title_from_bio_stint": 139,
  "current_role_from_staff_title_placeholder": 3,
- "verified_by_other_bio": 86,
- "verified_tenures": 7196,
+ "verified_by_other_bio": 91,
+ "verified_tenures": 7206,
  "tenures_by_corroboration": {
-  "multi_source": 7058,
-  "single_source": 25961,
-  "public_record": 360
+  "multi_source": 7067,
+  "single_source": 25979,
+  "public_record": 364
  },
  "salary": {
   "observations": 30665,
   "no_bio_stint_name_shared": 13,
   "ambiguous_payroll_identity": 2,
-  "tenures_confirmed_by_public_record": 360,
-  "people_with_public_record": 246,
+  "tenures_confirmed_by_public_record": 364,
+  "people_with_public_record": 249,
   "people_with_public_record_by_state": {
    "GA": 87,
    "NE": 26,
-   "OH": 32,
+   "OH": 33,
    "MA": 17,
    "CT": 23,
    "WA": 4,
-   "IA": 59
+   "IA": 61
   },
-  "candidate_stints": 80,
+  "candidate_stints": 86,
   "candidate_stints_dates_for_undated_stint": 28,
-  "candidate_stints_no_bio_stint_at_employer": 26,
-  "candidate_stints_extends_known_stint": 26
+  "candidate_stints_no_bio_stint_at_employer": 28,
+  "candidate_stints_extends_known_stint": 30
  },
  "bio_quality": {
   "full": 4276,
   "thin": 800,
-  "none": 2162
+  "none": 2198
  },
  "people_with_bio_excerpt": 3434,
  "current_season": 2026
