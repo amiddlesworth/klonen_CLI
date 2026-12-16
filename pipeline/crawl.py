@@ -213,8 +213,13 @@ def slugify(s: str) -> str:
 
 # ---------------------------------------------------------------- registry
 def build_registry() -> list[dict]:
-    ncaa = [x for x in json.loads((ROOT / "ncaa_mfb.json").read_text()) if x["division"] == 3]
-    wiki = json.loads((ROOT / "wiki_d3_list.json").read_text())
+    ncaa = json.loads((ROOT / "ncaa_mfb.json").read_text())
+    wiki_by_div = json.loads((ROOT / "wiki_ncaa_lists.json").read_text())
+
+    def division_of(x: dict) -> str:
+        if x["division"] == 1:
+            return "NCAA D-I FBS" if x.get("subdivision") == 1 else "NCAA D-I FCS"
+        return {2: "NCAA D-II", 3: "NCAA D-III"}[x["division"]]
     states = {
         "AL": "Alabama", "AR": "Arkansas", "CA": "California", "CO": "Colorado", "CT": "Connecticut",
         "DC": "District of Columbia", "DE": "Delaware", "FL": "Florida", "GA": "Georgia", "IA": "Iowa",
@@ -224,24 +229,35 @@ def build_registry() -> list[dict]:
         "NJ": "New Jersey", "NY": "New York", "OH": "Ohio", "OR": "Oregon", "PA": "Pennsylvania",
         "RI": "Rhode Island", "SC": "South Carolina", "TN": "Tennessee", "TX": "Texas", "VA": "Virginia",
         "VT": "Vermont", "WA": "Washington", "WI": "Wisconsin", "WV": "West Virginia",
+        "AK": "Alaska", "AZ": "Arizona", "HI": "Hawaii", "ID": "Idaho", "KS": "Kansas", "MT": "Montana",
+        "NE": "Nebraska", "NV": "Nevada", "NM": "New Mexico", "ND": "North Dakota", "OK": "Oklahoma",
+        "SD": "South Dakota", "UT": "Utah", "WY": "Wyoming", "PR": "Puerto Rico",
     }
     out = []
     used = set()
     for x in ncaa:
         state = x["memberOrgAddress"]["state"]
-        cands = [w for w in wiki if w["state"] == states.get(state, state) and w["team"] not in used]
+        division = division_of(x)
+        wiki = wiki_by_div.get(division, [])
+        cands = [w for w in wiki if w["state"] in (state, states.get(state, state)) and (division, w["team"]) not in used]
         official = x["nameOfficial"]
         best, score = None, 0.0
+        threshold = 0.45
         for w in cands:
-            short = w["team"].replace("^", "").replace("*", "").strip()
-            core = re.sub(r"\s*\(.*?\)", "", short)
-            s = difflib.SequenceMatcher(None, core.lower(), official.lower()).ratio()
-            if core.lower() in official.lower():
-                s += 0.6
+            if division != "NCAA D-III" and w.get("title"):
+                # D-I/D-II: compare the official name with the linked university article title
+                s = difflib.SequenceMatcher(None, norm_school(official), norm_school(w["title"])).ratio()
+                threshold = 0.8
+            else:
+                short = w["team"].replace("^", "").replace("*", "").strip()
+                core = re.sub(r"\s*\(.*?\)", "", short)
+                s = difflib.SequenceMatcher(None, core.lower(), official.lower()).ratio()
+                if core.lower() in official.lower():
+                    s += 0.6
             if s > score:
                 best, score = w, s
-        if best and score >= 0.45:
-            used.add(best["team"])
+        if best and score >= threshold:
+            used.add((division, best["team"]))
         else:
             best = None
         ath = (x["athleticWebUrl"] or "").replace("https://", "").replace("http://", "").strip("/")
@@ -258,16 +274,78 @@ def build_registry() -> list[dict]:
             "state": state,
             "city": None,
             "private": x["privateFlag"] == "Y",
-            "division": "NCAA D-III",
+            "division": division,
             "athletics_url": f"https://{ath}" if ath else None,
             "school_url": f"https://{(x['webSiteUrl'] or '').replace('https://', '').replace('http://', '').strip('/')}",
             "slug": slugify(short),
         })
+    second_pass_match(out, wiki_by_div, used, states)
     apply_overrides(out)
+    dedupe_slugs(out)
     (ROOT / "work" / "registry.json").write_text(json.dumps(out, indent=1))
     unmatched = [p["name"] for p in out if not p["nickname"]]
     print(f"registry: {len(out)} programs, {len(unmatched)} without a Wikipedia match: {unmatched[:12]}")
     return out
+
+
+def norm_school(name: str) -> str:
+    n = name.lower().replace("u.s.", "united states").replace("&", "and")
+    n = re.sub(r"\(.*?\)", " ", n)
+    n = re.sub(r"[^a-z0-9 ]+", " ", n)
+    n = re.sub(r"\b(the|main campus|at|of)\b", " ", n)
+    return re.sub(r"\s+", " ", n).strip()
+
+
+def dedupe_slugs(out: list[dict]) -> None:
+    """Colliding slugs: D-III programs keep theirs (already published); others get a state suffix."""
+    from collections import Counter
+    counts = Counter(p["slug"] for p in out)
+    for p in out:
+        if counts[p["slug"]] > 1 and p["division"] != "NCAA D-III":
+            p["slug"] = f"{p['slug']}-{p['state'].lower()}"
+    counts = Counter(p["slug"] for p in out)
+    for p in out:
+        if counts[p["slug"]] > 1 and p["division"] != "NCAA D-III":
+            p["slug"] = f"{p['slug']}-{p['division'].split()[-1].lower()}"
+
+
+def second_pass_match(out: list[dict], wiki_by_div: dict, used: set, states: dict) -> None:
+    """Match leftovers by acronym ("UAB", "BYU", "UCLA"), then by the only unused entry in the same state and division."""
+    stop = {"of", "the", "at", "and", "university", "college", "state"}
+
+    def acronym(name: str) -> str:
+        words = [w for w in re.split(r"[\s,\-]+", re.sub(r"\(.*?\)", "", name)) if w]
+        return "".join(w[0] for w in words if w.lower() not in {"of", "the", "at", "and"}).upper()
+
+    for p in out:
+        if p["nickname"]:
+            continue
+        if p["division"] != "NCAA D-III":
+            # D-I/D-II leftovers: looser title match, only when the best candidate in the state is clear
+            local = [w for w in wiki_by_div.get(p["division"], []) if (p["division"], w["team"]) not in used and w.get("title")
+                     and w["state"] in (p["state"], states.get(p["state"], p["state"]))]
+            scored = sorted(((difflib.SequenceMatcher(None, norm_school(p["name"]), norm_school(w["title"])).ratio(), w) for w in local),
+                            key=lambda x: -x[0])
+            if scored and scored[0][0] >= 0.55 and (len(scored) == 1 or scored[0][0] - scored[1][0] >= 0.15):
+                hit = scored[0][1]
+                used.add((p["division"], hit["team"]))
+                p["short_name"], p["nickname"], p["conference_abbr"] = hit["team"], hit["nick"], hit.get("conf")
+                p["slug"] = slugify(hit["team"])
+            continue
+        wiki = [w for w in wiki_by_div.get(p["division"], []) if (p["division"], w["team"]) not in used]
+        local = [w for w in wiki if w["state"] in (p["state"], states.get(p["state"], p["state"]))]
+        hit = next((w for w in local if w["team"].replace(".", "").replace(" ", "").upper() == acronym(p["name"])), None)
+        if not hit:
+            core = [w for w in re.findall(r"[a-z]+", p["name"].lower()) if w not in stop]
+            scored = [(sum(1 for t in core if t in w["team"].lower()), w) for w in local]
+            scored = [x for x in scored if x[0] > 0]
+            scored.sort(key=lambda x: -x[0])
+            if scored and (len(scored) == 1 or scored[0][0] > scored[1][0]):
+                hit = scored[0][1]
+        if hit:
+            used.add((p["division"], hit["team"]))
+            p["short_name"], p["nickname"], p["conference_abbr"] = hit["team"], hit["nick"], hit.get("conf")
+            p["slug"] = slugify(hit["team"])
 
 
 # Programs the Wikipedia join gets wrong or misses: official name -> (short name, nickname)
@@ -281,6 +359,32 @@ OVERRIDES = {
     "University of the South": ("Sewanee", "Tigers"),
     "Worcester Polytechnic Institute": ("WPI", "Engineers"),
     "Worcester State University": ("Worcester State", "Lancers"),
+    "California Polytechnic State University": ("Cal Poly", "Mustangs"),
+    "University of California, Berkeley": ("California", "Golden Bears"),
+    "University of Connecticut": ("UConn", "Huskies"),
+    "Florida State University": ("Florida State", "Seminoles"),
+    "University of Hawaii, Manoa": ("Hawaii", "Rainbow Warriors"),
+    "University of Louisiana at Lafayette": ("Louisiana", "Ragin' Cajuns"),
+    "University of Massachusetts, Amherst": ("UMass", "Minutemen"),
+    "Mercyhurst University": ("Mercyhurst", "Lakers"),
+    "Mississippi State University": ("Mississippi State", "Bulldogs"),
+    "University of Nevada, Reno": ("Nevada", "Wolf Pack"),
+    "University of New Haven": ("New Haven", "Chargers"),
+    "University of North Carolina, Chapel Hill": ("North Carolina", "Tar Heels"),
+    "Shawnee State University": ("Shawnee State", "Bears"),
+    "University of South Florida": ("South Florida", "Bulls"),
+    "University of Texas at Austin": ("Texas", "Longhorns"),
+    "U.S. Military Academy": ("Army", "Black Knights"),
+    "U.S. Naval Academy": ("Navy", "Midshipmen"),
+    "University of West Florida": ("West Florida", "Argonauts"),
+    "University of West Georgia": ("West Georgia", "Wolves"),
+    "University at Albany": ("Albany", "Great Danes"),
+    "Bloomsburg University of Pennsylvania": ("Bloomsburg", "Huskies"),
+    "Pennsylvania Western University, California": ("PennWest California", "Vulcans"),
+    "Pennsylvania Western University, Clarion": ("PennWest Clarion", "Golden Eagles"),
+    "Pennsylvania Western University, Edinboro": ("PennWest Edinboro", "Fighting Scots"),
+    "Lock Haven University of Pennsylvania": ("Lock Haven", "Bald Eagles"),
+    "Virginia Polytechnic Institute and State University": ("Virginia Tech", "Hokies"),
 }
 
 
@@ -295,8 +399,8 @@ def apply_overrides(registry: list[dict]) -> None:
     for p in registry:
         p["short_name"] = re.sub(r"\s*\[.*?\]", "", p["short_name"]).strip()
         p["conference_abbr"] = clean_conference_abbr(p["conference_abbr"])
-        if p["name"] in OVERRIDES:
-            p["short_name"], p["nickname"] = OVERRIDES[p["name"]]
+        if p["name"].strip() in OVERRIDES:
+            p["short_name"], p["nickname"] = OVERRIDES[p["name"].strip()]
             p["conference_abbr"] = None
         p["slug"] = slugify(p["short_name"])
     abbr = {p["conference"]: p["conference_abbr"] for p in registry if p["conference_abbr"] and not p["conference_abbr"].isdigit()}
