@@ -32,3 +32,9 @@ The source of truth if the conversation is summarized. Read with `docs/PROGRESS.
 - Audit: random-stint spot-check against bios, design/domain review of the new screens with Pat Ruley as the example, link crawl, production build.
 - Refresh the private demo (https://claude.ai/artifact/WHdcyt6LcaGe6z51aWZnGf) and the report; update the strategy doc's Ingestion numbers.
 - Note: `pipeline/work/` (crawl cache, bios, extracts) is not in git and does not survive a container change. Commit `data/*.json` outputs promptly.
+
+## History & freshness workstream (finished)
+- staff_changes.py + docs/RECRAWL.md: built, 11/11 tests. Verified. Blank-title false "demotions" fixed. Live refresh not yet run.
+- identity.py: 50/50 on hand-labelled pairs (22 true matches). data/identity_links.json is STALE: rerun `python3 -I pipeline/identity.py` after extraction + salaries finish, before resolve.
+- archive_history.py: built, 11 tests, but web.archive.org resets TLS from this machine (archive.org itself answers). Not worked around. Resume with `pilot` then `run --budget 10800` when reachable. Programs that blocked our live crawler stay excluded by default.
+- Alternative for past seasons: SIDEARM season roster pages (/sports/football/roster/<year>) list that year's staff.

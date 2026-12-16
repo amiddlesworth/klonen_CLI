@@ -1,6 +1,6 @@
 "use client";
 import { useState, useTransition, type ReactNode } from "react";
-import { Ellipsis, Flag, Forward, LayoutGrid, Lock, Mail, Send, ShieldCheck, UserPlus } from "lucide-react";
+import { Ellipsis, Flag, Forward, LayoutGrid, Lock, Mail, PenLine, Send, ShieldCheck, UserPlus } from "lucide-react";
 import type { DemoAccountOption } from "@/components/shell/types";
 import { Button, ButtonLink, buttonClasses } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
@@ -59,7 +59,7 @@ const FLEX = "max-md:flex-1";
  * Header actions (§8.4). Unclaimed profiles (every real profile today): Connect and Message open
  * the "Invite {first} to claim" sheet. Claimed: Connect creates a pending request for the coach
  * session, Message goes to /messaging. Visitors get the demo sign-in prompt. The owner view (the
- * coach demo on their own profile) swaps in claim and share affordances.
+ * coach demo on their own profile) swaps in Claim profile and Edit profile; Share moves into More.
  */
 export function ProfileActions({ person, viewer, accounts, connection: initialConnection, demo, pipeline, className }: ProfileActionsProps) {
   const toast = useToast();
@@ -98,9 +98,14 @@ export function ProfileActions({ person, viewer, accounts, connection: initialCo
       minWidth={220}
     >
       {viewer === "owner" ? (
-        <MenuLink href="/settings/availability" icon={Lock} description="Never shown on your public profile">
-          Open to opportunities
-        </MenuLink>
+        <>
+          <MenuLink href="/settings/availability" icon={Lock} description="Never shown on your public profile">
+            Open to opportunities
+          </MenuLink>
+          <MenuItem icon={Forward} onClick={share}>
+            Share profile
+          </MenuItem>
+        </>
       ) : (
         <MenuItem icon={Forward} onClick={share}>
           Share profile
@@ -161,9 +166,9 @@ export function ProfileActions({ person, viewer, accounts, connection: initialCo
         <ButtonLink href={`/claim/${person.slug}`} variant="primary" icon={ShieldCheck} phone="large" className={FLEX}>
           Claim profile
         </ButtonLink>
-        <Button icon={Forward} phone="large" className={FLEX} onClick={share}>
-          Share profile
-        </Button>
+        <ButtonLink href={`/in/${person.slug}/edit`} icon={PenLine} phone="large" className={FLEX}>
+          Edit profile
+        </ButtonLink>
       </>
     );
   } else if (!person.claimed || viewer === "visitor") {
