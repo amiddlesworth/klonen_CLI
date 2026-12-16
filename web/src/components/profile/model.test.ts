@@ -146,16 +146,17 @@ describe("groupText", () => {
 describe("one current title per page (X19)", () => {
   const current = row({ role: "Special Teams Coordinator / Safeties Coach", startYear: 2024, isCurrent: true, orgId: "pacific" });
   const past = row({ role: "Graduate Assistant", startYear: 2020, endYear: 2023, orgId: "pacific" });
-  it("shows the directory title on the current role and keeps the bio's wording for its Source", () => {
+  it("shows the directory title on the current role, not the bio's wording", () => {
     const ledger = buildLedger([current, past], { orgId: "pacific", directoryTitle: "Special Teams Coordinator / Defensive Backs Coach" });
     const [now, before] = ledger[0].items.filter((i) => i.kind === "role");
-    expect(now).toMatchObject({ title: "Special Teams Coordinator / Defensive Backs Coach", bioTitle: "Special Teams Coordinator / Safeties Coach" });
-    expect(before).toMatchObject({ title: "Graduate Assistant", bioTitle: null });
+    expect(now).toMatchObject({ title: "Special Teams Coordinator / Defensive Backs Coach" });
+    expect(now).not.toHaveProperty("bioTitle");
+    expect(before).toMatchObject({ title: "Graduate Assistant" });
     expect(currentHeadline([current, past], "pacific", "Special Teams Coordinator / Defensive Backs Coach")).toBe(now.kind === "role" ? now.title : "");
   });
   it("keeps the bio title when there is no directory title", () => {
     const ledger = buildLedger([current], { orgId: "pacific", directoryTitle: null });
-    expect(ledger[0].items[0]).toMatchObject({ title: "Special Teams Coordinator / Safeties Coach", bioTitle: null });
+    expect(ledger[0].items[0]).toMatchObject({ title: "Special Teams Coordinator / Safeties Coach" });
   });
 });
 

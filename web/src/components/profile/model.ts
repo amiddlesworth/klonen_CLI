@@ -223,8 +223,6 @@ export type LedgerItem =
       role: SportRow;
       /** The title the row shows (roleTitle; the staff directory's title on the current role, as in the header). */
       title: string;
-      /** The bio's own wording when the row shows a different title: it lives in the Source disclosure only. */
-      bioTitle: string | null;
       range: RangeText;
       inferred: boolean;
       reason: string;
@@ -277,7 +275,6 @@ export function buildLedger(rows: SportRow[], current?: { orgId: string | null; 
         kind: "role",
         role,
         title,
-        bioTitle: role === titled && directory && directory.toLowerCase() !== role.role.trim().toLowerCase() ? role.role.trim() : null,
         range: spanText(role),
         inferred: !role.yearsExplicit && (!!role.startYear || !!role.endYear),
         reason: inferredReason(role.evidence),
@@ -321,7 +318,7 @@ export function buildLedger(rows: SportRow[], current?: { orgId: string | null; 
  * The header's current role: the person's current title (the staff directory's words, which the Me menu,
  * the feed and other people's tree rows also use, so a coach reads the same everywhere), else the role of
  * the current coaching stint at the current program. The Experience row of that stint shows the same
- * title (buildLedger); the bio's own wording stays in its Source disclosure.
+ * title (buildLedger); the bio's own wording stays in the record (edit view and claim review).
  */
 export function currentHeadline(rows: SportRow[], currentOrgId: string | null, directoryTitle: string | null): string | null {
   if (directoryTitle?.trim()) return directoryTitle.trim();

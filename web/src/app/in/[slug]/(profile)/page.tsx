@@ -23,6 +23,7 @@ import { AlsoViewedCard, CurrentProgramCard, ProfileBreadcrumb, SameTreeCard, sa
 import { TreeCard } from "@/components/profile/TreeCard";
 import { TwoColumnLayout } from "@/components/shell/Layouts";
 import { BRAND } from "@/lib/brand";
+import { sourceDomain } from "@/lib/format";
 import { getDemoAccounts } from "@/lib/queries/shell";
 import {
   getAlmaMaterOrg,
@@ -103,7 +104,7 @@ export default async function ProfilePage({ params }: Props) {
   const edits = await getVisibleProfileEdits(person, isOwner && session ? session.user : null).catch(() => null);
   const coachRows = edits?.experienceEdited ? editedRows(edits.stints, await getSourcedStints(person.id)) : null;
   const rows = [...(coachRows ?? profile.experience.flatMap((g) => g.roles)), ...playing];
-  // The current role shows the header's title (the staff directory's); the bio's wording stays in its Source.
+  // The current role shows the header's title (the staff directory's), not the bio's wording.
   // A title the coach rewrote for the current role is shown as written (edits.ts profileDirectoryTitle).
   const directoryTitle = profileDirectoryTitle(coachRows, currentOrg?.id ?? null, person.currentTitle);
   const ledger = buildLedger(rows, { orgId: currentOrg?.id ?? null, directoryTitle });
@@ -125,6 +126,13 @@ export default async function ProfilePage({ params }: Props) {
   const treeExplains = treeModel.groups.length > 0 && treeModel.inferred;
   const sameExplains = sameTreeInferred(sameTree) && experienceKeyYear == null && !playingExplains && !treeExplains;
   const sources = [...new Set([person.sourceUrl, ...profile.sources].filter((u): u is string => !!u))];
+  // One profile-level link to the official bio the record was built from ("the Rowan athletics bio"): the
+  // person's own bio, named for the current program, else the first stint's source page by its domain.
+  const bio = person.sourceUrl
+    ? { url: person.sourceUrl, label: currentOrg ? `${currentOrg.shortName} athletics bio` : `${sourceDomain(person.sourceUrl)} staff bio` }
+    : sources[0]
+      ? { url: sources[0], label: `${sourceDomain(sources[0])} staff bio` }
+      : null;
 
   const profilePerson = { id: person.id, slug: person.slug, fullName: person.fullName, firstName, claimed: person.claimed };
   // Structured data only for real coaches: a fictional demo candidate must not tell search engines it works at a real college.
@@ -166,8 +174,7 @@ export default async function ProfilePage({ params }: Props) {
         accounts={accounts}
         connection={connection}
         stats={{ seasons: seasons.length || null, seasonsPlus: undatedRoles > 0, stops: coachingStops(rows), treeSize: treeModel.unique, first }}
-        sources={sources}
-        hasRoles={rows.length > 0}
+        bio={bio}
         edited={!!edits && (!!edits.about || !!edits.headline || edits.experienceEdited)}
       />
       <HowConnectedCard person={{ id: person.id, slug: person.slug, fullName: person.fullName, firstName, isDemo: person.isDemo }} session={session} />
@@ -195,11 +202,9 @@ export default async function ProfilePage({ params }: Props) {
         inferredKeyYear={experienceKeyYear}
         otherSportRoles={otherSportRoleCount(rows)}
         staffOnlyRoles={staffOnlyRoleCount(rows)}
-        isDemo={person.isDemo}
-        coachProvided={coachRows?.filter((r) => r.coachProvided).map((r) => ({ id: r.id, sourceSays: r.sourceSays }))}
         editedBy={coachRows ? firstName : null}
       />
-      <PlayingCard rows={playing} personName={person.fullName} explainInferred={playingExplains} />
+      <PlayingCard rows={playing} explainInferred={playingExplains} />
       <TreeCard model={treeModel} slug={slug} firstName={firstName} personName={person.fullName} explainInferred={treeExplains} isDemo={person.isDemo} />
       <EducationCard almaMater={person.almaMater} org={almaOrg} />
     </TwoColumnLayout>

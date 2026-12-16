@@ -1,7 +1,6 @@
 import { InferredKey } from "@/components/data/InferredYear";
 import { ProgramBadges } from "@/components/data/Badges";
 import { SectionCard } from "@/components/data/SectionCard";
-import { SourceDisclosure } from "@/components/data/SourceDisclosure";
 import { OrgMark } from "@/components/ui/OrgMark";
 import type { AlmaMaterOrg } from "@/lib/queries/profile";
 import { LedgerRange, dottedYear } from "./LedgerRange";
@@ -21,9 +20,9 @@ export function playingDottedYear(rows: SportRow[]): number | null {
 /**
  * Playing career (§8.4): stints with asPlayer only, in the group-header layout (tile, school +
  * chips, position line, range dotted when inferred). A stint in another sport names it ("Baseball ·
- * Player (catcher)"). Hidden when empty.
+ * Player (catcher)"). No per-stint source markers (docs/STATUS.md). Hidden when empty.
  */
-export function PlayingCard({ rows, personName, explainInferred }: { rows: SportRow[]; personName: string; explainInferred: boolean }) {
+export function PlayingCard({ rows, explainInferred }: { rows: SportRow[]; explainInferred: boolean }) {
   if (!rows.length) return null;
   return (
     <SectionCard id="playing" title="Playing career">
@@ -45,7 +44,6 @@ export function PlayingCard({ rows, personName, explainInferred }: { rows: Sport
                   </div>
                   <LedgerRange text={text} inferred={inferred} reason={inferredReason(r.evidence)} className="md:max-w-[60%]" />
                 </div>
-                <SourceDisclosure evidence={r.evidence} sourceUrl={r.sourceUrl} sourceDetail={`${personName} bio`} className="mt-0.5" />
               </div>
             </li>
           );

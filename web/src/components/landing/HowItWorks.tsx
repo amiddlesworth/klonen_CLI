@@ -5,7 +5,7 @@ import { SectionHeader } from "./SectionHeader";
 const STEPS = [
   {
     title: "Built from public sources",
-    body: "We read athletics staff pages and coach bios. Every stint keeps the sentence it came from, and years a bio implies but doesn't state are marked as inferred.",
+    body: "We read athletics staff pages and coach bios, and each profile links to the bio it was built from. Years a bio implies but doesn't state are marked as inferred.",
     link: { href: "/about#data-sources", label: "How the data is sourced" },
   },
   {

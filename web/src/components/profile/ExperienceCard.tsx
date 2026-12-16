@@ -4,7 +4,6 @@ import { ProgramBadges } from "@/components/data/Badges";
 import { InferredKey } from "@/components/data/InferredYear";
 import { SeasonStrip, type StripStint } from "@/components/data/SeasonStrip";
 import { SectionCard } from "@/components/data/SectionCard";
-import { SourceDisclosure } from "@/components/data/SourceDisclosure";
 import { keepParen } from "@/components/data/TitleOrg";
 import { Icon } from "@/components/ui/Icon";
 import { OrgMark } from "@/components/ui/OrgMark";
@@ -36,13 +35,6 @@ type ExperienceCardProps = {
   otherSportRoles?: number;
   /** Unclassified football staff roles with no coaching title ("Faculty Liaison"): listed, not counted. */
   staffOnlyRoles?: number;
-  /** A fictional demo candidate: its stints have no source, so each says so instead of a Source disclosure. */
-  isDemo?: boolean;
-  /**
-   * Rows the coach added or corrected (edits.ts): each says "Coach-provided", with what the source says
-   * where a correction differs from it ("Source says 2015–2022") and the stint's Source disclosure.
-   */
-  coachProvided?: { id: number; sourceSays: string | null }[];
   /** The list comes from the coach's edits: the footer says "Edited by {first name}". */
   editedBy?: string | null;
 };
@@ -86,7 +78,9 @@ export function OrgName({ org }: { org: Pick<OrgSummary, "slug" | "name" | "inRe
 /**
  * Experience (§8.4): season strip, then one group per program, newest first. The program always
  * leads (tile, name, chips, total range); role rows sit on a dot rail and carry their own range
- * only when the program has two or more roles. Every role has a Source disclosure.
+ * only when the program has two or more roles. No per-role source or confidence markers (founder
+ * decision, docs/STATUS.md): the evidence stays in the database, the edit view and claim review, and the
+ * header links the staff bio the profile was built from.
  */
 export function ExperienceCard({
   groups,
@@ -100,8 +94,6 @@ export function ExperienceCard({
   inferredKeyYear,
   otherSportRoles = 0,
   staffOnlyRoles = 0,
-  isDemo = false,
-  coachProvided = [],
   editedBy = null,
 }: ExperienceCardProps) {
   const claimLink = owner ? (
@@ -109,7 +101,6 @@ export function ExperienceCard({
       Edit experience
     </TextLink>
   ) : undefined;
-  const provided = new Map(coachProvided.map((c) => [c.id, c.sourceSays]));
 
   if (!groups.length) {
     return (
@@ -132,7 +123,7 @@ export function ExperienceCard({
   const hasPast = roles.some((r) => !r.role.isCurrent);
   const hasAway = items.some((i) => i.kind === "away");
   const meta = [`${groups.length} ${groups.length === 1 ? "program" : "programs"}`, seasons > 0 && seasonsText(seasons, undatedRoles)].filter(Boolean).join(" · ");
-  const item = (g: LedgerGroup) => ({ key: g.org.id, node: <ExperienceGroup group={g} personName={personName} isDemo={isDemo} provided={provided} /> });
+  const item = (g: LedgerGroup) => ({ key: g.org.id, node: <ExperienceGroup group={g} /> });
 
   return (
     // The owner's "Claim profile" link sits in the legend row, so the title row keeps one right-aligned item at every width.
@@ -213,7 +204,7 @@ export function ledgerDottedYear(groups: LedgerGroup[]): number | null {
 }
 
 /** One program group's content; ExperienceList wraps it in its list item. */
-function ExperienceGroup({ group, personName, isDemo, provided }: { group: LedgerGroup; personName: string; isDemo: boolean; provided: Map<number, string | null> }) {
+function ExperienceGroup({ group }: { group: LedgerGroup }) {
   const { org } = group;
   const multi = group.roleCount > 1;
   const place = stateName(org.state);
@@ -275,31 +266,6 @@ function ExperienceGroup({ group, personName, isDemo, provided }: { group: Ledge
                 />
               )}
               <p className={cn("col-start-2 text-small text-fg-2", rowRange ? "row-start-3 md:row-start-2" : "row-start-2")}>{levelLine(role)}</p>
-              {provided.has(role.id) ? (
-                // Added or corrected by the coach: kept apart from what the sources say, and labelled so. A
-                // corrected copy keeps its receipt: what the source says where it differs, and its quote.
-                <div className={cn("col-start-2 mt-0.5", rowRange ? "row-start-4 md:row-start-3" : "row-start-3")}>
-                  <p className="text-caption text-fg-3">
-                    Coach-provided
-                    {provided.get(role.id) && <> · {provided.get(role.id)}</>}
-                  </p>
-                  <SourceDisclosure evidence={role.evidence} sourceUrl={role.sourceUrl} sourceDetail={`${personName} bio`} className="mt-0.5" />
-                </div>
-              ) : isDemo ? (
-                // A demo stint has no source: say so plainly (no quote marks, nothing styled as evidence).
-                <p className={cn("col-start-2 mt-0.5 text-caption text-fg-3", rowRange ? "row-start-4 md:row-start-3" : "row-start-3")}>
-                  Demo record, not from a source
-                </p>
-              ) : (
-                <SourceDisclosure
-                  evidence={role.evidence}
-                  sourceUrl={role.sourceUrl}
-                  sourceDetail={`${personName} bio`}
-                  // The row shows the staff directory's title (the header's); the bio's own wording stays here.
-                  note={item.bioTitle ? `Shown with the staff directory's title. Title in the bio: ${item.bioTitle}` : undefined}
-                  className={cn("col-start-2 mt-0.5", rowRange ? "row-start-4 md:row-start-3" : "row-start-3")}
-                />
-              )}
             </li>
           );
         })}

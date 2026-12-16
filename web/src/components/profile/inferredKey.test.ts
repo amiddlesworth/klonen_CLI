@@ -32,7 +32,7 @@ const org = { id: "o", slug: "o", name: "O", shortName: "O", nickname: null, lev
 const group = (range: RangeText, inferred: boolean, roles: { range: RangeText; inferred: boolean }[] = [], dated = true): LedgerGroup =>
   ({
     org,
-    items: roles.map((r, i) => ({ kind: "role", role: { id: i }, title: "Coach", bioTitle: null, range: r.range, inferred: r.inferred, reason: "", awayAfter: false })),
+    items: roles.map((r, i) => ({ kind: "role", role: { id: i }, title: "Coach", range: r.range, inferred: r.inferred, reason: "", awayAfter: false })),
     roleCount: Math.max(1, roles.length),
     range,
     inferred,

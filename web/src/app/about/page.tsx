@@ -13,7 +13,7 @@ const sections = (coverage: LevelCoverage[] | null) => [
     title: "Data sources",
     body: [
       coverageSentence(coverage),
-      "Every stint keeps the sentence it came from and a link to the page. Years that a bio implies but does not state are marked as inferred. Profiles that a coach has not claimed say so, and coaches can claim and correct them.",
+      "Each profile links to the staff bio it was built from, and every stint keeps the sentence it came from for the coach to check when claiming. Years that a bio implies but does not state are marked as inferred. Profiles that a coach has not claimed say so, and coaches can claim and correct them.",
     ],
   },
   {

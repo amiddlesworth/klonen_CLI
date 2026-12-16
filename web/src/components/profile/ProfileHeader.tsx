@@ -13,7 +13,6 @@ import { Card } from "@/components/ui/Card";
 import { Chip, SampleChip } from "@/components/ui/Chip";
 import { Icon } from "@/components/ui/Icon";
 import type { OrgSummary } from "@/lib/queries/people";
-import { sourceDomain } from "@/lib/format";
 import { stateName } from "./model";
 import { ProfileActions, type ProfileViewer } from "./ProfileActions";
 import type { ProfilePerson } from "./ProfileDialogs";
@@ -36,9 +35,11 @@ type ProfileHeaderProps = {
     treeSize: number;
     first: { year: number; inferred: boolean; reason: string } | null;
   };
-  /** Staff bio URLs the record was built from. */
-  sources: string[];
-  hasRoles: boolean;
+  /**
+   * The one official bio the banner links ("the Rowan athletics bio"), or null. No per-stint source
+   * markers anywhere on the profile (docs/STATUS.md): this line is the profile's only source link.
+   */
+  bio: { url: string; label: string } | null;
   /**
    * The owner's edits are shown in place of the sourced record (coach-provided About, headline or
    * Experience). In the demo they are this browser's only; the strip and banner say so.
@@ -60,7 +61,7 @@ function Missing() {
  * profiles, the source banner. Owner view (coach demo on their own profile) opens with a strip
  * labelled Demo that says only they see the edit controls.
  */
-export function ProfileHeader({ person, currentOrg, viewer, accounts, connection, stats, sources, hasRoles, edited = false }: ProfileHeaderProps) {
+export function ProfileHeader({ person, currentOrg, viewer, accounts, connection, stats, bio, edited = false }: ProfileHeaderProps) {
   const first = person.firstName;
   const programHref = currentOrg?.inRegistry ? `/programs/${currentOrg.slug}` : null;
   const place = stateName(currentOrg?.state);
@@ -161,7 +162,7 @@ export function ProfileHeader({ person, currentOrg, viewer, accounts, connection
 
       <StatGroup stats={statList} label="Career stats" className="mt-4 md:mt-5" />
 
-      {person.isDemo ? <DemoBanner /> : !person.claimed && <SourceBanner person={person} sources={sources} hasRoles={hasRoles} owner={viewer === "owner"} edited={edited} />}
+      {person.isDemo ? <DemoBanner /> : !person.claimed && <SourceBanner person={person} bio={bio} owner={viewer === "owner"} />}
     </Card>
   );
 }
@@ -187,11 +188,10 @@ function DemoBanner() {
 }
 
 /**
- * Source banner (§8.3): built from public sources, with a link to each staff bio, and "Is this
- * you? Claim profile". Neutral on purpose: unclaimed is normal. role="note".
+ * Source banner (§8.3): built from public sources, with one link to the official bio the profile was
+ * built from, and "Is this you? Claim profile". Neutral on purpose: unclaimed is normal. role="note".
  */
-function SourceBanner({ person, sources, hasRoles, owner, edited }: { person: ProfilePerson; sources: string[]; hasRoles: boolean; owner: boolean; edited: boolean }) {
-  const shown = sources.slice(0, 3);
+function SourceBanner({ person, bio, owner }: { person: ProfilePerson; bio: { url: string; label: string } | null; owner: boolean }) {
   return (
     <div
       role="note"
@@ -199,21 +199,13 @@ function SourceBanner({ person, sources, hasRoles, owner, edited }: { person: Pr
     >
       <Icon icon={Info} size={16} className="mt-0.5 text-fg-2" />
       <p className="min-w-0 flex-1 basis-[calc(100%-28px)] md:basis-auto">
-        {shown.length ? (
+        {bio ? (
           <>
-            Built from public sources:{" "}
-            {shown.map((url, i) => (
-              <span key={url}>
-                {i > 0 && (i === shown.length - 1 ? " and the " : ", the ")}
-                <SourceLink href={url} label={`${sourceDomain(url)} staff bio`} />
-              </span>
-            ))}
-            .
+            Built from public sources, including the <SourceLink href={bio.url} label={bio.label} />.
           </>
         ) : (
           "Built from public sources."
         )}
-        {hasRoles && (edited ? " Roles from a source show the sentence they came from; the rest are coach-provided." : " Each role below shows the sentence it came from.")}
       </p>
       {!owner && (
         <div className="flex w-full items-center justify-between gap-2.5 pl-7 md:w-auto md:shrink-0 md:justify-start md:pl-0">
