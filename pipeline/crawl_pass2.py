@@ -92,6 +92,8 @@ if __name__ == "__main__":
             fixed += 1
             print("fixed", reg[s["program_id"]]["short_name"], len(new["staff"]), new["url"])
         staff[i] = new
+        if i % 20 == 0:
+            (WORK / "staff.json").write_text(json.dumps(staff, indent=1))  # save progress
     (WORK / "staff.json").write_text(json.dumps(staff, indent=1))
     ok = sum(1 for s in staff if s["staff"])
     print(f"pass2 fixed {fixed}; now {ok}/{len(staff)} programs with staff")
