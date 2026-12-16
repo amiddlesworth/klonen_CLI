@@ -13,17 +13,19 @@ type AboutCardProps = {
   firstName: string;
   slug: string;
   owner: boolean;
+  /** The About comes from the owner's edits (shown only to them in the demo). */
+  edited?: boolean;
 };
 
 /**
- * About (§8.4). Claimed: the coach's own text. Unclaimed: a verbatim quote from the staff bio with
+ * About (§8.4). Claimed, or the owner's edit: the coach's own text. Unclaimed: a verbatim quote from the staff bio with
  * its attribution (we never write biography about real people), or the empty state.
  */
-export function AboutCard({ about, excerpt, sourceUrl, firstName, slug, owner }: AboutCardProps) {
+export function AboutCard({ about, excerpt, sourceUrl, firstName, slug, owner, edited = false }: AboutCardProps) {
   const who = owner ? "You" : firstName;
   const action = owner ? (
-    <TextLink href={`/claim/${slug}`} arrow target24 className="text-small">
-      Claim profile
+    <TextLink href={`/in/${slug}/edit#about`} arrow target24 className="text-small">
+      Edit About
     </TextLink>
   ) : undefined;
 
@@ -31,6 +33,7 @@ export function AboutCard({ about, excerpt, sourceUrl, firstName, slug, owner }:
     return (
       <SectionCard id="about" title="About" action={action}>
         <p className="max-w-prose whitespace-pre-line text-prose">{about.trim()}</p>
+        {edited && <p className="mt-3 text-caption text-fg-3">Written by {firstName} · coach-provided</p>}
       </SectionCard>
     );
   }
@@ -53,7 +56,7 @@ export function AboutCard({ about, excerpt, sourceUrl, firstName, slug, owner }:
           }
         />
         <p className="mt-3 text-caption text-fg-3">
-          {who} can replace this with {owner ? "your" : "their"} own About after claiming the profile.
+          {owner ? "You can replace this with your own About in Edit profile." : `${who} can replace this with their own About after claiming the profile.`}
         </p>
       </SectionCard>
     );
@@ -64,7 +67,7 @@ export function AboutCard({ about, excerpt, sourceUrl, firstName, slug, owner }:
       id="about"
       title="About"
       action={action}
-      empty={{ icon: TextQuote, title: "No About yet.", description: `${who} can add one after claiming the profile.` }}
+      empty={{ icon: TextQuote, title: "No About yet.", description: owner ? "You can add one in Edit profile." : `${who} can add one after claiming the profile.` }}
     />
   );
 }
