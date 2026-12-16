@@ -1,0 +1,818 @@
+[
+ {
+  "id": 1,
+  "a": {
+   "source": "people",
+   "ref": "p-rj-malson",
+   "name": "RJ Malson"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-511|2026|norwichathletics.com/sports/football/roster/coaches/rj-malson/746",
+   "name": "RJ Malson"
+  },
+  "stratum": "same_url",
+  "label": "same",
+  "reason": "Same bio URL; staff row is the current Norwich staff entry of the people.json coach."
+ },
+ {
+  "id": 2,
+  "a": {
+   "source": "people",
+   "ref": "p-craig-knoche",
+   "name": "Craig Knoche"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-137|2026|athletics.uchicago.edu/sports/football/roster/coaches/craig-knoche/849",
+   "name": "Craig Knoche"
+  },
+  "stratum": "same_url",
+  "label": "same",
+  "reason": "Same bio URL and same head-coach title at Chicago."
+ },
+ {
+  "id": 3,
+  "a": {
+   "source": "people",
+   "ref": "p-taurice-scott",
+   "name": "Taurice Scott"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-452|2026|athletics.mountunion.edu/sports/football/roster/coaches/taurice-scott/976",
+   "name": "Taurice Scott"
+  },
+  "stratum": "same_url",
+  "label": "same",
+  "reason": "Same bio URL; same WR coach at Mount Union."
+ },
+ {
+  "id": 4,
+  "a": {
+   "source": "extract",
+   "ref": "gobearcats.com/sports/football/roster/season/2026/staff/drew-seymour",
+   "name": "Drew Seymour"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-140|2026|gobearcats.com/sports/football/roster/season/2026/staff/drew-seymour",
+   "name": "Drew Seymour"
+  },
+  "stratum": "same_url",
+  "label": "same",
+  "reason": "Extract object and staff row come from the same Cincinnati bio page."
+ },
+ {
+  "id": 5,
+  "a": {
+   "source": "people",
+   "ref": "p-dan-mccarty",
+   "name": "Dan McCarty"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-614|2026|athletics.snc.edu/sports/football/roster/coaches/dan-mccarty/815",
+   "name": "Dan McCarty"
+  },
+  "stratum": "same_url",
+  "label": "same",
+  "reason": "Same bio URL; St. Norbert head coach since 2015."
+ },
+ {
+  "id": 6,
+  "a": {
+   "source": "people",
+   "ref": "p-cody-baethke",
+   "name": "Cody Baethke"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-126|2026|athletics.central.edu/sports/football/roster/coaches/cody-baethke/1233",
+   "name": "Cody Baethke"
+  },
+  "stratum": "same_url",
+  "label": "same",
+  "reason": "Same bio URL; bio says he rejoined Central in Jan 2026 as associate HC/DC, matching the staff title."
+ },
+ {
+  "id": 7,
+  "a": {
+   "source": "people",
+   "ref": "p-luke-candiano",
+   "name": "Luke Candiano"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-269|2026|hscathletics.com/sports/football/roster/coaches/luke-candiano/512",
+   "name": "Luke Candiano"
+  },
+  "stratum": "same_url",
+  "label": "same",
+  "reason": "Same bio URL; Hampden-Sydney chief of staff."
+ },
+ {
+  "id": 8,
+  "a": {
+   "source": "people",
+   "ref": "p-matt-tschetter",
+   "name": "Matt Tschetter"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-750|2026|go-knights.net/sports/football/roster/coaches/matt-tschetter/1262",
+   "name": "Matt Tschetter"
+  },
+  "stratum": "same_url",
+  "label": "same",
+  "reason": "Same bio URL; Wartburg DC/LB/recruiting coordinator."
+ },
+ {
+  "id": 9,
+  "a": {
+   "source": "people",
+   "ref": "p-devin-phillips",
+   "name": "Devin Phillips"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-1062|2026|goetbutigers.com/sports/football/roster/coaches/devin-phillips/1222",
+   "name": "Devin Phillips"
+  },
+  "stratum": "same_other",
+  "label": "same",
+  "reason": "Bio URL changed (class-year slug); same name, same ETBU title, only one Devin Phillips on the staff."
+ },
+ {
+  "id": 10,
+  "a": {
+   "source": "people",
+   "ref": "p-john-alicea",
+   "name": "John Alicea"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-412|2026|mumonarchs.com/sports/football/roster/coaches/john-alicea/2510",
+   "name": "John Alicea"
+  },
+  "stratum": "same_other",
+  "label": "same",
+  "reason": "Same name and OL title at Methodist; URL id changed between crawls."
+ },
+ {
+  "id": 11,
+  "a": {
+   "source": "people",
+   "ref": "p-ryan-divergilis",
+   "name": "Ryan DiVergilis"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-730|2026|ursinusathletics.com/sports/football/roster/coaches/ryan-divergilis-24/867",
+   "name": "Ryan DiVergilis '24"
+  },
+  "stratum": "same_other",
+  "label": "same",
+  "reason": "Same person: people.json bio says DC in 2026 at Ursinus; staff title matches, URL now carries the '24 class year."
+ },
+ {
+  "id": 12,
+  "a": {
+   "source": "people",
+   "ref": "p-trent-devereaux",
+   "name": "Trent Devereaux"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-21|2026|almascots.com/sports/football/roster/coaches/trent-devereaux-24/782",
+   "name": "Trent Devereaux '24"
+  },
+  "stratum": "same_other",
+  "label": "same",
+  "reason": "Same WR coach at Alma; staff name carries class year '24."
+ },
+ {
+  "id": 13,
+  "a": {
+   "source": "people",
+   "ref": "p-ryan-ettinger",
+   "name": "Ryan Ettinger"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-21|2026|almascots.com/sports/football/roster/coaches/ryan-ettinger/773",
+   "name": "Ryan Ettinger"
+  },
+  "stratum": "same_other",
+  "label": "same",
+  "reason": "Same Alma coach; staff page now lists him as head coach (promotion), only one Ryan Ettinger on staff."
+ },
+ {
+  "id": 14,
+  "a": {
+   "source": "people",
+   "ref": "p-risan-garland",
+   "name": "Risan Garland"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-412|2026|mumonarchs.com/sports/football/roster/coaches/risan-garland-25/2511",
+   "name": "Risan Garland '25"
+  },
+  "stratum": "same_other",
+  "label": "same",
+  "reason": "Same Methodist assistant; class year suffix in staff name."
+ },
+ {
+  "id": 15,
+  "a": {
+   "source": "people",
+   "ref": "p-jeremy-priebe",
+   "name": "Jeremy Priebe"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-412|2026|mumonarchs.com/sports/football/roster/coaches/jeremy-priebe/2508",
+   "name": "Jeremy Priebe"
+  },
+  "stratum": "same_other",
+  "label": "same",
+  "reason": "Same Methodist TE coach, same title."
+ },
+ {
+  "id": 16,
+  "a": {
+   "source": "people",
+   "ref": "p-kobe-chambers",
+   "name": "Kobe Chambers"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-1062|2026|goetbutigers.com/sports/football/roster/coaches/kobe-chambers/1221",
+   "name": "Kobe Chambers"
+  },
+  "stratum": "same_other",
+  "label": "same",
+  "reason": "Same ETBU WR coach, same title."
+ },
+ {
+  "id": 17,
+  "a": {
+   "source": "people",
+   "ref": "p-brett-gross",
+   "name": "Brett Gross"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-730|2026|ursinusathletics.com/sports/football/roster/coaches/brett-gross-23/866",
+   "name": "Brett Gross '23"
+  },
+  "stratum": "same_other",
+  "label": "same",
+  "reason": "Same Ursinus DB coach; class year in staff name."
+ },
+ {
+  "id": 18,
+  "a": {
+   "source": "people",
+   "ref": "p-scott-brock",
+   "name": "Scott Brock"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-1062|2026|goetbutigers.com/sports/football/roster/coaches/scott-brock/1217",
+   "name": "Scott Brock"
+  },
+  "stratum": "same_other",
+  "label": "same",
+  "reason": "Same ETBU DC; people.json career and staff title agree."
+ },
+ {
+  "id": 19,
+  "a": {
+   "source": "people",
+   "ref": "p-cooper-o-gara",
+   "name": "Cooper O'Gara"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-21|2026|almascots.com/sports/football/roster/coaches/cooper-o-gara/777",
+   "name": "Cooper O'Gara"
+  },
+  "stratum": "same_other",
+  "label": "same",
+  "reason": "Same Alma DL coach."
+ },
+ {
+  "id": 20,
+  "a": {
+   "source": "people",
+   "ref": "p-josh-guilford",
+   "name": "Josh Guilford"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-21|2026|almascots.com/sports/football/roster/coaches/josh-guilford/781",
+   "name": "Josh Guilford"
+  },
+  "stratum": "same_other",
+  "label": "same",
+  "reason": "Same Alma RB coach."
+ },
+ {
+  "id": 21,
+  "a": {
+   "source": "people",
+   "ref": "p-jakob-woods",
+   "name": "Jakob Woods"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-412|2026|mumonarchs.com/sports/football/roster/coaches/jakob-woods/2504",
+   "name": "Jakob Woods"
+  },
+  "stratum": "same_other",
+  "label": "same",
+  "reason": "Same Methodist DC/DL coach; staff now adds interim head coach."
+ },
+ {
+  "id": 22,
+  "a": {
+   "source": "people",
+   "ref": "p-colin-hughes",
+   "name": "Colin Hughes"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-412|2026|mumonarchs.com/sports/football/roster/coaches/colin-hughes/2506",
+   "name": "Colin Hughes"
+  },
+  "stratum": "same_other",
+  "label": "same",
+  "reason": "Same Methodist DB coach."
+ },
+ {
+  "id": 23,
+  "a": {
+   "source": "staff",
+   "ref": "ncaa-333|2026|kwcpanthers.com/sports/football/roster/coaches/tyrone-young/1006",
+   "name": "Tyrone Young"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-333|2026|kwcpanthers.com/sports/football/roster/coaches/tyrone-young-sr-/1024",
+   "name": "Tyrone Young Sr."
+  },
+  "stratum": "diff_shared_org",
+  "label": "different",
+  "reason": "Two entries on one Kentucky Wesleyan staff page: Tyrone Young (head coach) and Tyrone Young Sr. (special assistant), father and son."
+ },
+ {
+  "id": 24,
+  "a": {
+   "source": "staff",
+   "ref": "ncaa-470|2026|newhavenchargers.com/sports/football/roster/coaches/anthony-mortali/2000",
+   "name": "Anthony Mortali"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-470|2026|newhavenchargers.com/sports/football/roster/coaches/tony-mortali/2008",
+   "name": "Tony Mortali"
+  },
+  "stratum": "diff_shared_org",
+  "label": "different",
+  "reason": "Two entries on one New Haven staff page: Tony Mortali (38 seasons) and Anthony Mortali (assistant secondary coach)."
+ },
+ {
+  "id": 25,
+  "a": {
+   "source": "people",
+   "ref": "p-alex-smith-christopher-newport",
+   "name": "Alex Smith"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-44|2026|averettcougars.com/sports/football/roster/coaches/al-smith/1441",
+   "name": "Al Smith"
+  },
+  "stratum": "diff_shared_org",
+  "label": "different",
+  "reason": "Al Smith has been at Averett since 2000 (played 1961-62); Alex Smith coached at Averett 2018-20 and is now at CNU. Two people."
+ },
+ {
+  "id": 26,
+  "a": {
+   "source": "staff",
+   "ref": "ncaa-147|2026|clemsontigers.com/sports/football/roster/season/2026/staff/tom-allen",
+   "name": "Tom Allen"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-147|2026|clemsontigers.com/sports/football/roster/season/2026/staff/thomas-allen",
+   "name": "Thomas Allen"
+  },
+  "stratum": "diff_shared_org",
+  "label": "different",
+  "reason": "Two Clemson staff entries: Tom Allen (DC, 33 years experience) and Thomas Allen (pass game coordinator, joined 2025)."
+ },
+ {
+  "id": 27,
+  "a": {
+   "source": "staff",
+   "ref": "ncaa-665|2026|gojagsports.com/sports/football/roster/coaches/marshall-faulk/799",
+   "name": "Marshall Faulk"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-665|2026|gojagsports.com/sports/football/roster/coaches/marshall-faulk-jr-/817",
+   "name": "Marshall Faulk Jr."
+  },
+  "stratum": "diff_shared_org",
+  "label": "different",
+  "reason": "Marshall Faulk (head coach) and Marshall Faulk Jr. (video/RB assistant) on one Southern staff."
+ },
+ {
+  "id": 28,
+  "a": {
+   "source": "extract",
+   "ref": "nusports.com/sports/football/roster/season/2026/staff/ryan-olson-1",
+   "name": "Ryan Olson"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-311|2026|cyclones.com/sports/football/roster/coaches/ryan-olson/2595",
+   "name": "Ryan Olson"
+  },
+  "stratum": "diff_shared_org",
+  "label": "unsure",
+  "reason": "Northwestern page (2026) says he continues there; Iowa State 2026 lists an OL coach of the same name whose new head coach overlapped with this Ryan Olson at South Dakota State. The data cannot tell whether he moved. Excluded from metrics."
+ },
+ {
+  "id": 29,
+  "a": {
+   "source": "people",
+   "ref": "p-james-wright-east-texas-baptist",
+   "name": "James Wright"
+  },
+  "b": {
+   "source": "people",
+   "ref": "p-james-wright-hartwick",
+   "name": "James Wright"
+  },
+  "stratum": "diff_exact",
+  "label": "different",
+  "reason": "James Wright at ETBU and James Wright at Hartwick (former Pine Bush HS head coach) are on two current staffs."
+ },
+ {
+  "id": 30,
+  "a": {
+   "source": "people",
+   "ref": "p-jeff-thomas-northwestern-mn",
+   "name": "Jeff Thomas"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-557|2026|loggerathletics.com/sports/football/roster/coaches/jeff-thomas/797",
+   "name": "Jeff Thomas"
+  },
+  "stratum": "diff_exact",
+  "label": "different",
+  "reason": "Jeff Thomas UNW assistant (UNW alum, there since 2023) vs Jeff Thomas Puget Sound head coach since 2010."
+ },
+ {
+  "id": 31,
+  "a": {
+   "source": "people",
+   "ref": "p-jeff-thomas-northwestern-mn",
+   "name": "Jeff Thomas"
+  },
+  "b": {
+   "source": "people",
+   "ref": "p-jeff-thomas-puget-sound",
+   "name": "Jeff Thomas"
+  },
+  "stratum": "diff_exact",
+  "label": "different",
+  "reason": "Same two Jeff Thomases as the previous pair, both people.json records."
+ },
+ {
+  "id": 32,
+  "a": {
+   "source": "extract",
+   "ref": "arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/blake-moore",
+   "name": "Blake Moore"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-294|2026|isubengals.com/sports/football/roster/coaches/blake-moore/1834",
+   "name": "Blake Moore"
+  },
+  "stratum": "diff_exact",
+  "label": "different",
+  "reason": "Both current: Arkansas assistant director of player personnel vs Idaho State director of personnel (Averett background)."
+ },
+ {
+  "id": 33,
+  "a": {
+   "source": "extract",
+   "ref": "gopsusports.com/sports/football/roster/season/2026/staff/xavier-jackson",
+   "name": "Xavier Jackson"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "naia-louisiana-christian|2026|lcwildcats.net/sports/football/roster/coaches/xavier-jackson/941",
+   "name": "Xavier Jackson"
+  },
+  "stratum": "diff_exact",
+  "label": "different",
+  "reason": "Penn State staffer vs Louisiana Christian TE coach, both on 2026 staffs."
+ },
+ {
+  "id": 34,
+  "a": {
+   "source": "staff",
+   "ref": "ncaa-299|2026|goredbirds.com/sports/football/roster/coaches/nick-murray/3088",
+   "name": "Nick Murray"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-627|2026|usdtoreros.com/sports/football/roster/coaches/nick-murray/6023",
+   "name": "Nick Murray"
+  },
+  "stratum": "diff_exact",
+  "label": "different",
+  "reason": "Illinois State recruiting QC vs San Diego ILB coach, both on 2026 staffs."
+ },
+ {
+  "id": 35,
+  "a": {
+   "source": "people",
+   "ref": "p-brian-wright",
+   "name": "Brian Wright"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-501|2026|nauathletics.com/sports/football/roster/coaches/brian-wright/1002",
+   "name": "Brian Wright"
+  },
+  "stratum": "diff_exact",
+  "label": "different",
+  "reason": "Saint Francis assistant for 18 seasons vs NAU head coach since Dec 2023."
+ },
+ {
+  "id": 36,
+  "a": {
+   "source": "staff",
+   "ref": "ncaa-77|2026|byucougars.com/sports/football/roster/season/2026/staff/zach-shaw",
+   "name": "Zach Shaw"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-30064|2026|athletics.stvincent.edu/sports/football/roster/coaches/zach-shaw/1426",
+   "name": "Zach Shaw"
+  },
+  "stratum": "diff_exact",
+  "label": "different",
+  "reason": "BYU strength assistant (Moeller HS background) vs Saint Vincent OC."
+ },
+ {
+  "id": 37,
+  "a": {
+   "source": "staff",
+   "ref": "ncaa-341|2026|leopardathletics.com/sports/football/roster/coaches/john-roberts/642",
+   "name": "John Roberts"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-670|2026|txst.com/sports/football/roster/coaches/john-roberts/1992",
+   "name": "John Roberts"
+  },
+  "stratum": "diff_exact",
+  "label": "different",
+  "reason": "La Verne OC vs Texas State game management coordinator, both on 2026 staffs."
+ },
+ {
+  "id": 38,
+  "a": {
+   "source": "extract",
+   "ref": "nusports.com/sports/football/roster/season/2026/staff/ryan-olson-1",
+   "name": "Ryan Olson"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-2807|2026|rooseveltlakers.com/sports/football/roster/coaches/ryan-olson/590",
+   "name": "Ryan Olson"
+  },
+  "stratum": "diff_exact",
+  "label": "different",
+  "reason": "Northwestern run game specialist vs Roosevelt co-OC/QB coach, both on 2026 staffs."
+ },
+ {
+  "id": 39,
+  "a": {
+   "source": "staff",
+   "ref": "ncaa-12810|2026|goriverhawksgo.com/sports/football/roster/coaches/nick-davis/846",
+   "name": "Nick Davis"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "naia-ottawa|2026|ottawabraves.com/sports/football/roster/coaches/nick-davis/1545",
+   "name": "Nick Davis"
+  },
+  "stratum": "diff_exact",
+  "label": "different",
+  "reason": "Northeastern State first-year LB coach (HS DC background) vs Ottawa head coach in 5th season."
+ },
+ {
+  "id": 40,
+  "a": {
+   "source": "staff",
+   "ref": "ncaa-800|2026|letsgopioneers.com/sports/football/roster/coaches/josh-anderson/376",
+   "name": "Josh Anderson"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "naia-dakota-state|2026|dsuathletics.com/sports/football/roster/coaches/josh-anderson/584",
+   "name": "Josh Anderson"
+  },
+  "stratum": "diff_exact",
+  "label": "different",
+  "reason": "UW-Platteville assistant WR coach vs Dakota State head coach in 18th season."
+ },
+ {
+  "id": 41,
+  "a": {
+   "source": "staff",
+   "ref": "ncaa-312|2026|hawkeyesports.com/sports/football/roster/season/2026-27/staff/kevin-spencer",
+   "name": "Kevin Spencer"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-696|2026|javelinaathletics.com/sports/football/roster/coaches/kevin-spencer/3023",
+   "name": "Kevin Spencer"
+  },
+  "stratum": "diff_exact",
+  "label": "different",
+  "reason": "Iowa senior consultant (five decades coaching) vs Texas A&M-Kingsville assistant DB coach."
+ },
+ {
+  "id": 42,
+  "a": {
+   "source": "people",
+   "ref": "p-matt-moore",
+   "name": "Matt Moore"
+  },
+  "b": {
+   "source": "extract",
+   "ref": "hokiesports.com/sports/football/roster/season/2026/staff/matt-moore",
+   "name": "Matt Moore"
+  },
+  "stratum": "diff_exact",
+  "label": "different",
+  "reason": "UNW head coach since 2017 (UNW alum) vs Virginia Tech OL coach (Valdosta State alum)."
+ },
+ {
+  "id": 43,
+  "a": {
+   "source": "people",
+   "ref": "p-drew-miller",
+   "name": "Drew Miller"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-655|2026|lionsports.net/sports/football/roster/coaches/andrew-miller/3838",
+   "name": "Andrew Miller"
+  },
+  "stratum": "diff_nickname",
+  "label": "different",
+  "reason": "Drew Miller Ithaca OL coach (Ithaca '21) vs Andrew Miller SE Louisiana personnel director; both current."
+ },
+ {
+  "id": 44,
+  "a": {
+   "source": "staff",
+   "ref": "ncaa-320|2026|jcusports.com/sports/football/roster/coaches/scott-phillips/2608",
+   "name": "Scott Phillips"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "juco-jones-county|2026|jcbobcats.com/sports/football/roster/coaches/scottie-phillips/2677",
+   "name": "Scottie Phillips"
+  },
+  "stratum": "diff_nickname",
+  "label": "different",
+  "reason": "John Carroll OC vs Scottie Phillips, former NFL RB coaching RBs at Jones College."
+ },
+ {
+  "id": 45,
+  "a": {
+   "source": "staff",
+   "ref": "ncaa-347|2026|golcdragons.com/sports/football/roster/coaches/joseph-carter/368",
+   "name": "Joseph Carter"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-559|2026|purduesports.com/sports/football/roster/season/2026/staff/joe-carter",
+   "name": "Joe Carter"
+  },
+  "stratum": "diff_nickname",
+  "label": "different",
+  "reason": "Joseph Carter Lane College AHC/DC (from Lincoln MO) vs Joe Carter Purdue director of player development."
+ },
+ {
+  "id": 46,
+  "a": {
+   "source": "people",
+   "ref": "p-andrew-jacobs",
+   "name": "Andrew Jacobs"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-623|2026|salveathletics.com/sports/football/roster/coaches/drew-jacobs/1150",
+   "name": "Drew Jacobs"
+  },
+  "stratum": "diff_nickname",
+  "label": "different",
+  "reason": "Andrew Jacobs Whittier OL (HS career in California) vs Drew Jacobs Salve Regina DC; both current."
+ },
+ {
+  "id": 47,
+  "a": {
+   "source": "staff",
+   "ref": "ncaa-312|2026|hawkeyesports.com/sports/football/roster/season/2026-27/staff/tom-moore",
+   "name": "Tom Moore"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-553|2026|pvpanthers.com/sports/football/roster/coaches/tommie-moore/1486",
+   "name": "Tommie Moore"
+  },
+  "stratum": "diff_nickname",
+  "label": "different",
+  "reason": "Tom Moore Iowa senior consultant (six decades in football) vs Tommie Moore PVAMU performance director (played 2013-16)."
+ },
+ {
+  "id": 48,
+  "a": {
+   "source": "staff",
+   "ref": "ncaa-77|2026|byucougars.com/sports/football/roster/season/2026/staff/christiana-roberts",
+   "name": "Christiana Roberts"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-199|2026|lionathletics.com/sports/football/roster/coaches/chris-roberts/982",
+   "name": "Chris Roberts"
+  },
+  "stratum": "diff_nickname",
+  "label": "different",
+  "reason": "Christiana Roberts BYU executive assistant vs Chris Roberts East Texas A&M RB/ST coach."
+ },
+ {
+  "id": 49,
+  "a": {
+   "source": "people",
+   "ref": "p-ty-nix",
+   "name": "Ty Nix"
+  },
+  "b": {
+   "source": "extract",
+   "ref": "tarletonsports.com/staff-directory/tyrone-nix/279",
+   "name": "Tyrone Nix"
+  },
+  "stratum": "diff_nickname",
+  "label": "different",
+  "reason": "Ty Nix Belhaven DL coach (MTSU player to 2020) vs Tyrone Nix Tarleton DC in 5th season."
+ },
+ {
+  "id": 50,
+  "a": {
+   "source": "staff",
+   "ref": "ncaa-181|2026|gostatesmen.com/sports/football/roster/coaches/quintorion-jones/1531",
+   "name": "Quintorion Jones"
+  },
+  "b": {
+   "source": "staff",
+   "ref": "ncaa-366|2026|latechsports.com/sports/football/roster/coaches/quin-jones/3309",
+   "name": "Quin Jones"
+  },
+  "stratum": "diff_nickname",
+  "label": "different",
+  "reason": "Quintorion Jones Delta State student manager vs Quin Jones Louisiana Tech assistant LB coach."
+ },
+ {
+  "id": 51,
+  "a": {
+   "source": "people",
+   "ref": "p-al-smith",
+   "name": "Al Smith"
+  },
+  "b": {
+   "source": "people",
+   "ref": "p-alex-smith-christopher-newport",
+   "name": "Alex Smith"
+  },
+  "stratum": "diff_shared_org",
+  "label": "different",
+  "reason": "Al Smith played kicker in 1961-62 and has coached Averett specialists since 2000; Alex Smith coached Averett WRs 2018-20 and has been at CNU since 2021 (Bridgewater alum). Shared Averett seasons, nickname-compatible names, two people."
+ }
+]

@@ -29,6 +29,8 @@ How a mention joins a person (deterministic: no randomness, fixed processing ord
        alma     same alma mater or playing school +1; two different stated alma maters -1.5
        roles    same role group in a shared season +0.5; head coach vs GA/support/player in the
                 same org season -1.5 (a father and son with one name on one staff)
+       apart    at different orgs in two or more of the same seasons -2 (one staff a season; the
+                single year someone changes jobs is allowed)
      A join needs the gate and score >= ACCEPT. When two people both qualify and the best leads by
      less than MARGIN, the mention joins neither (it is minted as its own person and reported).
   4. Cannot-link: two entries on one staff page (same source, program and season) are two people;
@@ -324,6 +326,17 @@ def score(m: Mention, p: Person) -> tuple[float, dict, bool] | None:
     elif m.alma and p.almas and m.alma not in p.almas and not (m.alma in p.schools or p.almas & m.schools):
         pts -= 1.5
         ev["alma"] = "conflict"
+    # one coach is on one staff a season: two careers at different orgs in the same seasons are two
+    # people (a single overlapping season is allowed: the year someone changes jobs)
+    m_by, p_by = defaultdict(set), defaultdict(set)
+    for org, y in m.org_seasons:
+        m_by[y].add(org)
+    for org, y in p.org_seasons:
+        p_by[y].add(org)
+    apart = sorted(y for y in m_by.keys() & p_by.keys() if not m_by[y] & p_by[y])
+    if len(apart) >= 2:
+        pts -= 2
+        ev["concurrent_conflict"] = apart[:6]
     same_role = conflict = False
     for os_ in shared:
         a, b = m.roles.get(os_, set()), p.roles.get(os_, set())
