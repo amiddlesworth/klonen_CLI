@@ -56,10 +56,14 @@ export type ProfileEdits = {
  * coordinator, graduate assistant or analyst, support staff, else position coach for a coaching title.
  */
 export function roleGroupFor(title: string): RoleGroupValue {
-  const t = title.toLowerCase();
-  if (/\b(assistant|associate|asst\.?|assoc\.?)\s+head coach\b/.test(t)) return /coordinator/.test(t) ? "coordinator" : "position_coach";
-  if (/\bhead (football )?coach\b/.test(t) || /^head coach/.test(t)) return "head_coach";
-  if (/coordinator|\bcoord\b/.test(t)) return "coordinator";
+  const t = title.toLowerCase().trim();
+  if (/^head (football )?coach\b/.test(t)) return "head_coach";
+  const coordinator = /coordinator|\bcoord\b/.test(t);
+  if (/\b(assistant|associate|asst\.?|assoc\.?)\s+head coach\b/.test(t)) return coordinator ? "coordinator" : "position_coach";
+  if (coordinator) return "coordinator";
+  // A junior varsity or freshman head coach is a position on a staff, not the program's head coach.
+  if (/\b(jv|junior varsity|freshman|frosh)\b[^/]*head coach/.test(t)) return "position_coach";
+  if (/\bhead (football )?coach\b/.test(t)) return "head_coach";
   if (/graduate assistant|\bga\b|analyst|quality control|intern/.test(t)) return "ga_analyst";
   if (/strength|conditioning|director|operations|video|equipment|recruiting|trainer|manager/.test(t)) return "support";
   if (/coach/.test(t)) return "position_coach";

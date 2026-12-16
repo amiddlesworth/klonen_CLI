@@ -109,7 +109,8 @@ export async function saveIntro(input: z.input<typeof IntroInput>): Promise<Edit
     const row = await editRow(o);
     if (!row) return { ok: false, error: FULL };
     await touch(row.id, o, { about, headline });
-  } catch {
+  } catch (e) {
+    console.error("profileEdits:", e instanceof Error ? e.message : e);
     return { ok: false, error: FAILED };
   }
   return done(o);
@@ -129,8 +130,19 @@ async function ensureCopied(o: Owner): Promise<number | null> {
     // Re-check inside the transaction: two first edits racing copy once.
     const [fresh] = await tx.select({ e: profileEdits.experienceEdited }).from(profileEdits).where(eq(profileEdits.id, row.id)).for("update");
     if (fresh?.e) return;
+    // Named columns only: a column another change adds to tenures may not be pushed yet.
     const rows = await tx
-      .select()
+      .select({
+        id: tenures.id,
+        orgId: tenures.orgId,
+        role: tenures.role,
+        roleGroup: tenures.roleGroup,
+        unit: tenures.unit,
+        sport: tenures.sport,
+        startYear: tenures.startYear,
+        endYear: tenures.endYear,
+        isCurrent: tenures.isCurrent,
+      })
       .from(tenures)
       .where(and(eq(tenures.personId, o.personId), eq(tenures.asPlayer, false), sql`${tenures.roleGroup} <> 'player'`))
       .orderBy(asc(tenures.sortOrder));
@@ -236,7 +248,12 @@ export async function saveStint(input: z.input<typeof StintInput>): Promise<Edit
     if (v.ref) {
       const stint = await resolve(o, v.ref);
       if (!stint) return { ok: false, error: "That stint couldn't be found. Reload the page and try again." };
-      await db.update(coachStints).set(values).where(eq(coachStints.id, stint.id));
+      // An unchanged title keeps the role group and unit it had (from the source, for a copied stint).
+      const same = stint.role.trim() === values.role;
+      await db
+        .update(coachStints)
+        .set(same ? { ...values, roleGroup: stint.roleGroup, unit: stint.unit } : values)
+        .where(eq(coachStints.id, stint.id));
     } else {
       const list = await orderedIds(o);
       if (list.length >= STINT_LIMIT) return { ok: false, error: `A profile can list up to ${STINT_LIMIT} stints.` };
@@ -251,7 +268,8 @@ export async function saveStint(input: z.input<typeof StintInput>): Promise<Edit
       await renumber(o, ids);
     }
     await touch(rowId, o);
-  } catch {
+  } catch (e) {
+    console.error("profileEdits:", e instanceof Error ? e.message : e);
     return { ok: false, error: FAILED };
   }
   return done(o);
@@ -270,7 +288,8 @@ export async function setStintHidden(input: { ref: StintRef; hidden: boolean }):
     if (!stint) return { ok: false, error: "That stint couldn't be found. Reload the page and try again." };
     await db.update(coachStints).set({ hidden: parsed.data.hidden, updatedAt: new Date() }).where(eq(coachStints.id, stint.id));
     await touch(rowId, o);
-  } catch {
+  } catch (e) {
+    console.error("profileEdits:", e instanceof Error ? e.message : e);
     return { ok: false, error: FAILED };
   }
   return done(o);
@@ -294,7 +313,8 @@ export async function moveStint(input: { ref: StintRef; direction: "up" | "down"
     [ids[i], ids[j]] = [ids[j], ids[i]];
     await renumber(o, ids);
     await touch(rowId, o);
-  } catch {
+  } catch (e) {
+    console.error("profileEdits:", e instanceof Error ? e.message : e);
     return { ok: false, error: FAILED };
   }
   return done(o);
@@ -313,7 +333,8 @@ export async function deleteStint(input: { ref: StintRef }): Promise<EditResult>
     await db.delete(coachStints).where(eq(coachStints.id, stint.id));
     const row = await editRow(o);
     if (row) await touch(row.id, o);
-  } catch {
+  } catch (e) {
+    console.error("profileEdits:", e instanceof Error ? e.message : e);
     return { ok: false, error: FAILED };
   }
   return done(o);
@@ -331,7 +352,8 @@ export async function resetExperience(): Promise<EditResult> {
         .set({ experienceEdited: false, updatedAt: new Date(), editedByUserId: o.userId })
         .where(and(eq(profileEdits.personId, o.personId), scopeIs(o.scope)));
     });
-  } catch {
+  } catch (e) {
+    console.error("profileEdits:", e instanceof Error ? e.message : e);
     return { ok: false, error: FAILED };
   }
   return done(o);
