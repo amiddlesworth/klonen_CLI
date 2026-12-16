@@ -231,7 +231,7 @@ def discover(program: dict, staff_row: dict | None, log: list) -> tuple[str | No
         live = (staff_row or {}).get("url")
         if live and live.startswith(("http://", "https://")) and _strip_port(live).startswith(prefix):
             pages.append(live)  # cached by the live crawl
-        pages += [prefix + "/roster", prefix + "/roster/"]
+        pages += [u for u in (prefix + "/roster", prefix + "/roster/") if _strip_port(u) not in map(_strip_port, pages)]
         found: dict[str, dict] = {}
         for u in pages:
             status, final, html = _fetch(u)
@@ -244,7 +244,7 @@ def discover(program: dict, staff_row: dict | None, log: list) -> tuple[str | No
                 final_prefix = fm.group(1)
             for lab, v in seasons_in(html, final_prefix).items():
                 found.setdefault(lab, v)
-            if found and u != live:
+            if found:
                 break
         if found:
             return prefix, found
