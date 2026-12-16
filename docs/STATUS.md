@@ -55,3 +55,4 @@ The source of truth if the conversation is summarized. Read with `docs/PROGRESS.
 - USAJOBS: founder said skip the key for now. Do not pursue.
 - Audit workflow launched on the full app (data spot-check, Ruley-centred review, build + link crawl + axe, then fixes).
 - Still to do: fold season_staffs into resolve when that agent returns; rerun identity.py; refresh demo artifact + morning report + strategy doc numbers.
+- Season staffs (finished, c91e7bf): data/season_staffs.json, 483/637 eligible programs, 5,889 program-seasons 2010–2025, 65,664 rows; hand-checked 11 seasons. Susquehanna unreachable (robots.txt never loaded). Ruley on Muhlenberg 2014–15, Perkovich Muhlenberg 2012–13 (OC). NEXT (after the audit fix agent finishes with resolve.py): fold into resolve as source "season_staff_page" — corroborate stints by name+program+season, never invent stints from it alone (candidates file like salaries), then rerun identity.py.
