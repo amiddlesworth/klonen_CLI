@@ -11,6 +11,7 @@ import { join } from "node:path";
 import { sql } from "drizzle-orm";
 import { db, pool, schema } from "../src/db";
 import { CURRENT_SEASON } from "../src/lib/brand";
+import { toAggregatedJobs, type AggregatedPosting } from "./aggregated-jobs";
 
 const DATA = join(__dirname, "..", "..", "data");
 const load = <T>(name: string): T[] => JSON.parse(readFileSync(join(DATA, `${name}.json`), "utf8"));
@@ -83,7 +84,10 @@ const DEMO_ABOUT =
   "Demo candidate. A fictional coach created for the hiring pipeline demo: the name and career are invented, and the programs are real schools used only as a setting.";
 const DEMO_TENURE_EVIDENCE = "Demo tenure: invented for the hiring pipeline demo, not taken from any source.";
 
-@@AGG@@
+/** data/jobs_public.json as job rows (scripts/aggregated-jobs.ts), plus any employer missing from organizations. */
+function loadAggregatedJobs(orgs: Org[]) {
+  return toAggregatedJobs(load<AggregatedPosting>("jobs_public"), orgs);
+}
 
 async function main() {
   const orgs = load<Org>("organizations");
@@ -102,9 +106,7 @@ async function main() {
   await insertChunks(schema.treeEdges, edges);
 
   // ------------------------------------------------------------ demo records
-  const rand = rng(2026);
   const registry = orgs.filter((o) => o.inRegistry);
-  const pick = <T,>(xs: T[]) => xs[Math.floor(rand() * xs.length)];
 
   // Demo accounts (docs/ARCHITECTURE.md "Demo accounts"; DESIGN.md §8.2 and the reference mockups):
   // the coach demo views the product as Justin Leatherman, Pacific (OR) special teams coordinator.
