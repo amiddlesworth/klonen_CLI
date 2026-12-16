@@ -52,6 +52,6 @@ The source of truth if the conversation is summarized. Read with `docs/PROGRESS.
 - Head-coach fixes (1f3924d): 548/568 programs have exactly one current head coach (was 492); 20 documented exceptions with causes in stats.json. 7,274 people, 92,785 edges. Interim-beside-permanent rule documented in resolve.py. Ruley edge intact.
 - Salary expansion (finished, 70d4782): 25 more public payroll sources in ~20 states, 54,009 rows at 98 programs; 834 stints (590 coaches) confirmed by public payroll.
 - UI night 2 workflow finished (all levels, staff history chart, editable profiles, intro paths/tree, a11y/speed). DB reseeded with full dataset (~05:30 ET).
-- USAJOBS: founder declined the credential form when offered. Not pursuing unless asked again; it can be added later in the environment's network secrets (host data.usajobs.gov, header Authorization-Key) plus the registered email as User-Agent.
+- USAJOBS: founder said skip the key for now. Do not pursue.
 - Audit workflow launched on the full app (data spot-check, Ruley-centred review, build + link crawl + axe, then fixes).
 - Still to do: fold season_staffs into resolve when that agent returns; rerun identity.py; refresh demo artifact + morning report + strategy doc numbers.
