@@ -476,6 +476,9 @@ export const getProgramAlumni = cache((orgId: string) => groupedStints(orgId, fa
 export const getProgramPlayers = cache((orgId: string) => groupedStints(orgId, true));
 
 export type PeerProgram = {
+  /** The school's own logo (/logos/<id>.svg|webp) and its tile, when we have one. */
+  logoUrl?: string | null;
+  logoTile?: string | null;
   id: string;
   slug: string;
   name: string;
@@ -495,6 +498,8 @@ export const getConferencePeers = cache(async (orgId: string, conferenceAbbr: st
       slug: organizations.slug,
       name: organizations.name,
       shortName: organizations.shortName,
+      logoUrl: organizations.logoUrl,
+      logoTile: organizations.logoTile,
       nickname: organizations.nickname,
       state: organizations.state,
       staff: count(people.id),

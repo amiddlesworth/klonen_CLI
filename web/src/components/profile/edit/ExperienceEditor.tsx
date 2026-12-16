@@ -13,7 +13,7 @@ import { Icon } from "@/components/ui/Icon";
 import { Input } from "@/components/ui/Input";
 import { Menu } from "@/components/ui/Menu";
 import { MenuDivider, MenuItem } from "@/components/ui/MenuItems";
-import { OrgMark } from "@/components/ui/OrgMark";
+import { SchoolLogo } from "@/components/ui/SchoolLogo";
 import { Select } from "@/components/ui/Select";
 import { useToast } from "@/components/ui/Toast";
 import { deleteStint, moveStint, resetExperience, saveStint, setStintHidden } from "@/lib/actions/profileEdits";
@@ -105,7 +105,7 @@ export function ExperienceEditor({ stints, edited, sourceDetail, directory = nul
                     <Icon icon={EyeOff} size={16} />
                   </span>
                 ) : (
-                  <OrgMark shortName={s.org.shortName} name={s.org.name} size={32} className="mt-0.5" />
+                  <SchoolLogo logo={s.org.logoUrl} tile={s.org.logoTile} shortName={s.org.shortName} name={s.org.name} size={32} className="mt-0.5" />
                 )}
                 <div className="min-w-0 flex-1">
                   <div className="flex items-start gap-3">

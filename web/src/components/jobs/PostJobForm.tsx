@@ -10,7 +10,7 @@ import { SampleChip } from "@/components/ui/Chip";
 import { Disclosure } from "@/components/ui/Disclosure";
 import { Icon } from "@/components/ui/Icon";
 import { Input } from "@/components/ui/Input";
-import { OrgMark } from "@/components/ui/OrgMark";
+import { SchoolLogo } from "@/components/ui/SchoolLogo";
 import { Select } from "@/components/ui/Select";
 import { STEPPER_BAND, Stepper } from "@/components/ui/Stepper";
 import { Textarea } from "@/components/ui/Textarea";
@@ -299,7 +299,7 @@ export function PostJobForm({ org, posterName }: PostJobFormProps) {
 
             <Section title="Program">
               <div className="flex items-start gap-3">
-                <OrgMark shortName={org.shortName} name={org.name} size={40} />
+                <SchoolLogo logo={org.logoUrl} tile={org.logoTile} shortName={org.shortName} name={org.name} size={40} />
                 <div className="min-w-0">
                   <p className="text-body font-semibold text-fg-1">{org.name}</p>
                   <p className="text-small text-fg-2">{[org.nickname, placeLong(org.city, org.state)].filter(Boolean).join(" · ")}</p>

@@ -19,6 +19,8 @@ const orgCols = {
   slug: organizations.slug,
   name: organizations.name,
   shortName: organizations.shortName,
+  logoUrl: organizations.logoUrl,
+  logoTile: organizations.logoTile,
   nickname: organizations.nickname,
   level: organizations.level,
   conference: organizations.conference,
@@ -199,7 +201,7 @@ export async function getEditableStints(personId: string, edits: ProfileEdits | 
 }
 
 /** An organization the stint form's picker offers. */
-export type OrgOption = Pick<OrgSummary, "id" | "name" | "shortName" | "level" | "conferenceAbbr" | "conference" | "state" | "inRegistry">;
+export type OrgOption = Pick<OrgSummary, "id" | "name" | "shortName" | "level" | "conferenceAbbr" | "conference" | "state" | "inRegistry" | "logoUrl" | "logoTile">;
 
 /** Organizations whose name or short name matches, programs with pages first. */
 export async function searchOrganizations(q: string, limit = 8): Promise<OrgOption[]> {
@@ -212,6 +214,8 @@ export async function searchOrganizations(q: string, limit = 8): Promise<OrgOpti
       id: organizations.id,
       name: organizations.name,
       shortName: organizations.shortName,
+      logoUrl: organizations.logoUrl,
+      logoTile: organizations.logoTile,
       level: organizations.level,
       conferenceAbbr: organizations.conferenceAbbr,
       conference: organizations.conference,

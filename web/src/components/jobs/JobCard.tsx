@@ -6,7 +6,7 @@ import { Avatar } from "@/components/ui/Avatar";
 import { ButtonLink } from "@/components/ui/Button";
 import { Chip } from "@/components/ui/Chip";
 import { Icon } from "@/components/ui/Icon";
-import { OrgMark } from "@/components/ui/OrgMark";
+import { SchoolLogo } from "@/components/ui/SchoolLogo";
 import { cn } from "@/lib/cn";
 import { conferenceShort } from "@/lib/format";
 import { careersSiteLabel, closesLabel, hasRealPostedAt, isAggregatedJob, jobPlace, jobSalary, postedLabel, postedTitle, roleGroupLabel } from "./labels";
@@ -42,6 +42,8 @@ export type JobCardJob = {
     /** Full conference name for the abbreviation's title. */
     conference?: string | null;
     level: string | null;
+    logoUrl?: string | null;
+    logoTile?: string | null;
   };
 };
 
@@ -207,7 +209,7 @@ export function JobCard({ job, layout = "list", href, selectHref, selected, meta
       )}
     >
       <div className={cn("grid grid-cols-[40px_minmax(0,1fr)] items-start gap-x-3 @[32rem]:grid-cols-[40px_minmax(0,1fr)_auto]", split && "lg:grid-cols-[40px_minmax(0,1fr)_auto]")}>
-        <OrgMark shortName={job.org.shortName || "?"} name={job.org.name} size={40} />
+        <SchoolLogo logo={job.org.logoUrl} tile={job.org.logoTile} shortName={job.org.shortName || "?"} name={job.org.name} size={40} />
         <div className="min-w-0">
           {layout === "feed" && (
             <p className="flex flex-wrap items-center gap-x-1.5 text-caption text-fg-3">

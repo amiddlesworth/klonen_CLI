@@ -5,7 +5,7 @@ import { SourceLink } from "@/components/data/SourceLink";
 import { StatGroup, type Stat } from "@/components/data/StatGroup";
 import { Card } from "@/components/ui/Card";
 import { Icon } from "@/components/ui/Icon";
-import { OrgMark } from "@/components/ui/OrgMark";
+import { SchoolLogo } from "@/components/ui/SchoolLogo";
 import { Tabs, type TabItem } from "@/components/ui/Tabs";
 import { cn } from "@/lib/cn";
 import { placeLong } from "@/lib/format";
@@ -46,7 +46,7 @@ export function ProgramHeader({ org, stats, actions, tabs, note, context }: Prog
         </p>
       )}
       <div className="grid grid-cols-[48px_minmax(0,1fr)] gap-x-3 gap-y-4 md:grid-cols-[56px_minmax(0,1fr)] md:gap-x-5 lg:grid-cols-[56px_minmax(0,1fr)_auto]">
-        <OrgMark shortName={org.shortName} name={org.name} size={56} className="max-md:size-12 max-md:rounded-[10px] max-md:text-[16px]" />
+        <SchoolLogo eager logo={org.logoUrl} tile={org.logoTile} shortName={org.shortName} name={org.name} size={56} className="max-md:size-12 max-md:rounded-[10px] max-md:text-[16px]" />
         <div className="min-w-0 md:pt-0.5">
           <h1 id="program-name" className="text-display-sm md:text-display">
             {org.name}

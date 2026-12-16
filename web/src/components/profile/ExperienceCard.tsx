@@ -6,7 +6,7 @@ import { SeasonStrip, type StripStint } from "@/components/data/SeasonStrip";
 import { SectionCard } from "@/components/data/SectionCard";
 import { keepParen } from "@/components/data/TitleOrg";
 import { Icon } from "@/components/ui/Icon";
-import { OrgMark } from "@/components/ui/OrgMark";
+import { SchoolLogo } from "@/components/ui/SchoolLogo";
 import { TextLink } from "@/components/ui/TextLink";
 import { cn } from "@/lib/cn";
 import type { OrgSummary } from "@/lib/queries/people";
@@ -213,7 +213,7 @@ function ExperienceGroup({ group }: { group: LedgerGroup }) {
   const showRange = (text: RangeText) => rangeShown(group, text);
   return (
     <>
-      <OrgMark shortName={org.shortName} name={org.name} size={40} />
+      <SchoolLogo logo={org.logoUrl} tile={org.logoTile} shortName={org.shortName} name={org.name} size={40} />
       <div className="flex min-w-0 flex-col gap-0.5 md:flex-row md:items-start md:justify-between md:gap-4">
         <div className="min-w-0">
           <h3 className="flex flex-wrap items-center gap-x-2 gap-y-1 text-body font-semibold">

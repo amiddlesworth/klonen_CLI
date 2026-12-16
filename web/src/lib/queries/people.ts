@@ -6,6 +6,9 @@ import { seasonSpans, seasonsCovered } from "@/lib/format";
 import { CURRENT_SEASON } from "@/lib/brand";
 
 export type OrgSummary = {
+  /** The school's own logo (/logos/<id>.svg|webp) and its tile, when we have one. */
+  logoUrl?: string | null;
+  logoTile?: string | null;
   id: string;
   slug: string;
   name: string;
@@ -27,7 +30,7 @@ export type PersonSummary = {
   roleGroup: string | null;
   claimed: boolean;
   isDemo: boolean;
-  org: Pick<OrgSummary, "slug" | "shortName" | "nickname" | "conferenceAbbr" | "level"> | null;
+  org: Pick<OrgSummary, "slug" | "shortName" | "nickname" | "conferenceAbbr" | "level" | "logoUrl" | "logoTile"> | null;
 };
 
 export type TenureRow = {
@@ -71,6 +74,8 @@ const orgCols = {
   slug: organizations.slug,
   name: organizations.name,
   shortName: organizations.shortName,
+  logoUrl: organizations.logoUrl,
+  logoTile: organizations.logoTile,
   nickname: organizations.nickname,
   level: organizations.level,
   conference: organizations.conference,
@@ -93,6 +98,8 @@ export const personSummaryCols = {
   orgNickname: organizations.nickname,
   orgConferenceAbbr: organizations.conferenceAbbr,
   orgLevel: organizations.level,
+  orgLogoUrl: organizations.logoUrl,
+  orgLogoTile: organizations.logoTile,
 };
 
 type SummaryRow = {
@@ -108,6 +115,8 @@ type SummaryRow = {
   orgNickname: string | null;
   orgConferenceAbbr: string | null;
   orgLevel: string | null;
+  orgLogoUrl?: string | null;
+  orgLogoTile?: string | null;
 };
 
 export function toSummary(r: SummaryRow): PersonSummary {
@@ -120,7 +129,7 @@ export function toSummary(r: SummaryRow): PersonSummary {
     claimed: r.claimed,
     isDemo: r.isDemo,
     org: r.orgSlug
-      ? { slug: r.orgSlug, shortName: r.orgShortName!, nickname: r.orgNickname, conferenceAbbr: r.orgConferenceAbbr, level: r.orgLevel }
+      ? { slug: r.orgSlug, shortName: r.orgShortName!, nickname: r.orgNickname, conferenceAbbr: r.orgConferenceAbbr, level: r.orgLevel, logoUrl: r.orgLogoUrl ?? null, logoTile: r.orgLogoTile ?? null }
       : null,
   };
 }

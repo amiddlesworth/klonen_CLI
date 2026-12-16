@@ -15,6 +15,7 @@
   --accent: #4352D1; --accent-hover: #3A47B8; --accent-pressed: #323E9F; --accent-subtle: #EEF0FC; --on-accent: #FFFFFF;
   --link: #4352D1; --focus: #4352D1; --danger: #B42318; --danger-hover: #A22218; --danger-pressed: #922118; --danger-subtle: #FDECEA;
   --badge-bg: #1A1A18; --badge-fg: #FFFFFF; --org-bg: #F0F0EE; --org-fg: #45443F;
+  --logo-tile: #FFFFFF; --logo-tile-dark: #1F1F1D; /* SchoolLogo tiles: school logos are drawn for white, a few (white marks) for dark */
   --lvl-head: #1A1A18; --lvl-coord: #62615C; --lvl-pos: #AEABA5; --bar: #5C5B57; --track: #EFEFEC;
   --bar-you: #4352D1; /* the viewer's bar in a chart: Iris (5.41:1 on --track) */
   --av1-bg: #E5E9F0; --av1-fg: #3B4A63; --av2-bg: #E3EDE6; --av2-fg: #2F5A3F; --av3-bg: #F1EADF; --av3-fg: #6A4C1F;
@@ -35,6 +36,7 @@
     --accent: #4F5DDB; --accent-hover: #4553D2; --accent-pressed: #3C49C0; --accent-subtle: #1C1F3A; --on-accent: #FFFFFF;
     --link: #8F9AFF; --focus: #8F9AFF; --danger: #F97066; --danger-hover: #F87F76; --danger-pressed: #F68C83; --danger-subtle: #3A1D1B;
     --badge-bg: #EDEDEA; --badge-fg: #161615; --org-bg: #1F1F1D; --org-fg: #C9C8C2;
+    --logo-tile: #F2F2EF; --logo-tile-dark: #262624;
     --lvl-head: #EDEDEA; --lvl-coord: #9C9B95; --lvl-pos: #55544F; --bar: #A9A8A2; --track: #292926;
     --bar-you: #8F9AFF; /* --accent is 2.72:1 on the dark --track; the dark --link/--focus Iris is 5.72:1 (audit m8) */
     --av1-bg: #222833; --av1-fg: #AFC0DA; --av2-bg: #1D2A22; --av2-fg: #A3CCAF; --av3-bg: #2E2719; --av3-fg: #DDC59A;
@@ -53,6 +55,7 @@
   --accent: #4F5DDB; --accent-hover: #4553D2; --accent-pressed: #3C49C0; --accent-subtle: #1C1F3A; --on-accent: #FFFFFF;
   --link: #8F9AFF; --focus: #8F9AFF; --danger: #F97066; --danger-hover: #F87F76; --danger-pressed: #F68C83; --danger-subtle: #3A1D1B;
   --badge-bg: #EDEDEA; --badge-fg: #161615; --org-bg: #1F1F1D; --org-fg: #C9C8C2;
+    --logo-tile: #F2F2EF; --logo-tile-dark: #262624;
   --lvl-head: #EDEDEA; --lvl-coord: #9C9B95; --lvl-pos: #55544F; --bar: #A9A8A2; --track: #292926;
   --bar-you: #8F9AFF;
   --av1-bg: #222833; --av1-fg: #AFC0DA; --av2-bg: #1D2A22; --av2-fg: #A3CCAF; --av3-bg: #2E2719; --av3-fg: #DDC59A;
@@ -124,6 +127,7 @@
   --color-link: var(--link); --color-focus: var(--focus); --color-danger: var(--danger); --color-danger-hover: var(--danger-hover);
   --color-danger-pressed: var(--danger-pressed); --color-danger-subtle: var(--danger-subtle);
   --color-badge-bg: var(--badge-bg); --color-badge-fg: var(--badge-fg); --color-org-bg: var(--org-bg); --color-org-fg: var(--org-fg);
+  --color-logo-tile: var(--logo-tile); --color-logo-tile-dark: var(--logo-tile-dark);
   --color-lvl-head: var(--lvl-head); --color-lvl-coord: var(--lvl-coord); --color-lvl-pos: var(--lvl-pos);
   --color-bar: var(--bar); --color-bar-you: var(--bar-you); --color-track: var(--track); --color-overlay: var(--overlay);
   --color-av1-bg: var(--av1-bg); --color-av1-fg: var(--av1-fg); --color-av2-bg: var(--av2-bg); --color-av2-fg: var(--av2-fg);

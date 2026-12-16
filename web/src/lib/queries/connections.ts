@@ -363,6 +363,8 @@ async function fetchOrgs(ids: string[]): Promise<Map<string, HopView["org"]>> {
       id: organizations.id,
       slug: organizations.slug,
       shortName: organizations.shortName,
+      logoUrl: organizations.logoUrl,
+      logoTile: organizations.logoTile,
       name: organizations.name,
       inRegistry: organizations.inRegistry,
     })

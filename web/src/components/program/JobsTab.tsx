@@ -82,6 +82,8 @@ function toJobCard(j: Job, org: ProgramOrg): JobCardJob {
       conferenceAbbr: org.conferenceAbbr,
       conference: org.conference,
       level: org.level,
+      logoUrl: org.logoUrl,
+      logoTile: org.logoTile,
     },
   };
 }

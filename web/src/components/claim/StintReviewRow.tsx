@@ -6,7 +6,7 @@ import { SourceDisclosure } from "@/components/data/SourceDisclosure";
 import { LedgerRange } from "@/components/profile/LedgerRange";
 import { SampleChip } from "@/components/ui/Chip";
 import { Icon } from "@/components/ui/Icon";
-import { OrgMark } from "@/components/ui/OrgMark";
+import { SchoolLogo } from "@/components/ui/SchoolLogo";
 import { Textarea } from "@/components/ui/Textarea";
 import type { ClaimStint } from "@/lib/queries/claim";
 import { ReviewToggle, type Review } from "./ReviewToggle";
@@ -106,7 +106,7 @@ export const StintReviewRow = forwardRef<HTMLDivElement, StintReviewRowProps>(fu
 
   return (
     <li className="flex gap-3 py-4 first:pt-3 last:pb-1">
-      <OrgMark shortName={org.shortName} name={org.name} size={32} className="mt-0.5" />
+      <SchoolLogo logo={org.logoUrl} tile={org.logoTile} shortName={org.shortName} name={org.name} size={32} className="mt-0.5" />
       <div className="min-w-0 flex-1">
         <div className="md:flex md:items-start md:gap-4">
           <div className="min-w-0 flex-1">

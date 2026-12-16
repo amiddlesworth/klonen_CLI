@@ -89,8 +89,24 @@ function loadAggregatedJobs(orgs: Org[]) {
   return toAggregatedJobs(load<AggregatedPosting>("jobs_public"), orgs);
 }
 
+/** School logos (data/logos.json, pipeline/logos.py): one display copy per school from its own athletics site. */
+type LogoRow = { org_id: string; file: string; tile?: string };
+function withLogos(orgs: Org[]): Org[] {
+  let logos: LogoRow[] = [];
+  try {
+    logos = load<LogoRow>("logos");
+  } catch {
+    console.warn("data/logos.json not found: organizations get no logos");
+  }
+  const byId = new Map(logos.map((l) => [l.org_id, l]));
+  return orgs.map((o) => {
+    const l = byId.get(o.id);
+    return l ? { ...o, logoUrl: l.file, logoTile: l.tile === "dark" ? "dark" : "light" } : o;
+  });
+}
+
 async function main() {
-  const orgs = load<Org>("organizations");
+  const orgs = withLogos(load<Org>("organizations"));
   const people = load<Person>("people");
   const tenures = load<Tenure>("tenures");
   const edges = load<Edge>("tree_edges");

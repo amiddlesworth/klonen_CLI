@@ -4,7 +4,7 @@ import { Search } from "lucide-react";
 import { Avatar } from "@/components/ui/Avatar";
 import { Icon } from "@/components/ui/Icon";
 import { Kbd } from "@/components/ui/Kbd";
-import { OrgMark } from "@/components/ui/OrgMark";
+import { SchoolLogo } from "@/components/ui/SchoolLogo";
 import { SkeletonAvatar, SkeletonText } from "@/components/ui/Skeleton";
 import { cn } from "@/lib/cn";
 import type { TypeaheadOption, TypeaheadResponse } from "./typeahead";
@@ -59,7 +59,7 @@ export function TypeaheadPanel({ term, results, options, active, listId, onActiv
     }
     return (
       <Link key={o.key} href={o.href} {...common}>
-        {o.kind === "person" ? <Avatar name={o.name} tintKey={o.slug} size={24} /> : <OrgMark shortName={o.shortName} name={o.name} size={24} />}
+        {o.kind === "person" ? <Avatar name={o.name} tintKey={o.slug} size={24} /> : <SchoolLogo logo={o.logoUrl} tile={o.logoTile} shortName={o.shortName} name={o.name} size={24} />}
         <span className="min-w-0 flex-1">
           <span className="block truncate text-small font-medium leading-[18px] text-fg-1">{o.name}</span>
           {o.meta && <span className="block truncate text-caption text-fg-3">{o.meta}</span>}

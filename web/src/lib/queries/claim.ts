@@ -12,7 +12,7 @@ import { getProfileCached, getTreeCached } from "./profile";
  * Reads only: the claim flow never changes a person's record (see lib/actions/claim.ts).
  */
 
-export type ClaimOrg = Pick<OrgSummary, "id" | "slug" | "name" | "shortName" | "level" | "conference" | "conferenceAbbr" | "state" | "inRegistry">;
+export type ClaimOrg = Pick<OrgSummary, "id" | "slug" | "name" | "shortName" | "level" | "conference" | "conferenceAbbr" | "state" | "inRegistry" | "logoUrl" | "logoTile">;
 
 /** One stint as the claim review lists it (serializable: passed to the client flow). */
 export type ClaimStint = {
@@ -75,6 +75,8 @@ const pickOrg = (o: OrgSummary): ClaimOrg => ({
   conferenceAbbr: o.conferenceAbbr,
   state: o.state,
   inRegistry: o.inRegistry,
+  logoUrl: o.logoUrl,
+  logoTile: o.logoTile,
 });
 
 /**
@@ -169,6 +171,9 @@ export async function getAvailabilitySettings(personId: string): Promise<Availab
 
 /** A registry program offered by the "Specific programs" picker. */
 export type PickerProgram = {
+  /** The school's own logo (/logos/<id>.svg|webp) and its tile, when we have one. */
+  logoUrl?: string | null;
+  logoTile?: string | null;
   id: string;
   name: string;
   shortName: string;
@@ -185,6 +190,8 @@ export async function getRegistryPrograms(): Promise<PickerProgram[]> {
       id: organizations.id,
       name: organizations.name,
       shortName: organizations.shortName,
+      logoUrl: organizations.logoUrl,
+      logoTile: organizations.logoTile,
       conferenceAbbr: organizations.conferenceAbbr,
       conference: organizations.conference,
       level: organizations.level,

@@ -20,6 +20,8 @@ export async function GET(req: NextRequest) {
         slug: o.slug,
         name: o.name,
         shortName: o.shortName,
+        logoUrl: o.logoUrl,
+        logoTile: o.logoTile,
         meta: [levelShort(o.level), conferenceShort(o.conferenceAbbr)].filter(Boolean).join(" · ") || null,
       })),
     };

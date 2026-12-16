@@ -3,7 +3,8 @@ import { orgInitials } from "@/lib/format";
 
 export type OrgMarkSize = 24 | 32 | 40 | 48 | 56;
 
-const SIZE: Record<OrgMarkSize, string> = {
+/** Box, corner radius and initials size per mark size (shared with SchoolLogo). */
+export const ORG_MARK_SIZE: Record<OrgMarkSize, string> = {
   24: "size-6 rounded-[5px] text-[9px]",
   32: "size-8 rounded-sm text-[11px]",
   40: "size-10 rounded-md text-[13px]",
@@ -31,7 +32,7 @@ export function OrgMark({ shortName, name, initials, size = 40, decorative = tru
       {...a11y}
       className={cn(
         "inline-grid shrink-0 select-none place-items-center bg-org-bg font-semibold leading-none tracking-[.02em] text-org-fg shadow-[inset_0_0_0_1px_var(--border)]",
-        SIZE[size],
+        ORG_MARK_SIZE[size],
         className,
       )}
     >

@@ -4,7 +4,7 @@ import { ExternalLink, Lock } from "lucide-react";
 import { LevelBadge } from "@/components/data/Badges";
 import { Button, ButtonLink } from "@/components/ui/Button";
 import { Chip } from "@/components/ui/Chip";
-import { OrgMark } from "@/components/ui/OrgMark";
+import { SchoolLogo } from "@/components/ui/SchoolLogo";
 import { Tooltip } from "@/components/ui/Tooltip";
 import { cn } from "@/lib/cn";
 import { conferenceShort, timeAgo } from "@/lib/format";
@@ -35,7 +35,7 @@ export type JobHeaderJob = {
   location?: string | null;
   /** The official posting (careers-site postings): Apply opens it. */
   sourceUrl?: string | null;
-  org: { slug: string; name: string; shortName: string; city: string | null; state: string | null; conference: string | null; conferenceAbbr: string | null; level: string | null; inRegistry: boolean };
+  org: { slug: string; name: string; shortName: string; city: string | null; state: string | null; conference: string | null; conferenceAbbr: string | null; level: string | null; inRegistry: boolean; logoUrl?: string | null; logoTile?: string | null };
 };
 
 type JobHeaderProps = {
@@ -161,8 +161,8 @@ export function JobHeader({ job, headingLevel = "h1", preview, owner, employer, 
       <div className={cn("grid grid-cols-[48px_minmax(0,1fr)] gap-x-3 md:grid-cols-[56px_minmax(0,1fr)] md:gap-x-4", besideFromLg && "lg:grid-cols-[56px_minmax(0,1fr)_auto]")}>
         {/* OrgMark sizes from the primitive only: 48 on phone (as the program header), 56 from md. */}
         <div className="flex">
-          <OrgMark shortName={job.org.shortName || "?"} name={job.org.name} size={48} className="md:hidden" />
-          <OrgMark shortName={job.org.shortName || "?"} name={job.org.name} size={56} className="max-md:hidden" />
+          <SchoolLogo eager logo={job.org.logoUrl} tile={job.org.logoTile} shortName={job.org.shortName || "?"} name={job.org.name} size={48} className="md:hidden" />
+          <SchoolLogo eager logo={job.org.logoUrl} tile={job.org.logoTile} shortName={job.org.shortName || "?"} name={job.org.name} size={56} className="max-md:hidden" />
         </div>
         <div className="min-w-0">
           <H id={titleId} className={cn("text-display-sm md:text-display", titleClassName)}>

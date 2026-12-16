@@ -70,6 +70,9 @@ export function parsePage(v: string | string[] | undefined): number {
 /* ---------- Types ---------- */
 
 export type FeedOrg = {
+  /** The school's own logo (/logos/<id>.svg|webp) and its tile, when we have one. */
+  logoUrl?: string | null;
+  logoTile?: string | null;
   id: string;
   slug: string;
   name: string;
@@ -236,6 +239,8 @@ const orgCols = {
   slug: organizations.slug,
   name: organizations.name,
   shortName: organizations.shortName,
+  logoUrl: organizations.logoUrl,
+  logoTile: organizations.logoTile,
   conference: organizations.conference,
   conferenceAbbr: organizations.conferenceAbbr,
   level: organizations.level,
@@ -244,7 +249,7 @@ const orgCols = {
   inRegistry: organizations.inRegistry,
 };
 
-type OrgRow = { id: string; slug: string; name: string; shortName: string; conference: string | null; conferenceAbbr: string | null; level: string | null; city: string | null; state: string | null; inRegistry: boolean };
+type OrgRow = { id: string; slug: string; name: string; shortName: string; conference: string | null; conferenceAbbr: string | null; level: string | null; city: string | null; state: string | null; inRegistry: boolean; logoUrl?: string | null; logoTile?: string | null };
 
 function toOrg(o: typeof organizations.$inferSelect | OrgRow): FeedOrg {
   return {
@@ -258,6 +263,8 @@ function toOrg(o: typeof organizations.$inferSelect | OrgRow): FeedOrg {
     city: o.city,
     state: o.state,
     inRegistry: o.inRegistry,
+    logoUrl: o.logoUrl ?? null,
+    logoTile: o.logoTile ?? null,
   };
 }
 
@@ -1278,7 +1285,7 @@ export async function getFollowedPrograms(userId: string): Promise<FollowedProgr
   const ids = await getFollowedOrgIds(userId);
   if (!ids.length) return [];
   const rows = await db
-    .select({ id: organizations.id, slug: organizations.slug, shortName: organizations.shortName, name: organizations.name, inRegistry: organizations.inRegistry })
+    .select({ id: organizations.id, slug: organizations.slug, shortName: organizations.shortName, name: organizations.name, inRegistry: organizations.inRegistry, logoUrl: organizations.logoUrl, logoTile: organizations.logoTile })
     .from(organizations)
     .where(inArray(organizations.id, ids));
   const order = new Map(ids.map((id, i) => [id, i]));

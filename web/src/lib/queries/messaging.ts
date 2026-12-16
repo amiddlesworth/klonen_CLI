@@ -269,7 +269,7 @@ export function notificationKinds(filter: NotificationFilter): string[] | null {
   return filter === "all" ? null : CATEGORY_KINDS[filter];
 }
 
-export type NotificationJob = { id: number; title: string; orgName: string; orgShortName: string; isSample: boolean };
+export type NotificationJob = { id: number; title: string; orgName: string; orgShortName: string; orgLogoUrl?: string | null; orgLogoTile?: string | null; isSample: boolean };
 
 /** How the person in a move is related to the viewer, from tree_edges (the most recent edge). */
 export type TreeRelation = {
@@ -409,7 +409,7 @@ export async function listNotifications(userId: string, personId: string | null 
   const jobRows =
     jobIds.length || jobTitles.length
       ? await db
-          .select({ id: jobs.id, title: jobs.title, source: jobs.source, isDemo: jobs.isDemo, orgName: organizations.name, orgShortName: organizations.shortName })
+          .select({ id: jobs.id, title: jobs.title, source: jobs.source, isDemo: jobs.isDemo, orgName: organizations.name, orgShortName: organizations.shortName, orgLogoUrl: organizations.logoUrl, orgLogoTile: organizations.logoTile })
           .from(jobs)
           .innerJoin(organizations, eq(organizations.id, jobs.orgId))
           .where(and(or(jobIds.length ? inArray(jobs.id, jobIds) : sql`false`, jobTitles.length ? inArray(jobs.title, jobTitles) : sql`false`), jobVisibleTo(await currentDemoScope())))
@@ -420,6 +420,8 @@ export async function listNotifications(userId: string, personId: string | null 
     title: j.title,
     orgName: j.orgName,
     orgShortName: j.orgShortName,
+    orgLogoUrl: j.orgLogoUrl,
+    orgLogoTile: j.orgLogoTile,
     isSample: j.isDemo || j.source === "sample",
   });
   const byId = new Map(jobRows.map((j) => [j.id, toJob(j)]));

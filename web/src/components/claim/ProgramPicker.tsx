@@ -4,7 +4,7 @@ import { CircleAlert, Search, X } from "lucide-react";
 import { ConferenceBadge, LevelBadge } from "@/components/data/Badges";
 import { CONTROL_CLASSES } from "@/components/ui/Field";
 import { Icon } from "@/components/ui/Icon";
-import { OrgMark } from "@/components/ui/OrgMark";
+import { SchoolLogo } from "@/components/ui/SchoolLogo";
 import { cn } from "@/lib/cn";
 import { conferenceShort, levelProse, levelShort } from "@/lib/format";
 import { stateName } from "@/components/profile/model";
@@ -160,7 +160,7 @@ export function ProgramPicker({ id, programs, selected, onChange, excluded, erro
         <ul aria-label="Chosen programs" className="flex flex-wrap gap-2">
           {chosen.map((p) => (
             <li key={p.id} className="inline-flex h-8 max-w-full items-center gap-1.5 rounded-sm bg-hover pl-1 pr-0.5 text-small font-medium max-md:h-10">
-              <OrgMark shortName={p.shortName} name={p.name} size={24} />
+              <SchoolLogo logo={p.logoUrl} tile={p.logoTile} shortName={p.shortName} name={p.name} size={24} />
               <span className="min-w-0 truncate">{p.shortName}</span>
               <button
                 type="button"
@@ -228,7 +228,7 @@ export function ProgramPicker({ id, programs, selected, onChange, excluded, erro
                 onClick={() => add(p)}
                 className={cn("flex min-h-11 cursor-pointer items-center gap-2.5 rounded-sm px-2 py-1.5", i === active && "bg-accent-subtle")}
               >
-                <OrgMark shortName={p.shortName} name={p.name} size={24} />
+                <SchoolLogo logo={p.logoUrl} tile={p.logoTile} shortName={p.shortName} name={p.name} size={24} />
                 <span className="min-w-0 flex-1">
                   <span className="block truncate text-small font-medium">{p.name}</span>
                   <span className="flex items-center gap-1.5 text-caption text-fg-3">

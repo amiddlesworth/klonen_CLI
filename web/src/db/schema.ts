@@ -48,6 +48,10 @@ export const organizations = pgTable(
     city: text("city"),
     state: text("state"),
     athleticsUrl: text("athletics_url"),
+    // The school's own logo, from its official athletics site (data/logos.json, pipeline/logos.py):
+    // "/logos/<id>.svg|webp" in web/public, and "dark" when it is a white mark that needs a dark tile.
+    logoUrl: text("logo_url"),
+    logoTile: text("logo_tile"),
     ncaaOrgId: integer("ncaa_org_id"),
     inRegistry: boolean("in_registry").notNull().default(false), // has a full program page
     createdAt: timestamp("created_at").notNull().defaultNow(),

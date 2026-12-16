@@ -5,12 +5,15 @@ import { ProgramBadges } from "@/components/data/Badges";
 import { SectionCard } from "@/components/data/SectionCard";
 import { ButtonLink } from "@/components/ui/Button";
 import { SampleChip } from "@/components/ui/Chip";
-import { OrgMark } from "@/components/ui/OrgMark";
+import { SchoolLogo } from "@/components/ui/SchoolLogo";
 import { TextLink } from "@/components/ui/TextLink";
 import { cn } from "@/lib/cn";
 import { placeLong, sourceDomain } from "@/lib/format";
 
 export type CurrentProgramOrg = {
+  /** The school's own logo (/logos/<id>.svg|webp) and its tile, when we have one. */
+  logoUrl?: string | null;
+  logoTile?: string | null;
   slug: string;
   name: string;
   shortName: string;
@@ -80,7 +83,7 @@ export function CurrentProgramCard({ org, counts, title = "Current program", id 
       }
     >
       <div className="mt-2 flex items-start gap-3">
-        <OrgMark shortName={org.shortName} name={org.name} size={40} />
+        <SchoolLogo logo={org.logoUrl} tile={org.logoTile} shortName={org.shortName} name={org.name} size={40} />
         <div className="min-w-0">
           <p className="text-small font-semibold text-fg-1">
             {href ? (

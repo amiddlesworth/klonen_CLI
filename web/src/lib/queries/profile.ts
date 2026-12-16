@@ -166,6 +166,8 @@ export type ProgramCard = {
   slug: string;
   name: string;
   shortName: string;
+  logoUrl?: string | null;
+  logoTile?: string | null;
   nickname: string | null;
   level: string | null;
   conference: string | null;
@@ -209,6 +211,8 @@ export async function getProgramCard(orgId: string): Promise<ProgramCard | null>
     state: org.state || null,
     athleticsUrl: org.athleticsUrl || null,
     inRegistry: org.inRegistry,
+    logoUrl: org.logoUrl,
+    logoTile: org.logoTile,
     staffCount: staff?.n ?? 0,
     openJobs: open?.n ?? 0,
     sampleJobs: open?.sample ?? 0,
@@ -335,6 +339,8 @@ export async function getAlsoViewed(personId: string, personSlug: string, confer
 
 export type AlmaMaterOrg = {
   slug: string;
+  logoUrl?: string | null;
+  logoTile?: string | null;
   name: string;
   shortName: string;
   level: string | null;
@@ -353,6 +359,8 @@ export async function getAlmaMaterOrg(name: string): Promise<AlmaMaterOrg | null
       slug: organizations.slug,
       name: organizations.name,
       shortName: organizations.shortName,
+      logoUrl: organizations.logoUrl,
+      logoTile: organizations.logoTile,
       level: organizations.level,
       conference: organizations.conference,
       conferenceAbbr: organizations.conferenceAbbr,

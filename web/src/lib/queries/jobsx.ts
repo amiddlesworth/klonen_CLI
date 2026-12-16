@@ -23,6 +23,9 @@ export { JOB_ROLE_GROUPS, type JobRoleGroup };
 export const JOBS_PAGE_SIZE = 20;
 
 export type JobOrg = {
+  /** The school's own logo (/logos/<id>.svg|webp) and its tile, when we have one. */
+  logoUrl?: string | null;
+  logoTile?: string | null;
   id: string;
   slug: string;
   name: string;
@@ -103,6 +106,8 @@ const orgCols = {
   slug: organizations.slug,
   name: organizations.name,
   shortName: organizations.shortName,
+  logoUrl: organizations.logoUrl,
+  logoTile: organizations.logoTile,
   nickname: organizations.nickname,
   level: organizations.level,
   conference: conferenceName,

@@ -7,7 +7,7 @@ import { Card } from "@/components/ui/Card";
 import { Divider } from "@/components/ui/Divider";
 import { Icon } from "@/components/ui/Icon";
 import { MenuGroup, MenuLink } from "@/components/ui/MenuItems";
-import { OrgMark } from "@/components/ui/OrgMark";
+import { SchoolLogo } from "@/components/ui/SchoolLogo";
 import type { FeedViewer, FollowedProgram, MiniProfileStats } from "@/lib/queries/feedx";
 import { SavedJobsMenu, SavedJobsShortcut, type SavedJobRef } from "./SavedJobs";
 import { ShortcutCount, ShortcutDisclosure, ShortcutItem, ShortcutLink } from "./ShortcutRows";
@@ -80,7 +80,7 @@ export function MiniProfile({ viewer, stats, status }: MiniProfileProps) {
       {viewer.title && <p className="mt-0.5 text-small text-fg-2">{viewer.title}</p>}
       {org && (
         <p className="mt-2 flex items-center gap-2 text-caption text-fg-2">
-          <OrgMark shortName={org.shortName} name={org.name} size={24} />
+          <SchoolLogo logo={org.logoUrl} tile={org.logoTile} shortName={org.shortName} name={org.name} size={24} />
           {org.inRegistry ? (
             <Link href={`/programs/${org.slug}`} className="inline-flex min-h-6 min-w-0 items-center underline-offset-2 hover:text-fg-1 hover:underline">
               {keepParen(org.name)}

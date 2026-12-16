@@ -336,6 +336,9 @@ async function programFacetCountsQuery(c: ProgramCriteria): Promise<FacetCounts>
 /* ---------- Programs ---------- */
 
 export type ProgramResult = {
+  /** The school's own logo (/logos/<id>.svg|webp) and its tile, when we have one. */
+  logoUrl?: string | null;
+  logoTile?: string | null;
   id: string;
   slug: string;
   name: string;
@@ -369,6 +372,8 @@ export async function searchProgramsX(c: ProgramCriteria, page = 1): Promise<{ r
         slug: organizations.slug,
         name: organizations.name,
         shortName: organizations.shortName,
+        logoUrl: organizations.logoUrl,
+        logoTile: organizations.logoTile,
         nickname: organizations.nickname,
         city: organizations.city,
         state: organizations.state,
@@ -502,6 +507,8 @@ const orgRefCols = {
   id: organizations.id,
   slug: organizations.slug,
   shortName: organizations.shortName,
+  logoUrl: organizations.logoUrl,
+  logoTile: organizations.logoTile,
   name: organizations.name,
   level: organizations.level,
   conference: CONF,

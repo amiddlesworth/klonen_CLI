@@ -4,7 +4,7 @@ import { CircleAlert, PenLine, Search } from "lucide-react";
 import { ProgramBadges } from "@/components/data/Badges";
 import { CONTROL_CLASSES } from "@/components/ui/Field";
 import { Icon } from "@/components/ui/Icon";
-import { OrgMark } from "@/components/ui/OrgMark";
+import { SchoolLogo } from "@/components/ui/SchoolLogo";
 import { findOrganizations } from "@/lib/actions/profileEdits";
 import { cn } from "@/lib/cn";
 import type { OrgOption } from "@/lib/queries/profileEdits";
@@ -153,7 +153,7 @@ export function OrgPicker({ id, value, onChange, error }: OrgPickerProps) {
               >
                 {o.kind === "org" ? (
                   <>
-                    <OrgMark shortName={o.org.shortName} name={o.org.name} size={24} />
+                    <SchoolLogo logo={o.org.logoUrl} tile={o.org.logoTile} shortName={o.org.shortName} name={o.org.name} size={24} />
                     <span className="min-w-0 flex-1 truncate font-medium text-fg-1">{o.org.name}</span>
                     <ProgramBadges level={o.org.level} conferenceAbbr={o.org.conferenceAbbr} conference={o.org.conference} />
                   </>

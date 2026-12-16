@@ -10,7 +10,7 @@ import { Card } from "@/components/ui/Card";
 import { SampleChip } from "@/components/ui/Chip";
 import { EmptyState } from "@/components/ui/EmptyState";
 import { Icon } from "@/components/ui/Icon";
-import { OrgMark } from "@/components/ui/OrgMark";
+import { SchoolLogo } from "@/components/ui/SchoolLogo";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { SegmentedControl } from "@/components/ui/SegmentedControl";
 import { CURRENT_SEASON } from "@/lib/brand";
@@ -125,7 +125,7 @@ function describe(n: NotificationItem, profileSlug: string | null, viewerOrg: Vi
       const title = job?.title ?? text(p.jobTitle);
       return {
         href: job ? `/jobs/${job.id}` : "/jobs",
-        visual: job ? <OrgMark shortName={job.orgShortName} name={job.orgName} size={40} /> : <IconTile icon={Briefcase} />,
+        visual: job ? <SchoolLogo logo={job.orgLogoUrl} tile={job.orgLogoTile} shortName={job.orgShortName} name={job.orgName} size={40} /> : <IconTile icon={Briefcase} />,
         sentence: job ? (
           <>
             A <strong className="font-semibold">{job.title}</strong> listing at <strong className="font-semibold">{job.orgName}</strong> matches your position group.

@@ -1,7 +1,7 @@
 import { InferredKey } from "@/components/data/InferredYear";
 import { ProgramBadges } from "@/components/data/Badges";
 import { SectionCard } from "@/components/data/SectionCard";
-import { OrgMark } from "@/components/ui/OrgMark";
+import { SchoolLogo } from "@/components/ui/SchoolLogo";
 import type { AlmaMaterOrg } from "@/lib/queries/profile";
 import { LedgerRange, dottedYear } from "./LedgerRange";
 import { OrgName } from "./ExperienceCard";
@@ -32,7 +32,7 @@ export function PlayingCard({ rows, explainInferred }: { rows: SportRow[]; expla
           const inferred = !r.yearsExplicit && !text.undated;
           return (
             <li key={r.id} className="grid grid-cols-[40px_minmax(0,1fr)] gap-x-3 border-t border-divider py-4 first:border-t-0 first:pt-0 last:pb-0">
-              <OrgMark shortName={r.org.shortName} name={r.org.name} size={40} />
+              <SchoolLogo logo={r.org.logoUrl} tile={r.org.logoTile} shortName={r.org.shortName} name={r.org.name} size={40} />
               <div className="min-w-0">
                 <div className="flex min-w-0 flex-col gap-0.5 md:flex-row md:items-start md:justify-between md:gap-4">
                   <div className="min-w-0">
@@ -70,7 +70,7 @@ export function EducationCard({ almaMater, org }: { almaMater: string | null; or
   return (
     <SectionCard id="education" title="Education">
       <div className="grid grid-cols-[40px_minmax(0,1fr)] gap-x-3">
-        <OrgMark shortName={org?.shortName ?? name} name={org?.name ?? name} size={40} />
+        <SchoolLogo logo={org?.logoUrl} tile={org?.logoTile} shortName={org?.shortName ?? name} name={org?.name ?? name} size={40} />
         <div className="min-w-0 self-center">
           <h3 className="flex flex-wrap items-center gap-x-2 gap-y-1 text-body font-semibold">
             {org ? <OrgName org={{ ...org, name: org.name }} /> : <span>{name}</span>}

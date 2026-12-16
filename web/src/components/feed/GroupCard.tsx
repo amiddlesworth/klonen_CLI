@@ -4,7 +4,7 @@ import { ContextLine } from "@/components/data/ContextLine";
 import { InferredFootnote } from "@/components/data/InferredYear";
 import { PersonRowAction } from "@/components/data/PersonRowAction";
 import { Avatar } from "@/components/ui/Avatar";
-import { OrgMark } from "@/components/ui/OrgMark";
+import { SchoolLogo } from "@/components/ui/SchoolLogo";
 import { TextLink } from "@/components/ui/TextLink";
 import { titleShort } from "@/lib/format";
 import type { FeedMove, FeedOrg, FeedReason } from "@/lib/queries/feedx";
@@ -52,7 +52,7 @@ export function GroupCard({ org, moves, reason, sourceUrl, viewer, showInferredN
       {reason && <ContextStrip reason={reason} />}
       <div className="px-4 pt-4">
         <ItemHeader
-          media={<OrgMark shortName={org.shortName} name={org.name} size={40} />}
+          media={<SchoolLogo logo={org.logoUrl} tile={org.logoTile} shortName={org.shortName} name={org.name} size={40} />}
           headingId={headingId}
           headline={
             <>

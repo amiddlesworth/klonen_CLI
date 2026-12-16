@@ -4,7 +4,7 @@ import { PersonRow } from "@/components/data/PersonRow";
 import { PersonRowAction } from "@/components/data/PersonRowAction";
 import { keepParen } from "@/components/data/TitleOrg";
 import { AddToPipelineButton } from "@/components/employer/AddToPipelineButton";
-import { OrgMark } from "@/components/ui/OrgMark";
+import { SchoolLogo } from "@/components/ui/SchoolLogo";
 import type { PersonResult, ProgramResult, TreeContext } from "@/lib/queries/searchx";
 import { FollowButton } from "./FollowButton";
 import { plural, stateName } from "./params";
@@ -92,7 +92,7 @@ export function ProgramResultRow({ program: o, conferenceNames }: { program: Pro
   const sub = [o.nickname, place].filter(Boolean).join(" · ");
   return (
     <li className="flex min-w-0 items-start gap-3 p-4">
-      <OrgMark shortName={o.shortName} name={o.name} size={48} />
+      <SchoolLogo logo={o.logoUrl} tile={o.logoTile} shortName={o.shortName} name={o.name} size={48} />
       <div className="min-w-0 flex-1">
         <Link href={`/programs/${o.slug}`} className="target-24 block truncate text-subtitle font-semibold text-fg-1 underline-offset-2 hover:underline">
           {o.name}

@@ -115,6 +115,8 @@ export async function searchOrgs(q: string, limit = 8) {
       slug: organizations.slug,
       name: organizations.name,
       shortName: organizations.shortName,
+      logoUrl: organizations.logoUrl,
+      logoTile: organizations.logoTile,
       nickname: organizations.nickname,
       conferenceAbbr: organizations.conferenceAbbr,
       state: organizations.state,

@@ -5,7 +5,7 @@ import { InferredFootnote } from "@/components/data/InferredYear";
 import { ButtonLink } from "@/components/ui/Button";
 import { Card, CardFooter, CardHeader } from "@/components/ui/Card";
 import { SampleChip } from "@/components/ui/Chip";
-import { OrgMark } from "@/components/ui/OrgMark";
+import { SchoolLogo } from "@/components/ui/SchoolLogo";
 import { TextLink } from "@/components/ui/TextLink";
 import { Avatar } from "@/components/ui/Avatar";
 import { BRAND } from "@/lib/brand";
@@ -32,7 +32,7 @@ export function ConferencePeersCard({ peers, conferenceAbbr, conferenceName }: {
         {shown.map((p) => (
           <li key={p.id} className="py-2 first:pt-1 last:pb-0">
             <Link href={`/programs/${p.slug}`} className="group/row flex min-h-11 items-center gap-3 rounded-xs">
-              <OrgMark shortName={p.shortName} name={p.name} size={32} />
+              <SchoolLogo logo={p.logoUrl} tile={p.logoTile} shortName={p.shortName} name={p.name} size={32} />
               <span className="min-w-0 flex-1">
                 <span className="block truncate text-small font-semibold text-fg-1 underline-offset-2 group-hover/row:underline">{p.shortName}</span>
                 <span className="block truncate text-caption text-fg-3">
@@ -176,11 +176,11 @@ const WHERE_NOW_LIMIT = 8;
 
 /** Light pages' rail: where the coaches who worked or played here coach now (programs with counts). */
 export function WhereNowCard({ entries }: { entries: AlumniEntry[] }) {
-  const byOrg = new Map<string, { slug: string; shortName: string; name: string | null; ids: Set<string> }>();
+  const byOrg = new Map<string, { slug: string; shortName: string; name: string | null; logoUrl?: string | null; logoTile?: string | null; ids: Set<string> }>();
   for (const e of entries) {
     const o = e.person.org;
     if (!o || o.slug.startsWith("unknown-")) continue;
-    const row = byOrg.get(o.slug) ?? { slug: o.slug, shortName: o.shortName, name: e.currentOrgName, ids: new Set<string>() };
+    const row = byOrg.get(o.slug) ?? { slug: o.slug, shortName: o.shortName, name: e.currentOrgName, logoUrl: o.logoUrl, logoTile: o.logoTile, ids: new Set<string>() };
     row.ids.add(e.person.id);
     byOrg.set(o.slug, row);
   }
@@ -201,7 +201,7 @@ export function WhereNowCard({ entries }: { entries: AlumniEntry[] }) {
         {rows.map((r) => (
           <li key={r.slug} className="py-2 first:pt-1 last:pb-0">
             <Link href={`/programs/${r.slug}`} className="group/row flex min-h-11 items-center gap-3 rounded-xs">
-              <OrgMark shortName={r.shortName} name={r.name} size={32} />
+              <SchoolLogo logo={r.logoUrl} tile={r.logoTile} shortName={r.shortName} name={r.name} size={32} />
               <span className="min-w-0 flex-1 truncate text-small font-semibold text-fg-1 underline-offset-2 group-hover/row:underline">{r.shortName}</span>
               <span className="num shrink-0 text-caption text-fg-3">{r.ids.size === 1 ? "1 coach" : `${r.ids.size} coaches`}</span>
             </Link>
