@@ -1,0 +1,564 @@
+[
+ {
+  "name": "Jason Couch",
+  "program_id": "ncaa-21",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://almascots.com/sports/football/roster/coaches/jason-couch-97/638",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Alma College",
+  "stints": [
+   {
+    "org": "Alma College",
+    "level": "NCAA D-III",
+    "role": "Head Football Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was named the head football coach at Alma College in January 2018"
+   },
+   {
+    "org": "Romeo High School",
+    "level": "high school",
+    "role": "Co-Head Coach / Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "co-head coach and offensive coordinator at Romeo (Mich.) High School since 2003"
+   },
+   {
+    "org": "Romeo High School",
+    "level": "high school",
+    "role": "Assistant Varsity Coach",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Couch spent two seasons (2001-02) as an assistant varsity coach"
+   },
+   {
+    "org": "Alma College",
+    "level": "NCAA D-III",
+    "role": "Center / Offensive Line",
+    "sport": "football",
+    "start_year": 1993,
+    "end_year": 1996,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He played for the Scots from 1993-96, serving as the starting center for three seasons"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ryan Ettinger",
+  "program_id": "ncaa-21",
+  "current_title": "Assistant Head Coach - Co-Defensive Coordinator / Linebackers",
+  "bio_url": "https://almascots.com/sports/football/roster/coaches/ryan-ettinger/629",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Central Michigan University",
+  "stints": [
+   {
+    "org": "Alma College",
+    "level": "NCAA D-III",
+    "role": "Assistant Head Coach / Co-Defensive Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Ryan Ettinger will enter his 10th season as a member of the Alma College Football coaching staff"
+   },
+   {
+    "org": "Albion College",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Ettinger joined the Scots after serving for two seasons as the defensive backs coach at Albion College."
+   },
+   {
+    "org": "Austin Peay State University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Backs Coach / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ettinger was the defensive backs coach and special teams coordinator at Austin Peay State University for the 2014 campaign"
+   },
+   {
+    "org": "Central Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Intern / Graduate Assistant (defense)",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "at his alma mater, Central Michigan University, from 2010-14, working on the defensive staff"
+   },
+   {
+    "org": "Central Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2009,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Ettinger was a member of the Chippewas' 2007 and 2009 Mid-American Conference championship squads"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Zach Riepma",
+  "program_id": "ncaa-21",
+  "current_title": "Assistant Football Coach - Offensive Coordinator / Quarterbacks",
+  "bio_url": "https://almascots.com/sports/football/roster/coaches/zach-riepma/648",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Alma College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Riepma joined the Alma College football coaching staff in January 2020."
+   },
+   {
+    "org": "Northwood University",
+    "level": "NCAA D-II",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "before being promoted to offensive coordinator for the 2016 season"
+   },
+   {
+    "org": "Northwood University",
+    "level": "NCAA D-II",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Riepma had spent the previous six years as an assistant coach at Northwood University, serving as the wide receivers coach"
+   },
+   {
+    "org": "Wayne State University (Michigan)",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant / Defensive Backs",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He has also been a graduate assistant at Wayne State University in 2012, working with the defensive backs."
+   },
+   {
+    "org": "Central Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant / Wide Receivers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Riepma was a graduate assistant with Central Michigan University, where he worked with the wide receivers"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Scotty Cole",
+  "program_id": "ncaa-21",
+  "current_title": "Assistant Football Coach - Co-Defensive Coordinator / Special Teams Coordinator",
+  "bio_url": "https://almascots.com/sports/football/roster/coaches/scotty-cole-12/631",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Alma College",
+  "stints": [
+   {
+    "org": "Alma College",
+    "level": "NCAA D-III",
+    "role": "Co-Defensive Coordinator / Defensive Backs / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Scotty Cole '12 will enter his 9th season as a member of the Alma College Football coaching staff"
+   },
+   {
+    "org": "Manchester University",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "after spending one season (2017) at Manchester University (IN), where he was responsible for the defensive backs"
+   },
+   {
+    "org": "Rose-Hulman Institute of Technology",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach / Defensive Pass Game Coordinator",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Cole served as a defensive backs coach/defensive pass game coordinator at fellow Heartland Collegiate Athletic Conference institution Rose-Hulman"
+   },
+   {
+    "org": "Grand Valley State University",
+    "level": "NCAA D-II",
+    "role": "Defensive Graduate Assistant / Video Coordinator",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "NCAA Division II power Grand Valley State University from July 2013 \u2013 February 2015 as a defensive graduate assistant"
+   },
+   {
+    "org": "Ithaca High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was a coach at Ithaca High School in 2012"
+   },
+   {
+    "org": "Alma College",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Cole starred for the Scots during his collegiate career"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jason Polmanteer",
+  "program_id": "ncaa-21",
+  "current_title": "Assistant Football Coach - Recruiting Coordinator / Offensive Line",
+  "bio_url": "https://almascots.com/sports/football/roster/coaches/jason-polmanteer/650",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Western Michigan University",
+  "stints": [
+   {
+    "org": "Alma College",
+    "level": "NCAA D-III",
+    "role": "Recruiting Coordinator / Offensive Line",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "will enter his 6th season as an Assistant Football Coach at Alma College in the fall of 2026"
+   },
+   {
+    "org": "Centre College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Polmanteer was the Defensive Line Coach and Recruiting Coordinator at Centre College in Danville, Kentucky."
+   },
+   {
+    "org": "Lindsey Wilson College",
+    "level": "NAIA",
+    "role": "Defensive Line Coach / Strength and Conditioning Coordinator",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Polmanteer coached from 2017-2019 at Lindsey Wilson College where he was the Defensive Line Coach"
+   },
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Polmanteer is a Western Michigan University Graduate in 2013 where he also played football for two seasons."
+   },
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Student Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he also served as a student assistant coach in his years with the Broncos"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Eric Calhoun",
+  "program_id": "ncaa-21",
+  "current_title": "Assistant Football Coach - Assistant Defensive Line",
+  "bio_url": "https://almascots.com/sports/football/roster/coaches/dr-eric-calhoun/633",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Truman State University",
+  "stints": [
+   {
+    "org": "Alma College",
+    "level": "NCAA D-III",
+    "role": "Assistant Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "will enter his 13th season as an Assistant Football Coach at Alma College in the fall of 2026"
+   },
+   {
+    "org": "Truman State University",
+    "level": "NCAA D-II",
+    "role": "Defensive Lineman",
+    "sport": "football",
+    "start_year": 1992,
+    "end_year": 1995,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Calhoun played collegiately for Truman State University in Kirksville, Mo., from 1992-95 as a defensive lineman."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Cooper O'Gara",
+  "program_id": "ncaa-21",
+  "current_title": "Assistant Football Coach - Defensive Line",
+  "bio_url": "https://almascots.com/sports/football/roster/coaches/cooper-o-gara/635",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Concordia University Ann Arbor",
+  "stints": [
+   {
+    "org": "Alma College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Cooper O'Gara will enter his 5th season as an Assistant Football Coach in the fall of 2026."
+   },
+   {
+    "org": "Concordia University Ann Arbor",
+    "level": "NAIA",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He is a graduate of Concordia University Ann Arbor, where he was a four-year member of the football team."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ty Hill",
+  "program_id": "ncaa-21",
+  "current_title": "Assistant Football Coach - Defensive Backs",
+  "bio_url": "https://almascots.com/sports/football/roster/coaches/ty-hill/654",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Alma College",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He rejoined the Alma College Coaching Staff in July 2023."
+   },
+   {
+    "org": "Muskingum University",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hill had spent the previous year as an assistant coach at Muskingum University, serving as the wide receivers coach"
+   },
+   {
+    "org": "Alma College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hill was an assistant for Alma College from 2019-2022."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Trent Devereaux",
+  "program_id": "ncaa-21",
+  "current_title": "Assistant Football Coach - Wide Receivers",
+  "bio_url": "https://almascots.com/sports/football/roster/coaches/trent-devereaux-24/644",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Alma College",
+  "stints": [
+   {
+    "org": "Alma College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He returned to Alma in 2025, serving as the wide receivers coach"
+   },
+   {
+    "org": "Alma College",
+    "level": "NCAA D-III",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2023,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Devereaux was a four-year letterwinner at quarterback during his time at Alma, winning two MIAA championships in 2022 and 2023."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Josh Dukes",
+  "program_id": "ncaa-21",
+  "current_title": "Volunteer Assistant Football Coach - Assistant Wide Receivers",
+  "bio_url": "https://almascots.com/sports/football/roster/coaches/josh-dukes-01/639",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Alma College",
+  "stints": [
+   {
+    "org": "Alma College",
+    "level": "NCAA D-III",
+    "role": "Volunteer Assistant Coach (running backs / assistant wide receivers)",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Josh Dukes '01 will enter his 5th season as an Assistant Football Coach at Alma College"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Alexander Dean",
+  "program_id": "ncaa-21",
+  "current_title": "Assistant Football Coach - Tight Ends",
+  "bio_url": "https://almascots.com/sports/football/roster/coaches/alexander-dean-23/637",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Alma College",
+  "stints": [
+   {
+    "org": "Alma College",
+    "level": "NCAA D-III",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "will enter his 4th season as an Assistant Football Coach at Alma College in the fall of 2026"
+   },
+   {
+    "org": "Alma College",
+    "level": "NCAA D-III",
+    "role": "Player (5-year letterwinner)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He was a 5 year letterwinner, and an All-MIAA and All-Region selection in his final season."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Josh Guilford",
+  "program_id": "ncaa-21",
+  "current_title": "Assistant Football Coach - Running Backs",
+  "bio_url": "https://almascots.com/sports/football/roster/coaches/josh-guilford/663",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Alma College",
+    "level": "NCAA D-III",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He joined the Scots staff ahead of the 2025 season, and works primarily with the Alma running backs."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

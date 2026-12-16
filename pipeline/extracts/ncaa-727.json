@@ -1,0 +1,685 @@
+[
+ {
+  "name": "Jon Drach",
+  "program_id": "ncaa-727",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://unionathletics.com/sports/football/roster/coaches/jon-drach/1935",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Western Michigan University",
+  "stints": [
+   {
+    "org": "Union College (New York)",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "returns for his third season as head coach of the Union College football team in 2026"
+   },
+   {
+    "org": "Wilkes University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Drach came to Union after a six-year stint at Wilkes University"
+   },
+   {
+    "org": "Hobart and William Smith Colleges",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Prior to Wilkes, Drach spent 11 seasons at fellow Liberty League school Hobart College"
+   },
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Player (quarterback)",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2003,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He was a three-year starting quarterback for the Broncos from 2001-03"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Devin Smith",
+  "program_id": "ncaa-727",
+  "current_title": "Defensive Coordinator (Inside Linebackers)",
+  "bio_url": "https://unionathletics.com/sports/football/roster/coaches/devin-smith/1936",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "SUNY Cortland",
+  "stints": [
+   {
+    "org": "Union College (New York)",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Inside Linebackers",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he took over the Defensive Coordinator position in 2025 and works with the inside linebackers"
+   },
+   {
+    "org": "Union College (New York)",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "After serving as the Defensive Line Coach and Special Teams Coordinator in 2024"
+   },
+   {
+    "org": "Union College (New York)",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Smith previously served in a part-time role as leader of the defensive line unit."
+   },
+   {
+    "org": "State University of New York at Cortland",
+    "level": "NCAA D-III",
+    "role": "Player (defensive line, defensive end, then defensive tackle as senior, team captain)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2021,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Smith was a four-year member of the football team at SUNY Cortland"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ryan Ehrets",
+  "program_id": "ncaa-727",
+  "current_title": "Run Game Coordinator (Offensive Line)",
+  "bio_url": "https://unionathletics.com/sports/football/roster/coaches/ryan-ehrets-21/1939",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Union College",
+  "stints": [
+   {
+    "org": "Union College (New York)",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach / Run Game Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "his second season as Offensive Line Coach and Run Game Coordinator for the Union College football team in 2026"
+   },
+   {
+    "org": "Curry College",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach / Run Game Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "most recently serving as the Offensive Line Coach and Run Game Coordinator at Curry College for two years"
+   },
+   {
+    "org": "Alfred University",
+    "level": "NCAA D-III",
+    "role": "Tight Ends / Fullbacks Coach / special teams assistant / JV offensive coordinator",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ehrets got his start in coaching at Alfred University from 2021-22, spending two seasons coaching the tight ends and fullbacks"
+   },
+   {
+    "org": "Union College (New York)",
+    "level": "NCAA D-III",
+    "role": "Player (center)",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2020,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "all three of his playing seasons at Union between 2017-20"
+   },
+   {
+    "org": "Massachusetts Maritime Academy",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (brief stay)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He had a brief stay at Massachusetts Maritime Academy after that before heading to Curry."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Vaughn Nichols-Taylor",
+  "program_id": "ncaa-727",
+  "current_title": "Special Teams Coordinator (Safeties)",
+  "bio_url": "https://unionathletics.com/sports/football/roster/coaches/vaughn-nichols-taylor/1940",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Widener University",
+  "stints": [
+   {
+    "org": "Union College (New York)",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Safeties",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "begins his second season as an assistant coach with the Union College football team in 2026"
+   },
+   {
+    "org": "University of Rochester",
+    "level": "NCAA D-III",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "came to Schenectady from the University of Rochester, where he worked for three seasons as the team\u2019s linebackers coach"
+   },
+   {
+    "org": "Widener University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2015,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Nichols-Taylor played four years on the gridiron for Widener from 2012-15"
+   },
+   {
+    "org": "Widener University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (finished as Defensive Backs Coach)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He previously spent three seasons at his alma mater, Widener University, finishing his time as the defensive backs coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Devin Higgins",
+  "program_id": "ncaa-727",
+  "current_title": "Assistant Football Coach (Wide Receivers)",
+  "bio_url": "https://unionathletics.com/sports/football/roster/coaches/devin-higgins/1943",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Wilkes University",
+  "stints": [
+   {
+    "org": "Union College (New York)",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Wide Receivers)",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "returns for his second season as an assistant coach with the Union College football team in 2026"
+   },
+   {
+    "org": "Wilkes University",
+    "level": "NCAA D-III",
+    "role": "Player (wide receiver)",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Higgins was a four-year letterwinner at Wilkes University, playing 40 games at wide receiver."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Nick Mugglin",
+  "program_id": "ncaa-727",
+  "current_title": "Assistant Football Coach (Inside Linebackers)",
+  "bio_url": "https://unionathletics.com/sports/football/roster/coaches/nick-mugglin/1995",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "SUNY Cortland",
+  "stints": [
+   {
+    "org": "Union College (New York)",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Inside Linebackers)",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "begins his first season as an assistant coach with the Union College football team in 2026"
+   },
+   {
+    "org": "Chenango Forks High School",
+    "level": "high school",
+    "role": "Assistant Coach / Defensive Coordinator",
+    "sport": "flag football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spent his senior year working as an assistant coach with the Chenango Forks High School flag football team"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "T.R. Perna",
+  "program_id": "ncaa-727",
+  "current_title": "Assistant Football Coach (Cornerbacks)",
+  "bio_url": "https://unionathletics.com/sports/football/roster/coaches/t-r-perna-92/1996",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Union College",
+  "stints": [
+   {
+    "org": "Union College (New York)",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In his first year back at Union in 2023, Perna coached the running backs"
+   },
+   {
+    "org": "Union College (New York)",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (multiple units)",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Perna previously served as an assistant coach at Union for 16 seasons from 1999-2014"
+   },
+   {
+    "org": "University of Rochester",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Strength & Conditioning Coach",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 1998,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Norwich University (1995) and the University of Rochester (1996-1998)"
+   },
+   {
+    "org": "Norwich University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Strength & Conditioning Coach",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1995,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Wagner College (1993-94), Norwich University (1995)"
+   },
+   {
+    "org": "Wagner College",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach / Strength & Conditioning Coach",
+    "sport": "football",
+    "start_year": 1993,
+    "end_year": 1994,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Prior to his first stint at Union, Perna coached at Wagner College (1993-94)"
+   },
+   {
+    "org": "Union College (New York)",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 1988,
+    "end_year": 1991,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "while spending four years on the gridiron"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mike Perrone",
+  "program_id": "ncaa-727",
+  "current_title": "Assistant Football Coach (Outside Linebackers)",
+  "bio_url": "https://unionathletics.com/sports/football/roster/coaches/mike-perrone/1945",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Castleton State University",
+  "stints": [
+   {
+    "org": "Union College (New York)",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Outside Linebackers)",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "begins his second season as an assistant coach with the Union College football team in 2026"
+   },
+   {
+    "org": "Warrensburg-Lake George/Bolton (merged program)",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "continuing over the last three seasons after merging programs with several other local schools"
+   },
+   {
+    "org": "Warrensburg Central School",
+    "level": "high school",
+    "role": "Coach (two-time Section II Class D Coach of the Year)",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spending nine years at Warrensburg Central School, coaching the Wolverines from 2016-21"
+   },
+   {
+    "org": "Vermont State University Castleton",
+    "level": "NCAA D-III",
+    "role": "Player (linebacker)",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2014,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "recording 95 tackles in three seasons at linebacker for the Spartans from 2012-14"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Brennan Smith",
+  "program_id": "ncaa-727",
+  "current_title": "Assistant Football Coach (Offensive Line)",
+  "bio_url": "https://unionathletics.com/sports/football/roster/coaches/brennan-smith-26/1997",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Union College (New York)",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach (Offensive Line)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach (Offensive Line)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Paul Tonic",
+  "program_id": "ncaa-727",
+  "current_title": "Assistant Football Coach (Running Backs)",
+  "bio_url": "https://unionathletics.com/sports/football/roster/coaches/paul-tonic/1937",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Buffalo State College",
+  "stints": [
+   {
+    "org": "Union College (New York)",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Running Backs)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "returns for his third season as an assistant coach with the Union College football team in 2026"
+   },
+   {
+    "org": "Pace University",
+    "level": "NCAA D-II",
+    "role": "Wide Receivers Coach / Co-Field Goal Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Tonic spent the 2023 season as the wide receivers coach and co-field goal coach at Division II Pace University"
+   },
+   {
+    "org": "Buffalo State, State University of New York",
+    "level": "NCAA D-III",
+    "role": "Player (running back, then defensive end)",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2019,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Tonic played three years on the gridiron at Buffalo State College from 2017-19"
+   },
+   {
+    "org": "Albany Empire",
+    "level": "pro/semi-pro",
+    "role": "Assistant Head Coach / Offensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "serving as Assistant Head Coach and Offensive Coordinator of the National Arena League\u2019s Albany Empire"
+   },
+   {
+    "org": "Hudson Valley Community College",
+    "level": "NJCAA/JUCO",
+    "role": "Assistant Coach / Offensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spending two seasons as an assistant coach and Offensive Coordinator at Hudson Valley Community College"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Kevin Trigonis",
+  "program_id": "ncaa-727",
+  "current_title": "Assistant Football Coach (Tight Ends)",
+  "bio_url": "https://unionathletics.com/sports/football/roster/coaches/kevin-trigonis/1941",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "St. Lawrence University",
+  "stints": [
+   {
+    "org": "Union College (New York)",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Tight Ends)",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "begins his sixth season as an assistant coach for the Union College football team in 2026"
+   },
+   {
+    "org": "Union College (New York)",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Tight Ends / Running Backs)",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "worked with the tight ends and running backs as an assistant coach in 2021-22"
+   },
+   {
+    "org": "Union College (New York)",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Trigonis previously served as the team's Offensive Coordinator from 2018-19"
+   },
+   {
+    "org": "Vermont State University Castleton",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Offensive Line / Running Backs / Quarterbacks",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Trigonis spent four seasons at Castleton University, where he served as the offensive coordinator"
+   },
+   {
+    "org": "Rensselaer Polytechnic Institute",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (offense)",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Prior to Castleton, Trigonis spent two years at Rensselaer Polytechnic Institute."
+   },
+   {
+    "org": "Carroll University (Wisconsin)",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach / Offensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Trigonis also spent three seasons as the offensive line coach and offensive coordinator at Carroll University"
+   },
+   {
+    "org": "Amherst College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "also worked two years at Amherst College"
+   },
+   {
+    "org": "Salve Regina University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "one season at Salve Regina University"
+   },
+   {
+    "org": "St. Lawrence University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "was a two-year player for the Saints before injuries sidelined his career"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Bob VanHoesen",
+  "program_id": "ncaa-727",
+  "current_title": "Assistant Football Coach (Defensive Line)",
+  "bio_url": "https://unionathletics.com/sports/football/roster/coaches/bob-vanhoesen/1938",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "SUNY Cortland",
+  "stints": [
+   {
+    "org": "Union College (New York)",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Defensive Line)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "begins his third season as an assistant coach with the Union College football team in 2026"
+   },
+   {
+    "org": "Hudson Valley Community College",
+    "level": "NJCAA/JUCO",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "including eight years as an assistant coach at Hudson Valley Community College"
+   },
+   {
+    "org": "Section 2 high schools",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Van Hoesen also served as an assistant high school coach throughout Section 2 from 1999-2015"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

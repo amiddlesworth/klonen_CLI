@@ -1,0 +1,750 @@
+[
+ {
+  "name": "Casey Shine",
+  "program_id": "ncaa-134",
+  "current_title": "Head Coach",
+  "bio_url": "https://athletics.chapman.edu/sports/football/roster/coaches/casey-shine/569",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Chapman University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Casey Shine was named the Interim Head Coach prior to the 2025 season"
+   },
+   {
+    "org": "Chapman University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Shine's first season as Head Coach followed a 13-year run as the Offensive Coordinator for Bob Owens' staff."
+   },
+   {
+    "org": "Santa Ana College",
+    "level": "NJCAA/JUCO",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Before joining the Chapman coaching staff in 2012, Shine spent nine seasons on the coaching staff at Santa Ana College."
+   },
+   {
+    "org": "El Modena High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He began his coaching career at his alma mater, El Modena High School"
+   },
+   {
+    "org": "University of Nevada, Reno",
+    "level": "NCAA D-I FBS",
+    "role": "Tight End",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He transferred to the University of Nevada, Reno for his final two seasons"
+   },
+   {
+    "org": "Santa Ana College",
+    "level": "NJCAA/JUCO",
+    "role": "Tight End",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He played two seasons at Santa Ana College as a tight end and earned CCCAA All-State honors."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "David Bishop",
+  "program_id": "ncaa-134",
+  "current_title": "Assistant Head Coach / Defensive Coordinator",
+  "bio_url": "https://athletics.chapman.edu/sports/football/roster/coaches/david-bishop/570",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "California State University, Long Beach",
+  "stints": [
+   {
+    "org": "Chapman University",
+    "level": "NCAA D-III",
+    "role": "Assistant Head Coach / Defensive Coordinator",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was promoted to Defensive Coordinator in 1997 under the program's first head coach, Ken Visser"
+   },
+   {
+    "org": "Chapman University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1996,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Dave Bishop joined the coaching staff of the inaugural Chapman football team in 1994"
+   },
+   {
+    "org": "California State University, Long Beach",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he coached for 10 years at the college level at Cal State Long Beach and Whittier College"
+   },
+   {
+    "org": "Whittier College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he coached for 10 years at the college level at Cal State Long Beach and Whittier College"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Kevin Ashton",
+  "program_id": "ncaa-134",
+  "current_title": "Strength & Conditioning / Defensive Line",
+  "bio_url": "https://athletics.chapman.edu/sports/football/roster/coaches/kevin-ashton/571",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Chapman University",
+    "level": "NCAA D-III",
+    "role": "Strength and Fitness Coach / Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Kevin Ashton joined the Chapman Athletics department in 2009 as its strength and fitness coach"
+   },
+   {
+    "org": "California State Polytechnic University, Humboldt",
+    "level": "NCAA D-II",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He most recently coached linebackers at Humboldt State from 2007-08."
+   },
+   {
+    "org": "California State Polytechnic University, Humboldt",
+    "level": "NCAA D-II",
+    "role": "Defensive Lineman",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2003,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He also played for the Lumberjacks as a defensive lineman from 2002-03"
+   },
+   {
+    "org": "Fullerton College",
+    "level": "NJCAA/JUCO",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "serving as defensive line coach at Fullerton College and helping the Hornets to a 10-2 record in 2004"
+   },
+   {
+    "org": "Fullerton College",
+    "level": "NJCAA/JUCO",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "after transferring from Fullerton College where he played for two seasons"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Izaiah Williams",
+  "program_id": "ncaa-134",
+  "current_title": "Assistant Athletic Director / Running Backs",
+  "bio_url": "https://athletics.chapman.edu/sports/football/roster/coaches/izaiah-williams/572",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Humboldt State University",
+  "stints": [
+   {
+    "org": "Chapman University",
+    "level": "NCAA D-III",
+    "role": "Assistant Athletic Director / Running Backs Coach / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Izaiah Williams joined Chapman as an Assistant Athletic Director and Assistant Football Coach in August 2022."
+   },
+   {
+    "org": "Utah Tech University",
+    "level": "NCAA D-I FCS",
+    "role": "Returners / Defensive Backs",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Williams was on staff at Dixie State - working with the returners and defensive backs - in 2016-17."
+   },
+   {
+    "org": "New Mexico State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Graduate Assistant",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2013-16, he was a Graduate Assistant on the defensive side of the ball at New Mexico State."
+   },
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Quality Control Coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Before his first stint at NMSU, he spent two years at Northwestern, where he worked in a variety of roles."
+   },
+   {
+    "org": "California State Polytechnic University, Humboldt",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant (Running Backs)",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Williams began his coaching career as a graduate assistant at Humboldt State, his alma mater, from 2008-10."
+   },
+   {
+    "org": "New Mexico State University",
+    "level": "NCAA D-I FBS",
+    "role": "Player Development Coordinator / Director of Football Operations / Pro-Liaison",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Williams was working in his second stint at New Mexico State as the Player Development Coordinator"
+   },
+   {
+    "org": "Whittier College",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Williams was the Special Teams Coordinator and coached the linebackers at fellow SCIAC member Whittier College"
+   },
+   {
+    "org": "Urbana High School",
+    "level": "high school",
+    "role": "Defensive Backs / Wide Receivers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Williams was the defensive backs and wide receivers coach at Urbana High School in Urbana, Ill., for one season."
+   },
+   {
+    "org": "California State Polytechnic University, Humboldt",
+    "level": "NCAA D-II",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Williams played collegiately at Monterey Peninsula College before transferring to Humboldt State."
+   },
+   {
+    "org": "Monterey Peninsula College",
+    "level": "NJCAA/JUCO",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Williams played collegiately at Monterey Peninsula College"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Carl Agnew",
+  "program_id": "ncaa-134",
+  "current_title": "Safeties",
+  "bio_url": "https://athletics.chapman.edu/sports/football/roster/coaches/carl-agnew-01/578",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Chapman University",
+  "stints": [
+   {
+    "org": "Chapman University",
+    "level": "NCAA D-III",
+    "role": "Safeties Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Since returning to Chapman for the 2024 season"
+   },
+   {
+    "org": "Los Amigos High School",
+    "level": "high school",
+    "role": "Head Football Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He spent 17 years at Los Amigos High School, serving as both a teacher and the program's head football coach."
+   },
+   {
+    "org": "Santa Fe High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "His coaching career also includes head coaching stops at Santa Fe High School and Savanna High School"
+   },
+   {
+    "org": "Savanna High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "head coaching stops at Santa Fe High School and Savanna High School"
+   },
+   {
+    "org": "Chapman University",
+    "level": "NCAA D-III",
+    "role": "Defensive Back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A Chapman alumnus and former member of the Panthers' secondary"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Michael Lahey",
+  "program_id": "ncaa-134",
+  "current_title": "Quarterbacks",
+  "bio_url": "https://athletics.chapman.edu/sports/football/roster/coaches/michael-lahey-15/573",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Chapman University",
+  "stints": [
+   {
+    "org": "Chapman University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Quarterbacks)",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "returned to the Chapman football program as an assistant coach in 2016"
+   },
+   {
+    "org": "Chapman University",
+    "level": "NCAA D-III",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2014,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Lahey was a two-year starter for the Panthers and led the team to its first-ever SCIAC title in 2014."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "David Harrison",
+  "program_id": "ncaa-134",
+  "current_title": "Cornerbacks",
+  "bio_url": "https://athletics.chapman.edu/sports/football/roster/coaches/david-harrison/574",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Kaplan College",
+  "stints": [
+   {
+    "org": "Chapman University",
+    "level": "NCAA D-III",
+    "role": "Cornerbacks Coach",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Harrison joined the Chapman staff in 2005"
+   },
+   {
+    "org": "University of Arizona",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Back",
+    "sport": "football",
+    "start_year": 1983,
+    "end_year": 1983,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Harrison played defensive back at the University of Arizona in 1983"
+   },
+   {
+    "org": "West Los Angeles College",
+    "level": "NJCAA/JUCO",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Harrison spent 12 years coaching at the prep and junior college levels, including a stop at West Los Angeles College"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Dillon Keefe",
+  "program_id": "ncaa-134",
+  "current_title": "Outside Linebackers",
+  "bio_url": "https://athletics.chapman.edu/sports/football/roster/coaches/dillon-keefe-21/575",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Chapman University",
+  "stints": [
+   {
+    "org": "Chapman University",
+    "level": "NCAA D-III",
+    "role": "Outside Linebackers Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Dillon Keefe joined the Chapman coaching staff in the spring of 2023"
+   },
+   {
+    "org": "Chapman University",
+    "level": "NCAA D-III",
+    "role": "Outside Linebacker",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2021,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Keefe was a two-time All-American as an outside linebacker at Chapman."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Bob Monk",
+  "program_id": "ncaa-134",
+  "current_title": "Inside Linebackers",
+  "bio_url": "https://athletics.chapman.edu/sports/football/roster/coaches/dr-bob-monk/576",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Chapman University",
+    "level": "NCAA D-III",
+    "role": "Inside Linebackers Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Bob Monk joins the Chapman football coaching staff for the 2016 season."
+   },
+   {
+    "org": "Chaffey College",
+    "level": "NJCAA/JUCO",
+    "role": "Linebackers Coach / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He joined the Chaffey staff in 2012"
+   },
+   {
+    "org": "Ramona High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "leading the Ramona High School football team as its head coach from 2007-11"
+   },
+   {
+    "org": "Canyon High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He has also coached at Canyon High School and West Hills High School."
+   },
+   {
+    "org": "West Hills High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He has also coached at Canyon High School and West Hills High School."
+   },
+   {
+    "org": "Payette High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He stayed in Idaho to coach at Payette High School, Kellogg High School and Moscow High School"
+   },
+   {
+    "org": "Kellogg High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He stayed in Idaho to coach at Payette High School, Kellogg High School and Moscow High School"
+   },
+   {
+    "org": "Moscow High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He stayed in Idaho to coach at Payette High School, Kellogg High School and Moscow High School"
+   },
+   {
+    "org": "University of Idaho",
+    "level": "NCAA D-I FCS",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "before finishing his college career at the University of Idaho"
+   },
+   {
+    "org": "Sacramento City College",
+    "level": "NJCAA/JUCO",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Monk played football collegiately at Sacramento City College for two years"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Scott Wilford",
+  "program_id": "ncaa-134",
+  "current_title": "Offensive Line",
+  "bio_url": "https://athletics.chapman.edu/sports/football/roster/coaches/scott-wilford/577",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Chapman University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Scott Wilford joined the Chapman University football coaching staff in 2022 as the Offensive Line Coach"
+   },
+   {
+    "org": "Saddleback College",
+    "level": "NJCAA/JUCO",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spent nine seasons at Saddleback College over three separate stints"
+   },
+   {
+    "org": "Laguna Hills High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Wilford also coached at Laguna Hills High School"
+   },
+   {
+    "org": "Golden West College",
+    "level": "NJCAA/JUCO",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "before making stops at Fountain Valley High School and Golden West College"
+   },
+   {
+    "org": "Fountain Valley High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "before making stops at Fountain Valley High School and Golden West College"
+   },
+   {
+    "org": "Los Alamitos High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He returned to his alma mater, Los Alamitos High School, as a coach"
+   },
+   {
+    "org": "Azusa Pacific University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Wilford played collegiately at Fullerton College and Azusa Pacific University"
+   },
+   {
+    "org": "Fullerton College",
+    "level": "NJCAA/JUCO",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Wilford played collegiately at Fullerton College and Azusa Pacific University"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Frank Leonard",
+  "program_id": "ncaa-134",
+  "current_title": "Wide Receivers",
+  "bio_url": "https://athletics.chapman.edu/sports/football/roster/coaches/frank-leonard/610",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Chapman University",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Wide Receivers"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

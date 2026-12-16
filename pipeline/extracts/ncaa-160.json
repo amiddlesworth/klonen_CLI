@@ -1,0 +1,349 @@
+[
+ {
+  "name": "Chase Hankins",
+  "program_id": "ncaa-160",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://www.cucougars.com/sports/football/roster/coaches/chase-hankins/1535",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Elmhurst College",
+  "stints": [
+   {
+    "org": "Concordia University Chicago",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Chase Hankins was named the 21st Head Football Coach for Concordia University Chicago on February 7, 2024."
+   },
+   {
+    "org": "Concordia University Chicago",
+    "level": "NCAA D-III",
+    "role": "Interim Head Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "before earning the Interim Head Coach title in the fall of 2023."
+   },
+   {
+    "org": "Concordia University Chicago",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Hankins first joined the CUC Football coaching staff as the Offensive Coordinator and Quarterbacks Coach in 2022"
+   },
+   {
+    "org": "Aurora University",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers / Tight Ends",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Hankins was a Wide Receivers and Tight Ends Coach at another Northern Athletics Collegiate Conference (NACC) institution, Aurora University."
+   },
+   {
+    "org": "Aurora University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant (defense, then offense)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Hankins was a graduate assistant at Aurora, where he was an defensive and then, offensive, Graduate Assistant."
+   },
+   {
+    "org": "Elmhurst University",
+    "level": "NCAA D-III",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Hankins played collegiately as a quarter back at Hope College and Elmhurst College."
+   },
+   {
+    "org": "Hope College",
+    "level": "NCAA D-III",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Hankins played collegiately as a quarter back at Hope College and Elmhurst College."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Charlie Drewek",
+  "program_id": "ncaa-160",
+  "current_title": "Assistant Football Coach - Defensive Coordinator",
+  "bio_url": "https://www.cucougars.com/sports/football/roster/coaches/charlie-drewek/1539",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Wisconsin-Madison",
+  "stints": [
+   {
+    "org": "Concordia University Chicago",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Charlie Drewek was hired in January of 2025 as the Defensive Coordinator."
+   },
+   {
+    "org": "St. Norbert College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "During the last three seasons as the Defensive Coordinator at St. Norbert College"
+   },
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Analyst",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He served as a Defensive Analyst at Northwestern University in 2021"
+   },
+   {
+    "org": "University of Illinois Urbana-Champaign",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Analyst",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Drewek also held a role as a Defensive Analyst at the University of Illinois from 2014-2018"
+   },
+   {
+    "org": "University of California, Davis",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he worked as a Defensive Assistant at the University of California-Davis and Weber State University"
+   },
+   {
+    "org": "Weber State University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he worked as a Defensive Assistant at the University of California-Davis and Weber State University"
+   },
+   {
+    "org": "University of Wisconsin-Madison",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Recruiting Coordinator / Student Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "contributed to the University of Wisconsin\u2019s football program as an Assistant Recruiting Coordinator and Student Assistant"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Charley Clark Jr.",
+  "program_id": "ncaa-160",
+  "current_title": "Assistant Football Coach - Offensive Coordinator and Offensive Line",
+  "bio_url": "https://www.cucougars.com/sports/football/roster/coaches/charley-clark-jr-/1537",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Concordia University Chicago",
+  "stints": [
+   {
+    "org": "Concordia University Chicago",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Offensive Line",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Charley Clark was named offensive coordinator and offensive line coach for Cougar Football in the summer of 2025."
+   },
+   {
+    "org": "Concordia University Chicago",
+    "level": "NCAA D-III",
+    "role": "Part-time Assistant (running backs)",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "serving as a part-time assistant coach for the last two seasons, working primarily with the running backs"
+   },
+   {
+    "org": "New Luther High School of Math, Science, & Performing Arts",
+    "level": "high school",
+    "role": "Athletic Director (and Dean of Students)",
+    "sport": "athletic administration",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He served as the Athletic Director and Dean of Students at New Luther High School"
+   },
+   {
+    "org": "Concordia University Chicago",
+    "level": "NCAA D-III",
+    "role": "Offensive player (all-purpose)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "As a player, Clark stood as an offensive powerhouse for the Cougars tallying more than 1,200 all-purpose yards"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Seve Loubriel",
+  "program_id": "ncaa-160",
+  "current_title": "Assistant Football Coach - Recruiting Coordinator, Special Teams Coordinator, & Linebackers Coach",
+  "bio_url": "https://www.cucougars.com/sports/football/roster/coaches/seve-loubriel/1536",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Concordia University Chicago",
+  "stints": [
+   {
+    "org": "Concordia University Chicago",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Recruiting Coordinator / Special Teams Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Promoted to full-time assistant in 2021"
+   },
+   {
+    "org": "Concordia University Chicago",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Loubriel previously spent two seasons as a graduate assistant"
+   },
+   {
+    "org": "Concordia University Chicago",
+    "level": "NCAA D-III",
+    "role": "Student Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "began his coaching career as a student assistant during his senior year at CUC."
+   },
+   {
+    "org": "Concordia University Chicago",
+    "level": "NCAA D-III",
+    "role": "Wide Receiver / Special Teams",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "As a former player, Loubriel appeared in 16 games as a wide receiver and special teams contributor."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tierre Turner",
+  "program_id": "ncaa-160",
+  "current_title": "Assistant Football Coach - Defensive Line",
+  "bio_url": "https://www.cucougars.com/sports/football/roster/coaches/tierre-turner/1538",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Concordia University Chicago",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach - Defensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach - Defensive Line"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Travon Thomas",
+  "program_id": "ncaa-160",
+  "current_title": "Graduate Assistant Football Coach",
+  "bio_url": "https://www.cucougars.com/sports/football/roster/coaches/travon-thomas/1541",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Concordia University Chicago",
+  "stints": [
+   {
+    "org": "Concordia University Chicago",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Travon Thomas joined the Concordia University Chicago football staff in the summer of 2025"
+   },
+   {
+    "org": "Concordia University Chicago",
+    "level": "NCAA D-III",
+    "role": "Defensive player (team tackles leader)",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Thomas was a two-time Northern Athletics Collegiate Conference (NACC) All-Conference player and appeared in every game over four seasons."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

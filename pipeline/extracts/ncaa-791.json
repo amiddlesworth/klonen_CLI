@@ -1,0 +1,859 @@
+[
+ {
+  "name": "Tory Woodbury",
+  "program_id": "ncaa-791",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://wssurams.com/sports/football/roster/coaches/tory-woodbury/267",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Winston-Salem State University",
+  "stints": [
+   {
+    "org": "Winston-Salem State University",
+    "level": "NCAA D-II",
+    "role": "Head Football Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "was named the Head Football Coach at Winston-Salem State University in December of 2025"
+   },
+   {
+    "org": "Norfolk State University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Head Coach / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Head Coach / Special Teams Coordinator during the 2025 season at Norfolk State University"
+   },
+   {
+    "org": "Howard University",
+    "level": "NCAA D-I FCS",
+    "role": "special teams coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "special team’s coordinator at Howard University in 2024"
+   },
+   {
+    "org": "St. Louis BattleHawks (XFL)",
+    "level": "pro/semi-pro",
+    "role": "special teams coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "special teams coordinator for the St. Louis BattleHawks (XFL) in 2023"
+   },
+   {
+    "org": "Morgan State University",
+    "level": "NCAA D-I FCS",
+    "role": "special teams coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "special teams coordinator in 2022 for Morgan State University"
+   },
+   {
+    "org": "Los Angeles Rams (NFL)",
+    "level": "pro/semi-pro",
+    "role": "assistant special teams coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "assistant special teams coach for the Los Angles Rams from 2020-2022"
+   },
+   {
+    "org": "Cincinnati Bengals (NFL)",
+    "level": "pro/semi-pro",
+    "role": "quarterbacks coaching intern",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "a quarterbacks coaching intern for the Cincinnati Bengals in the spring of 2021"
+   },
+   {
+    "org": "Los Angeles Rams (NFL)",
+    "level": "pro/semi-pro",
+    "role": "scouting assistant",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "scouting assistant for the Rams (2017-2020)"
+   },
+   {
+    "org": "Johnson C. Smith University",
+    "level": "NCAA D-II",
+    "role": "offensive coordinator",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "offensive coordinator from 2015-2017 at Johnson C. Smith University"
+   },
+   {
+    "org": "Delaware State University",
+    "level": "NCAA D-I FCS",
+    "role": "assistant offensive coordinator/running backs coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "assistant offensive coordinator/running backs coach from 2011-2014 at Delaware State University"
+   },
+   {
+    "org": "New York Jets (NFL)",
+    "level": "pro/semi-pro",
+    "role": "quarterback/special teams player",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2003,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "From 2001–2003 with the New York Jets, Woodbury played on all four special teams units"
+   },
+   {
+    "org": "New Orleans Saints (NFL)",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "New Orleans Saints (NFL)"
+   },
+   {
+    "org": "Buffalo Bills (NFL)",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Buffalo Bills (NFL)"
+   },
+   {
+    "org": "New Orleans VooDoo (AFL)",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "New Orleans Voodoo (AFL)"
+   },
+   {
+    "org": "Carolina Speed",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Carolina Speed (AFL)"
+   },
+   {
+    "org": "Winston-Salem State University",
+    "level": "NCAA D-II",
+    "role": "quarterback (four-year starter)",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 2000,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Woodbury was a four-year starter for the Rams from 1997–2000"
+   }
+  ],
+  "notes": "Named WSSU head coach December 2025; first season taken as 2026. Bio also lists Cleveland Browns and Jacksonville Jaguars among professional stops without role or years (not extracted as stints). Rams assistant ST years (2020-2022) overlap Morgan State 2022 as stated. Played QB, ST and FS in 2004 preseason, team not named."
+ },
+ {
+  "name": "Errick Hargrove",
+  "program_id": "ncaa-791",
+  "current_title": "Assistant Head Coach - Defensive Coordinator/Secondary Coach",
+  "bio_url": "https://wssurams.com/sports/football/roster/coaches/errick-hargrove/269",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Winston-Salem State University",
+  "stints": [
+   {
+    "org": "Winston-Salem State University",
+    "level": "NCAA D-II",
+    "role": "Assistant Head Coach/Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "enters his first year of coaching at his alma mater Winston-Salem State University"
+   },
+   {
+    "org": "Saint Augustine's University",
+    "level": "NCAA D-II",
+    "role": "Associate Head Coach/Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Saint Augustine’s University as the Associate Head Coach/Defensive Coordinator"
+   },
+   {
+    "org": "Fayetteville State University",
+    "level": "NCAA D-II",
+    "role": "Defensive Coordinator/Defensive Back coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Fayetteville State University Defensive Coordinator/Defensive Back coach"
+   },
+   {
+    "org": "Shaw University",
+    "level": "NCAA D-II",
+    "role": "Co-Special Teams Coordinator and Defensive Back coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "stints at Shaw University as Co-Special Teams Coordinator and Defensive Back coach"
+   },
+   {
+    "org": "Virginia State University",
+    "level": "NCAA D-II",
+    "role": "Defensive Coordinator/Recruiting Coordinator/Defensive Back coach",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "began his coaching career at Virginia State University in 2002"
+   },
+   {
+    "org": "Winston-Salem State University",
+    "level": "NCAA D-II",
+    "role": "defensive back (four-year letterman)",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 2001,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "four-year letterman at Winston-Salem State University from 1998 to 2001"
+   },
+   {
+    "org": "Northern Vance High School",
+    "level": "high school",
+    "role": "wrestler (3A state champion)",
+    "sport": "wrestling",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "3A North Carolina state wrestling champion in 1997"
+   }
+  ],
+  "notes": "Order of Shaw/Fayetteville State/Saint Augustine's stints and their years not stated. Master of Education from Virginia State (2005)."
+ },
+ {
+  "name": "Calvin Randall",
+  "program_id": "ncaa-791",
+  "current_title": "Associate Head Coach - Offensive Coordinator/ Quarterbacks Coach",
+  "bio_url": "https://wssurams.com/sports/football/roster/coaches/calvin-randall/268",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Winston-Salem State University",
+  "stints": [
+   {
+    "org": "Winston-Salem State University",
+    "level": "NCAA D-II",
+    "role": "Associate Head Coach/Offensive Coordinator/Recruiting Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "enters the upcoming season as the Associate Head Coach/Offensive Coordinator/Recruiting Coordinator"
+   },
+   {
+    "org": "Fayetteville State University",
+    "level": "NCAA D-II",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was elevated to Offensive Coordinator in 2021 and 2023"
+   },
+   {
+    "org": "Fayetteville State University",
+    "level": "NCAA D-II",
+    "role": "Quarterbacks coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2022, Randall coached the Quarterbacks who led Fayetteville State"
+   },
+   {
+    "org": "Fayetteville State University",
+    "level": "NCAA D-II",
+    "role": "Tight Ends and Running Backs coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Randall returned to Fayetteville State in 2017 coaching Tight Ends and Running Backs"
+   },
+   {
+    "org": "Mississippi Valley State University",
+    "level": "NCAA D-I FCS",
+    "role": "Quarterbacks coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2016 Randall accepted the Quarterbacks position at Mississippi Valley State University"
+   },
+   {
+    "org": "Fayetteville State University",
+    "level": "NCAA D-II",
+    "role": "Offensive Coordinator (Quarterbacks and Wide Receivers)",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In 2013 Randall accepted the Offensive Coordinator position at Fayetteville State University"
+   },
+   {
+    "org": "Virginia Union University",
+    "level": "NCAA D-II",
+    "role": "Assistant Head Coach and Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He was named Assistant Head Coach and Wide Receivers Coach in 2009"
+   },
+   {
+    "org": "Virginia Union University",
+    "level": "NCAA D-II",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Randall was elevated to Offensive Coordinator in 2008"
+   },
+   {
+    "org": "Virginia Union University",
+    "level": "NCAA D-II",
+    "role": "wide receivers coach",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "switching to the offensive side in 2006 to coach wide receivers"
+   },
+   {
+    "org": "Virginia Union University",
+    "level": "NCAA D-II",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was promoted to Defensive Coordinator in 2005"
+   },
+   {
+    "org": "Virginia Union University",
+    "level": "NCAA D-II",
+    "role": "defensive backs coach",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2004, Randall joined Virginia Union University as the defensive backs coach"
+   },
+   {
+    "org": "Delta State University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant (linebackers, defensive backs)",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Delta State University as a Graduate Assistant, working with linebackers in 2002 and defensive backs in 2003"
+   },
+   {
+    "org": "Winston-Salem State University",
+    "level": "NCAA D-II",
+    "role": "outside linebackers coach",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2001,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2001, he transitioned to coaching outside linebackers"
+   },
+   {
+    "org": "Winston-Salem State University",
+    "level": "NCAA D-II",
+    "role": "student assistant defensive line coach",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "began his coaching career in 2000 as a student assistant defensive line coach at Winston-Salem State University"
+   }
+  ],
+  "notes": "End years of some stints derived from the start of the next. Also served as Virginia Union recruiting/special teams coordinator. Taught American History for 9 years (non-sports, not a stint). NCAA/NFL Coaches Academy 2012."
+ },
+ {
+  "name": "Christian Hairston",
+  "program_id": "ncaa-791",
+  "current_title": "Offensive Line Coach",
+  "bio_url": "https://wssurams.com/sports/football/roster/coaches/christian-hairston/270",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Clemson University",
+  "stints": [
+   {
+    "org": "Winston-Salem State University",
+    "level": "NCAA D-II",
+    "role": "offensive line coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the WSSU football staff in the spring of 2026 as the offensive line coach"
+   },
+   {
+    "org": "Rocky Mount High School",
+    "level": "high school",
+    "role": "Head JV Coach, Offensive Coordinator, Running Backs Coach, and Offensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spending three seasons at Rocky Mount High School"
+   },
+   {
+    "org": "San Diego/Los Angeles Chargers (NFL)",
+    "level": "pro/semi-pro",
+    "role": "offensive lineman",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2017,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "three seasons with the San Diego/Los Angeles Chargers"
+   },
+   {
+    "org": "Buffalo Bills (NFL)",
+    "level": "pro/semi-pro",
+    "role": "offensive lineman",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2014,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Selected in the fourth round of the 2011 NFL Draft by the Buffalo Bills"
+   },
+   {
+    "org": "Clemson University",
+    "level": "NCAA D-I FBS",
+    "role": "player (four-year letterman, team captain)",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2010,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "four-year letterman and team captain (2006–2010)"
+   },
+   {
+    "org": "Carver High School",
+    "level": "high school",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A 2006 graduate of Carver High School"
+   }
+  ],
+  "notes": "Bio spells first name Christrian. NFL years derived from 2011 draft plus four Buffalo and three Chargers seasons."
+ },
+ {
+  "name": "Antonio Wallace",
+  "program_id": "ncaa-791",
+  "current_title": "Defensive Line Coach",
+  "bio_url": "https://wssurams.com/sports/football/roster/coaches/antonio-wallace/271",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Alabama A&M University",
+  "stints": [
+   {
+    "org": "Winston-Salem State University",
+    "level": "NCAA D-II",
+    "role": "defensive line coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "in his first year at Winston-Salem State University serving as the defensive line coach"
+   },
+   {
+    "org": "Lane College",
+    "level": "NCAA D-II",
+    "role": "Running Backs Coach (also assisting Strength and Conditioning)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Wallace was at Lane College where he served as the Running Backs Coach"
+   },
+   {
+    "org": "Lincoln University of Missouri",
+    "level": "NCAA D-II",
+    "role": "Associate Head Coach and Co-Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Associate Head Coach and Co-Defensive Coordinator at Lincoln University of Missouri"
+   },
+   {
+    "org": "Campbell University",
+    "level": "NCAA D-I FCS",
+    "role": "Special Teams Coordinator and Defensive Ends Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spent three seasons at FCS upstart Campbell University where he was the Special Teams Coordinator"
+   },
+   {
+    "org": "Fayetteville State University",
+    "level": "NCAA D-II",
+    "role": "Co-Defensive Coordinator and Strength and Conditioning Coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2013 to 2016 Wallace was the Co-Defensive Coordinator and Strength and Conditioning Coach at Fayetteville State"
+   },
+   {
+    "org": "Florida A&M University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Athletic Director of Athlete Development / Strength and Conditioning Coach",
+    "sport": "all sports (strength and conditioning)",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spent 5 years at Florida A&M University where he served as Assistant Athletic Director of Athlete Development"
+   },
+   {
+    "org": "Alcorn State University",
+    "level": "NCAA D-I FCS",
+    "role": "defensive line/special teams/strength and conditioning; later Linebackers Coach",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2004 Wallace accepted his inaugural role in collegiate athletics at his alma mater Alcorn State University"
+   },
+   {
+    "org": "Alabama A&M University",
+    "level": "NCAA D-I FCS",
+    "role": "running back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "had a productive career at running back at Alabama A&M University"
+   },
+   {
+    "org": "University of Connecticut",
+    "level": "unknown",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "After transferring from the University of Connecticut"
+   }
+  ],
+  "notes": "Degree in Industrial Engineering from Alabama A&M (2003); master's from Alcorn State (2005), which bio calls his alma mater. Also mentions roles as professor and nutrition expert (non-coaching). Years for Lane, Lincoln, Campbell, FAMU not stated."
+ },
+ {
+  "name": "Ken Hill",
+  "program_id": "ncaa-791",
+  "current_title": "Line Backers Coach",
+  "bio_url": "https://wssurams.com/sports/football/roster/coaches/ken-hill/272",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "North Carolina Central University",
+  "stints": [
+   {
+    "org": "Winston-Salem State University",
+    "level": "NCAA D-II",
+    "role": "Linebackers coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the WSSU football staff in the spring of 2026 as the Linebackers coach"
+   },
+   {
+    "org": "Shaw University",
+    "level": "NCAA D-II",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hill served as Shaw University’s Defensive Line Coach from 2016 to 2024"
+   },
+   {
+    "org": "Saint Augustine's University",
+    "level": "NCAA D-II",
+    "role": "linebackers coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he coached linebackers at Saint Augustine’s University"
+   },
+   {
+    "org": "Southern Durham High School",
+    "level": "high school",
+    "role": "coach (linebackers)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "previously at Southern Durham High School"
+   },
+   {
+    "org": "North Carolina Central University",
+    "level": "NCAA D-II",
+    "role": "linebacker",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "two-time All-CIAA linebacker at North Carolina Central University"
+   }
+  ],
+  "notes": "Bachelor's from NCCU in 1998."
+ },
+ {
+  "name": "Monte' Purvis",
+  "program_id": "ncaa-791",
+  "current_title": "Wide Recievers Coach",
+  "bio_url": "https://wssurams.com/sports/football/roster/coaches/monte-purvis/273",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Winston-Salem State University",
+  "stints": [
+   {
+    "org": "Winston-Salem State University",
+    "level": "NCAA D-II",
+    "role": "Wide Receiver coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "will now serve as the Wide Receiver coach for first year head coach Tory Woodbury"
+   },
+   {
+    "org": "Reagan High School",
+    "level": "high school",
+    "role": "coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "at the high school level at Parkland, Winston-Salem Prep Academy and Reagan High School"
+   },
+   {
+    "org": "Winston-Salem Prep Academy",
+    "level": "high school",
+    "role": "coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "at the high school level at Parkland, Winston-Salem Prep Academy and Reagan High School"
+   },
+   {
+    "org": "Parkland High School",
+    "level": "high school",
+    "role": "coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "at the high school level at Parkland, Winston-Salem Prep Academy and Reagan High School"
+   },
+   {
+    "org": "IFL / AIFA (arena football)",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "played three seasons of arena football in IFL and AIFA"
+   },
+   {
+    "org": "Winston-Salem State University",
+    "level": "NCAA D-II",
+    "role": "quarterback (3-year starter)",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2007,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "former WSSU 3 year starting Quarterback from 2004-2007"
+   }
+  ],
+  "notes": "High school coaching totaled 17 years across three schools; years per school not stated. Bachelor's from WSSU in 2011."
+ },
+ {
+  "name": "Michael Winbush",
+  "program_id": "ncaa-791",
+  "current_title": "Running Backs Coach",
+  "bio_url": "https://wssurams.com/sports/football/roster/coaches/michael-winbush/277",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Winston-Salem State University",
+    "level": "NCAA D-II",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Running Backs Coach"
+   }
+  ],
+  "notes": "No bio text on page."
+ },
+ {
+  "name": "Earl Harrelson",
+  "program_id": "ncaa-791",
+  "current_title": "Offensive Assistant",
+  "bio_url": "https://wssurams.com/sports/football/roster/coaches/earl-harrelson/275",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Winston-Salem State University",
+    "level": "NCAA D-II",
+    "role": "Offensive Analyst and On-Campus Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "A member of the program since 2011"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "Jasahn Rankin",
+  "program_id": "ncaa-791",
+  "current_title": "Assistant Linebackers Coach",
+  "bio_url": "https://wssurams.com/sports/football/roster/coaches/jasahn-rankin/276",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Winston-Salem State University",
+  "stints": [
+   {
+    "org": "Winston-Salem State University",
+    "level": "NCAA D-II",
+    "role": "assistant football coach (linebackers)",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Rankin joins a dedicated and experienced coaching staff as the Rams prepare for the upcoming 2025 season"
+   },
+   {
+    "org": "Winston-Salem State University",
+    "level": "NCAA D-II",
+    "role": "linebacker",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "transitions from impact player to mentor, helping develop the next generation of WSSU defenders"
+   }
+  ],
+  "notes": "Bio implies he played linebacker at WSSU (former standout linebacker, returns to the program). 2023 WSSU graduate; pursuing master's at WSSU."
+ }
+]

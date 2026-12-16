@@ -1,0 +1,584 @@
+[
+ {
+  "name": "Kory David",
+  "program_id": "ncaa-124",
+  "current_title": "Vincent and Ellen Sica Endowed Head Coach",
+  "bio_url": "https://catholicathletics.com/sports/football/roster/coaches/kory-david/707",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "SUNY Cortland",
+  "stints": [
+   {
+    "org": "Catholic University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "David was officially announced the head coach of the Catholic football program on Jan. 20, 2026."
+   },
+   {
+    "org": "Eastern University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spending the previous two seasons as the Defensive Coordinator and Linebackers Coach at Eastern University"
+   },
+   {
+    "org": "Muhlenberg College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Secondary",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive Coordinator and Secondary Coach at Muhlenberg College from 2017-2024"
+   },
+   {
+    "org": "Hobart and William Smith Colleges",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "His Hobart teams finished 16-5 in his two seasons and his 2015 team"
+   },
+   {
+    "org": "Philadelphia Eagles",
+    "level": "pro/semi-pro",
+    "role": "Quality Control Coach (Bill Walsh Minority Coaching Fellowship)",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "David worked as a Quality Control Coach under Andy Reid with the Eagles"
+   },
+   {
+    "org": "Delaware Valley University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "His defense at Delaware Valley helped the Aggies to a MAC Title"
+   },
+   {
+    "org": "King's College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "successful stints as Defensive Coordinator at Hobart College, Delaware Valley University, and King's College"
+   },
+   {
+    "org": "Dickinson College",
+    "level": "NCAA D-III",
+    "role": "Linebackers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Prior to spending three seasons with Dickinson as Linebackers Coach"
+   },
+   {
+    "org": "State University of New York at Cortland",
+    "level": "NCAA D-III",
+    "role": "Co-Defensive Coordinator / Secondary",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "David coached seven seasons at his alma mater, Cortland, working as a Co-Defensive Coordinator and Secondary Coach"
+   },
+   {
+    "org": "State University of New York at Cortland",
+    "level": "NCAA D-III",
+    "role": "Player (Linebacker)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "David played at Cortland before joining the coaching staff after graduating"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Shawn Glosek",
+  "program_id": "ncaa-124",
+  "current_title": "Assistant Coach (Offensive Coordinator / Quarterbacks)",
+  "bio_url": "https://catholicathletics.com/sports/football/roster/coaches/shawn-glosek/708",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Kutztown University",
+  "stints": [
+   {
+    "org": "Catholic University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "named offensive coordinator and quarterbacks coach on March 12, 2026"
+   },
+   {
+    "org": "Washington and Jefferson College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator (play caller)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Glosek's offense continued to be a force in the 2025 season as well"
+   },
+   {
+    "org": "Valdosta State University",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spending two seasons away from the Presidents at Valdosta State and Ohio Northern"
+   },
+   {
+    "org": "Ohio Northern University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "two seasons away from the Presidents at Valdosta State and Ohio Northern"
+   },
+   {
+    "org": "Washington and Jefferson College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Glosek came to the program from W&J after spending two seasons away from the Presidents"
+   },
+   {
+    "org": "Dickinson College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Glosek has made many different stops in his coaching career including Dickinson, Lehigh and his alma mater, Kutztown."
+   },
+   {
+    "org": "Lehigh University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "including Dickinson, Lehigh and his alma mater, Kutztown"
+   },
+   {
+    "org": "Kutztown University of Pennsylvania",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Lehigh and his alma mater, Kutztown"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Drew Ehrlich",
+  "program_id": "ncaa-124",
+  "current_title": "Assistant Coach (Defensive Coordinator / Defensive Backs)",
+  "bio_url": "https://catholicathletics.com/sports/football/roster/coaches/drew-ehrlich/709",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Washington & Jefferson College",
+  "stints": [
+   {
+    "org": "Catholic University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Defensive Backs",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "named defensive coordinator and defensive backs coach on March 12, 2026"
+   },
+   {
+    "org": "Washington and Jefferson College",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "part of the Washington and Jefferson since August of 2023"
+   },
+   {
+    "org": "Washington and Jefferson College",
+    "level": "NCAA D-III",
+    "role": "Player (Defensive Back)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "All-ECAC Second Team as a senior in 2022"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Steven Anderson",
+  "program_id": "ncaa-124",
+  "current_title": "Assistant Coach (Recruiting Coordinator / Offensive Line)",
+  "bio_url": "https://catholicathletics.com/sports/football/roster/coaches/steven-anderson/776",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Temple University",
+  "stints": [
+   {
+    "org": "Catholic University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Steven Anderson enters his first season on the Cardinals football staff as Offensive Line Coach and Recruiting Coordinator."
+   },
+   {
+    "org": "Saints John Neumann and Maria Goretti Catholic High School",
+    "level": "high school",
+    "role": "Assistant Coach (linemen)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "began his coaching career at Saints Neumann and Goretti High School in South Philadelphia"
+   },
+   {
+    "org": "Temple University",
+    "level": "NCAA D-I FBS",
+    "role": "Operations Volunteer / Senior Recruiting Intern / Student Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "first as an operations volunteer then as a senior recruiting intern/student assistant"
+   },
+   {
+    "org": "Mansfield University of Pennsylvania",
+    "level": "NCAA D-II",
+    "role": "Defensive Line Coach / Social Media Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "moved to Mansfield University where he was the Defensive Line Coach and Social Media Coordinator"
+   },
+   {
+    "org": "Saint Vincent College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He then coached the defensive line at Saint Vincent College"
+   },
+   {
+    "org": "Kutztown University of Pennsylvania",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant Defensive Line Coach / Video Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Anderson was the Graduate Assistant Defensive Line Coach and Video Coordinator for the Golden Bears."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Matt Vogel",
+  "program_id": "ncaa-124",
+  "current_title": "Assistant Coach (Linebackers)",
+  "bio_url": "https://catholicathletics.com/sports/football/roster/coaches/matt-vogel/693",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Maryland",
+  "stints": [
+   {
+    "org": "Catholic University",
+    "level": "NCAA D-III",
+    "role": "Linebackers",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Vogel begins his second season as a member of the the Catholic staff in 2023"
+   },
+   {
+    "org": "Glen Burnie High School",
+    "level": "high school",
+    "role": "JV Defensive Coordinator / Varsity Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "began his coaching career as an assistant at Glen Burnie High School"
+   },
+   {
+    "org": "KIPP DC College Preparatory",
+    "level": "high school",
+    "role": "Varsity Linebackers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "moved on to an assistant position at KIPP College Prepertory high school in Washington, D.C."
+   },
+   {
+    "org": "Morgantown High School",
+    "level": "high school",
+    "role": "Defensive Assistant (inside linebackers)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he worked a defensive assistant coach at Morgantown high school, assisting with inside linebackers"
+   },
+   {
+    "org": "Bowie Boys and Girls Club",
+    "level": "unknown",
+    "role": "Youth Football Volunteer",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he began helping out with the Bowie boys and girls club youth football organization"
+   },
+   {
+    "org": "Bowie High School",
+    "level": "high school",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "After playing football at and graduating from Bowie high school"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Huey Bodger",
+  "program_id": "ncaa-124",
+  "current_title": "Assistant Coach (Defensive Line)",
+  "bio_url": "https://catholicathletics.com/sports/football/roster/coaches/huey-bodger/791",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Catholic University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Defensive Line)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach (Defensive Line)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Joey Chupella",
+  "program_id": "ncaa-124",
+  "current_title": "Assistant Coach (Special Teams / Assistant Wide Receivers)",
+  "bio_url": "https://catholicathletics.com/sports/football/roster/coaches/joey-chupella/701",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Catholic University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Special Teams / Assistant Wide Receivers)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach (Special Teams/Assistant Wide Receivers)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jimmy Speros",
+  "program_id": "ncaa-124",
+  "current_title": "Assistant Coach (Tight Ends / Assistant Offensive Line)",
+  "bio_url": "https://catholicathletics.com/sports/football/roster/coaches/jimmy-speros/702",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Richmond",
+  "stints": [
+   {
+    "org": "Catholic University",
+    "level": "NCAA D-III",
+    "role": "Tight Ends / Assistant Offensive Line",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jimmy Speros joins the Catholic football program for the 2025 season"
+   },
+   {
+    "org": "Sidwell Friends School",
+    "level": "high school",
+    "role": "Offensive Line Coach / Special Teams Assistant",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Speros has spent the past two seasons as the Offensive Line Coach and Special Teams Assistant with Sidwell Friends School"
+   },
+   {
+    "org": "Perfect Performance NOVA",
+    "level": "unknown",
+    "role": "Offensive Line Coach / Assistant 7-on-7 Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "worked with Perfect Performance NOVA as the Offensive Line Coach and Assistant 7-on-7 Coach since 2023"
+   },
+   {
+    "org": "Olympia Boxing Center",
+    "level": "unknown",
+    "role": "Boxing Trainer",
+    "sport": "boxing",
+    "start_year": 2014,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "trained boxers at Olympia Boxing Center from 2014-17"
+   },
+   {
+    "org": "University of Richmond",
+    "level": "NCAA D-I FCS",
+    "role": "Player (Center)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Speros was a member of the University of Richmond football team"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Marsel Wells",
+  "program_id": "ncaa-124",
+  "current_title": "Assistant Coach (Running Backs)",
+  "bio_url": "https://catholicathletics.com/sports/football/roster/coaches/marsel-wells/781",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Catholic University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Running Backs)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach (Running Backs)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Matthew Vitale",
+  "program_id": "ncaa-124",
+  "current_title": "Assistant Coach (Wide Receivers)",
+  "bio_url": "https://catholicathletics.com/sports/football/roster/coaches/matthew-vitale/782",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Catholic University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Wide Receivers)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach (Wide Receivers)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

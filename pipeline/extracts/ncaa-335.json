@@ -1,0 +1,506 @@
+[
+ {
+  "name": "Ian Good",
+  "program_id": "ncaa-335",
+  "current_title": "Head Coach",
+  "bio_url": "https://athletics.kenyon.edu/sports/football/roster/coaches/ian-good/1345",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Kalamazoo College",
+  "stints": [
+   {
+    "org": "Kenyon College",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Following the 2021 season, Good was hired as the head coach of the Kenyon program."
+   },
+   {
+    "org": "Kenyon College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Two years later, he took over as the team's defensive coordinator while assisting in coaching the team\u2019s linebackers."
+   },
+   {
+    "org": "Kenyon College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Good was hired at Kenyon as an assistant in 2017."
+   },
+   {
+    "org": "Wayne State University (Michigan)",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach (Linebackers)",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Good spent nearly a year at Wayne State University in Detroit, Michigan."
+   },
+   {
+    "org": "Kalamazoo College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line / Social Media Coordinator / Director of Summer Camps",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he worked at Kalamazoo College from fall 2014 to the summer of 2016."
+   },
+   {
+    "org": "West Michigan Ironmen",
+    "level": "pro/semi-pro",
+    "role": "Advisor to the Head Coach / Talent Scout",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Good served as advisor to the head coach and talent scout of the West Michigan Ironmen"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ken Delgado",
+  "program_id": "ncaa-335",
+  "current_title": "Defensive Coordinator, Defensive Line",
+  "bio_url": "https://athletics.kenyon.edu/sports/football/roster/coaches/ken-delgado/1348",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "San Jose State University",
+  "stints": [
+   {
+    "org": "Kenyon College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Defensive Line / Associate Head Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "the 2026 season will be his third as the team's defensive coordinator and first as the team's associate head coach"
+   },
+   {
+    "org": "Grambling State University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "During the 2022 and 2023 seasons, Delgado worked as a defensive line coach under Hue Jackson at Grambling State University."
+   },
+   {
+    "org": "Kenyon College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Delgado was originally hired at Kenyon in 2021 and served as the Owls defensive line coach and special teams coordinator."
+   },
+   {
+    "org": "Cleveland Browns",
+    "level": "pro/semi-pro",
+    "role": "Defensive Line Assistant",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "working as a defensive line assistant with the Cleveland Browns from 2016 to 2018"
+   },
+   {
+    "org": "University of California, Berkeley",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Line / Assistant Head Coach",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "moved on to the University of California, where he took on duties as both defensive line coach"
+   },
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 2001,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 1994 through 2001, Delgado was the defensive coordinator at San Diego State University."
+   },
+   {
+    "org": "Western Kentucky University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "a defensive line coach at Western Kentucky University, Eastern Michigan University, University of Louisville, University of Utah"
+   },
+   {
+    "org": "Eastern Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "a defensive line coach at Western Kentucky University, Eastern Michigan University, University of Louisville, University of Utah"
+   },
+   {
+    "org": "University of Louisville",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "a defensive line coach at Western Kentucky University, Eastern Michigan University, University of Louisville, University of Utah"
+   },
+   {
+    "org": "University of Utah",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "a defensive line coach at Western Kentucky University, Eastern Michigan University, University of Louisville, University of Utah"
+   },
+   {
+    "org": "San Jose State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "University of Utah and his alma mater San Jose State University"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Nate Wilson",
+  "program_id": "ncaa-335",
+  "current_title": "Offensive Coordinator, Quarterbacks / Running Backs",
+  "bio_url": "https://athletics.kenyon.edu/sports/football/roster/coaches/nate-wilson/1347",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Bluefield College",
+  "stints": [
+   {
+    "org": "Kenyon College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks / Running Backs",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2026, his fourth season with the program, Wilson serves as offensive coordinator"
+   },
+   {
+    "org": "Kenyon College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Quarterbacks / Video Coordinator / Wide Receivers)",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Nate Wilson was hired to Kenyon's football staff as an assistant coach in August 2023."
+   },
+   {
+    "org": "Capital University",
+    "level": "NCAA D-III",
+    "role": "Running Backs / Tight Ends",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Capital University, a fellow NCAA Division III institution, where he coached running backs and tight ends during the 2022 season."
+   },
+   {
+    "org": "Madonna University",
+    "level": "NAIA",
+    "role": "Offensive Coordinator / Quarterbacks / Running Backs",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He served as the offensive coordinator and coached quarterbacks and running backs at Madonna University"
+   },
+   {
+    "org": "Bluefield University",
+    "level": "NAIA",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Over the 2019 season, Wilson was the defensive backs coach at his alma mater, Bluefield College"
+   },
+   {
+    "org": "Fresno City College",
+    "level": "NJCAA/JUCO",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Wilson was a quarterback at Fresno City College and Concord University."
+   },
+   {
+    "org": "Concord University",
+    "level": "NCAA D-II",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Wilson was a quarterback at Fresno City College and Concord University."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Owen Hively",
+  "program_id": "ncaa-335",
+  "current_title": "Tight Ends, Recruiting Coordinator",
+  "bio_url": "https://athletics.kenyon.edu/sports/football/roster/coaches/owen-hively/1350",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Muskingum University",
+  "stints": [
+   {
+    "org": "Kenyon College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Tight Ends) / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Owen Hively enters his third season with the football coaching staff"
+   },
+   {
+    "org": "Kenyon College",
+    "level": "NCAA D-III",
+    "role": "Intern",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "moving from an intern position in previous seasons to a full-time assistant coach"
+   },
+   {
+    "org": "Muskingum University",
+    "level": "NCAA D-III",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He previously gained coaching experience at Muskingum University and John Glenn High School."
+   },
+   {
+    "org": "John Glenn High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He previously gained coaching experience at Muskingum University and John Glenn High School."
+   },
+   {
+    "org": "Muskingum University",
+    "level": "NCAA D-III",
+    "role": "Tight End / Fullback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A four-year letterman with the Fighting Muskies football program, Hively played both tight end and fullback"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Gerald Callagy",
+  "program_id": "ncaa-335",
+  "current_title": "Linebackers, Special Teams",
+  "bio_url": "https://athletics.kenyon.edu/sports/football/roster/coaches/gerald-callagy/1364",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Springfield College",
+  "stints": [
+   {
+    "org": "Kenyon College",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Gerald Callagy was hired to the Kenyon College football staff in March 2026"
+   },
+   {
+    "org": "Curry College",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Inside Linebackers / Rush Ends",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Callagy served as the special teams coordinator and inside linebackers/rush end coach at Curry College for two seasons."
+   },
+   {
+    "org": "Springfield College",
+    "level": "NCAA D-III",
+    "role": "Linebacker / Long Snapper",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Callagy played at Springfield College as a linebacker and long snapper."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Stephen McGrath",
+  "program_id": "ncaa-335",
+  "current_title": "Offensive Line",
+  "bio_url": "https://athletics.kenyon.edu/sports/football/roster/coaches/stephen-mcgrath/1352",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Kenyon College",
+    "level": "NCAA D-III",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Offensive Line (Part-time)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Joey Korzunowski",
+  "program_id": "ncaa-335",
+  "current_title": "Wide Receivers (Intern)",
+  "bio_url": "https://athletics.kenyon.edu/sports/football/roster/coaches/joey-korzunowski/1357",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Kenyon College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers (Intern)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Wide Receivers (Intern)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ryan Boland",
+  "program_id": "ncaa-335",
+  "current_title": "Defensive Backs (Volunteer)",
+  "bio_url": "https://athletics.kenyon.edu/sports/football/roster/coaches/ryan-boland/1362",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Kenyon College",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs (Volunteer)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Backs (Volunteer)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Alex Ulrich",
+  "program_id": "ncaa-335",
+  "current_title": "Running Backs (Volunteer)",
+  "bio_url": "https://athletics.kenyon.edu/sports/football/roster/coaches/alex-ulrich/1363",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Kenyon College",
+    "level": "NCAA D-III",
+    "role": "Running Backs (Volunteer)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Running Backs (Volunteer)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

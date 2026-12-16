@@ -1,0 +1,372 @@
+[
+ {
+  "name": "Chris Robertson",
+  "program_id": "ncaa-808",
+  "current_title": "Head Coach",
+  "bio_url": "https://athletics.wpi.edu/sports/football/roster/coaches/chris-robertson/1456",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University at Albany",
+  "stints": [
+   {
+    "org": "Worcester Polytechnic Institute",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Since returning to WPI as head coach in 2010"
+   },
+   {
+    "org": "Worcester Polytechnic Institute",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "returning to Worcester in 1999 as WPI's defensive coordinator and head baseball coach"
+   },
+   {
+    "org": "Worcester Polytechnic Institute",
+    "level": "NCAA D-III",
+    "role": "Head Baseball Coach",
+    "sport": "baseball",
+    "start_year": 1999,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "returning to Worcester in 1999 as WPI's defensive coordinator and head baseball coach"
+   },
+   {
+    "org": "Salve Regina University",
+    "level": "NCAA D-III",
+    "role": "Head Coach (first full-time head coach)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Robertson served as the first full-time head coach at Salve Regina University"
+   },
+   {
+    "org": "Siena University",
+    "level": "NCAA D-I",
+    "role": "Assistant Coach (under Ed Zaloom)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "began his coaching career under legendary WPI head coach Ed Zaloom at Siena"
+   },
+   {
+    "org": "University at Albany",
+    "level": "NCAA D-I FCS",
+    "role": "Player (three-year starter, team captain)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A 1996 graduate of the University at Albany, Robertson was a three-year starter, team captain"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Matt Kelly",
+  "program_id": "ncaa-808",
+  "current_title": "Offensive Coordinator",
+  "bio_url": "https://athletics.wpi.edu/sports/football/roster/coaches/matt-kelly/1457",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Anna Maria College",
+  "stints": [
+   {
+    "org": "Worcester Polytechnic Institute",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Matt Kelly returns for his 12th season at WPI and his ninth as the Offensive Coordinator and Quarterbacks Coach."
+   },
+   {
+    "org": "Pace University",
+    "level": "NCAA D-II",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "as a defensive backs coach at Pace (DII)"
+   },
+   {
+    "org": "University of Rhode Island",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "a defensive assistant at Rhode Island (DI)"
+   },
+   {
+    "org": "Anna Maria College",
+    "level": "NCAA D-III",
+    "role": "Running Game Coordinator / Offensive Line Coach / Academic Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "a running game coordinator/offensive line coach at his alma mater (DIII) Anna Maria"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Galen Holmes",
+  "program_id": "ncaa-808",
+  "current_title": "Defensive Line / Special Teams Coordinator",
+  "bio_url": "https://athletics.wpi.edu/sports/football/roster/coaches/galen-holmes/1458",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Bridgewater State University",
+  "stints": [
+   {
+    "org": "Worcester Polytechnic Institute",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Galen Holmes enters his 14th season on the WPI coaching staff, serving as Defensive Line Coach and Special Teams Coordinator."
+   },
+   {
+    "org": "Assumption University",
+    "level": "NCAA D-II",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He previously coached at Division II Assumption and Division III Nichols before joining the WPI staff."
+   },
+   {
+    "org": "Nichols College",
+    "level": "NCAA D-III",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He previously coached at Division II Assumption and Division III Nichols before joining the WPI staff."
+   },
+   {
+    "org": "Bridgewater State University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He played four years under legendary head coach Peter Mazzaferro."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jelani Mason",
+  "program_id": "ncaa-808",
+  "current_title": "Assistant Coach",
+  "bio_url": "https://athletics.wpi.edu/sports/football/roster/coaches/jelani-mason/1460",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Merrimack College",
+  "stints": [
+   {
+    "org": "Worcester Polytechnic Institute",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Wide Receivers)",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Jelani Mason enters his second season on the WPI Football coaching staff, working with the wide receivers"
+   },
+   {
+    "org": "Merrimack College",
+    "level": "NCAA D-I FCS",
+    "role": "Player (wide receiver)",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Mason played five seasons at Merrimack College (FCS) from 2020\u20132024 as a wide receiver."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Salvatore Malignaggi",
+  "program_id": "ncaa-808",
+  "current_title": "Assistant Coach",
+  "bio_url": "https://athletics.wpi.edu/sports/football/roster/coaches/salvatore-malignaggi/1462",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "James Madison University",
+  "stints": [
+   {
+    "org": "Worcester Polytechnic Institute",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Sal Malignaggi enters his second season at WPI as the Running Backs Coach under Head Coach Chris Robertson."
+   },
+   {
+    "org": "Campbell University",
+    "level": "NCAA D-I FCS",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He completed his collegiate playing career at Campbell University (FCS) in 2024"
+   },
+   {
+    "org": "James Madison University",
+    "level": "NCAA D-I FBS",
+    "role": "Player (four-year letterwinner)",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2023,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "A four-year letterwinner at James Madison University (FBS) under Curt Cignetti (2020\u20132023)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Rich Conrad",
+  "program_id": "ncaa-808",
+  "current_title": "Assistant Coach",
+  "bio_url": "https://athletics.wpi.edu/sports/football/roster/coaches/rich-conrad/1530",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Northwood University",
+  "stints": [
+   {
+    "org": "Worcester Polytechnic Institute",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Richard Conrad begins his first season at WPI as the Engineers' offensive line coach"
+   },
+   {
+    "org": "Anna Maria College",
+    "level": "NCAA D-III",
+    "role": "Run Game Coordinator / Offensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spending the previous six seasons as the run game coordinator and offensive line coach at Anna Maria."
+   },
+   {
+    "org": "Mansfield University",
+    "level": "unknown",
+    "role": "Co-Offensive Coordinator / Offensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Conrad spent two seasons as co-offensive coordinator and offensive line coach at Mansfield"
+   },
+   {
+    "org": "Northwood University",
+    "level": "NCAA D-II",
+    "role": "Assistant Offensive Line Coach / Assistant Video Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "assistant offensive line coach and assistant video coordinator at NCAA Division II Northwood"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Chet Sproles",
+  "program_id": "ncaa-808",
+  "current_title": "Assistant Coach",
+  "bio_url": "https://athletics.wpi.edu/sports/football/roster/coaches/chet-sproles/1532",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Franklin College",
+  "stints": [
+   {
+    "org": "Worcester Polytechnic Institute",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Chet Sproles begins his first season at WPI as the Engineers' defensive backs coach"
+   },
+   {
+    "org": "Franklin College",
+    "level": "NCAA D-III",
+    "role": "Student Assistant (linebackers and defensive backs)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "serving two additional seasons as a student assistant, working with the linebackers and defensive backs"
+   },
+   {
+    "org": "Franklin College",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Sproles played two seasons at Franklin College"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

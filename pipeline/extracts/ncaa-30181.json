@@ -1,0 +1,70 @@
+[
+ {
+  "name": "Adam Cook",
+  "program_id": "ncaa-30181",
+  "current_title": "Head Football Athletic Trainer (FB, LAX)",
+  "bio_url": "https://uvawisecavs.com/staff-directory/adam-cook/1339",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Charleston",
+  "stints": [
+   {
+    "org": "University of Virginia's College at Wise",
+    "level": "unknown",
+    "role": "Head Football Athletic Trainer",
+    "sport": "football (athletic training; also women's lacrosse, running)",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Adam Cook joined the staff at UVA Wise in August, 2022."
+   },
+   {
+    "org": "West Virginia State University",
+    "level": "unknown",
+    "role": "Assistant Athletic Trainer",
+    "sport": "athletic training (multiple sports)",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Cook served as an assistant athletic trainer at West Virginia State University"
+   }
+  ],
+  "notes": "Sports medicine staff. M.S. from California University of Pennsylvania. Bundle header lists D-III; level left unknown."
+ },
+ {
+  "name": "Nate Garner",
+  "program_id": "ncaa-30181",
+  "current_title": "Head Coach",
+  "bio_url": "https://uvawisecavs.com/staff-directory/nate-garner/1480",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Virginia's College at Wise",
+    "level": "unknown",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Head Coach"
+   }
+  ],
+  "notes": "No bio text."
+ },
+ {
+  "name": "Football Inquiries",
+  "program_id": "ncaa-30181",
+  "current_title": "Inquiries about football",
+  "bio_url": "https://uvawisecavs.com/staff-directory/football-inquiries/1479",
+  "exclude": true,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [],
+  "notes": "Not a person: generic football inquiries contact entry in staff directory."
+ }
+]

@@ -1,0 +1,2179 @@
+[
+ {
+  "name": "Sean Lewis",
+  "program_id": "ncaa-626",
+  "current_title": "Head Coach",
+  "bio_url": "https://goaztecs.com/sports/football/roster/season/2026/staff/sean-lewis",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "named the 19th head coach in the history of the San Diego State football program"
+   },
+   {
+    "org": "University of Colorado",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Coordinator/Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spending the 2023 campaign as offensive coordinator/quarterbacks coach at Colorado"
+   },
+   {
+    "org": "Kent State University",
+    "level": "NCAA D-I FBS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as head coach at Kent State from 2018-22"
+   },
+   {
+    "org": "Syracuse University",
+    "level": "NCAA D-I FBS",
+    "role": "coordinator/assistant coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "stops at Syracuse (2016-17), Bowling Green (2014-15) and Eastern Illinois (2012-13)"
+   },
+   {
+    "org": "Bowling Green State University",
+    "level": "NCAA D-I FBS",
+    "role": "coordinator/assistant coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "stops at Syracuse (2016-17), Bowling Green (2014-15) and Eastern Illinois (2012-13)"
+   },
+   {
+    "org": "Eastern Illinois University",
+    "level": "NCAA D-I FCS",
+    "role": "coordinator/assistant coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "stops at Syracuse (2016-17), Bowling Green (2014-15) and Eastern Illinois (2012-13)"
+   }
+  ],
+  "notes": "Header title field repeated the name; current_title taken from the title line in the bio body. Bundle header lists SDSU as D-III, but SDSU is FBS (Mountain West) per bio text. Bio text truncated; specific coordinator roles at Syracuse/BGSU/EIU not stated. Named SDSU head coach Nov. 29, 2023; first season 2024."
+ },
+ {
+  "name": "Zac Barton",
+  "program_id": "ncaa-626",
+  "current_title": "Associate Head Coach (special teams coordinator)",
+  "bio_url": "https://goaztecs.com/sports/football/roster/season/2026/staff/zac-barton",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Bloomsburg University",
+  "stints": [
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Associate Head Coach, Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024-present: San Diego State (associate head coach, special teams coordinator)"
+   },
+   {
+    "org": "University of Kansas",
+    "level": "NCAA D-I FBS",
+    "role": "Special Teams Analyst",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "one season at Kansas University where he served as the Jayhawks’ special team analyst"
+   },
+   {
+    "org": "Kent State University",
+    "level": "NCAA D-I FBS",
+    "role": "Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Barton coached the special teams at Kent State from 2018-22"
+   },
+   {
+    "org": "Winona State University",
+    "level": "NCAA D-II",
+    "role": "Co-Defensive Coordinator, Defensive Line Coach, Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "where he served as co-defensive coordinator and defensive line coach"
+   },
+   {
+    "org": "University of Memphis",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2011: Memphis (offensive line)"
+   },
+   {
+    "org": "University of Nebraska Omaha",
+    "level": "NCAA D-II",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2010, Barton was on staff with Sean Lewis at Nebraska Omaha, serving as defensive line coach"
+   },
+   {
+    "org": "Winona State University",
+    "level": "NCAA D-II",
+    "role": "Defensive Line, Special Teams",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2007-09: Winona State (defensive line, special teams)"
+   },
+   {
+    "org": "Bloomsburg University",
+    "level": "NCAA D-II",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2006,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2003-06: Bloomsburg University"
+   }
+  ],
+  "notes": "Header title field repeated the name; current_title taken from the title line in the bio body. Bundle header lists SDSU as D-III, but SDSU is FBS (Mountain West) per bio text. Career list labels Kansas 2023 and Winona State 2012-17 as special teams coordinator; narrative says special teams analyst at Kansas and co-DC/DL coach at Winona State. M.S. Winona State 2009."
+ },
+ {
+  "name": "Matt Johnson",
+  "program_id": "ncaa-626",
+  "current_title": "Offensive Coordinator (quarterbacks)",
+  "bio_url": "https://goaztecs.com/sports/football/roster/season/2026/staff/matt-johnson",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Bowling Green State University",
+  "stints": [
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Coordinator, Quarterbacks",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2025-present: San Diego State (offensive coordinator, quarterbacks)"
+   },
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Quarterbacks",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024: San Diego State (quarterbacks)"
+   },
+   {
+    "org": "Kent State University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Coordinator, Quarterbacks",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023: Kent State (offensive coordinator, quarterbacks)"
+   },
+   {
+    "org": "Kent State University",
+    "level": "NCAA D-I FBS",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2020-22: Kent State (running backs)"
+   },
+   {
+    "org": "Kent State University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Quality Control",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018-19: Kent State (offensive quality control)"
+   },
+   {
+    "org": "Syracuse University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Quality Control",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017: Syracuse (offensive quality control)"
+   },
+   {
+    "org": "Hamilton Tiger-Cats (CFL)",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2017: Hamilton Tiger-Cats (CFL)"
+   },
+   {
+    "org": "Cincinnati Bengals (NFL)",
+    "level": "pro/semi-pro",
+    "role": "Player (undrafted free agent)",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2016: Cincinnati Bengals"
+   },
+   {
+    "org": "Bowling Green State University",
+    "level": "NCAA D-I FBS",
+    "role": "Player (quarterback)",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2015,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2013-15: Bowling Green"
+   }
+  ],
+  "notes": "Header title field repeated the name; current_title taken from the title line in the bio body. Bundle header lists SDSU as D-III, but SDSU is FBS (Mountain West) per bio text."
+ },
+ {
+  "name": "Demetrius Sumler",
+  "program_id": "ncaa-626",
+  "current_title": "Defensive Coordinator",
+  "bio_url": "https://goaztecs.com/sports/football/roster/season/2026/staff/demetrius-sumler",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He was named the defensive coordinator on Dec. 20, 2025"
+   },
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Cornerbacks Coach (pass game coordinator from 2025)",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he was elevated to a full-time assistant coach on May 3, 2018"
+   },
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "After spending two seasons as a graduate assistant"
+   },
+   {
+    "org": "Central Washington University",
+    "level": "NCAA D-II",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "As a player, completed his final season of eligibility at Central Washin"
+   }
+  ],
+  "notes": "Header title field repeated the name; current_title taken from the title line in the bio body. Bundle header lists SDSU as D-III, but SDSU is FBS (Mountain West) per bio text. GA years derived from '10th year overall' through 2025. Bio text truncated at playing career ('Central Washin...')."
+ },
+ {
+  "name": "Matthew Middleton",
+  "program_id": "ncaa-626",
+  "current_title": "Pass Game Coordinator (wide receivers)",
+  "bio_url": "https://goaztecs.com/sports/football/roster/season/2026/staff/matthew-middleton",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Ottawa University",
+  "stints": [
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Pass Game Coordinator, Wide Receivers",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "will coach the Aztec wide receivers and will be the pass game coordinator"
+   },
+   {
+    "org": "Kansas State University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant coach (role not stated; coached wide receivers)",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "The Wildcats went 24-14 over his three seasons (2023-25)"
+   },
+   {
+    "org": "Kent State University",
+    "level": "NCAA D-I FBS",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Middleton spent five seasons working under Lewis at Kent State from 2018-22"
+   },
+   {
+    "org": "University of South Dakota",
+    "level": "NCAA D-I FCS",
+    "role": "Wide Receivers Coach, Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "serving as the wide receivers coach and recruiting coordinator at South Dakota the previous three seasons"
+   },
+   {
+    "org": "University of Kansas",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as a graduate assistant at Kansas in 2012"
+   },
+   {
+    "org": "Chadron State College",
+    "level": "NCAA D-II",
+    "role": "Wide Receivers and Returners",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "coached the same two positions at Chadron State in 2011"
+   },
+   {
+    "org": "University of Nebraska Omaha",
+    "level": "NCAA D-II",
+    "role": "Wide Receivers and Returners",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "moving to Omaha to coach the wide receivers and returners for two seasons"
+   },
+   {
+    "org": "Ottawa University",
+    "level": "NAIA",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "began his coaching career at his alma mater, Ottawa, in 2008"
+   },
+   {
+    "org": "Chicago Bears (NFL)",
+    "level": "pro/semi-pro",
+    "role": "Bill Walsh Minority Intern",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Chicago Bears (July 2015), Minnesota Vikings (July 2016) and Detroit Lions (July 2020)"
+   },
+   {
+    "org": "Minnesota Vikings (NFL)",
+    "level": "pro/semi-pro",
+    "role": "Bill Walsh Minority Intern",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Chicago Bears (July 2015), Minnesota Vikings (July 2016) and Detroit Lions (July 2020)"
+   },
+   {
+    "org": "Detroit Lions (NFL)",
+    "level": "pro/semi-pro",
+    "role": "Bill Walsh Minority Intern",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Chicago Bears (July 2015), Minnesota Vikings (July 2016) and Detroit Lions (July 2020)"
+   },
+   {
+    "org": "Ottawa University",
+    "level": "NAIA",
+    "role": "Player (receiver/returner)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "at Ottawa as he left the program as the school’s all-time leader with 159 career receptions"
+   }
+  ],
+  "notes": "Header title field repeated the name; current_title taken from the title line in the bio body. Bundle header lists SDSU as D-III, but SDSU is FBS (Mountain West) per bio text. Hired at SDSU after 2025 season. M.A. Nebraska Omaha 2012."
+ },
+ {
+  "name": "Bill O'Boyle",
+  "program_id": "ncaa-626",
+  "current_title": "Run Game Coordinator (offensive line)",
+  "bio_url": "https://goaztecs.com/sports/football/roster/season/2026/staff/bill-oboyle",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Western Illinois University",
+  "stints": [
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Run Game Coordinator, Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "hiring of Bill O’Boyle as the run game coordinator and offensive line coach"
+   },
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024-2025 Northwestern Offensive Line Coach"
+   },
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Staff (brief stint, role not stated)",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "following a brief stint with the Aztecs in December 2023"
+   },
+   {
+    "org": "University of Colorado",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023 Colorado Offensive Line Coach"
+   },
+   {
+    "org": "Kent State University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018-22 Kent State Offensive Line Coach"
+   },
+   {
+    "org": "University of South Dakota",
+    "level": "NCAA D-I FCS",
+    "role": "Run Game Coordinator/Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016-17 South Dakota Run Game Coordinator/Offensive Line Coach"
+   },
+   {
+    "org": "Southern Illinois University",
+    "level": "NCAA D-I FCS",
+    "role": "co-Offensive Coordinator/Assistant Head Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "co-Offensive Coord./Assistant Head Coach (2014-15)"
+   },
+   {
+    "org": "Southern Illinois University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Offensive Line Coach (2013)"
+   },
+   {
+    "org": "Colorado Mesa University",
+    "level": "NCAA D-II",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2012, O’Boyle served as offensive coordinator at Colorado Mesa"
+   },
+   {
+    "org": "Chadron State College",
+    "level": "NCAA D-II",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Head Coach (2005-11)"
+   },
+   {
+    "org": "Chadron State College",
+    "level": "NCAA D-II",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Offensive Coordinator (1999-2004)"
+   },
+   {
+    "org": "Chadron State College",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1998,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Coach (1994-98)"
+   },
+   {
+    "org": "Western Illinois University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 1990,
+    "end_year": 1993,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1990-93 Western Illinois Offensive Line Coach"
+   },
+   {
+    "org": "Chadron State College",
+    "level": "NCAA D-II",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 1987,
+    "end_year": 1989,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1987-89 Chadron State Offensive Line Coach"
+   },
+   {
+    "org": "Western Illinois University",
+    "level": "NCAA D-I FCS",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 1981,
+    "end_year": 1983,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Western Illinois (1981-83)"
+   }
+  ],
+  "notes": "Header title field repeated the name; current_title taken from the title line in the bio body. Bundle header lists SDSU as D-III, but SDSU is FBS (Mountain West) per bio text."
+ },
+ {
+  "name": "C.J. McGorisk",
+  "program_id": "ncaa-626",
+  "current_title": "Def. Pass Game Coordinator (secondary)",
+  "bio_url": "https://goaztecs.com/sports/football/roster/season/2026/staff/cj-mcgorisk",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Michigan",
+  "stints": [
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Safeties",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024-present: San Diego State (safeties)"
+   },
+   {
+    "org": "University of Washington",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Quality Control",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022-23: Washington (defensive quality control)"
+   },
+   {
+    "org": "Indiana University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Graduate Assistant",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2021: Indiana (defensive graduate assistant)"
+   },
+   {
+    "org": "Wake Forest University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Graduate Assistant",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2019-20: Wake Forest (defensive graduate assistant)"
+   },
+   {
+    "org": "Fresno State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Graduate Assistant",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017-18: Fresno State (defensive graduate assistant)"
+   },
+   {
+    "org": "University of Michigan",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Student Assistant",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016: Michigan (defensive student assistant)"
+   },
+   {
+    "org": "Walled Lake Western High School",
+    "level": "high school",
+    "role": "Player (quarterback)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2011,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "he was a quarterback at Walled Lake Western High School, where he served as a 2011 team captain"
+   }
+  ],
+  "notes": "Header title field repeated the name; current_title taken from the title line in the bio body. Bundle header lists SDSU as D-III, but SDSU is FBS (Mountain West) per bio text. Also strength and conditioning intern and student equipment manager at Michigan."
+ },
+ {
+  "name": "Scott White",
+  "program_id": "ncaa-626",
+  "current_title": "Def. Run Game Coordinator (linebackers)",
+  "bio_url": "https://goaztecs.com/sports/football/roster/season/2026/staff/scott-white",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "hiring of Scott White as the linebackers coach"
+   },
+   {
+    "org": "UCLA",
+    "level": "NCAA D-I FBS",
+    "role": "Associate Head Coach, Inside Linebackers",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "White was the associate head coach and inside linebackers last year in Westwood"
+   },
+   {
+    "org": "UCLA",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Analyst",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "A defensive analyst at UCLA in 2024"
+   },
+   {
+    "org": "San Jose State University",
+    "level": "NCAA D-I FBS",
+    "role": "Analyst",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "White got his start at San Jose State as an analyst"
+   },
+   {
+    "org": "San Jose State University",
+    "level": "NCAA D-I FBS",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "before spending his last five years as linebackers coach"
+   },
+   {
+    "org": "San Jose State University",
+    "level": "NCAA D-I FBS",
+    "role": "Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He added the role of special teams coordinator in 2020"
+   },
+   {
+    "org": "UCLA",
+    "level": "NCAA D-I FBS",
+    "role": "Quality Control Coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Hired as a quality control coach in 2011 and promoted to linebackers coach and special teams coach in 2015"
+   },
+   {
+    "org": "UCLA",
+    "level": "NCAA D-I FBS",
+    "role": "Linebackers Coach, Special Teams Coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hired as a quality control coach in 2011 and promoted to linebackers coach and special teams coach in 2015"
+   },
+   {
+    "org": "University of Washington",
+    "level": "NCAA D-I FBS",
+    "role": "Player (outside linebacker)",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2006,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Across 45 games from 2003-06"
+   },
+   {
+    "org": "Mission Bay High School",
+    "level": "high school",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2001,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "White helped lead Mission Bay High School to back-to-back CIF-SDS Division II championships in 2000 and 2001"
+   }
+  ],
+  "notes": "Header title field repeated the name; current_title taken from the title line in the bio body. Bundle header lists SDSU as D-III, but SDSU is FBS (Mountain West) per bio text."
+ },
+ {
+  "name": "Colin Ferrell",
+  "program_id": "ncaa-626",
+  "current_title": "Assistant Coach (EDGEs)",
+  "bio_url": "https://goaztecs.com/sports/football/roster/season/2026/staff/colin-ferrell",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Edges Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "hiring of Colin Ferrell as the defensive edges coach"
+   },
+   {
+    "org": "Rutgers University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "coached the defensive line the past two seasons at Rutgers"
+   },
+   {
+    "org": "Kent State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "defensive line (2016-17 and 2019-23)"
+   },
+   {
+    "org": "Kent State University",
+    "level": "NCAA D-I FBS",
+    "role": "Outside Linebackers",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "outside linebackers (2018)"
+   },
+   {
+    "org": "Kent State University",
+    "level": "NCAA D-I FBS",
+    "role": "Interim Head Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "interim head coach (2017)"
+   },
+   {
+    "org": "Kent State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "defensive line (2016-17 and 2019-23)"
+   },
+   {
+    "org": "Kent State University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "graduate assistant (2013-15)"
+   },
+   {
+    "org": "The Hun School of Princeton",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "three at The Hun School in Princeton, New Jersey, and one at Steinert in Hamilton"
+   },
+   {
+    "org": "Steinert High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "three at The Hun School in Princeton, New Jersey, and one at Steinert in Hamilton"
+   },
+   {
+    "org": "Kent State University",
+    "level": "NCAA D-I FBS",
+    "role": "Player (defensive line)",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2007,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Ferrell played four years on the defensive line at Kent State from 2004-07"
+   }
+  ],
+  "notes": "Header title field repeated the name; current_title taken from the title line in the bio body. Bundle header lists SDSU as D-III, but SDSU is FBS (Mountain West) per bio text. High school coaching years not stated (four seasons total)."
+ },
+ {
+  "name": "Darian Hagan",
+  "program_id": "ncaa-626",
+  "current_title": "Assistant Coach (running backs)",
+  "bio_url": "https://goaztecs.com/sports/football/roster/season/2026/staff/darian-hagan",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Colorado",
+  "stints": [
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Darian Hagan enters his first year on The Mesa as San Diego State’s running backs coach"
+   },
+   {
+    "org": "University of Colorado",
+    "level": "NCAA D-I FBS",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "13 non-consecutive seasons as the school’s running back coach"
+   },
+   {
+    "org": "University of Colorado",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Player Development / Director of Player Personnel",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hagan has also served as the director of player development, director of player personnel"
+   },
+   {
+    "org": "University of Colorado",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Assistant Coach",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was named an offensive assistant coach on Gary Barnett’s staff on February 9, 2005"
+   },
+   {
+    "org": "University of Colorado",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Technical Intern",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he was the defensive technical intern for the ‘04 season"
+   },
+   {
+    "org": "Team USA (IFAF World Championship)",
+    "level": "other",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he served as an assistant under former CU head coach Dan Hawkins for the champion Team USA"
+   },
+   {
+    "org": "University of Colorado",
+    "level": "NCAA D-I FBS",
+    "role": "Alumni C Club Director",
+    "sport": "athletics administration",
+    "start_year": 1996,
+    "end_year": 1998,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He was hired later that year (December 1) as the Alumni C Club Director"
+   },
+   {
+    "org": "Toronto (CFL)",
+    "level": "pro/semi-pro",
+    "role": "Player (defensive back)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Hagan played for Toronto, Las Vegas and Edmonton over the course of five seasons in the Canadian Football League"
+   },
+   {
+    "org": "Las Vegas (CFL)",
+    "level": "pro/semi-pro",
+    "role": "Player (defensive back)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Hagan played for Toronto, Las Vegas and Edmonton over the course of five seasons in the Canadian Football League"
+   },
+   {
+    "org": "Edmonton (CFL)",
+    "level": "pro/semi-pro",
+    "role": "Player (defensive back)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Hagan played for Toronto, Las Vegas and Edmonton over the course of five seasons in the Canadian Football League"
+   },
+   {
+    "org": "University of Colorado",
+    "level": "NCAA D-I FBS",
+    "role": "Player (quarterback)",
+    "sport": "football",
+    "start_year": 1988,
+    "end_year": 1991,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He starred at quarterback for the Buffaloes between 1988 and 1991"
+   },
+   {
+    "org": "Locke High School",
+    "level": "high school",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 1987,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "graduated from Los Angeles’ Locke High School in 1988, where he lettered in football"
+   }
+  ],
+  "notes": "Header title field repeated the name; current_title taken from the title line in the bio body. Bundle header lists SDSU as D-III, but SDSU is FBS (Mountain West) per bio text. Colorado RB coach years are an approximate span (first season 2006, 20th CU staff season finished 2023); 13 seasons non-consecutive. Non-sports job: area/regional sales manager, Transit Marketing Group (1998-c.2003). Drafted by San Francisco (NFL, 1992) and in baseball by Seattle and Toronto; no stints recorded for drafts."
+ },
+ {
+  "name": "David Lose",
+  "program_id": "ncaa-626",
+  "current_title": "Assistant Coach (defensive line)",
+  "bio_url": "https://goaztecs.com/sports/football/roster/season/2026/staff/david-lose",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Oregon State University",
+  "stints": [
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024-present: San Diego State (defensive line)"
+   },
+   {
+    "org": "University of Idaho",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022-23: Idaho (defensive line)"
+   },
+   {
+    "org": "Oregon State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Quality Control Analyst",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2019-21: Oregon State (defensive quality control analyst)"
+   },
+   {
+    "org": "Portland State University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017-18: Portland State (defensive line)"
+   },
+   {
+    "org": "Washington State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Assistant",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2011-16: Washington State (defensive assistant)"
+   },
+   {
+    "org": "Saint Paul's College",
+    "level": "NCAA D-II",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2009-10: Saint Paul College (defensive line)"
+   },
+   {
+    "org": "Luther Burbank High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2006-08: Luther Burbank High School"
+   },
+   {
+    "org": "Oregon State University",
+    "level": "NCAA D-I FBS",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2003,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2000, 02-03: Oregon State"
+   }
+  ],
+  "notes": "Header title field repeated the name; current_title taken from the title line in the bio body. Bundle header lists SDSU as D-III, but SDSU is FBS (Mountain West) per bio text. Played 2000 and 2002-03 at Oregon State. M.S. sport management Washington State 2014."
+ },
+ {
+  "name": "Ryan Lindley",
+  "program_id": "ncaa-626",
+  "current_title": "Senior Offensive Analyst (tight ends)",
+  "bio_url": "https://goaztecs.com/sports/football/roster/season/2026/staff/ryan-lindley",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "San Diego State University",
+  "stints": [
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Senior Offensive Analyst",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024-present: San Diego State (senior offensive analyst)"
+   },
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Coordinator, Quarterbacks",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023: San Diego State (offensive coordinator, quarterbacks)"
+   },
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Quarterbacks",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022: San Diego State (quarterbacks)"
+   },
+   {
+    "org": "Mississippi State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Analyst",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2021-22: Mississippi State (defensive analyst)"
+   },
+   {
+    "org": "University of Utah",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Analyst",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2020: Utah (offensive analyst)"
+   },
+   {
+    "org": "Cleveland Browns (NFL)",
+    "level": "pro/semi-pro",
+    "role": "Quarterbacks",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2019: Cleveland Browns (quarterbacks)"
+   },
+   {
+    "org": "Cleveland Browns (NFL)",
+    "level": "pro/semi-pro",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018: Cleveland Browns (running backs)"
+   },
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "His first coaching job came at San Diego State, serving as a graduate assistant in 2018"
+   },
+   {
+    "org": "Ottawa Redblacks (CFL)",
+    "level": "pro/semi-pro",
+    "role": "Player (quarterback)",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2017: Ottawa Redblacks (CFL)"
+   },
+   {
+    "org": "New England Patriots (NFL)",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2015: New England Patriots/Indianapolis Colts"
+   },
+   {
+    "org": "Indianapolis Colts (NFL)",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2015: New England Patriots/Indianapolis Colts"
+   },
+   {
+    "org": "San Diego Chargers (NFL)",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2014: San Diego Chargers/Arizona Cardinals"
+   },
+   {
+    "org": "Arizona Cardinals (NFL)",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2014: San Diego Chargers/Arizona Cardinals"
+   },
+   {
+    "org": "Arizona Cardinals (NFL)",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2013,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2012-13: Arizona Cardinals"
+   },
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Player (quarterback)",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2011,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2008-11: San Diego State"
+   }
+  ],
+  "notes": "Header title field repeated the name; current_title taken from the title line in the bio body. Bundle header lists SDSU as D-III, but SDSU is FBS (Mountain West) per bio text. Hired at SDSU as assistant coach Oct. 3, 2022."
+ },
+ {
+  "name": "Tyler Sutton",
+  "program_id": "ncaa-626",
+  "current_title": "Senior Defensive Analyst (nickels)",
+  "bio_url": "https://goaztecs.com/sports/football/roster/season/2026/staff/tyler-sutton",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Redlands",
+  "stints": [
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Senior Defensive Analyst",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2025-present: San Diego State (senior defensive analyst)"
+   },
+   {
+    "org": "University of Idaho",
+    "level": "NCAA D-I FCS",
+    "role": "Special Teams Coordinator, Tight Ends",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024: Idaho (special teams coordinator, tight ends)"
+   },
+   {
+    "org": "University of Idaho",
+    "level": "NCAA D-I FCS",
+    "role": "Recruiting Coordinator, Tight Ends",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022-23: Idaho (recruiting coordinator, tight ends)"
+   },
+   {
+    "org": "University of San Diego",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Coordinator, Running Backs",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2020-21: San Diego (offensive coordinator, running backs)"
+   },
+   {
+    "org": "University of San Diego",
+    "level": "NCAA D-I FCS",
+    "role": "Special Teams Coordinator, Recruiting Coordinator, Running Backs",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018-19: San Diego (special teams coordinator, recruiting coordinator, running backs)"
+   },
+   {
+    "org": "University of San Diego",
+    "level": "NCAA D-I FCS",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2014-17: San Diego (running backs)"
+   },
+   {
+    "org": "University of San Diego",
+    "level": "NCAA D-I FCS",
+    "role": "Volunteer Offensive Assistant Coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2013: San Diego (volunteer offensive assistant coach)"
+   },
+   {
+    "org": "University of Redlands",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2012: Redlands (special teams coordinator)"
+   },
+   {
+    "org": "University of Redlands",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Graduate Assistant",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2011: Redlands (defensive line graduate assistant)"
+   },
+   {
+    "org": "unnamed high school",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "before a stint as a high school coach"
+   },
+   {
+    "org": "University of Redlands",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2008,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2005-08: University of Redlands"
+   }
+  ],
+  "notes": "Header title field repeated the name; current_title taken from the title line in the bio body. Bundle header lists SDSU as D-III, but SDSU is FBS (Mountain West) per bio text. High school coaching stint (school unnamed) between 2008 and 2011."
+ },
+ {
+  "name": "Pierre Cormier",
+  "program_id": "ncaa-626",
+  "current_title": "Special Teams Analyst",
+  "bio_url": "https://goaztecs.com/sports/football/roster/season/2026/staff/pierre-cormier",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Arizona",
+  "stints": [
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Special Teams Analyst",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Special Teams Analyst"
+   },
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant (defensive backs)",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "enters his first season as as a graduate assistant with the Aztec football program"
+   },
+   {
+    "org": "University of Arizona",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant (defense)",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "three seasons in Tucson from 2018-20, serving as a graduate assistant for the Wildcats"
+   },
+   {
+    "org": "University of Arizona",
+    "level": "NCAA D-I FBS",
+    "role": "Student Assistant (running backs, wide receivers)",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Worked a student assistant during his first two years with the Arizona coaching staff in 2016-17"
+   },
+   {
+    "org": "University of Arizona",
+    "level": "NCAA D-I FBS",
+    "role": "Player (redshirt)",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Sat out as a redshirt as a freshman in 2013"
+   },
+   {
+    "org": "Madison High School",
+    "level": "high school",
+    "role": "Player (all-purpose back)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "an all-purpose back at Madison High School in San Diego"
+   }
+  ],
+  "notes": "Header title field repeated the name; current_title taken from the title line in the bio body. Bundle header lists SDSU as D-III, but SDSU is FBS (Mountain West) per bio text. Bio dates from 2021 season; end of GA role and start of current analyst role not stated. Medically retired as player June 2014. Master's from Arizona 2020."
+ },
+ {
+  "name": "Jeff Sobol",
+  "program_id": "ncaa-626",
+  "current_title": "Head of Football Performance",
+  "bio_url": "https://goaztecs.com/sports/football/roster/season/2026/staff/jeff-sobol",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Eastern Illinois University",
+  "stints": [
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Head of Football Performance",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "joins the San Diego State coaching staff as its head of football performance"
+   },
+   {
+    "org": "University of Akron",
+    "level": "NCAA D-I FBS",
+    "role": "Head Strength and Conditioning Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as the head strength and conditioning coach at the University of Akron"
+   },
+   {
+    "org": "Kent State University",
+    "level": "NCAA D-I FBS",
+    "role": "Head Football Sports Performance Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he spent five years at Kent State as the head football sports performance coach"
+   },
+   {
+    "org": "Syracuse University",
+    "level": "NCAA D-I FBS",
+    "role": "Role not stated",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Prior to Syracuse, Sobol also worked with current Flashes’ head coach Sean Lewis at Bowling Green"
+   },
+   {
+    "org": "Bowling Green State University",
+    "level": "NCAA D-I FBS",
+    "role": "Sports performance (football, baseball, softball)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Prior to Syracuse, Sobol also worked with current Flashes’ head coach Sean Lewis at Bowling Green"
+   },
+   {
+    "org": "Eastern Illinois University",
+    "level": "NCAA D-I FCS",
+    "role": "Graduate Assistant (sports performance)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was a graduate assistant, working closely with the Panther football team"
+   },
+   {
+    "org": "Arena Football League",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Sobol also played three seasons in the Arena Football League"
+   },
+   {
+    "org": "Eastern Illinois University",
+    "level": "NCAA D-I FCS",
+    "role": "Player (defensive lineman)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "A three-year starting defensive lineman at Eastern Illinois"
+   }
+  ],
+  "notes": "Header title field repeated the name; current_title taken from the title line in the bio body. Bundle header lists SDSU as D-III, but SDSU is FBS (Mountain West) per bio text. Hired at SDSU Dec. 5, 2023. Years for prior stints not stated."
+ },
+ {
+  "name": "Sam Brenner",
+  "program_id": "ncaa-626",
+  "current_title": "Assistant Football Strength & Conditioning Coach",
+  "bio_url": "https://goaztecs.com/sports/football/roster/season/2026/staff/sam-brenner",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Football Strength & Conditioning Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Strength & Conditioning Coach"
+   }
+  ],
+  "notes": "Header title field repeated the name; current_title taken from the title line in the bio body. Bundle header lists SDSU as D-III, but SDSU is FBS (Mountain West) per bio text. No bio text."
+ },
+ {
+  "name": "Chris Gordert",
+  "program_id": "ncaa-626",
+  "current_title": "Assistant Football Strength & Conditioning Coach",
+  "bio_url": "https://goaztecs.com/sports/football/roster/season/2026/staff/chris-gordert",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Football Strength & Conditioning Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Strength & Conditioning Coach"
+   }
+  ],
+  "notes": "Header title field repeated the name; current_title taken from the title line in the bio body. Bundle header lists SDSU as D-III, but SDSU is FBS (Mountain West) per bio text. No bio text."
+ },
+ {
+  "name": "Parker Houston",
+  "program_id": "ncaa-626",
+  "current_title": "Offensive Quality Control",
+  "bio_url": "https://goaztecs.com/sports/football/roster/season/2026/staff/parker-houston",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Quality Control",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Offensive Quality Control"
+   },
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant (defensive line)",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "has been named a graduate assistant coach with the Aztecs, head coach Brady Hoke announced on Feb. 8, 2023"
+   },
+   {
+    "org": "Bishop Manogue High School",
+    "level": "high school",
+    "role": "Tight Ends Coach, Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He has spent the last three years at Nevada powerhouse Bishop Manogue High School"
+   },
+   {
+    "org": "Arizona Cardinals (NFL)",
+    "level": "pro/semi-pro",
+    "role": "Player (free agent)",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "After signing with Arizona as a free agent following the 2020 NFL Draft"
+   },
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Player (tight end)",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2019,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Houston lettered four years with the Aztecs from 2016-19"
+   }
+  ],
+  "notes": "Header title field repeated the name; current_title taken from the title line in the bio body. Bundle header lists SDSU as D-III, but SDSU is FBS (Mountain West) per bio text. Bio dates from Feb. 2023; end of GA role not stated."
+ },
+ {
+  "name": "AJ Cooper",
+  "program_id": "ncaa-626",
+  "current_title": "Defensive Quality Control",
+  "bio_url": "https://goaztecs.com/sports/football/roster/season/2026/staff/aj-cooper",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Quality Control",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Quality Control"
+   }
+  ],
+  "notes": "Header title field repeated the name; current_title taken from the title line in the bio body. Bundle header lists SDSU as D-III, but SDSU is FBS (Mountain West) per bio text. No bio text."
+ },
+ {
+  "name": "Brandon Brooks",
+  "program_id": "ncaa-626",
+  "current_title": "Defensive Graduate Assistant",
+  "bio_url": "https://goaztecs.com/sports/football/roster/season/2026/staff/brandon-brooks",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Graduate Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Graduate Assistant"
+   }
+  ],
+  "notes": "Header title field repeated the name; current_title taken from the title line in the bio body. Bundle header lists SDSU as D-III, but SDSU is FBS (Mountain West) per bio text. No bio text."
+ },
+ {
+  "name": "Isaac Kresge",
+  "program_id": "ncaa-626",
+  "current_title": "Offensive Graduate Assistant",
+  "bio_url": "https://goaztecs.com/sports/football/roster/season/2026/staff/isaac-kresge",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Graduate Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Offensive Graduate Assistant"
+   }
+  ],
+  "notes": "Header title field repeated the name; current_title taken from the title line in the bio body. Bundle header lists SDSU as D-III, but SDSU is FBS (Mountain West) per bio text. No bio text."
+ },
+ {
+  "name": "Ruben Pena",
+  "program_id": "ncaa-626",
+  "current_title": "Assistant AD, Football Chief of Staff",
+  "bio_url": "https://goaztecs.com/sports/football/roster/season/2026/staff/ruben-pena",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant AD, Football Chief of Staff",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant AD, Football Chief of Staff"
+   }
+  ],
+  "notes": "Header title field repeated the name; current_title taken from the title line in the bio body. Bundle header lists SDSU as D-III, but SDSU is FBS (Mountain West) per bio text. No bio text."
+ },
+ {
+  "name": "Caleb Davis",
+  "program_id": "ncaa-626",
+  "current_title": "General Manager",
+  "bio_url": "https://goaztecs.com/sports/football/roster/season/2026/staff/caleb-davis",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "General Manager",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "SDSU Names Caleb Davis as its First General Manager"
+   },
+   {
+    "org": "University of Notre Dame",
+    "level": "NCAA D-I FBS",
+    "role": "Role not stated",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Caleb Davis joins SDSU from Notre Dame"
+   }
+  ],
+  "notes": "Header title field repeated the name; current_title taken from the title line in the bio body. Bundle header lists SDSU as D-III, but SDSU is FBS (Mountain West) per bio text. Only news headlines; named first SDSU GM March 10, 2025."
+ },
+ {
+  "name": "Sam Popper",
+  "program_id": "ncaa-626",
+  "current_title": "Associate General Manager",
+  "bio_url": "https://goaztecs.com/sports/football/roster/season/2026/staff/sam-popper",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Associate General Manager",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Associate General Manager"
+   }
+  ],
+  "notes": "Header title field repeated the name; current_title taken from the title line in the bio body. Bundle header lists SDSU as D-III, but SDSU is FBS (Mountain West) per bio text. No bio text."
+ },
+ {
+  "name": "Sean Dillon",
+  "program_id": "ncaa-626",
+  "current_title": "Director of Player Personnel",
+  "bio_url": "https://goaztecs.com/sports/football/roster/season/2026/staff/sean-dillon",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Player Personnel",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Director of Player Personnel"
+   }
+  ],
+  "notes": "Header title field repeated the name; current_title taken from the title line in the bio body. Bundle header lists SDSU as D-III, but SDSU is FBS (Mountain West) per bio text. No bio text."
+ },
+ {
+  "name": "Madison Jackson",
+  "program_id": "ncaa-626",
+  "current_title": "Football Operations Specialist",
+  "bio_url": "https://goaztecs.com/sports/football/roster/season/2026/staff/madison-jackson",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Football Operations Specialist",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Football Operations Specialist"
+   }
+  ],
+  "notes": "Header title field repeated the name; current_title taken from the title line in the bio body. Bundle header lists SDSU as D-III, but SDSU is FBS (Mountain West) per bio text. No bio text."
+ },
+ {
+  "name": "Kate Gladheim",
+  "program_id": "ncaa-626",
+  "current_title": "Football Operations Coordinator",
+  "bio_url": "https://goaztecs.com/sports/football/roster/season/2026/staff/kate-gladheim",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Football Operations Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Football Operations Coordinator"
+   }
+  ],
+  "notes": "Header title field repeated the name; current_title taken from the title line in the bio body. Bundle header lists SDSU as D-III, but SDSU is FBS (Mountain West) per bio text. No bio text."
+ },
+ {
+  "name": "CJ Pollard",
+  "program_id": "ncaa-626",
+  "current_title": "Football Recruiting Coordinator",
+  "bio_url": "https://goaztecs.com/sports/football/roster/season/2026/staff/cj-pollard",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Football Recruiting Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Football Recruiting Coordinator"
+   }
+  ],
+  "notes": "Header title field repeated the name; current_title taken from the title line in the bio body. Bundle header lists SDSU as D-III, but SDSU is FBS (Mountain West) per bio text. No bio text."
+ },
+ {
+  "name": "Spencer Gorgulho",
+  "program_id": "ncaa-626",
+  "current_title": "Football Recruiting Coordinator",
+  "bio_url": "https://goaztecs.com/sports/football/roster/season/2026/staff/spencer-gorgulho",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Football Recruiting Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Football Recruiting Coordinator"
+   }
+  ],
+  "notes": "Header title field repeated the name; current_title taken from the title line in the bio body. Bundle header lists SDSU as D-III, but SDSU is FBS (Mountain West) per bio text. No bio text."
+ },
+ {
+  "name": "Justin Truong",
+  "program_id": "ncaa-626",
+  "current_title": "Football Recruiting Communications Coordinator",
+  "bio_url": "https://goaztecs.com/sports/football/roster/season/2026/staff/justin-truong",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Football Recruiting Communications Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Football Recruiting Communications Coordinator"
+   }
+  ],
+  "notes": "Header title field repeated the name; current_title taken from the title line in the bio body. Bundle header lists SDSU as D-III, but SDSU is FBS (Mountain West) per bio text. No bio text."
+ },
+ {
+  "name": "Taylor Johnson",
+  "program_id": "ncaa-626",
+  "current_title": "On-Campus Recruiting Specialist",
+  "bio_url": "https://goaztecs.com/sports/football/roster/season/2026/staff/taylor-johnson",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "On-Campus Recruiting Specialist",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "On-Campus Recruiting Specialist"
+   }
+  ],
+  "notes": "Header title field repeated the name; current_title taken from the title line in the bio body. Bundle header lists SDSU as D-III, but SDSU is FBS (Mountain West) per bio text. No bio text."
+ },
+ {
+  "name": "Mike Colman",
+  "program_id": "ncaa-626",
+  "current_title": "Special Advisor to the General Manager",
+  "bio_url": "https://goaztecs.com/sports/football/roster/season/2026/staff/mike-colman",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Special Advisor to the General Manager",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Special Advisor to the General Manager"
+   }
+  ],
+  "notes": "Header title field repeated the name; current_title taken from the title line in the bio body. Bundle header lists SDSU as D-III, but SDSU is FBS (Mountain West) per bio text. No bio text."
+ }
+]

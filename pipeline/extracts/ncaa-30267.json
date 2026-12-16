@@ -1,0 +1,621 @@
+[
+ {
+  "name": "Tom Dosch",
+  "program_id": "ncaa-30267",
+  "current_title": "Head Coach",
+  "bio_url": "https://jimmiepride.com/sports/football/roster/coaches/tom-dosch/411",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Dickinson State University",
+  "stints": [
+   {
+    "org": "Dickinson State University",
+    "level": "NAIA",
+    "role": "player (letterwinner, starter)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Dosch was a four-year letterwinner and two-year starter at Dickinson State."
+   },
+   {
+    "org": "Dickinson State University",
+    "level": "NAIA",
+    "role": "player",
+    "sport": "basketball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He also spent two seasons with the basketball program before graduating in 1992."
+   },
+   {
+    "org": "Dickinson State University",
+    "level": "NAIA",
+    "role": "wide receivers coach",
+    "sport": "football",
+    "start_year": 1991,
+    "end_year": 1991,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Dosch spent the 1991 season coaching the wide receivers at Dickinson State."
+   },
+   {
+    "org": "University of Jamestown",
+    "level": "NAIA",
+    "role": "offensive coordinator and assistant head coach",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1995,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 1995, Dosch served as the offensive coordinator and assistant head coach."
+   },
+   {
+    "org": "University of North Dakota",
+    "level": "NCAA D-II",
+    "role": "defensive line and outside linebackers coach",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Dosch also served eight seasons (1995-2003) as the defensive line and outside linebackers coach."
+   },
+   {
+    "org": "University of Jamestown",
+    "level": "NAIA",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "During his four-year stint (2004-2007) as the head coach, he compiled a 25-17 record"
+   },
+   {
+    "org": "Southern Illinois University",
+    "level": "NCAA D-I FCS",
+    "role": "inside linebackers coach and special teams coordinator",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Dosch spent two seasons at Southern Illinois University, coaching the inside linebackers and serving as the special teams coordinator."
+   },
+   {
+    "org": "Northern State University",
+    "level": "NCAA D-II",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In his 10 years as the head coach for the NSIC member Wolves"
+   },
+   {
+    "org": "University of North Dakota",
+    "level": "NCAA D-I FCS",
+    "role": "outside linebackers coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Dosch returned to the University of North Dakota as the outside linebackers coach for two seasons."
+   },
+   {
+    "org": "University of Jamestown",
+    "level": "NCAA D-II",
+    "role": "associate head coach and special teams coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "announced the hiring of Tom Dosch as the Associate Head Coach and Special Teams Coordinator."
+   },
+   {
+    "org": "University of Jamestown",
+    "level": "NCAA D-II",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Head Coach"
+   }
+  ],
+  "notes": "Bio text is the announcement of his hire as associate HC/ST coordinator; header title is Head Coach. 1995 Jamestown OC stint overlaps the stated UND 1995-2003 tenure as written. Northern State HC tenure (10 years) falls between SIU (2008-09) and second UND stint (includes 2023); years not stated. Jamestown was NAIA in earlier stints; now NCAA D-II (NSIC) per bio, though bundle header says D-III."
+ },
+ {
+  "name": "Shane Clancy",
+  "program_id": "ncaa-30267",
+  "current_title": "Assistant Head Coach/Defensive Coordinator",
+  "bio_url": "https://jimmiepride.com/sports/football/roster/coaches/shane-clancy/415",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Northern State University",
+  "stints": [
+   {
+    "org": "Northern State University",
+    "level": "NCAA D-II",
+    "role": "linebacker",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2011,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Clancy played linebacker at Northern State University in Aberdeen, S.D., graduating in 2011."
+   },
+   {
+    "org": "Northern State University",
+    "level": "NCAA D-II",
+    "role": "graduate assistant (outside linebackers)",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was a graduate assistant at Northern State from 2013-2014, working with the outside linebackers."
+   },
+   {
+    "org": "Buena Vista University",
+    "level": "NCAA D-III",
+    "role": "defensive backs coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Clancy was the defensive backs coach at Buena Vista University in Storm Lake, Iowa, from 2015-2016"
+   },
+   {
+    "org": "Mayville State University",
+    "level": "NAIA",
+    "role": "defensive coordinator",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as the defensive coordinator at Mayville State (N.D.) University during the 2017 season."
+   },
+   {
+    "org": "University of Jamestown",
+    "level": "NAIA",
+    "role": "linebackers coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He joined the coaching staff as linebackers coach in February 2018."
+   },
+   {
+    "org": "University of Jamestown",
+    "level": "NCAA D-II",
+    "role": "defensive coordinator",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Shane Clancy is in his ninth season as the Jimmies' defensive coordinator."
+   },
+   {
+    "org": "University of Jamestown",
+    "level": "NCAA D-II",
+    "role": "assistant head coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Clancy was named assistant head coach in July 2026 by Head Coach Tom Dosch."
+   }
+  ],
+  "notes": "DC start derived from ninth season in 2026. Playing end year uses graduation year."
+ },
+ {
+  "name": "Matt Chauvin",
+  "program_id": "ncaa-30267",
+  "current_title": "Quarterbacks Coach",
+  "bio_url": "https://jimmiepride.com/sports/football/roster/coaches/matt-chauvin/413",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Jamestown",
+    "level": "NAIA",
+    "role": "graduate assistant",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "After spending the last two seasons as a graduate assistant for the Jimmies"
+   },
+   {
+    "org": "University of Jamestown",
+    "level": "NCAA D-II",
+    "role": "quarterbacks coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Chauvin will be the quarterbacks coach beginning in the 2024 season."
+   }
+  ],
+  "notes": "GA years derived from QB role beginning 2024. Level of Jamestown in 2022-23 assumed NAIA."
+ },
+ {
+  "name": "Josh Zimmer",
+  "program_id": "ncaa-30267",
+  "current_title": "Defensive Line Coach/Director of Player Personnel",
+  "bio_url": "https://jimmiepride.com/sports/football/roster/coaches/josh-zimmer/416",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Minot State University",
+  "stints": [
+   {
+    "org": "Minot State University",
+    "level": "NCAA D-II",
+    "role": "defensive lineman",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2013,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Zimmer was a defensive lineman for Minot State University (NCAA Division II) from 2009-13"
+   },
+   {
+    "org": "University of Minnesota Morris",
+    "level": "NCAA D-III",
+    "role": "defensive line coach and recruiting coordinator",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he was the Defensive Line Coach and Recruiting Coordinator at the University of Minnesota Morris (NCAA Division III) for two seasons."
+   },
+   {
+    "org": "Presentation College",
+    "level": "NAIA",
+    "role": "defensive line coach and recruiting coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "serving as the Defensive Line Coach and Recruiting Coordinator for Presentation College (NAIA)  for three seasons."
+   },
+   {
+    "org": "University of Jamestown",
+    "level": "NCAA D-II",
+    "role": "defensive line coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Josh Zimmer is in his fourth season as the Defensive Line coach with the Jimmie football program."
+   }
+  ],
+  "notes": "Years derived by counting back from fourth season in 2026 (3 seasons Presentation, 2 Morris). Also Director of Player Personnel per header."
+ },
+ {
+  "name": "Jake Lehman",
+  "program_id": "ncaa-30267",
+  "current_title": "Defensive Backs Coach",
+  "bio_url": "https://jimmiepride.com/sports/football/roster/coaches/jake-lehman/417",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Minnesota State University Moorhead",
+  "stints": [
+   {
+    "org": "Fargo South High School",
+    "level": "high school",
+    "role": "volunteer assistant coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "volunteer assistant coach at his alma mater, Fargo South High School for two years"
+   },
+   {
+    "org": "Concordia College (Minn.)",
+    "level": "NCAA D-III",
+    "role": "graduate assistant (defensive backs)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Lehman was a graduate assistant at Concordia College (Minn.), for two years, assisting with the defensive backs"
+   },
+   {
+    "org": "Greeley West High School",
+    "level": "high school",
+    "role": "defensive backs coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Lehman coached at Greeley West High School as the defensive backs for one year"
+   },
+   {
+    "org": "Resurrection Christian School",
+    "level": "high school",
+    "role": "varsity special teams coordinator, defensive backs coach, JV defensive coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Lehman coached at Resurrection Christian School for three years in Loveland, Colo."
+   },
+   {
+    "org": "University of Northern Colorado",
+    "level": "NCAA D-I FCS",
+    "role": "volunteer defensive backs coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "volunteer defensive backs coach at the University of Northern Colorado"
+   },
+   {
+    "org": "Presentation College",
+    "level": "NAIA",
+    "role": "wide receivers coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Jake was the wide receivers coach at Presentation College"
+   },
+   {
+    "org": "New Mexico Highlands University",
+    "level": "NCAA D-II",
+    "role": "defensive backs coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Lehman was the defensive backs coach for New Mexico Highlands University."
+   },
+   {
+    "org": "University of Jamestown",
+    "level": "NCAA D-II",
+    "role": "defensive backs coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Jake Lehman is in his first year as the Jimmies' defensive backs coach."
+   }
+  ],
+  "notes": "Bachelor's from MSU Moorhead (2015), master's from Northern Colorado. Chronological order of stints inferred from 'before/prior' wording; no years given."
+ },
+ {
+  "name": "Tyler Wilson",
+  "program_id": "ncaa-30267",
+  "current_title": "Special Teams Coordinator/Cornerbacks/Specialists",
+  "bio_url": "https://jimmiepride.com/sports/football/roster/coaches/tyler-wilson/426",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Jamestown",
+    "level": "NCAA D-II",
+    "role": "Special Teams Coordinator/Cornerbacks/Specialists",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Special Teams Coordinator/Cornerbacks/Specialists"
+   }
+  ],
+  "notes": "No bio text on page."
+ },
+ {
+  "name": "Finn Allers",
+  "program_id": "ncaa-30267",
+  "current_title": "Graduate Assistant",
+  "bio_url": "https://jimmiepride.com/sports/football/roster/coaches/finn-allers/410",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Jamestown",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Graduate Assistant"
+   }
+  ],
+  "notes": "No bio text on page."
+ },
+ {
+  "name": "Brady Butt",
+  "program_id": "ncaa-30267",
+  "current_title": "Graduate Assistant",
+  "bio_url": "https://jimmiepride.com/sports/football/roster/coaches/brady-butt/418",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Jamestown",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Graduate Assistant"
+   }
+  ],
+  "notes": "No bio text on page."
+ },
+ {
+  "name": "Kole Mack",
+  "program_id": "ncaa-30267",
+  "current_title": "Graduate Assistant",
+  "bio_url": "https://jimmiepride.com/sports/football/roster/coaches/kole-mack/419",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Jamestown",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Graduate Assistant"
+   }
+  ],
+  "notes": "No bio text on page."
+ },
+ {
+  "name": "Isaiah Issendorf",
+  "program_id": "ncaa-30267",
+  "current_title": "Volunteer Assistant",
+  "bio_url": "https://jimmiepride.com/sports/football/roster/coaches/isaiah-issendorf/420",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Jamestown",
+    "level": "NCAA D-II",
+    "role": "Volunteer Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Volunteer Assistant"
+   }
+  ],
+  "notes": "No bio text on page."
+ },
+ {
+  "name": "Henley Peightal",
+  "program_id": "ncaa-30267",
+  "current_title": "Student Manager",
+  "bio_url": "https://jimmiepride.com/sports/football/roster/coaches/henley-peightal/422",
+  "exclude": true,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Jamestown",
+    "level": "NCAA D-II",
+    "role": "Student Manager",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Student Manager"
+   }
+  ],
+  "notes": "Student manager; no bio text."
+ },
+ {
+  "name": "Ryder Weischedel",
+  "program_id": "ncaa-30267",
+  "current_title": "Strength and Conditioning Coach",
+  "bio_url": "https://jimmiepride.com/sports/football/roster/coaches/ryder-weischedel/423",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Jamestown",
+    "level": "NCAA D-II",
+    "role": "Strength and Conditioning Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Strength and Conditioning Coach"
+   }
+  ],
+  "notes": "No bio text on page."
+ },
+ {
+  "name": "Mitch Lang",
+  "program_id": "ncaa-30267",
+  "current_title": "Athletic Trainer",
+  "bio_url": "https://jimmiepride.com/sports/football/roster/coaches/mitch-lang/424",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Jamestown",
+    "level": "NCAA D-II",
+    "role": "Head Athletic Trainer & Health Care Admin",
+    "sport": "football, women's wrestling, golf",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Head Athletic Trainer & Health Care Admin"
+   }
+  ],
+  "notes": "Athletic trainer (medical staff)."
+ },
+ {
+  "name": "Kirstie Dobson",
+  "program_id": "ncaa-30267",
+  "current_title": "Faith Coach",
+  "bio_url": "https://jimmiepride.com/sports/football/roster/coaches/kirstie-dobson/425",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Jamestown",
+    "level": "NCAA D-II",
+    "role": "Faith Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Faith Coach"
+   }
+  ],
+  "notes": "No bio text on page."
+ }
+]

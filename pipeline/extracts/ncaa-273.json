@@ -1,0 +1,318 @@
+[
+ {
+  "name": "Matt Rogers",
+  "program_id": "ncaa-273",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://www.hartwickhawks.com/sports/football/roster/coaches/matt-rogers/1177",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Utica University",
+  "stints": [
+   {
+    "org": "Hartwick College",
+    "level": "NCAA D-III",
+    "role": "Head Football Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the coaching staff at Hartwick in March of 2025, now entering his first season"
+   },
+   {
+    "org": "Wilkes University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as the offensive coordinator and quarterbacks coach at Wilkes University in 2024"
+   },
+   {
+    "org": "State University of New York at Morrisville",
+    "level": "NCAA D-III",
+    "role": "Assistant Head Coach / Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Rogers spent three years at SUNY Morrisville as assistant head coach, offensive coordinator and quarterbacks coach"
+   },
+   {
+    "org": "Utica University",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "At Utica, he acted as running backs coach from 2016 to 2019"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tyler Elmore",
+  "program_id": "ncaa-273",
+  "current_title": "Offensive Coordinator / Offensive Line Coach",
+  "bio_url": "https://www.hartwickhawks.com/sports/football/roster/coaches/tyler-elmore/1175",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "SUNY Morrisville",
+  "stints": [
+   {
+    "org": "Hartwick College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Offensive Line",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "added to the Hartwick Football coaching staff as Offensive Coordinator and Offensive Line Coach in March of 2025"
+   },
+   {
+    "org": "State University of New York at Morrisville",
+    "level": "NCAA D-III",
+    "role": "Run Game Coordinator / Offensive Line / Tight Ends / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "for the SUNY Morrisville Mustangs since the 2022 spring and fall seasons"
+   },
+   {
+    "org": "State University of New York at Morrisville",
+    "level": "NCAA D-III",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2021,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Elmore was named to the 2021 Empire 8 All-Conference Second Team as an offensive lineman"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mark Theophel",
+  "program_id": "ncaa-273",
+  "current_title": "Defensive Coordinator",
+  "bio_url": "https://www.hartwickhawks.com/sports/football/roster/coaches/mark-theophel/1172",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Hartwick College",
+  "stints": [
+   {
+    "org": "Hartwick College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was promoted to Defensive Coordinator in May of 2015."
+   },
+   {
+    "org": "Hartwick College",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Mark Theophel joined the Hartwick football staff as the defensive backs coach in 2014."
+   },
+   {
+    "org": "Becker College",
+    "level": "NCAA D-III",
+    "role": "Strong Safeties / Co-Special Teams Coordinator / Co-Defensive Coordinator / Inside Linebackers",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Theophel came to Oyaron Hill from Becker College where he was a member of the staff from 2010-2014."
+   },
+   {
+    "org": "Hartwick College",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2009,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Theophel is no stranger to \u2019Wick as he was member of the Hawks from 2006-2009."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "James Wright",
+  "program_id": "ncaa-273",
+  "current_title": "Defensive Line Coach",
+  "bio_url": "https://www.hartwickhawks.com/sports/football/roster/coaches/james-wright/1173",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "East Stroudsburg University of Pennsylvania",
+  "stints": [
+   {
+    "org": "Hartwick College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Wright comes to Hartwick"
+   },
+   {
+    "org": "Pine Bush High School",
+    "level": "high school",
+    "role": "Head Football Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Head Football Coach at Pine Bush Central School in Pine Bush, New York"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Christian Legagneur",
+  "program_id": "ncaa-273",
+  "current_title": "Special Teams Coordinator / Defensive Backs Coach",
+  "bio_url": "https://www.hartwickhawks.com/sports/football/roster/coaches/christian-legagneur/1176",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "SUNY Cortland",
+  "stints": [
+   {
+    "org": "Hartwick College",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Defensive Backs",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Christian Legagneur was added to the Hartwick Football coaching staff in March of 2025"
+   },
+   {
+    "org": "Utica University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Legagneur comes to Hartwick after serving as Graduate Assistant Corners Coach at Utica University in spring 2024."
+   },
+   {
+    "org": "State University of New York at Cortland",
+    "level": "NCAA D-III",
+    "role": "Defensive Back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "In his 2022 season with the SUNY Cortland Red Dragons, he was also selected as a captain."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jason Salcedo",
+  "program_id": "ncaa-273",
+  "current_title": "Wide Receivers Coach",
+  "bio_url": "https://www.hartwickhawks.com/sports/football/roster/coaches/jason-salcedo/1178",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Hartwick College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "added to the Hartwick Football coaching staff in July of 2025"
+   },
+   {
+    "org": "Alfred University",
+    "level": "NCAA D-III",
+    "role": "Assistant Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as Assistant Wide Receivers Coach for the Alfred University Saxons since August of 2024"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Robert Haberger",
+  "program_id": "ncaa-273",
+  "current_title": "Running Backs Coach",
+  "bio_url": "https://www.hartwickhawks.com/sports/football/roster/coaches/robert-haberger/1182",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Hartwick College",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Running Backs Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jason Casey",
+  "program_id": "ncaa-273",
+  "current_title": "Linebackers Coach",
+  "bio_url": "https://www.hartwickhawks.com/sports/football/roster/coaches/jason-casey/1183",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Hartwick College",
+    "level": "NCAA D-III",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Linebackers Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

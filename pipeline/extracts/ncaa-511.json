@@ -1,0 +1,584 @@
+[
+ {
+  "name": "Bill Russell",
+  "program_id": "ncaa-511",
+  "current_title": "Head Coach",
+  "bio_url": "https://norwichathletics.com/sports/football/roster/coaches/bill-russell/739",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Mount Ida College",
+  "stints": [
+   {
+    "org": "Norwich University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "enters his third season as the head coach of the Norwich University football program in 2026."
+   },
+   {
+    "org": "Norwich University",
+    "level": "NCAA D-III",
+    "role": "Associate Head Coach / Special Teams Coordinator / Inside Linebackers",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Before his promotion, he spent 16 seasons on the Cadet sideline, including 10 years as Associate Head Coach."
+   },
+   {
+    "org": "Mount Ida College",
+    "level": "NCAA D-III",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Russell began his Norwich tenure in 2008 after starting his coaching career at his alma mater, Mount Ida College."
+   },
+   {
+    "org": "Mount Ida College",
+    "level": "NCAA D-III",
+    "role": "Player (team captain senior year)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2004,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He graduated in 2005 with a degree in Child Development and was a team captain his senior year."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ryan Heasley",
+  "program_id": "ncaa-511",
+  "current_title": "Assistant Head Coach for Offense / Offensive Coordinator / Offensive Line Coach",
+  "bio_url": "https://norwichathletics.com/sports/football/roster/coaches/ryan-heasley/740",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Bethany College",
+  "stints": [
+   {
+    "org": "Norwich University",
+    "level": "NCAA D-III",
+    "role": "Assistant Head Coach for Offense / Offensive Coordinator / Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ryan Heasley joined the Norwich Football coaching staff ahead of the 2026 seaspn."
+   },
+   {
+    "org": "St. John Fisher University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Heasley most recently served as Offensive Coordinator/Offensive Line Coach at St. John Fisher University from 2022 to 25."
+   },
+   {
+    "org": "State University of New York at Cortland",
+    "level": "NCAA D-III",
+    "role": "Offensive staff",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Before St. John Fisher, Heasley spent three seasons at SUNY Cortland (2019-22)"
+   },
+   {
+    "org": "Ithaca College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Heasley also brings previous offensive coordinator experience from Ithaca College"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Keith Emery",
+  "program_id": "ncaa-511",
+  "current_title": "Assistant Head Coach for Defense / Defensive Coordinator / Inside Linebackers Coach",
+  "bio_url": "https://norwichathletics.com/sports/football/roster/coaches/keith-emery/741",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Dickinson College",
+  "stints": [
+   {
+    "org": "Norwich University",
+    "level": "NCAA D-III",
+    "role": "Assistant Head Coach for Defense / Defensive Coordinator / Inside Linebackers Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "enters his first season as the Defensive Coordinator and Linebackers Coach for the Norwich University football program in 2026."
+   },
+   {
+    "org": "Charlotte Catholic High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "most recently serving as the head football coach at Charlotte Catholic High School in Charlotte, N.C."
+   },
+   {
+    "org": "The University of North Carolina at Charlotte",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Analyst / Director of High School Relations",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Emery served as offensive analyst and director of high school relations at the University of North Carolina at Charlotte"
+   },
+   {
+    "org": "Presbyterian College",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach (defensive line)",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He also spent the 2022 season as an assistant coach at Presbyterian College, working with the defensive line"
+   },
+   {
+    "org": "Providence Day School",
+    "level": "high school",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "At Providence Day, he coached linebackers for the 2019 NCISAA Division II championship team."
+   },
+   {
+    "org": "Stafford High School",
+    "level": "high school",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1994,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "His early coordinator work included leading a Stafford High School defense that helped the program to an 8-2 record"
+   },
+   {
+    "org": "Western New England University",
+    "level": "NCAA D-III",
+    "role": "Head Coach (also defensive / offensive / special teams coordinator at times)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "including a highly successful 13-year run as head coach at Western New England University"
+   },
+   {
+    "org": "Johns Hopkins University",
+    "level": "NCAA D-III",
+    "role": "Associate Head Coach / Defensive Coordinator / Linebackers / Recruiting Coordinator / Special Teams Coordinator / Defensive Line / Strength and Conditioning",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Emery spent seven seasons as an assistant coach at Johns Hopkins University, including time as associate head coach, defensive coordinator"
+   },
+   {
+    "org": "Kenyon College",
+    "level": "NCAA D-III",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "His coaching career also includes stops at Kenyon College, Enfield High School, Stafford High School, Providence Day School"
+   },
+   {
+    "org": "Enfield High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "His coaching career also includes stops at Kenyon College, Enfield High School"
+   },
+   {
+    "org": "Myers Park High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Stafford High School, Providence Day School, and Myers Park High School"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jackson Latimer",
+  "program_id": "ncaa-511",
+  "current_title": "Wide Receivers Coach / Recruiting Coordinator",
+  "bio_url": "https://norwichathletics.com/sports/football/roster/coaches/jackson-latimer/742",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Saint Anselm College",
+  "stints": [
+   {
+    "org": "Norwich University",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach / Recruiting Coordinator (hired as Quarterbacks Coach / Pass Game Coordinator)",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Quarterbacks Coach and Pass Game Coordinator ahead of the 2025 season"
+   },
+   {
+    "org": "Lake Erie College",
+    "level": "NCAA D-II",
+    "role": "Tight Ends Coach / Running Backs Coach / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "where he began as the Tight Ends Coach before being promoted to Running Backs Coach and Recruiting Coordinator"
+   },
+   {
+    "org": "Endicott College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Latimer spent the 2023 season at Endicott College as the Wide Receivers Coach"
+   },
+   {
+    "org": "Massachusetts Maritime Academy",
+    "level": "NCAA D-III",
+    "role": "Pass Game Coordinator / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Latimer also served on staff at Massachusetts Maritime Academy from 2021 to 2023. He coached the wide receivers both seasons"
+   },
+   {
+    "org": "Massachusetts Maritime Academy",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Latimer also served on staff at Massachusetts Maritime Academy from 2021 to 2023. He coached the wide receivers both seasons"
+   },
+   {
+    "org": "Saint Anselm College",
+    "level": "NCAA D-II",
+    "role": "Tight End",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2020,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A 2021 graduate of Saint Anselm College, Latimer was a four-year member of the Hawks football team, playing tight end."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "J.T. Hiscoe",
+  "program_id": "ncaa-511",
+  "current_title": "Quarterbacks Coach",
+  "bio_url": "https://norwichathletics.com/sports/football/roster/coaches/j-t-hiscoe/743",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Norwich University",
+    "level": "NCAA D-III",
+    "role": "Quarterbacks Coach (hired as Wide Receivers Coach)",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Norwich University football welcomes J.T. Hiscoe as the program\u2019s Wide Receivers Coach ahead of the 2025 season"
+   },
+   {
+    "org": "Franklin Pierce University",
+    "level": "NCAA D-II",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hiscoe most recently spent three seasons (2022\u20132025) as the Wide Receivers Coach at Franklin Pierce University"
+   },
+   {
+    "org": "Milford Academy",
+    "level": "high school",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hiscoe served as the Offensive Coordinator at Milford Academy (N.Y.) in 2021"
+   },
+   {
+    "org": "American International College",
+    "level": "NCAA D-II",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Hiscoe played both Division II football and baseball at American International College, serving as a quarterback for the football team"
+   },
+   {
+    "org": "American International College",
+    "level": "NCAA D-II",
+    "role": "Pitcher",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "serving as a quarterback for the football team and a pitcher for the baseball program"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "John Rhoades",
+  "program_id": "ncaa-511",
+  "current_title": "Defensive Line Coach / Co-Special Teams Coordinator",
+  "bio_url": "https://norwichathletics.com/sports/football/roster/coaches/john-rhoades/744",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Norwich University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach / Co-Special Teams Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Line Coach / Co-Special Teams Coordinator"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Aaron Alvarez",
+  "program_id": "ncaa-511",
+  "current_title": "Defensive Backs Coach / Co-Special Teams Coordinator",
+  "bio_url": "https://norwichathletics.com/sports/football/roster/coaches/aaron-alvarez/745",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Norwich University",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach / Co-Special Teams Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Backs Coach / Co-Special Teams Coordinator"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "RJ Malson",
+  "program_id": "ncaa-511",
+  "current_title": "Specialists Coach",
+  "bio_url": "https://norwichathletics.com/sports/football/roster/coaches/rj-malson/746",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Thiel College",
+  "stints": [
+   {
+    "org": "Norwich University",
+    "level": "NCAA D-III",
+    "role": "Specialists Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "having recently added recruiting coordinator and video coordinator responsibilities after joining the coaching staff in August of 2020"
+   },
+   {
+    "org": "Western New England University",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he was hired full-time as the team\u2019s special teams coordinator and defensive line coach"
+   },
+   {
+    "org": "Western New England University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant (defensive line)",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In his first two years in the role of graduate assistant, he reviewed game film and statistical reports"
+   },
+   {
+    "org": "Millikin University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Malson gained traction as a defensive line coach at Milliken University in 2016"
+   },
+   {
+    "org": "Thiel College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (defensive line)",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "began coaching at his alma mater, Thiel College, as an assistant coach for the defensive line during the 2015 season"
+   },
+   {
+    "org": "Thiel College",
+    "level": "NCAA D-III",
+    "role": "Defensive End",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "In his final season with the Tomcats as an athlete, Malson posted 52 tackles"
+   },
+   {
+    "org": "Thiel College",
+    "level": "NCAA D-III",
+    "role": "Shot Put",
+    "sport": "track and field",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "winning the Presidents\u2019 Athletic Conference indoor track and field championship in the shot put"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Eli LeBlanc",
+  "program_id": "ncaa-511",
+  "current_title": "Graduate Assistant Coach (Defense) / Outside Linebackers",
+  "bio_url": "https://norwichathletics.com/sports/football/roster/coaches/eli-leblanc/747",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Norwich University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant Coach (Defense) / Outside Linebackers",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "as a defensive graduate assistant working with the outside linebackers ahead of the 2025 campaign"
+   },
+   {
+    "org": "Norwich University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He went on to appear in 37 collegiate games with the Cadets"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Alex Benitez",
+  "program_id": "ncaa-511",
+  "current_title": "Graduate Assistant Coach (Offense) / Running Backs",
+  "bio_url": "https://norwichathletics.com/sports/football/roster/coaches/alex-benitez/748",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Norwich University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant Coach (Offense) / Running Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Graduate Assistant Coach (Offense) / Running Backs"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

@@ -1,0 +1,860 @@
+[
+ {
+  "name": "Johnny Cox",
+  "program_id": "ncaa-1083",
+  "current_title": "Head Football Coach – Wide Receivers",
+  "bio_url": "https://goskyhawks.com/sports/football/roster/coaches/johnny-cox/1025",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Fort Lewis College",
+  "stints": [
+   {
+    "org": "Fort Lewis College",
+    "level": "NCAA D-II",
+    "role": "wide receiver",
+    "sport": "football",
+    "start_year": 1990,
+    "end_year": 1993,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Cox was a four-year star for FLC at the wide receiver position from 1990-93"
+   },
+   {
+    "org": "Green Bay Packers",
+    "level": "pro/semi-pro",
+    "role": "training camp invitee",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1994,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "invited to training camp with the Green Bay Packers in 1994"
+   },
+   {
+    "org": "Orlando Predators (Arena Football League)",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1995,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "played one season with the Orlando Predators of the Arena Football League in 1995"
+   },
+   {
+    "org": "Fort Lewis College",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach (Defensive Backs)",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1994,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Fort Lewis, Assistant Coach (Defensive Backs)"
+   },
+   {
+    "org": "Overland High School (Colo.)",
+    "level": "high school",
+    "role": "Assistant Coach (Wide Receivers/Defensive Backs)",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1995,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Overland High School (Colo.), Assistant Coach (Wide Receivers/Defensive Backs)"
+   },
+   {
+    "org": "North Dakota State University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant (Wide Receivers/Running Backs)",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 1996,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "North Dakota State, Graduate Assistant (Wide Receivers/Running Backs)"
+   },
+   {
+    "org": "University of Texas at Austin",
+    "level": "NCAA D-I FBS",
+    "role": "graduate assistant",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as a graduate assistant at the University of Texas from 1997-99"
+   },
+   {
+    "org": "Fort Lewis College",
+    "level": "NCAA D-II",
+    "role": "offensive coordinator",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Cox returned to FLC to serve as the offensive coordinator in 1999"
+   },
+   {
+    "org": "Fort Lewis College",
+    "level": "NCAA D-II",
+    "role": "interim head coach",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "interim head coach in 2000"
+   },
+   {
+    "org": "North Dakota State University",
+    "level": "unknown",
+    "role": "assistant coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Following a four-year stint as an assistant coach at North Dakota State"
+   },
+   {
+    "org": "Rex Putnam High School",
+    "level": "high school",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Cox served four seasons (2000-03) as head coach at Rex Putnam High School"
+   },
+   {
+    "org": "College of the Holy Cross",
+    "level": "NCAA D-I FCS",
+    "role": "special teams coordinator and wide receivers coach",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "special teams coordinator and wide receivers coach at Holy Cross for the 2007 season"
+   },
+   {
+    "org": "Tampa Bay Buccaneers",
+    "level": "pro/semi-pro",
+    "role": "defensive quality control",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "defensive staff (quality control) with the Tampa Bay Buccaneers for the 2008 season"
+   },
+   {
+    "org": "Jacksonville Jaguars",
+    "level": "pro/semi-pro",
+    "role": "wide receivers and offensive quality control coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "wide receivers and offensive quality control coach for the Jacksonville Jaguars"
+   },
+   {
+    "org": "North Carolina A&T State University",
+    "level": "NCAA D-I FCS",
+    "role": "wide receivers coach and recruiting coordinator",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Following a two-year stop at North Carolina A&T as the wide receivers coach and recruiting coordinator"
+   },
+   {
+    "org": "University of North Carolina at Pembroke",
+    "level": "NCAA D-II",
+    "role": "offensive coordinator; associate head coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Cox began his time at UNC Pembroke in 2014 as the offensive coordinator"
+   },
+   {
+    "org": "Fort Lewis College",
+    "level": "NCAA D-II",
+    "role": "Head Football Coach – Wide Receivers",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Cox returned to Durango on Jan. 10, 2022"
+   }
+  ],
+  "notes": "Coaching-experience table truncated; Overland 1995-96 and NDSU 1996-97 mapped to fall years. Bio timeline inconsistent: prose 'four-year stint as an assistant at North Dakota State' (years unknown, separate stint kept with null years) and Rex Putnam 2000-03 overlaps FLC interim HC 2000. UNCP end year derived from eight seasons. MS Kinesiology Texas 2000. FLC Hall of Fame 1999."
+ },
+ {
+  "name": "John Grinde",
+  "program_id": "ncaa-1083",
+  "current_title": "Assistant Football Coach – Offensive Coordinator & Offensive Line",
+  "bio_url": "https://goskyhawks.com/sports/football/roster/coaches/john-grinde/1026",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Central Missouri",
+  "stints": [
+   {
+    "org": "University of Central Missouri",
+    "level": "NCAA D-II",
+    "role": "wide receiver",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "competing in the NCAA DII playoffs as a wide receiver at the University of Central Missouri"
+   },
+   {
+    "org": "University of Central Missouri",
+    "level": "NCAA D-II",
+    "role": "graduate assistant (offensive line, tight ends, running backs)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "As a graduate assistant at the University of Central Missouri, where he helped coach the offensive line"
+   },
+   {
+    "org": "University of North Carolina at Pembroke",
+    "level": "NCAA D-II",
+    "role": "assistant coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "from their time together at UNC Pembroke (2016-2020)"
+   },
+   {
+    "org": "Hastings College",
+    "level": "NAIA",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "after spending two seasons as the Offensive Coordinator at Hastings College"
+   },
+   {
+    "org": "Fort Lewis College",
+    "level": "NCAA D-II",
+    "role": "Offensive Coordinator & Offensive Line",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Grinde joined the Skyhawks in 2022"
+   }
+  ],
+  "notes": "Hastings years derived from two seasons before 2022 (overlaps stated UNCP 2016-2020). MS Kinesiology UCM 2015."
+ },
+ {
+  "name": "Spencer Brown",
+  "program_id": "ncaa-1083",
+  "current_title": "Assistant Football Coach – Defensive Coordinator & Linebackers",
+  "bio_url": "https://goskyhawks.com/sports/football/roster/coaches/spencer-brown/1027",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Southern Methodist University",
+  "stints": [
+   {
+    "org": "University of North Texas",
+    "level": "NCAA D-I FBS",
+    "role": "graduate assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "while serving as a graduate assistant for the football team"
+   },
+   {
+    "org": "University of South Dakota",
+    "level": "NCAA D-I FCS",
+    "role": "Linebackers Coach and Video Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "at The University of South Dakota as a Linebackers Coach and Video Coordinator"
+   },
+   {
+    "org": "North Carolina State University",
+    "level": "NCAA D-I FBS",
+    "role": "Senior Defensive Analyst",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "North Carolina State University as Senior Defensive Analyst"
+   },
+   {
+    "org": "Southern Illinois University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Run Game Coordinator and Linebackers Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spending three years at Southern Illinois University as the Defensive Run Game Coordinator and Linebackers Coach"
+   },
+   {
+    "org": "Fort Lewis College",
+    "level": "NCAA D-II",
+    "role": "Defensive Coordinator & Linebackers",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Brown joined the Skyhawks in 2022"
+   }
+  ],
+  "notes": "Southern Illinois years derived from three years before 2022 (2019 mentioned). BS SMU 2010; MBA North Texas."
+ },
+ {
+  "name": "Emmanuel Jordan Bible",
+  "program_id": "ncaa-1083",
+  "current_title": "Assistant Football Coach – Special Teams Coordinator & Defensive Backs",
+  "bio_url": "https://goskyhawks.com/sports/football/roster/coaches/emmanuel-jordan-bible/1024",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Northern Colorado",
+  "stints": [
+   {
+    "org": "Cherokee Trail High School",
+    "level": "high school",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Bible starred at Cherokee Trail High School"
+   },
+   {
+    "org": "University of Northern Colorado",
+    "level": "NCAA D-I FCS",
+    "role": "safety",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2012,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "playing NCAA Division I football at the University of Northern Colorado from 2008-2012"
+   },
+   {
+    "org": "Augustana College",
+    "level": "unknown",
+    "role": "graduate assistant",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Augustana College as a graduate assistant from 2014-15"
+   },
+   {
+    "org": "Western New England University",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "one season as the Defensive Backs Coach at Western New England University in 2015"
+   },
+   {
+    "org": "Vista Peak Prep",
+    "level": "high school",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "after five seasons as the Defensive Coordinator at Vista Peak Prep in Aurora, Colorado"
+   },
+   {
+    "org": "Fort Lewis College",
+    "level": "NCAA D-II",
+    "role": "assistant coach; Special Teams Coordinator & Defensive Backs",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Bible came to Durango in 2021"
+   }
+  ],
+  "notes": "Vista Peak years derived from five seasons before 2021. Augustana College not specified (IL vs SD). Master's in Sports Psychology from University of Denver."
+ },
+ {
+  "name": "Josh Jones",
+  "program_id": "ncaa-1083",
+  "current_title": "Assistant Football Coach – Quarterbacks",
+  "bio_url": "https://goskyhawks.com/sports/football/roster/coaches/josh-jones/1029",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of North Carolina at Pembroke",
+    "level": "NCAA D-II",
+    "role": "quarterback",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Jones had a record-breaking five-year career with the Braves at the University of North Carolina at Pembroke"
+   },
+   {
+    "org": "Winnipeg Blue Bombers (CFL)",
+    "level": "pro/semi-pro",
+    "role": "player (quarterback)",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "after being released by the Winnipeg Blue Bombers of the Canadian Football League"
+   },
+   {
+    "org": "Fort Lewis College",
+    "level": "NCAA D-II",
+    "role": "Quarterbacks",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jones embarks on his first season with the Skyhawks in the fall of 2023"
+   }
+  ],
+  "notes": "UNCP playing years derived from five-year career ending before 2023 NFL Draft. Degree not stated."
+ },
+ {
+  "name": "Justin MacArthur",
+  "program_id": "ncaa-1083",
+  "current_title": "Assistant Football Coach – Recruiting Coordinator & Defensive Line",
+  "bio_url": "https://goskyhawks.com/sports/football/roster/coaches/justin-macarthur/1032",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Wisconsin-Milwaukee",
+  "stints": [
+   {
+    "org": "University of Wisconsin-Milwaukee (club football, NCFA)",
+    "level": "other",
+    "role": "defensive line coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "MacArthur coached the defensive line for the Panthers National Club Football Association team"
+   },
+   {
+    "org": "University of La Verne",
+    "level": "NCAA D-III",
+    "role": "defensive lineman; team captain",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "anchoring the defensive line as both a player from 2022-24"
+   },
+   {
+    "org": "University of La Verne",
+    "level": "NCAA D-III",
+    "role": "defensive line coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "as a coach from 2024-25"
+   },
+   {
+    "org": "Fort Lewis College",
+    "level": "NCAA D-II",
+    "role": "Recruiting Coordinator & Defensive Line",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Justin MacArthur enters his first season with the Skyhawks in 2025"
+   }
+  ],
+  "notes": "Non-sports: US Marine Corps infantry (corporal, squad leader); project management consultant/data analyst for Fortune 500 company. BBA UW-Milwaukee 2019; MBA La Verne 2024."
+ },
+ {
+  "name": "Adam Wattenbarger",
+  "program_id": "ncaa-1083",
+  "current_title": "Assistant Football Coach – Runnings Backs & Tight Ends",
+  "bio_url": "https://goskyhawks.com/sports/football/roster/coaches/adam-wattenbarger/1086",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Alderson Broaddus University",
+  "stints": [
+   {
+    "org": "Alderson Broaddus University",
+    "level": "NCAA D-II",
+    "role": "running backs and tight ends coach, wide receivers coach, recruiting and video coordinator, quarterbacks coach and assistant pass-game coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He got his start in coaching with the Battlers at now-closed Alderson Broaddus University"
+   },
+   {
+    "org": "University of North Carolina at Pembroke",
+    "level": "NCAA D-II",
+    "role": "offensive graduate assistant",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "offensive graduate assistant under Cox's offense at the University of North Carolina at Pembroke in the fall of 2020"
+   },
+   {
+    "org": "Manchester University",
+    "level": "NCAA D-III",
+    "role": "co-offensive coordinator and quarterbacks coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Wattenbarger spent two seasons as the co-offensive coordinator and quarterbacks coach for the Spartans at Manchester University"
+   },
+   {
+    "org": "Methodist University",
+    "level": "NCAA D-III",
+    "role": "pass game coordinator, recruiting coordinator, quarterbacks coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "following just over two seasons with the Monarchs at Methodist University"
+   },
+   {
+    "org": "Fort Lewis College",
+    "level": "NCAA D-II",
+    "role": "Runnings Backs & Tight Ends",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Wattenbarger will embark on his first season coaching for the Skyhawks in the fall of 2026"
+   }
+  ],
+  "notes": "Exact years for Alderson Broaddus, Manchester (two seasons) and Methodist (just over two seasons) not given. BS Alderson Broaddus 2016; master's UNC Pembroke."
+ },
+ {
+  "name": "Holden Hill",
+  "program_id": "ncaa-1083",
+  "current_title": "Director of Football Operations",
+  "bio_url": "https://goskyhawks.com/sports/football/roster/coaches/holden-hill/1033",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Northern Colorado",
+  "stints": [
+   {
+    "org": "University of Northern Colorado",
+    "level": "NCAA D-I FCS",
+    "role": "football operations assistant",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hill began his career in athletics with UNC from 2023-24"
+   },
+   {
+    "org": "Colorado Rockies",
+    "level": "pro/semi-pro",
+    "role": "assistant groundskeeper",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "a short stint as an assistant groundskeeper for the Colorado Rockies professional baseball team"
+   },
+   {
+    "org": "Fort Lewis College",
+    "level": "NCAA D-II",
+    "role": "Director of Football Operations",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "embark on his first season with Skyhawks football in the fall of 2025"
+   }
+  ],
+  "notes": "Bio says 'Hold Hill' (typo). UNC years given as 2023-24 alongside 'two seasons'. Highlands Ranch HS 2021 graduate."
+ },
+ {
+  "name": "Todd Patridge",
+  "program_id": "ncaa-1083",
+  "current_title": "Defensive Analyst",
+  "bio_url": "https://goskyhawks.com/sports/football/roster/coaches/todd-patridge/1087",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Bartlett High School",
+    "level": "high school",
+    "role": "defensive coordinator/linebackers coach",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Patridge began his coaching career in 2007 as the defensive coordinator/linebackers coach at Bartlett High School"
+   },
+   {
+    "org": "Leyden Lions",
+    "level": "pro/semi-pro",
+    "role": "running backs coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2014, he accepted the role of running backs coach for the Leyden Lions"
+   },
+   {
+    "org": "Loyola University Chicago (club football)",
+    "level": "other",
+    "role": "quarterbacks coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "quarterbacks coach for the club program at Loyola University of Chicago"
+   },
+   {
+    "org": "College of DuPage",
+    "level": "NJCAA/JUCO",
+    "role": "assistant defensive coach (middle linebackers)",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2017, Patridge served as the assistant defensive coach for middle linebackers at College of DuPage"
+   },
+   {
+    "org": "Loyola University Chicago (club football)",
+    "level": "other",
+    "role": "offensive coordinator and quarterbacks coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "back to Loyola Chicago in 2018, where he accepted the position of offensive coordinator"
+   },
+   {
+    "org": "University of Wisconsin-Milwaukee (club football)",
+    "level": "other",
+    "role": "head coach/defensive coordinator",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent three seasons (2019-2021) as the head coach/defensive coordinator for the club team"
+   },
+   {
+    "org": "Wisconsin Hitmen",
+    "level": "pro/semi-pro",
+    "role": "assistant defensive coach (linebackers)",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2020, Patridge moved back to the semi-professional ranks with the Wisconsin Hitmen"
+   },
+   {
+    "org": "Racine Raiders",
+    "level": "pro/semi-pro",
+    "role": "assistant defensive coach (linebackers)",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he served in the same role for the Racine Raiders in 2021"
+   },
+   {
+    "org": "Wheaton North High School",
+    "level": "high school",
+    "role": "defensive line and linebackers coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Wheaton North High School (2022)"
+   },
+   {
+    "org": "Metea Valley High School",
+    "level": "high school",
+    "role": "defensive line and linebackers coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Metea Valley High School (2023)"
+   },
+   {
+    "org": "Hope Academy Chicago",
+    "level": "high school",
+    "role": "defensive line and linebackers coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hope Academy Chicago (2024)"
+   },
+   {
+    "org": "Judson University",
+    "level": "NAIA",
+    "role": "linebackers coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent the 2025 spring season as an assistant football coach at Judson University (NAIA)"
+   },
+   {
+    "org": "University of St. Francis (Illinois)",
+    "level": "NAIA",
+    "role": "defensive line coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Patridge spent the 2025 season with the Fighting Saints at the University of St. Francis"
+   },
+   {
+    "org": "Fort Lewis College",
+    "level": "NCAA D-II",
+    "role": "Defensive Analyst",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Skyhawks football team as a defensive analyst ahead of the fall 2026 campaign"
+   }
+  ],
+  "notes": "Education not stated. Bartlett HS and first Loyola club stint end years not given."
+ },
+ {
+  "name": "Thomas Bearden",
+  "program_id": "ncaa-1083",
+  "current_title": "Student Volunteer Assistant Coach – Offensive Line",
+  "bio_url": "https://goskyhawks.com/sports/football/roster/coaches/thomas-bearden/1088",
+  "exclude": true,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Bishop High School (Texas)",
+    "level": "high school",
+    "role": "lineman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "All-District Lineman of the Year at Bishop High School in Bishop, Texas"
+   },
+   {
+    "org": "Fort Lewis College",
+    "level": "NCAA D-II",
+    "role": "center",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2025,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "The former starting center for Fort Lewis (2022-25)"
+   },
+   {
+    "org": "Fort Lewis College",
+    "level": "NCAA D-II",
+    "role": "Student Volunteer Assistant Coach – Offensive Line",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "student volunteer assistant for the Skyhawks football team in the fall of 2026"
+   }
+  ],
+  "notes": "Student volunteer assistant; excluded as student staff."
+ },
+ {
+  "name": "Wyatt Harvey",
+  "program_id": "ncaa-1083",
+  "current_title": "Student Volunteer Assistant Coach – Defensive Line",
+  "bio_url": "https://goskyhawks.com/sports/football/roster/coaches/wyatt-harvey/1099",
+  "exclude": true,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Fort Lewis College",
+    "level": "NCAA D-II",
+    "role": "Student Volunteer Assistant Coach – Defensive Line",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "first season as a student volunteer coach on the defensive line"
+   }
+  ],
+  "notes": "Student volunteer coach; excluded as student staff."
+ }
+]

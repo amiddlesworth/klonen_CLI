@@ -1,0 +1,654 @@
+[
+ {
+  "name": "Gary Fasching",
+  "program_id": "ncaa-602",
+  "current_title": "Head Coach",
+  "bio_url": "https://gojohnnies.com/sports/football/roster/coaches/gary-fasching/1169",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Saint John's University (Minnesota)",
+  "stints": [
+   {
+    "org": "Saint John's University (Minnesota)",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Fasching is in his 14th season as head football coach at Saint John's in 2026"
+   },
+   {
+    "org": "Saint John's University (Minnesota)",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Recruiting Coordinator / Defensive Line",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "after serving 17 seasons as an assistant football coach and recruiting coordinator at SJU"
+   },
+   {
+    "org": "St. Cloud Cathedral High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 1986,
+    "end_year": 1995,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Fasching served as the head football coach at St. Cloud Cathedral High School from 1986-95"
+   },
+   {
+    "org": "Saint John's University (Minnesota)",
+    "level": "NCAA D-III",
+    "role": "Linebacker (three-year starter)",
+    "sport": "football",
+    "start_year": 1977,
+    "end_year": 1980,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "A three-year starter for the Johnnies at linebacker (1977-78, 1980-81)"
+   },
+   {
+    "org": "Saint John's University (Minnesota)",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (throwers)",
+    "sport": "track and field",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "coached the SJU throwers as an assistant with the track and field team"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Damien Dumonceaux",
+  "program_id": "ncaa-602",
+  "current_title": "Assistant Head Coach / Recruiting Coordinator / Defensive Line",
+  "bio_url": "https://gojohnnies.com/sports/football/roster/coaches/damien-dumonceaux/1171",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Saint John's University (Minnesota)",
+  "stints": [
+   {
+    "org": "Saint John's University (Minnesota)",
+    "level": "NCAA D-III",
+    "role": "Assistant Head Coach / Recruiting Coordinator / Defensive Line",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Dumonceaux is in his 21st season on the coaching staff in 2026"
+   },
+   {
+    "org": "Saint John's University (Minnesota)",
+    "level": "NCAA D-III",
+    "role": "Throwers Coach",
+    "sport": "track and field",
+    "start_year": 2006,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He coached the Johnnies' throwers for 10 seasons from 2006-15."
+   },
+   {
+    "org": "Saint John's University (Minnesota)",
+    "level": "NCAA D-III",
+    "role": "Nose Tackle (three-year starter)",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2005,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "A member of the Johnnies' 2003 national championship team and a three-year starter (2003-05) at nose tackle"
+   },
+   {
+    "org": "Saint John's University (Minnesota)",
+    "level": "NCAA D-III",
+    "role": "Shot Put",
+    "sport": "track and field",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "As a track and field student-athlete, Dumonceaux was a five-time All-MIAC (top three) honoree in the shot put"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Kole Heckendorf",
+  "program_id": "ncaa-602",
+  "current_title": "Offensive Coordinator / Receivers",
+  "bio_url": "https://gojohnnies.com/sports/football/roster/coaches/kole-heckendorf/1172",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "North Dakota State University",
+  "stints": [
+   {
+    "org": "Saint John's University (Minnesota)",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Receivers",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Heckendorf is in his ninth season as the Johnnies' offensive coordinator and 14th season on the offensive staff in 2026."
+   },
+   {
+    "org": "Green Bay Packers",
+    "level": "pro/semi-pro",
+    "role": "Wide Receiver (undrafted free agent)",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He signed with the Green Bay Packers as an undrafted free agent in 2009"
+   },
+   {
+    "org": "North Dakota State University",
+    "level": "NCAA D-I FBS",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2008,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Heckendorf accepted a scholarship to FCS (formerly Division I-AA) North Dakota State and ended a four-year collegiate career (2005-08)"
+   },
+   {
+    "org": "Indianapolis Colts",
+    "level": "pro/semi-pro",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "later joined four other National Football League organizations: the Detroit Lions, Seattle Seahawks, San Diego Chargers and Indianapolis Colts"
+   },
+   {
+    "org": "San Diego Chargers",
+    "level": "pro/semi-pro",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "later joined four other National Football League organizations: the Detroit Lions, Seattle Seahawks, San Diego Chargers and Indianapolis Colts"
+   },
+   {
+    "org": "Seattle Seahawks",
+    "level": "pro/semi-pro",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "later joined four other National Football League organizations: the Detroit Lions, Seattle Seahawks, San Diego Chargers and Indianapolis Colts"
+   },
+   {
+    "org": "Detroit Lions",
+    "level": "pro/semi-pro",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "later joined four other National Football League organizations: the Detroit Lions, Seattle Seahawks, San Diego Chargers and Indianapolis Colts"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "James Herberg",
+  "program_id": "ncaa-602",
+  "current_title": "Defensive Coordinator / Defensive Backs",
+  "bio_url": "https://gojohnnies.com/sports/football/roster/coaches/james-herberg/1182",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Gustavus Adolphus College",
+  "stints": [
+   {
+    "org": "Saint John's University (Minnesota)",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Defensive Backs",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "announced the promotion of Herberg to defensive coordinator on Feb. 2, 2026"
+   },
+   {
+    "org": "Saint John's University (Minnesota)",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "A defensive backs coach for the Johnnies in 2025"
+   },
+   {
+    "org": "Rocori High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "four more as head coach (2018-24)"
+   },
+   {
+    "org": "Rocori High School",
+    "level": "high school",
+    "role": "Defensive Assistant",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "four as a defensive assistant (2009-17)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Josh Bungum",
+  "program_id": "ncaa-602",
+  "current_title": "Quarterbacks",
+  "bio_url": "https://gojohnnies.com/sports/football/roster/coaches/josh-bungum/1173",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Saint John's University (Minnesota)",
+  "stints": [
+   {
+    "org": "Saint John's University (Minnesota)",
+    "level": "NCAA D-III",
+    "role": "Quarterbacks",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Josh Bungum is in his 11th season as an SJU assistant coach in 2026."
+   },
+   {
+    "org": "Cineplexx Blue Devils",
+    "level": "pro/semi-pro",
+    "role": "Player (Austrian Football League / CEFL)",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Bungum signed and played for the Cineplexx Blue Devils, a professional team in the Austrian Football League"
+   },
+   {
+    "org": "Saint John's University (Minnesota)",
+    "level": "NCAA D-III",
+    "role": "Wide Receiver / Returner",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2015,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A three-time All-MIAC second-team selection as a receiver, Bungum ended his career second in school history in receptions"
+   },
+   {
+    "org": "Saint John's University (Minnesota)",
+    "level": "NCAA D-III",
+    "role": "Assistant Baseball Coach",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He also serves as an assistant baseball coach for SJU in the spring."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Max Jackson",
+  "program_id": "ncaa-602",
+  "current_title": "Defensive Assistant / Diversity & Student Success",
+  "bio_url": "https://gojohnnies.com/sports/football/roster/coaches/max-jackson/1178",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Saint John's University (Minnesota)",
+  "stints": [
+   {
+    "org": "Saint John's University (Minnesota)",
+    "level": "NCAA D-III",
+    "role": "Defensive Assistant / Diversity & Student Success Officer",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Jackson is in his sixth season as a defensive assistant"
+   },
+   {
+    "org": "Saint John's University (Minnesota)",
+    "level": "NCAA D-III",
+    "role": "Safety",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Jackson was a two-time All-American safety for SJU"
+   },
+   {
+    "org": "Saint John's University (Minnesota)",
+    "level": "NCAA D-III",
+    "role": "Outfielder",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Jackson also started 170 consecutive games in the outfield for the SJU baseball team"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Isaiah Traufler",
+  "program_id": "ncaa-602",
+  "current_title": "Running Backs / Recruiting",
+  "bio_url": "https://gojohnnies.com/sports/football/roster/coaches/isaiah-traufler/1183",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Saint John's University (Minnesota)",
+  "stints": [
+   {
+    "org": "Saint John's University (Minnesota)",
+    "level": "NCAA D-III",
+    "role": "Running Backs / Recruiting",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Isaiah Traufler is in his second season as a tight ends and recruiting assistant for SJU in 2026."
+   },
+   {
+    "org": "University of Wisconsin-Madison",
+    "level": "NCAA D-I FBS",
+    "role": "Player Personnel and Recruiting Assistant",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spending the 2024 season as a player personnel and recruiting assistant at Division I (FBS) Wisconsin"
+   },
+   {
+    "org": "Saint John's University (Minnesota)",
+    "level": "NCAA D-III",
+    "role": "Tight End",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2023,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Traufler was a tight end for the Johnnies from 2020-24"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mike Magnuson",
+  "program_id": "ncaa-602",
+  "current_title": "Offensive Line",
+  "bio_url": "https://gojohnnies.com/sports/football/roster/coaches/mike-magnuson/1174",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Saint John's University (Minnesota)",
+  "stints": [
+   {
+    "org": "Saint John's University (Minnesota)",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Offensive Line",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Mike Magnuson '90 is in his 12th season as an assistant coach for SJU in 2026"
+   },
+   {
+    "org": "Cretin-Derham Hall High School",
+    "level": "high school",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He went on to coach the offensive line at Cretin-Derham Hall High School from 2010-15"
+   },
+   {
+    "org": "Saint John's University (Minnesota)",
+    "level": "NCAA D-III",
+    "role": "Offensive Lineman (three-year starter)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Magnuson was a three-year starter on the offensive line for the SJU football team"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ben Eli",
+  "program_id": "ncaa-602",
+  "current_title": "Offensive Line",
+  "bio_url": "https://gojohnnies.com/sports/football/roster/coaches/ben-eli/1175",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Saint John's University (Minnesota)",
+  "stints": [
+   {
+    "org": "Saint John's University (Minnesota)",
+    "level": "NCAA D-III",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Eli is in his 10th season as an assistant coach at SJU in 2026."
+   },
+   {
+    "org": "Saint John's University (Minnesota)",
+    "level": "NCAA D-III",
+    "role": "Center",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2016,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Eli transitioned from the defensive line to center in late August 2014 and started 35 consecutive games there."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Collin Franz",
+  "program_id": "ncaa-602",
+  "current_title": "Defensive Assistant / Defensive Line",
+  "bio_url": "https://gojohnnies.com/sports/football/roster/coaches/collin-franz/1179",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Saint John's University (Minnesota)",
+  "stints": [
+   {
+    "org": "Saint John's University (Minnesota)",
+    "level": "NCAA D-III",
+    "role": "Defensive Assistant / Defensive Line",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Franz is in his fifth season as an assistant coach for SJU in 2026."
+   },
+   {
+    "org": "Saint John's University (Minnesota)",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Franz started in all 12 games in his senior season"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Alexi Johnson",
+  "program_id": "ncaa-602",
+  "current_title": "Kickers",
+  "bio_url": "https://gojohnnies.com/sports/football/roster/coaches/alexi-johnson/1176",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Saint John's University (Minnesota)",
+  "stints": [
+   {
+    "org": "Saint John's University (Minnesota)",
+    "level": "NCAA D-III",
+    "role": "Volunteer Assistant Coach (kickers and punters)",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Johnson is in his ninth season as a volunteer assistant coach for the Johnnies in 2026."
+   },
+   {
+    "org": "Saint John's University (Minnesota)",
+    "level": "NCAA D-III",
+    "role": "Kicker",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2016,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Johnson was a four-year kicker for the Johnnies from 2013-16"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Alex Sais",
+  "program_id": "ncaa-602",
+  "current_title": "Linebackers",
+  "bio_url": "https://gojohnnies.com/sports/football/roster/coaches/alex-sais/1184",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Saint John's University (Minnesota)",
+  "stints": [
+   {
+    "org": "Saint John's University (Minnesota)",
+    "level": "NCAA D-III",
+    "role": "Linebackers",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "announced the addition of Alex Sais '20 as the Johnnies' new linebackers coach on Feb. 23, 2026."
+   },
+   {
+    "org": "Case Western Reserve University",
+    "level": "NCAA D-III",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent the last two seasons as Case Western Reserve's (Ohio) linebackers coach (2024-25)"
+   },
+   {
+    "org": "Saint John's University (Minnesota)",
+    "level": "NCAA D-III",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2019,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Sais finished second on the 2019 team, which reached the NCAA semifinals, in tackles"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tommy Auger",
+  "program_id": "ncaa-602",
+  "current_title": "Tight Ends",
+  "bio_url": "https://gojohnnies.com/sports/football/roster/coaches/tommy-auger/1186",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Saint John's University (Minnesota)",
+    "level": "NCAA D-III",
+    "role": "Tight Ends",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Tight Ends (First Season)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jamie Leither",
+  "program_id": "ncaa-602",
+  "current_title": "Linebackers",
+  "bio_url": "https://gojohnnies.com/sports/football/roster/coaches/jamie-leither/1187",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Saint John's University (Minnesota)",
+    "level": "NCAA D-III",
+    "role": "Linebackers",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Linebackers (First Season)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

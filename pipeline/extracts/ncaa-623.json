@@ -1,0 +1,453 @@
+[
+ {
+  "name": "Kevin Gilmartin",
+  "program_id": "ncaa-623",
+  "current_title": "Head Coach",
+  "bio_url": "https://salveathletics.com/sports/football/roster/coaches/kevin-gilmartin/1141",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Salve Regina University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Gilmartin now enters his 12th season at the helm of the Salve Regina football program"
+   },
+   {
+    "org": "Mount Ida College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Offensive Coordinator / Recruiting Coordinator / Quarterbacks / Running Backs)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Five seasons an assistant coach at Mount Ida College handling the responsibilities of offensive coordinator"
+   },
+   {
+    "org": "Hofstra University",
+    "level": "NCAA D-I",
+    "role": "Special Teams / Assistant Running Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Special teams/assistant running backs coach at Hofstra (Division I-AA)"
+   },
+   {
+    "org": "Hamilton College",
+    "level": "NCAA D-III",
+    "role": "Quarterbacks / Defensive Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Quarterbacks/defensive backs coach at Hamilton (Division III) for five years."
+   },
+   {
+    "org": "Nipmuc Regional High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spent two seasons at Nipmuc Regional High School where he became the school's all-time winningest head coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Drew Jacobs",
+  "program_id": "ncaa-623",
+  "current_title": "Assistant Coach / Defensive Coordinator / Linebackers",
+  "bio_url": "https://salveathletics.com/sports/football/roster/coaches/drew-jacobs/1150",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Middlebury College",
+  "stints": [
+   {
+    "org": "Salve Regina University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Drew Jacobs enters his first season as Salve Regina's Defensive Coordinator in 2026."
+   },
+   {
+    "org": "Harvard University",
+    "level": "NCAA D-I FCS",
+    "role": "Safeties Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Jacobs spent the past three years at Harvard University as the team's Safeties Coach."
+   },
+   {
+    "org": "Trinity College (Connecticut)",
+    "level": "NCAA D-III",
+    "role": "Cornerbacks Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Before arriving at Harvard, Jacobs was on staff at Trinity College, where he coached the team's cornerbacks."
+   },
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Quality Control Coach (Wide Receivers / Tight Ends)",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jacobs spent the 2020 season at Western Michigan University as an offensive quality control coach"
+   },
+   {
+    "org": "Minnesota Vikings",
+    "level": "pro/semi-pro",
+    "role": "Scouting Assistant",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2019, he transitioned to the Vikings as a scouting assistant"
+   },
+   {
+    "org": "Boston College",
+    "level": "NCAA D-I FBS",
+    "role": "Advance Scout / Recruiting Assistant",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2018, Jacobs was an advance scout and recruiting assistant for the Eagles in Chestnut Hill."
+   },
+   {
+    "org": "Cleveland Browns",
+    "level": "pro/semi-pro",
+    "role": "Game Charter (player personnel)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "working for the Cleveland Browns as a game charter, focusing on college games and players."
+   },
+   {
+    "org": "Middlebury College",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Jacobs, who played football at Middlebury College, graduated cum laude"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Brad Kelly",
+  "program_id": "ncaa-623",
+  "current_title": "Assistant Coach / Special Teams Coodrinator / Defensive Line",
+  "bio_url": "https://salveathletics.com/sports/football/roster/coaches/brad-kelly-15/1134",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Salve Regina University",
+  "stints": [
+   {
+    "org": "Salve Regina University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2025-Present: Salve Regina University (Defensive Line and Special Teams)"
+   },
+   {
+    "org": "Salve Regina University",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs / Special Teams",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023-2024: Salve Regina University (Defensive Backs and Special Teams)"
+   },
+   {
+    "org": "Portsmouth High School",
+    "level": "high school",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022: Portsmouth High School (Offensive Coordinator)"
+   },
+   {
+    "org": "Assumption University",
+    "level": "NCAA D-II",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2021: Assumption University: (Wide Receivers Coach)"
+   },
+   {
+    "org": "Portsmouth High School",
+    "level": "high school",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2019-2021: Portsmouth High School (Offensive Coordinator)"
+   },
+   {
+    "org": "Salve Regina University",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers / Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018: Salve Regina University (Wide Receivers and Tight Ends Coach)"
+   },
+   {
+    "org": "Portsmouth High School",
+    "level": "high school",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016-2017: Portsmouth High School (Wide Receivers Coach)"
+   },
+   {
+    "org": "Salve Regina University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Kelly played football at Salve Regina where he earned New England Football Conference Academic All-Conference honors in 2015."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tommy Ohlson",
+  "program_id": "ncaa-623",
+  "current_title": "Assistant Coach / Wide Receivers",
+  "bio_url": "https://salveathletics.com/sports/football/roster/coaches/tommy-ohlson-25/1138",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Salve Regina University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Wide Receivers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach | Wide Receivers"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Zachary Yates",
+  "program_id": "ncaa-623",
+  "current_title": "Assistant Coach / Offensive Line",
+  "bio_url": "https://salveathletics.com/sports/football/roster/coaches/zachary-yates/1151",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Salve Regina University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Offensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach | Offensive Line"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Daniel McGonagle",
+  "program_id": "ncaa-623",
+  "current_title": "Assistant Coach / Defensive Backs",
+  "bio_url": "https://salveathletics.com/sports/football/roster/coaches/daniel-mcgonagle/1152",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Salve Regina University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Defensive Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach | Defensive Backs"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Brett Deegan",
+  "program_id": "ncaa-623",
+  "current_title": "Assistant Coach / Defensive Backs",
+  "bio_url": "https://salveathletics.com/sports/football/roster/coaches/brett-deegan/1153",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Salve Regina University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Defensive Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach | Defensive Backs"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Andrew Doody",
+  "program_id": "ncaa-623",
+  "current_title": "Assistant Coach / Tight Ends",
+  "bio_url": "https://salveathletics.com/sports/football/roster/coaches/andrew-doody/1154",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Salve Regina University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Tight Ends",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach | Tight Ends"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Cole Wanzer",
+  "program_id": "ncaa-623",
+  "current_title": "Assistant Coach / Offensive Line",
+  "bio_url": "https://salveathletics.com/sports/football/roster/coaches/cole-wanzer/1155",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Salve Regina University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Offensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach | Offensive Line"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Nikolas Iovieno",
+  "program_id": "ncaa-623",
+  "current_title": "Assistant Coach / Quarterbacks",
+  "bio_url": "https://salveathletics.com/sports/football/roster/coaches/nikolas-iovieno/1156",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Salve Regina University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Quarterbacks",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach | Quarterbacks"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Vaughn Randle",
+  "program_id": "ncaa-623",
+  "current_title": "Assistant Coach / Offensive Analyst",
+  "bio_url": "https://salveathletics.com/sports/football/roster/coaches/vaughn-randle/1157",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Salve Regina University",
+    "level": "NCAA D-III",
+    "role": "Offensive Analyst",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach | Offensive Analyst"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

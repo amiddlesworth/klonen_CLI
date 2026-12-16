@@ -1,0 +1,541 @@
+[
+ {
+  "name": "Don Beebe",
+  "program_id": "ncaa-42",
+  "current_title": "Head Coach (Offensive Coordinator)",
+  "bio_url": "https://athletics.aurora.edu/sports/football/roster/coaches/don-beebe/2144",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Chadron State College",
+  "stints": [
+   {
+    "org": "Aurora University",
+    "level": "NCAA D-III",
+    "role": "Head Coach / Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Don Beebe became the Head Football Coach at Aurora University in November of 2018."
+   },
+   {
+    "org": "Aurora Christian High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Beebe coached football at Aurora Christian High School from 2004 to 2013"
+   },
+   {
+    "org": "House of Speed",
+    "level": "unknown",
+    "role": "Founder (athletic speed training business)",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Beebe founded House of Speed in Aurora with Dr. Jeff Schutt in 1998."
+   },
+   {
+    "org": "Buffalo Bills",
+    "level": "pro/semi-pro",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": 1989,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Beebe was the Buffalo Bills\u2019 first pick in the draft."
+   },
+   {
+    "org": "Green Bay Packers",
+    "level": "pro/semi-pro",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "four with the Buffalo Bills and two with the Green Bay Packers"
+   },
+   {
+    "org": "Chadron State College",
+    "level": "NCAA D-II",
+    "role": "Player (Wide Receiver)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "While playing football at Chadron State College in western Nebraska"
+   },
+   {
+    "org": "Aurora University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "basketball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He attended AU and played Spartan basketball for one season."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ryan Gehlert",
+  "program_id": "ncaa-42",
+  "current_title": "Assistant Coach (Co-Offensive Coordinator - Quarterbacks)",
+  "bio_url": "https://athletics.aurora.edu/sports/football/roster/coaches/ryan-gehlert/2145",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Urbana University",
+  "stints": [
+   {
+    "org": "Aurora University",
+    "level": "NCAA D-III",
+    "role": "Co-Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Following the 2021 season, he was named the co-offensive coordinator and continued duties as the quarterbacks coach."
+   },
+   {
+    "org": "Aurora University",
+    "level": "NCAA D-III",
+    "role": "Run Game Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "responsibilities as the run game coordinator and quarterbacks coach in February, 2019"
+   },
+   {
+    "org": "North Park University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He comes to AU after four seasons as an assistant coach at North Park"
+   },
+   {
+    "org": "Urbana University",
+    "level": "unknown",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He began his coaching career in 2008 at Urbana University."
+   },
+   {
+    "org": "Southport High School",
+    "level": "high school",
+    "role": "Assistant Coach / Pass Game Coordinator (Quarterbacks and Receivers)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Gehlert spent four years as an assistant coach/pass game coordinator for Southport High School in Indianapolis"
+   },
+   {
+    "org": "Urbana University",
+    "level": "NAIA",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Urbana University where he was a four year starter at quarterback for the Blue Knights"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "J.T. Zimmerman",
+  "program_id": "ncaa-42",
+  "current_title": "Assistant Coach (Defensive Coordinator / Linebackers)",
+  "bio_url": "https://athletics.aurora.edu/sports/football/roster/coaches/j-t-zimmerman/2147",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Benedictine University",
+  "stints": [
+   {
+    "org": "Aurora University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Linebackers (hired as Co-Defensive Coordinator / Special Teams Coordinator / Defensive Line)",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "J.T. Zimmerman joined the Aurora University football staff as an assistant coach in December of 2021."
+   },
+   {
+    "org": "Rockford University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Zimmerman comes to AU from Rockford University where he served as the Head Coach for three seasons."
+   },
+   {
+    "org": "Rockford University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Zimmerman was promoted to the position of head coach after serving four seasons as the team's defensive coordinator."
+   },
+   {
+    "org": "Western New England University",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Zimmerman spent a season as the defensive backs coach at Western New England University."
+   },
+   {
+    "org": "Benedictine University (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "moving to coach the defensive backs for the 2013 season"
+   },
+   {
+    "org": "Benedictine University (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2012 he served as the defensive line coach"
+   },
+   {
+    "org": "Benedictine University (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2011,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Zimmerman was a four-year linebacker for the Eagles, before joining the coaching ranks."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jacolby Maxwell",
+  "program_id": "ncaa-42",
+  "current_title": "Assistant Coach (Defensive Backs)",
+  "bio_url": "https://athletics.aurora.edu/sports/football/roster/coaches/jacolby-maxwell/2227",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Aurora University",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach (Defensive Backs)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jeremiah Chaney",
+  "program_id": "ncaa-42",
+  "current_title": "Assistant Coach (Defensive Line)",
+  "bio_url": "https://athletics.aurora.edu/sports/football/roster/coaches/jeremiah-chaney/2146",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Wheaton College (Ill.)",
+  "stints": [
+   {
+    "org": "Aurora University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jeremiah Chaney joined the Aurora University football program as an assistant coach in December 2018."
+   },
+   {
+    "org": "Wheaton College (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1997,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Chaney played.four years of football at Wheaton College from 1994-1997."
+   },
+   {
+    "org": "Aurora Christian High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Chaney comes to AU after spending the last 10 years at Aurora Christian and Naperville North High School."
+   },
+   {
+    "org": "Naperville North High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Chaney comes to AU after spending the last 10 years at Aurora Christian and Naperville North High School."
+   },
+   {
+    "org": "Wheaton College (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He spent one season as a graduate assistant at Wheaton College."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Kevin Sabo",
+  "program_id": "ncaa-42",
+  "current_title": "Assistant Coach (Offensive Line)",
+  "bio_url": "https://athletics.aurora.edu/sports/football/roster/coaches/kevin-sabo/2151",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Aurora University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach (Offensive Line)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mike Hohensee",
+  "program_id": "ncaa-42",
+  "current_title": "Assistant Coach (Co-Defensive Coordinator / Special Teams Coordinator and Asst. Defensive Backs)",
+  "bio_url": "https://athletics.aurora.edu/sports/football/roster/coaches/mike-hohensee/2153",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Aurora University",
+    "level": "NCAA D-III",
+    "role": "Co-Defensive Coordinator / Special Teams Coordinator / Assistant Defensive Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach (Co-Defensive Coordinator / Special Teams Coordinator and Asst. Defensive Backs)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Michael Boland",
+  "program_id": "ncaa-42",
+  "current_title": "Assistant Coach (Wide Receivers)",
+  "bio_url": "https://athletics.aurora.edu/sports/football/roster/coaches/michael-boland/2150",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Aurora University",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach (Wide Receivers)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Eddie Ortiz",
+  "program_id": "ncaa-42",
+  "current_title": "Graduate Assistant (Linebackers)",
+  "bio_url": "https://athletics.aurora.edu/sports/football/roster/coaches/eddie-ortiz/2228",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Aurora University",
+  "stints": [
+   {
+    "org": "Aurora University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant (Linebackers)",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Aurora University Athletic Department as a Graduate Assistant for the Spartan Football team in the fall of 2026."
+   },
+   {
+    "org": "Aurora University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "he competed on the Football team for four years"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Liam Mickle",
+  "program_id": "ncaa-42",
+  "current_title": "Graduate Assistant (Running Backs)",
+  "bio_url": "https://athletics.aurora.edu/sports/football/roster/coaches/liam-mickle/2229",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Aurora University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant (Running Backs)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Graduate Assistant (Running Backs)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Chad Trudo",
+  "program_id": "ncaa-42",
+  "current_title": "Strength and Conditioning",
+  "bio_url": "https://athletics.aurora.edu/sports/football/roster/coaches/chad-trudo/2143",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Aurora University",
+  "stints": [
+   {
+    "org": "Aurora University",
+    "level": "NCAA D-III",
+    "role": "Strength and Conditioning Coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Chad Trudo joined the Aurora University Athletic Department in January of 2012 as the Strength and Conditioning Coach."
+   },
+   {
+    "org": "Aurora University",
+    "level": "NCAA D-III",
+    "role": "Player (four-time captain)",
+    "sport": "basketball",
+    "start_year": 2005,
+    "end_year": 2008,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "he spent his college basketball career (2005-2009) on the court for the Spartans"
+   },
+   {
+    "org": "Loyola University Chicago",
+    "level": "NCAA D-I",
+    "role": "Human performance position",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "holding positions with Loyola University Chicago, University of Dayton, and the Houston Rockets"
+   },
+   {
+    "org": "University of Dayton",
+    "level": "NCAA D-I FCS",
+    "role": "Human performance position",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "holding positions with Loyola University Chicago, University of Dayton, and the Houston Rockets"
+   },
+   {
+    "org": "Houston Rockets",
+    "level": "pro/semi-pro",
+    "role": "Human performance position",
+    "sport": "basketball (strength and conditioning)",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "holding positions with Loyola University Chicago, University of Dayton, and the Houston Rockets"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

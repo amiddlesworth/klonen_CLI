@@ -1,0 +1,570 @@
+[
+ {
+  "name": "Ben Fox",
+  "program_id": "ncaa-396",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://mcscots.com/sports/football/roster/coaches/ben-fox/442",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Washington University in St. Louis",
+  "stints": [
+   {
+    "org": "Maryville College (Tennessee)",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Fox was named the 30th head football coach in the 123-year history of Maryville College football in January 2021"
+   },
+   {
+    "org": "Huntingdon College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Following his promotion to offensive coordinator in 2016, Fox led one of the top units in NCAA Division III football."
+   },
+   {
+    "org": "Centre College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Fox continued his offensive success at Centre College, where he coordinated nationally ranked units"
+   },
+   {
+    "org": "Huntingdon College",
+    "level": "NCAA D-III",
+    "role": "Assistant coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Following his promotion to offensive coordinator in 2016, Fox led one of the top units in NCAA Division III football."
+   },
+   {
+    "org": "Bryant University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "including stops at Bryant University (FCS), Huntingdon College, and Centre College"
+   },
+   {
+    "org": "Washington University in St. Louis",
+    "level": "NCAA D-III",
+    "role": "Quarterback / Defensive Back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He went on to play quarterback and defensive back at Washington University in St. Louis"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Scott Brumett",
+  "program_id": "ncaa-396",
+  "current_title": "Associate Head Coach / Defensive Coord. / Linebackers",
+  "bio_url": "https://mcscots.com/sports/football/roster/coaches/scott-brumett/444",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of North Carolina at Chapel Hill",
+  "stints": [
+   {
+    "org": "Maryville College (Tennessee)",
+    "level": "NCAA D-III",
+    "role": "Assistant Head Coach / Defensive Line",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Scott Brumett has served as Maryville College\u2019s Assistant Head Coach and Defensive Line Coach since 2013"
+   },
+   {
+    "org": "Brevard College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2008 to 2011, Brumett served as defensive coordinator at Brevard College"
+   },
+   {
+    "org": "University of Tennessee at Chattanooga",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Assistant (outside linebackers)",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Brumett began his coaching career at the University of Tennessee at Chattanooga in 2007 as a defensive assistant"
+   },
+   {
+    "org": "University of North Carolina, Chapel Hill",
+    "level": "NCAA D-I FBS",
+    "role": "Tight End",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2004,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "he transferred to the University of North Carolina, where he contributed as a tight end during the 2004 season"
+   },
+   {
+    "org": "East Tennessee State University",
+    "level": "NCAA D-I FCS",
+    "role": "Outside Linebacker",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2003,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "began his collegiate career at East Tennessee State University, where he was a three-year starter at outside linebacker"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "David Martin",
+  "program_id": "ncaa-396",
+  "current_title": "Assistant Football Coach / Recruiting Coord. / Tight Ends",
+  "bio_url": "https://mcscots.com/sports/football/roster/coaches/david-martin/445",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Tennessee",
+  "stints": [
+   {
+    "org": "Maryville College (Tennessee)",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Recruiting Coordinator / Tight Ends",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Martin joined the Scots in 2015."
+   },
+   {
+    "org": "Knoxville Central High School",
+    "level": "high school",
+    "role": "Wide Receivers / Passing Game Coordinator",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "passing game coordinator for Knoxville Central High School during the 2014 and 2015 playing seasons"
+   },
+   {
+    "org": "University of Tennessee, Knoxville",
+    "level": "NCAA D-I FBS",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 2000,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Martin was a key contributor to the success of the Tennessee Volunteers football program from 1997-2000."
+   },
+   {
+    "org": "Green Bay Packers",
+    "level": "pro/semi-pro",
+    "role": "Tight End",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Martin spent his professional career with the Green Bay Packers, Miami Dolphins and Buffalo Bills"
+   },
+   {
+    "org": "Miami Dolphins",
+    "level": "pro/semi-pro",
+    "role": "Tight End",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Martin spent his professional career with the Green Bay Packers, Miami Dolphins and Buffalo Bills"
+   },
+   {
+    "org": "Buffalo Bills",
+    "level": "pro/semi-pro",
+    "role": "Tight End",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Martin spent his professional career with the Green Bay Packers, Miami Dolphins and Buffalo Bills"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Albert Long-Hill",
+  "program_id": "ncaa-396",
+  "current_title": "Assistant Football Coach / Defensive Line",
+  "bio_url": "https://mcscots.com/sports/football/roster/coaches/albert-long-hill/450",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Lane College",
+  "stints": [
+   {
+    "org": "Maryville College (Tennessee)",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Defensive Line",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Maryville head coach Ben Fox announced in July 2022 that Albert Long-Hill joined the Scots Football staff"
+   },
+   {
+    "org": "The King's Academy",
+    "level": "high school",
+    "role": "Assistant",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "His most recent post was a playoff season at The King's Academy in Seymour under head coach Jonathan Sellers."
+   },
+   {
+    "org": "Karns High School",
+    "level": "high school",
+    "role": "Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "three seasons at Karns High School under head coach Brad Taylor"
+   },
+   {
+    "org": "Knoxville Central High School",
+    "level": "high school",
+    "role": "Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "three seasons at Knoxville Central High School under head coach Bryson Rosser"
+   },
+   {
+    "org": "Austin-East High School",
+    "level": "high school",
+    "role": "Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "began his coaching career with a three-year stint at Austin-East High School"
+   },
+   {
+    "org": "Lane College",
+    "level": "NCAA D-II",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He played three seasons of football at Lane after playing locally at Austin-East High School."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Michael McGuire",
+  "program_id": "ncaa-396",
+  "current_title": "Assistant Football Coach / Offensive Coord. / Offensive Line",
+  "bio_url": "https://mcscots.com/sports/football/roster/coaches/michael-mcguire/447",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Wyoming",
+  "stints": [
+   {
+    "org": "Maryville College (Tennessee)",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Offensive Line",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "announced in January 2025 the addition of Michael McGuire to his football coaching staff."
+   },
+   {
+    "org": "University of Wisconsin-La Crosse",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "McGuire arrived after four seasons as offensive coordinator and quarterbacks coach at Wisconsin-La Crosse."
+   },
+   {
+    "org": "Dickinson State University",
+    "level": "NAIA",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Dickinson State posted a combined 17-6 record in 2018-19, finishing eighth in the final 2018 NAIA Poll."
+   },
+   {
+    "org": "Big Horn High School",
+    "level": "high school",
+    "role": "Head Girls Basketball Coach",
+    "sport": "basketball",
+    "start_year": 2015,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He also served as Big Horn's head girls basketball coach from 2015-18"
+   },
+   {
+    "org": "Big Horn High School",
+    "level": "high school",
+    "role": "Head Coach / Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "head football coach, offensive coordinator and quarterbacks coach at Big Horn High School in Wyoming from 2012-17"
+   },
+   {
+    "org": "Sheridan High School",
+    "level": "high school",
+    "role": "Defensive Line / Tight Ends",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was the defensive line and tight ends coach at Sheridan High School in his home state from 2010-11"
+   },
+   {
+    "org": "Riverside High School",
+    "level": "high school",
+    "role": "Head Coach / Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "head football coach, offensive coordinator and quarterbacks coach at Riverside High School in Basin, Wyoming, from 2006-09"
+   },
+   {
+    "org": "Fort Hays State University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant (tight ends / offensive line)",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "McGuire served as a graduate assistant coach at Fort Hays State in Kansas from 2004-05"
+   },
+   {
+    "org": "Greybull High School",
+    "level": "high school",
+    "role": "Quarterback (two-year starter, captain)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He was a two-year starter at quarterback at Greybull High School, serving as team captain."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Liam Gorman",
+  "program_id": "ncaa-396",
+  "current_title": "Assistant Football Coach / Wide Receivers Coach",
+  "bio_url": "https://mcscots.com/sports/football/roster/coaches/liam-gorman/478",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Nichols College",
+  "stints": [
+   {
+    "org": "Maryville College (Tennessee)",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Wide Receivers",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He joined the Scots ahead of the 2026 season after gaining experience across multiple collegiate programs."
+   },
+   {
+    "org": "Massachusetts Maritime Academy",
+    "level": "NCAA D-III",
+    "role": "Assistant Head Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Gorman comes to Maryville from Massachusetts Maritime, where he served as Assistant Head Coach from 2023-2025."
+   },
+   {
+    "org": "Concordia University Wisconsin",
+    "level": "NCAA D-III",
+    "role": "Running Backs / Tight Ends",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Gorman coached at Concordia University Wisconsin in 2022, working with the running backs and tight ends."
+   },
+   {
+    "org": "Northern Illinois University",
+    "level": "NCAA D-I FBS",
+    "role": "Cornerbacks / Special Teams Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He also spent time at Northern Illinois University, where he coached cornerbacks and assisted with special teams"
+   },
+   {
+    "org": "Assumption University",
+    "level": "NCAA D-II",
+    "role": "Operations and Quality Control Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Gorman began his collegiate coaching career at Assumption College as an Operations and Quality Control Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Brian Milan",
+  "program_id": "ncaa-396",
+  "current_title": "Assistant Football Coach / Defensive Backs / Special Teams Coordinator",
+  "bio_url": "https://mcscots.com/sports/football/roster/coaches/brian-milan/516",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "East Tennessee State University",
+  "stints": [
+   {
+    "org": "Maryville College (Tennessee)",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He joined the Scots coaching staff ahead of the 2026 season."
+   },
+   {
+    "org": "Maryville College (Tennessee)",
+    "level": "NCAA D-III",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Milan originally joined the Scots coaching staff in 2021 as a Running Backs Coach"
+   },
+   {
+    "org": "Maryville College (Tennessee)",
+    "level": "NCAA D-III",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2008,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Milan played wide receiver under former head coach Tony Ireulli from 2007\u20132008 after being recruited as an athlete."
+   },
+   {
+    "org": "Unicoi County High School",
+    "level": "high school",
+    "role": "Assistant (roles included Assistant Head Coach, OC, DC, STC)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "including Unicoi County High School, Bearden High School, South-Doyle High School, and Farragut High School"
+   },
+   {
+    "org": "Bearden High School",
+    "level": "high school",
+    "role": "Assistant (roles included Assistant Head Coach, OC, DC, STC)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "including Unicoi County High School, Bearden High School, South-Doyle High School, and Farragut High School"
+   },
+   {
+    "org": "South-Doyle High School",
+    "level": "high school",
+    "role": "Assistant (roles included Assistant Head Coach, OC, DC, STC)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "including Unicoi County High School, Bearden High School, South-Doyle High School, and Farragut High School"
+   },
+   {
+    "org": "Farragut High School",
+    "level": "high school",
+    "role": "Assistant (roles included Assistant Head Coach, OC, DC, STC)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "including Unicoi County High School, Bearden High School, South-Doyle High School, and Farragut High School"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

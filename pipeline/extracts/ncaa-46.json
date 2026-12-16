@@ -1,0 +1,918 @@
+[
+ {
+  "name": "Jim Hilvert",
+  "program_id": "ncaa-46",
+  "current_title": "Head Coach",
+  "bio_url": "https://bwyellowjackets.com/sports/football/roster/coaches/jim-hilvert/844",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Saint Joseph's College (Indiana)",
+  "stints": [
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hilvert was named the fourth head coach since 1957 on January 17, 2017."
+   },
+   {
+    "org": "La Salle High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "head football coach at La Salle High School in Cincinnati for two seasons (2015 & 2016)"
+   },
+   {
+    "org": "Thomas More University",
+    "level": "NCAA D-II",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hilvert served as the head football coach at Thomas More (Ky.) College from 2007-14."
+   },
+   {
+    "org": "Mount St. Joseph University",
+    "level": "NCAA D-III",
+    "role": "Assistant Head Coach / Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Hilvert was an assistant head coach and defensive coordinator at the College of Mount St. Joseph"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Matt Brown",
+  "program_id": "ncaa-46",
+  "current_title": "Offensive Coordinator / Offensive Line Coach",
+  "bio_url": "https://bwyellowjackets.com/sports/football/roster/coaches/matt-brown-12/845",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Baldwin Wallace University",
+  "stints": [
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Assistant Head Coach / Offensive Line",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Matt Brown enters his fourth year as the assistant head coach and offensive line coach at Baldwin Wallace University"
+   },
+   {
+    "org": "Hanover College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Offensive Line / Wide Receivers / Tight Ends / Recruiting Coordinator / Director of Football Operations / Video Coordinator",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "serving the past seven seasons as the offensive coordinator at Hanover (Ind.) College"
+   },
+   {
+    "org": "Franklin College",
+    "level": "NCAA D-III",
+    "role": "Offensive Line / Recruiting Coordinator / Director of Football Operations",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "director of football operations and director of intramurals at Franklin (Ind.) College for three years"
+   },
+   {
+    "org": "Ohio Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Tight Ends / Assistant Special Teams Coordinator / Assistant Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "tight ends coach, assistant special teams coordinator and assistant recruiting coordinator for one season at Ohio Wesleyan University"
+   },
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Player / student-assistant coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He was a member of the football team for four seasons"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ethan Nichol",
+  "program_id": "ncaa-46",
+  "current_title": "Defensive Coordinator / Linebackers Coach",
+  "bio_url": "https://bwyellowjackets.com/sports/football/roster/coaches/ethan-nichol/847",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "The College of Wooster",
+  "stints": [
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Co-Defensive Coordinator / Special Teams Coordinator / Linebackers / Academic Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Ethan Nichol enters his fifth season as co-defensive coordinator, special teams coordinator, linebackers coach and academic coordinator"
+   },
+   {
+    "org": "University of Wyoming",
+    "level": "NCAA D-I FBS",
+    "role": "Linebackers",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "serving as the linebackers coach at NCAA Division I University of Wyoming for two seasons."
+   },
+   {
+    "org": "Heidelberg University",
+    "level": "NCAA D-III",
+    "role": "Linebackers / Cornerbacks",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Prior to Wyoming he served as a linebackers coach and cornerbacks coach for four seasons at Heidelberg University."
+   },
+   {
+    "org": "The College of Wooster",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "While at Wooster, Nichol played four seasons of football"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mickey Mental",
+  "program_id": "ncaa-46",
+  "current_title": "Passing Game Coordinator / Quarterbacks Coach / Recruiting Coordinator",
+  "bio_url": "https://bwyellowjackets.com/sports/football/roster/coaches/mickey-mental-07/864",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Baldwin Wallace University",
+  "stints": [
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Passing Game Coordinator / Quarterbacks / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "enters his first season as the quarterbacks coach and passing game coordinator at Baldwin Wallace University in 2026"
+   },
+   {
+    "org": "Weber State University",
+    "level": "NCAA D-I FCS",
+    "role": "Head Coach / Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "head coach and offensive coordinator at NCAA Division I Weber State (Utah) University from 2023-25"
+   },
+   {
+    "org": "Weber State University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He also served as the offensive coordinator during the 2022 season."
+   },
+   {
+    "org": "Notre Dame College",
+    "level": "NCAA D-II",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he had his first head coaching position at NCAA Division II Notre Dame College from 2019-2022"
+   },
+   {
+    "org": "Notre Dame College",
+    "level": "NCAA D-II",
+    "role": "Assistant coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Mental spent 13 total years at Notre Dame in a variety of coaching roles"
+   },
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He was a four-year quarter back, including a three year starter and a team captain as a senior."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Brenton Miller",
+  "program_id": "ncaa-46",
+  "current_title": "Special Teams Coordinator / Director of Football Operations / Safeties Coach",
+  "bio_url": "https://bwyellowjackets.com/sports/football/roster/coaches/brenton-miller-21-24/846",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Baldwin Wallace University",
+  "stints": [
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Director of Football Operations / Safeties Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "his third as Director of Football Operations and Safeties Coach at Baldwin Wallace University in 2026"
+   },
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He served as a graduate assistant coach for two years."
+   },
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Student-Assistant Coach (safeties)",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Miller, who served as a student-assistant coach working with the safeties in 2021"
+   },
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "was a four year letterwinner and All-Ohio Athletic Conference linebacker"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jeff Moulden",
+  "program_id": "ncaa-46",
+  "current_title": "Running Backs Coach",
+  "bio_url": "https://bwyellowjackets.com/sports/football/roster/coaches/jeff-moulden-99/850",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Baldwin Wallace University",
+  "stints": [
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Moulden has served as the running backs coach since 2014."
+   },
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Tight Ends",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he was the tight ends coach in 2013"
+   },
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "wide receivers coach from 2011-12"
+   },
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Assistant Quarterbacks",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "as assistant quarterbacks coach from 2008-10"
+   },
+   {
+    "org": "Brecksville-Broadview Heights High School",
+    "level": "high school",
+    "role": "Quarterbacks / Wide Receivers",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He previously coached at Ashland University from 2004 to 2006 and Brecksville High School in 2007."
+   },
+   {
+    "org": "Ashland University",
+    "level": "NCAA D-II",
+    "role": "Quarterbacks / Wide Receivers",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He previously coached at Ashland University from 2004 to 2006 and Brecksville High School in 2007."
+   },
+   {
+    "org": "Cleveland Browns",
+    "level": "pro/semi-pro",
+    "role": "Scouting Staff Intern",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he served as an intern with the Cleveland Browns Scouting Staff in 2006."
+   },
+   {
+    "org": "Ashland University",
+    "level": "NCAA D-II",
+    "role": "Quarterbacks",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He previously coached at Ashland University from 2004 to 2006 and Brecksville High School in 2007."
+   },
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Football recruiting assistant",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Moulden helped with football recruiting at BW in 2002 and 2003."
+   },
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He was a quarterback on the football team and an outfielder on the baseball team"
+   },
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Outfielder",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He was a quarterback on the football team and an outfielder on the baseball team"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ron Lewis",
+  "program_id": "ncaa-46",
+  "current_title": "Wide Receivers Coach",
+  "bio_url": "https://bwyellowjackets.com/sports/football/roster/coaches/ron-lewis/848",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Bowling Green State University",
+  "stints": [
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Ron Lewis enters his 12th season as the wide receivers coach at Baldwin Wallace University in 2026."
+   },
+   {
+    "org": "Lakewood High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Rocky River (2002-08) and Lakewood (2008-13). He was the head coach at Lakewood and at Rocky River"
+   },
+   {
+    "org": "Rocky River High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Rocky River (2002-08) and Lakewood (2008-13). He was the head coach at Lakewood and at Rocky River"
+   },
+   {
+    "org": "Strongsville High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 2001,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "18 years as a successful coach at the high school level at Strongsville (1996-2002)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Scott Peters",
+  "program_id": "ncaa-46",
+  "current_title": "Defensive Line Coach",
+  "bio_url": "https://bwyellowjackets.com/sports/football/roster/coaches/scott-peters/851",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Wittenberg University",
+  "stints": [
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Scott Peters enters his first season as the defensive line coach of the Yellow Jacket football program"
+   },
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Assistant Defensive Line",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He previously served as the assistant defensive line coach in 2024 and 2025 for the Yellow Jackets."
+   },
+   {
+    "org": "Anderson High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He has worked at Anderson High School, Elder High School, the Cincinnati Marshalls of the NIFL, Milford High School"
+   },
+   {
+    "org": "Elder High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He has worked at Anderson High School, Elder High School, the Cincinnati Marshalls of the NIFL, Milford High School"
+   },
+   {
+    "org": "Cincinnati Marshalls",
+    "level": "pro/semi-pro",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He has worked at Anderson High School, Elder High School, the Cincinnati Marshalls of the NIFL, Milford High School"
+   },
+   {
+    "org": "Milford High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He has worked at Anderson High School, Elder High School, the Cincinnati Marshalls of the NIFL, Milford High School"
+   },
+   {
+    "org": "Mount St. Joseph University",
+    "level": "NCAA D-III",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Mount St. Joseph University, Nagel Middle School, Thomas More (Ky.) University and Wittenberg University."
+   },
+   {
+    "org": "Nagel Middle School",
+    "level": "unknown",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Mount St. Joseph University, Nagel Middle School, Thomas More (Ky.) University and Wittenberg University."
+   },
+   {
+    "org": "Thomas More University",
+    "level": "NCAA D-II",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Mount St. Joseph University, Nagel Middle School, Thomas More (Ky.) University and Wittenberg University."
+   },
+   {
+    "org": "Wittenberg University",
+    "level": "NCAA D-III",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Mount St. Joseph University, Nagel Middle School, Thomas More (Ky.) University and Wittenberg University."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Quinn Knox",
+  "program_id": "ncaa-46",
+  "current_title": "Tight Ends Coach",
+  "bio_url": "https://bwyellowjackets.com/sports/football/roster/coaches/quinn-knox-26/865",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Tight Ends Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Pat Lyons",
+  "program_id": "ncaa-46",
+  "current_title": "Assistant Offensive Coach",
+  "bio_url": "https://bwyellowjackets.com/sports/football/roster/coaches/pat-lyons/849",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "The Ohio State University",
+  "stints": [
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Assistant Offensive Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Pat Lyons is entering his first season as an assistant offensive coach of the Yellow Jackets football program"
+   },
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Assistant Quarterbacks",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He previously served as the assistant quarterbacks coach from 2018-2025 for the Yellow Jackets."
+   },
+   {
+    "org": "Augustana College (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Lyons came to Berea after serving as an offensive line coach at Augustana (Ill.) College for two seasons."
+   },
+   {
+    "org": "Ohio Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Tight Ends / Offensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Lyons served as a tight ends and offensive line coach at Ohio Wesleyan University for three seasons."
+   },
+   {
+    "org": "University of Wyoming",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He also had one-year coaching stops at NCAA Division I University of Wyoming and Western Kentucky University."
+   },
+   {
+    "org": "Western Kentucky University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He also had one-year coaching stops at NCAA Division I University of Wyoming and Western Kentucky University."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jeff Stetler",
+  "program_id": "ncaa-46",
+  "current_title": "Assistant Offensive Line Coach",
+  "bio_url": "https://bwyellowjackets.com/sports/football/roster/coaches/jeff-stetler-93/852",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Baldwin Wallace University",
+  "stints": [
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Assistant Offensive Line",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Jeff Stetler '93 enters his sixth season as an assistant offensive line coach at Baldwin Wallace University in 2026."
+   },
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Offensive Guard / Tackle",
+    "sport": "football",
+    "start_year": 1988,
+    "end_year": 1991,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Stetler started four games on the 1988 OAC Championship team and was a team captain of the 1991 OAC Championship"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Will Taul",
+  "program_id": "ncaa-46",
+  "current_title": "Assistant Running Backs Coach",
+  "bio_url": "https://bwyellowjackets.com/sports/football/roster/coaches/will-taul/868",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Assistant Running Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Running Backs Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Todd Fox",
+  "program_id": "ncaa-46",
+  "current_title": "Assistant Defensive Line Coach",
+  "bio_url": "https://bwyellowjackets.com/sports/football/roster/coaches/todd-fox-95/886",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Baldwin Wallace University",
+  "stints": [
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Assistant Defensive Line",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Todd Fox '95 is entering his fourth season as the assistant defensive line coach of the Baldwin Wallace football program"
+   },
+   {
+    "org": "Unnamed high school",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He served 12 seasons as a head football coach and 10 seasons as a head wrestling coach."
+   },
+   {
+    "org": "Unnamed high school",
+    "level": "high school",
+    "role": "Head Wrestling Coach",
+    "sport": "wrestling",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He served 12 seasons as a head football coach and 10 seasons as a head wrestling coach."
+   },
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A three-year letterwinner on the gridiron, he helped lead BW to two conference championships"
+   },
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Wrestler",
+    "sport": "wrestling",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "On the mat, he earned four varsity letters"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Rob Mays",
+  "program_id": "ncaa-46",
+  "current_title": "Assistant Linebackers Coach",
+  "bio_url": "https://bwyellowjackets.com/sports/football/roster/coaches/rob-mays/867",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "The College of Wooster",
+  "stints": [
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Assistant Linebackers",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Robert Mays is entering his first season as an assistant linebackers coach of the Baldwin Wallace football program in 2026."
+   },
+   {
+    "org": "The College of Wooster",
+    "level": "NCAA D-III",
+    "role": "Student Coach (defensive line)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Mays spent two years as a student coach with the Fighting Scots, working primarily with the defensive line."
+   },
+   {
+    "org": "Brownsburg High School",
+    "level": "high school",
+    "role": "Assistant (defensive line / freshman program, summers)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He also gained coaching experience at Brownsburg High School, his high school alma mater"
+   },
+   {
+    "org": "The College of Wooster",
+    "level": "NCAA D-III",
+    "role": "Defensive Lineman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He appeared in six games as a defensive lineman during his lone season of collegiate football"
+   },
+   {
+    "org": "The College of Wooster",
+    "level": "NCAA D-III",
+    "role": "Hammer thrower",
+    "sport": "track and field",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Mays went on to distinguish himself as a member of the Wooster track and field program."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

@@ -1,0 +1,390 @@
+[
+ {
+  "name": "Anthony Van Curen",
+  "program_id": "ncaa-221",
+  "current_title": "Head Football Coach / Defensive Coordinator",
+  "bio_url": "https://fdudevils.com/sports/football/roster/coaches/anthony-van-curen/1749",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "St. John Fisher College",
+  "stints": [
+   {
+    "org": "Fairleigh Dickinson University, Florham",
+    "level": "NCAA D-III",
+    "role": "Head Football Coach / Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Head Football Coach, Fairleigh Dickinson University (2022-Present)"
+   },
+   {
+    "org": "Fairleigh Dickinson University, Florham",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive Coordinator, Fairleigh Dickinson University (2019-2022)"
+   },
+   {
+    "org": "Rutgers, The State University of New Jersey, New Brunswick",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant / Defensive Assistant / Player Development Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Graduate Assistant/Defensive Assistant/Player Development Coach, Rutgers University (2016-2019)"
+   },
+   {
+    "org": "Fairleigh Dickinson University, Florham",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach (also Video Coordinator, Academic Coordinator, Recruiting Coordinator, Special Teams Assistant)",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive Line Coach, Fairleigh Dickinson University (2014-2016)"
+   },
+   {
+    "org": "John S. Burke Catholic High School",
+    "level": "high school",
+    "role": "Assistant Defensive Coordinator / Assistant Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Defensive Coordinator/Assistant Special Teams Coordinator, John S. Burke Catholic High School (2012-2014)"
+   },
+   {
+    "org": "St. John Fisher University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2011,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Played football at St. John Fisher College for four years (2008-2011)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Anthony Fontana",
+  "program_id": "ncaa-221",
+  "current_title": "Offensive Coordinator / Recruiting Coordinator / Quarterbacks Coach",
+  "bio_url": "https://fdudevils.com/sports/football/roster/coaches/anthony-fontana/1767",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Fairleigh Dickinson University, Florham",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Recruiting Coordinator / Quarterbacks Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Offensive Coordinator/Recruiting Coordinator/Quarterbacks Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Kamar Jorden",
+  "program_id": "ncaa-221",
+  "current_title": "Special Teams Coordinator / Wide Receivers / Academic Coordinator",
+  "bio_url": "https://fdudevils.com/sports/football/roster/coaches/kamar-jorden/1768",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Fairleigh Dickinson University, Florham",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Wide Receivers / Academic Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Special Teams Coordinator/Wide Receivers/Academic Coordinator"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mike Dowd",
+  "program_id": "ncaa-221",
+  "current_title": "Graduate Assistant - Offensive Line / Video Coordinator",
+  "bio_url": "https://fdudevils.com/sports/football/roster/coaches/mike-dowd/1769",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Fairleigh Dickinson University, Florham",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant - Offensive Line / Video Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Graduate Assistant - Offensive Line/Video Coordinator"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jon Wyatt",
+  "program_id": "ncaa-221",
+  "current_title": "Graduate Assistant - Defensive Backs",
+  "bio_url": "https://fdudevils.com/sports/football/roster/coaches/jon-wyatt/1770",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Fairleigh Dickinson University, Florham",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant - Defensive Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Graduate Assistant - Defensive Backs"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tyler Pucci",
+  "program_id": "ncaa-221",
+  "current_title": "Graduate Assistant - Tight Ends",
+  "bio_url": "https://fdudevils.com/sports/football/roster/coaches/tyler-pucci/1771",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Fairleigh Dickinson University, Florham",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant - Tight Ends",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Graduate Assistant - Tight Ends"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Luke Maginnis",
+  "program_id": "ncaa-221",
+  "current_title": "General Manager / Assistant Coach",
+  "bio_url": "https://fdudevils.com/sports/football/roster/coaches/luke-maginnis/1820",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Fairleigh Dickinson University, Florham",
+    "level": "NCAA D-III",
+    "role": "General Manager / Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "General Manager/Assistant Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Evan Rothfield",
+  "program_id": "ncaa-221",
+  "current_title": "Safeties Coach",
+  "bio_url": "https://fdudevils.com/sports/football/roster/coaches/evan-rothfield/1821",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Fairleigh Dickinson University, Florham",
+    "level": "NCAA D-III",
+    "role": "Safeties Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Safeties Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Sebastian Montlouis",
+  "program_id": "ncaa-221",
+  "current_title": "Defensive Line Coach",
+  "bio_url": "https://fdudevils.com/sports/football/roster/coaches/sebastian-montlouis/1773",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Fairleigh Dickinson University, Florham",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Line Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Rocco Bonavolonta",
+  "program_id": "ncaa-221",
+  "current_title": "Assistant Softball Coach / Volunteer Football Defensive Line Coach",
+  "bio_url": "https://fdudevils.com/sports/football/roster/coaches/rocco-bonavolonta/1775",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Fairleigh Dickinson University, Florham",
+    "level": "NCAA D-III",
+    "role": "Volunteer Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Volunteer Football Defensive Line Coach"
+   },
+   {
+    "org": "Fairleigh Dickinson University, Florham",
+    "level": "NCAA D-III",
+    "role": "Assistant Softball Coach",
+    "sport": "softball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Softball Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Omar Elshalakany",
+  "program_id": "ncaa-221",
+  "current_title": "Assistant Coach",
+  "bio_url": "https://fdudevils.com/sports/football/roster/coaches/omar-elshalakany/1756",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Fairleigh Dickinson University, Florham",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Luke Krumich",
+  "program_id": "ncaa-221",
+  "current_title": "Running Backs Coach",
+  "bio_url": "https://fdudevils.com/sports/football/roster/coaches/luke-krumich/1772",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Fairleigh Dickinson University, Florham",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Running Backs Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Romeo Nyepan",
+  "program_id": "ncaa-221",
+  "current_title": "Assistant Offensive Line Coach",
+  "bio_url": "https://fdudevils.com/sports/football/roster/coaches/romeo-nyepan/1822",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Fairleigh Dickinson University, Florham",
+    "level": "NCAA D-III",
+    "role": "Assistant Offensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Offensive Line Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Kwanir Edwards",
+  "program_id": "ncaa-221",
+  "current_title": "Volunteer Assistant",
+  "bio_url": "https://fdudevils.com/sports/football/roster/coaches/kwanir-edwards/1777",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Fairleigh Dickinson University, Florham",
+    "level": "NCAA D-III",
+    "role": "Volunteer Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Volunteer Assistant"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

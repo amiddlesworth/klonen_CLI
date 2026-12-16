@@ -1,0 +1,607 @@
+[
+ {
+  "name": "Jared Williamson",
+  "program_id": "ncaa-300",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://www.iwusports.com/sports/football/roster/coaches/jared-williamson/2544",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Mayville State University",
+  "stints": [
+   {
+    "org": "Illinois Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jared Williamson was named Illinois Wesleyan's head football coach Thursday, Jan. 2, 2025"
+   },
+   {
+    "org": "Roosevelt University",
+    "level": "NCAA D-II",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "transitioning the program to Division II as part of the institution's merger with Roosevelt University in 2020"
+   },
+   {
+    "org": "Robert Morris University",
+    "level": "NAIA",
+    "role": "Head Coach (founding)",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Williamson was hired in June 2010 and was tasked with building the Robert Morris University (Illinois) football program"
+   },
+   {
+    "org": "Illinois Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Williamson was IWU\u2019s offensive coordinator and quarterbacks coach for his final two seasons"
+   },
+   {
+    "org": "Illinois Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "After two years as a graduate assistant coach"
+   },
+   {
+    "org": "Mayville State University",
+    "level": "NAIA",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2005,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "A three-time captain of the Comets football team from 2001 to 2006"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mike Murray",
+  "program_id": "ncaa-300",
+  "current_title": "Associate Head Coach & Defensive Coordinator",
+  "bio_url": "https://www.iwusports.com/sports/football/roster/coaches/mike-murray/2547",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Illinois Wesleyan University",
+  "stints": [
+   {
+    "org": "Illinois Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Associate Head Coach / Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was named the program's assistant head coach and defensive coordinator in January of 2025"
+   },
+   {
+    "org": "Elmhurst University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he spent two seasons at College Conference of Illinois and Wisconsin foe Elmhurst"
+   },
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Murray served as the defensive coordinator at North Central College for five seasons"
+   },
+   {
+    "org": "Illinois Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 1987,
+    "end_year": 1996,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as the Titans\u2019 defensive coordinator for 10 seasons, from 1987-96"
+   },
+   {
+    "org": "Illinois Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "baseball",
+    "start_year": 1981,
+    "end_year": 1984,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "he lettered all four years in both football and baseball"
+   },
+   {
+    "org": "Illinois Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 1980,
+    "end_year": 1983,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "he lettered all four years in both football and baseball"
+   },
+   {
+    "org": "Robert Morris University",
+    "level": "NAIA",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Murray later joined Williamson\u2019s staff in Chicago as the defensive coordinator."
+   },
+   {
+    "org": "University of Dubuque",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "including head coaching stops at Elmhurst University, University of Dubuque, and Benedictine University (Ill.)"
+   },
+   {
+    "org": "Benedictine University (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "including head coaching stops at Elmhurst University, University of Dubuque, and Benedictine University (Ill.)"
+   },
+   {
+    "org": "Illinois Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Williamson was a graduate assistant at IWU during Murray\u2019s stint as offensive coordinator in the mid-2000s"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Eli Kosanovich",
+  "program_id": "ncaa-300",
+  "current_title": "Assistant Football Coach - Offensive Coordinator",
+  "bio_url": "https://www.iwusports.com/sports/football/roster/coaches/eli-kosanovich/2549",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "North Central College",
+  "stints": [
+   {
+    "org": "Illinois Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Offensive Line",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Eli Kosanovich joined Jared Williamson's staff in February 2025 and enters his first season with the Titans."
+   },
+   {
+    "org": "Rensselaer Polytechnic Institute",
+    "level": "NCAA D-III",
+    "role": "Director of Operations / Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He joined RPI prior to the 2021 season"
+   },
+   {
+    "org": "University of Indianapolis",
+    "level": "NCAA D-II",
+    "role": "Staff",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent the 2020 campaign on staff at Division II University of Indianapolis"
+   },
+   {
+    "org": "Muskingum University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he spent one year at Muskingum after getting his coaching career started with a two-year run at Elmhurst"
+   },
+   {
+    "org": "Elmhurst University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line / Tight Ends",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Kosanovich worked with the Bluejays\u2019 offensive line and tight ends during the 2017 and 2018 seasons."
+   },
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "he was an offensive lineman on the Cardinals\u2019 2016 CCIW Championship squad"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tom Flood",
+  "program_id": "ncaa-300",
+  "current_title": "Assistant Football Coach - Defensive Line",
+  "bio_url": "https://www.iwusports.com/sports/football/roster/coaches/tom-flood/2545",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Morehead State University",
+  "stints": [
+   {
+    "org": "Illinois Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Tom Flood joined Jared Williamson's staff in January of 2025"
+   },
+   {
+    "org": "Roosevelt University",
+    "level": "NCAA D-II",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "beginning his tenure on his staff at Roosevelt in the spring of 2024"
+   },
+   {
+    "org": "Morehead State University",
+    "level": "NCAA D-I FCS",
+    "role": "Player (four-year starter, two-time captain)",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "At MSU, he was a four-year starter from 2019 until 2022."
+   },
+   {
+    "org": "Northeastern State University",
+    "level": "NCAA D-II",
+    "role": "Assistant Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Flood was an assistant defensive line coach at Northeastern State University"
+   },
+   {
+    "org": "Morehead State University",
+    "level": "NCAA D-I FCS",
+    "role": "Strength and Conditioning Intern",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "a strength and conditioning intern at his alma mater, Morehead State University"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tyler Holte",
+  "program_id": "ncaa-300",
+  "current_title": "Assistant Football Coach - Quarterbacks & Recruiting Coordinator",
+  "bio_url": "https://www.iwusports.com/sports/football/roster/coaches/tyler-holte/2546",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Wisconsin-Whitewater",
+  "stints": [
+   {
+    "org": "Illinois Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Quarterbacks / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Tyler Holte joined Jared Williamson's staff in January of 2025"
+   },
+   {
+    "org": "Roosevelt University",
+    "level": "NCAA D-II",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "after two years on Williamson\u2019s staff at Roosevelt. There, Holte served as the wide receivers coach"
+   },
+   {
+    "org": "University of Wisconsin-Whitewater",
+    "level": "NCAA D-III",
+    "role": "Assistant Wide Receivers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He started his coaching career at his alma mater, University of Wisconsin-Whitewater, as an assistant wide receivers coach."
+   },
+   {
+    "org": "University of Wisconsin-Whitewater",
+    "level": "NCAA D-III",
+    "role": "Wide Receiver / Return Specialist",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A member of four WIAC Championship teams, UWW posted a 47-7 record during Holte\u2019s playing days."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Kyle Koelblinger",
+  "program_id": "ncaa-300",
+  "current_title": "Assistant Football Coach - Defensive Backs",
+  "bio_url": "https://www.iwusports.com/sports/football/roster/coaches/kyle-koelblinger/2551",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "University of Wisconsin-Whitewater",
+  "stints": [
+   {
+    "org": "Illinois Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Kyle Koelblinger begins his first year on staff with the Titans in 2025."
+   },
+   {
+    "org": "University of Wisconsin-Whitewater",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he previously served as a graduate assistant at his alma mater during the most recent spring season"
+   },
+   {
+    "org": "University of Wisconsin-Whitewater",
+    "level": "NCAA D-III",
+    "role": "Defensive Back",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Koelblinger was voted the WIAC\u2019s Newcomer of the Year in 2021"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jacob Viccari",
+  "program_id": "ncaa-300",
+  "current_title": "Assistant Football Coach - Wide Receivers",
+  "bio_url": "https://www.iwusports.com/sports/football/roster/coaches/jacob-viccari/2552",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Sewanee: The University of the South",
+  "stints": [
+   {
+    "org": "Illinois Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jacob Viccari enters his first season with the Titan football program in 2025."
+   },
+   {
+    "org": "University of the South",
+    "level": "NCAA D-III",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He most recently coached at the Sewanee: University of the South from 2021 until 2022."
+   },
+   {
+    "org": "University of the South",
+    "level": "NCAA D-III",
+    "role": "Wide Receiver / Punt Returner",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A wide receiver and punt returner during his playing days, he graduated from Sewanee in 2022."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Robbie Pulliam",
+  "program_id": "ncaa-300",
+  "current_title": "Assistant Offensive Line Coach",
+  "bio_url": "https://www.iwusports.com/sports/football/roster/coaches/robbie-pulliam/2550",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Illinois Wesleyan University",
+  "stints": [
+   {
+    "org": "Illinois Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Assistant Offensive Line Coach / Assistant to the Head Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Robbie Pulliam joined the staff in 2023"
+   },
+   {
+    "org": "Illinois Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "following a four-year career as an offensive lineman for the Titans"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Kenneth Murray Jr.",
+  "program_id": "ncaa-300",
+  "current_title": "Assistant Football Coach",
+  "bio_url": "https://www.iwusports.com/sports/football/roster/coaches/kenneth-murray-jr-/2617",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Illinois Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Danny Kent",
+  "program_id": "ncaa-300",
+  "current_title": "Graduate Assistant Football Coach - Running Backs",
+  "bio_url": "https://www.iwusports.com/sports/football/roster/coaches/danny-kent/2618",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Illinois Wesleyan University",
+  "stints": [
+   {
+    "org": "Illinois Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant - Running Backs",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Danny Kent is in his first season as an assistant for the Titan football program."
+   },
+   {
+    "org": "Illinois Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Running Back",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2025,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Kent, who was a standout running back for the Green and White from 2022 to 2025"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Hal Chiodo",
+  "program_id": "ncaa-300",
+  "current_title": "Assistant Football Coach - Specialists",
+  "bio_url": "https://www.iwusports.com/sports/football/roster/coaches/hal-chiodo/2619",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Illinois Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach - Specialists",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach - Specialists"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

@@ -1,0 +1,840 @@
+[
+ {
+  "name": "Trent Figg",
+  "program_id": "ncaa-114",
+  "current_title": "Head Coach",
+  "bio_url": "https://calvinknights.com/sports/football/roster/coaches/trent-figg/1218",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "William Jewell College",
+  "stints": [
+   {
+    "org": "Calvin University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Trent Figg was hired as the first head coach in Calvin University football history on January 6, 2023."
+   },
+   {
+    "org": "University of Oregon",
+    "level": "NCAA D-I FBS",
+    "role": "Senior Offensive Analyst",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2022, he has served as the football program\u2019s senior offensive analyst under current head coach Dan Lanning."
+   },
+   {
+    "org": "University of Hawaii, Manoa",
+    "level": "NCAA D-I FBS",
+    "role": "Chief of Staff / Associate Head Coach (Defense) / Defensive Backs",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He later spent two years (2019-2021) at the University of Hawai\u2019i."
+   },
+   {
+    "org": "Missouri State University",
+    "level": "NCAA D-I FBS",
+    "role": "Special Teams Coordinator / Running Backs",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "job came in 2018 when took over as special teams coordinator and running backs coach at Missouri State"
+   },
+   {
+    "org": "Southern Arkansas University",
+    "level": "NCAA D-II",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He returned to Southern Arkansas as defensive coordinator in 2017."
+   },
+   {
+    "org": "William Jewell College",
+    "level": "NCAA D-II",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He later became the defensive coordinator at William Jewell College from 2015-2016"
+   },
+   {
+    "org": "William Jewell College",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant (defensive backs, running backs, outside linebackers)",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Figg remained at his alma mater as a graduate assistant from 2009-2012"
+   },
+   {
+    "org": "William Jewell College",
+    "level": "NCAA D-II",
+    "role": "Defensive Back",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2007,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He was a four-year member of the William Jewell football team as a defensive back."
+   },
+   {
+    "org": "Southern Arkansas University",
+    "level": "NCAA D-II",
+    "role": "Special Teams Coordinator / Defensive Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "came at Division II Southern Arkansas University where he served as special teams coordinator and defensive backs coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ben Dixon",
+  "program_id": "ncaa-114",
+  "current_title": "Offensive Coordinator / Offensive Line Coach",
+  "bio_url": "https://calvinknights.com/sports/football/roster/coaches/ben-dixon/1219",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Dordt University",
+  "stints": [
+   {
+    "org": "Calvin University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hired as Calvin Offensive Coordinator in January of 2023."
+   },
+   {
+    "org": "Midland University",
+    "level": "NAIA",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "was offensive coordinator and quarterbacks coach at Midland University (NAIA)"
+   },
+   {
+    "org": "Oberlin College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach / Passing Game Coordinator / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2020, Dixon was the wide receivers coach, passing game coordinator, and recruiting coordinator at Oberlin College"
+   },
+   {
+    "org": "Dordt University",
+    "level": "NAIA",
+    "role": "Passing Game Coordinator / Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "two seasons (2018-19) as the passing game coordinator and wide receivers coach at his alma mater, Dordt College"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Lamar Bell",
+  "program_id": "ncaa-114",
+  "current_title": "Defensive Coordinator / Defensive Backs Coach",
+  "bio_url": "https://calvinknights.com/sports/football/roster/coaches/lamar-bell/1220",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "High Point University",
+  "stints": [
+   {
+    "org": "Calvin University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Defensive Backs (hired as Defensive Pass Game Coordinator / Defensive Backs)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hired by Calvin as Defensive Pass Game Coordinator and Defensive Backs Coach in January, 2024"
+   },
+   {
+    "org": "Greenville University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator (also Associate Head Coach / Recruiting Coordinator / defensive backs / linebackers)",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Came to Calvin from Greenville University, where he served as Defensive Coordinator from 2017-23."
+   },
+   {
+    "org": "Bluefield University",
+    "level": "NAIA",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Served at Bluefield University from 2013-16, helping the new program to its first ever wins."
+   },
+   {
+    "org": "Greenville University",
+    "level": "NCAA D-III",
+    "role": "Recruiting Coordinator / Defensive Backs",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Coached at Greenville in 2012, serving as Recruiting Coordinator and Defensive Backs Coach"
+   },
+   {
+    "org": "Methodist University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Coached one season (2011) at Methodist University"
+   },
+   {
+    "org": "North Carolina A&T State University",
+    "level": "NCAA D-I FCS",
+    "role": "Student Coach",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Bell coached at NC A&T State University (2010) and High Point Central High School (2009)"
+   },
+   {
+    "org": "High Point Central High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Bell coached at NC A&T State University (2010) and High Point Central High School (2009)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Daniel Packard",
+  "program_id": "ncaa-114",
+  "current_title": "Assistant Head Coach / Co-Defensive Coordinator / Linebackers Coach / Recruiting Coordinator",
+  "bio_url": "https://calvinknights.com/sports/football/roster/coaches/daniel-packard/1224",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Hendrix College",
+  "stints": [
+   {
+    "org": "Calvin University",
+    "level": "NCAA D-III",
+    "role": "Assistant Head Coach / Co-Defensive Coordinator / Linebackers / Recruiting Coordinator (hired as Linebackers Coach)",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hired by Calvin as Linebackers Coach in February, 2025"
+   },
+   {
+    "org": "Yale University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Tackles Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Coached defensive tackles for one season (2024) at Yale University"
+   },
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Outside Linebackers / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Coached outside linebackers and served as recruiting coordinator for two seasons (2022-23) at North Central College"
+   },
+   {
+    "org": "Hendrix College",
+    "level": "NCAA D-III",
+    "role": "Outside Linebackers Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Coached outside linebackers for two seasons (2020-21) at his alma mater, Hendrix College"
+   },
+   {
+    "org": "Hendrix College",
+    "level": "NCAA D-III",
+    "role": "Player (starter as a freshman, career-ending injury)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Played football at Hendrix, where he earned a starting position as a freshman before suffering a career-ending injury"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Andrew Vazquez",
+  "program_id": "ncaa-114",
+  "current_title": "Tight Ends Coach / Special Teams Coordinator / AI Coordinator",
+  "bio_url": "https://calvinknights.com/sports/football/roster/coaches/andrew-vazquez/1223",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Michigan",
+  "stints": [
+   {
+    "org": "Calvin University",
+    "level": "NCAA D-III",
+    "role": "Tight Ends Coach / Special Teams Coordinator / AI Coordinator (hired as Running Backs Coach)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hired as Running Backs coach at Calvin in January of 2024"
+   },
+   {
+    "org": "Pioneer High School (Ann Arbor)",
+    "level": "high school",
+    "role": "Running Backs / Special Teams Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Coached running backs and special teams at Pioneer HS in Ann Arbor, Mich., from 2019-21."
+   },
+   {
+    "org": "University of Michigan",
+    "level": "NCAA D-I FBS",
+    "role": "Student Assistant Football Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Student assistant football coach at the University of Michigan from 2018-19."
+   },
+   {
+    "org": "Huron High School (Ann Arbor)",
+    "level": "high school",
+    "role": "Volunteer Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Volunteer assistant football coach at Ann Arbor Pioneer HS and Ann Arbor Huron HS"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Austin McCrory",
+  "program_id": "ncaa-114",
+  "current_title": "Defensive Line Coach / Video Coordinator",
+  "bio_url": "https://calvinknights.com/sports/football/roster/coaches/austin-mccrory/1225",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Trine University",
+  "stints": [
+   {
+    "org": "Calvin University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach / Video Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hired by Calvin as Defensive Line Coach in February, 2025"
+   },
+   {
+    "org": "DePauw University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Coached Defensive Line for four seasons (2021-2024) at DePauw University"
+   },
+   {
+    "org": "Trinity International University",
+    "level": "NAIA",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Coached Defensive Line at Trinity International University in Deerfield, Ill. In 2020"
+   },
+   {
+    "org": "Davenport University",
+    "level": "NCAA D-II",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Coached the defensive line at NCAA Division II Davenport University from 2017 to 2018, and the linebacker unit in 2019"
+   },
+   {
+    "org": "Davenport University",
+    "level": "NCAA D-II",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Coached the defensive line at NCAA Division II Davenport University from 2017 to 2018, and the linebacker unit in 2019"
+   },
+   {
+    "org": "Grandville High School",
+    "level": "high school",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "McCrory coached one season of high school football at Grandville High School in Grandville, Mich."
+   },
+   {
+    "org": "Trine University",
+    "level": "NCAA D-III",
+    "role": "Student Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "After his senior season, he was a student coach for Trine in spring of 2016"
+   },
+   {
+    "org": "Trine University",
+    "level": "NCAA D-III",
+    "role": "Defensive Lineman",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2015,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Played on the defensive line for the Thunder for four years"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Christian Verley",
+  "program_id": "ncaa-114",
+  "current_title": "Outside Linebackers Coach",
+  "bio_url": "https://calvinknights.com/sports/football/roster/coaches/christian-verley/1222",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Trine University",
+  "stints": [
+   {
+    "org": "Calvin University",
+    "level": "NCAA D-III",
+    "role": "Outside Linebackers Coach (hired to coach the defensive line)",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Christian Verley was hired by the Knights to coach the defensive line"
+   },
+   {
+    "org": "Ottawa Hills High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "head football coach at Ottawa Hills High School from 2017-22"
+   },
+   {
+    "org": "Ottawa Hills High School",
+    "level": "high school",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "two more as the defensive coordinator (2015-16)"
+   },
+   {
+    "org": "Ottawa Hills High School",
+    "level": "high school",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "two years as the defensive line coach (2013-14)"
+   },
+   {
+    "org": "Trine University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Verley played football at Trine University and was part of the 2007 recruiting class"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Joey Femali",
+  "program_id": "ncaa-114",
+  "current_title": "Assistant Offensive Line Coach",
+  "bio_url": "https://calvinknights.com/sports/football/roster/coaches/joey-femali/1226",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "The College of St. Scholastica",
+  "stints": [
+   {
+    "org": "Calvin University",
+    "level": "NCAA D-III",
+    "role": "Assistant Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Joined the Calvin football coaching staff June of 2025"
+   },
+   {
+    "org": "The College of St. Scholastica",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach / Strength and Conditioning Staff",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Previously hired as running backs coach at his alma mater, College of the St. Scholastica, in January of 2025"
+   },
+   {
+    "org": "The College of St. Scholastica",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Four-year member of the St. Scholastica football team (2021-24)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jaiden Burgess",
+  "program_id": "ncaa-114",
+  "current_title": "Wide Receivers Coach",
+  "bio_url": "https://calvinknights.com/sports/football/roster/coaches/jaiden-burgess/1227",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Calvin University",
+  "stints": [
+   {
+    "org": "Calvin University",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was later named Wide Receivers coach before the 2025 season"
+   },
+   {
+    "org": "Calvin University",
+    "level": "NCAA D-III",
+    "role": "Student Assistant Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Calvin University Football staff before the 2024 season as a student assistant coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Luca Prior",
+  "program_id": "ncaa-114",
+  "current_title": "Director of Football Operations / Quarterbacks Coach",
+  "bio_url": "https://calvinknights.com/sports/football/roster/coaches/luca-prior/1228",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Calvin University",
+  "stints": [
+   {
+    "org": "Calvin University",
+    "level": "NCAA D-III",
+    "role": "Director of Football Operations / Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Named new Quarterbacks coach at Calvin in spring of 2026"
+   },
+   {
+    "org": "Calvin University",
+    "level": "NCAA D-III",
+    "role": "Student Assistant Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Transitioned into role as student assistant coach in 2025"
+   },
+   {
+    "org": "Calvin University",
+    "level": "NCAA D-III",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Two-year Member of Calvin football team as quarterback (2023 & 2024)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Nate Sanders",
+  "program_id": "ncaa-114",
+  "current_title": "Football Strength & Conditioning Coach / Running Backs Coach",
+  "bio_url": "https://calvinknights.com/sports/football/roster/coaches/nate-sanders/1229",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Davenport University",
+  "stints": [
+   {
+    "org": "Calvin University",
+    "level": "NCAA D-III",
+    "role": "Football Strength & Conditioning Coach / Running Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Football Strength & Conditioning Coach/Running Backs Coach"
+   },
+   {
+    "org": "Grand Rapids Christian High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "A coach on the 2012 MHSAA Division 3 State Championship Team (Grand Rapids Christian)."
+   },
+   {
+    "org": "The University of Olivet",
+    "level": "NCAA D-III",
+    "role": "Running Back",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Played running back in college for the Olivet Comets in 2011."
+   },
+   {
+    "org": "Rockford High School",
+    "level": "high school",
+    "role": "Special Teams Coordinator / Defensive Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Most recently the Special Teams Coordinator & Defensive Backs Coach at Rockford High School."
+   },
+   {
+    "org": "Union High School (Grand Rapids)",
+    "level": "high school",
+    "role": "Assistant Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Head Coach (Grand Rapids Union)"
+   },
+   {
+    "org": "Comstock Park High School",
+    "level": "high school",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Coordinator (Comstock Park)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Caden Hyink",
+  "program_id": "ncaa-114",
+  "current_title": "Assistant Defensive Backs Coach / On Campus Recruiting Coordinator",
+  "bio_url": "https://calvinknights.com/sports/football/roster/coaches/caden-hyink/1230",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Calvin University",
+  "stints": [
+   {
+    "org": "Calvin University",
+    "level": "NCAA D-III",
+    "role": "Assistant Defensive Backs Coach / On Campus Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hired to Calvin football staff after graduation in spring of 2026."
+   },
+   {
+    "org": "Calvin University",
+    "level": "NCAA D-III",
+    "role": "Student Assistant Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Student Assistant Coach (2025)"
+   },
+   {
+    "org": "Calvin University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Two-year member of Calvin football program (2023 & 2024)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Bryce Bengelink",
+  "program_id": "ncaa-114",
+  "current_title": "Assistant Director of Football Operations and Assistant Linebackers Coach",
+  "bio_url": "https://calvinknights.com/sports/football/roster/coaches/bryce-bengelink/1231",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Calvin University",
+  "stints": [
+   {
+    "org": "Calvin University",
+    "level": "NCAA D-III",
+    "role": "Assistant Director of Football Operations / Assistant Linebackers Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "as assistant director of football operations and assistant linebackers coach in spring of 2026"
+   },
+   {
+    "org": "Calvin University",
+    "level": "NCAA D-III",
+    "role": "Student Assistant",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hired as a student assistant in June 2025"
+   },
+   {
+    "org": "Calvin University",
+    "level": "NCAA D-III",
+    "role": "Lineman",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Played two years for Calvin, 2023 and 2024 before medical retirement in spring of 2025"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

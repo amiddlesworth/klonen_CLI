@@ -1,0 +1,967 @@
+[
+ {
+  "name": "Walt Bell",
+  "program_id": "ncaa-774",
+  "current_title": "Interim Head Coach",
+  "bio_url": "https://wmubroncos.com/sports/football/roster/coaches/walt-bell/5106",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Middle Tennessee State University",
+  "stints": [
+   {
+    "org": "Middle Tennessee State University",
+    "level": "NCAA D-I FBS",
+    "role": "wide receiver (four-year letterman)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "where he was a four-year letterman as a wide receiver"
+   },
+   {
+    "org": "University of North Carolina",
+    "level": "NCAA D-I FBS",
+    "role": "tight ends coach and recruiting coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Bell was at the University of North Carolina as the tight ends coach and recruiting coordinator"
+   },
+   {
+    "org": "Arkansas State University",
+    "level": "NCAA D-I FBS",
+    "role": "assistant head coach, offensive coordinator and quarterbacks coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he followed Blake Anderson to Arkansas State (2014-15)"
+   },
+   {
+    "org": "University of Maryland",
+    "level": "NCAA D-I FBS",
+    "role": "offensive coordinator and quarterbacks coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Maryland (2016-17)"
+   },
+   {
+    "org": "Florida State University",
+    "level": "NCAA D-I FBS",
+    "role": "offensive coordinator and quarterbacks coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Florida State (2018)"
+   },
+   {
+    "org": "University of Massachusetts",
+    "level": "NCAA D-I FBS",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Bell also spent three seasons as head coach of UMASS"
+   },
+   {
+    "org": "Indiana University",
+    "level": "NCAA D-I FBS",
+    "role": "offensive coordinator and quarterbacks coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "offensive coordinator and quarterbacks coach at Indiana (2022-23)"
+   },
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "offensive coordinator and quarterbacks coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2026,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was named the Western Michigan offensive coordinator and quarterbacks coach in January of 2024"
+   },
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "interim head coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was promoted to interim head coach after the departure of Lance Taylor on Dec. 2, 2026"
+   }
+  ],
+  "notes": "Header lists NCAA D-III; Western Michigan is FBS (MAC). UNC, UMass and MTSU playing years not given in bio. Bio text lists UNC and Arkansas State out of order."
+ },
+ {
+  "name": "Darren Paige",
+  "program_id": "ncaa-774",
+  "current_title": "Assistant Coach - Running Backs",
+  "bio_url": "https://wmubroncos.com/sports/football/roster/coaches/darren-paige/5108",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Kent State University",
+    "level": "NCAA D-I FBS",
+    "role": "graduate assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "a year as a graduate assistant at Kent State"
+   },
+   {
+    "org": "Midwestern State University",
+    "level": "NCAA D-II",
+    "role": "wide receivers coach and recruiting coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "four seasons as the wide receivers coach and recruiting coordinator at Midwestern State"
+   },
+   {
+    "org": "College of the Holy Cross",
+    "level": "NCAA D-I FCS",
+    "role": "coach (role not stated)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "a year each at Stony Brook and Holy Cross"
+   },
+   {
+    "org": "Stony Brook University",
+    "level": "NCAA D-I FCS",
+    "role": "coach (role not stated)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "a year each at Stony Brook and Holy Cross"
+   },
+   {
+    "org": "Eastern Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "wide receivers coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "two seasons at Eastern Michigan as a wide receivers coach"
+   },
+   {
+    "org": "University of Cincinnati",
+    "level": "NCAA D-I FBS",
+    "role": "running backs coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he spent two seasons as the running backs coach at Cincinnati"
+   },
+   {
+    "org": "United States Military Academy (Army)",
+    "level": "NCAA D-I FBS",
+    "role": "running backs coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Most recently he was the running backs coach at Army"
+   },
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "assistant head coach and running backs coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Darren Paige was named WMU assistant head coach and running backs coach in March of 2024"
+   }
+  ],
+  "notes": "Header lists NCAA D-III; Western Michigan is FBS. Prior stints listed without years (14 years coaching); Cincinnati included the 2021 season. Order approximated in reverse of bio's listing."
+ },
+ {
+  "name": "Greer Martini",
+  "program_id": "ncaa-774",
+  "current_title": "Assistant Coach - Defensive Coordinator/Linebackers",
+  "bio_url": "https://wmubroncos.com/sports/football/roster/coaches/greer-martini/5114",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Notre Dame",
+  "stints": [
+   {
+    "org": "University of Notre Dame",
+    "level": "NCAA D-I FBS",
+    "role": "linebacker (four-year letterwinner, captain)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Martini was a four-year letterwinner at Notre Dame, playing 49 career games"
+   },
+   {
+    "org": "Green Bay Packers",
+    "level": "pro/semi-pro",
+    "role": "practice squad",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "he went on to spend a season on the Green Bay Packers practice squad"
+   },
+   {
+    "org": "Minnesota Vikings",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Martini also spent time with the Minnesota Vikings"
+   },
+   {
+    "org": "Dallas Renegades (XFL)",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "the XLF's Dallas Renegades"
+   },
+   {
+    "org": "Salt Lake Stallions (AAF)",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "the Salt Lake Stallions of the Alliance of American Football"
+   },
+   {
+    "org": "Vanderbilt University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive quality control assistant",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "as a defensive quality control assistant at Vanderbilt in 2021"
+   },
+   {
+    "org": "Louisiana State University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive graduate assistant",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "defensive graduate assistant at LSU under Brian Kelley during the 2022 season"
+   },
+   {
+    "org": "University of North Carolina at Charlotte",
+    "level": "NCAA D-I FBS",
+    "role": "linebackers coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Martini spent two seasons as the linebackers coach at Charlotte"
+   },
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "linebackers coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Greer Martini was hired to the position of linebackers coach in January of 2025"
+   },
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive coordinator / linebackers",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was promoted to Defensive Coordinator in February of 2026"
+   }
+  ],
+  "notes": "Header lists NCAA D-III; Western Michigan is FBS. Charlotte 2023-24 derived (two seasons before Jan 2025 hire). Pro stints years not given. Degree Notre Dame 2018."
+ },
+ {
+  "name": "Duane Vaughn",
+  "program_id": "ncaa-774",
+  "current_title": "Assistant Coach - Outside Linebackers/Co-Defensive Coordinator",
+  "bio_url": "https://wmubroncos.com/sports/football/roster/coaches/duane-vaughn/5127",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Vanderbilt University",
+  "stints": [
+   {
+    "org": "Davidson Academy",
+    "level": "high school",
+    "role": "running back and safety",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "he played running back and safety at Davidson Academy"
+   },
+   {
+    "org": "Vanderbilt University",
+    "level": "NCAA D-I FBS",
+    "role": "special teams player",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2010,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "lettering as a senior special teams contributor in 2010"
+   },
+   {
+    "org": "Furman University",
+    "level": "NCAA D-I FCS",
+    "role": "offensive assistant",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He began his coaching career as an offensive assistant with the Paladins in 2011"
+   },
+   {
+    "org": "Furman University",
+    "level": "NCAA D-I FCS",
+    "role": "tight ends coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "tight ends coach for three campaigns (2012-14)"
+   },
+   {
+    "org": "Furman University",
+    "level": "NCAA D-I FCS",
+    "role": "safeties coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He served as coach of the Paladin safeties for two years (2015-16)"
+   },
+   {
+    "org": "Furman University",
+    "level": "NCAA D-I FCS",
+    "role": "outside linebackers coach and recruiting coordinator",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "outside linebackers and as recruiting coordinator in 2017 and ‘18"
+   },
+   {
+    "org": "Furman University",
+    "level": "NCAA D-I FCS",
+    "role": "defensive coordinator",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "where he spent 13 seasons, including five as the defensive coordinator"
+   },
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "outside linebackers coach / co-defensive coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Duane Vaughn was hired as Western Michigan's outside linebackers coach/co-defensive coordinator in February of 2026"
+   }
+  ],
+  "notes": "Header lists NCAA D-III; Western Michigan is FBS. Furman 13 seasons 2011-2025 (end derived); DC five seasons 2021-25 derived; 2019-20 role not stated. Vanderbilt enrolled fall 2007, lettered 2010."
+ },
+ {
+  "name": "Dan Sabock",
+  "program_id": "ncaa-774",
+  "current_title": "Assistant Coach - Special Teams Coordinator",
+  "bio_url": "https://wmubroncos.com/sports/football/roster/coaches/dan-sabock/5110",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "assistant coach - special teams coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach - Special Teams Coordinator"
+   }
+  ],
+  "notes": "No bio text on page; only current role recorded. Header lists NCAA D-III; Western Michigan is FBS (MAC)."
+ },
+ {
+  "name": "Joe Pawlak",
+  "program_id": "ncaa-774",
+  "current_title": "Assistant Coach - Offensive Line/Run Game Coordinator",
+  "bio_url": "https://wmubroncos.com/sports/football/roster/coaches/joe-pawlak/5115",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Northern Illinois University",
+  "stints": [
+   {
+    "org": "Northern Illinois University",
+    "level": "NCAA D-I FBS",
+    "role": "offensive lineman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Pawlak was a three-year starting offensive lineman for the Huskies"
+   },
+   {
+    "org": "Northern Illinois University",
+    "level": "NCAA D-I FBS",
+    "role": "graduate assistant (offensive line)",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Northern Illinois (Graduate Assistant – Offensive Line)"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "graduate assistant (offensive line)",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Iowa (Graduate Assistant – Offensive Line)"
+   },
+   {
+    "org": "University of North Dakota",
+    "level": "NCAA D-I FCS",
+    "role": "offensive line coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "North Dakota (Offensive Line Coach)"
+   },
+   {
+    "org": "University of Montana",
+    "level": "NCAA D-I FCS",
+    "role": "offensive line coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the 2024 season at the University of Montana, where he served as the Grizzlies’ offensive line coach"
+   },
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "offensive line coach / run game coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Joe Pawlak was named Western Michigan’s Offensive Line Coach in 2025"
+   }
+  ],
+  "notes": "Header lists NCAA D-III; Western Michigan is FBS. NIU playing years not explicit (three-year starter, 52 games, 2011 MAC title). BA NIU 2011, MS NIU 2015, MS Iowa 2018."
+ },
+ {
+  "name": "Kyle Perkins",
+  "program_id": "ncaa-774",
+  "current_title": "Assistant Coach - Wide Receivers",
+  "bio_url": "https://wmubroncos.com/sports/football/roster/coaches/kyle-perkins/5113",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Notre Dame College",
+  "stints": [
+   {
+    "org": "Notre Dame College",
+    "level": "NCAA D-II",
+    "role": "wide receiver (captain)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "where he was also an All-Conference wide receiver and team captain"
+   },
+   {
+    "org": "Notre Dame College",
+    "level": "NCAA D-II",
+    "role": "wide receivers coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Notre Dame College (Wide Receivers Coach)"
+   },
+   {
+    "org": "Wake Forest University",
+    "level": "NCAA D-I FBS",
+    "role": "assistant wide receivers coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Wake Forest (Assistant Wide Receivers Coach)"
+   },
+   {
+    "org": "University of Oregon",
+    "level": "NCAA D-I FBS",
+    "role": "assistant wide receivers coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Oregon (Assistant Wide Receivers Coach)"
+   },
+   {
+    "org": "Arizona Cardinals",
+    "level": "pro/semi-pro",
+    "role": "Bill Walsh NFL Diversity Coaching Fellow",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Arizona Cardinals (Bill Walsh NFL Diversity Coaching Fellow)"
+   },
+   {
+    "org": "University of Georgia",
+    "level": "NCAA D-I FBS",
+    "role": "assistant wide receivers coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Georgia (Assistant Wide Receivers Coach)"
+   },
+   {
+    "org": "Elon University",
+    "level": "NCAA D-I FCS",
+    "role": "wide receivers coach / recruiting coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Elon (Wide Receivers Coach / Recruiting Coordinator)"
+   },
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "wide receivers coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Kyle Perkins was named Western Michigan’s Wide Receivers Coach in 2025"
+   }
+  ],
+  "notes": "Header lists NCAA D-III; Western Michigan is FBS. Notre Dame College playing years not given."
+ },
+ {
+  "name": "Drew Moulton",
+  "program_id": "ncaa-774",
+  "current_title": "Assistant Coach - Tight Ends/Passing Game Coordinator",
+  "bio_url": "https://wmubroncos.com/sports/football/roster/coaches/drew-moulton/5107",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Southwest Minnesota State University",
+    "level": "NCAA D-II",
+    "role": "wide receivers coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "as a wide receivers coach at Southwest Minnesota State"
+   },
+   {
+    "org": "Eastern Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "offensive and special teams quality control assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Eastern Michigan as an offensive and special teams quality control assistant"
+   },
+   {
+    "org": "University of Minnesota",
+    "level": "NCAA D-I FBS",
+    "role": "graduate assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Minnesota as a graduate assistant"
+   },
+   {
+    "org": "Indiana University",
+    "level": "NCAA D-I FBS",
+    "role": "offensive quality control",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He also had stops at Indiana in offensive quality control"
+   },
+   {
+    "org": "Slippery Rock University",
+    "level": "NCAA D-II",
+    "role": "offensive coordinator and quarterbacks coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spending two seasons at Slippery Rock where he was the offensive coordinator and quarterbacks coach"
+   },
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "tight ends coach / passing game coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Drew Moulton was hired as WMU's tight end coach on March of 2024"
+   }
+  ],
+  "notes": "Header lists NCAA D-III; Western Michigan is FBS. Slippery Rock 2022-23 derived (two seasons before March 2024 hire). Other stints listed without years or order. Current title also includes passing game coordinator."
+ },
+ {
+  "name": "Nick Coleman",
+  "program_id": "ncaa-774",
+  "current_title": "Assistant Coach - Cornerbacks/Defensive Pass Game Coordinator",
+  "bio_url": "https://wmubroncos.com/sports/football/roster/coaches/nick-coleman/5116",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "assistant coach - cornerbacks/defensive pass game coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach - Cornerbacks/Defensive Pass Game Coordinator"
+   }
+  ],
+  "notes": "No bio text on page; only current role recorded. Header lists NCAA D-III; Western Michigan is FBS (MAC)."
+ },
+ {
+  "name": "Casey McHugh",
+  "program_id": "ncaa-774",
+  "current_title": "Assistant Coach - Safeties",
+  "bio_url": "https://wmubroncos.com/sports/football/roster/coaches/casey-mchugh/5128",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "assistant coach - safeties",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach - Safeties"
+   }
+  ],
+  "notes": "No bio text on page; only current role recorded. Header lists NCAA D-III; Western Michigan is FBS (MAC)."
+ },
+ {
+  "name": "Lorenzo Jackson",
+  "program_id": "ncaa-774",
+  "current_title": "Assistant Coach - Defensive Line",
+  "bio_url": "https://wmubroncos.com/sports/football/roster/coaches/lorenzo-jackson/5129",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "assistant coach - defensive line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach - Defensive Line"
+   }
+  ],
+  "notes": "No bio text on page; only current role recorded. Header lists NCAA D-III; Western Michigan is FBS (MAC)."
+ },
+ {
+  "name": "Will Kirkendall",
+  "program_id": "ncaa-774",
+  "current_title": "Nickels Coach",
+  "bio_url": "https://wmubroncos.com/sports/football/roster/coaches/will-kirkendall/5119",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "nickels coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Nickels Coach"
+   }
+  ],
+  "notes": "No bio text on page; only current role recorded. Header lists NCAA D-III; Western Michigan is FBS (MAC)."
+ },
+ {
+  "name": "Mitchell Boles",
+  "program_id": "ncaa-774",
+  "current_title": "Offensive Analyst",
+  "bio_url": "https://wmubroncos.com/sports/football/roster/coaches/mitchell-boles/5109",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "offensive analyst",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Offensive Analyst"
+   }
+  ],
+  "notes": "No bio text on page; only current role recorded. Header lists NCAA D-III; Western Michigan is FBS (MAC)."
+ },
+ {
+  "name": "Ryan Browne",
+  "program_id": "ncaa-774",
+  "current_title": "Defensive Analyst",
+  "bio_url": "https://wmubroncos.com/sports/football/roster/coaches/ryan-browne/5120",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive analyst",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Analyst"
+   }
+  ],
+  "notes": "No bio text on page; only current role recorded. Header lists NCAA D-III; Western Michigan is FBS (MAC)."
+ },
+ {
+  "name": "Pat Gannon",
+  "program_id": "ncaa-774",
+  "current_title": "Associate Special Teams Coordinator",
+  "bio_url": "https://wmubroncos.com/sports/football/roster/coaches/pat-gannon/5122",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "associate special teams coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Associate Special Teams Coordinator"
+   }
+  ],
+  "notes": "No bio text on page; only current role recorded. Header lists NCAA D-III; Western Michigan is FBS (MAC)."
+ },
+ {
+  "name": "Ben Feist",
+  "program_id": "ncaa-774",
+  "current_title": "Defensive Analyst",
+  "bio_url": "https://wmubroncos.com/sports/football/roster/coaches/ben-feist/5130",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive analyst",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Analyst"
+   }
+  ],
+  "notes": "No bio text on page; only current role recorded. Header lists NCAA D-III; Western Michigan is FBS (MAC)."
+ },
+ {
+  "name": "Chris Toudle",
+  "program_id": "ncaa-774",
+  "current_title": "Offensive Analyst",
+  "bio_url": "https://wmubroncos.com/sports/football/roster/coaches/chris-toudle/5160",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "offensive analyst",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Offensive Analyst"
+   }
+  ],
+  "notes": "No bio text on page; only current role recorded. Header lists NCAA D-III; Western Michigan is FBS (MAC)."
+ },
+ {
+  "name": "TJ Holmes",
+  "program_id": "ncaa-774",
+  "current_title": "Offensive Analyst",
+  "bio_url": "https://wmubroncos.com/sports/football/roster/coaches/tj-holmes/5183",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "offensive analyst",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Offensive Analyst"
+   }
+  ],
+  "notes": "No bio text on page; only current role recorded. Header lists NCAA D-III; Western Michigan is FBS (MAC)."
+ },
+ {
+  "name": "James Camden",
+  "program_id": "ncaa-774",
+  "current_title": "Defensive Analyst",
+  "bio_url": "https://wmubroncos.com/sports/football/roster/coaches/james-camden/5185",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive analyst",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Analyst"
+   }
+  ],
+  "notes": "No bio text on page; only current role recorded. Header lists NCAA D-III; Western Michigan is FBS (MAC)."
+ }
+]

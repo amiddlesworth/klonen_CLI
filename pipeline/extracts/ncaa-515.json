@@ -1,0 +1,659 @@
+[
+ {
+  "name": "John Pont",
+  "program_id": "ncaa-515",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://goyeo.com/sports/football/roster/coaches/john-pont/1574",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Miami University (Ohio)",
+  "stints": [
+   {
+    "org": "Oberlin College",
+    "level": "NCAA D-III",
+    "role": "Head Football Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "enters his fourth season as the Oberlin College Head Football Coach in 2026-27 after being hired in January 2023."
+   },
+   {
+    "org": "Indiana University, Bloomington",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Analyst & Football Athletic Performance Assistant",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he served as an offensive analyst and football athletic performance assistant at Indiana University from 2021-22"
+   },
+   {
+    "org": "University of Chicago",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator & Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "four years and three seasons (2017-20) as offensive coordinator and quarterbacks coach at the University of Chicago"
+   },
+   {
+    "org": "Case Western Reserve University",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach & Offensive Passing Game Coordinator",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Pont held a position at Case Western Reserve University (2015-16) as the wide receivers coach"
+   },
+   {
+    "org": "University of Akron",
+    "level": "NCAA D-I FBS",
+    "role": "Football Staff",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "University of Akron (2012-15)"
+   },
+   {
+    "org": "Miami University (Ohio)",
+    "level": "NCAA D-I FBS",
+    "role": "Football Staff",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Miami University (2011-2012)"
+   },
+   {
+    "org": "Colorado State University",
+    "level": "NCAA D-I FBS",
+    "role": "Football Staff",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Colorado State University (2010-2011)"
+   },
+   {
+    "org": "University of North Texas",
+    "level": "NCAA D-I FBS",
+    "role": "Football Staff",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "University of North Texas (2010)"
+   },
+   {
+    "org": "University of North Alabama",
+    "level": "NCAA D-I FCS",
+    "role": "Football Staff",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "University of North Alabama (2009-2010)"
+   },
+   {
+    "org": "Florida State University",
+    "level": "NCAA D-I FBS",
+    "role": "Football Staff",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Florida State University (2008-2009)"
+   },
+   {
+    "org": "Miami University (Ohio)",
+    "level": "NCAA D-I FBS",
+    "role": "Men's Lacrosse (player)",
+    "sport": "lacrosse",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "College Playing Career 4 Years Miami University (Ohio) Men's Lacrosse"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ben Hammer",
+  "program_id": "ncaa-515",
+  "current_title": "Associate Head Football Coach",
+  "bio_url": "https://goyeo.com/sports/football/roster/coaches/ben-hammer/1572",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Western New Mexico University",
+  "stints": [
+   {
+    "org": "Oberlin College",
+    "level": "NCAA D-III",
+    "role": "Associate Head Coach / Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "enters his fourth season as defensive coordinator of the Oberlin College football team after being hired in March 2023."
+   },
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant / Defensive Line",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent the previous four seasons (2019-22) as a graduate assistant defensive line coach at Northwestern University"
+   },
+   {
+    "org": "University of Texas at El Paso",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant (linebackers / special teams)",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hammer was a graduate assistant coach at the University of Texas at El Paso"
+   },
+   {
+    "org": "Western New Mexico University",
+    "level": "NCAA D-II",
+    "role": "Assistant Head Coach / Special Teams Coordinator / Linebackers / Video Coordinator",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2013-17, he held various coaching positions at Western New Mexico University (NCAA Division II)"
+   },
+   {
+    "org": "Kirchdorf Wildcats",
+    "level": "pro/semi-pro",
+    "role": "Head Coach / Defensive Coordinator / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the head coach, defensive coordinator, and special teams coordinator of the Kirchdorf Wildcats from September 2011 through May 2012"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jay Peterson",
+  "program_id": "ncaa-515",
+  "current_title": "Assistant Football Coach",
+  "bio_url": "https://goyeo.com/sports/football/roster/coaches/jay-peterson/1576",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Miami University",
+  "stints": [
+   {
+    "org": "Oberlin College",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Jay Peterson enters his second season as an Assistant Football Coach at Oberlin in 2026-27."
+   },
+   {
+    "org": "Baltimore Ravens",
+    "level": "pro/semi-pro",
+    "role": "Defensive Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Peterson spent four years as a Defensive Assistant Coach for the Baltimore Ravens."
+   },
+   {
+    "org": "Chicago Bears",
+    "level": "pro/semi-pro",
+    "role": "Assistant Coach (linebackers / special teams / defensive backs)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he also coached for the Chicago Bears, Detroit Lions, and Indianapolis Colts"
+   },
+   {
+    "org": "Detroit Lions",
+    "level": "pro/semi-pro",
+    "role": "Assistant Coach (linebackers / special teams / defensive backs)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he also coached for the Chicago Bears, Detroit Lions, and Indianapolis Colts"
+   },
+   {
+    "org": "Indianapolis Colts",
+    "level": "pro/semi-pro",
+    "role": "Assistant Coach (linebackers / special teams / defensive backs)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he also coached for the Chicago Bears, Detroit Lions, and Indianapolis Colts"
+   },
+   {
+    "org": "Eastern Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "including coaching stops at Eastern Michigan University, Illinois State University, Northwestern, Miami, and Wayne State"
+   },
+   {
+    "org": "Illinois State University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "including coaching stops at Eastern Michigan University, Illinois State University, Northwestern, Miami, and Wayne State"
+   },
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "including coaching stops at Eastern Michigan University, Illinois State University, Northwestern, Miami, and Wayne State"
+   },
+   {
+    "org": "Miami University",
+    "level": "unknown",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "including coaching stops at Eastern Michigan University, Illinois State University, Northwestern, Miami, and Wayne State"
+   },
+   {
+    "org": "Wayne State University (Michigan)",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "including coaching stops at Eastern Michigan University, Illinois State University, Northwestern, Miami, and Wayne State"
+   },
+   {
+    "org": "Miami University (Ohio)",
+    "level": "NCAA D-I FBS",
+    "role": "Running Back (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A standout running back at Miami University, Peterson played in all 44 games for the RedHawks"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Dante Reynolds",
+  "program_id": "ncaa-515",
+  "current_title": "Assistant Football Coach",
+  "bio_url": "https://goyeo.com/sports/football/roster/coaches/dante-reynolds/1577",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Delaware Valley University",
+  "stints": [
+   {
+    "org": "Oberlin College",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Dante Reynolds is in his second season at Oberlin as an Assistant Football Coach in 2026-27."
+   },
+   {
+    "org": "Lower Moreland High School",
+    "level": "high school",
+    "role": "Offensive Line / Run Game",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "As a coach, Reynolds spent time between Lower Moreland and Norristown Area high schools in Pennsylvania."
+   },
+   {
+    "org": "Norristown Area High School",
+    "level": "high school",
+    "role": "Offensive Line / Run Game",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "As a coach, Reynolds spent time between Lower Moreland and Norristown Area high schools in Pennsylvania."
+   },
+   {
+    "org": "Conquerors (The Spring League)",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "In the TSL, Reynolds played two seasons with the Conquerors in the North Division."
+   },
+   {
+    "org": "Arizona Rattlers",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "With the IFL, he competed for the Arizona Rattlers and the San Diego Strike Force."
+   },
+   {
+    "org": "San Diego Strike Force",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "With the IFL, he competed for the Arizona Rattlers and the San Diego Strike Force."
+   },
+   {
+    "org": "Delaware Valley University",
+    "level": "NCAA D-III",
+    "role": "Offensive Lineman (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2018,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Reynolds was a four-year offensive lineman for Delaware Valley University (Pennsylvania)."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Craig Zies",
+  "program_id": "ncaa-515",
+  "current_title": "Assistant Football Coach",
+  "bio_url": "https://goyeo.com/sports/football/roster/coaches/craig-zies/1605",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Oberlin College",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach (volunteer)",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Craig Zies began volunteering as a coach for the Oberlin College football team in September 2025."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Sam Harkness",
+  "program_id": "ncaa-515",
+  "current_title": "Assistant Football Coach",
+  "bio_url": "https://goyeo.com/sports/football/roster/coaches/sam-harkness/1647",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Griffith University",
+  "stints": [
+   {
+    "org": "Oberlin College",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach (defensive line)",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Sam Harkness enters his first season at Oberlin as an Assistant Football Coach in 2026-27"
+   },
+   {
+    "org": "Bowdoin College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "as the wide receivers coach during the 2025 season"
+   },
+   {
+    "org": "Bowdoin College",
+    "level": "NCAA D-III",
+    "role": "Running Backs / Tight Ends",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "coaching on staff at Bowdoin for three years, working with the running backs and tight ends for two years"
+   },
+   {
+    "org": "Mayville State University",
+    "level": "NAIA",
+    "role": "Tight Ends / Running Backs",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Harkness worked at Mayville State for a year, working with the tight ends and running backs"
+   },
+   {
+    "org": "Brisbane Rhinos",
+    "level": "unknown",
+    "role": "Head Coach / Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Harkness was the Head Coach and Offensive Coordinator of the Brisbane Rhinos from 2016 to 2021"
+   },
+   {
+    "org": "Queensland Sun Devils U19 All-Star Team",
+    "level": "unknown",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Harkness has also worked with the Queensland Sun Devils U19 All-Star Team"
+   },
+   {
+    "org": "University of Hawaii, Manoa",
+    "level": "NCAA D-I FBS",
+    "role": "Staff",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "as well as the University of Hawaii"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jacob Epps",
+  "program_id": "ncaa-515",
+  "current_title": "Assistant Football Coach",
+  "bio_url": "https://goyeo.com/sports/football/roster/coaches/jacob-epps/1672",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Oberlin College",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Zach Opsal",
+  "program_id": "ncaa-515",
+  "current_title": "Director of Recruiting and Alumni Engagement",
+  "bio_url": "https://goyeo.com/sports/football/roster/coaches/zach-opsal/1671",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Wisconsin-Madison",
+  "stints": [
+   {
+    "org": "Oberlin College",
+    "level": "NCAA D-III",
+    "role": "Director of Recruiting and Alumni Engagement",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Zach Opsal enters his first season at Oberlin as the Director of Recruiting and Alumni Engagement in 2026-27"
+   },
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Special Teams Analyst",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he was the Special Teams Analyst at Northwestern from 2016 to 2025"
+   },
+   {
+    "org": "Northern Illinois University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "serving as a graduate assistant for two years where the Huskies won back-to-back Mid-American Conference Championship titles"
+   },
+   {
+    "org": "University of Wisconsin-Madison",
+    "level": "NCAA D-I FBS",
+    "role": "Student Assistant",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "transitioning to a student assistant role where the Badgers were the Sports Bowl Champions in 2009"
+   },
+   {
+    "org": "Loyola Academy",
+    "level": "high school",
+    "role": "Special Teams Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Opsal was the Special Teams Coordinator at Loyola Academy"
+   },
+   {
+    "org": "Purdue University",
+    "level": "NCAA D-I FBS",
+    "role": "Coaching role",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Opsal has also held coaching roles at Purdue, Ave Maria, and Northern Illinois."
+   },
+   {
+    "org": "Ave Maria University",
+    "level": "NAIA",
+    "role": "Coaching role",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Opsal has also held coaching roles at Purdue, Ave Maria, and Northern Illinois."
+   },
+   {
+    "org": "University of Wisconsin-Madison",
+    "level": "NCAA D-I FBS",
+    "role": "Long Snapper (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Opsal was a long snapper for two years before transitioning to a student assistant role"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

@@ -1,0 +1,1000 @@
+[
+ {
+  "name": "Brad Spencer",
+  "program_id": "ncaa-492",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://northcentralcardinals.com/sports/football/roster/coaches/brad-spencer/4001",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "North Central College",
+  "stints": [
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In January 2022, he was appointed the 26th head coach in the history of the Cardinals' program."
+   },
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Assistant Head Coach / Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Offensive Coordinator 2015-2021"
+   },
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers / Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Wide Receivers Coach 2004-2019"
+   },
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2003,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Four-year letter winner as a player at North Central"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Shane Dierking",
+  "program_id": "ncaa-492",
+  "current_title": "Assistant Head Coach / Defensive Coordinator / Safeties Coach",
+  "bio_url": "https://northcentralcardinals.com/sports/football/roster/coaches/shane-dierking/4007",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "North Central College",
+  "stints": [
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Assistant Head Coach / Defensive Coordinator / Safeties Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Dierking was promoted to the position of assistant head coach in 2022"
+   },
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Defensive Backs",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "returned to the North Central College coaching staff prior to the 2018 season as the Cardinals' defensive coordinator"
+   },
+   {
+    "org": "Benedictine University (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach / Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Dierking coached at nearby Benedictine University during the 2016 and 2017 campaigns"
+   },
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Dierking began his coaching career as a graduate assistant at North Central from 2014-2016."
+   },
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Player (defensive back)",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2013,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Played in school-record 51 games at North Central from 2010-2013"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Eric Stuedemann",
+  "program_id": "ncaa-492",
+  "current_title": "Offensive Coordinator / Offensive Line Coach",
+  "bio_url": "https://northcentralcardinals.com/sports/football/roster/coaches/eric-stuedemann/4006",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "North Central College",
+  "stints": [
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was named the Cardinals' offensive coordinator prior to the 2022 campaign."
+   },
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "returned to Naperville prior to the 2019 season as the Cardinals' offensive line coach"
+   },
+   {
+    "org": "Aurora University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks and Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Aurora University, Offensive Coordinator/Quarterbacks and Wide Receivers Coach, 2014-2018"
+   },
+   {
+    "org": "University of Tennessee at Martin",
+    "level": "NCAA D-I FCS",
+    "role": "Quarterbacks and Running Backs Coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "University of Tennessee-Martin, Quarterbacks and Running Backs Coach, 2012-2013"
+   },
+   {
+    "org": "Mississippi State University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant - Quarterbacks and Offensive Line",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Mississippi State University, Graduate Assistant-Quarterbacks and Offensive Line, 2009-2011"
+   },
+   {
+    "org": "Mississippi State University",
+    "level": "NCAA D-I FBS",
+    "role": "Strength & Conditioning Assistant",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Mississippi State University, Strength & Conditioning Assistant, 2008-2009"
+   },
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "North Central College, defensive backs coach, 2007-2008"
+   },
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Tight End",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2006,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "A standout player at tight end for North Central College from 2003-2006"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Joe Fehrle",
+  "program_id": "ncaa-492",
+  "current_title": "Tight Ends Coach / Strength Coordinator / Assistant Special Teams Coordinator",
+  "bio_url": "https://northcentralcardinals.com/sports/football/roster/coaches/joe-fehrle/4003",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "North Central College",
+  "stints": [
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Tight Ends Coach / Strength Coordinator / Assistant Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2022, he was hired as the program's first full-time tight ends coach"
+   },
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant (Offensive Line)",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "joined the North Central College coaching staff prior to the 2018-2019 academic year as a graduate assistant coach"
+   },
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Offensive Lineman (left tackle)",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2017,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Fehrle played in all 44 of North Central's games from 2014-2017 on the offensive line"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Derrek Warkenthien",
+  "program_id": "ncaa-492",
+  "current_title": "Defensive Line Coach / Recruiting Coordinator",
+  "bio_url": "https://northcentralcardinals.com/sports/football/roster/coaches/derrek-warkenthien/4008",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "North Central College",
+  "stints": [
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "returns to the Cardinals' staff as defensive line coach and assistant strength coordinator in 2023"
+   },
+   {
+    "org": "University of Nevada",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant (Linebackers)",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "After spending the 2022 season as a graduate assistant at the University of Nevada"
+   },
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Defensive Graduate Assistant",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "joined the North Central College football coaching staff in fall 2020 as a defensive graduate assistant"
+   },
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2018,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "A four-year letter winner for the Cardinals from 2015-2018"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Clay Martin",
+  "program_id": "ncaa-492",
+  "current_title": "Special Team Coordinaor / Cornerbacks Coach / Academic and Career Coordinator",
+  "bio_url": "https://northcentralcardinals.com/sports/football/roster/coaches/clay-martin/4014",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Wisconsin-Milwaukee",
+  "stints": [
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Cornerbacks Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Clay Martin rejoined the North Central College football coaching staff prior to the 2025 season"
+   },
+   {
+    "org": "North Park University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Defensive Backs",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "stepping into the role of head defensive coordinator and defensive backs coach in the 2025 season"
+   },
+   {
+    "org": "North Park University",
+    "level": "NCAA D-III",
+    "role": "Co-Defensive Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "co-defensive coordinator and linebackers coach at North Park University beginning in the 2023 season"
+   },
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Defensive Graduate Assistant (Nickels)",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Martin first coached for the Cardinals as a defensive graduate assistant for the Cardinals in 2022"
+   },
+   {
+    "org": "Millikin University",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach / Tight Ends",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "launched his collegiate coaching career at Milikin University in 2021 as the team's running backs coach"
+   },
+   {
+    "org": "Beloit Memorial High School",
+    "level": "high school",
+    "role": "Defensive Coordinator / Linebackers / Running Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Martin began his coaching career at Beloit Memorial High School in Beloit, Wis., serving as the school's defensive coordinator"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Luke Foster",
+  "program_id": "ncaa-492",
+  "current_title": "Quarterbacks Coach",
+  "bio_url": "https://northcentralcardinals.com/sports/football/roster/coaches/luke-foster/4009",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Iowa",
+  "stints": [
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant (offense), then Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the North Central College coaching staff prior to the 2023 season as a graduate assistant coach"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Assistant (Quarterbacks and Running Backs)",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "as an offensive assistant with quarterbacks and running backs from 2020-2022"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Player Personnel Assistant",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as a player personnel assistant for the Hawkeyes from 2018-2020"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Trace Healy",
+  "program_id": "ncaa-492",
+  "current_title": "Linebackers Coach / Community Outreach Coordinator",
+  "bio_url": "https://northcentralcardinals.com/sports/football/roster/coaches/trace-healy/4018",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Wesleyan University",
+  "stints": [
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Trace Healy joined the North Central College football coaching staff in the summer of 2026 as a linebackers coach."
+   },
+   {
+    "org": "Yale University",
+    "level": "NCAA D-I FCS",
+    "role": "Special Teams Quality Control Coach / Football Operations Assistant",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "serving as the Special Teams Quality Control Coach and Football Operations Assistant at Yale University"
+   },
+   {
+    "org": "Wesleyan University (Connecticut)",
+    "level": "NCAA D-III",
+    "role": "Player (career ended by injury)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Healy coached at his alma mater, Wesleyan University, following a career-ending injury"
+   },
+   {
+    "org": "Wesleyan University (Connecticut)",
+    "level": "NCAA D-III",
+    "role": "Student Coach / Outside Linebackers and Defensive Ends Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he rose to outside linebackers and defensive ends coach as the Cardinals won the NESCAC in 2024"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ethan Vashel",
+  "program_id": "ncaa-492",
+  "current_title": "Graduate Assistant Coach - Wide Receivers",
+  "bio_url": "https://northcentralcardinals.com/sports/football/roster/coaches/ethan-vashel/4013",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Middlebury College",
+  "stints": [
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant Coach - Wide Receivers",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the North Central College football coaching staff prior to the 2025 season as a graduate assistant coach"
+   },
+   {
+    "org": "University of Connecticut",
+    "level": "NCAA D-I FBS",
+    "role": "Operations Intern",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He served as an operations intern at the University of Connecticut in 2024"
+   },
+   {
+    "org": "Yale University",
+    "level": "NCAA D-I FCS",
+    "role": "Recruiting Intern",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "worked as a recruiting intern at Yale University (Connecticut) from 2022\u20132024"
+   },
+   {
+    "org": "Middlebury College",
+    "level": "NCAA D-III",
+    "role": "Wide Receiver / Quarterback / Running Back",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Vashel played wide receiver, quarterback and running back at Middlebury College (Vermont) from 2021\u20132024"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jax Kinninger",
+  "program_id": "ncaa-492",
+  "current_title": "Graduate Assistant Coach - Nickels",
+  "bio_url": "https://northcentralcardinals.com/sports/football/roster/coaches/jax-kinninger/4025",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Alma College",
+  "stints": [
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant Coach - Nickels",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jax Kinninger joined the North Central College football coaching staff prior to the 2026 season as a graduate assistant coach"
+   },
+   {
+    "org": "Olivet Nazarene University",
+    "level": "NAIA",
+    "role": "Wide Receivers Coach / Running Backs Coach (spring) / Film Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He also worked as the program\u2019s film coordinator from 2024 to 2026"
+   },
+   {
+    "org": "Alma College",
+    "level": "NCAA D-III",
+    "role": "Player (three-year captain council member)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He was a three-year captain council member at Alma"
+   },
+   {
+    "org": "Alma College",
+    "level": "NCAA D-III",
+    "role": "Assistant Wide Receivers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Kinninger was the assistant wide receivers coach at Alma College (Mich.) during his senior year"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Rylan Watkins",
+  "program_id": "ncaa-492",
+  "current_title": "Graduate Assistant Coach - Offensive Line",
+  "bio_url": "https://northcentralcardinals.com/sports/football/roster/coaches/rylan-watkins/4026",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "DePauw University",
+  "stints": [
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant Coach - Offensive Line",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Rylan Watkins joined the North Central College football coaching staff prior to the 2026 season as a graduate assistant"
+   },
+   {
+    "org": "DePauw University",
+    "level": "NCAA D-III",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2025,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Watkins played offensive line at DePauw University (Ind.) from 2022 to 2026"
+   },
+   {
+    "org": "Pike High School",
+    "level": "high school",
+    "role": "Defensive Line Intern",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "gained experience as a defensive line intern at Pike High School (Ind.)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Brian McInerney",
+  "program_id": "ncaa-492",
+  "current_title": "Graduate Assistant Coach - Defensive Backs",
+  "bio_url": "https://northcentralcardinals.com/sports/football/roster/coaches/brian-mcinerney/4027",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "University of Dayton",
+  "stints": [
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant Coach - Defensive Backs",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Brian McInerney joined the North Central College coaching staff prior to the 2026 season as a graduate assistant coach"
+   },
+   {
+    "org": "University of Dayton",
+    "level": "NCAA D-I FCS",
+    "role": "Student Assistant Coach (Linebackers, Defensive Line, Safeties)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "McInerney served as a student assistant coach at the University of Dayton"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Martin Egbo",
+  "program_id": "ncaa-492",
+  "current_title": "Assistant Coach - Defensive Line",
+  "bio_url": "https://northcentralcardinals.com/sports/football/roster/coaches/martin-egbo/4017",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Defensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach - Defensive Line"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mavolio Grier",
+  "program_id": "ncaa-492",
+  "current_title": "Assistant Coach - Safeties",
+  "bio_url": "https://northcentralcardinals.com/sports/football/roster/coaches/mavolio-grier/4002",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Morris Brown College",
+  "stints": [
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Linebackers Coach / Assistant Coach - Safeties",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "has coached linebackers since 2023"
+   },
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he transitioned to coaching North Central's running backs fom 2018 to 2022"
+   },
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Assistant",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Mavolio Grier joined the North Central coaching staff in 2010."
+   },
+   {
+    "org": "Illinois Valley Community College",
+    "level": "NJCAA/JUCO",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Grier played two years at Illinois Valley Community College"
+   },
+   {
+    "org": "Morris Brown College",
+    "level": "unknown",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He went on to play two more years at Morris Brown College (Georgia)"
+   },
+   {
+    "org": "Downers Grove South High School",
+    "level": "high school",
+    "role": "Volunteer Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "has been a volunteer coach at Downers Grove South and Naperville Central High Schools"
+   },
+   {
+    "org": "Naperville Central High School",
+    "level": "high school",
+    "role": "Volunteer Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "has been a volunteer coach at Downers Grove South and Naperville Central High Schools"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tyler Egan",
+  "program_id": "ncaa-492",
+  "current_title": "Assistant Coach - Running Backs",
+  "bio_url": "https://northcentralcardinals.com/sports/football/roster/coaches/tyler-egan/4015",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "North Central College",
+  "stints": [
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Running Backs",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Entering the 2024 campaign, Egan will coach North Central's running backs."
+   },
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Offensive Graduate Assistant / Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "joined the North Central College football coaching staff in fall 2020 as an offensive graduate assistant"
+   },
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Tight End",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2019,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Egan was a three-year letter winner for North Central at tight end"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Nic Rummell",
+  "program_id": "ncaa-492",
+  "current_title": "Assistant Coach - Wide Receivers",
+  "bio_url": "https://northcentralcardinals.com/sports/football/roster/coaches/nic-rummell/4016",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Wide Receivers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach - Wide Receivers"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jarod Thornton",
+  "program_id": "ncaa-492",
+  "current_title": "Assistant Coach - Offensive Line",
+  "bio_url": "https://northcentralcardinals.com/sports/football/roster/coaches/jarod-thornton/4028",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Offensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach - Offensive Line"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Chris Nendick",
+  "program_id": "ncaa-492",
+  "current_title": "Assistant Coach - Kicking Specialist",
+  "bio_url": "https://northcentralcardinals.com/sports/football/roster/coaches/chris-nendick/4005",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Kicking Specialist",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach - Kicking Specialist"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Bill Wienke",
+  "program_id": "ncaa-492",
+  "current_title": "Assistant Coach - Offensive Line",
+  "bio_url": "https://northcentralcardinals.com/sports/football/roster/coaches/bill-wienke/4019",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Illinois State University",
+  "stints": [
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Offensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He now serves as an assistant coach, along with offensive coordinator Eric Stuedemann, working with the offensive line."
+   },
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the defensive coordinator from 2004 to 2006 and from 2008 to 2009"
+   },
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the defensive coordinator from 2004 to 2006 and from 2008 to 2009"
+   },
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Bill Wienke served as the linebackers coach from 2002 to 2009"
+   },
+   {
+    "org": "Unnamed high school",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he gained 16 years of head coaching experience in football and wrestling"
+   },
+   {
+    "org": "Unnamed high school",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "wrestling",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he gained 16 years of head coaching experience in football and wrestling"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

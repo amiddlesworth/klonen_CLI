@@ -1,0 +1,407 @@
+[
+ {
+  "name": "Mike Neale",
+  "program_id": "ncaa-85",
+  "current_title": "Head Football Coach / Defensive Coordinator",
+  "bio_url": "https://buffalostateathletics.com/sports/football/roster/coaches/mike-neale/1567",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "California State University, San Marcos",
+  "stints": [
+   {
+    "org": "Buffalo State, State University of New York",
+    "level": "NCAA D-III",
+    "role": "Head Football Coach / Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Buffalo State has hired Mike Neale as the next head coach of the Bengals' football program"
+   },
+   {
+    "org": "Delaware Valley University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive Coordinator - Delaware Valley (2024-25)"
+   },
+   {
+    "org": "Franklin College",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Special Teams Coordinator/Defensive Backs Coach - Franklin College (2023)"
+   },
+   {
+    "org": "Whittier College",
+    "level": "NCAA D-III",
+    "role": "Head Football Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Head Football Coach - Whittier College (2016-22)"
+   },
+   {
+    "org": "Albright College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Defensive Coordinator, Recruiting Coordinator, Special Teams Coordinator, position coach)",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Coach - Albright College (2007-15)"
+   },
+   {
+    "org": "Valhalla High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spending six seasons as an assistant coach at the high school level at his alma mater Valhalla High School"
+   },
+   {
+    "org": "Grossmont College",
+    "level": "NJCAA/JUCO",
+    "role": "Player (return specialist)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Neale continued his career at Grossmont College, receiving all conference recognition as a return specialist"
+   },
+   {
+    "org": "Missouri State University",
+    "level": "NCAA D-I FBS",
+    "role": "Player (wide receiver)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "transferred to complete his playing career as a wide receiver at Division I Missouri State University"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "John Marzka",
+  "program_id": "ncaa-85",
+  "current_title": "Assistant Football Coach - Offensive Coordinator / QB Coach",
+  "bio_url": "https://buffalostateathletics.com/sports/football/roster/coaches/john-marzka/1568",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Allegheny College",
+  "stints": [
+   {
+    "org": "Buffalo State, State University of New York",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / QB Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "addition of John Marzka to the coaching staff for the upcoming 2026 season"
+   },
+   {
+    "org": "United States Military Academy Preparatory School",
+    "level": "high school",
+    "role": "Head Prep Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "head prep coach for the United State Military Academy at West Point. Holding the position since 2023"
+   },
+   {
+    "org": "Albright College",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Marzka most notably was the head coach at Albright College from 2007-2022"
+   },
+   {
+    "org": "Allegheny College",
+    "level": "NCAA D-III",
+    "role": "Player (center, co-captain)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "co-captain and center of the Gators 1990 Division III National Championship team"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Don Grinstead",
+  "program_id": "ncaa-85",
+  "current_title": "Assistant Football Coach - Offensive Line",
+  "bio_url": "https://buffalostateathletics.com/sports/football/roster/coaches/don-grinstead/1569",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Eastern Kentucky University",
+  "stints": [
+   {
+    "org": "Buffalo State, State University of New York",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "addition of Don Grinstead to the coaching staff for the upcoming 2026 season"
+   },
+   {
+    "org": "Delaware Valley University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "most recently serving as the defensive line coach at Delaware Valley, where he spent two seasons"
+   },
+   {
+    "org": "Phoenixville Area High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Grinstead saw time as the head coach at Phoenixville High School and Pottstown Highschool"
+   },
+   {
+    "org": "Pottstown High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In 2015, he led Pottstown High School to their first winning season"
+   },
+   {
+    "org": "Dayton Drive",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "play one semi-professional season with the Dayton Drive"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Anthony Mathews",
+  "program_id": "ncaa-85",
+  "current_title": "Assistant Football Coach - Runnings Backs",
+  "bio_url": "https://buffalostateathletics.com/sports/football/roster/coaches/anthony-mathews/1570",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Buffalo State, State University of New York",
+    "level": "NCAA D-III",
+    "role": "Running Backs / Fullbacks Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he now serves as the team's running backs and fullbacks coach"
+   },
+   {
+    "org": "Buffalo State, State University of New York",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Defensive Backs",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the coaching staff in 2018, under head coach Jerry Boyes. After one season assisting with the defensive backs"
+   },
+   {
+    "org": "St. Joseph's Collegiate Institute",
+    "level": "high school",
+    "role": "Head Junior Varsity Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he served as the head junior varsity coach at St. Joe's Collegiate Institute in 2017"
+   },
+   {
+    "org": "Kenmore East High School",
+    "level": "high school",
+    "role": "Defensive Backs / Running Backs Coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "after coaching the defensive backs and running backs for two years at Kenmore East High School"
+   },
+   {
+    "org": "Kenmore West High School",
+    "level": "high school",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A former player for Kenmore West High School"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Anthony Sessi",
+  "program_id": "ncaa-85",
+  "current_title": "Assistant Football Coach - Wide Receivers",
+  "bio_url": "https://buffalostateathletics.com/sports/football/roster/coaches/anthony-sessi/1571",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Buffalo State, State University of New York",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach - Wide Receivers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach - Wide Receivers"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Luke Atlas",
+  "program_id": "ncaa-85",
+  "current_title": "Assistant Football Coach - Linebackers",
+  "bio_url": "https://buffalostateathletics.com/sports/football/roster/coaches/luke-atlas/1572",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Buffalo State, State University of New York",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach - Linebackers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach - Linebackers"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Chris Gallivan",
+  "program_id": "ncaa-85",
+  "current_title": "Assistant Football Coach - Defensive Line",
+  "bio_url": "https://buffalostateathletics.com/sports/football/roster/coaches/chris-gallivan/1573",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Buffalo State, State University of New York",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach - Defensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach - Defensive Line"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Javon Washington",
+  "program_id": "ncaa-85",
+  "current_title": "Assistant Football Coach",
+  "bio_url": "https://buffalostateathletics.com/sports/football/roster/coaches/javon-washington/1578",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Buffalo State, State University of New York",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Caleb Frustino",
+  "program_id": "ncaa-85",
+  "current_title": "Assistant Football Coach - Defensive Backs",
+  "bio_url": "https://buffalostateathletics.com/sports/football/roster/coaches/caleb-frustino/1582",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Buffalo State, State University of New York",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach - Defensive Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach - Defensive Backs"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

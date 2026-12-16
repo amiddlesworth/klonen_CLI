@@ -1,0 +1,408 @@
+[
+ {
+  "name": "Jason Lebeau",
+  "program_id": "ncaa-775",
+  "current_title": "Head Coach",
+  "bio_url": "https://wnegoldenbears.com/sports/football/roster/coaches/jason-lebeau-10-16/419",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": "Western New England University",
+  "stints": [
+   {
+    "org": "Western New England University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was named head coach of the Western New England University football program on May 8, 2018"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Frank Forcucci",
+  "program_id": "ncaa-775",
+  "current_title": "Defensive Coordinator / Recruiting",
+  "bio_url": "https://wnegoldenbears.com/sports/football/roster/coaches/frank-forcucci/420",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of New Haven",
+  "stints": [
+   {
+    "org": "Western New England University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Recruiting",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was hired as the Defensive Coordinator of the Western New England University football team on February 13, 2023"
+   },
+   {
+    "org": "University of New Haven",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach (Linebackers)",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Forcucci spent one season at his alma mater in 2021"
+   },
+   {
+    "org": "Becker College",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Forcucci served as the head coach of the Hawks of Becker College, in Worcester, Massachusetts from 2016-2021"
+   },
+   {
+    "org": "Becker College",
+    "level": "NCAA D-III",
+    "role": "Associate Head Coach / Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "while also serving as an associate head coach and defensive coordinator for the Hawks from 2012-2015"
+   },
+   {
+    "org": "University of Massachusetts, Amherst",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Forcucci would spend one additional season back in Amherst, at the University of Massachusetts, leading the defense in 2011"
+   },
+   {
+    "org": "Central Connecticut State University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "guiding CCSU to an 8-3 record in 2010"
+   },
+   {
+    "org": "Northeastern University",
+    "level": "NCAA D-I",
+    "role": "Defensive Coordinator / Defensive Backs",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "make a stop at Northeastern University in 2009, leading the defense and defensive backs for one season"
+   },
+   {
+    "org": "Fordham University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Forcucci then took his talents to Fordham University where he was named Defensive Coordinator in 2006"
+   },
+   {
+    "org": "Central Connecticut State University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach (defense / linebackers)",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2004, Forcucci moved to Central Connecticut State University"
+   },
+   {
+    "org": "University of Massachusetts, Amherst",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Line / Outside Linebackers",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "including his first four years at the University of Massachusetts, Amherst (1999-2003)"
+   },
+   {
+    "org": "University of New Haven",
+    "level": "NCAA D-I FCS",
+    "role": "Player",
+    "sport": "baseball",
+    "start_year": 1984,
+    "end_year": 1987,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "he helped lead the Chargers baseball team to four NCAA Division II Northeast Region Championships"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Connor Dunn",
+  "program_id": "ncaa-775",
+  "current_title": "Offensive Coordinator / Equipment",
+  "bio_url": "https://wnegoldenbears.com/sports/football/roster/coaches/connor-dunn-22/423",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Western New England University",
+  "stints": [
+   {
+    "org": "Western New England University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant (Defense) / Offensive Coordinator / Equipment",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "returns to Western New England as a graduate assistant coach on defense"
+   },
+   {
+    "org": "Western New England University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "after playing in 20 games for the Golden Bears over his career"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Isiah Tolbert",
+  "program_id": "ncaa-775",
+  "current_title": "Defensive Line Coach",
+  "bio_url": "https://wnegoldenbears.com/sports/football/roster/coaches/isiah-tolbert/424",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Western New England University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Line Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Scott Taylor",
+  "program_id": "ncaa-775",
+  "current_title": "Linebacker Coach",
+  "bio_url": "https://wnegoldenbears.com/sports/football/roster/coaches/scott-taylor/425",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Western New England University",
+    "level": "NCAA D-III",
+    "role": "Linebacker Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Linebacker Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Nick Barrett",
+  "program_id": "ncaa-775",
+  "current_title": "Offensive Line Coach / Video Coordinator",
+  "bio_url": "https://wnegoldenbears.com/sports/football/roster/coaches/nick-barrett/426",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Western New England University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach / Video Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Offensive Line Coach / Video Coordinator"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Patrick Welkley",
+  "program_id": "ncaa-775",
+  "current_title": "Running Backs / Kickers Coach",
+  "bio_url": "https://wnegoldenbears.com/sports/football/roster/coaches/patrick-welkley/421",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Western New England University",
+    "level": "NCAA D-III",
+    "role": "Running Backs / Kickers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Running Backs / Kickers Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Robert Coe",
+  "program_id": "ncaa-775",
+  "current_title": "Tight Ends / Snappers Coach",
+  "bio_url": "https://wnegoldenbears.com/sports/football/roster/coaches/robert-coe/422",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "American International College",
+  "stints": [
+   {
+    "org": "Western New England University",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach / Tight Ends / Snappers Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joins the Western New England football staff for his first season as the running backs coach for 2022"
+   },
+   {
+    "org": "Westfield State University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "having been an offensive coach for Westfield State University"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Nic Tardif",
+  "program_id": "ncaa-775",
+  "current_title": "Offensive Line Coach",
+  "bio_url": "https://wnegoldenbears.com/sports/football/roster/coaches/nic-tardif/427",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Western New England University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Offensive Line Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Rob Reis",
+  "program_id": "ncaa-775",
+  "current_title": "Offensive Line Assistant Coach",
+  "bio_url": "https://wnegoldenbears.com/sports/football/roster/coaches/rob-reis/428",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Western Connecticut State University",
+  "stints": [
+   {
+    "org": "Western New England University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Offensive Line",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "is in his third year as an assistant coach with the Western New England University football program in 2022"
+   },
+   {
+    "org": "Western Connecticut State University",
+    "level": "NCAA D-III",
+    "role": "Assistant Offensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Following his playing career, Reis served as an assistant offensive line coach for the Colonials."
+   },
+   {
+    "org": "Manchester High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Reis previously held assistant coaching positions at Manchester High School and Newington High School."
+   },
+   {
+    "org": "Newington High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Reis previously held assistant coaching positions at Manchester High School and Newington High School."
+   },
+   {
+    "org": "Western Connecticut State University",
+    "level": "NCAA D-III",
+    "role": "Offensive Lineman (three-year starter, captain)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2018,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Reis played collegiately at Western Connecticut State University, where he was a three-year starter"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

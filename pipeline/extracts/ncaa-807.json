@@ -1,0 +1,506 @@
+[
+ {
+  "name": "Austin Holter",
+  "program_id": "ncaa-807",
+  "current_title": "Head Coach (RB)",
+  "bio_url": "https://woosterathletics.com/sports/football/roster/coaches/austin-holter/485",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "The College of Wooster",
+  "stints": [
+   {
+    "org": "The College of Wooster",
+    "level": "NCAA D-III",
+    "role": "Head Coach (Running Backs)",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "has served as the College's 23rd head football coach since March 2025."
+   },
+   {
+    "org": "Wooster High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "has served as head coach at Wooster High School since 2021"
+   },
+   {
+    "org": "Denison University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Holter helped the Big Red to a 51-20 record and two NCAC titles as offensive coordinator from 2013-21."
+   },
+   {
+    "org": "Denison University",
+    "level": "NCAA D-III",
+    "role": "Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Prior to his elevation to offensive coordinator, Holter spent two years as the Big Red's quarterback coach."
+   },
+   {
+    "org": "The College of Wooster",
+    "level": "NCAA D-III",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "As a Scot, Holter led the program to an 8-2 record as a junior"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Kaleb Jarrett",
+  "program_id": "ncaa-807",
+  "current_title": "Asst. Coach / Offensive Coordinator (QB)",
+  "bio_url": "https://woosterathletics.com/sports/football/roster/coaches/kaleb-jarrett/486",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Olivet",
+  "stints": [
+   {
+    "org": "The College of Wooster",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "has served as The College of Wooster football program's offensive coordinator since the summer of 2025."
+   },
+   {
+    "org": "Denison University",
+    "level": "NCAA D-III",
+    "role": "Quarterbacks Coach / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Jarrett came to Wooster from Denison University, where he consistently developed and mentored successful quarterbacks with the Big Red."
+   },
+   {
+    "org": "The University of Olivet",
+    "level": "NCAA D-III",
+    "role": "Quarterback (team captain)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "As a quarterback, Jarrett was elected team captain at The University of Olivet."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mason Tomblin",
+  "program_id": "ncaa-807",
+  "current_title": "Asst. Coach / Defensive Coordinator (LB)",
+  "bio_url": "https://woosterathletics.com/sports/football/roster/coaches/mason-tomblin/487",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Ohio Wesleyan University",
+  "stints": [
+   {
+    "org": "The College of Wooster",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "is The College of Wooster football team's defensive coordinator, coming to the College during the spring 2025 semester."
+   },
+   {
+    "org": "Iowa State University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant (Linebackers) / Director of Defensive Scouting / Assistant Linebackers Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Tomblin returned home following a four-year stop at Iowa State University."
+   },
+   {
+    "org": "Ohio University",
+    "level": "NCAA D-I FBS",
+    "role": "Linebackers and Recruiting Graduate Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Tomblin was a linebackers and recruiting graduate assistant at Ohio University"
+   },
+   {
+    "org": "Ohio Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach / Assistant Director of Recruiting",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "a defensive line coach and assistant director of recruiting at Ohio Wesleyan University"
+   },
+   {
+    "org": "Miami University (Ohio)",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Intern (Quarterbacks)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "a graduate intern at Miami University (Ohio) working with the quarterbacks"
+   },
+   {
+    "org": "Ohio Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "The Ohio Wesleyan four-year letterwinner earned honorable mention All-North Coast Athletic Conference status at linebacker."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Austin Anderson",
+  "program_id": "ncaa-807",
+  "current_title": "Asst. Coach (OL)",
+  "bio_url": "https://woosterathletics.com/sports/football/roster/coaches/austin-anderson/491",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Indiana Wesleyan University",
+  "stints": [
+   {
+    "org": "The College of Wooster",
+    "level": "NCAA D-III",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Anderson joined the staff in advance of the 2025 season."
+   },
+   {
+    "org": "Calvin University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line / Linebackers / Video Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Anderson arrived in Wooster following a stint at Calvin University, where he was part of the program's inaugural team."
+   },
+   {
+    "org": "Indiana Wesleyan University",
+    "level": "NAIA",
+    "role": "Defensive Assistant Coach / Video Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Anderson started his coaching career at Indiana Wesleyan University where he was a defensive assistant coach and video coordinator."
+   },
+   {
+    "org": "Indiana Wesleyan University",
+    "level": "NAIA",
+    "role": "Tight End / Offensive Lineman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Anderson was a tight end and offensive lineman at Indiana Wesleyan and graduated from there in 2022"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Keyshon Camp",
+  "program_id": "ncaa-807",
+  "current_title": "Asst. Coach (DL)",
+  "bio_url": "https://woosterathletics.com/sports/football/roster/coaches/keyshon-camp/488",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Pittsburgh",
+  "stints": [
+   {
+    "org": "The College of Wooster",
+    "level": "NCAA D-III",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was named the defensive line coach in the summer of 2025."
+   },
+   {
+    "org": "Rocky Mountain College",
+    "level": "NAIA",
+    "role": "Defensive Staff",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "started his coaching coaching career at Rocky Mountain College following a professional career"
+   },
+   {
+    "org": "Birmingham Stallions",
+    "level": "pro/semi-pro",
+    "role": "Defensive Lineman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Camp was a key defensive force in Birmingham's 2023 USFL championship"
+   },
+   {
+    "org": "University of Pittsburgh",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Tackle",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Prior to signing a professional contract, Camp played at the University of Pittsburgh"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Keetrone Singleton",
+  "program_id": "ncaa-807",
+  "current_title": "Asst. Coach (WR / Academic Success)",
+  "bio_url": "https://woosterathletics.com/sports/football/roster/coaches/keetrone-singleton/490",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "The College of Wooster",
+  "stints": [
+   {
+    "org": "The College of Wooster",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers / Academic Success",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "a 2021 College of Wooster alumnus, is in year six on staff"
+   },
+   {
+    "org": "The College of Wooster",
+    "level": "NCAA D-III",
+    "role": "Strong Safeties",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Singleton currently mentors the wide receivers after spending his first year working with the strong safeties."
+   },
+   {
+    "org": "The College of Wooster",
+    "level": "NCAA D-III",
+    "role": "Slot Receiver / Special Teams",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "As a player, Singleton was a regular in the rotation at slot receiver"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jim Dobney",
+  "program_id": "ncaa-807",
+  "current_title": "Asst. Coach (TE)",
+  "bio_url": "https://woosterathletics.com/sports/football/roster/coaches/jim-dobney/492",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Ohio University",
+  "stints": [
+   {
+    "org": "The College of Wooster",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Tight Ends)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "is back helping The College of Wooster football team as an assistant coach."
+   },
+   {
+    "org": "The College of Wooster",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Dobney spent 11 years at the College during his first stint on staff"
+   },
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "The 41-year coaching veteran was an assistant at Baldwin Wallace University for nine seasons"
+   },
+   {
+    "org": "Medina High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "had head coach stints at Medina High School and Firelands High School, spanning 14 seasons"
+   },
+   {
+    "org": "Firelands High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "had head coach stints at Medina High School and Firelands High School, spanning 14 seasons"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jake Russell",
+  "program_id": "ncaa-807",
+  "current_title": "Asst. Coach (DB)",
+  "bio_url": "https://woosterathletics.com/sports/football/roster/coaches/jake-russell/500",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Oberlin College",
+  "stints": [
+   {
+    "org": "The College of Wooster",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Defensive Backs)",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jacob Russell joined The College of Wooster football staff in 2026 as an assistant coach."
+   },
+   {
+    "org": "Cloverleaf High School",
+    "level": "high school",
+    "role": "Tight Ends / Linebackers / Quarterbacks / JV Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Russell spent two seasons as an assistant at Cloverleaf High School."
+   },
+   {
+    "org": "Oberlin College",
+    "level": "NCAA D-III",
+    "role": "Player (defense, two-time team captain)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Russell played at Oberlin and logged over 100 tackles and nearly 20 tackles for loss during his career."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Parker Smith",
+  "program_id": "ncaa-807",
+  "current_title": "Asst. Coach (Special Teams / DB)",
+  "bio_url": "https://woosterathletics.com/sports/football/roster/coaches/parker-smith/494",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Heidelberg University",
+  "stints": [
+   {
+    "org": "The College of Wooster",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach, part-time (Cornerbacks / Specialists)",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined The College of Wooster football team's staff in a part-time role in 2025."
+   },
+   {
+    "org": "Wooster High School",
+    "level": "high school",
+    "role": "Special Teams Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Smith coached two seasons at Wooster High School, where he was the special teams coordinator."
+   },
+   {
+    "org": "Heidelberg University",
+    "level": "NCAA D-III",
+    "role": "Punter / Linebacker",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "D3football.com\u2019s first-team All-American punter as a fifth-year player at Heidelberg University"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

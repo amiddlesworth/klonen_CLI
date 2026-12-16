@@ -1,0 +1,450 @@
+[
+ {
+  "name": "Eric Jendryaszek",
+  "program_id": "ncaa-30067",
+  "current_title": "Head Coach",
+  "bio_url": "https://morrisvillemustangs.com/staff-directory/eric-jendryaszek/180",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "SUNY Cortland",
+  "stints": [
+   {
+    "org": "SUNY Morrisville",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "has been named head coach of the Mustangs football program entering the 2025 season"
+   },
+   {
+    "org": "The College of New Jersey",
+    "level": "NCAA D-III",
+    "role": "Interim Head Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "most recently as interim head coach in 2024"
+   },
+   {
+    "org": "The College of New Jersey",
+    "level": "NCAA D-III",
+    "role": "Recruiting Coordinator / Offensive Coordinator / Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Jendryaszek served as the recruiting coordinator, was the offensive coordinator for four seasons and was the offensive line coach"
+   },
+   {
+    "org": "King's College",
+    "level": "NCAA D-III",
+    "role": "Assistant Offensive Coach (Recruiting Coordinator, Run Game Coordinator, Offensive Line)",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Jendryaszek spent seven seasons with Kings College as the assistant offensive football coach"
+   },
+   {
+    "org": "SUNY Cortland",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "returning to his alma mater as an offensive line coach in August 2008 for the next two seasons"
+   },
+   {
+    "org": "Rochester Raiders",
+    "level": "pro/semi-pro",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "continuing his playing career with the Rochester Raiders, a member of the Continental Indoor Football League"
+   },
+   {
+    "org": "SUNY Cortland",
+    "level": "NCAA D-III",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2005,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "An offensive lineman for the Red Dragons from 2002-2005"
+   }
+  ],
+  "notes": "TCNJ eight seasons ending 2024 -> 2017-2024 (derived); King's 2010-2016 derived from Cortland 2008-09 and TCNJ start. Rochester Raiders (indoor) two years after 2006 graduation, won 2007 title; sport is indoor/arena football."
+ },
+ {
+  "name": "Jake Orlando",
+  "program_id": "ncaa-30067",
+  "current_title": "Assistant Head Coach / Offensive Coordinator / Quarterbacks  / Recruiting Coordinator",
+  "bio_url": "https://morrisvillemustangs.com/staff-directory/jake-orlando/103",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "SUNY Cortland",
+  "stints": [
+   {
+    "org": "SUNY Morrisville",
+    "level": "NCAA D-III",
+    "role": "Assistant Head Coach / Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "overseeing the quarterbacks beginning with the spring 2024 off-season"
+   },
+   {
+    "org": "University of New Haven",
+    "level": "NCAA D-II",
+    "role": "Tight Ends / Quarterbacks / Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Orlando continued his coaching career at the University of New Haven in the spring 2020"
+   },
+   {
+    "org": "SUNY Morrisville",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "having served a year as the running backs coach in 2019"
+   },
+   {
+    "org": "Syracuse University",
+    "level": "NCAA D-I FBS",
+    "role": "Intern",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Orlando came to Morrisville in 2019 via Syracuse University where he completed a year-long internship"
+   }
+  ],
+  "notes": "New Haven three seasons from 2020 -> 2020-2022 derived; Syracuse year-long internship before 2019 -> 2018 derived. Also spent two seasons as an assistant to the offensive coordinator (org not stated, not coded as a stint)."
+ },
+ {
+  "name": "Walter Burks",
+  "program_id": "ncaa-30067",
+  "current_title": "Defensive Backs",
+  "bio_url": "https://morrisvillemustangs.com/staff-directory/walter-burks/3",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "SUNY Morrisville",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Defensive Backs)",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "rejoining the staff as assistant coach responsible for defensive backs in 2015"
+   },
+   {
+    "org": "SUNY Morrisville",
+    "level": "unknown",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In five seasons on staff with the Mustangs"
+   },
+   {
+    "org": "Syracuse Express",
+    "level": "pro/semi-pro",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Burks served as the head coach for the Syracuse Express Semi-Pro Football team for two years"
+   }
+  ],
+  "notes": "Earlier Morrisville stint was five seasons including 2003, ended six years before 2015 return (years not coded). Syracuse Express second season was 2002 -> 2001-2002 derived. Also VP of New York Amateur Football League (admin, 3 years). Non-sports: six years U.S. Marine Corps."
+ },
+ {
+  "name": "Jason Martin",
+  "program_id": "ncaa-30067",
+  "current_title": "Linebackers Coach",
+  "bio_url": "https://morrisvillemustangs.com/staff-directory/jason-martin/18",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "SUNY Morrisville",
+    "level": "NCAA D-III",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Linebackers Coach"
+   }
+  ],
+  "notes": "No bio text."
+ },
+ {
+  "name": "Colin Schaeffer",
+  "program_id": "ncaa-30067",
+  "current_title": "Defensive Coordinator / Linebackers Coach",
+  "bio_url": "https://morrisvillemustangs.com/staff-directory/colin-schaeffer/191",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Juniata College",
+  "stints": [
+   {
+    "org": "SUNY Morrisville",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Linebackers Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the addition of Colin Schaeffer to his staff for the upcoming spring 2026 season"
+   },
+   {
+    "org": "Hobart College",
+    "level": "NCAA D-III",
+    "role": "Co-Special Teams Coordinator / Linebackers Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Co-Special Teams Coordinator and Linebackers Coach for the 2024 and 2025 seasons"
+   },
+   {
+    "org": "Bucknell University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Line Coach / Linebackers Coach / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Schaeffer spent three seasons with Bucknell University as a Defensive Line Coach, Linebackers Coach and Special Teams Coordinator"
+   },
+   {
+    "org": "SUNY Cortland",
+    "level": "NCAA D-III",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Schaeffer spent three seasons at SUNY Cortland as a linebackers coach"
+   },
+   {
+    "org": "Seton Hill University",
+    "level": "NCAA D-II",
+    "role": "Defensive Line Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "stints at Seton Hill University as a defensive line assistant coach"
+   },
+   {
+    "org": "Muhlenberg College",
+    "level": "NCAA D-III",
+    "role": "Outside Linebackers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Muhlenberg College as an outside linebackers coach"
+   },
+   {
+    "org": "Juniata College",
+    "level": "NCAA D-III",
+    "role": "Inside Linebacker",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Schaeffer was an inside linebacker for the Eagles"
+   }
+  ],
+  "notes": "Bucknell three seasons before Hobart 2024 -> 2021-2023 derived. Juniata degree 2016."
+ },
+ {
+  "name": "Michael Ihejeto",
+  "program_id": "ncaa-30067",
+  "current_title": "Assistant Coach - Offense",
+  "bio_url": "https://morrisvillemustangs.com/staff-directory/michael-ihejeto/197",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Northern Colorado",
+  "stints": [
+   {
+    "org": "SUNY Morrisville",
+    "level": "NCAA D-III",
+    "role": "Offensive Assistant Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ihejeto joined the Mustang football staff as an offensive assistant coach for the fall 2026 season"
+   },
+   {
+    "org": "Oklahoma Panhandle State University",
+    "level": "NAIA",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Oklahoma Panhandle State University where he spent an offseason as a defensive line coach"
+   },
+   {
+    "org": "Maine Maritime Academy",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "after a stint with Maine Maritime Academy in the same coaching role"
+   },
+   {
+    "org": "Utica University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Assistant",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ihejeto spent the 2023 season with Utica University as an assistant on the defensive line"
+   },
+   {
+    "org": "High schools in Kansas and Colorado (unnamed)",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Ihejeto had coaching stints among the high school ranks in Kansas and Colorado"
+   }
+  ],
+  "notes": "Master's from University of Kansas (2021)."
+ },
+ {
+  "name": "Matt Hull",
+  "program_id": "ncaa-30067",
+  "current_title": "Assistant Coach - Wide Receivers",
+  "bio_url": "https://morrisvillemustangs.com/staff-directory/matt-hull/198",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "SUNY Morrisville",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Matt Hull joined the Mustang football staff as an assistant coach overseeing wide receivers in the fall 2026 season"
+   },
+   {
+    "org": "Sherburne-Earlville High School",
+    "level": "high school",
+    "role": "Offensive Coordinator / Special Teams / Defensive Coordinator / Strength and Conditioning",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Sherburne-Earlville High where he served as the offensive coordinator for the past three seasons"
+   },
+   {
+    "org": "SUNY Cortland",
+    "level": "NCAA D-III",
+    "role": "Running Back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "having played running back for SUNY Cortland and St. John Fisher University"
+   },
+   {
+    "org": "St. John Fisher University",
+    "level": "NCAA D-III",
+    "role": "Running Back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "having played running back for SUNY Cortland and St. John Fisher University"
+   }
+  ],
+  "notes": "Bachelor's 2021 (institution not explicit; played at Cortland and St. John Fisher); master's from Cortland 2023. HS years derived (past three seasons before 2026)."
+ },
+ {
+  "name": "Jawan Simmons",
+  "program_id": "ncaa-30067",
+  "current_title": "Syracuse Area HS Liaison / Assistant Recruiting Coordinator",
+  "bio_url": "https://morrisvillemustangs.com/staff-directory/jawan-simmons/203",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "SUNY Morrisville",
+    "level": "NCAA D-III",
+    "role": "Syracuse Area HS Liaison / Assistant Recruiting Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Syracuse Area HS Liaison / Assistant Recruiting Coordinator"
+   }
+  ],
+  "notes": "No bio text."
+ }
+]

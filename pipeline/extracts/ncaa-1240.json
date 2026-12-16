@@ -1,0 +1,498 @@
+[
+ {
+  "name": "Steve Laqua",
+  "program_id": "ncaa-1240",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://www.msumdragons.com/sports/football/roster/coaches/steve-laqua/1338",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Minnesota State University Moorhead",
+    "level": "NCAA D-II",
+    "role": "Head Football Coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "being named to the post in the spring of 2011"
+   },
+   {
+    "org": "Fargo Shanley High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "turning around the Fargo Shanley High School program as its head coach for four seasons"
+   }
+  ],
+  "notes": "Bio text is truncated mid-sentence. Shanley years derived from four seasons before 2011 hire. Alma mater not stated. Bundle header lists MSUM as NCAA Division III; it competes in NCAA Division II (NSIC), so NCAA D-II used."
+ },
+ {
+  "name": "Chris Needham",
+  "program_id": "ncaa-1240",
+  "current_title": "Assistant Head Coach/Director of Recruiting",
+  "bio_url": "https://www.msumdragons.com/sports/football/roster/coaches/chris-needham/1339",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Concordia College (Moorhead)",
+  "stints": [
+   {
+    "org": "Minnesota State University Moorhead",
+    "level": "NCAA D-II",
+    "role": "Assistant Head Coach and Director of Recruiting",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Needham serves as the assistant head coach and director of recruiting, a position he has held since 2018."
+   },
+   {
+    "org": "Minnesota State University Moorhead",
+    "level": "NCAA D-II",
+    "role": "Recruiting Coordinator; Graduate Assistant (running backs, tight ends, fullbacks, defensive line)",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Chris Needham is in his 13th season as a member of the Minnesota State University Moorhead football coaching staff in 2026."
+   },
+   {
+    "org": "Fargo Shanley High School",
+    "level": "high school",
+    "role": "Assistant Coach (middle school and high school)",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "During the fall of 2013, He coached at Fargo Shanley"
+   },
+   {
+    "org": "Fargo Shanley High School",
+    "level": "high school",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2009,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He was part of the 2009 team that won the North Dakota 2AA state championship."
+   }
+  ],
+  "notes": "MSUM start year 2014 derived from 13th season in 2026; earlier roles end year inferred from 2018 promotion. Master's from MSUM (2015). Bundle header lists MSUM as NCAA Division III; it competes in NCAA Division II (NSIC), so NCAA D-II used."
+ },
+ {
+  "name": "Jesse Currier",
+  "program_id": "ncaa-1240",
+  "current_title": "Defensive Coordinator/Defensive Line Coach",
+  "bio_url": "https://www.msumdragons.com/sports/football/roster/coaches/jesse-currier/1340",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "South Dakota State University",
+  "stints": [
+   {
+    "org": "Minnesota State University Moorhead",
+    "level": "NCAA D-II",
+    "role": "Defensive Coordinator/Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Jesse Currier is in his eighth season as the Defensive Coordinator/Defensive Line Coach at Minnesota State University Moorhead in 2026."
+   },
+   {
+    "org": "South Dakota State University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Tackles Coach; Recruiting Coordinator (2013)",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "before moving into a full-time role on the staff. He coached the team’s defensive tackles"
+   },
+   {
+    "org": "South Dakota State University",
+    "level": "NCAA D-I FCS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was a graduate assistant at South Dakota State University from 2008-2010"
+   },
+   {
+    "org": "Iroquois High School (S.D.)",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Currier was an Assistant Coach at Iroquois High School in South Dakota, from 2003-2007"
+   }
+  ],
+  "notes": "SDSU full-time start year inferred as 2011 after GA years; end year not stated (presumably 2018). Bundle header lists MSUM as NCAA Division III; it competes in NCAA Division II (NSIC), so NCAA D-II used."
+ },
+ {
+  "name": "Taylor James",
+  "program_id": "ncaa-1240",
+  "current_title": "Linebackers Coach",
+  "bio_url": "https://www.msumdragons.com/sports/football/roster/coaches/taylor-james/1342",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Trine University",
+  "stints": [
+   {
+    "org": "Minnesota State University Moorhead",
+    "level": "NCAA D-II",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Taylor James enters his fourth season as the linebackers coach at MSUM 2026."
+   },
+   {
+    "org": "Northern Illinois University",
+    "level": "NCAA D-I FBS",
+    "role": "unspecified",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "following a stint at NCAA Division I school Northern Illinois"
+   },
+   {
+    "org": "Trine University",
+    "level": "NCAA D-III",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "his alma mater, Trine University (2019-22)"
+   },
+   {
+    "org": "Manchester University",
+    "level": "NCAA D-III",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Manchester University (2019)"
+   },
+   {
+    "org": "University of Sioux Falls",
+    "level": "NCAA D-II",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "University of Sioux Falls (2017-18)"
+   },
+   {
+    "org": "Trine University",
+    "level": "NCAA D-III",
+    "role": "Linebacker (team captain as senior)",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2016,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "James was a linebacker for Trine from 2012 to 2016"
+   }
+  ],
+  "notes": "Northern Illinois role and years not stated. Bundle header lists MSUM as NCAA Division III; it competes in NCAA Division II (NSIC), so NCAA D-II used."
+ },
+ {
+  "name": "Justin Czech",
+  "program_id": "ncaa-1240",
+  "current_title": "Quarterbacks Coach",
+  "bio_url": "https://www.msumdragons.com/sports/football/roster/coaches/justin-czech/1343",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Minnesota State University Moorhead",
+    "level": "NCAA D-II",
+    "role": "Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was elevated to quarterbacks coach in July 2023."
+   },
+   {
+    "org": "Minnesota State University Moorhead",
+    "level": "NCAA D-II",
+    "role": "Offensive Assistant Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Justin Czech joined the MSUM football coaching staff in Jan. 2022 as an offensive assistant coach."
+   },
+   {
+    "org": "Minnesota State University Moorhead",
+    "level": "NCAA D-II",
+    "role": "Quarterback/Punter",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2021,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "was also All-NSIC North First Team as a punter in 2021."
+   },
+   {
+    "org": "St. Cloud State University",
+    "level": "NCAA D-II",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Czech played for three seasons at St. Cloud State as well."
+   }
+  ],
+  "notes": "Degree not stated. Bundle header lists MSUM as NCAA Division III; it competes in NCAA Division II (NSIC), so NCAA D-II used."
+ },
+ {
+  "name": "A.J.  Scott",
+  "program_id": "ncaa-1240",
+  "current_title": "Offensive Line and Tight Ends Coach",
+  "bio_url": "https://www.msumdragons.com/sports/football/roster/coaches/a-j-scott/1344",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Colorado Mesa University",
+  "stints": [
+   {
+    "org": "Minnesota State University Moorhead",
+    "level": "NCAA D-II",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "A.J. Scott is in his fifth season as the offensive line coach"
+   },
+   {
+    "org": "Kent State University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spent the past two seasons as the assistant offensive line coach at Division I Kent State."
+   },
+   {
+    "org": "Lake Erie College",
+    "level": "NCAA D-II",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Scott was the defensive line coach at Lake Erie College in 2019-20"
+   },
+   {
+    "org": "Colorado Mesa University",
+    "level": "NCAA D-II",
+    "role": "Offensive Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was an offensive assistant coach at Colorado Mesa."
+   },
+   {
+    "org": "Colorado Mesa University",
+    "level": "NCAA D-II",
+    "role": "Tight End",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Scott played tight end for four years at Colorado Mesa"
+   }
+  ],
+  "notes": "MSUM start derived from fifth season (assumed 2026); Kent State years derived from \"past two seasons\" before MSUM. MBA from Lake Erie (2020). Bundle header lists MSUM as NCAA Division III; it competes in NCAA Division II (NSIC), so NCAA D-II used."
+ },
+ {
+  "name": "Mark Martin",
+  "program_id": "ncaa-1240",
+  "current_title": "Wide Receivers Coach",
+  "bio_url": "https://www.msumdragons.com/sports/football/roster/coaches/mark-martin/1345",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Minnesota State University Moorhead",
+    "level": "NCAA D-II",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Mark Martin enters his second season as an assistant with the Dragon football program."
+   }
+  ],
+  "notes": "Start year derived from second season (assumed 2026). Bundle header lists MSUM as NCAA Division III; it competes in NCAA Division II (NSIC), so NCAA D-II used."
+ },
+ {
+  "name": "Cody Cooper",
+  "program_id": "ncaa-1240",
+  "current_title": "Defensive Backs Coach",
+  "bio_url": "https://www.msumdragons.com/sports/football/roster/coaches/cody-cooper/1346",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "North Dakota State University",
+  "stints": [
+   {
+    "org": "Minnesota State University Moorhead",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Cody Cooper is in his fifth season as an assistant coach"
+   },
+   {
+    "org": "North Dakota State University",
+    "level": "NCAA D-I FCS",
+    "role": "Video Director Intern",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as a video director intern at North Dakota State from Aug. 2020 to Dec. 2021."
+   }
+  ],
+  "notes": "Start year derived from fifth season (assumed 2026). Bundle header lists MSUM as NCAA Division III; it competes in NCAA Division II (NSIC), so NCAA D-II used."
+ },
+ {
+  "name": "Eli Baasch",
+  "program_id": "ncaa-1240",
+  "current_title": "Running Backs Coach",
+  "bio_url": "https://www.msumdragons.com/sports/football/roster/coaches/eli-baasch/1347",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Minnesota State University Moorhead",
+    "level": "NCAA D-II",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Running Backs Coach"
+   }
+  ],
+  "notes": "No bio text on page. Bundle header lists MSUM as NCAA Division III; it competes in NCAA Division II (NSIC), so NCAA D-II used."
+ },
+ {
+  "name": "Jersey Selzler",
+  "program_id": "ncaa-1240",
+  "current_title": "Offensive Assistant Coach",
+  "bio_url": "https://www.msumdragons.com/sports/football/roster/coaches/jersey-selzler/1356",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Minnesota State University Moorhead",
+    "level": "NCAA D-II",
+    "role": "Offensive Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Offensive Assistant Coach"
+   }
+  ],
+  "notes": "No bio text on page. Bundle header lists MSUM as NCAA Division III; it competes in NCAA Division II (NSIC), so NCAA D-II used."
+ },
+ {
+  "name": "Ashton Tjaden",
+  "program_id": "ncaa-1240",
+  "current_title": "Operations Assistant",
+  "bio_url": "https://www.msumdragons.com/sports/football/roster/coaches/ashton-tjaden/1398",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Minnesota State University Moorhead",
+    "level": "NCAA D-II",
+    "role": "Operations Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Operations Assistant"
+   }
+  ],
+  "notes": "No bio text on page. Operations role; not stated to be a student. Bundle header lists MSUM as NCAA Division III; it competes in NCAA Division II (NSIC), so NCAA D-II used."
+ },
+ {
+  "name": "Laurynn Lauer",
+  "program_id": "ncaa-1240",
+  "current_title": "Student Mental Performance & Recruiting Assistant",
+  "bio_url": "https://www.msumdragons.com/sports/football/roster/coaches/laurynn-lauer/1348",
+  "exclude": true,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Minnesota State University Moorhead",
+    "level": "NCAA D-II",
+    "role": "Student Mental Performance & Recruiting Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Student Mental Performance & Recruiting Assistant"
+   }
+  ],
+  "notes": "No bio text on page. Excluded: student assistant. Bundle header lists MSUM as NCAA Division III; it competes in NCAA Division II (NSIC), so NCAA D-II used."
+ }
+]

@@ -1,0 +1,562 @@
+[
+ {
+  "name": "Mike Schmidt",
+  "program_id": "ncaa-1266",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://nsuwolves.com/sports/football/roster/coaches/mike-schmidt/1645",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Wisconsin-La Crosse",
+  "stints": [
+   {
+    "org": "Northern State University",
+    "level": "NCAA D-II",
+    "role": "head football coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "enters his seventh season as the head football coach at Northern State in the fall of 2026"
+   },
+   {
+    "org": "University of Wisconsin-La Crosse",
+    "level": "NCAA D-III",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spending four seasons as head coach at the University of Wisconsin-La Crosse"
+   },
+   {
+    "org": "University of Wisconsin-Platteville",
+    "level": "NCAA D-III",
+    "role": "defensive coordinator and linebackers coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as defensive coordinator and linebackers coach at UW-Platteville in 2015"
+   },
+   {
+    "org": "University of Dubuque",
+    "level": "NCAA D-III",
+    "role": "defensive coordinator, linebackers coach, and defensive backs coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "defensive coordinator, linebackers coach, and defensive backs coach at the University of Dubuque (Iowa) from 2011-14"
+   },
+   {
+    "org": "University of Dubuque",
+    "level": "NCAA D-III",
+    "role": "recruiting coordinator",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "recruiting coordinator at Dubuque from 2009-14"
+   },
+   {
+    "org": "Minnesota State University",
+    "level": "NCAA D-II",
+    "role": "graduate assistant coach (defensive line)",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "graduate assistant coach at Minnesota State University in 2008"
+   },
+   {
+    "org": "University of Wisconsin-La Crosse",
+    "level": "NCAA D-III",
+    "role": "all-purpose back (4-year letter winner)",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2007,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "was a 4-year football and baseball letter winner for the Eagles"
+   },
+   {
+    "org": "University of Wisconsin-La Crosse",
+    "level": "NCAA D-III",
+    "role": "baseball player (4-year letter winner)",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": 2008,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "was a 4-year football and baseball letter winner for the Eagles"
+   }
+  ],
+  "notes": "First NSU season on the field was 2021 (2020 season not played); start 2020 derived from seventh season in 2026. UWL years 2016-19 from year-by-year table. Career record 58-41."
+ },
+ {
+  "name": "Kiefer Price",
+  "program_id": "ncaa-1266",
+  "current_title": "Offensive Coordinator",
+  "bio_url": "https://nsuwolves.com/sports/football/roster/coaches/kiefer-price/1648",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "McMurry University",
+  "stints": [
+   {
+    "org": "Northern State University",
+    "level": "NCAA D-II",
+    "role": "offensive coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "enters his second season overall and first as the offensive coordinator in the fall of 2026"
+   },
+   {
+    "org": "Northern State University",
+    "level": "NCAA D-II",
+    "role": "offensive line coach and run game coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Price joined NSU as the offensive line coach and run game coordinator in the spring of 2025"
+   },
+   {
+    "org": "McNeese State University",
+    "level": "NCAA D-I FCS",
+    "role": "offensive analyst and assistant offensive line coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "a season as an offensive analyst and assistant offensive line coach at McNeese State University"
+   },
+   {
+    "org": "Misericordia University",
+    "level": "NCAA D-III",
+    "role": "offensive coordinator and quarterback coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "From 2022-24, he served as the offensive coordinator and quarterback coach for Misericordia University"
+   },
+   {
+    "org": "Iowa Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "offensive coordinator, assistant head coach, and quarterbacks coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "offensive coordinator, assistant head coach, and quarterbacks coach for Iowa Wesleyan University from 2020-21"
+   },
+   {
+    "org": "Oklahoma Panhandle State University",
+    "level": "NCAA D-II",
+    "role": "offensive line coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was the offensive line coach at Oklahoma Panhandle State in 2019"
+   },
+   {
+    "org": "Jackson State University",
+    "level": "NCAA D-I FCS",
+    "role": "graduate assistant (offensive line, tight ends, fullbacks)",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as a graduate assistant at Jackson State in 2018"
+   },
+   {
+    "org": "McMurry University",
+    "level": "unknown",
+    "role": "assistant offensive line coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "assistant offensive line coach at his alma mater McMurry University in 2013"
+   },
+   {
+    "org": "McMurry University",
+    "level": "unknown",
+    "role": "offensive lineman",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2012,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "played four seasons at McMurry University as a member of the offensive line from 2009-2012"
+   }
+  ],
+  "notes": "Misericordia stated as 2022-24 but 'two seasons' and McNeese in 2024, so seasons taken as 2022-2023. McNeese season derived (0-12 in 2023 to 6-6 with Price)."
+ },
+ {
+  "name": "Jason Glasco",
+  "program_id": "ncaa-1266",
+  "current_title": "Assistant Coach / Defensive Backs",
+  "bio_url": "https://nsuwolves.com/sports/football/roster/coaches/jason-glasco/1646",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Sioux Falls",
+  "stints": [
+   {
+    "org": "Northern State University",
+    "level": "NCAA D-II",
+    "role": "defensive backs coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "enters his fifth season with the Wolves in the fall of 2026 as the defensive backs coach"
+   },
+   {
+    "org": "Presentation College",
+    "level": "NAIA",
+    "role": "defensive coordinator",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spent the previous three seasons as the defensive coordinator at Presentation College"
+   },
+   {
+    "org": "Dakota Wesleyan University",
+    "level": "NAIA",
+    "role": "graduate assistant, recruiting coordinator, special teams coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spending eight seasons with Dakota Wesleyan University"
+   },
+   {
+    "org": "University of Sioux Falls",
+    "level": "unknown",
+    "role": "defensive backs coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "opened his career as the defensive backs coach at the University of Sioux Falls"
+   },
+   {
+    "org": "University of Sioux Falls",
+    "level": "NAIA",
+    "role": "player (3-year starter)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Glasco played collegiately for NSIC foe the University of Sioux Falls"
+   }
+  ],
+  "notes": "Member of 2006 national championship team at USF; bachelor's 2007; master's from Dakota Wesleyan 2012."
+ },
+ {
+  "name": "Dwayne Holloway II",
+  "program_id": "ncaa-1266",
+  "current_title": "Assistant Coach / Defensive Line",
+  "bio_url": "https://nsuwolves.com/sports/football/roster/coaches/dwayne-holloway-ii/1664",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Herzing University",
+  "stints": [
+   {
+    "org": "Northern State University",
+    "level": "NCAA D-II",
+    "role": "defensive line coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "enters his first season on staff in the fall of 2026"
+   },
+   {
+    "org": "University of Minnesota",
+    "level": "NCAA D-I FBS",
+    "role": "defensive line intern",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "three seasons on staff at the University of Minnesota"
+   },
+   {
+    "org": "Mayville State University",
+    "level": "NAIA",
+    "role": "defensive end and defensive tackle",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "competed collegiately at Mayville State University as a defensive end and defensive tackle"
+   }
+  ],
+  "notes": "2015 defensive team captain at Mayville State."
+ },
+ {
+  "name": "Carson Strong",
+  "program_id": "ncaa-1266",
+  "current_title": "Assistant Coach / Quarterbacks",
+  "bio_url": "https://nsuwolves.com/sports/football/roster/coaches/carson-strong/1659",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Nevada",
+  "stints": [
+   {
+    "org": "Northern State University",
+    "level": "NCAA D-II",
+    "role": "assistant coach (quarterbacks)",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "enters his first season as an assistant coach heading into the fall of 2026"
+   },
+   {
+    "org": "Colorado State University",
+    "level": "NCAA D-I FBS",
+    "role": "assistant quarterbacks coach and assistant tight ends coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "one season on staff at Colorado State University in the fall of 2025"
+   },
+   {
+    "org": "Reno High School",
+    "level": "high school",
+    "role": "offensive coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served one season as the offensive coordinator at Reno High School in 2024"
+   },
+   {
+    "org": "University of Nevada",
+    "level": "NCAA D-I FBS",
+    "role": "coaching staff (role not stated)",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "opened his coaching career at the University of Nevada in 2023"
+   },
+   {
+    "org": "Philadelphia Eagles (NFL)",
+    "level": "pro/semi-pro",
+    "role": "quarterback (free agent contract)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "earning a free agent contract with the Philadelphia Eagles and Arizona Cardinals"
+   },
+   {
+    "org": "Arizona Cardinals (NFL)",
+    "level": "pro/semi-pro",
+    "role": "quarterback (free agent contract)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "earning a free agent contract with the Philadelphia Eagles and Arizona Cardinals"
+   },
+   {
+    "org": "University of Nevada",
+    "level": "NCAA D-I FBS",
+    "role": "quarterback (three-year starter)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2021,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He started three seasons at Nevada"
+   }
+  ],
+  "notes": "Bachelor's from Nevada 2021. Nevada coaching end year assumed 2023 since Reno HS was 2024."
+ },
+ {
+  "name": "Jacob Van Landingham",
+  "program_id": "ncaa-1266",
+  "current_title": "Assistant Coach / Wide Receivers",
+  "bio_url": "https://nsuwolves.com/sports/football/roster/coaches/jacob-van-landingham/1652",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Northern State University",
+  "stints": [
+   {
+    "org": "Northern State University",
+    "level": "NCAA D-II",
+    "role": "assistant coach (wide receivers)",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "opens his first full-time season with Northern State football in the fall of 2026"
+   },
+   {
+    "org": "Northern State University",
+    "level": "NCAA D-II",
+    "role": "graduate assistant (tight ends and running backs)",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as a graduate assistant with the tight ends and running backs in the fall of 2025"
+   },
+   {
+    "org": "Northern State University",
+    "level": "NCAA D-II",
+    "role": "player (WR, TE, RB, QB, K)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Van Landingham played three seasons for the Wolves"
+   },
+   {
+    "org": "Virginia Tech",
+    "level": "NCAA D-I FBS",
+    "role": "player",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2020,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He opened his collegiate career at Virginia Tech from 2018-2020"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "Graeme Crittenden",
+  "program_id": "ncaa-1266",
+  "current_title": "Graduate Assistant Coach / Defense",
+  "bio_url": "https://nsuwolves.com/sports/football/roster/coaches/graeme-crittenden/1651",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Northern State University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant Coach / Defense",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Graduate Assistant Coach / Defense"
+   }
+  ],
+  "notes": "No bio text on page."
+ },
+ {
+  "name": "Gavin Gomez",
+  "program_id": "ncaa-1266",
+  "current_title": "Graduate Assistant Coach / Tight Ends",
+  "bio_url": "https://nsuwolves.com/sports/football/roster/coaches/gavin-gomez/1650",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Northern State University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant Coach / Tight Ends",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Graduate Assistant Coach / Tight Ends"
+   }
+  ],
+  "notes": "No bio text on page."
+ },
+ {
+  "name": "Tasean Young Jr.",
+  "program_id": "ncaa-1266",
+  "current_title": "Graduate Assistant Coach",
+  "bio_url": "https://nsuwolves.com/sports/football/roster/coaches/tasean-young-jr-/1709",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Northern State University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Graduate Assistant Coach"
+   }
+  ],
+  "notes": "No bio text on page."
+ },
+ {
+  "name": "Hank Brassilio",
+  "program_id": "ncaa-1266",
+  "current_title": "Volunteer Assistant Coach",
+  "bio_url": "https://nsuwolves.com/sports/football/roster/coaches/hank-brassilio/1715",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Northern State University",
+    "level": "NCAA D-II",
+    "role": "Volunteer Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Volunteer Assistant Coach"
+   }
+  ],
+  "notes": "No bio text on page."
+ }
+]

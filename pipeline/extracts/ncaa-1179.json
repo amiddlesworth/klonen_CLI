@@ -1,0 +1,468 @@
+[
+ {
+  "name": "Joseph Smith",
+  "program_id": "ncaa-1179",
+  "current_title": "Head Coach",
+  "bio_url": "https://golinfieldwildcats.com/sports/football/roster/coaches/joseph-smith/1890",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Linfield University",
+  "stints": [
+   {
+    "org": "Linfield University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Entering his 21st year as head coach, he has assembled a 172-33 win-loss record"
+   },
+   {
+    "org": "Linfield University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Secondary Coach",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "including seven seasons as defensive coordinator from 1999 to 2005"
+   },
+   {
+    "org": "Linfield University",
+    "level": "NCAA D-III",
+    "role": "Position Coach (linebackers, defensive line, then secondary)",
+    "sport": "football",
+    "start_year": 1993,
+    "end_year": 1998,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Smith served as a position coach, first with the linebackers and defensive line before taking over as secondary coach"
+   },
+   {
+    "org": "Linfield University",
+    "level": "NCAA D-III",
+    "role": "Cornerback",
+    "sport": "football",
+    "start_year": 1989,
+    "end_year": 1992,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A second team NAIA All-American in 1992, Smith was a four-year starter at cornerback"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jackson Vaughan",
+  "program_id": "ncaa-1179",
+  "current_title": "Defensive Coordinator / Defensive Line Coach",
+  "bio_url": "https://golinfieldwildcats.com/sports/football/roster/coaches/jackson-vaughan/1891",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Linfield University",
+  "stints": [
+   {
+    "org": "Linfield University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Defensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Jackson Vaughan is in his 20th season as defensive coordinator and 30th on the coaching staff"
+   },
+   {
+    "org": "Linfield University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (linebackers, offensive line)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He oversees the defensive line after previously working with the linebackers and offensive line"
+   },
+   {
+    "org": "Linfield University",
+    "level": "NCAA D-III",
+    "role": "Head Softball Coach",
+    "sport": "softball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Vaughan is also Linfield's head softball coach, where he has assembled an 894-206-2 record in 24 seasons"
+   },
+   {
+    "org": "Linfield University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He participated in football for one year before suffering a career-ending injury"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Greg McAnally",
+  "program_id": "ncaa-1179",
+  "current_title": "Assistant Coach - Running Backs",
+  "bio_url": "https://golinfieldwildcats.com/sports/football/roster/coaches/greg-mcanally/1892",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Oregon State University",
+  "stints": [
+   {
+    "org": "Linfield University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Running Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Greg McAnally is serving his 15th season on the Linfield coaching staff"
+   },
+   {
+    "org": "McMinnville High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He previously was head coach at McMinnville High School for 12 years"
+   },
+   {
+    "org": "Central High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "also spent five seasons in charge of the Central High School program in Independence"
+   },
+   {
+    "org": "Pendleton High School",
+    "level": "high school",
+    "role": "Player (three-sport athlete)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He was a three-sports athlete at Pendleton High School, competing in football, basketball and baseball"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ryan Payne",
+  "program_id": "ncaa-1179",
+  "current_title": "Assistant Coach - Offensive Line",
+  "bio_url": "https://golinfieldwildcats.com/sports/football/roster/coaches/ryan-payne/1893",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Linfield University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Offensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach - Offensive Line"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Colton Smith",
+  "program_id": "ncaa-1179",
+  "current_title": "Assistant Coach - Receivers",
+  "bio_url": "https://golinfieldwildcats.com/sports/football/roster/coaches/colton-smith/1894",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Linfield University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Receivers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach - Receivers"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Wyatt Smith",
+  "program_id": "ncaa-1179",
+  "current_title": "Assistant Coach - Quarterbacks",
+  "bio_url": "https://golinfieldwildcats.com/sports/football/roster/coaches/wyatt-smith/1895",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Linfield University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Quarterbacks",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach - Quarterbacks"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jett Searle",
+  "program_id": "ncaa-1179",
+  "current_title": "Assistant Coach - Safeties, Special Teams Coordinator",
+  "bio_url": "https://golinfieldwildcats.com/sports/football/roster/coaches/jett-searle/1896",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Linfield University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Safeties, Special Teams Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach - Safeties, Special Teams Coordinator"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Patrick Pipitone",
+  "program_id": "ncaa-1179",
+  "current_title": "Assistant Coach - Outside Linebackers",
+  "bio_url": "https://golinfieldwildcats.com/sports/football/roster/coaches/patrick-pipitone/1897",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Linfield University",
+  "stints": [
+   {
+    "org": "Linfield University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Outside Linebackers",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Patrick Pipitone returns in 2026 for his third year as a member of the Linfield football coaching staff"
+   },
+   {
+    "org": "McMinnville High School",
+    "level": "high school",
+    "role": "Linebackers Coach / JV Head Coach / Special Teams Coordinator / Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he coached at McMinnville High School for five seasons from 2020-25"
+   },
+   {
+    "org": "Linfield University",
+    "level": "NCAA D-III",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2018,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "played all three linebacker positions during a Linfield career that spanned from 2015 to 2018"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Brad McKechnie",
+  "program_id": "ncaa-1179",
+  "current_title": "Assistant Coach - Rovers",
+  "bio_url": "https://golinfieldwildcats.com/sports/football/roster/coaches/brad-mckechnie/1898",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Linfield University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Rovers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach - Rovers"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Lucas Jepson",
+  "program_id": "ncaa-1179",
+  "current_title": "Assistant Coach - Cornerbacks",
+  "bio_url": "https://golinfieldwildcats.com/sports/football/roster/coaches/lucas-jepson/1900",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Linfield University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Cornerbacks",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach - Cornerbacks"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Aaron Tanabe",
+  "program_id": "ncaa-1179",
+  "current_title": "Assistant Coach - Tight Ends",
+  "bio_url": "https://golinfieldwildcats.com/sports/football/roster/coaches/aaron-tanabe/1901",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Linfield University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Tight Ends",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach - Tight Ends"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Scott Cannon",
+  "program_id": "ncaa-1179",
+  "current_title": "Assistant Coach - Kickers",
+  "bio_url": "https://golinfieldwildcats.com/sports/football/roster/coaches/scott-cannon/1902",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Linfield University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Kickers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach - Kickers"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Matua Whalen",
+  "program_id": "ncaa-1179",
+  "current_title": "Defensive Assistant",
+  "bio_url": "https://golinfieldwildcats.com/sports/football/roster/coaches/matua-whalen/1903",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Linfield University",
+    "level": "NCAA D-III",
+    "role": "Defensive Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Assistant"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Bubba Preston",
+  "program_id": "ncaa-1179",
+  "current_title": "Defensive Assistant",
+  "bio_url": "https://golinfieldwildcats.com/sports/football/roster/coaches/bubba-preston/1904",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Linfield University",
+    "level": "NCAA D-III",
+    "role": "Defensive Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Assistant"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Caleb Woodcock",
+  "program_id": "ncaa-1179",
+  "current_title": "Offensive Assistant",
+  "bio_url": "https://golinfieldwildcats.com/sports/football/roster/coaches/caleb-woodcock/1905",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Linfield University",
+    "level": "NCAA D-III",
+    "role": "Offensive Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Offensive Assistant"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

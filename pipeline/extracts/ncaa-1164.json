@@ -1,0 +1,462 @@
+[
+ {
+  "name": "Colin Bruton",
+  "program_id": "ncaa-1164",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://lakelandmuskies.com/sports/football/roster/coaches/colin-bruton/1086",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Illinois",
+  "stints": [
+   {
+    "org": "Lakeland University",
+    "level": "NCAA D-III",
+    "role": "Head Coach (also Associate Director of Athletics for External Relations)",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Colin Bruton is in his 12th year as head coach of the Lakeland football team in 2026"
+   },
+   {
+    "org": "Lakeland University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "after serving as the team's defensive coordinator under former coach Kevin Doherty for eight years"
+   },
+   {
+    "org": "University of Wisconsin-Platteville",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Bruton served for three years as an assistant coach at the University of Wisconsin-Platteville"
+   },
+   {
+    "org": "Benedictine University (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Player (two-year starter, three-year letter winner)",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2001,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He played collegiately at Benedictine, where he was a two-year starter and three-year letter winner from 1999-2001"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Joey Lehto",
+  "program_id": "ncaa-1164",
+  "current_title": "Defensive Coordinator / Linebackers Coach",
+  "bio_url": "https://lakelandmuskies.com/sports/football/roster/coaches/joey-lehto/1088",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Lakeland University",
+  "stints": [
+   {
+    "org": "Lakeland University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Lehto returned to Lakeland in 2022 as defensive coordinator"
+   },
+   {
+    "org": "Elmhurst University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Offensive Line",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he spent two years at Elmhurst (Ill.) University, where he was the team's offensive coordinator"
+   },
+   {
+    "org": "Lakeland University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "previous tenures as an assistant coach from 2018-19"
+   },
+   {
+    "org": "Lakeland University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "previous tenures as an assistant coach from 2018-19"
+   },
+   {
+    "org": "St. Norbert College",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "after returning to Lakeland after coaching running backs at St. Norbert College"
+   },
+   {
+    "org": "Lakeland University",
+    "level": "NCAA D-III",
+    "role": "Linebackers",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Lehto was an assistant for three years with Lakeland from 2013-15"
+   },
+   {
+    "org": "Lakeland University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant / Secondary",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Lehto was an assistant for three years with Lakeland from 2013-15"
+   },
+   {
+    "org": "Lakeland University",
+    "level": "NCAA D-III",
+    "role": "Fullback (player)",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2012,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "he battled injuries but served as a starting fullback for two seasons"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Larry Feest",
+  "program_id": "ncaa-1164",
+  "current_title": "Offensive Line Coach / Run Game Coordinator",
+  "bio_url": "https://lakelandmuskies.com/sports/football/roster/coaches/larry-feest/1085",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Lakeland University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line / Run Game Coordinator",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Larry Feest enters his 20th year at Lakeland as an assistant coach in 2026"
+   },
+   {
+    "org": "Two Rivers High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he spent 12 years as the head coach at Two Rivers High School"
+   },
+   {
+    "org": "Mishicot High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "previously was also the head coach at Mishicot High School for three years"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "T.J. Lockett",
+  "program_id": "ncaa-1164",
+  "current_title": "Defensive Backs Coach / Special Teams Coordinator",
+  "bio_url": "https://lakelandmuskies.com/sports/football/roster/coaches/t-j-lockett/1092",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Lakeland University",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "is in his second season as an assistant coach with the Lakeland football team in 2026"
+   },
+   {
+    "org": "Illinois College",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he spent five years as an assistant at Illinois College"
+   },
+   {
+    "org": "Bishop DuBourg High School",
+    "level": "high school",
+    "role": "Offensive Coordinator / Defensive Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Lockett later was the offensive coordinator and defensive backs coach at Bishop DuBourg High School in St. Louis"
+   },
+   {
+    "org": "Cedar Rapids Prairie High School",
+    "level": "high school",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "defensive backs coach at Cedar Rapids Prairie High School in Iowa"
+   },
+   {
+    "org": "University of Missouri-Kansas City",
+    "level": "NCAA D-I",
+    "role": "Sports Performance Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "sports performance coach at the University of Missouri-Kansas City and at Saint Louis University"
+   },
+   {
+    "org": "Saint Louis University",
+    "level": "NCAA D-I",
+    "role": "Sports Performance Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "sports performance coach at the University of Missouri-Kansas City and at Saint Louis University"
+   },
+   {
+    "org": "Coe College",
+    "level": "NCAA D-III",
+    "role": "Player (two-year starter)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "then played two years at Division III Coe College in Cedar Rapids, Iowa"
+   },
+   {
+    "org": "Missouri University of Science and Technology",
+    "level": "NCAA D-II",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Lockett played collegiately for two years at NCAA Division II Missouri S&T University"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Matt Glogowski",
+  "program_id": "ncaa-1164",
+  "current_title": "Defensive Line Coach",
+  "bio_url": "https://lakelandmuskies.com/sports/football/roster/coaches/matt-glogowski/1093",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Lakeland University",
+  "stints": [
+   {
+    "org": "Lakeland University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant / Defensive Line",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Matt Glogowski is in his second year as a graduate assistant coach with the Lakeland football program in 2026"
+   },
+   {
+    "org": "Lakeland University",
+    "level": "NCAA D-III",
+    "role": "Linebacker / Special Teams (player)",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "after playing for the team for four years from 2021-24"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Robby Michael",
+  "program_id": "ncaa-1164",
+  "current_title": "Running Backs Coach",
+  "bio_url": "https://lakelandmuskies.com/sports/football/roster/coaches/robby-michael/1094",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Lakeland University",
+  "stints": [
+   {
+    "org": "Lakeland University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant / Running Backs",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Robby Michael joins the Lakeland football coaching staff in 2026 as a graduate assistant"
+   },
+   {
+    "org": "Lakeland University",
+    "level": "NCAA D-III",
+    "role": "Quarterback (player)",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2025,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Michael was a four-year starter at quarterback for Lakeland"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mason Prunick",
+  "program_id": "ncaa-1164",
+  "current_title": "Wide Receivers Coach",
+  "bio_url": "https://lakelandmuskies.com/sports/football/roster/coaches/mason-prunick/1089",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Lakeland University",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers (first coached safeties)",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Prunick joined the coaching staff in 2022, first coaching the team's safeties"
+   },
+   {
+    "org": "Lakeland University",
+    "level": "NCAA D-III",
+    "role": "Wide Receiver / H-Back (player)",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2021,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "after a quality career with the Muskies from 2017-21"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "D.J. Tomlinson",
+  "program_id": "ncaa-1164",
+  "current_title": "Defensive Line Coach",
+  "bio_url": "https://lakelandmuskies.com/sports/football/roster/coaches/d-j-tomlinson/1090",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Lakeland University",
+  "stints": [
+   {
+    "org": "Lakeland University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "is in his fourth year as an assistant coach with the football program"
+   },
+   {
+    "org": "Lakeland University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line (player)",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2021,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "after playing for the Muskies for four years from 2018-21"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jaylen Lewis",
+  "program_id": "ncaa-1164",
+  "current_title": "Assistant Defensive Backs Coach",
+  "bio_url": "https://lakelandmuskies.com/sports/football/roster/coaches/jaylen-lewis/1112",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Lakeland University",
+    "level": "NCAA D-III",
+    "role": "Assistant Defensive Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Defensive Backs Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

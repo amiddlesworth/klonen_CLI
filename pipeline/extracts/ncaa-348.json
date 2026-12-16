@@ -1,0 +1,586 @@
+[
+ {
+  "name": "Dan Galante",
+  "program_id": "ncaa-348",
+  "current_title": "Head Coach",
+  "bio_url": "https://vikings.lawrence.edu/sports/football/roster/coaches/dan-galante-87/854",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Lawrence University",
+  "stints": [
+   {
+    "org": "Lawrence University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "enters his first season as head football coach at Lawrence University after being named to the position in 2025"
+   },
+   {
+    "org": "Lawrence University",
+    "level": "NCAA D-III",
+    "role": "Player (Linebacker)",
+    "sport": "football",
+    "start_year": 1983,
+    "end_year": 1986,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He was a standout linebacker for the Vikings from 1983-86"
+   },
+   {
+    "org": "North Park University",
+    "level": "NCAA D-III",
+    "role": "Associate Head Coach / Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "most recently served as Associate Head Coach and Defensive Coordinator at North Park University"
+   },
+   {
+    "org": "Saint Patrick High School",
+    "level": "high school",
+    "role": "Head Coach (also Director of Admissions)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he spent 16 seasons as head football coach and director of admissions at Saint Patrick High School in Chicago"
+   },
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant (defensive operations / recruiting evaluation)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "time at Northwestern University, where he served as a graduate assistant working with defensive operations"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Dallas Dean",
+  "program_id": "ncaa-348",
+  "current_title": "Offensive Line Coach / Recruiting Coordinator",
+  "bio_url": "https://vikings.lawrence.edu/sports/football/roster/coaches/dallas-dean/855",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Cincinnati",
+  "stints": [
+   {
+    "org": "Lawrence University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Coach Dallas completed his first season as the offensive line coach for the Lawrence University football program"
+   },
+   {
+    "org": "Marshall University",
+    "level": "NCAA D-I FBS",
+    "role": "Student Manager (offensive line)",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as a student manager from 2016\u201318 and working closely with the offensive line"
+   },
+   {
+    "org": "Mount St. Joseph University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (offensive line)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Coach Dallas spent six seasons at Mount St. Joseph University"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Sean Stokes",
+  "program_id": "ncaa-348",
+  "current_title": "Assistant Coach / Defensive Coordinator",
+  "bio_url": "https://vikings.lawrence.edu/sports/football/roster/coaches/sean-stokes-86/857",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Lawrence University",
+  "stints": [
+   {
+    "org": "Lawrence University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Sean Stokes \u201986 returns to Lawrence University as Defensive Coordinator"
+   },
+   {
+    "org": "Oregon High School",
+    "level": "high school",
+    "role": "Varsity Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "serving as Varsity Defensive Coordinator at Oregon High School"
+   },
+   {
+    "org": "Stoughton High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Head Football Coach at Stoughton High School"
+   },
+   {
+    "org": "Lawrence University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A former standout player for the Vikings"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jason Kradman",
+  "program_id": "ncaa-348",
+  "current_title": "Assistant Coach / Offensive Coordinator",
+  "bio_url": "https://vikings.lawrence.edu/sports/football/roster/coaches/jason-kradman/858",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Florida",
+  "stints": [
+   {
+    "org": "Lawrence University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Jason Kradman enters his first season with the Lawrence University football program"
+   },
+   {
+    "org": "Jupiter High School",
+    "level": "high school",
+    "role": "Head Coach / Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Since taking over the program in 2022, he guided Jupiter to a 28-2 record over three seasons"
+   },
+   {
+    "org": "Lake Park High School",
+    "level": "high school",
+    "role": "Head Coach / Offensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "served as head football coach and offensive coordinator at Lake Park High School in Illinois"
+   },
+   {
+    "org": "Maine West High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spent six seasons leading Maine West High School"
+   },
+   {
+    "org": "University of Wisconsin-Madison",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "While at Wisconsin, he helped the Badgers produce the top scoring offense in the Big Ten"
+   },
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "the University of Wisconsin-Oshkosh, the University of Nebraska Kearney"
+   },
+   {
+    "org": "University of Nebraska at Kearney",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "the University of Nebraska Kearney, Florida Atlantic University, and the University of Oregon"
+   },
+   {
+    "org": "Florida Atlantic University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Florida Atlantic University, and the University of Oregon"
+   },
+   {
+    "org": "University of Oregon",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "and the University of Oregon. While at Wisconsin"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jaden Dolphin",
+  "program_id": "ncaa-348",
+  "current_title": "Assistant Coach / Defensive Back Coach",
+  "bio_url": "https://vikings.lawrence.edu/sports/football/roster/coaches/jaden-dolphin/879",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Lawrence University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Defensive Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach/Defensive Back Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Christian Williams",
+  "program_id": "ncaa-348",
+  "current_title": "Assistant Coach / Wide Receivers Coach",
+  "bio_url": "https://vikings.lawrence.edu/sports/football/roster/coaches/christian-williams/880",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "William Penn University",
+  "stints": [
+   {
+    "org": "Lawrence University",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Christian Williams joined the Lawrence University football coaching staff in 2026 as the Vikings' wide receivers coach"
+   },
+   {
+    "org": "California State University, Sacramento",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Cornerbacks Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "serving as an assistant cornerbacks coach at Sacramento State"
+   },
+   {
+    "org": "Eastern New Mexico University",
+    "level": "NCAA D-II",
+    "role": "Co-Offensive Coordinator / Recruiting Coordinator / Running Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "co-offensive coordinator, recruiting coordinator and running backs coach at Eastern New Mexico University"
+   },
+   {
+    "org": "University of La Verne",
+    "level": "NCAA D-III",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Williams previously coached running backs at the University of La Verne and Northwestern State University"
+   },
+   {
+    "org": "Northwestern State University",
+    "level": "NCAA D-I FCS",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "running backs at the University of La Verne and Northwestern State University"
+   },
+   {
+    "org": "Lincoln University",
+    "level": "unknown",
+    "role": "Assistant Head Coach / Co-Offensive Coordinator / Running Backs / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He also spent two seasons at Lincoln University in California, serving in multiple roles including assistant head coach"
+   },
+   {
+    "org": "American River College",
+    "level": "NJCAA/JUCO",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "His coaching career also includes stops at American River College, Pacific University and Lindenwood University-Belleville."
+   },
+   {
+    "org": "Pacific University (Oregon)",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "stops at American River College, Pacific University and Lindenwood University-Belleville"
+   },
+   {
+    "org": "Lindenwood University-Belleville",
+    "level": "NAIA",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Pacific University and Lindenwood University-Belleville"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Scott Reppert",
+  "program_id": "ncaa-348",
+  "current_title": "Director of Football Recruiting and Alumni Engagement",
+  "bio_url": "https://vikings.lawrence.edu/sports/football/roster/coaches/scott-reppert-83/856",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Lawrence University",
+  "stints": [
+   {
+    "org": "Lawrence University",
+    "level": "NCAA D-III",
+    "role": "Director of Football Recruiting and Alumni Engagement",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Scott Reppert \u201983 serves on the Lawrence University football staff as a recruiting specialist and alumni liaison"
+   },
+   {
+    "org": "Lawrence University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A member of several successful Viking teams during his playing career"
+   },
+   {
+    "org": "Chicago Bears",
+    "level": "pro/semi-pro",
+    "role": "Player (professional opportunity)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Reppert pursued professional football opportunities with the Chicago Bears"
+   },
+   {
+    "org": "London Ravens",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "later played for the London Ravens of the British American Football League"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Greg Abbott",
+  "program_id": "ncaa-348",
+  "current_title": "Outside Linebackers / Strength & Conditioning Coach",
+  "bio_url": "https://vikings.lawrence.edu/sports/football/roster/coaches/greg-abbott/890",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Lawrence University",
+    "level": "NCAA D-III",
+    "role": "Outside Linebackers / Strength & Conditioning Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Outside Linebackers/ Strength & Conditioning Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Moe Bradshaw",
+  "program_id": "ncaa-348",
+  "current_title": "Assistant Defensive Line Coach",
+  "bio_url": "https://vikings.lawrence.edu/sports/football/roster/coaches/moe-bradshaw/887",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Lawrence University",
+    "level": "NCAA D-III",
+    "role": "Assistant Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Defensive Line Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Justin Spangler",
+  "program_id": "ncaa-348",
+  "current_title": "Defensive Line Coach",
+  "bio_url": "https://vikings.lawrence.edu/sports/football/roster/coaches/justin-spangler/888",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Lawrence University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Line Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jack Delzer",
+  "program_id": "ncaa-348",
+  "current_title": "Running Backs Coach",
+  "bio_url": "https://vikings.lawrence.edu/sports/football/roster/coaches/jack-delzer/889",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Lawrence University",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Running Backs Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Richard Kusisto",
+  "program_id": "ncaa-348",
+  "current_title": "Tight Ends Coach",
+  "bio_url": "https://vikings.lawrence.edu/sports/football/roster/coaches/richard-kusisto/891",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Lawrence University",
+    "level": "NCAA D-III",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Tight Ends Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

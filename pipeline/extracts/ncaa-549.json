@@ -1,0 +1,739 @@
+[
+ {
+  "name": "John Walsh",
+  "program_id": "ncaa-549",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://sagehens.com/sports/football/roster/coaches/john-walsh/544",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Amherst College",
+  "stints": [
+   {
+    "org": "Pomona-Pitzer Colleges",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "John Walsh has served as head coach of the Sagehens since 2016"
+   },
+   {
+    "org": "Pomona-Pitzer Colleges",
+    "level": "NCAA D-III",
+    "role": "Assistant Head Coach / Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "prior to the 2013 season, serving as the assistant head coach and defensive coordinator for four seasons"
+   },
+   {
+    "org": "Northfield Mount Hermon School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as the head coach of Northfield Mount Hermon School in Massachusetts from 2008-2012"
+   },
+   {
+    "org": "Georgetown University",
+    "level": "NCAA D-I FCS",
+    "role": "Linebackers / Special Teams",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 2001,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "While coaching linebackers and special teams at Georgetown from 1998-2001"
+   },
+   {
+    "org": "Pomona-Pitzer Colleges",
+    "level": "NCAA D-III",
+    "role": "Outside Linebackers / Special Teams",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "where he coached outside linebackers and special teams for the 1997 season"
+   },
+   {
+    "org": "Amherst College",
+    "level": "NCAA D-III",
+    "role": "Player (four-year starter, captain)",
+    "sport": "football",
+    "start_year": 1993,
+    "end_year": 1996,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Walsh was a four-year starter for Amherst College and served as the team\u2019s captain for the 1996 season"
+   },
+   {
+    "org": "Yale University",
+    "level": "NCAA D-I FCS",
+    "role": "Outside Linebackers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "When coaching outside linebackers at Yale, Walsh oversaw a unit that helped the Bulldogs attain a No. 1 ranking"
+   },
+   {
+    "org": "Tufts University",
+    "level": "NCAA D-III",
+    "role": "Defensive coach (oversaw the defense)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "At Tufts, Walsh oversaw the Jumbos defense as they finished first in the NESCAC in passing defense"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Brian Carroll",
+  "program_id": "ncaa-549",
+  "current_title": "Offensive Coordinator - Quarterback Coach",
+  "bio_url": "https://sagehens.com/sports/football/roster/coaches/brian-carroll/545",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Colgate University",
+  "stints": [
+   {
+    "org": "Pomona-Pitzer Colleges",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator - Quarterback Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Brian Carroll is entering his tenth season with the Pomona-Pitzer football program and his eighth as offensive coordinator"
+   },
+   {
+    "org": "Winchester High School",
+    "level": "high school",
+    "role": "Athletic Director",
+    "sport": "athletics administration",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Carroll acted as the athletic director for Winchester High School and the White Mountain Regional Schools"
+   },
+   {
+    "org": "White Mountain Regional Schools",
+    "level": "high school",
+    "role": "Athletic Director",
+    "sport": "athletics administration",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Carroll acted as the athletic director for Winchester High School and the White Mountain Regional Schools"
+   },
+   {
+    "org": "Lawrence Academy",
+    "level": "high school",
+    "role": "Football Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "worked as a high school football coach and teacher at Lawrence Academy"
+   },
+   {
+    "org": "Buckingham Browne & Nichols School",
+    "level": "high school",
+    "role": "Football Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "high school football coach and teacher at Lawrence Academy and the Buckingham, Brown and Nichols School"
+   },
+   {
+    "org": "American International College",
+    "level": "NCAA D-II",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "At AIC, he coached the wide receivers and was a part of the 2013 Northeast-10 Conference Championship team"
+   },
+   {
+    "org": "Tufts University",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Defensive Ends",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "At Tufts, he acted as the special teams coordinator and defensive ends coach"
+   },
+   {
+    "org": "Colgate University",
+    "level": "NCAA D-I FCS",
+    "role": "Player (letterman)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Carroll received his bachelor\u2019s from Colgate University in 1989 after lettering for the Raiders in football"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Kevin Cummings",
+  "program_id": "ncaa-549",
+  "current_title": "Running Backs Coach",
+  "bio_url": "https://sagehens.com/sports/football/roster/coaches/kevin-cummings/546",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Central State University",
+  "stints": [
+   {
+    "org": "Pomona-Pitzer Colleges",
+    "level": "NCAA D-III",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Kevin Cummings is entering his eighth season with the Pomona-Pitzer football coaching staff, coaching the running backs"
+   },
+   {
+    "org": "Crespi Carmelite High School",
+    "level": "high school",
+    "role": "Running Backs Coach / JV Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "stops at both Crespi and Santa Monica High Schools, where he worked as the Running Backs and Receivers Coach, respectively"
+   },
+   {
+    "org": "Santa Monica High School",
+    "level": "high school",
+    "role": "Receivers Coach / JV Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "stops at both Crespi and Santa Monica High Schools, where he worked as the Running Backs and Receivers Coach, respectively"
+   },
+   {
+    "org": "Central State University",
+    "level": "NCAA D-II",
+    "role": "Running Back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "having played collegiately at Central State University"
+   },
+   {
+    "org": "Toronto Argonauts",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Cummings spent three seasons playing in the Canadian Football League (CFL) with the Toronto Argonauts"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jon Hart",
+  "program_id": "ncaa-549",
+  "current_title": "Special Teams / Defensive Backs Coach",
+  "bio_url": "https://sagehens.com/sports/football/roster/coaches/jon-hart/547",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Pittsburgh",
+  "stints": [
+   {
+    "org": "Pomona-Pitzer Colleges",
+    "level": "NCAA D-III",
+    "role": "Outside Linebackers",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He rejoined the staff in 2011 and currently serves as the outside linebackers coach for the Sagehens"
+   },
+   {
+    "org": "Pomona-Pitzer Colleges",
+    "level": "NCAA D-III",
+    "role": "Linebackers",
+    "sport": "football",
+    "start_year": 1987,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hart first coached with the Sagehens in 1987 as a linebackers coach under Head Coach Clarence Thomas"
+   },
+   {
+    "org": "Needles High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "His prior coaching stops include head coaching positions at Needles and John W. North High Schools"
+   },
+   {
+    "org": "John W. North High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "His prior coaching stops include head coaching positions at Needles and John W. North High Schools"
+   },
+   {
+    "org": "Unnamed organization",
+    "level": "unknown",
+    "role": "Coach and Director",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He also served as a coach and director for several football programs in Finland for four years"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "RJ Maki",
+  "program_id": "ncaa-549",
+  "current_title": "Wide Receivers Coach",
+  "bio_url": "https://sagehens.com/sports/football/roster/coaches/rj-maki/553",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Pomona College",
+  "stints": [
+   {
+    "org": "Pomona-Pitzer Colleges",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "RJ Maki has held the role of receivers coach on the Pomona-Pitzer staff since 2018"
+   },
+   {
+    "org": "Pomona-Pitzer Colleges",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He previously held the wide receiver coach role in 2011 as a graduate student and again from 2014-2016"
+   },
+   {
+    "org": "Pomona-Pitzer Colleges",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers (graduate student)",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He previously held the wide receiver coach role in 2011 as a graduate student"
+   },
+   {
+    "org": "Pomona-Pitzer Colleges",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "basketball",
+    "start_year": 2007,
+    "end_year": 2010,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Maki was a four-year member of the Pomona-Pitzer Men's Basketball team"
+   },
+   {
+    "org": "Pomona-Pitzer Colleges",
+    "level": "NCAA D-III",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2010,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Maki had a standout career with the Sagehens as a player, setting Pomona-Pitzer records for career total receptions"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Thomas Thongmee",
+  "program_id": "ncaa-549",
+  "current_title": "Director of Baseball Analytics / Offensive Line Coach, Recruiting Coordinator, Assistant Director of Football Operations, and Video Coordinator",
+  "bio_url": "https://sagehens.com/sports/football/roster/coaches/thomas-thongmee/548",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Pitzer College",
+  "stints": [
+   {
+    "org": "Pomona-Pitzer Colleges",
+    "level": "NCAA D-III",
+    "role": "Offensive Line / Recruiting Coordinator / Video Coordinator / Director of Football Operations",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Upon his graduation from Pitzer College in 2021, Thongmee joined the football and baseball staff in his current positions"
+   },
+   {
+    "org": "Pomona-Pitzer Colleges",
+    "level": "NCAA D-III",
+    "role": "Director of Analytics",
+    "sport": "baseball",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Upon his graduation from Pitzer College in 2021, Thongmee joined the football and baseball staff in his current positions"
+   },
+   {
+    "org": "Pomona-Pitzer Colleges",
+    "level": "NCAA D-III",
+    "role": "Student Assistant Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Thongmee began as a student assistant coach with the Sagehen football in 2019-2020"
+   },
+   {
+    "org": "Pomona-Pitzer Colleges",
+    "level": "NCAA D-III",
+    "role": "Student Manager",
+    "sport": "basketball",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he also worked as a student manager for the basketball team and in analytics for the baseball team"
+   },
+   {
+    "org": "Pomona-Pitzer Colleges",
+    "level": "NCAA D-III",
+    "role": "Analytics (student)",
+    "sport": "baseball",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he also worked as a student manager for the basketball team and in analytics for the baseball team"
+   },
+   {
+    "org": "Lakeside School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He coached football, basketball, and baseball, at his alma mater Lakeside School for 4 seasons"
+   },
+   {
+    "org": "Lakeside School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "basketball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He coached football, basketball, and baseball, at his alma mater Lakeside School for 4 seasons"
+   },
+   {
+    "org": "Lakeside School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He coached football, basketball, and baseball, at his alma mater Lakeside School for 4 seasons"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Vaishnav Siddapureddy",
+  "program_id": "ncaa-549",
+  "current_title": "Defensive Back Coach, Assistant Recruiting Coordinator",
+  "bio_url": "https://sagehens.com/sports/football/roster/coaches/vaishnav-siddapureddy/554",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Pomona-Pitzer Colleges",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs / Assistant Recruiting Coordinator / Assistant Director of Football Operations",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "since his coaching career with the Sagehens began in the 2023 season"
+   },
+   {
+    "org": "Pomona-Pitzer Colleges",
+    "level": "NCAA D-III",
+    "role": "Defensive Back (four-year starter)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Siddapureddy was a 4-year starter in the Pomona-Pitzer secondary"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Michale Spicer",
+  "program_id": "ncaa-549",
+  "current_title": "Special Teams Coordinator, Defensive Line Coach",
+  "bio_url": "https://sagehens.com/sports/football/roster/coaches/michale-spicer/549",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Western Carolina University",
+  "stints": [
+   {
+    "org": "Pomona-Pitzer Colleges",
+    "level": "NCAA D-III",
+    "role": "Defensive Line / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Michale Spicer joined the Pomona-Pitzer Football Coaching Staff in 2017 as the defensive line coach and special teams coordinator"
+   },
+   {
+    "org": "Bishop Montgomery High School",
+    "level": "high school",
+    "role": "Defensive Line Coach / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Spicer coached at Bishop Montgomery High School from 2010-2014 as the Defensive Line Coach and Special Teams Coordinator"
+   },
+   {
+    "org": "Unnamed professional team",
+    "level": "pro/semi-pro",
+    "role": "Defensive Lineman",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He was All-UFL First Team in 2010"
+   },
+   {
+    "org": "New Orleans VooDoo",
+    "level": "pro/semi-pro",
+    "role": "Defensive Lineman",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2008,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "he won Team Defensive Lineman of the Year in 2008 for the New Orleans Voodoo and All-AFL Rookie Team honors"
+   },
+   {
+    "org": "Unnamed professional team",
+    "level": "pro/semi-pro",
+    "role": "Defensive Lineman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Spicer spent his professional playing career across the National Football League (NFL)"
+   },
+   {
+    "org": "Western Carolina University",
+    "level": "NCAA D-I FCS",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Spicer had a storied college career at Western Carolina University"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Roger Ollano",
+  "program_id": "ncaa-549",
+  "current_title": "Defensive Backs Coach",
+  "bio_url": "https://sagehens.com/sports/football/roster/coaches/roger-ollano/555",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Pitzer College",
+  "stints": [
+   {
+    "org": "Pomona-Pitzer Colleges",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Roger Ollano has been coaching the Sagehens defensive backs since 2013"
+   },
+   {
+    "org": "Brethren Christian High School",
+    "level": "high school",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Ollano was formerly a defensive backs coach for Brethren Christian (Huntington Beach, Calif.)"
+   },
+   {
+    "org": "Pomona-Pitzer Colleges",
+    "level": "NCAA D-III",
+    "role": "Defensive Back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "As a player, Ollano was a defensive back for the Saegehens, including a season spent under Coach Walsh in 1997"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Matt O'Connor",
+  "program_id": "ncaa-549",
+  "current_title": "Co-Director, BTEP Program",
+  "bio_url": "https://sagehens.com/sports/football/roster/coaches/matt-o-connor/552",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Pomona College",
+  "stints": [
+   {
+    "org": "Pomona-Pitzer Colleges",
+    "level": "NCAA D-III",
+    "role": "Co-Director, BTEP Program (leadership and professional development)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Matt O\u2019Connor heads leadership and professional development activities for Pomona-Pitzer football"
+   },
+   {
+    "org": "Pomona-Pitzer Colleges",
+    "level": "NCAA D-III",
+    "role": "Player (two-time captain)",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2014,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "O\u2019Connor excelled during his playing career at Pomona-Pitzer (2011-2015)"
+   },
+   {
+    "org": "Pomona-Pitzer Colleges",
+    "level": "NCAA D-III",
+    "role": "Shot put / hammer throw",
+    "sport": "track and field",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "O\u2019Connor was a four-year letterman in track and field, participating in shot put and hammer throw"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "David Gamble",
+  "program_id": "ncaa-549",
+  "current_title": "Wide Receivers Coach",
+  "bio_url": "https://sagehens.com/sports/football/roster/coaches/david-gamble/650",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Pomona-Pitzer Colleges",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "David Gamble joined the Pomona-Pitzer football program in 2026"
+   },
+   {
+    "org": "Orange Lutheran High School",
+    "level": "high school",
+    "role": "Freshman Head Coach, JV Head Coach, JV Defensive Coordinator, Inside Linebackers Coach, Varsity Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "At Orange Lutheran High School, Gamble worked his way through nearly every level of the program"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

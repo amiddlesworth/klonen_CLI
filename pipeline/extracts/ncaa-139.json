@@ -1,0 +1,728 @@
+[
+ {
+  "name": "Paul Crowley",
+  "program_id": "ncaa-139",
+  "current_title": "Head Coach",
+  "bio_url": "https://www.cnusports.com/sports/football/roster/coaches/paul-crowley/4107",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Christopher Newport University",
+  "stints": [
+   {
+    "org": "Christopher Newport University",
+    "level": "NCAA D-III",
+    "role": "Head Coach / Quarterbacks",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Crowley's first team, in 2022, recorded a 7-3 overall record"
+   },
+   {
+    "org": "Christopher Newport University",
+    "level": "NCAA D-III",
+    "role": "Interim Head Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "on December 8, 2021, after serving as the program's interim coach for just over a month"
+   },
+   {
+    "org": "Christopher Newport University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Recruiting Coordinator, running backs, wide receivers, tight ends, offensive line)",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "as well as the staff of Art Link for three years from 2019-2021"
+   },
+   {
+    "org": "William & Mary",
+    "level": "NCAA D-I FCS",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent two seasons coaching the running backs at the College of William and Mary in 2017 and 2018"
+   },
+   {
+    "org": "Christopher Newport University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Crowley served on the staff of Matt Kelchner for eight seasons from 2009-2016"
+   },
+   {
+    "org": "Christopher Newport University",
+    "level": "NCAA D-III",
+    "role": "Offensive Lineman / Center",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2008,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "A First Team All-USA South Center with the Captains, Crowley played for CNU from 2005-08."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Craig Smith",
+  "program_id": "ncaa-139",
+  "current_title": "Assistant Coach - Offensive Coordinator / Wide Receivers",
+  "bio_url": "https://www.cnusports.com/sports/football/roster/coaches/craig-smith/4105",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Bridgewater College",
+  "stints": [
+   {
+    "org": "Christopher Newport University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Wide Receivers",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Smith re-joined the football staff when Paul Crowley took over as Head Coach in 2022"
+   },
+   {
+    "org": "Christopher Newport University",
+    "level": "NCAA D-III",
+    "role": "Safeties, then Wide Receivers",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Smith was first a part of the CNU staff in 2013 and 2014"
+   },
+   {
+    "org": "Bluffton University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "three years at Bluffton University, where he eventually rose to the position of Offensive Coordinator in 2012"
+   },
+   {
+    "org": "John Carroll University",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Wide Receivers",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Special Teams Coordinator and Wide Receivers Coach at John Carroll University in Cleveland Ohio, from 2008 to 09"
+   },
+   {
+    "org": "Saint Vincent College",
+    "level": "NCAA D-III",
+    "role": "Safeties",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "coached safeties at Saint Vincent College in 2007"
+   },
+   {
+    "org": "Bridgewater College (Virginia)",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2005,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Smith won four ODAC championships as a student-athlete with the Eagles, from 2002 through 2005."
+   },
+   {
+    "org": "Bridgewater College (Virginia)",
+    "level": "NCAA D-III",
+    "role": "Passing Game Coordinator / Co-Special Teams Coordinator / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "where he was the Passing Game Coordinator on offense and Co-Special Teams Coordinator"
+   },
+   {
+    "org": "North Carolina Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Wide Receivers / Strength & Conditioning Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Smith's coaching career includes four years in Rocky Mount at North Carolina Wesleyan"
+   },
+   {
+    "org": "Bluffton University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (QBs, WRs, special teams, strength & conditioning)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "three years at Bluffton University, where he eventually rose to the position of Offensive Coordinator in 2012"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mario Byrd",
+  "program_id": "ncaa-139",
+  "current_title": "Assistant Coach - Defensive Coordinator / Defensive Line",
+  "bio_url": "https://www.cnusports.com/sports/football/roster/coaches/mario-byrd/4140",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Christopher Newport University",
+  "stints": [
+   {
+    "org": "Christopher Newport University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Defensive Line",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "announced the return of Mario Byrd to the Captains coaching staff on March 9, 2026"
+   },
+   {
+    "org": "Johns Hopkins University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "following three seasons on the staff at Johns Hopkins University, where he served as the Defensive Line Coach"
+   },
+   {
+    "org": "Alvernia University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Byrd joined the staff at Alvernia University in Pennsylvania for the 2022 campaign"
+   },
+   {
+    "org": "Christopher Newport University",
+    "level": "NCAA D-III",
+    "role": "Outside Linebackers",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "After spending the 2021 season working with CNU's outside linebacking corps"
+   },
+   {
+    "org": "Christopher Newport University",
+    "level": "NCAA D-III",
+    "role": "Student Assistant",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Byrd got his coaching start as a student assistant in the spring of 2019"
+   },
+   {
+    "org": "Christopher Newport University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2019,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "The Warwick High School graduate played defensive line for the Captains from 2016-2019."
+   },
+   {
+    "org": "Warwick High School",
+    "level": "high school",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spent a season as the Defensive Line Coach at his high school alma mater"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Alex Smith",
+  "program_id": "ncaa-139",
+  "current_title": "Assistant Coach - Recruiting Coordinator / Cornerbacks",
+  "bio_url": "https://www.cnusports.com/sports/football/roster/coaches/alex-smith/4106",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Bridgewater College",
+  "stints": [
+   {
+    "org": "Christopher Newport University",
+    "level": "NCAA D-III",
+    "role": "Recruiting Coordinator / Cornerbacks",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Christopher Newport football coaching staff for the 2021 season"
+   },
+   {
+    "org": "Averett University",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He previously served as the Wide Receivers coach at Averett University from 2018-20"
+   },
+   {
+    "org": "West Virginia Wesleyan College",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "has also assisted on the staffs at West Virginia Wesleyan College (2017-2018)"
+   },
+   {
+    "org": "Bridgewater College (Virginia)",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Bridgewater College (2013-2016)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tom Clark",
+  "program_id": "ncaa-139",
+  "current_title": "Assistant Coach - Special Teams Coordinator / Linebackers",
+  "bio_url": "https://www.cnusports.com/sports/football/roster/coaches/tom-clark/4110",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Maryland",
+  "stints": [
+   {
+    "org": "Christopher Newport University",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Tom Clark joined the CNU staff as Special Teams Coordinator and Linebackers coach in May of 2025."
+   },
+   {
+    "org": "Shepherd University",
+    "level": "NCAA D-II",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Clark spent the last two seasons at Shepherd University (W. Va.), where he served as the Offensive Coordinator"
+   },
+   {
+    "org": "Hampden-Sydney College",
+    "level": "NCAA D-III",
+    "role": "Assistant Head Coach / Defense",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "after serving as Assistant Head Coach/Defense at Hampden-Sydney College in 2022"
+   },
+   {
+    "org": "Virginia Military Institute",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Head Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Clark also served as the Defensive Coordinator at VMI from 2015-21."
+   },
+   {
+    "org": "Virginia Military Institute",
+    "level": "NCAA D-I FCS",
+    "role": "Secondary, Linebackers",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Clark also served as the Defensive Coordinator at VMI from 2015-21."
+   },
+   {
+    "org": "Virginia Military Institute",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Clark also served as the Defensive Coordinator at VMI from 2015-21."
+   },
+   {
+    "org": "William & Mary",
+    "level": "NCAA D-I FCS",
+    "role": "Special Teams Coordinator / Secondary",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "worked as the Special Teams Coordinator and Secondary Coach at William & Mary from 2012-14"
+   },
+   {
+    "org": "Liberty University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "His extensive coaching resume also includes a stop at Liberty University from 2006-11, where he served as Defensive Coordinator."
+   },
+   {
+    "org": "Catholic University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He guided the Catholic University football program during two stints from 1994-2000 and 2004-05."
+   },
+   {
+    "org": "William & Mary",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Clark served as the Defensive Coordinator at the College of William & Mary from 2001-03"
+   },
+   {
+    "org": "Catholic University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He guided the Catholic University football program during two stints from 1994-2000 and 2004-05."
+   },
+   {
+    "org": "Bishop McNamara High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 1988,
+    "end_year": 1993,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Clark also served as the Head Coach at Bishop McNamara High School in Maryland from 1988-93"
+   },
+   {
+    "org": "University of Colorado",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant (defensive backs)",
+    "sport": "football",
+    "start_year": 1987,
+    "end_year": 1987,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "began his coaching career as a graduate assistant (defensive backs) at the University of Colorado in 1987-88"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Zbig Kepa",
+  "program_id": "ncaa-139",
+  "current_title": "Assistant Coach - Offensive Line",
+  "bio_url": "https://www.cnusports.com/sports/football/roster/coaches/zbig-kepa/4109",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "St. Joseph's College (Ind.)",
+  "stints": [
+   {
+    "org": "Christopher Newport University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "returned to Christopher Newport University in 2022 as an assistant coach"
+   },
+   {
+    "org": "Frostburg State University",
+    "level": "NCAA D-II",
+    "role": "Wide Receivers / Quarterbacks",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Kepa also spent two seasons with the Frostburg State football program, working with both the wide receivers and quarterbacks."
+   },
+   {
+    "org": "The Apprentice School",
+    "level": "unknown",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as the offensive coordinator at The Apprentice School from 2014-17"
+   },
+   {
+    "org": "Christopher Newport University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "after coaching the defensive line on Matt Kelchner's staff in 2013"
+   },
+   {
+    "org": "William & Mary",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 1984,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "starting in 1984 and continuing for 20 years as the Offensive Coordinator"
+   },
+   {
+    "org": "Louisburg College",
+    "level": "NJCAA/JUCO",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Kepa had spent the previous three seasons coordinating the offense at Louisburg Junior College"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tyler Palmer",
+  "program_id": "ncaa-139",
+  "current_title": "Assistant Coach / Tight Ends",
+  "bio_url": "https://www.cnusports.com/sports/football/roster/coaches/tyler-palmer/4112",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Christopher Newport University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Tight Ends",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach / Tight Ends"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jonathan Dean",
+  "program_id": "ncaa-139",
+  "current_title": "Strength & Conditioning Coordinator",
+  "bio_url": "https://www.cnusports.com/sports/football/roster/coaches/jonathan-dean/4142",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "James Madison University",
+  "stints": [
+   {
+    "org": "Christopher Newport University",
+    "level": "NCAA D-III",
+    "role": "Strength & Conditioning Coordinator",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "as well as the football coaching staff since the program\u2019s inception in 2001"
+   },
+   {
+    "org": "Bethel High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He served as an assistant coach at Bethel High School in Hampton, his high school alma mater"
+   },
+   {
+    "org": "Norfolk Nighthawks",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "was a member of the Norfolk Nighthawks Arena Football League 2 team"
+   },
+   {
+    "org": "James Madison University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Lineman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Dean is a 1999 graduate of James Madison University, where he was an all-conference defensive lineman."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tyler Stevens",
+  "program_id": "ncaa-139",
+  "current_title": "Video Coordinator / Running Backs",
+  "bio_url": "https://www.cnusports.com/sports/football/roster/coaches/tyler-stevens/4113",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Christopher Newport University",
+    "level": "NCAA D-III",
+    "role": "Video Coordinator / Running Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Video Coordinator / Running Backs"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Hunter Dinsmoor",
+  "program_id": "ncaa-139",
+  "current_title": "Assistant Coach / Defensive Line",
+  "bio_url": "https://www.cnusports.com/sports/football/roster/coaches/hunter-dinsmoor/4114",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Christopher Newport University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Defensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach / Defensive Line"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Patrick Sullivan",
+  "program_id": "ncaa-139",
+  "current_title": "Assistant Coach - Defensive Line",
+  "bio_url": "https://www.cnusports.com/sports/football/roster/coaches/patrick-sullivan/4141",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Christopher Newport University",
+  "stints": [
+   {
+    "org": "Christopher Newport University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Defensive Line",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Patrick Sullivan joins the CNU staff of Head Coach Pal Crowley for the 2026 season"
+   },
+   {
+    "org": "Christopher Newport University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line / Linebacker",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "The former Captain saw action in 30 games for CNU from 2022-2024."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

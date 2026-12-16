@@ -1,0 +1,551 @@
+[
+ {
+  "name": "Nat Clark",
+  "program_id": "ncaa-1133",
+  "current_title": "Head Coach",
+  "bio_url": "https://hussoneagles.com/sports/football/roster/coaches/nat-clark/2047",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Maine",
+  "stints": [
+   {
+    "org": "Husson University",
+    "level": "NCAA D-III",
+    "role": "Head Coach / Wide Receivers",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "has served as the head coach of the Husson football program since February 2019"
+   },
+   {
+    "org": "Husson University",
+    "level": "NCAA D-III",
+    "role": "Assistant Head Coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Prior to returning to Husson in 2013"
+   },
+   {
+    "org": "Bangor High School",
+    "level": "high school",
+    "role": "Assistant Football Coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Clark served as an assistant football coach at Bangor High School for four seasons from 2009-2012"
+   },
+   {
+    "org": "Husson University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Clark began his coaching career at Bangor High School before coming to Husson in 2002."
+   },
+   {
+    "org": "University of Maine",
+    "level": "NCAA D-I FCS",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 1999,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "was a four-year member of the University of Maine football program graduating in 2000"
+   },
+   {
+    "org": "Bangor High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Clark began his coaching career at Bangor High School"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Paytton Hobbs",
+  "program_id": "ncaa-1133",
+  "current_title": "Defensive Coordinator - Linebackers Coach / Recruiting Coordinator",
+  "bio_url": "https://hussoneagles.com/sports/football/roster/coaches/paytton-hobbs/2042",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Vermont State University Castleton",
+  "stints": [
+   {
+    "org": "Husson University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Linebackers Coach / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2025-Present: Husson University (Defensive Coordinator, Linebackers Coach, Recruiting Coordinator)"
+   },
+   {
+    "org": "Husson University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Safeties Coach / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2020-2024: Husson University (Defensive Coordinator, Safeties Coach, Recruiting Coordinator)"
+   },
+   {
+    "org": "Dakota State University",
+    "level": "NAIA",
+    "role": "Defensive Coordinator / Linebackers Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2019-2020: Dakota State University (S.D.) (Defensive Coordinator and Linebackers Coach)"
+   },
+   {
+    "org": "Presentation College",
+    "level": "NAIA",
+    "role": "Defensive Coordinator / Linebackers Coach / Co-Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016 (Spring) - 2019 (Spring) : Presentation College (S.D.) (Defensive Coordinator, Linebackers Coach, Co-Special Team Coordinator)"
+   },
+   {
+    "org": "USA Football National Developmental Games",
+    "level": "unknown",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2015 (Summer): USA Football National Developmental Games (Defensive Coordinator)"
+   },
+   {
+    "org": "Ottawa University",
+    "level": "NAIA",
+    "role": "Linebackers Coach / Graduate Assistant Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2014 (Fall) - 2016 (Spring): Ottawa University (Kan.) (Linebackers Coach and Graudate Assistant Coach)"
+   },
+   {
+    "org": "Middlebury College",
+    "level": "NCAA D-III",
+    "role": "Football Operations and Recruiting Intern",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2014 (Spring): Middlebury College (Football Operations and Recruiting Intern)"
+   },
+   {
+    "org": "Vermont State University Castleton",
+    "level": "NCAA D-III",
+    "role": "Assistant Linebackers Coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2013: Vermont State University Castleton (Assistant Linebackers Coach)"
+   },
+   {
+    "org": "Vermont State University Castleton",
+    "level": "NCAA D-III",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2012,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "a member of the Vermont State University Castleton Spartans football program as a linebacker from 2010-2012"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Greg Vreeland",
+  "program_id": "ncaa-1133",
+  "current_title": "Offense Coordinator - Quarterbacks Coach",
+  "bio_url": "https://hussoneagles.com/sports/football/roster/coaches/greg-vreeland/2048",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Vermont State University Castleton",
+  "stints": [
+   {
+    "org": "Husson University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024-Present: Husson University (Offensive Coordinator, Quarterbacks Coach)"
+   },
+   {
+    "org": "Hartwick College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2020-24: Hartwick College (Offensive Coordinator)"
+   },
+   {
+    "org": "East Coast Prep",
+    "level": "high school",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2020: East Coast Prep (Offensive Coordinator, Director of Academics)"
+   },
+   {
+    "org": "Norwich University",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018-20: Norwich University (Wide Receivers Coach)"
+   },
+   {
+    "org": "Massachusetts Institute of Technology",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017: Massachusetts Institute of Technology (Running Backs Coach)"
+   },
+   {
+    "org": "East Coast Prep",
+    "level": "high school",
+    "role": "Assistant Football Coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2015-17: East Coast Prep (Assistant Football Coach)"
+   },
+   {
+    "org": "Vermont State University Castleton",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2014: Vermont State University Castleton (Wide Receivers Coach)"
+   },
+   {
+    "org": "Vermont State University Castleton",
+    "level": "NCAA D-III",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2012,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "a member of the Vermont State University Castleton football program as a quarterback from 2009-12"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jake Cameron",
+  "program_id": "ncaa-1133",
+  "current_title": "Offensive Line Coach - Run Game Coordinator / Strength & Conditioning",
+  "bio_url": "https://hussoneagles.com/sports/football/roster/coaches/jake-cameron-21/2043",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Husson University",
+  "stints": [
+   {
+    "org": "Husson University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach - Run Game Coordinator / Strength & Conditioning",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023-Present: Husson University (Offensive Line Coach)"
+   },
+   {
+    "org": "Husson University",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022: Husson University (Wide Receivers Coach)"
+   },
+   {
+    "org": "Husson University",
+    "level": "NCAA D-III",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2021,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Cameron was a standout offensive lineman for five seasons with the Eagles from 2017-2021."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tucker Buzzell",
+  "program_id": "ncaa-1133",
+  "current_title": "Defensive Backs Coach - Safeties",
+  "bio_url": "https://hussoneagles.com/sports/football/roster/coaches/tucker-buzzell-24-24g/2049",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Husson University",
+  "stints": [
+   {
+    "org": "Husson University",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach - Safeties",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2025-Present: Husson University (Safeties Coach)"
+   },
+   {
+    "org": "Husson University",
+    "level": "NCAA D-III",
+    "role": "Outside Linebackers Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024: Husson University (Outside Linebackers Coach)"
+   },
+   {
+    "org": "Husson University",
+    "level": "NCAA D-III",
+    "role": "Inside Linebacker",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2023,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Buzzell was a standout inside linebacker for five seasons with the Eagles from 2019-23."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Rick Orio",
+  "program_id": "ncaa-1133",
+  "current_title": "Defensive Line Coach - Strength & Conditioning",
+  "bio_url": "https://hussoneagles.com/sports/football/roster/coaches/rick-orio-17/2046",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Husson University",
+  "stints": [
+   {
+    "org": "Husson University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach - Strength & Conditioning",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023-Present: Husson University (Defensive Line Coach)"
+   },
+   {
+    "org": "Husson University",
+    "level": "NCAA D-III",
+    "role": "Outside Linebackers Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2021-2022: Husson University (Outside Linebackers Coach)"
+   },
+   {
+    "org": "Husson University",
+    "level": "NCAA D-III",
+    "role": "Safety",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2016,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "a four-year letter winner as a member of the Husson football team as a safety from 2013-16"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Alex Brown",
+  "program_id": "ncaa-1133",
+  "current_title": "Cornerbacks Coach",
+  "bio_url": "https://hussoneagles.com/sports/football/roster/coaches/alex-brown-24/2050",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Husson University",
+  "stints": [
+   {
+    "org": "Husson University",
+    "level": "NCAA D-III",
+    "role": "Cornerbacks Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2025-Present: Husson University (Cornerbacks Coach)"
+   },
+   {
+    "org": "Husson University",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024: Husson University (Defensive Backs Coach)"
+   },
+   {
+    "org": "Husson University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2023,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Brown was a player at Husson from 2019-2023"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Vicktor Williams-Barros",
+  "program_id": "ncaa-1133",
+  "current_title": "Tight Ends Coach",
+  "bio_url": "https://hussoneagles.com/sports/football/roster/coaches/vicktor-williams-barros-25/2051",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Husson University",
+  "stints": [
+   {
+    "org": "Husson University",
+    "level": "NCAA D-III",
+    "role": "Assistant Offensive Line / Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2025-Present: Husson University (Assistant Offensive Line/Tight Ends Coach)"
+   },
+   {
+    "org": "Husson University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Williams-Barros appeared in 22 games for the Husson University football program over his five years with the team."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Sam Chaves",
+  "program_id": "ncaa-1133",
+  "current_title": "Assistant Coach",
+  "bio_url": "https://hussoneagles.com/sports/football/roster/coaches/sam-chaves/2118",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Husson University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Xavier Powell",
+  "program_id": "ncaa-1133",
+  "current_title": "Graduate Assistant - Running Backs Coach",
+  "bio_url": "https://hussoneagles.com/sports/football/roster/coaches/xavier-powell/2135",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Husson University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant - Running Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Graduate Assistant - Running Backs Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

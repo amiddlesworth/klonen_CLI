@@ -1,0 +1,383 @@
+[
+ {
+  "name": "Kevin Jones",
+  "program_id": "ncaa-770",
+  "current_title": "Interim Head Football Coach",
+  "bio_url": "https://westconnathletics.com/sports/football/roster/coaches/kevin-jones/749",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Central Connecticut State University",
+  "stints": [
+   {
+    "org": "Western Connecticut State University",
+    "level": "NCAA D-III",
+    "role": "Interim Head Coach (Offensive Line / Offense)",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was promoted to interim head football coach in May of 2025 and guided the Wolves to a 5-5 record"
+   },
+   {
+    "org": "Western Connecticut State University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was the program's defensive coordinator from 2018 to 2024."
+   },
+   {
+    "org": "Western Connecticut State University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He had been an assistant coach for the Wolves since 2016"
+   },
+   {
+    "org": "William H. Hall High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": 1992,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He began coaching in 1992 at William Hall HS in West Hartford"
+   },
+   {
+    "org": "Stamford High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In his eight years as the head football coach of Stamford High School"
+   },
+   {
+    "org": "Governor's Cup All-Star Game",
+    "level": "unknown",
+    "role": "All-Star Staff",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He also spent six years on the Governor's Cup All-Star staff, serving as the head coach in 2006."
+   },
+   {
+    "org": "University of Minnesota, Twin Cities",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "His previous college stops include the University of Minnesota and Boston College."
+   },
+   {
+    "org": "Boston College",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "His previous college stops include the University of Minnesota and Boston College."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Nick Crowley",
+  "program_id": "ncaa-770",
+  "current_title": "Defensive Coordinator",
+  "bio_url": "https://westconnathletics.com/sports/football/roster/coaches/nick-crowley/753",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Western Connecticut State University",
+  "stints": [
+   {
+    "org": "Western Connecticut State University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "as its defensive coordinator for the 2025 season"
+   },
+   {
+    "org": "Pace University",
+    "level": "NCAA D-II",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He spent the 2024 season as the defensive line coach at Division II Pace University"
+   },
+   {
+    "org": "Western Connecticut State University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach / Academic Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Crowley served as WestConn's defensive line coach for the 2022 and 2023 seasons."
+   },
+   {
+    "org": "Dean College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "was the defensive coordinator and defensive line coach at Dean College in Southeastern Massachusetts prior to the summer of 2025"
+   },
+   {
+    "org": "St. Thomas More School",
+    "level": "high school",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "at St. Thomas More Prep in Oakdale, Connecticut, where he served as defensive coordinator until 2022"
+   },
+   {
+    "org": "Western Connecticut State University",
+    "level": "NCAA D-III",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Western Connecticut State University football welcomed back former linebacker"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mike Lago Sr.",
+  "program_id": "ncaa-770",
+  "current_title": "Special Teams Coordinator / TEs, RBs, FBs Coach / Strength & Conditioning Coordinator",
+  "bio_url": "https://westconnathletics.com/sports/football/roster/coaches/mike-lago-sr-/748",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Western Connecticut State University",
+    "level": "NCAA D-III",
+    "role": "Tight Ends / Running Backs / Fullbacks Coach / Special Teams Coordinator / Strength & Conditioning Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Mike Lago, Sr. is in his fifth year coaching the tight ends, running backs and fullbacks at Western."
+   },
+   {
+    "org": "Newtown High School",
+    "level": "high school",
+    "role": "Position Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Previously, he coached at Newtown High School as a position coach for 10 years."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Donovan LeBlanc",
+  "program_id": "ncaa-770",
+  "current_title": "Assistant Football Coach",
+  "bio_url": "https://westconnathletics.com/sports/football/roster/coaches/donovan-leblanc/751",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Western Connecticut State University",
+  "stints": [
+   {
+    "org": "Western Connecticut State University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Defensive Line)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "begins his third season as an assistant football coach at Western Connecticut State University"
+   },
+   {
+    "org": "Western Connecticut State University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "who played football for the Wolves from 2018 to 2022"
+   },
+   {
+    "org": "Western Connecticut State University",
+    "level": "NCAA D-III",
+    "role": "Volunteer Defensive Line Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Leblanc had volunteered as a WestConn defensive line assistant before stepping into the position full time."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Colin Pawlak",
+  "program_id": "ncaa-770",
+  "current_title": "Assistant Football Coach",
+  "bio_url": "https://westconnathletics.com/sports/football/roster/coaches/colin-pawlak/752",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Western Connecticut State University",
+  "stints": [
+   {
+    "org": "Western Connecticut State University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Defensive Backs)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "begins his third season as an assistant football coach at Western Connecticut State University"
+   },
+   {
+    "org": "Western Connecticut State University",
+    "level": "NCAA D-III",
+    "role": "Volunteer Assistant Coach (Secondary)",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was a volunteer assistant coach in the secondary in 2022 and 2023."
+   },
+   {
+    "org": "Western Connecticut State University",
+    "level": "NCAA D-III",
+    "role": "Defensive Back",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2021,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He played defensive back for the Wolves from 2018-21"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Keion Jones",
+  "program_id": "ncaa-770",
+  "current_title": "Assistant Football Coach / Wide Receivers",
+  "bio_url": "https://westconnathletics.com/sports/football/roster/coaches/keion-jones/754",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Western Connecticut State University",
+  "stints": [
+   {
+    "org": "Western Connecticut State University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was promoted to Offensive Coordinator prior to the 2026 season."
+   },
+   {
+    "org": "Western Connecticut State University",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was hired as wide receivers coach for the Wolves in the fall of 2025"
+   },
+   {
+    "org": "Western Connecticut State University",
+    "level": "NCAA D-III",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Keion Jones, a former WestConn quarterback"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Julian Ferguson",
+  "program_id": "ncaa-770",
+  "current_title": "Assistant Football Coach (Wide Receivers)",
+  "bio_url": "https://westconnathletics.com/sports/football/roster/coaches/julian-ferguson/829",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Western Connecticut State University",
+  "stints": [
+   {
+    "org": "Western Connecticut State University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Wide Receivers)",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "as an assistant football coach for the 2026 season."
+   },
+   {
+    "org": "Western Connecticut State University",
+    "level": "NCAA D-III",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Ferguson concluded his WestConn playing career in the fall of 2024"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

@@ -1,0 +1,872 @@
+[
+ {
+  "name": "Myles Russ",
+  "program_id": "naia-keiser",
+  "current_title": "Head Coach",
+  "bio_url": "https://kuseahawks.com/sports/football/roster/coaches/myles-russ/1295",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Robert Morris University",
+  "stints": [
+   {
+    "org": "Keiser University",
+    "level": "NAIA",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024-present – Keiser – Head Coach"
+   },
+   {
+    "org": "Keiser University",
+    "level": "NAIA",
+    "role": "Assistant Head Coach, Running Backs Coach, and Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2019-2023 – Keiser – Assistant Head Coach, Running Backs Coach, and Recruiting Coordinator"
+   },
+   {
+    "org": "Keiser University",
+    "level": "NAIA",
+    "role": "Running Backs Coach, and Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017-2018 – Keiser – Running Backs Coach, and Recruiting Coordinator"
+   },
+   {
+    "org": "Buffalo Bills",
+    "level": "pro/semi-pro",
+    "role": "Bill Walsh Minority Internship",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "selected for the Bill Walsh Minority Internship for the NFL, working with the Buffalo Bills"
+   },
+   {
+    "org": "Robert Morris University",
+    "level": "NCAA D-I FCS",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2012-2015 – Robert Morris – Running Backs"
+   },
+   {
+    "org": "Robert Morris University",
+    "level": "NCAA D-I FCS",
+    "role": "Running Back",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2010,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2007-2010 – Robert Morris – Running Back"
+   }
+  ],
+  "notes": "Narrative says staff tenure 'From the Beginning (2018-2023)' but coaching list gives 2017-2018 for first Keiser role; list used. Buffalo Bills internship year not stated. Program header says NCAA Division III but bio references NAIA championships; level NAIA used for Keiser."
+ },
+ {
+  "name": "Myles Notkin",
+  "program_id": "naia-keiser",
+  "current_title": "Offensive Coordinator",
+  "bio_url": "https://kuseahawks.com/sports/football/roster/coaches/myles-notkin/1296",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Florida State University",
+  "stints": [
+   {
+    "org": "Keiser University",
+    "level": "NAIA",
+    "role": "OC/QB",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024-present – Keiser – OC/QB"
+   },
+   {
+    "org": "Keiser University",
+    "level": "NAIA",
+    "role": "QB",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022-2023 – Keiser – QB"
+   },
+   {
+    "org": "Florida Atlantic University",
+    "level": "NCAA D-I FBS",
+    "role": "Analyst QBs",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2020-2021 – Florida Atlantic – Analyst QBs"
+   },
+   {
+    "org": "Florida State University",
+    "level": "NCAA D-I FBS",
+    "role": "Analyst WRs",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018-2019 – Florida State – Analyst WRs"
+   },
+   {
+    "org": "Florida State University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant WRs",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2015-2017 – Florida State – Graduate Assistant WRs"
+   },
+   {
+    "org": "Florida State University",
+    "level": "NCAA D-I FBS",
+    "role": "Student Assistant WRs",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2013-2014 – Florida State – Student Assistant WRs"
+   },
+   {
+    "org": "Florida State University",
+    "level": "NCAA D-I FBS",
+    "role": "Student Assistant QBs",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2012  – Florida State – Student Assistant QBs"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "Peter Davila",
+  "program_id": "naia-keiser",
+  "current_title": "Defensive Coordinator",
+  "bio_url": "https://kuseahawks.com/sports/football/roster/coaches/peter-davila/1297",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Youngstown State University",
+  "stints": [
+   {
+    "org": "Keiser University",
+    "level": "NAIA",
+    "role": "DC/DL",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024-present – Keiser – DC/DL"
+   },
+   {
+    "org": "University at Albany",
+    "level": "NCAA D-I FCS",
+    "role": "Safeties",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "There he served as the team's safeties coach (2022-23)"
+   },
+   {
+    "org": "University at Albany",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Backs",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2020-2021 – Albany – Defensive Backs"
+   },
+   {
+    "org": "California University of Pennsylvania",
+    "level": "NCAA D-II",
+    "role": "Defensive Backs",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016-2020 – California (PA) – Defensive Backs"
+   },
+   {
+    "org": "James Madison University",
+    "level": "NCAA D-I FCS",
+    "role": "Safeties",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2015-2016 – James Madison – Safeties"
+   },
+   {
+    "org": "Otterbein University",
+    "level": "NCAA D-III",
+    "role": "DBs/Special Teams",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2012-2015 – Otterbein – DBs/Special Teams"
+   },
+   {
+    "org": "Capital University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2011-2012  – Capital University – Assistant Coach"
+   },
+   {
+    "org": "Minnesota Vikings",
+    "level": "pro/semi-pro",
+    "role": "Bill Walsh Minority Intern",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2013, he interned with the Minnesota Vikings"
+   },
+   {
+    "org": "Houston Texans",
+    "level": "pro/semi-pro",
+    "role": "Bill Walsh Minority Intern",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "followed by a stint in 2014 with the Houston Texans"
+   },
+   {
+    "org": "Shaw High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "coaching at Shaw High School and Richmond Heights High School in Cleveland, Ohio"
+   },
+   {
+    "org": "Richmond Heights High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "coaching at Shaw High School and Richmond Heights High School in Cleveland, Ohio"
+   },
+   {
+    "org": "Wofford College",
+    "level": "NCAA D-I FCS",
+    "role": "Outside Linebackers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he was an outsider linebackers coach at Wofford College in Spartanburg, S.C."
+   },
+   {
+    "org": "Youngstown State University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Back / Linebacker",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1997,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "attended Youngstown State, where he was a defensive back and linebacker"
+   }
+  ],
+  "notes": "Coaching list gives Albany safeties as 2022-2024 but narrative says 2022-23 (Keiser starts 2024); narrative used. List year ranges for Cal (PA), JMU, Otterbein, Capital overlap and appear to be academic-year spans; kept as listed. Wofford, Shaw HS and Richmond Heights HS years not stated. Playing years inferred from membership on 1994 and 1997 national championship teams; graduated 1998."
+ },
+ {
+  "name": "Chris Ortiz",
+  "program_id": "naia-keiser",
+  "current_title": "Wide Receivers Coach / Pass Game Coordinator / Recruiting Coordinator",
+  "bio_url": "https://kuseahawks.com/sports/football/roster/coaches/chris-ortiz/1299",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "McNeese State University",
+  "stints": [
+   {
+    "org": "Keiser University",
+    "level": "NAIA",
+    "role": "Wide Receivers Coach, Pass Game Coordinator, and Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023-present – Keiser – Wide Receivers Coach, Pass Game Coordinator, and Recruiting Coordinator"
+   },
+   {
+    "org": "University of West Florida",
+    "level": "NCAA D-II",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022 – West Florida – Running Backs"
+   },
+   {
+    "org": "University of Hawai'i",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Analyst (Wide Receivers)",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2021 – Hawai'i – Offensive Analyst (Wide Receivers)"
+   },
+   {
+    "org": "Florida Atlantic University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Analyst",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2020 – Florida Atlantic – Defensive Analyst"
+   },
+   {
+    "org": "Keiser University",
+    "level": "NAIA",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2019 – Keiser – Wide Receivers"
+   },
+   {
+    "org": "Keiser University",
+    "level": "NAIA",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018 – Keiser – Defensive Line Coach"
+   },
+   {
+    "org": "University of Louisiana at Lafayette",
+    "level": "NCAA D-I FBS",
+    "role": "Wide Receivers Quality Control",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018 (Spring) – Louisiana Lafayette – Wide Receivers Quality Control"
+   },
+   {
+    "org": "Florida Institute of Technology",
+    "level": "NCAA D-II",
+    "role": "Outside Linebackers Quality Control",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017 – Florida Tech – Outside Linebackers Quality Control"
+   },
+   {
+    "org": "University of Miami",
+    "level": "NCAA D-I FBS",
+    "role": "Player Personnel Assistant",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016 – Miami (Fla.) – Player Personnel Assistant"
+   },
+   {
+    "org": "University of Houston",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Intern / Player Personnel",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In his time with Houston, he was a Defensive Intern and worked with Player Personnel."
+   },
+   {
+    "org": "McNeese State University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Student Assistant",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2013-2016 – McNeese State – Defensive Student Assistant"
+   }
+  ],
+  "notes": "Narrative says 'enters his sixth season' and 'third season' in current role, which would imply a 2024 start, but the coaching list says 2023-present; list used. Houston stint year not stated. Alma mater inferred from student assistant role 'during his undergrad years' at McNeese State."
+ },
+ {
+  "name": "Antonyo Woods",
+  "program_id": "naia-keiser",
+  "current_title": "Offensive Line Coach",
+  "bio_url": "https://kuseahawks.com/sports/football/roster/coaches/antonyo-woods/1300",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Florida Atlantic University",
+  "stints": [
+   {
+    "org": "Keiser University",
+    "level": "NAIA",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024-present – Keiser – Offensive Line"
+   },
+   {
+    "org": "Santaluces High School",
+    "level": "high school",
+    "role": "Varsity Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023 – Santaluces HS – Varsity Coach"
+   },
+   {
+    "org": "Santaluces High School",
+    "level": "high school",
+    "role": "Boys and Girls Wrestling Coach",
+    "sport": "wrestling",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He also served as the boys and girls wrestling coach for the Chiefs."
+   },
+   {
+    "org": "Fort Pierce Central High School",
+    "level": "high school",
+    "role": "Varsity Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2021-2022 – Fort Pierce Central – Varsity Coach"
+   },
+   {
+    "org": "Florida Atlantic University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2017,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A 2017 graduate of Florida Atlantic, Woods was a standout offensive lineman for the Owls"
+   }
+  ],
+  "notes": "Wrestling coaching at Santaluces year not stated (likely concurrent with 2023 football)."
+ },
+ {
+  "name": "Logan Kelleher",
+  "program_id": "naia-keiser",
+  "current_title": "Defensive Backs Coach / Special Teams Coordinator",
+  "bio_url": "https://kuseahawks.com/sports/football/roster/coaches/logan-kelleher/1301",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Keiser University",
+    "level": "NAIA",
+    "role": "Defensive Backs and Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2025-present – Keiser – Defensive Backs and Special Teams Coordinator"
+   },
+   {
+    "org": "Keiser University",
+    "level": "NAIA",
+    "role": "Cornerbacks and co-Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024 – Keiser – Cornerbacks and co-Special Teams Coordinator"
+   },
+   {
+    "org": "Eastern Kentucky University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Quality Control",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023 – Eastern Kentucky – Defensive Qaulity Control"
+   },
+   {
+    "org": "University of Charleston",
+    "level": "NCAA D-II",
+    "role": "Safeties and Head Strength Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022 – Charleston – Safeties and Head Strength Coach"
+   },
+   {
+    "org": "Mount St. Joseph University",
+    "level": "NCAA D-III",
+    "role": "Stars Coach / Special Teams Assistant; later Secondary Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2021, Kelleher worked Mount Saint Joseph as the stars coach and special teams assistant."
+   },
+   {
+    "org": "Ohio Dominican University",
+    "level": "NCAA D-II",
+    "role": "Defensive GA (Cornerbacks)",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2019-2020 –  Ohio Dominican –  Defensive GA (Cornerbacks)"
+   },
+   {
+    "org": "University of Cincinnati",
+    "level": "NCAA D-I FBS",
+    "role": "Intern (Strength and Safeties)",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018 – Cincinnati –  Intern (Strength and Safeties)"
+   },
+   {
+    "org": "Ohio State University",
+    "level": "NCAA D-I FBS",
+    "role": "Cornerback (walk-on)",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2017,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Kelleher walked on to the Ohio State football team and was a member of the program from 2015-17."
+   },
+   {
+    "org": "Archbishop Moeller High School",
+    "level": "high school",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "played his high school ball at Archbishop Moeller and helped the Crusaders win the 2012 Division I state title"
+   }
+  ],
+  "notes": "Bio does not state his degree-granting school; alma_mater left null (played at Ohio State). Promoted to secondary coach at Mount St. Joseph after the 2021 season."
+ },
+ {
+  "name": "Kordell Gueck",
+  "program_id": "naia-keiser",
+  "current_title": "Tight Ends Coach",
+  "bio_url": "https://kuseahawks.com/sports/football/roster/coaches/kordell-gueck/1302",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Colorado State University",
+  "stints": [
+   {
+    "org": "Keiser University",
+    "level": "NAIA",
+    "role": "Tight Ends",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024-present – Keiser – Tight Ends"
+   },
+   {
+    "org": "Keiser University",
+    "level": "NAIA",
+    "role": "Offensive Analyst",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023 – Keiser – Offensive Analyst"
+   },
+   {
+    "org": "University of Northern Colorado",
+    "level": "NCAA D-I FCS",
+    "role": "Quality Control",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022 – Northern Colorado – Quality Control"
+   },
+   {
+    "org": "University of Northern Colorado",
+    "level": "NCAA D-I FCS",
+    "role": "Player Personnel Assistant",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2020-2021 – Northern Colorado – Player Personnel Assistant"
+   }
+  ],
+  "notes": "Conflict: narrative says he was 'a player personnel assistant for the Rams for two seasons' (Colorado State), while the coaching list says Northern Colorado 2020-2021; list used."
+ },
+ {
+  "name": "Justin Wake",
+  "program_id": "naia-keiser",
+  "current_title": "Running Backs Coach",
+  "bio_url": "https://kuseahawks.com/sports/football/roster/coaches/justin-wake/1303",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Keiser University",
+  "stints": [
+   {
+    "org": "Keiser University",
+    "level": "NAIA",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024-present – Keiser – Running Backs Coach"
+   },
+   {
+    "org": "Keiser University",
+    "level": "NAIA",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He came to Keiser during the 2022 season."
+   },
+   {
+    "org": "Southwest Baptist University",
+    "level": "NCAA D-II",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Prior attending Keiser, Wake played at Southwest Baptist University (2019-2021)."
+   },
+   {
+    "org": "Kings Academy High School",
+    "level": "high school",
+    "role": "Quarterback (four-year starter)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Wake was a four-year starter at Kings Academy High School in West Plam Beach, Florida."
+   }
+  ],
+  "notes": "Played QB on the 2023 NAIA national championship team at Keiser."
+ },
+ {
+  "name": "Justin Taylor",
+  "program_id": "naia-keiser",
+  "current_title": "Linebackers Coach",
+  "bio_url": "https://kuseahawks.com/sports/football/roster/coaches/justin-taylor/1306",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Ohio Northern University",
+  "stints": [
+   {
+    "org": "Keiser University",
+    "level": "NAIA",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Taylor enters his first season with Keiser as the linebackers coach"
+   },
+   {
+    "org": "Mount St. Joseph University",
+    "level": "NCAA D-III",
+    "role": "Co-Defensive Coordinator and Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "co-defensive coordinator and defensive line coach at NCAA Division III Mount St Joseph University"
+   },
+   {
+    "org": "Saint John Paul II Academy",
+    "level": "high school",
+    "role": "Defensive Line Coach and Quality Control",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Taylor was defensive line coach and quality control at Saint John Paul II Academy in Boca Raton, Florida."
+   },
+   {
+    "org": "Ohio Northern University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Taylor was a four-year member of the Ohio Northern University football team"
+   }
+  ],
+  "notes": "Mount St. Joseph years derived from 'four years with Lions' ending before first Keiser season (assumed 2026). Bio lists HCAC titles '2002, 2023, 2024' (2002 likely a typo for 2022)."
+ },
+ {
+  "name": "Shea Spencer",
+  "program_id": "naia-keiser",
+  "current_title": "Offensive Assistant",
+  "bio_url": "https://kuseahawks.com/sports/football/roster/coaches/shea-spencer/1318",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Keiser University",
+    "level": "NAIA",
+    "role": "Offensive Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Offensive Assistant"
+   }
+  ],
+  "notes": "No bio text on page."
+ },
+ {
+  "name": "Ignacio Olvera",
+  "program_id": "naia-keiser",
+  "current_title": "Graduate Assistant",
+  "bio_url": "https://kuseahawks.com/sports/football/roster/coaches/ignacio-olvera/1319",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Keiser University",
+    "level": "NAIA",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Graduate Assistant"
+   }
+  ],
+  "notes": "No bio text on page."
+ },
+ {
+  "name": "Dillon  Simon",
+  "program_id": "naia-keiser",
+  "current_title": "Graduate Assistant",
+  "bio_url": "https://kuseahawks.com/sports/football/roster/coaches/dillon-simon/1320",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Keiser University",
+    "level": "NAIA",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Graduate Assistant"
+   }
+  ],
+  "notes": "No bio text on page."
+ }
+]

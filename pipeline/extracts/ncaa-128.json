@@ -1,0 +1,3286 @@
+[
+ {
+  "name": "Scott Frost",
+  "program_id": "ncaa-128",
+  "current_title": "Head Coach",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/scott-frost",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Nebraska",
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "looked to bring that Charge On spirit back to the program in 2025"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Frost originally served as UCF's head coach from 2016 to 2017"
+   },
+   {
+    "org": "University of Nebraska",
+    "level": "NCAA D-I FBS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "head football coach at the University of Nebraska for four-plus seasons from 2018 to 2022"
+   },
+   {
+    "org": "University of Oregon",
+    "level": "NCAA D-I FBS",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In 2009, Frost joined the Oregon coaching staff as the wide receivers coach"
+   },
+   {
+    "org": "University of Oregon",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Coordinator/Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Frost was promoted to offensive coordinator in 2013"
+   },
+   {
+    "org": "University of Northern Iowa",
+    "level": "NCAA D-I FCS",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Frost began his coaching career at Northern Iowa in 2007 as a linebackers coach"
+   },
+   {
+    "org": "University of Northern Iowa",
+    "level": "NCAA D-I FCS",
+    "role": "Co-Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was promoted to co-defensive coordinator in 2008"
+   }
+  ],
+  "notes": "Oregon end year 2015 derived from 'seven seasons' starting 2009. Playing career not described (mentions Belichick as mentor from playing days). Bio text truncated. BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Pete Alamar",
+  "program_id": "ncaa-128",
+  "current_title": "Special Teams Coordinator",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/pete-alamar",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Cal Lutheran",
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Special Teams Coordinator/Senior Analyst",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "named UCF's special teams coordinator and senior analyst by head coach Scott Frost in January 2025"
+   },
+   {
+    "org": "Rice University",
+    "level": "NCAA D-I FBS",
+    "role": "Associate Head Coach/Special Teams Coordinator (interim head coach final four games)",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "took over as the Owls' special teams coordinator prior to the 2023 season"
+   },
+   {
+    "org": "Stanford University",
+    "level": "NCAA D-I FBS",
+    "role": "Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spending the previous 11 years at Stanford (2012-22) as special teams coordinator"
+   },
+   {
+    "org": "Fresno State University",
+    "level": "NCAA D-I FBS",
+    "role": "Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served in that role at Fresno State for two years (2010-11)"
+   },
+   {
+    "org": "University of California, Berkeley",
+    "level": "NCAA D-I FBS",
+    "role": "Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Fresno State for two years (2010-11) and Cal (2003-09)"
+   },
+   {
+    "org": "University of Arizona",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "eight teams that won at least 10 games -- two at Arizona"
+   },
+   {
+    "org": "Western Oregon University",
+    "level": "NCAA D-II",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "three letters as an offensive lineman at Western Oregon (1) and Cal Lutheran (2)"
+   },
+   {
+    "org": "California Lutheran University",
+    "level": "NCAA D-III",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "three letters as an offensive lineman at Western Oregon (1) and Cal Lutheran (2)"
+   }
+  ],
+  "notes": "Over 40 years as assistant; Arizona stint years not given. Bachelor's from Cal Lutheran 1983. BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Steve Cooper",
+  "program_id": "ncaa-128",
+  "current_title": "Offensive Coordinator",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/steve-cooper",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Portland State",
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2026-present UCF Offensive Coordinator"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Coordinator/Tight Ends",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2025 UCF Offensive Coordinator/Tight Ends"
+   },
+   {
+    "org": "Boise State University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Analyst",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024 Boise State Offensive Analyst"
+   },
+   {
+    "org": "University of Maine",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Coordinator/QB Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023 Maine Offensive Coordinator/QB Coach"
+   },
+   {
+    "org": "University of Nebraska",
+    "level": "NCAA D-I FBS",
+    "role": "Senior Offensive Analyst",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022 Nebraska Senior Offensive Analyst"
+   },
+   {
+    "org": "University of Nebraska",
+    "level": "NCAA D-I FBS",
+    "role": "Interim QB Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2021 Nebraska Interim QB Coach"
+   },
+   {
+    "org": "University of Nebraska",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Quality Control",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018-21 Nebraska Offensive Quality Control"
+   },
+   {
+    "org": "Portland State University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Coordinator/QB Coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2015-17 Portland State Offensive Coordinator/QB Coach"
+   },
+   {
+    "org": "Portland State University",
+    "level": "NCAA D-I FCS",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2011-14 Portland State Wide Receivers Coach"
+   },
+   {
+    "org": "Portland State University",
+    "level": "NCAA D-I FCS",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2010 Portland State Tight Ends Coach"
+   },
+   {
+    "org": "Portland State University",
+    "level": "NCAA D-I FCS",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2008,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "two-time letterwinner at wide receiver for the Vikings"
+   },
+   {
+    "org": "Oregon State University",
+    "level": "NCAA D-I FBS",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2006,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "two-year member of Oregon State's football team in 2005-06"
+   }
+  ],
+  "notes": "Portland State playing years inferred from 'top-ranked passing offense in FCS for the 2007 and 2008 seasons'. BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Alex Grinch",
+  "program_id": "ncaa-128",
+  "current_title": "Defensive Coordinator/Safeties",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/alex-grinch",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Mount Union",
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2025–present UCF Defensive Coordinator"
+   },
+   {
+    "org": "University of Wisconsin",
+    "level": "NCAA D-I FBS",
+    "role": "Co-Defensive Coordinator / Safeties",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024 Wisconsin Co-Defensive Coordinator / Safeties"
+   },
+   {
+    "org": "University of Southern California",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator / Safeties",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022–2023 USC Defensive Coordinator / Safeties"
+   },
+   {
+    "org": "University of Oklahoma",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator / Safeties",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2019–2021 Oklahoma Defensive Coordinator / Safeties"
+   },
+   {
+    "org": "Ohio State University",
+    "level": "NCAA D-I FBS",
+    "role": "Co-Defensive Coordinator / Safeties",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018 Ohio State Co-Defensive Coordinator / Safeties"
+   },
+   {
+    "org": "Washington State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator / Secondary",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2015–2017 Washington State Defensive Coordinator / Secondary"
+   },
+   {
+    "org": "University of Missouri",
+    "level": "NCAA D-I FBS",
+    "role": "Safeties Coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2012–2014 Missouri Safeties Coach"
+   },
+   {
+    "org": "University of Wyoming",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Backs",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2009-2011 Wyoming Defensive Backs"
+   },
+   {
+    "org": "University of New Hampshire",
+    "level": "NCAA D-I FCS",
+    "role": "Secondary Coach / Recruiting Coord.",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2005–2008 New Hampshire Secondary Coach / Recruiting Coord."
+   },
+   {
+    "org": "University of Missouri",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Graduate Assistant",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2002–2004 Missouri Defensive Graduate Assistant"
+   },
+   {
+    "org": "University of Mount Union",
+    "level": "NCAA D-III",
+    "role": "Safety",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 2001,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Grinch was a safety at Mount Union (1998-2001)"
+   }
+  ],
+  "notes": "Master's from Missouri. BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Sean Beckton Sr.",
+  "program_id": "ncaa-128",
+  "current_title": "Associate Head Coach/Wide Receivers",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/sean-beckton-sr",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "UCF",
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Associate Head Coach/Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "was named associate head coach and wide receivers coach by head coach Scott Frost in December 2024"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Analyst",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "after rejoining the program as an analyst in July 2024"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Tight Ends Coach/Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "tight ends coach and recruiting coordinator (2016-17)"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "wide receivers (2012-15)"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "defensive backs coach from 2009-11"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "unknown",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was also wide receivers coach from 1996-2003"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "unknown",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 1992,
+    "end_year": 1993,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "after working as a graduate assistant from 1992-93"
+   },
+   {
+    "org": "University of Nebraska",
+    "level": "NCAA D-I FBS",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "in Lincoln with Frost from 2018-22"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "unknown",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "As a player, Beckton concluded his career as UCF's all-time leader in receptions"
+   }
+  ],
+  "notes": "Named Dec 2024; start_year set to 2025 season. UCF playing years not stated (sophomore in 1988). UCF level in the 1990s left unknown. Degree from UCF 1993. BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Cooper Bassett",
+  "program_id": "ncaa-128",
+  "current_title": "Tight Ends",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/cooper-bassett",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Oklahoma State",
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Tight Ends",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2026-present UCF Tight Ends"
+   },
+   {
+    "org": "Oklahoma State University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2025 Oklahoma State Offensive Line"
+   },
+   {
+    "org": "Utah State University",
+    "level": "NCAA D-I FBS",
+    "role": "Co-Offensive Coordinator/Offensive Line",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024 Utah State Co-Offensive Coordinator/Offensive Line"
+   },
+   {
+    "org": "Utah State University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023 Utah State Offensive Line"
+   },
+   {
+    "org": "Sam Houston State University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022 Sam Houston State Offensive Line"
+   },
+   {
+    "org": "Southeast Missouri State University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2021 Southeast Missouri Offensive Line"
+   },
+   {
+    "org": "West Texas A&M University",
+    "level": "NCAA D-II",
+    "role": "Run Game Coordinator/Offensive Line",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2019-20 West Texas A&M Run Game Coordinator/Offensive Line"
+   },
+   {
+    "org": "West Texas A&M University",
+    "level": "NCAA D-II",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017-18 West Texas A&M Offensive Line"
+   },
+   {
+    "org": "University of Maryland",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant - Offense",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016 Maryland Graduate Assistant - Offense"
+   },
+   {
+    "org": "University of Missouri",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant - Offense",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2013-15 Missouri Graduate Assistant - Offense"
+   },
+   {
+    "org": "Oklahoma State University",
+    "level": "NCAA D-I FBS",
+    "role": "Tight End/Defensive Line",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2012,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "played tight end and defensive line for the Cowboys from 2009-12"
+   }
+  ],
+  "notes": "Master's from Missouri 2015. BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Jimmy Beal",
+  "program_id": "ncaa-128",
+  "current_title": "Running Backs",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/jimmy-beal",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Montana State",
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Jimmy Beal is in his second season as the Knights' running backs coach in 2026"
+   },
+   {
+    "org": "Utah State University",
+    "level": "NCAA D-I FBS",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "running backs coach at Utah State in 2024"
+   },
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as the running backs coach at San Diego State in 2023"
+   },
+   {
+    "org": "Montana State University",
+    "level": "NCAA D-I FCS",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Beal spent three years (2020-22) at his alma mater, Montana State"
+   },
+   {
+    "org": "South Dakota State University",
+    "level": "NCAA D-I FCS",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Beal coached running backs at South Dakota State in 2019"
+   },
+   {
+    "org": "Northern Arizona University",
+    "level": "NCAA D-I FCS",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2010 to 2018, Beal coached running backs at Northern Arizona"
+   },
+   {
+    "org": "Rocky Mountain College",
+    "level": "NAIA",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "working with wide receivers (2005-07)"
+   },
+   {
+    "org": "Rocky Mountain College",
+    "level": "NAIA",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "wide receivers (2005-07) and running backs (2008)"
+   },
+   {
+    "org": "Texas State University",
+    "level": "unknown",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He later served as a graduate assistant at Texas State"
+   },
+   {
+    "org": "Montana State University Billings",
+    "level": "NCAA D-II",
+    "role": "Sprints Coach",
+    "sport": "track and field",
+    "start_year": 2007,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "coached sprinters for the MSU Billings track & field team from 2007-09"
+   },
+   {
+    "org": "Montana State University",
+    "level": "NCAA D-I FCS",
+    "role": "Player (running back/cornerback)",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Beal started his college football career at Montana State in 2002"
+   },
+   {
+    "org": "Rocky Mountain College",
+    "level": "NAIA",
+    "role": "Running Back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2006,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "earning team MVP and most valuable running back honors as a senior in 2006"
+   }
+  ],
+  "notes": "Master's from MSU-Billings. BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "AJ Blazek",
+  "program_id": "ncaa-128",
+  "current_title": "Offensive Line",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/aj-blazek",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Iowa",
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2026-present UCF Offensive Line"
+   },
+   {
+    "org": "University of Wisconsin",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024-25 Wisconsin Offensive Line"
+   },
+   {
+    "org": "Vanderbilt University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2021-23 Vanderbilt Offensive Line"
+   },
+   {
+    "org": "North Dakota State University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2019-20 North Dakota State Offensive Line"
+   },
+   {
+    "org": "Rutgers University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Head Coach & Offensive Line",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017-18 Rutgers Assistant Head Coach & Offensive Line"
+   },
+   {
+    "org": "Rutgers University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016 Rutgers Offensive Line"
+   },
+   {
+    "org": "Western Illinois University",
+    "level": "NCAA D-I FCS",
+    "role": "Run Game Coordinator & Offensive Line",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2014-15 Western Illinois Run Game Coordinator & Offensive Line"
+   },
+   {
+    "org": "Western Illinois University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2013 Western Illinois Offensive Line"
+   },
+   {
+    "org": "Winona State University",
+    "level": "NCAA D-II",
+    "role": "Co-Offensive Coordinator, Offensive Line, Tight Ends",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2010-12 Winona State Co-Offensive Coordinator, Offensive Line, Tight Ends"
+   },
+   {
+    "org": "Winona State University",
+    "level": "NCAA D-II",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2009 Winona State Offensive Line"
+   },
+   {
+    "org": "Fort Hays State University",
+    "level": "NCAA D-II",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2006-08 Fort Hays State Offensive Coordinator"
+   },
+   {
+    "org": "Fort Hays State University",
+    "level": "NCAA D-II",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2005 Fort Hays State Offensive Line"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2002-04 Iowa Graduate Assistant"
+   },
+   {
+    "org": "Butler Community College",
+    "level": "NJCAA/JUCO",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 1998,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He spent the 1997 and 1998 seasons there"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Center",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2000,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A two-year letter winning center with the Hawkeyes"
+   },
+   {
+    "org": "Chicago Rush",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Blazek played two seasons for the Chicago Rush of the Arena Football league"
+   }
+  ],
+  "notes": "Iowa playing years derived from 'following two' seasons after 1998 and 2000 co-captaincy. BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Mike Dawson",
+  "program_id": "ncaa-128",
+  "current_title": "Defensive Run Game Coordinator/Edge",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/mike-dawson",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "UMass Amherst",
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Run Game Coordinator/Edge Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "returned to Orlando as the Knights' defensive run game coordinator and edge coach in 2025"
+   },
+   {
+    "org": "University of Kansas",
+    "level": "NCAA D-I FBS",
+    "role": "Senior Defensive Analyst",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "a year as a senior defensive analyst for Kansas in 2024"
+   },
+   {
+    "org": "Ohio State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Analyst",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "a season at Ohio State in a similar capacity in 2023"
+   },
+   {
+    "org": "University of Nebraska",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Dawson coached Nebraska's defensive line in 2018"
+   },
+   {
+    "org": "New York Giants",
+    "level": "pro/semi-pro",
+    "role": "Outside Linebackers Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spending the 2019 season as the outside linebackers coach for the New York Giants"
+   },
+   {
+    "org": "University of Nebraska",
+    "level": "NCAA D-I FBS",
+    "role": "Outside Linebackers Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "returned to Lincoln to coach the outside linebackers in 2020 and 2021"
+   },
+   {
+    "org": "University of Nebraska",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Line/Edge Rushers Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the defensive line/edge rushers in 2022"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "After spending the 2016 and 2017 seasons at UCF"
+   },
+   {
+    "org": "Philadelphia Eagles",
+    "level": "pro/semi-pro",
+    "role": "Defensive Quality Control Coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "hired Dawson in January 2013 to be a defensive quality control coach"
+   },
+   {
+    "org": "Philadelphia Eagles",
+    "level": "pro/semi-pro",
+    "role": "Assistant Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Dawson served as assistant defensive line coach from 2014-15"
+   },
+   {
+    "org": "North Middlesex High School",
+    "level": "high school",
+    "role": "Athletic Director",
+    "sport": "athletics",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "athletic director at North Middlesex High School in Massachusetts in January 2012"
+   },
+   {
+    "org": "Boston College",
+    "level": "NCAA D-I FBS",
+    "role": "Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2009-11, Dawson worked as Boston College's special teams coordinator"
+   },
+   {
+    "org": "University of Akron",
+    "level": "NCAA D-I FBS",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Dawson was in charge of the linebackers at Akron from 2006-08"
+   },
+   {
+    "org": "University of New Hampshire",
+    "level": "NCAA D-I FCS",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "six-year stint at New Hampshire as a linebackers coach in 2000"
+   },
+   {
+    "org": "University of New Hampshire",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "climbing to be the defensive coordinator from 2004-05"
+   },
+   {
+    "org": "North Middlesex High School",
+    "level": "high school",
+    "role": "Player (captain)",
+    "sport": "football",
+    "start_year": 1992,
+    "end_year": 1992,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Dawson served as a football captain when it went undefeated in 1992"
+   }
+  ],
+  "notes": "UCF 2016-17 role inferred as defensive line from text ('his defensive line'). Also played hockey in high school. Bio truncated at start of earliest coaching history. BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Mark D'Onofrio",
+  "program_id": "ncaa-128",
+  "current_title": "Linebackers",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/mark-donofrio",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Penn State",
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was named UCF's linebackers coach by head coach Scott Frost in January 2025"
+   },
+   {
+    "org": "Stanford University",
+    "level": "NCAA D-I FBS",
+    "role": "Inside Linebackers Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spending the previous two seasons working with the inside linebackers at Stanford"
+   },
+   {
+    "org": "University of Wisconsin",
+    "level": "NCAA D-I FBS",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2022, he helped the Wisconsin defense rank 10th in total defense"
+   },
+   {
+    "org": "University of Houston",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In his first season at Houston, D'Onofrio's defense ranked second in the American Athletic Conference"
+   },
+   {
+    "org": "University of Miami",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "D'Onofrio followed head coach Al Golden from Temple to Miami"
+   },
+   {
+    "org": "Temple University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "At Temple, he transformed a defense that ranked last in the NCAA"
+   },
+   {
+    "org": "Penn State University",
+    "level": "NCAA D-I FBS",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": 1988,
+    "end_year": 1991,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "D'Onofrio starred as a linebacker at Penn State from 1988-91"
+   },
+   {
+    "org": "Green Bay Packers",
+    "level": "pro/semi-pro",
+    "role": "Inside Linebacker",
+    "sport": "football",
+    "start_year": 1992,
+    "end_year": 1992,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "selected in the second round (No. 34 overall pick) of the 1992 NFL Draft by Green Bay"
+   }
+  ],
+  "notes": "12 seasons as DC across Temple, Miami and Houston; exact years not given (Miami defenses cited 2011-2015). Wisconsin role inferred as linebackers (coached LB Njongmeta). BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Kenny Martin",
+  "program_id": "ncaa-128",
+  "current_title": "Defensive Tackles",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/kenny-martin",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Western Kentucky",
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Tackles",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2021-pres. UCF Defensive Tackles"
+   },
+   {
+    "org": "Western Kentucky University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018-20 Western Kentucky Defensive Line"
+   },
+   {
+    "org": "Western Kentucky University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Graduate Assistant",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016-17 Western Kentucky Defensive Graduate Assistant"
+   },
+   {
+    "org": "University of Virginia's College at Wise",
+    "level": "NCAA D-II",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2015 Virginia-Wise Defensive Line"
+   },
+   {
+    "org": "Warren Central High School (KY)",
+    "level": "high school",
+    "role": "Defensive Coordinator/Defensive Line",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2014 Warren Central (Kentucky) High School Defensive Coordinator/Defensive Line"
+   },
+   {
+    "org": "Ocoee High School (FL)",
+    "level": "high school",
+    "role": "Co-Defensive Coordinator/Defensive Line",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2013 Ocoee (Florida) High School Co-Defensive Coordinator/Defensive Line"
+   },
+   {
+    "org": "Western Kentucky University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Lineman",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2012,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Martin started 42 games from 2009-12"
+   }
+  ],
+  "notes": "Degree from Western Kentucky 2012. BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "McKenzie Milton",
+  "program_id": "ncaa-128",
+  "current_title": "Quarterbacks",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/mckenzie-milton",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "UCF",
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "returned to Orlando as the Knights' quarterbacks coach in December 2024"
+   },
+   {
+    "org": "University of Tennessee",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Analyst",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "two seasons as an offensive analyst at Tennessee"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Milton led the Black and Gold to a 27-6 overall record as the starter under center"
+   }
+  ],
+  "notes": "Hired Dec 2024; start set to 2025 season. Tennessee years derived from 'two seasons' ending 2024. Playing years at UCF not explicitly bounded (2017, 2018 seasons cited; returned to field 2020 without school named). Master's 2022. BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "David Overstreet II",
+  "program_id": "ncaa-128",
+  "current_title": "Cornerbacks",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/david-overstreet-ii",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Missouri",
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Cornerbacks",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2026-present UCF Cornerbacks"
+   },
+   {
+    "org": "Dallas Cowboys",
+    "level": "pro/semi-pro",
+    "role": "Secondary/Cornerbacks",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2025 Dallas Cowboys Secondary/Cornerbacks"
+   },
+   {
+    "org": "Chicago Bears",
+    "level": "pro/semi-pro",
+    "role": "Nickels",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024 Chicago Bears Nickels"
+   },
+   {
+    "org": "Chicago Bears",
+    "level": "pro/semi-pro",
+    "role": "Assistant Defensive Backs",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022-23 Chicago Bears Assistant Defensive Backs"
+   },
+   {
+    "org": "Indianapolis Colts",
+    "level": "pro/semi-pro",
+    "role": "Assistant Defensive Backs",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2021 Indianapolis Colts Assistant Defensive Backs"
+   },
+   {
+    "org": "Indianapolis Colts",
+    "level": "pro/semi-pro",
+    "role": "Defensive Quality Control",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018-21 Indianapolis Colts Defensive Quality Control"
+   },
+   {
+    "org": "Garden City Community College",
+    "level": "NJCAA/JUCO",
+    "role": "Defensive Passing Game Coordinator/Cornerbacks",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016-17 Garden City CC Defensive Passing Game Coordinator/Cornerbacks"
+   },
+   {
+    "org": "Holmes Community College",
+    "level": "NJCAA/JUCO",
+    "role": "Cornerbacks",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2015 Holmes CC Cornerbacks"
+   },
+   {
+    "org": "University of Missouri",
+    "level": "NCAA D-I FBS",
+    "role": "Safety",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2006,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "A four-year starter at safety for Missouri from 2002-06"
+   }
+  ],
+  "notes": "Owned a marketing and sales firm before coaching (non-sports, excluded). Table lists Colts DQC 2018-21 overlapping 2021 assistant DB role. BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Kefense Hynson",
+  "program_id": "ncaa-128",
+  "current_title": "Pass Game Coordinator",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/kefense-hynson",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Pass Game Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Pass Game Coordinator"
+   }
+  ],
+  "notes": "Empty bio (navigation only). BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Alex Farah",
+  "program_id": "ncaa-128",
+  "current_title": "Assistant Offensive Line",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/alex-farah",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Appalachian State",
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Offensive Line",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Alex Bear Farah joined UCF football ahead of the 2025 season"
+   },
+   {
+    "org": "University of Mary Hardin-Baylor",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "offensive line coach at the University of Mary Hardin-Baylor for two seasons in 2023-24"
+   },
+   {
+    "org": "University of Arkansas at Pine Bluff",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Line Coach/Recruiting Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "offensive line coach/recruiting coordinator at the University of Arkansas-Pine Bluff"
+   },
+   {
+    "org": "Independence Community College",
+    "level": "NJCAA/JUCO",
+    "role": "Offensive Coordinator/Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "During the 2021 spring and fall seasons, Farah served as offensive coordinator and offensive line coach"
+   },
+   {
+    "org": "Hutchinson Community College",
+    "level": "NJCAA/JUCO",
+    "role": "Run Game Coordinator/Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Farah spent the 2019 season as the run game coordinator/offensive line coach at Hutchinson Community College"
+   },
+   {
+    "org": "Glenville State College",
+    "level": "NCAA D-II",
+    "role": "Offensive Line Coach/Run Game Coordinator",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "offensive line coach/run game coordinator at Glenville State College in 2018"
+   },
+   {
+    "org": "Texas State University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line Graduate Assistant",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Offensive Line Graduate Assistant at Texas State University in 2017"
+   },
+   {
+    "org": "Appalachian State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Student Assistant / Offensive Line Graduate Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "started as a defensive student assistant before earning the offensive line graduate assistant position"
+   }
+  ],
+  "notes": "Independence CC 2021 spring season is the delayed 2020 season. BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Austin Herink",
+  "program_id": "ncaa-128",
+  "current_title": "Senior Offensive Analyst",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/austin-herink",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "East Tennessee State",
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Senior Offensive Analyst",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Austin Herink joins the UCF football program"
+   },
+   {
+    "org": "University of Washington",
+    "level": "NCAA D-I FBS",
+    "role": "Quality Control Analyst",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "after serving as an quality control analyst at Washington"
+   },
+   {
+    "org": "University of Arizona",
+    "level": "NCAA D-I FBS",
+    "role": "Analyst",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was an analyst at Arizona for two seasons in 2023-24"
+   },
+   {
+    "org": "University of Nebraska",
+    "level": "NCAA D-I FBS",
+    "role": "Associate Director of Football Operations",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2021-22, Herink was the associate director of football operations at Nebraska"
+   },
+   {
+    "org": "East Tennessee State University",
+    "level": "NCAA D-I FCS",
+    "role": "Director of Player Personnel/Data Analytics",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Director of Player Personnel/Data Analytics at his alma mater, East Tennessee State"
+   },
+   {
+    "org": "Vienna Vikings",
+    "level": "pro/semi-pro",
+    "role": "Quarterback and Passing Game Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "quarterback and passing game coordinator for the Vienna Vikings, a pro football club"
+   },
+   {
+    "org": "East Tennessee State University",
+    "level": "NCAA D-I FCS",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2018,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Herink was a four-time team captain from 2015 to 2018"
+   }
+  ],
+  "notes": "Also played for Vienna Vikings (runner-up European Player of the Year). Degrees from ETSU 2017, 2019. BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Eric Terrazas",
+  "program_id": "ncaa-128",
+  "current_title": "Senior Offensive Analyst",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/eric-terrazas",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Senior Offensive Analyst",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Senior Offensive Analyst"
+   }
+  ],
+  "notes": "Empty bio (navigation only). BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Pete Haffner",
+  "program_id": "ncaa-128",
+  "current_title": "Defensive Quality Control",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/pete-haffner",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Quality Control",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Quality Control"
+   }
+  ],
+  "notes": "Empty bio (navigation only). BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Jihad Woods",
+  "program_id": "ncaa-128",
+  "current_title": "Defensive Quality Control",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/jihad-woods",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Quality Control",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Quality Control"
+   }
+  ],
+  "notes": "Empty bio (navigation only). BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Damion Daniels",
+  "program_id": "ncaa-128",
+  "current_title": "Defensive Quality Control",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/damion-daniels",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Quality Control",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Quality Control"
+   }
+  ],
+  "notes": "Empty bio (navigation only). BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Lavel Dumont",
+  "program_id": "ncaa-128",
+  "current_title": "Special Teams Quality Control",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/lavel-dumont",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Special Teams Quality Control",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Special Teams Quality Control"
+   }
+  ],
+  "notes": "Empty bio (navigation only). BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Zach Duval",
+  "program_id": "ncaa-128",
+  "current_title": "Director of Sports Performance, Football",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/zach-duval",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Nebraska",
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Sports Performance, Football",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "rejoined the Knights as director of sports performance for football in January 2025"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Sports Performance, Football",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "after previously serving in that role in 2016-17"
+   },
+   {
+    "org": "University of Nebraska",
+    "level": "NCAA D-I FBS",
+    "role": "Head Football Strength and Conditioning Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Nebraska's head football strength and conditioning coach from 2018 to 2022"
+   },
+   {
+    "org": "University of Wyoming",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Sports Performance",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "after a two-year stint at Wyoming, where he served as the director of sports performance"
+   },
+   {
+    "org": "University at Buffalo",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Sports Performance",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Duval was the director of sports performance at Buffalo from 2010 to 2013"
+   },
+   {
+    "org": "Creighton University",
+    "level": "unknown",
+    "role": "Director of Athletics Performance",
+    "sport": "athletics",
+    "start_year": 2009,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2009, he was the director of athletics performance at Creighton"
+   },
+   {
+    "org": "University of Nebraska",
+    "level": "NCAA D-I FBS",
+    "role": "Strength Coach",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Duval returned to Nebraska as a strength coach in 2008"
+   },
+   {
+    "org": "University of Nebraska",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Football Strength Coach",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "assistant football strength coach (1997-2002 and 2008)"
+   },
+   {
+    "org": "University of Nebraska",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant (Husker Power)",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1996,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "graduate assistant (1995-96)"
+   },
+   {
+    "org": "University of Nebraska",
+    "level": "NCAA D-I FBS",
+    "role": "Student Assistant (Husker Power)",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1994,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Husker Power student assistant (1994)"
+   }
+  ],
+  "notes": "Strength and conditioning staff. Founded XPlosive Edge Performance Center and co-owned The Performance and Wellness Institute (private business, excluded). Creighton has no football. BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Andrew Strop",
+  "program_id": "ncaa-128",
+  "current_title": "Associate Director of Sports Performance, Football",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/andrew-strop",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "College of the Ozarks",
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Associate Director of Sports Performance, Football",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Andrew Strop returns to UCF as an assisociate director of sports performance for football"
+   },
+   {
+    "org": "University of Nebraska",
+    "level": "NCAA D-I FBS",
+    "role": "Sports Performance Staff",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Before Nebraska, Strop spent two seasons as an assistant director of sports performance"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Sports Performance, Football",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Strop was on Duval's staff in Orlando from 2016-17"
+   },
+   {
+    "org": "University of Wyoming",
+    "level": "NCAA D-I FBS",
+    "role": "Football Strength Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "football strength coach at Wyoming in 2014 and 2015"
+   },
+   {
+    "org": "University at Buffalo",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Strength Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Strop began his career as an assistant strength coach under Duval at Buffalo"
+   }
+  ],
+  "notes": "Nebraska stint implied (under Duval) but role and years not stated. BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Matt List",
+  "program_id": "ncaa-128",
+  "current_title": "Associate Director of Sports Performance, Football",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/matt-list",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Associate Director of Sports Performance, Football",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Associate Director of Sports Performance, Football"
+   }
+  ],
+  "notes": "Empty bio (navigation only). BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Sean Beckton Jr.",
+  "program_id": "ncaa-128",
+  "current_title": "Assistant Director of Sports Performance, Football",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/sean-beckton-jr",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "UCF",
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Sports Performance, Football",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "assistant director of sports performance for football in March 2022"
+   },
+   {
+    "org": "University of Nebraska",
+    "level": "NCAA D-I FBS",
+    "role": "Strength and Conditioning Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "after four years working as a strength and conditioning coach for the Nebraska football program"
+   },
+   {
+    "org": "The Master's Academy (Oviedo, FL)",
+    "level": "high school",
+    "role": "Volunteer Strength Coach / Receivers Assistant Football Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Beckton also served as a receivers assistant football coach"
+   },
+   {
+    "org": "Lake Mary Preparatory School",
+    "level": "high school",
+    "role": "Assistant Track and Field Coach",
+    "sport": "track and field",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "assistant track and field coach for Lake Mary Preparatory School during the 2017 season"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Back/Special Teams",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2014,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "played four seasons for the Knights from 2011-14 as a defensive back"
+   }
+  ],
+  "notes": "Nebraska years derived from four years before March 2022. Also worked for Fit Speed Athletic Performance and interned at Center of Recovery & Exercise (private, excluded). BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Andrew Sims",
+  "program_id": "ncaa-128",
+  "current_title": "Chief of Staff",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/andrew-sims",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Indiana",
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Chief of Staff",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Dr. Andrew Sims is in his first season as Chief of Staff"
+   },
+   {
+    "org": "University of Arizona",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Athletic Director for Football Operations",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "served as Assistant Athletic Director for Football Operations"
+   },
+   {
+    "org": "University of Arizona",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Football Operations",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "after holding the position of Director of Football Operations in 2023"
+   },
+   {
+    "org": "University of Nebraska",
+    "level": "NCAA D-I FBS",
+    "role": "Football staff",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Sims spent four seasons at Nebraska, working under head coach Scott Frost"
+   },
+   {
+    "org": "University of Southern Mississippi",
+    "level": "NCAA D-I FBS",
+    "role": "Executive to the Head Football Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Executive to the Head Football Coach in 2018"
+   },
+   {
+    "org": "University of Southern Mississippi",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Social Media/On-Campus Recruiting",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Director of Social Media/On-Campus Recruiting in 2017"
+   },
+   {
+    "org": "East Tennessee State University",
+    "level": "NCAA D-I FCS",
+    "role": "Director of Football Operations",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "promoted to Director of Football Operations, a role he held for two seasons"
+   },
+   {
+    "org": "East Tennessee State University",
+    "level": "NCAA D-I FCS",
+    "role": "Graduate Assistant for Recruiting/Football Operations",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Graduate Assistant for Recruiting/Football Operations for two years"
+   },
+   {
+    "org": "Indiana University",
+    "level": "NCAA D-I FBS",
+    "role": "Recruiting Intern",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "recruiting intern at Indiana, where he worked from 2010 to 2012"
+   }
+  ],
+  "notes": "Arizona described as 'previous two seasons' yet Director role in 2023; Arizona years approximate. Nebraska role not stated. Degrees: Indiana 2012, ETSU MBA 2015, EdD 2019. BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Trent Mossbrucker",
+  "program_id": "ncaa-128",
+  "current_title": "General Manager of Football Player Personnel, Acquisitions and Roster Management",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/trent-mossbrucker",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Iowa",
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "General Manager of Football Player Personnel, Acquisitions and Roster Management",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "UCF Football has announced the addition of Trent Mossbrucker as the program's new General Manager"
+   },
+   {
+    "org": "University of Louisville",
+    "level": "NCAA D-I FBS",
+    "role": "Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "recruiting coordinator at the University of Louisville from 2023-24"
+   },
+   {
+    "org": "Purdue University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Recruiting",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent the 2022 season with Jeff Brohm's staff at Purdue University as the assistant director of recruiting"
+   },
+   {
+    "org": "University of Nebraska",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Football and Recruiting Administration",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "four seasons at Nebraska as director of football and recruiting administration"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Football Operations",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "assistant director of football operations here at UCF (2017)"
+   },
+   {
+    "org": "Yale University",
+    "level": "NCAA D-I FCS",
+    "role": "Chief of Staff",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "chief of staff at Yale (2015-16)"
+   },
+   {
+    "org": "University of Indianapolis",
+    "level": "NCAA D-II",
+    "role": "Defensive Graduate Assistant",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "University of Indianapolis (2014)"
+   },
+   {
+    "org": "St. Lawrence University",
+    "level": "NCAA D-III",
+    "role": "Defensive Graduate Assistant",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "St. Lawrence University (2013)"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Place-Kicker",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2012,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "A former standout place-kicker at Iowa (2008-12)"
+   }
+  ],
+  "notes": "Nebraska years derived from four seasons between UCF 2017 and Purdue 2022. BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Ryan Callaghan",
+  "program_id": "ncaa-128",
+  "current_title": "Senior Director of Football Operations & Recruiting",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/ryan-callaghan",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "UCF",
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Senior Director of Football Operations & Recruiting",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Ryan Callaghan returns to UCF Football as Senior Director of Football Operations and Recruiting"
+   },
+   {
+    "org": "University of Nebraska",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Recruiting Systems and Strategies",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "director of recruiting systems and strategies in 2023 and 2024"
+   },
+   {
+    "org": "University of Nebraska",
+    "level": "NCAA D-I FBS",
+    "role": "Associate Director of Player Personnel",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Callaghan was Nebraska's associate director of player personnel in 2022"
+   },
+   {
+    "org": "University of Nebraska",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Player Personnel",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "assistant director of player personnel in his first four years on staff"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Player Personnel",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "UCF's assistant director of player personnel for two seasons in 2016 and 2017"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Recruiting Assistant",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Callaghan was a full-time UCF recruiting assistant in 2015"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Student Equipment Manager / Recruiting Intern",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "student equipment manager for six seasons from 2009 to 2014"
+   }
+  ],
+  "notes": "MBA from UCF 2014. BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Lauryn Ford",
+  "program_id": "ncaa-128",
+  "current_title": "Assistant Director of Operations",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/lauryn-ford",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Operations",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Director of Operations"
+   }
+  ],
+  "notes": "Empty bio (navigation only). BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Trey Neyer",
+  "program_id": "ncaa-128",
+  "current_title": "Assistant General Manager",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/trey-neyer",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant General Manager",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant General Manager"
+   }
+  ],
+  "notes": "Empty bio (navigation only). BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Ryan Beer",
+  "program_id": "ncaa-128",
+  "current_title": "Director of Player Personnel",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/ryan-beer",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Player Personnel",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Director of Player Personnel"
+   }
+  ],
+  "notes": "Empty bio (navigation only). BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Dan Pirtle",
+  "program_id": "ncaa-128",
+  "current_title": "Director of Player Personnel",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/dan-pirtle",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Player Personnel",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Director of Player Personnel"
+   }
+  ],
+  "notes": "Empty bio (navigation only). BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Malcolm Folk",
+  "program_id": "ncaa-128",
+  "current_title": "Player Personnel Analyst",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/malcolm-folk",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Player Personnel Analyst",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Player Personnel Analyst"
+   }
+  ],
+  "notes": "Empty bio (navigation only). BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Leah Harlow",
+  "program_id": "ncaa-128",
+  "current_title": "On-Campus Recruiting Coordinator",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/leah-harlow",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "On-Campus Recruiting Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "On-Campus Recruiting Coordinator"
+   }
+  ],
+  "notes": "Empty bio (navigation only). BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Jordan Litten",
+  "program_id": "ncaa-128",
+  "current_title": "Director of Football Creative & Athlete Branding",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/jordan-litten",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Football Creative & Athlete Branding",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Director of Football Creative & Athlete Branding"
+   }
+  ],
+  "notes": "Empty bio (navigation only). BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Drico Johnson",
+  "program_id": "ncaa-128",
+  "current_title": "Player Development Coordinator",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/drico-johnson",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Player Development Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Player Development Coordinator"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Analyst",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Drico Johnson returned to UCF in the 2025 season as a Defensive Analyst"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Receiver/Defensive Back",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2016,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Johnson played for UCF from 2012 through 2016"
+   }
+  ],
+  "notes": "Taught at West Oaks Academy (non-sports) and worked in local 7-on-7/player development training. BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Brad Helton",
+  "program_id": "ncaa-128",
+  "current_title": "Assistant Athletics Director, Video Operations",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/brad-helton",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "East Tennessee State",
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Athletics Director, Video Operations",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "At UCF, Helton handles all aspects of coaching video for the football program"
+   },
+   {
+    "org": "Marshall University",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Video Services",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "serving 20 seasons as the Marshall University Director of Video Services"
+   },
+   {
+    "org": "Gardner-Webb University",
+    "level": "unknown",
+    "role": "Player",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Helton played one year of college baseball at Gardner-Webb University"
+   }
+  ],
+  "notes": "Worked in production at WOWK-TV and as a photographer (non-sports-staff, excluded); ETSU women's basketball color commentator. ETSU graduate 1994. BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Ryan Helton",
+  "program_id": "ncaa-128",
+  "current_title": "Assistant Director, Video Operations",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/ryan-helton",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director, Video Operations",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Director, Video Operations"
+   }
+  ],
+  "notes": "Empty bio (navigation only). BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Austin Lewis",
+  "program_id": "ncaa-128",
+  "current_title": "Assistant AD/Head Football Athletic Trainer",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/austin-lewis",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant AD/Head Football Athletic Trainer",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant AD/Head Football Athletic Trainer"
+   }
+  ],
+  "notes": "Empty bio (navigation only). BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Elisabeth Bird",
+  "program_id": "ncaa-128",
+  "current_title": "Assistant Athletic Trainer",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/elisabeth-bird",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Alabama",
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Athletic Trainer (football)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Before transitioning to football coverage ahead of the 2024 season"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Athletic Trainer (men's soccer)",
+    "sport": "soccer",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Elisabeth Bird joined the UCF Sports Medicine department in May 2023"
+   },
+   {
+    "org": "Stephen F. Austin State University",
+    "level": "NCAA D-I FCS",
+    "role": "Athletic Trainer",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spending two years at Stephen F. Austin where she worked with the football"
+   },
+   {
+    "org": "University of Alabama",
+    "level": "NCAA D-I FBS",
+    "role": "Student Athletic Trainer",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "gained experience at the University of Alabama during her undergraduate education"
+   }
+  ],
+  "notes": "Master's from Stephen F. Austin. BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Kyle Flora",
+  "program_id": "ncaa-128",
+  "current_title": "Assistant Athletic Trainer",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/kyle-flora",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "San Diego State",
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Athletic Trainer",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Kyle Flora joined the UCF Athletics Association as an athletic trainer in June 2022"
+   },
+   {
+    "org": "Youngstown State University",
+    "level": "NCAA D-I FCS",
+    "role": "Graduate Assistant Athletic Trainer",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "As a graduate assistant athletic trainer for Youngstown State University"
+   },
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Student Athletic Trainer",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "San Diego State University, where he gained experience in football"
+   }
+  ],
+  "notes": "Master's from Youngstown State. BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Shivam Garg",
+  "program_id": "ncaa-128",
+  "current_title": "Athletic Trainer, Football",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/shivam-garg",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Athletic Trainer, Football",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Athletic Trainer, Football"
+   }
+  ],
+  "notes": "Empty bio (navigation only). BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Joie Landy",
+  "program_id": "ncaa-128",
+  "current_title": "Athletic Trainer, Football",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/joie-landy",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "West Virginia",
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Athletic Trainer, Football",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Joie Landy joined the sports medicine team in June 2025"
+   },
+   {
+    "org": "Duke University",
+    "level": "NCAA D-I FBS",
+    "role": "Football Athletic Medicine Fellow",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spending a year as the football athletic medicine fellow for Duke University"
+   },
+   {
+    "org": "Troy University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant Athletic Trainer",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "As a graduate assistant for Troy University (Alabama)"
+   },
+   {
+    "org": "University of Arizona",
+    "level": "NCAA D-I FBS",
+    "role": "Athletic Training Intern",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "internships during her undergraduate studies for the University of Arizona football team"
+   },
+   {
+    "org": "New York Jets",
+    "level": "pro/semi-pro",
+    "role": "Athletic Training Intern",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "University of Arizona football team and the New York Jets"
+   }
+  ],
+  "notes": "Master's from Troy. BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Shannon Purfield",
+  "program_id": "ncaa-128",
+  "current_title": "Staff Athletic Trainer, Football",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/shannon-purfield",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Staff Athletic Trainer, Football",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Staff Athletic Trainer, Football"
+   }
+  ],
+  "notes": "Empty bio (navigation only). BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Aneta Miksovska",
+  "program_id": "ncaa-128",
+  "current_title": "Director of Sports Nutrition",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/aneta-miksovska",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Washington State",
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Sports Nutrition",
+    "sport": "multiple",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Aneta Miksovska joined UCF Athletics as the Director of Sports Nutrition in July 2024"
+   },
+   {
+    "org": "Lamar University",
+    "level": "NCAA D-I FCS",
+    "role": "Sports Dietitian",
+    "sport": "multiple",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "At Lamar (2023-2024)"
+   },
+   {
+    "org": "Marshall University",
+    "level": "NCAA D-I FBS",
+    "role": "Sports Nutrition Staff",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "At Marshall (2022-2023)"
+   },
+   {
+    "org": "Illinois State University",
+    "level": "NCAA D-I FCS",
+    "role": "Women's Tennis Assistant Coach",
+    "sport": "tennis",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "As an Assistant Coach at Illinois State (2020-2022)"
+   },
+   {
+    "org": "Virginia Tech",
+    "level": "NCAA D-I FBS",
+    "role": "Women's Tennis Assistant Coach",
+    "sport": "tennis",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "As an Assistant Coach at Virginia Tech (2019-2020)"
+   },
+   {
+    "org": "Florida State University",
+    "level": "NCAA D-I FBS",
+    "role": "Nutrition Practicum",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "assisting the FSU football team during summer 2019"
+   },
+   {
+    "org": "Washington State University",
+    "level": "NCAA D-I FBS",
+    "role": "Tennis Player",
+    "sport": "tennis",
+    "start_year": 2015,
+    "end_year": 2018,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "As a Student-Athlete at Washington State (2015-2019)"
+   }
+  ],
+  "notes": "Seasons normalized to fall year. Master's in nutrition from Illinois State; Registered Dietitian. BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Riley Loy",
+  "program_id": "ncaa-128",
+  "current_title": "Associate Director of Sports Nutrition",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/riley-loy",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Associate Director of Sports Nutrition",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Associate Director of Sports Nutrition"
+   }
+  ],
+  "notes": "Empty bio (navigation only). BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Cheyenne Wann",
+  "program_id": "ncaa-128",
+  "current_title": "Sports Nutrition Fellow",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/cheyenne-wann",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Sports Nutrition Fellow",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Sports Nutrition Fellow"
+   }
+  ],
+  "notes": "Empty bio (navigation only). BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Bryan Hill",
+  "program_id": "ncaa-128",
+  "current_title": "Assistant A.D., Equipment Operations",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/bryan-hill",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "SUNY Albany",
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Associate Director of Equipment Operations / Director of Olympic Equipment Operations",
+    "sport": "multiple",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Bryan Hill returned to UCF in December 2022"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Equipment Operations",
+    "sport": "multiple",
+    "start_year": 2016,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He initially worked with the department from January 2016 through October 2021"
+   },
+   {
+    "org": "Virginia Tech",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Equipment",
+    "sport": "multiple",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Virginia Tech where he served as assistant director of equipment"
+   },
+   {
+    "org": "Virginia Commonwealth University",
+    "level": "unknown",
+    "role": "Head Equipment Manager",
+    "sport": "multiple",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "VCU, Kennesaw State, Holy Cross and SUNY Albany as the head equipment manager"
+   },
+   {
+    "org": "Kennesaw State University",
+    "level": "unknown",
+    "role": "Head Equipment Manager",
+    "sport": "multiple",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "VCU, Kennesaw State, Holy Cross and SUNY Albany as the head equipment manager"
+   },
+   {
+    "org": "College of the Holy Cross",
+    "level": "NCAA D-I FCS",
+    "role": "Head Equipment Manager",
+    "sport": "multiple",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "VCU, Kennesaw State, Holy Cross and SUNY Albany as the head equipment manager"
+   },
+   {
+    "org": "University at Albany",
+    "level": "NCAA D-I FCS",
+    "role": "Head Equipment Manager",
+    "sport": "multiple",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "VCU, Kennesaw State, Holy Cross and SUNY Albany as the head equipment manager"
+   }
+  ],
+  "notes": "Promoted Aug 2025 to director of olympic equipment operations; works with baseball, men's soccer, rowing, track & field. Kennesaw State level unknown (era not given). BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Austin Seymour",
+  "program_id": "ncaa-128",
+  "current_title": "Associate Director, Equipment Operations",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/austin-seymour",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Associate Director, Equipment Operations",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Associate Director, Equipment Operations"
+   }
+  ],
+  "notes": "Empty bio (navigation only). BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ },
+ {
+  "name": "Schuyler Silverglate",
+  "program_id": "ncaa-128",
+  "current_title": "Assistant Director, Equipment Operations",
+  "bio_url": "https://ucfknights.com/sports/football/roster/season/2026/staff/schuyler-silverglate",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "UCF",
+  "stints": [
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Equipment Operations",
+    "sport": "multiple",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was named as assistant director of equipment operations in January 2025"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Student Equipment Staff",
+    "sport": "multiple",
+    "start_year": 2019,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "worked in the UCF Athletics equipment room as a student during his undergraduate and graduate studies from 2019-25"
+   }
+  ],
+  "notes": "Student equipment years 2019-25. BIO header has empty title; current_title taken from title shown on the bio page. Bundle header labels UCF NCAA Division III, but bios place UCF in FBS/Big 12, so UCF stints use FBS."
+ }
+]

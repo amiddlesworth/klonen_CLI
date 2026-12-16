@@ -1,0 +1,572 @@
+[
+ {
+  "name": "Chad Braun",
+  "program_id": "ncaa-438",
+  "current_title": "Head Coach, Defensive Coordinator",
+  "bio_url": "https://monmouthscots.com/sports/football/roster/coaches/chad-braun/3174",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Illinois College",
+  "stints": [
+   {
+    "org": "Monmouth College (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Head Coach, Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Chad Braun became the 31st head coach in Monmouth football history in 2015"
+   },
+   {
+    "org": "Monmouth College (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Head Men's Tennis Coach",
+    "sport": "tennis",
+    "start_year": 2004,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He coached the men's tennis team from 2004-14"
+   },
+   {
+    "org": "Monmouth College (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Monmouth College Defensive Coordinator 2000-14"
+   },
+   {
+    "org": "MacMurray College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Braun coached at MacMurray College from 1997-2000"
+   },
+   {
+    "org": "Jacksonville High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1996,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He started his coaching career at Jacksonville High School, working the sidelines for the Crimsons from 1994 to 1997."
+   },
+   {
+    "org": "Illinois College",
+    "level": "NCAA D-III",
+    "role": "Player (all-conference)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Braun earned a degree from Illinois College (1995) where he was also an all-conference performer on the football field"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ryan Kaltenmark",
+  "program_id": "ncaa-438",
+  "current_title": "Assistant Coach - Offensive Coordinator",
+  "bio_url": "https://monmouthscots.com/sports/football/roster/coaches/ryan-kaltenmark/3196",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "St. Norbert College",
+  "stints": [
+   {
+    "org": "Monmouth College (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ryan Kaltenmark joined the Fighting Scots as the offensive coordinator in January 2026."
+   },
+   {
+    "org": "Benedictine University (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Kaltenmark came to Monmouth from Benedictine University (Lisle, Illinois) where he served as the offensive coordinator in 2025"
+   },
+   {
+    "org": "Cornell College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the last two as Cornell\u2019s offensive coordinator and quarterbacks coach"
+   },
+   {
+    "org": "Cornell College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach / Equipment Coordinator",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In his first two seasons with Cornell, Kaltenmark was the wide receivers coach/equipment coordinator"
+   },
+   {
+    "org": "St. Norbert College",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Kaltenmark played at Saint Norbert where he earned a bachelor of arts in communications and media"
+   },
+   {
+    "org": "St. Norbert College",
+    "level": "NCAA D-III",
+    "role": "Student Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "as a student assistant at his alma mater, Saint Norbert College"
+   },
+   {
+    "org": "Highland Park High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He has also coached at Trine University, Highland Park High School"
+   },
+   {
+    "org": "Trine University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He has also coached at Trine University, Highland Park High School"
+   },
+   {
+    "org": "College of DuPage",
+    "level": "NJCAA/JUCO",
+    "role": "Receivers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "worked as a receivers coach at both the College of Dupage (NJCAA)"
+   },
+   {
+    "org": "Concordia University Chicago",
+    "level": "NCAA D-III",
+    "role": "Receivers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "worked as a receivers coach at both the College of Dupage (NJCAA).and at Concordia University-Chicago"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Chris Allen",
+  "program_id": "ncaa-438",
+  "current_title": "Assistant Football Coach - Quarterbacks",
+  "bio_url": "https://monmouthscots.com/sports/football/roster/coaches/chris-allen/3197",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Oberlin College",
+  "stints": [
+   {
+    "org": "Monmouth College (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Quarterbacks & Special Teams Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Chris Allen joined the Fighting Scots football team as the quarterbacks & special teams coach in January 2026."
+   },
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "North Central College as a graduate assistant wide receivers coach for the 2024 and 2025 seasons"
+   },
+   {
+    "org": "Yale University",
+    "level": "NCAA D-I FCS",
+    "role": "Quality Control Coach (special teams, linebackers)",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Allen started his coaching career in the FCS at Yale."
+   },
+   {
+    "org": "Oberlin College",
+    "level": "NCAA D-III",
+    "role": "Basketball Player (senior season)",
+    "sport": "basketball",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Allen also joined the Oberlin basketball team as a senior and appeared in 17 games."
+   },
+   {
+    "org": "Oberlin College",
+    "level": "NCAA D-III",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Allen played quarterback for Oberlin College (Ohio) with 28 games played."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Derek Brown",
+  "program_id": "ncaa-438",
+  "current_title": "Assistant Football Coach - Offensive Line",
+  "bio_url": "https://monmouthscots.com/sports/football/roster/coaches/derek-brown-23/3181",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Monmouth College",
+  "stints": [
+   {
+    "org": "Monmouth College (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Derek Brown joined the Monmouth College football staff in June 2025, returning to his alma mater"
+   },
+   {
+    "org": "Knox College",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He left Lindsay Wilson in February to be the O-Line coach at Knox."
+   },
+   {
+    "org": "Lindsey Wilson College",
+    "level": "NAIA",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Brown coached at Lindsey Wilson College as the Tight Ends Coach for the 2024 season."
+   },
+   {
+    "org": "Monmouth College (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2023,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Brown was part of Monmouth's MWC Championship teams in 2019 and 2022"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tanner Tomaschke",
+  "program_id": "ncaa-438",
+  "current_title": "Assistant Football Coach - Linebackers",
+  "bio_url": "https://monmouthscots.com/sports/football/roster/coaches/tanner-tomaschke-23/3198",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Monmouth College",
+  "stints": [
+   {
+    "org": "Monmouth College (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Tanner Tomaschke joined the Scots football staff in January 2026 as a linebackers coach."
+   },
+   {
+    "org": "Monmouth College (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Linebacker (two-time captain)",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2023,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Tomaschke was a two-time captain as linebacker for the Fighting Scots. He played 27 games over three seasons"
+   },
+   {
+    "org": "Greenville University",
+    "level": "NCAA D-III",
+    "role": "Strength and Conditioning Graduate Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "serving as the Strength and Conditioning Grad Assistant at his hometown Greenville University"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Adam Taylor",
+  "program_id": "ncaa-438",
+  "current_title": "Assistant Coach, Defensive Line",
+  "bio_url": "https://monmouthscots.com/sports/football/roster/coaches/adam-taylor/3236",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Concordia University Wisconsin",
+  "stints": [
+   {
+    "org": "Monmouth College (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Adam Taylor joined the Fighting Scots football team as a defensive line coach in July 2026."
+   },
+   {
+    "org": "Knox College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach and Defensive Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Taylor coached at Knox as the defensive line coach and defensive recruiting coordinator for the 2025 season."
+   },
+   {
+    "org": "Concordia University Wisconsin",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach / Graduate Assistant / JV Head Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was the defensive line coach and graduate assistant at Concordia Wisconsin for the 2023 and 2024 seasons"
+   },
+   {
+    "org": "Concordia University Wisconsin",
+    "level": "NCAA D-III",
+    "role": "Offensive and Defensive Lineman (team captain)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "In college, Taylor played both offensive and defensive line for the Falcons."
+   },
+   {
+    "org": "Cactus High School",
+    "level": "high school",
+    "role": "Freshman DL Coach / JV Offensive Coordinator / Varsity Line Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He started his coaching career in 2002 at Cactus High School in Glendale, Arizona."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Phil Pullen",
+  "program_id": "ncaa-438",
+  "current_title": "Assistant Coach, Special Teams",
+  "bio_url": "https://monmouthscots.com/sports/football/roster/coaches/phil-pullen-04/3176",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Monmouth College",
+  "stints": [
+   {
+    "org": "Monmouth College (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Pullen debuted on the Monmouth coaching staff in the fall of 2018"
+   },
+   {
+    "org": "Monmouth College (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Punter",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2003,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "An all-conference punter as a senior in 2003"
+   },
+   {
+    "org": "Dunlap High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Before joining the Scots\u2019 staff Pullen made high school coaching stops at Dunlap and Farmington."
+   },
+   {
+    "org": "Farmington High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Before joining the Scots\u2019 staff Pullen made high school coaching stops at Dunlap and Farmington."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Andy Davis",
+  "program_id": "ncaa-438",
+  "current_title": "Volunteer Football Coach",
+  "bio_url": "https://monmouthscots.com/sports/football/roster/coaches/andy-davis/3178",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Monmouth College (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Volunteer Football Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Andy Davis joined the Monmouth College football staff for the 2023 season."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mitch Russell",
+  "program_id": "ncaa-438",
+  "current_title": "Volunteer Coach",
+  "bio_url": "https://monmouthscots.com/sports/football/roster/coaches/mitch-russell-98/3237",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Monmouth College",
+  "stints": [
+   {
+    "org": "Monmouth College (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Volunteer Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Volunteer Coach"
+   },
+   {
+    "org": "Monmouth College (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach (full-time)",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Mitch Russell was elevated to full-time status at his alma mater for the 2015 season"
+   },
+   {
+    "org": "Monmouth College (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Defensive Lineman",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1997,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A defensive lineman for the Scots himself in the mid \u201890s, Russell won four letters"
+   },
+   {
+    "org": "Monmouth College (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Volunteer / Part-Time Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "After serving for years as a volunteer and then a part-time assistant"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

@@ -1,0 +1,559 @@
+[
+ {
+  "name": "Rich Duncan",
+  "program_id": "ncaa-573",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://rhodeslynx.com/sports/football/roster/coaches/rich-duncan/2371",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Bethany College",
+  "stints": [
+   {
+    "org": "Rhodes College",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Duncan joined Rhodes College in 2021 with the mission to rebuild the program"
+   },
+   {
+    "org": "Berry College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Following his tenure at Aurora, Duncan spent a decade at Berry College"
+   },
+   {
+    "org": "Aurora University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "a notable seven-year stint as the head coach at Aurora University from 2005 to 2011"
+   },
+   {
+    "org": "Manchester University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 1991,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "career began at Manchester College in 1991, where he served as the offensive line coach and assistant baseball coach"
+   },
+   {
+    "org": "Manchester University",
+    "level": "NCAA D-III",
+    "role": "Assistant Baseball Coach",
+    "sport": "baseball",
+    "start_year": 1991,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "career began at Manchester College in 1991, where he served as the offensive line coach and assistant baseball coach"
+   },
+   {
+    "org": "University of Wisconsin-Platteville",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Offensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "the University of Wisconsin-Platteville, where he was the offensive coordinator and offensive line coach"
+   },
+   {
+    "org": "Capital University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He later held positions at the University of Massachusetts-Lowell, Capital University, and the University of Wisconsin-Platteville"
+   },
+   {
+    "org": "University of Massachusetts Lowell",
+    "level": "NCAA D-I",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He later held positions at the University of Massachusetts-Lowell, Capital University, and the University of Wisconsin-Platteville"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Matt Kalb",
+  "program_id": "ncaa-573",
+  "current_title": "Assistant Football Coach / Offensive Coordinator",
+  "bio_url": "https://rhodeslynx.com/sports/football/roster/coaches/matt-kalb/2372",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Kentucky",
+  "stints": [
+   {
+    "org": "Rhodes College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Matt Kalb enters his third year as Rhodes College\u2019s offensive coordinator, joining the staff in 2021"
+   },
+   {
+    "org": "Friends University",
+    "level": "NAIA",
+    "role": "Associate Head Coach / Offensive Coordinator / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Kalb spent the previous four years as associate head coach, offensive coordinator, and recruiting coordinator at Friends University in Kansas"
+   },
+   {
+    "org": "McMurry University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Prior to Friends, Kalb spent three seasons at McMurry University in Texas"
+   },
+   {
+    "org": "Aurora University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Kalb also served as offensive coordinator during his time at both Aurora and Loras"
+   },
+   {
+    "org": "Loras College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Offensive Coordinator (Quarterbacks / Wide Receivers) for final three of eight years",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "For the latter three years of Kalb's eight-year tenure at Loras, he was the offensive coordinator"
+   },
+   {
+    "org": "Joliet Junior College",
+    "level": "NJCAA/JUCO",
+    "role": "Head Coach (strength and conditioning, special teams, defensive backs)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he earned his first head coaching stint at Joliet Junior College"
+   },
+   {
+    "org": "University of Kentucky",
+    "level": "NCAA D-I FBS",
+    "role": "Wide Receiver / Defensive Back / Special Teams",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "During his two years at Kentucky, Kalb played wide receiver, defensive back and was on the special teams unit"
+   },
+   {
+    "org": "University of Alabama",
+    "level": "NCAA D-I FBS",
+    "role": "Wide Receiver (walk-on)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "a walk-on at the University of Alabama where he was a wide receiver for two years"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Chris DiLella",
+  "program_id": "ncaa-573",
+  "current_title": "Assistant Football Coach / Special Teams Coordinator",
+  "bio_url": "https://rhodeslynx.com/sports/football/roster/coaches/chris-dilella/2373",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "King's College",
+  "stints": [
+   {
+    "org": "Rhodes College",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Recruiting Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Recruiting Coordinator, while continuing to coach the Linebackers at the start of the 2021 fall season"
+   },
+   {
+    "org": "Rhodes College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "The 2018 season saw DiLella take over as the Defensive Coordinator and Linebackers coach"
+   },
+   {
+    "org": "Rhodes College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line / Special Teams Coordinator / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "transitioning into the defensive line coach, Special Teams Coordinator, and Recruiting Coordinator for two seasons prior to his promotion"
+   },
+   {
+    "org": "Rhodes College",
+    "level": "NCAA D-III",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "DiLella spent his first season as the running backs coach"
+   },
+   {
+    "org": "King's College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Quarterback / Wide Receiver",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2009,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He was a member of the team as a quarterback and wide receiver from 2005-09"
+   },
+   {
+    "org": "Gettysburg College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers / Wing Backs / Punt Team Coordinator / Head JV Coach and Offensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "DiLella came to Rhodes from Gettysburg College where he served as the team\u2019s wide receivers and wing backs coach"
+   },
+   {
+    "org": "Vermont State University Castleton",
+    "level": "NCAA D-III",
+    "role": "Defensive Graduate Assistant (Outside Linebackers / Defensive Line) / Video Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "DiLella spent two seasons as a Defensive Graduate Assistant at Castleton State College"
+   },
+   {
+    "org": "King's College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Head JV Coach (Wide Receivers, Running Backs, Special Teams)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He started his career at his alma mater, King\u2019s College, where he served as an assistant coach/Head JV Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Matt Ellis",
+  "program_id": "ncaa-573",
+  "current_title": "Assistant Football Coach / Defensive Coordinator",
+  "bio_url": "https://rhodeslynx.com/sports/football/roster/coaches/matt-ellis/2377",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Rhodes College",
+  "stints": [
+   {
+    "org": "Rhodes College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Defensive Backs / Outside Linebackers",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ellis returned to Rhodes College in February 2025, where he coordinates the Lynx defense"
+   },
+   {
+    "org": "Rhodes College",
+    "level": "NCAA D-III",
+    "role": "Cornerback",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2016,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Ellis played at Rhodes from 2013 to 2016, starting 26 games at cornerback"
+   },
+   {
+    "org": "Rice University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach (primarily defensive backs and special teams)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Ellis gained coaching experience at Rice University, the University of Wisconsin-Oshkosh, Benedictine University, and Millikin University"
+   },
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (primarily defensive backs and special teams)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Ellis gained coaching experience at Rice University, the University of Wisconsin-Oshkosh, Benedictine University, and Millikin University"
+   },
+   {
+    "org": "Benedictine University (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (primarily defensive backs and special teams)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Ellis gained coaching experience at Rice University, the University of Wisconsin-Oshkosh, Benedictine University, and Millikin University"
+   },
+   {
+    "org": "Millikin University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (primarily defensive backs and special teams)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Ellis gained coaching experience at Rice University, the University of Wisconsin-Oshkosh, Benedictine University, and Millikin University"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Antonio Brown",
+  "program_id": "ncaa-573",
+  "current_title": "Assistant Football Coach / Offensive Line",
+  "bio_url": "https://rhodeslynx.com/sports/football/roster/coaches/antonio-brown/2374",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Berry College",
+  "stints": [
+   {
+    "org": "Rhodes College",
+    "level": "NCAA D-III",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "will join the Lynx coaching staff as an assistant coach in charge of the offensive line"
+   },
+   {
+    "org": "Berry College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (volunteer, then assistant)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Brown was an assistant for the Vikings last season and volunteered with the squad in the Fall"
+   },
+   {
+    "org": "Berry College",
+    "level": "NCAA D-III",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "As a student-athlete, Brown was a four-time SAA champion and two-time All-SAA selection"
+   },
+   {
+    "org": "Berry College",
+    "level": "NCAA D-III",
+    "role": "Athlete",
+    "sport": "track and field",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He also participated in track and field for three seasons"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jalen Womble",
+  "program_id": "ncaa-573",
+  "current_title": "Assistant Football Coach / Defensive Line",
+  "bio_url": "https://rhodeslynx.com/sports/football/roster/coaches/jalen-womble/2375",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Rhodes College",
+  "stints": [
+   {
+    "org": "Rhodes College",
+    "level": "NCAA D-III",
+    "role": "Part-time Coach / Defensive Line",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he returned to the program as a part-time Coach working with the Defensive Line"
+   },
+   {
+    "org": "Rhodes College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Defensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Moving into the Assistant Coaching role"
+   },
+   {
+    "org": "Rhodes College",
+    "level": "NCAA D-III",
+    "role": "Player (four-year starter, three-year captain)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "started all four years of his athletic career"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Stephen Graves",
+  "program_id": "ncaa-573",
+  "current_title": "Outside Linebackers Coach",
+  "bio_url": "https://rhodeslynx.com/sports/football/roster/coaches/stephen-graves/2447",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Middle Tennessee State University",
+  "stints": [
+   {
+    "org": "Rhodes College",
+    "level": "NCAA D-III",
+    "role": "Outside Linebackers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Entering his second season as an assistant football coach at Rhodes College"
+   },
+   {
+    "org": "Germantown High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Beech High School, and most recently Germantown High School, winning playoff games at every stop"
+   },
+   {
+    "org": "Beech High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "His coaching career includes stops at Coffee County High School, Cannon County High School, Eagleville High School, Beech High School"
+   },
+   {
+    "org": "Eagleville High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "His coaching career includes stops at Coffee County High School, Cannon County High School, Eagleville High School, Beech High School"
+   },
+   {
+    "org": "Cannon County High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "His coaching career includes stops at Coffee County High School, Cannon County High School, Eagleville High School, Beech High School"
+   },
+   {
+    "org": "Coffee County High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "His coaching career includes stops at Coffee County High School, Cannon County High School, Eagleville High School, Beech High School"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

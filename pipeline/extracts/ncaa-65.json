@@ -1,0 +1,837 @@
+[
+ {
+  "name": "Frank Sheptock",
+  "program_id": "ncaa-65",
+  "current_title": "Head Coach",
+  "bio_url": "https://bloomsburgathletics.com/sports/football/roster/coaches/frank-sheptock/1493",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Bloomsburg University",
+  "stints": [
+   {
+    "org": "Bloomsburg University",
+    "level": "NCAA D-II",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "named the 28th head football coach in program history on December 20, 2019"
+   },
+   {
+    "org": "Misericordia University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator/Linebackers Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "a one-year stint at Misericordia University, where he served as the defensive coordinator and linebackers coach"
+   },
+   {
+    "org": "Berwick High School",
+    "level": "high school",
+    "role": "Head Coach and Athletic Director",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "head coach and athletic director at Berwick High School from 2016-19"
+   },
+   {
+    "org": "Bloomsburg University",
+    "level": "NCAA D-II",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spending the 2015 campaign as the defensive line coach at Bloomsburg"
+   },
+   {
+    "org": "Wilkes University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 1990,
+    "end_year": 1995,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Division III Wilkes University as the defensive coordinator from 1990-95"
+   },
+   {
+    "org": "Wilkes University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "taking over the Colonels' program and serving as head coach from 1996-2014"
+   },
+   {
+    "org": "Bloomsburg University",
+    "level": "NCAA D-II",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Sheptock played linebacker for head coach George Landis"
+   }
+  ],
+  "notes": "Bundle header lists Bloomsburg as D-III but bio references PSAC/NCAA Division II; level set to D-II. Berwick 2016-19 range overlaps the 2018 Misericordia year as stated. Bio text truncated at end."
+ },
+ {
+  "name": "Tim Landis",
+  "program_id": "ncaa-65",
+  "current_title": "Offensive Coordinator/Quarterbacks",
+  "bio_url": "https://bloomsburgathletics.com/sports/football/roster/coaches/tim-landis/1497",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Randolph-Macon College",
+  "stints": [
+   {
+    "org": "Bloomsburg University",
+    "level": "NCAA D-II",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Bloomsburg staff in March of 2024 as the Huskies' offensive coordinator"
+   },
+   {
+    "org": "Lycoming College",
+    "level": "NCAA D-III",
+    "role": "Quarterbacks Coach/Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Lycoming College where he was the quarterbacks coach and special teams coordinator from 2012-2022"
+   },
+   {
+    "org": "Lycoming College",
+    "level": "NCAA D-III",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "as the team's tight ends coach"
+   },
+   {
+    "org": "Lycoming College",
+    "level": "NCAA D-III",
+    "role": "Interim Golf Coach",
+    "sport": "golf",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "After the football season in 2015, he stepped in as interim golf coach"
+   },
+   {
+    "org": "Rensselaer Polytechnic Institute",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2011, he served as the head coach at Rensselaer Polytechnic Institute"
+   },
+   {
+    "org": "San Jose State University",
+    "level": "NCAA D-I FBS",
+    "role": "Tight Ends Coach/Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He spent the 2010 season as the tight ends coach at San Jose State University"
+   },
+   {
+    "org": "Bucknell University",
+    "level": "NCAA D-I FCS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Landis was the head coach at Bucknell University from 2003-09"
+   },
+   {
+    "org": "Saint Mary's College of California",
+    "level": "NCAA D-I FCS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "his teams finished .500 or better in each of his three seasons (2000-02)"
+   },
+   {
+    "org": "Davidson College",
+    "level": "NCAA D-I FCS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 1993,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He began his collegiate head coaching career at Davidson, starting in 1993"
+   },
+   {
+    "org": "Davidson College",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 1991,
+    "end_year": 1992,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "in 1991, when he was hired as the defensive line coach at Davidson"
+   },
+   {
+    "org": "Morrisville High School",
+    "level": "high school",
+    "role": "Head Football Coach",
+    "sport": "football",
+    "start_year": 1988,
+    "end_year": 1990,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In 1988, he began a three-year tenure as head football and baseball coach at Morrisville"
+   },
+   {
+    "org": "Morrisville High School",
+    "level": "high school",
+    "role": "Head Baseball Coach",
+    "sport": "baseball",
+    "start_year": 1988,
+    "end_year": 1990,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In 1988, he began a three-year tenure as head football and baseball coach at Morrisville"
+   },
+   {
+    "org": "Randolph-Macon College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 1986,
+    "end_year": 1986,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "a one-year stint at Randolph-Macon, mentoring the wide receivers in 1986"
+   },
+   {
+    "org": "Randolph-Macon College",
+    "level": "NCAA D-III",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "All-Old Dominion Athletic Conference (ODAC) First Team honoree both as a quarterback in football"
+   },
+   {
+    "org": "Randolph-Macon College",
+    "level": "NCAA D-III",
+    "role": "Pitcher",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "a pitcher in baseball, Landis was the ODAC Baseball Player of the Year in 1986"
+   }
+  ],
+  "notes": "Also served as athletics director at Morrisville HS in final two years. Davidson DL coach end year inferred from becoming head coach in 1993. Lycoming TE role was his first year there (inferred 2012); bio also says 2014 was his first year as QB coach, conflicting with 2012-2022 range."
+ },
+ {
+  "name": "Deon Henry, Sr.",
+  "program_id": "ncaa-65",
+  "current_title": "Defensive Coordinator",
+  "bio_url": "https://bloomsburgathletics.com/sports/football/roster/coaches/deon-henry-sr-/1523",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Thomas Edison State University",
+  "stints": [
+   {
+    "org": "Bloomsburg University",
+    "level": "NCAA D-II",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "announced the return of Deon Henry as the program's defensive coordinator"
+   },
+   {
+    "org": "Eastern University",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach/Special Teams Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Henry coached at Eastern University, where he served as the defensive backs coach and special teams coordinator"
+   },
+   {
+    "org": "Bloomsburg University",
+    "level": "NCAA D-II",
+    "role": "Defensive Backs Coach/Special Teams Coordinator/Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "previously serving on the Huskies' staff from 2023-25 as the defensive backs coach"
+   },
+   {
+    "org": "Post University",
+    "level": "NCAA D-II",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "defensive coordinator experience at Post University"
+   },
+   {
+    "org": "The College of New Jersey",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (role not stated)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "stops at The College of New Jersey and Rowan University"
+   },
+   {
+    "org": "Rowan University",
+    "level": "NCAA D-III",
+    "role": "Secondary/Defensive Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "At Rowan, his secondary helped produce 45 interceptions between 2012-15"
+   }
+  ],
+  "notes": "Current DC start year not stated (return after Eastern). Rowan 2012-15 is a stat span, not stated tenure. Non-sports: 15+ years law enforcement (Gloucester County Prosecutor's Office), U.S. Navy veteran. Master's from California University of Pennsylvania."
+ },
+ {
+  "name": "Chris Sprague",
+  "program_id": "ncaa-65",
+  "current_title": "Offensive Line/Tight Ends",
+  "bio_url": "https://bloomsburgathletics.com/sports/football/roster/coaches/chris-sprague/1496",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Ithaca College",
+  "stints": [
+   {
+    "org": "Bloomsburg University",
+    "level": "NCAA D-II",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Bloomsburg football coaching staff in March of 2023 as the Huskies' offensive line coach"
+   },
+   {
+    "org": "Bentley University",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach (role not stated)",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Sprague spent the 2022 season at Bentley University in Waltham, Massachusetts"
+   },
+   {
+    "org": "Lock Haven University",
+    "level": "NCAA D-II",
+    "role": "Offensive Coordinator/Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "offensive coordinator and offensive line coach for the Bald Eagles from 2020-21"
+   },
+   {
+    "org": "Lock Haven University",
+    "level": "NCAA D-II",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was the defensive line coach in 2019"
+   },
+   {
+    "org": "Delaware State University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Line Coach/Run Game Coordinator",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as the offensive line coach and run-game coordinator for three seasons from 2015-2017"
+   },
+   {
+    "org": "Lock Haven University",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach (DL/OL/ST/LB; Assistant Head Coach 2011-14)",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 1997 to 2014 at Lock Haven, he held positions of defensive line coach"
+   },
+   {
+    "org": "Penn State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Quality Control Coach",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1996,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "three years at Penn State where he was a defensive quality control coach"
+   },
+   {
+    "org": "James Madison University",
+    "level": "NCAA D-I FCS",
+    "role": "Graduate Assistant/Restricted Earnings Offensive Line Coach",
+    "sport": "football",
+    "start_year": 1990,
+    "end_year": 1993,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "graduate assistant and restricted earnings offensive line coach at James Madison University from 1990-93"
+   },
+   {
+    "org": "Ithaca College",
+    "level": "NCAA D-III",
+    "role": "Player (four-year letter-winner)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 1989,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Sprague was four-year letter-winner and three-year starter at Ithaca"
+   }
+  ],
+  "notes": "Ithaca playing end inferred from 1990 graduation is uncertain; Penn State years inferred as the three years after JMU (1990-93). Bio says both D-II and D-III for the 1988 Ithaca title; Ithaca is D-III."
+ },
+ {
+  "name": "Johnathan Pruden",
+  "program_id": "ncaa-65",
+  "current_title": "Defensive Backs",
+  "bio_url": "https://bloomsburgathletics.com/sports/football/roster/coaches/johnathan-pruden/1499",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Charleston (W.Va.)",
+  "stints": [
+   {
+    "org": "Bloomsburg University",
+    "level": "NCAA D-II",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Bloomsburg football staff in July of 2024 as the defensive backs coach"
+   },
+   {
+    "org": "West Chester University",
+    "level": "NCAA D-II",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent a season with the Golden Rams in the same role in 2023"
+   },
+   {
+    "org": "Clarion University",
+    "level": "NCAA D-II",
+    "role": "Defensive Backs Coach/Head Equipment Manager",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "defensive backs coach at PSAC West opponent, Clarion, from 2022-2023"
+   },
+   {
+    "org": "Cherry Hill West High School",
+    "level": "high school",
+    "role": "Assistant Defensive Coordinator/Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "most recently at Cherry Hill West High School in New Jersey from 2021-22"
+   },
+   {
+    "org": "Cherry Hill West High School",
+    "level": "high school",
+    "role": "Assistant Track & Field Coach",
+    "sport": "track & field",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "as well as an assistant on the track & field teams"
+   },
+   {
+    "org": "New Jersey Warriors",
+    "level": "NJCAA/JUCO",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "defensive coordinator for the New Jersey Warriors Junior College football team in 2019"
+   },
+   {
+    "org": "Burlington City High School",
+    "level": "high school",
+    "role": "Defensive Coordinator/Defensive Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "defensive coordinator and defensive backs coach at Burlington City High School"
+   },
+   {
+    "org": "University of Charleston (W.Va.)",
+    "level": "NCAA D-II",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He later went on to work as a defensive backs coach for the Golden Eagles"
+   },
+   {
+    "org": "University of Charleston (W.Va.)",
+    "level": "NCAA D-II",
+    "role": "Scholarship athlete (team captain)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Pruden was a scholarship athlete at Charleston"
+   }
+  ],
+  "notes": "Bio mentions three seasons as an assistant college track & field coach (school unspecified). Non-sports: Saber Logger and Film Editor for NFL Films. Associate degree from Los Angeles Pierce College (2014)."
+ },
+ {
+  "name": "Tony Ianiero",
+  "program_id": "ncaa-65",
+  "current_title": "Running Backs/Specialists",
+  "bio_url": "https://bloomsburgathletics.com/sports/football/roster/coaches/tony-ianiero/1495",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "The College of New Jersey",
+  "stints": [
+   {
+    "org": "Bloomsburg University",
+    "level": "NCAA D-II",
+    "role": "Running Backs/Specialists Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Tony Ianiero returned to the Huskies coaching staff in 2021"
+   },
+   {
+    "org": "Bloomsburg University",
+    "level": "NCAA D-II",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "previous stints during 2011, 2014 and 2015 as the teams running backs coach"
+   },
+   {
+    "org": "Bloomsburg University",
+    "level": "NCAA D-II",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "previous stints during 2011, 2014 and 2015 as the teams running backs coach"
+   },
+   {
+    "org": "Bloomsburg University",
+    "level": "NCAA D-II",
+    "role": "Outside Linebackers Coach",
+    "sport": "football",
+    "start_year": 1987,
+    "end_year": 1989,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "coached at Bloomsburg from 1987 89 serving as outside linebacker coach under Pete Adrian"
+   },
+   {
+    "org": "The College of New Jersey",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Defensive Coordinator (last seven years)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ianiero spent 10 years as an assistant coach at the College of New Jersey, the last seven as defensive coordinator"
+   },
+   {
+    "org": "The College of New Jersey",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He lettered four years in football and baseball"
+   },
+   {
+    "org": "The College of New Jersey",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He lettered four years in football and baseball"
+   }
+  ],
+  "notes": "Non-sports: VP for University Advancement at Bloomsburg 1993-2001, Director of Development and first Executive Director of the Bloomsburg University Foundation (from 1983), administrative role at TCNJ, retired 2010 as President/CEO of PASSHE Foundation."
+ },
+ {
+  "name": "KJ Riley",
+  "program_id": "ncaa-65",
+  "current_title": "Quarterbacks",
+  "bio_url": "https://bloomsburgathletics.com/sports/football/roster/coaches/kj-riley/1538",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Bloomsburg University",
+  "stints": [
+   {
+    "org": "Bloomsburg University",
+    "level": "NCAA D-II",
+    "role": "Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Riley joined the Bloomsburg football coaching staff in 2026 as the Huskies' quarterbacks coach"
+   },
+   {
+    "org": "Bloomsburg University",
+    "level": "NCAA D-II",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2025,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "a standout four-year playing career at Bloomsburg"
+   }
+  ],
+  "notes": "Playing start year derived from four-year career ending in 2025."
+ },
+ {
+  "name": "Peyton Persing",
+  "program_id": "ncaa-65",
+  "current_title": "Wide Receivers",
+  "bio_url": "https://bloomsburgathletics.com/sports/football/roster/coaches/peyton-persing/1503",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Bloomsburg University",
+    "level": "NCAA D-II",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Wide Receivers"
+   }
+  ],
+  "notes": "No bio text on page."
+ },
+ {
+  "name": "Gary Gilchrest",
+  "program_id": "ncaa-65",
+  "current_title": "Assistant Linebackers",
+  "bio_url": "https://bloomsburgathletics.com/sports/football/roster/coaches/gary-gilchrest/1502",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Bloomsburg University",
+  "stints": [
+   {
+    "org": "Bloomsburg University",
+    "level": "NCAA D-II",
+    "role": "Assistant Linebackers / Player Mentor",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Gilchrest returned to the Bloomsburg staff in 2016 and has served as the team's player mentor since 2018"
+   },
+   {
+    "org": "Bloomsburg University",
+    "level": "NCAA D-II",
+    "role": "Strength and Conditioning / Linebackers Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "previously served two seasons on the staff assisting with strength and conditioning"
+   },
+   {
+    "org": "Bloomsburg University",
+    "level": "NCAA D-II",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Gilchrest was a three-year starter under Pete Adrian"
+   }
+  ],
+  "notes": "Graduated Bloomsburg 1995; M.S. 1998."
+ },
+ {
+  "name": "Andrew Foran",
+  "program_id": "ncaa-65",
+  "current_title": "Strength and Conditioning Coach",
+  "bio_url": "https://bloomsburgathletics.com/sports/football/roster/coaches/andrew-foran/1492",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Shippensburg University",
+  "stints": [
+   {
+    "org": "Bloomsburg University",
+    "level": "NCAA D-II",
+    "role": "Head Strength and Conditioning Coach",
+    "sport": "strength and conditioning (multiple sports)",
+    "start_year": 2017,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Andrew Foran was hired as the head strength and conditioning coach in September 2017"
+   },
+   {
+    "org": "Albright College",
+    "level": "NCAA D-III",
+    "role": "Strength and Conditioning Coach",
+    "sport": "strength and conditioning (all 23 varsity programs)",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as the strength and conditioning coach at Albright College"
+   },
+   {
+    "org": "East Stroudsburg University",
+    "level": "NCAA D-II",
+    "role": "Strength and Conditioning (men's and women's soccer)",
+    "sport": "soccer",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the men's and women's soccer teams at East Stroudsburg University"
+   },
+   {
+    "org": "Penn State University",
+    "level": "NCAA D-I FBS",
+    "role": "Strength and Conditioning Intern",
+    "sport": "multiple (field hockey, softball, baseball, swimming, rugby, basketball)",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "during a stint at Penn State, he served as an intern with eight programs"
+   },
+   {
+    "org": "Velocity Sports Performance Center",
+    "level": "other",
+    "role": "Strength and Conditioning",
+    "sport": "strength and conditioning",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "strength and conditioning at Velocity Sports Performance Center in Cherry Hill, New Jersey"
+   },
+   {
+    "org": "Shippensburg University",
+    "level": "NCAA D-II",
+    "role": "Goalkeeper (four-year letterwinner)",
+    "sport": "soccer",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "he was a four-year letterwinner on Shippensburg's men's soccer team"
+   }
+  ],
+  "notes": "Shippensburg graduate 2013; master's from East Stroudsburg 2014."
+ }
+]

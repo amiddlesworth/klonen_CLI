@@ -1,0 +1,852 @@
+[
+ {
+  "name": "Clayt Birmingham",
+  "program_id": "ncaa-803",
+  "current_title": "Head Coach",
+  "bio_url": "https://stoutbluedevils.com/sports/football/roster/coaches/clayt-birmingham/2957",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Wisconsin-Stout Polytechnic",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "head football coach in June 2010 and holds a 66-85 (.437) record."
+   },
+   {
+    "org": "University of Wisconsin-Stout Polytechnic",
+    "level": "NCAA D-III",
+    "role": "Staff",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "UW-STOUT (2007-Present)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Travis Destache",
+  "program_id": "ncaa-803",
+  "current_title": "Defensive Coordinator - Linebackers",
+  "bio_url": "https://stoutbluedevils.com/sports/football/roster/coaches/travis-destache/2955",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Minnesota-Morris",
+  "stints": [
+   {
+    "org": "University of Wisconsin-Stout Polytechnic",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "has been the team's defensive coordinator since the 2011 season"
+   },
+   {
+    "org": "University of Wisconsin-Stout Polytechnic",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (secondary)",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Destache spent the first five seasons as an assistant coach on the Blue Devil defense working with the secondary."
+   },
+   {
+    "org": "University of Minnesota, Morris",
+    "level": "NCAA D-III",
+    "role": "Player (four-year starter, two-year captain)",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2005,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "University of Minnesota-Morris (2001-05)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Nick Pesik",
+  "program_id": "ncaa-803",
+  "current_title": "Offensive Coordinator - Wide Receivers",
+  "bio_url": "https://stoutbluedevils.com/sports/football/roster/coaches/nick-pesik/2964",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Ripon College",
+  "stints": [
+   {
+    "org": "University of Wisconsin-Stout Polytechnic",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Wide Receivers",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Nick Pesik returned to Stout in February 2025 as the offensive coordinator."
+   },
+   {
+    "org": "University of Wisconsin-Whitewater",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "University of Wisconsin-Whitewater (2022-24) Offensive Coordinator"
+   },
+   {
+    "org": "University of Wisconsin-Stout Polytechnic",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "University of Wisconsin-Stout (2019-21) Offensive Coordinator"
+   },
+   {
+    "org": "University of Wisconsin-Whitewater",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "University of Wisconsin-Whitewater (2016-18) Wide Receivers Coach."
+   },
+   {
+    "org": "University of Wisconsin-Eau Claire",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "University of Wisconsin-Eau Claire (2015) Wide Receivers Coach."
+   },
+   {
+    "org": "Northern Illinois University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Northern Illinois University (2011-14) Graduate assistant."
+   },
+   {
+    "org": "Ripon College",
+    "level": "NCAA D-III",
+    "role": "Player (wide receiver, senior-year captain)",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2011,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A four-year letterwinner at Ripon, Pesik played wide receiver for the Red Hawks"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Derek Branch",
+  "program_id": "ncaa-803",
+  "current_title": "Offensive Line",
+  "bio_url": "https://stoutbluedevils.com/sports/football/roster/coaches/derek-branch/2958",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Wisconsin-Stout",
+  "stints": [
+   {
+    "org": "University of Wisconsin-Stout Polytechnic",
+    "level": "NCAA D-III",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In his first season back with the Blue Devils in 2016"
+   },
+   {
+    "org": "Concordia University, St. Paul",
+    "level": "NCAA D-II",
+    "role": "Running Backs / Tight Ends",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "appointed to running backs and tight ends for the 2013 season"
+   },
+   {
+    "org": "Concordia University, St. Paul",
+    "level": "NCAA D-II",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Concordia University St. Paul (2007-15) He spent his first six years working with the offensive line"
+   },
+   {
+    "org": "Hamline University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was promoted to offensive coordinator for the 2006 season"
+   },
+   {
+    "org": "Hamline University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Hamline University coaching the defensive line for his first season"
+   },
+   {
+    "org": "University of South Dakota",
+    "level": "NCAA D-I FCS",
+    "role": "Graduate Assistant Coach",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "University of South Dakota (2004) Graduate Assistant Coach"
+   },
+   {
+    "org": "University of Wisconsin-Stout Polytechnic",
+    "level": "NCAA D-III",
+    "role": "Student Assistant Coach",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "University of Wisconsin-Stout (2001-03) Student Assistant Coach"
+   },
+   {
+    "org": "University of Wisconsin-Stout Polytechnic",
+    "level": "NCAA D-III",
+    "role": "Player (offensive lineman, All-American)",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2000,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Branch was an All-American and all-WIAC offensive lineman for UW-Stout in 1999 and 2000"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jake Schiff",
+  "program_id": "ncaa-803",
+  "current_title": "Defensive Line & Strength and Conditioning",
+  "bio_url": "https://stoutbluedevils.com/sports/football/roster/coaches/jake-schiff/2960",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Wisconsin-Stout",
+  "stints": [
+   {
+    "org": "University of Wisconsin-Stout Polytechnic",
+    "level": "NCAA D-III",
+    "role": "Defensive Line & Strength and Conditioning",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "2026 will be Jake Schiff's ninth season as the defensive line coach."
+   },
+   {
+    "org": "Northwestern High School",
+    "level": "high school",
+    "role": "Assistant Coach / strength and conditioning",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was an assistant football and an assistant basketball coach at Northwestern."
+   },
+   {
+    "org": "Northwestern High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "basketball",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was an assistant football and an assistant basketball coach at Northwestern."
+   },
+   {
+    "org": "Menomonie High School",
+    "level": "high school",
+    "role": "Athletics event coordinator",
+    "sport": "multiple (hockey, wrestling, basketball)",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Schiff worked with Menomonie High School athletics events"
+   },
+   {
+    "org": "University of Wisconsin-Stout Polytechnic",
+    "level": "NCAA D-III",
+    "role": "Student Assistant Coach (defensive backs)",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Student assistant coach working with the Blue Devil defensive backs."
+   },
+   {
+    "org": "University of Wisconsin-Stout Polytechnic",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2013,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Schiff played in 28 games and led the team in interceptions his senior year."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Kobe Berghammer",
+  "program_id": "ncaa-803",
+  "current_title": "Quarterbacks",
+  "bio_url": "https://stoutbluedevils.com/sports/football/roster/coaches/kobe-berghammer/2963",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Wisconsin-Oshkosh",
+  "stints": [
+   {
+    "org": "University of Wisconsin-Stout Polytechnic",
+    "level": "NCAA D-III",
+    "role": "Quarterbacks",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "and second coaching the Quarterbacks"
+   },
+   {
+    "org": "University of Wisconsin-Stout Polytechnic",
+    "level": "NCAA D-III",
+    "role": "Tight Ends",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Berghammer coached tight ends when he joined the Blue Devils in 2024."
+   },
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Player (quarterback, four-year starter)",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2023,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A standout quarterback, Berghammer enjoyed a record-setting career at UW-Oshkosh, where he was a four-year starter."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "LaVoise-Deontae McCoy",
+  "program_id": "ncaa-803",
+  "current_title": "Defensive Backs",
+  "bio_url": "https://stoutbluedevils.com/sports/football/roster/coaches/lavoise-deontae-mccoy/2969",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Illinois State University",
+  "stints": [
+   {
+    "org": "University of Wisconsin-Stout Polytechnic",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "McCoy will enter his first season as head flag football coach and defensive backs coach in 2026."
+   },
+   {
+    "org": "University of Wisconsin-Stout Polytechnic",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "flag football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "McCoy will enter his first season as head flag football coach and defensive backs coach in 2026."
+   },
+   {
+    "org": "Homewood-Flossmoor High School",
+    "level": "high school",
+    "role": "Coaching staff",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Following his playing career, McCoy returned to Homewood-Flossmoor High School for one season on the coaching staff."
+   },
+   {
+    "org": "Illinois State University",
+    "level": "NCAA D-I FCS",
+    "role": "Player (linebacker)",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "McCoy was a four-year letterwinner at Illinois State University and a standout linebacker"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mark Thomas",
+  "program_id": "ncaa-803",
+  "current_title": "Outside Linebackers",
+  "bio_url": "https://stoutbluedevils.com/sports/football/roster/coaches/mark-thomas/2961",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Wisconsin-Superior",
+  "stints": [
+   {
+    "org": "University of Wisconsin-Stout Polytechnic",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Outside Linebackers",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was away from the Blue Devil football program for six years, but returned in the fall of 2019"
+   },
+   {
+    "org": "University of Wisconsin-Stout Polytechnic",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "women's basketball",
+    "start_year": 1987,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "concluded his 31st year at the helm of the Blue Devils women's basketball team during the 2017-18 season"
+   },
+   {
+    "org": "University of Wisconsin-Stout Polytechnic",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (both sides of the ball, virtually every position)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Thomas had coached 27 years as an assistant football coach"
+   },
+   {
+    "org": "University of Wisconsin-Stout Polytechnic",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Thomas also served 21 seasons as an assistant baseball coach"
+   },
+   {
+    "org": "University of Wisconsin-Stout Polytechnic",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "softball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "served a short stint as an assistant softball coach"
+   },
+   {
+    "org": "University of Wisconsin-Stout Polytechnic",
+    "level": "NCAA D-III",
+    "role": "Equipment Manager",
+    "sport": "athletic department (all sports)",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Thomas is currently the athletic department's equipment manager."
+   },
+   {
+    "org": "Spring Valley High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Before coming to Stout, Thomas was an assistant football and baseball coach at Spring Valley"
+   },
+   {
+    "org": "Spring Valley High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Before coming to Stout, Thomas was an assistant football and baseball coach at Spring Valley"
+   },
+   {
+    "org": "University of Wisconsin-Superior",
+    "level": "NCAA D-III",
+    "role": "Player (quarterback)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Thomas was a two-sport letterwinner at UW-Superior, quarterbacking the Yellowjacket football team"
+   },
+   {
+    "org": "University of Wisconsin-Superior",
+    "level": "NCAA D-III",
+    "role": "Player (catcher)",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "playing catcher for the baseball team"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jed Stutzman",
+  "program_id": "ncaa-803",
+  "current_title": "Running Backs",
+  "bio_url": "https://stoutbluedevils.com/sports/football/roster/coaches/jed-stutzman/2956",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Luther College",
+  "stints": [
+   {
+    "org": "University of Wisconsin-Stout Polytechnic",
+    "level": "NCAA D-III",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "2025 will be Jed Stutzman's 13th season with the Blue Devils and 11th as the running backs coach."
+   },
+   {
+    "org": "University of Wisconsin-Stout Polytechnic",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "2025 will be Jed Stutzman's 13th season with the Blue Devils"
+   },
+   {
+    "org": "Eau Claire North High School",
+    "level": "high school",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Eau Claire North High School (2009-12) offensive line coach"
+   },
+   {
+    "org": "Southwest Minnesota State University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant - Running Backs",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Southwest Minnesota State University (2008) Graduate assistant running backs coach."
+   },
+   {
+    "org": "Hancock High School",
+    "level": "high school",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Stutzman worked with the running backs at Hancock High School in Klin, Miss."
+   },
+   {
+    "org": "Hancock High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "baseball",
+    "start_year": 2006,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "also coached baseball"
+   },
+   {
+    "org": "DeSoto High School",
+    "level": "high school",
+    "role": "Offensive and Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "DeSoto High School (2005) Offensive and defensive line coach"
+   },
+   {
+    "org": "Luther College",
+    "level": "NCAA D-III",
+    "role": "Player (offensive guard)",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2005,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Stutzman played offensive guard for the Norse, receiving the program's Norse Award."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jeff Sullivan",
+  "program_id": "ncaa-803",
+  "current_title": "Defensive Line",
+  "bio_url": "https://stoutbluedevils.com/sports/football/roster/coaches/jeff-sullivan/2959",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Wisconsin-Stout",
+  "stints": [
+   {
+    "org": "University of Wisconsin-Stout Polytechnic",
+    "level": "NCAA D-III",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "2025 will be Jeff Sullivan tenth season with the Blue Devils as the defensive line coach."
+   },
+   {
+    "org": "Cadott High School",
+    "level": "high school",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Cadott High School (2015) offensive line coach"
+   },
+   {
+    "org": "Menomonie School District",
+    "level": "high school",
+    "role": "Football Coach",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Menomonie School District (2008-13) taught technology education and coached football."
+   },
+   {
+    "org": "Reedsburg School District",
+    "level": "high school",
+    "role": "Football Coach",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Reedsburg School District (2006-07) taught technology education and coached football."
+   },
+   {
+    "org": "University of Wisconsin-Stout Polytechnic",
+    "level": "NCAA D-III",
+    "role": "Assistant Linebackers Coach",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "UW-Stout (2003-05) assistant linebackers coach."
+   },
+   {
+    "org": "University of Wisconsin-Stout Polytechnic",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "baseball",
+    "start_year": 2003,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He also was an assistant baseball coach."
+   },
+   {
+    "org": "Ripon College",
+    "level": "NCAA D-III",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ripon College (1996-02)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Graham Langkamp",
+  "program_id": "ncaa-803",
+  "current_title": "Pass Game Specialist",
+  "bio_url": "https://stoutbluedevils.com/sports/football/roster/coaches/graham-langkamp/2970",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Wisconsin-Stout Polytechnic",
+    "level": "NCAA D-III",
+    "role": "Pass Game Specialist",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Pass Game Specialist"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Riley Kleist",
+  "program_id": "ncaa-803",
+  "current_title": "Assistant Quarterbacks",
+  "bio_url": "https://stoutbluedevils.com/sports/football/roster/coaches/riley-kleist/3077",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Wisconsin-Stout Polytechnic",
+    "level": "NCAA D-III",
+    "role": "Assistant Quarterbacks",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Quarterbacks"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Zach Steinmetz",
+  "program_id": "ncaa-803",
+  "current_title": "Tight Ends",
+  "bio_url": "https://stoutbluedevils.com/sports/football/roster/coaches/zach-steinmetz/2967",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Wisconsin-Stout Polytechnic",
+    "level": "NCAA D-III",
+    "role": "Tight Ends",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Tight Ends"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Erik Aune",
+  "program_id": "ncaa-803",
+  "current_title": "Assistant Defensive Backs",
+  "bio_url": "https://stoutbluedevils.com/sports/football/roster/coaches/erik-aune/2971",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Wisconsin-Stout Polytechnic",
+    "level": "NCAA D-III",
+    "role": "Assistant Defensive Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Defensive Backs"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

@@ -1,0 +1,964 @@
+[
+ {
+  "name": "Roddy Mote",
+  "program_id": "ncaa-1116",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://hardingsports.com/sports/football/roster/coaches/roddy-mote/1369",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Harding University",
+  "stints": [
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2026-present: Harding, head coach"
+   },
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "defensive coordinator/linebackers coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017-2025: Harding, defensive coordinator/linebackers coach"
+   },
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "linebackers coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016: Harding, linebackers coach"
+   },
+   {
+    "org": "Harding Academy (Searcy, Ark.)",
+    "level": "high school",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2008-2015: Harding Academy (Arkansas), head coach"
+   },
+   {
+    "org": "Harding Academy (Searcy, Ark.)",
+    "level": "high school",
+    "role": "assistant coach",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2005-2007: Harding Academy (Arkansas), assistant coach"
+   },
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "secondary coach",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2001-2004: Harding, secondary coach"
+   },
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "offensive backs coach",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1994-1999: Harding, offensive backs coach"
+   },
+   {
+    "org": "Greater Atlanta Christian School",
+    "level": "high school",
+    "role": "assistant coach",
+    "sport": "football",
+    "start_year": 1991,
+    "end_year": 1993,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1991-1993: Greater Atlanta Christian, assistant coach"
+   },
+   {
+    "org": "Goodpasture Christian School (Nashville, Tenn.)",
+    "level": "high school",
+    "role": "assistant coach",
+    "sport": "football",
+    "start_year": 1990,
+    "end_year": 1990,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1990: Goodpasture Academy (Nashville, Tenn.), assistant coach"
+   },
+   {
+    "org": "The Colony High School (Texas)",
+    "level": "high school",
+    "role": "assistant coach",
+    "sport": "football",
+    "start_year": 1989,
+    "end_year": 1989,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1989: The Colony (Texas) HS, assistant coach"
+   },
+   {
+    "org": "Harding University",
+    "level": "unknown",
+    "role": "quarterback/running back",
+    "sport": "football",
+    "start_year": 1984,
+    "end_year": 1989,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Harding, quarterback/running back, 1984-89"
+   },
+   {
+    "org": "St. Mary's High School (West Virginia)",
+    "level": "high school",
+    "role": "quarterback",
+    "sport": "football",
+    "start_year": 1981,
+    "end_year": 1984,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "St. Mary's (West Virginia) HS, quarterback, 1981-84"
+   }
+  ],
+  "notes": "Harding playing level 1984-89 left unknown (NAIA era not stated). Bundle header lists Harding as NCAA Division III but bio text repeatedly describes NCAA Division II; Harding stints coded NCAA D-II."
+ },
+ {
+  "name": "Paul Simmons",
+  "program_id": "ncaa-1116",
+  "current_title": "General Manager of Harding Football",
+  "bio_url": "https://hardingsports.com/sports/football/roster/coaches/paul-simmons/1370",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Harding University",
+  "stints": [
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "general manager",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2026-present: Harding, general manager"
+   },
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017-2025: Harding, head coach"
+   },
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "defensive coordinator/defensive line coach",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2010-16: Harding, defensive coordinator/defensive line coach"
+   },
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "defensive line coach",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2006-09: Harding, defensive line coach"
+   },
+   {
+    "org": "Harding Academy (Memphis, Tenn.)",
+    "level": "high school",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1998-2005: Harding Academy (Tennessee), head coach"
+   },
+   {
+    "org": "Harding University",
+    "level": "unknown",
+    "role": "graduate assistant defensive line coach",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "graduate assistant defensive line coach at Harding University from 1997-98"
+   },
+   {
+    "org": "Harding Academy (Memphis, Tenn.)",
+    "level": "high school",
+    "role": "defensive coordinator",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 1996,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1996-97: Harding Academy (Tennessee), defensive coordinator"
+   },
+   {
+    "org": "Harding University",
+    "level": "unknown",
+    "role": "defensive end/linebacker",
+    "sport": "football",
+    "start_year": 1991,
+    "end_year": 1994,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Harding, defensive end/linebacker (1991-94)"
+   },
+   {
+    "org": "Ashdown High School (Arkansas)",
+    "level": "high school",
+    "role": "quarterback/linebacker",
+    "sport": "football",
+    "start_year": 1988,
+    "end_year": 1990,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Ashdown (Arkansas) HS, quarterback/linebacker (1988-90)"
+   }
+  ],
+  "notes": "Also assistant track coach at Harding Academy of Memphis 1996-97 (not recorded as separate stint). GM role is non-coaching football administration. Bundle header lists Harding as NCAA Division III but bio text repeatedly describes NCAA Division II; Harding stints coded NCAA D-II."
+ },
+ {
+  "name": "Tre'von Biglow",
+  "program_id": "ncaa-1116",
+  "current_title": "Co-Defensive Coordinator/Defensive Line Coach",
+  "bio_url": "https://hardingsports.com/sports/football/roster/coaches/tre-von-biglow/1372",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Harding University",
+  "stints": [
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "defensive line coach (now co-defensive coordinator/defensive line coach)",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018-present: Harding, defensive line coach"
+   },
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "student assistant defensive line coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017: Harding, student assistant defensive line coach"
+   },
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "defensive line",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2016,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Harding, defensive line (2013-16)"
+   },
+   {
+    "org": "Putnam City High School (Oklahoma City, Okla.)",
+    "level": "high school",
+    "role": "defensive line",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2012,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Putnam High School (Oklahoma City, Oklahoma), defensive line (2009-12)"
+   }
+  ],
+  "notes": "Bundle header lists Harding as NCAA Division III but bio text repeatedly describes NCAA Division II; Harding stints coded NCAA D-II."
+ },
+ {
+  "name": "Bryce Bray",
+  "program_id": "ncaa-1116",
+  "current_title": "Offensive Coordinator/Fullbacks & Tight Ends Coach",
+  "bio_url": "https://hardingsports.com/sports/football/roster/coaches/bryce-bray/1374",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Harding University",
+  "stints": [
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "offensive coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2026-present: Harding, offensive coordinator"
+   },
+   {
+    "org": "Rogers High School (Ark.)",
+    "level": "high school",
+    "role": "offensive coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024-2025: Rogers High School, offensive coordinator"
+   },
+   {
+    "org": "Springdale High School (Ark.)",
+    "level": "high school",
+    "role": "offensive coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Springdale High School (2023):"
+   },
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "quarterbacks/running backs coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2020-2023: Harding, quarterbacks/running backs coach"
+   },
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "offensive line coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018-2020: Harding, offensive line coach"
+   },
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "center/offensive line",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2018,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Harding, offensive line (2015-18)"
+   },
+   {
+    "org": "Rogers High School (Ark.)",
+    "level": "high school",
+    "role": "offensive line",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2014,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Rogers (Ark.) High School, offensive line (2011-14)"
+   }
+  ],
+  "notes": "Experience list shows Springdale 2023-2024 but text says Springdale (2023); used 2023. Bundle header lists Harding as NCAA Division III but bio text repeatedly describes NCAA Division II; Harding stints coded NCAA D-II."
+ },
+ {
+  "name": "Gavin de los Santos",
+  "program_id": "ncaa-1116",
+  "current_title": "Offensive Line Coach",
+  "bio_url": "https://hardingsports.com/sports/football/roster/coaches/gavin-de-los-santos/1375",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Harding University",
+  "stints": [
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "offensive line coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2026-present: Harding, offensive line coach"
+   },
+   {
+    "org": "Conway High School (Ark.)",
+    "level": "high school",
+    "role": "assistant coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2020-2025: Conway High School, assistant coach"
+   },
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "offensive line",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2017,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Harding, offensive line (2013-17)"
+   }
+  ],
+  "notes": "Bundle header lists Harding as NCAA Division III but bio text repeatedly describes NCAA Division II; Harding stints coded NCAA D-II."
+ },
+ {
+  "name": "Neil Evans",
+  "program_id": "ncaa-1116",
+  "current_title": "Linebackers Coach",
+  "bio_url": "https://hardingsports.com/sports/football/roster/coaches/neil-evans/1376",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Harding University",
+  "stints": [
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "linebackers coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2026-present: Harding, linebackers coach"
+   },
+   {
+    "org": "Harding Academy (Searcy, Ark.)",
+    "level": "high school",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016-2023: Harding Academy, head coach"
+   },
+   {
+    "org": "Foreman High School (Ark.)",
+    "level": "high school",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2015-2016: Foreman (Ark.) HS, head coach"
+   },
+   {
+    "org": "Central Arkansas Christian School",
+    "level": "high school",
+    "role": "co-defensive coordinator/secondary",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2014-2015: Central Arkansas Christian, co-defensive coordinator/secondary"
+   },
+   {
+    "org": "Mobile Christian School (Ala.)",
+    "level": "high school",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2011-2014: Mobile Christian (Ala.), head coach"
+   },
+   {
+    "org": "Mobile Christian School (Ala.)",
+    "level": "high school",
+    "role": "assistant coach (linebackers/special teams)",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2010-2011: Mobile Christian (Ala.), assistant coach (linebackers/special teams)"
+   },
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "assistant offensive line coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2009-2010: Harding, assistant offensive line coach"
+   },
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "center",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2008,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Harding, center (2007-08)"
+   }
+  ],
+  "notes": "Overlapping school-year ranges kept as listed. Bundle header lists Harding as NCAA Division III but bio text repeatedly describes NCAA Division II; Harding stints coded NCAA D-II."
+ },
+ {
+  "name": "Will Francis",
+  "program_id": "ncaa-1116",
+  "current_title": "Quarterbacks and Fullbacks Coach",
+  "bio_url": "https://hardingsports.com/sports/football/roster/coaches/will-francis/1373",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Harding University",
+  "stints": [
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "quarterbacks and fullbacks coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2025-present: Harding, quarterbacks and fullbacks coach"
+   },
+   {
+    "org": "Harding Academy (Searcy, Ark.)",
+    "level": "high school",
+    "role": "offensive coordinator",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018-2024: Harding Academy, offensive coordinator"
+   },
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "basketball player",
+    "sport": "basketball",
+    "start_year": 2013,
+    "end_year": 2016,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "four-year starter for the Harding men's basketball team from 2013-17"
+   },
+   {
+    "org": "Harding Academy (Searcy, Ark.)",
+    "level": "high school",
+    "role": "quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "As a high school quarterback at Harding Academy, Francis was a three-time All-State selection"
+   }
+  ],
+  "notes": "Also played high school basketball and baseball at Harding Academy (not recorded). College basketball 2013-17 recorded with fall-year end 2016. Bundle header lists Harding as NCAA Division III but bio text repeatedly describes NCAA Division II; Harding stints coded NCAA D-II."
+ },
+ {
+  "name": "Eric Kelly",
+  "program_id": "ncaa-1116",
+  "current_title": "Recruiting Coordinator/Slotbacks Coach",
+  "bio_url": "https://hardingsports.com/sports/football/roster/coaches/eric-kelly/1377",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Harding University",
+  "stints": [
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "recruiting coordinator/slotbacks coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2026-present: Harding, recruiting coordinator/slotbacks coach"
+   },
+   {
+    "org": "Friends University",
+    "level": "NAIA",
+    "role": "offensive coordinator/slot receivers",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022-2025: Friends University, offensive coordinator/slot receivers"
+   },
+   {
+    "org": "Bethel College (Kan.)",
+    "level": "NAIA",
+    "role": "offensive coordinator/running backs",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018-2021: Bethel College, offensive coordinator/running backs"
+   },
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "slotback",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2016,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Harding, slotback (2012-16)"
+   }
+  ],
+  "notes": "Bundle header lists Harding as NCAA Division III but bio text repeatedly describes NCAA Division II; Harding stints coded NCAA D-II."
+ },
+ {
+  "name": "Jhalen Spicer",
+  "program_id": "ncaa-1116",
+  "current_title": "Cornerbacks Coach",
+  "bio_url": "https://hardingsports.com/sports/football/roster/coaches/jhalen-spicer/1453",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Harding University",
+  "stints": [
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "cornerbacks coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2026–present: Harding, cornerbacks coach"
+   },
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "graduate assistant (defense)",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": 2026,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2026: Harding, graduate assistant (defense)"
+   },
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "running back (slotback)",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2021–2024: Harding, running back (slotback)"
+   },
+   {
+    "org": "Jesuit College Preparatory School of Dallas",
+    "level": "high school",
+    "role": "cornerback/wide receiver",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2019,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2017–2019: Dallas Jesuit High School (Texas), cornerback/wide receiver"
+   }
+  ],
+  "notes": "Bundle header lists Harding as NCAA Division III but bio text repeatedly describes NCAA Division II; Harding stints coded NCAA D-II."
+ },
+ {
+  "name": "Luke Tribble",
+  "program_id": "ncaa-1116",
+  "current_title": "Defensive Coordinator/Defensive Backs Coach",
+  "bio_url": "https://hardingsports.com/sports/football/roster/coaches/luke-tribble/1371",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Harding University",
+  "stints": [
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "defensive coordinator/defensive backs coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2026-present: Harding, defensive coordinator/defensive backs coach"
+   },
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "co-defensive coordinator/special teams coordinator/defensive backs coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018-2025: Harding, co-defensive coordinator/special teams coordinator/defensive backs coach"
+   },
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "defensive backs coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2012-2017: Harding, defensive backs coach"
+   },
+   {
+    "org": "Southwestern Oklahoma State University",
+    "level": "NCAA D-II",
+    "role": "graduate assistant",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2012: Southwestern Oklahoma State, graduate assistant"
+   },
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "defensive back",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2011,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2008-11: Harding, defensive back"
+   },
+   {
+    "org": "Harding Academy (Searcy, Ark.)",
+    "level": "high school",
+    "role": "quarterback/wide receiver/defensive back",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2007,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2005-07: Harding Academy (Arkansas), quarterback/wide receiver/defensive back"
+   }
+  ],
+  "notes": "Bundle header lists Harding as NCAA Division III but bio text repeatedly describes NCAA Division II; Harding stints coded NCAA D-II."
+ },
+ {
+  "name": "Cameron Tucker",
+  "program_id": "ncaa-1116",
+  "current_title": "Special Teams Coordinator and Wide Receivers Coach",
+  "bio_url": "https://hardingsports.com/sports/football/roster/coaches/cameron-tucker/1401",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Harding University",
+  "stints": [
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "special teams coordinator/wide receivers coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2026-present: Harding, special teams coordinator/wide receivers coach"
+   },
+   {
+    "org": "Palisade High School (Colo.)",
+    "level": "high school",
+    "role": "assistant coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024-2025: Palisade (Colo.) High School, assistant coach"
+   },
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "player (career cut short by injury), then support role",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Tucker was a member of the Harding football program from 2020-2024."
+   },
+   {
+    "org": "Palisade High School (Colo.)",
+    "level": "high school",
+    "role": "quarterback/free safety",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Tucker was a standout two-way player at Quarterback and Free Safety"
+   }
+  ],
+  "notes": "High school playing years not stated (2020 graduate). Bundle header lists Harding as NCAA Division III but bio text repeatedly describes NCAA Division II; Harding stints coded NCAA D-II."
+ },
+ {
+  "name": "Kendale Allen",
+  "program_id": "ncaa-1116",
+  "current_title": "Graduate Assistant (Defense)",
+  "bio_url": "https://hardingsports.com/sports/football/roster/coaches/kendale-allen/1378",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant (Defense)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Graduate Assistant (Defense)"
+   }
+  ],
+  "notes": "No bio text on page; only current job recorded."
+ },
+ {
+  "name": "Tyler Bruns",
+  "program_id": "ncaa-1116",
+  "current_title": "Graduate Assistant (Offense)",
+  "bio_url": "https://hardingsports.com/sports/football/roster/coaches/tyler-bruns/1379",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant (Offense)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Graduate Assistant (Offense)"
+   }
+  ],
+  "notes": "No bio text on page; only current job recorded."
+ },
+ {
+  "name": "Nolan Bruton",
+  "program_id": "ncaa-1116",
+  "current_title": "Graduate Assistant (Defense)",
+  "bio_url": "https://hardingsports.com/sports/football/roster/coaches/nolan-bruton/1454",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant (Defense)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Graduate Assistant (Defense)"
+   }
+  ],
+  "notes": "No bio text on page; only current job recorded."
+ },
+ {
+  "name": "Caden Middleton",
+  "program_id": "ncaa-1116",
+  "current_title": "Graduate Assistant (Offense)",
+  "bio_url": "https://hardingsports.com/sports/football/roster/coaches/caden-middleton/1455",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant (Offense)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Graduate Assistant (Offense)"
+   }
+  ],
+  "notes": "No bio text on page; only current job recorded."
+ },
+ {
+  "name": "Dre Hall",
+  "program_id": "ncaa-1116",
+  "current_title": "Graduate Assistant (Defense)",
+  "bio_url": "https://hardingsports.com/sports/football/roster/coaches/dre-hall/1461",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant (Defense)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Graduate Assistant (Defense)"
+   }
+  ],
+  "notes": "No bio text on page; only current job recorded."
+ }
+]

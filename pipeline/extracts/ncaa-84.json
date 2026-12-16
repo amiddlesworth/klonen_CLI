@@ -1,0 +1,605 @@
+[
+ {
+  "name": "Austin Dickinson",
+  "program_id": "ncaa-84",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://bvuathletics.com/sports/football/roster/coaches/austin-dickinson/718",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Buena Vista University",
+  "stints": [
+   {
+    "org": "Buena Vista University",
+    "level": "NCAA D-III",
+    "role": "Head Football Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Austin Dickinson enters his fourth season as head football coach at his alma mater in the fall of 2026"
+   },
+   {
+    "org": "University of Wisconsin-Eau Claire",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Dickinson spent the previous two seasons as the defensive coordinator at the University of Wisconsin-Eau Claire"
+   },
+   {
+    "org": "Minnesota State University, Mankato",
+    "level": "NCAA D-II",
+    "role": "Recruiting Coordinator / Defensive Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spent two seasons as the recruiting coordinator and a defensive coach at Minnesota State University-Mankato"
+   },
+   {
+    "org": "University of North Dakota",
+    "level": "NCAA D-I FCS",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Dickinson spent one year at the University of North Dakota before landing at Minnesota State"
+   },
+   {
+    "org": "Buena Vista University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "The final three of those years was spent as the Beaver defensive line coach and recruiting coordinator"
+   },
+   {
+    "org": "Buena Vista University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "before returning to BVU in the spring of 2012 where he spent the next five years"
+   },
+   {
+    "org": "Minot State University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spent two years as a graduate assistant at Minot State University"
+   },
+   {
+    "org": "Buena Vista University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2009,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A 2010 graduate of Buena Vista, Dickinson was a four-year letterwinner for the Beavers and a three-year starter"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Eric Hubbard",
+  "program_id": "ncaa-84",
+  "current_title": "Defensive Coordinator / DB's / Recruiting Coordinator",
+  "bio_url": "https://bvuathletics.com/sports/football/roster/coaches/eric-hubbard/721",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Wisconsin-Stevens Point",
+  "stints": [
+   {
+    "org": "Buena Vista University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Defensive Backs / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hubbard took over the reins as the team's defensive coordinator in 2024 and also coaches the defensive backs"
+   },
+   {
+    "org": "Buena Vista University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Eric Hubbard begins his fourth season on the football staff in 2026"
+   },
+   {
+    "org": "Michigan Technological University",
+    "level": "NCAA D-II",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hubbard made his way to campus after spending the 2022 season at Michigan Tech University"
+   },
+   {
+    "org": "St. Norbert College",
+    "level": "NCAA D-III",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2019 to 2021, Hubbard coached linebackers at St. Norbert College"
+   },
+   {
+    "org": "McKendree University",
+    "level": "NCAA D-II",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hubbard has also spent time coaching linebackers at both Mckendree University (2018) and Northern Illinois (2017)"
+   },
+   {
+    "org": "Northern Illinois University",
+    "level": "NCAA D-I FBS",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hubbard has also spent time coaching linebackers at both Mckendree University (2018) and Northern Illinois (2017)"
+   },
+   {
+    "org": "Middleton High School",
+    "level": "high school",
+    "role": "Freshman Football Coach / Freshman Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spending three seasons coaching freshman football at Middleton High School with his final two years as defensive coordinator"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tom Rethman",
+  "program_id": "ncaa-84",
+  "current_title": "Offensive Coordinator / QB's",
+  "bio_url": "https://bvuathletics.com/sports/football/roster/coaches/tom-rethman/717",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Buena Vista University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Rethman was elevated to offensive coordinator for the Beavers prior to the 2024 campaign"
+   },
+   {
+    "org": "Buena Vista University",
+    "level": "NCAA D-III",
+    "role": "Part-time Assistant Coach / Running Backs",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Tom Rethman joined the Buena Vista football coaching staff in the fall of 2022 as a part-time assistant coach"
+   },
+   {
+    "org": "Briar Cliff University",
+    "level": "NAIA",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Rethman spent nine seasons as head football coach at Briar Cliff University in Sioux City (2008-16)"
+   },
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "after serving as offensive coordinator for seven seasons at UW-Oshkosh"
+   },
+   {
+    "org": "Knox College",
+    "level": "NCAA D-III",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He\u2019s also had coaching stints at Knox College, Southern Illinois University, Illinois State University and Carroll University"
+   },
+   {
+    "org": "Southern Illinois University at Carbondale",
+    "level": "NCAA D-I FCS",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He\u2019s also had coaching stints at Knox College, Southern Illinois University, Illinois State University and Carroll University"
+   },
+   {
+    "org": "Illinois State University",
+    "level": "NCAA D-I FCS",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He\u2019s also had coaching stints at Knox College, Southern Illinois University, Illinois State University and Carroll University"
+   },
+   {
+    "org": "Carroll University (Wisconsin)",
+    "level": "NCAA D-III",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He\u2019s also had coaching stints at Knox College, Southern Illinois University, Illinois State University and Carroll University"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Austin Bresnahan",
+  "program_id": "ncaa-84",
+  "current_title": "Linebackers Coach",
+  "bio_url": "https://bvuathletics.com/sports/football/roster/coaches/austin-bresnahan/722",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Kalamazoo College",
+  "stints": [
+   {
+    "org": "Buena Vista University",
+    "level": "NCAA D-III",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Austin Bresnahan begins his third season as an assistant football coach at Buena Vista University"
+   },
+   {
+    "org": "Kalamazoo College",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "before he became a graduate assistant coach for the program in 2022"
+   },
+   {
+    "org": "Kalamazoo College",
+    "level": "NCAA D-III",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2021,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Bresnahan was a four-year linebacker at Kalamazoo College (2018-21)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Michael Sullivan",
+  "program_id": "ncaa-84",
+  "current_title": "Wide Receivers Coach",
+  "bio_url": "https://bvuathletics.com/sports/football/roster/coaches/michael-sullivan/720",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Buena Vista University",
+  "stints": [
+   {
+    "org": "Buena Vista University",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Michael Sullivan joined the Beaver football coaching staff in the fall of 2023"
+   },
+   {
+    "org": "Buena Vista University",
+    "level": "NCAA D-III",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2004,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "he was a stand-out receiver himself for BVU from 2001-04"
+   },
+   {
+    "org": "Storm Lake High School",
+    "level": "high school",
+    "role": "Assistant Coach (varsity)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Sullivan also served as an assistant coach for the Tornado varsity football team"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Neil Phipps",
+  "program_id": "ncaa-84",
+  "current_title": "Assistant Football Coach",
+  "bio_url": "https://bvuathletics.com/sports/football/roster/coaches/neil-phipps/723",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Northern Iowa",
+  "stints": [
+   {
+    "org": "Buena Vista University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Defensive Line",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Neil Phipps is in his third season in 2026 as an assistant coach"
+   },
+   {
+    "org": "Northern University High School",
+    "level": "high school",
+    "role": "Coach (girls' track)",
+    "sport": "track and field",
+    "start_year": null,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "his NU High School 2002 girls\u2019 track state 1A championship"
+   },
+   {
+    "org": "Aurelia High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "his 1986 state runner-up Aurelia Bulldog football team"
+   },
+   {
+    "org": "Terril High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "unspecified",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "following coaching and teaching stops at Holstein, Terril, Aurelia, and Northern University High School"
+   },
+   {
+    "org": "Holstein High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "unspecified",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "following coaching and teaching stops at Holstein, Terril, Aurelia, and Northern University High School"
+   },
+   {
+    "org": "University of Northern Iowa",
+    "level": "NCAA D-I FCS",
+    "role": "Player / Team Captain",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "went on to attend the University of Northern Iowa where he played football and served as a team captain"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Adrian Saterstad",
+  "program_id": "ncaa-84",
+  "current_title": "Offensive Line Coach",
+  "bio_url": "https://bvuathletics.com/sports/football/roster/coaches/adrian-saterstad/725",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Finlandia University",
+  "stints": [
+   {
+    "org": "Buena Vista University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Adrian Saterstad begins his first season on the BVU football coaching staff in 2026"
+   },
+   {
+    "org": "Michigan Technological University",
+    "level": "NCAA D-II",
+    "role": "Assistant Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Saterstad spent the 2025 season as an assistant defensive line coach at Michigan Tech"
+   },
+   {
+    "org": "Finlandia University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach / Strength and Conditioning Coordinator",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Following graduation, he served as an offensive line coach and strength and conditioning coordinator at Finlandia"
+   },
+   {
+    "org": "Finlandia University",
+    "level": "NCAA D-III",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2018,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He is a 2019 graduate of Finlandia University and also played four years on the offensive line"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Alonzo Davis",
+  "program_id": "ncaa-84",
+  "current_title": "Running Backs Coach",
+  "bio_url": "https://bvuathletics.com/sports/football/roster/coaches/alonzo-davis/724",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Buena Vista University",
+  "stints": [
+   {
+    "org": "Buena Vista University",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Alonzo Davis joined the football coaching staff in 2025 after a successful career as a Beaver student-athlete"
+   },
+   {
+    "org": "Buena Vista University",
+    "level": "NCAA D-III",
+    "role": "Defensive Lineman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "During his playing days on the defensive line for BVU, Davis played in over 30 games"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jacob Kriewald",
+  "program_id": "ncaa-84",
+  "current_title": "Assistant Coach, Offensive Line & Tight Ends",
+  "bio_url": "https://bvuathletics.com/sports/football/roster/coaches/jacob-kriewald/804",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Buena Vista University",
+  "stints": [
+   {
+    "org": "Buena Vista University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach, Offensive Line & Tight Ends",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Jacob Kriewald begins his first season as an assistant football coach at Buena Vista University"
+   },
+   {
+    "org": "Buena Vista University",
+    "level": "NCAA D-III",
+    "role": "Student Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Kriewald returns to the Beaver football program after serving as a student coach during his senior season at BVU"
+   },
+   {
+    "org": "Buena Vista University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "After transferring to BVU, Kriewald continued his playing career with the Beaver"
+   },
+   {
+    "org": "Doane University",
+    "level": "NAIA",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "began his collegiate playing career at Doane University, where he competed for two seasons before transferring to Buena Vista"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

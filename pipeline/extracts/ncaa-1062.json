@@ -1,0 +1,429 @@
+[
+ {
+  "name": "Calvin Ruzicka",
+  "program_id": "ncaa-1062",
+  "current_title": "Head Coach",
+  "bio_url": "https://goetbutigers.com/sports/football/roster/coaches/calvin-ruzicka/1086",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Texas State University",
+  "stints": [
+   {
+    "org": "East Texas Baptist University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Calvin Ruzicka was named the seventh Head Coach for East Texas Baptist University on November 14, 2022"
+   },
+   {
+    "org": "East Texas Baptist University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Assistant Head Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ruzicka has served as the Defensive Coordinator and Assistant Head Coach at ETBU since 2018"
+   },
+   {
+    "org": "Cedar Hill High School",
+    "level": "high school",
+    "role": "Special Teams Coordinator / Secondary Coach / Freshman Head Coach",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Prior to coming to University Hill, Ruzicka spent 17 years at Cedar Hill High School"
+   },
+   {
+    "org": "Texas Christian Academy",
+    "level": "high school",
+    "role": "Athletic Director / Head Football Coach",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In two seasons as Athletic Director and Head Football Coach at Texas Christian Academy in Arlington, Texas"
+   },
+   {
+    "org": "Cedar Hill High School",
+    "level": "high school",
+    "role": "Track Coach",
+    "sport": "track and field",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "As a track coach at Cedar Hill, he coached three regional team championships"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Scott Brock",
+  "program_id": "ncaa-1062",
+  "current_title": "Defensive Coordinator",
+  "bio_url": "https://goetbutigers.com/sports/football/roster/coaches/scott-brock/1089",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Tennessee",
+  "stints": [
+   {
+    "org": "East Texas Baptist University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Safeties",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Brock begins his third year and serves as the defensive coordinator/safeties coach for East Texas Baptist University"
+   },
+   {
+    "org": "Carson-Newman University",
+    "level": "NCAA D-II",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Before coming to ETBU, Brock served as the linebackers coach at Carson Newman University"
+   },
+   {
+    "org": "The Lamar School",
+    "level": "high school",
+    "role": "Defensive Consultant",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Brock also served as the defensive consultant to The Lamar School in Meridian"
+   },
+   {
+    "org": "Appalachian State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive and Special Teams Assistant",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Brock served as a defensive and special teams assistant at Appalachian State University"
+   },
+   {
+    "org": "Middle Georgia College",
+    "level": "NJCAA/JUCO",
+    "role": "Defensive Coordinator / Assistant Head Coach",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Brock served as the defensive coordinator and assistant head coach at Middle Georgia College from 1998 to 2001"
+   },
+   {
+    "org": "East Central Community College",
+    "level": "NJCAA/JUCO",
+    "role": "Special Teams Coordinator / Defensive Coordinator (also cornerbacks and linebackers)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Brock served as the special team\u2019s coordinator and defensive coordinator at East Central Community College in Mississippi"
+   },
+   {
+    "org": "Hilliard Middle-Senior High School",
+    "level": "high school",
+    "role": "Athletic Director / Assistant Head Football Coach / Defensive Coordinator / Special Teams Coordinator / Linebackers / Offensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Hilliard Middle-Senior High\u2019s athletic director, head track coach, assistant head football coach, defensive coordinator"
+   },
+   {
+    "org": "Hilliard Middle-Senior High School",
+    "level": "high school",
+    "role": "Head Track Coach",
+    "sport": "track and field",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Hilliard Middle-Senior High\u2019s athletic director, head track coach"
+   },
+   {
+    "org": "Charlton County High School",
+    "level": "high school",
+    "role": "Defensive Coordinator / Special Teams Coordinator / Linebackers / Secondary / Head Middle School Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "linebackers coach, secondary coach and head middle school coach for Charlton County High in Georgia"
+   },
+   {
+    "org": "Charlton County High School",
+    "level": "high school",
+    "role": "Head Track Coach",
+    "sport": "track and field",
+    "start_year": null,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "As the Indian track coach, Brock led the Indians to its first AA State Track Championship in 2005"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jeb Spinney",
+  "program_id": "ncaa-1062",
+  "current_title": "Offensive Coordinator / QB Coach",
+  "bio_url": "https://goetbutigers.com/sports/football/roster/coaches/jeb-spinney/1088",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "East Texas Baptist University",
+  "stints": [
+   {
+    "org": "East Texas Baptist University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / QB Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Offensive Coordinator/QB Coach"
+   },
+   {
+    "org": "East Texas Baptist University",
+    "level": "NCAA D-III",
+    "role": "Tight Ends",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He transitions to coaching tight ends in 2024 after three years as an offensive student assistant coach"
+   },
+   {
+    "org": "East Texas Baptist University",
+    "level": "NCAA D-III",
+    "role": "Offensive Student Assistant Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "after three years as an offensive student assistant coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Donald Kinchen",
+  "program_id": "ncaa-1062",
+  "current_title": "Run Game Coordinator / Offensive Line Coach",
+  "bio_url": "https://goetbutigers.com/sports/football/roster/coaches/donald-kinchen/1094",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Nelson University",
+  "stints": [
+   {
+    "org": "East Texas Baptist University",
+    "level": "NCAA D-III",
+    "role": "Run Game Coordinator / Offensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Donald Kinchen is in his first season at ETBU as the offensive line coach for head coach Calvin Ruzicka"
+   },
+   {
+    "org": "Nelson University",
+    "level": "NAIA",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "His 2020 season was cut short due to the pandemic as he finished his career at Nelson in 2021"
+   },
+   {
+    "org": "Mississippi College",
+    "level": "NCAA D-II",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2020,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Mississippi College was the next stop on the offensive line in 2019 and 2020"
+   },
+   {
+    "org": "Pearl River Community College",
+    "level": "NJCAA/JUCO",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Pearl River Community College is where his collegiate playing career started for two years (2017-18)"
+   },
+   {
+    "org": "St. Andrews University",
+    "level": "NAIA",
+    "role": "Offensive Line Coach (also weight room programming)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Kinchen makes his way back to Texas after two years at St. Andrews University in North Carolina"
+   },
+   {
+    "org": "Nelson University",
+    "level": "NAIA",
+    "role": "Graduate Assistant (Offensive Line)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He started his coaching career at Nelson University as a graduate assistant"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Kishawn Kelley",
+  "program_id": "ncaa-1062",
+  "current_title": "Defensive Backs Coach",
+  "bio_url": "https://goetbutigers.com/sports/football/roster/coaches/kishawn-kelley/1154",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "East Texas Baptist University",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Backs Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "James Wright",
+  "program_id": "ncaa-1062",
+  "current_title": "Defensive Line Coach",
+  "bio_url": "https://goetbutigers.com/sports/football/roster/coaches/james-wright/1155",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "East Texas Baptist University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Line Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Kobe Chambers",
+  "program_id": "ncaa-1062",
+  "current_title": "Wide Receivers Coach",
+  "bio_url": "https://goetbutigers.com/sports/football/roster/coaches/kobe-chambers/1156",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "East Texas Baptist University",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Wide Receivers Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Devin Phillips",
+  "program_id": "ncaa-1062",
+  "current_title": "Defensive Graduate Assistant",
+  "bio_url": "https://goetbutigers.com/sports/football/roster/coaches/devin-phillips/1157",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "East Texas Baptist University",
+    "level": "NCAA D-III",
+    "role": "Defensive Graduate Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Graduate Assistant"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Diego Narezo",
+  "program_id": "ncaa-1062",
+  "current_title": "Offensive Graduate Assistant",
+  "bio_url": "https://goetbutigers.com/sports/football/roster/coaches/diego-narezo/1185",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "East Texas Baptist University",
+    "level": "NCAA D-III",
+    "role": "Offensive Graduate Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Offensive Graduate Assistant"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

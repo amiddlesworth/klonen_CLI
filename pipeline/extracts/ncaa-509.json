@@ -1,0 +1,4405 @@
+[
+ {
+  "name": "David Braun",
+  "program_id": "ncaa-509",
+  "current_title": "David Braun",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/david-braun-1",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Winona State University",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Dan & Susan Jones Family Head Football Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023- Present Dan & Susan Jones Family Head Football Coach"
+   },
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator/Interim Head Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023 Defensive Coordinator/Interim Head Coach Northwestern"
+   },
+   {
+    "org": "North Dakota State University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Coordinator/Safeties",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2019-22 Defensive Coordinator/Safeties North Dakota State"
+   },
+   {
+    "org": "University of Northern Iowa",
+    "level": "NCAA D-I FCS",
+    "role": "Special Teams Coordinator/Outside Linebackers",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018 Special Teams Coordinator/Outside Linebackers Northern Iowa"
+   },
+   {
+    "org": "University of Northern Iowa",
+    "level": "NCAA D-I FCS",
+    "role": "Run Game Coordinator/Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017 Run Game Coordinator/Defensive Line Coach Northern Iowa"
+   },
+   {
+    "org": "University of California, Davis",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2015-16 Defensive Line Coach UC-Davis"
+   },
+   {
+    "org": "Winona State University",
+    "level": "NCAA D-II",
+    "role": "Co-Defensive Coordinator/Linebackers Coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2011-14 Co-Defensive Coordinator/Linebackers Coach Winona State"
+   },
+   {
+    "org": "Culver-Stockton College",
+    "level": "NAIA",
+    "role": "Defensive Coordinator/Linebackers Coach",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2010 Defensive Coordinator/Linebackers Coach Culver-Stockton"
+   },
+   {
+    "org": "Winona State University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2008-09 Graduate Assistant Winona State"
+   },
+   {
+    "org": "Winona State University",
+    "level": "NCAA D-II",
+    "role": "defensive line (player), team captain",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "His career began at Winona State (Minn.), where he played on the defensive line, serving as team captain"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS."
+ },
+ {
+  "name": "Tim McGarigle",
+  "program_id": "ncaa-509",
+  "current_title": "Tim McGarigle",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/tim-mcgarigle",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Northwestern University",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator/Linebackers Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024-Present Defensive Coordinator/Linebackers Coach Northwestern"
+   },
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018-23 Linebackers Coach Northwestern"
+   },
+   {
+    "org": "Green Bay Packers",
+    "level": "pro/semi-pro",
+    "role": "Defensive Quality Control Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017 Defensive Quality Control Coach Green Bay Packers"
+   },
+   {
+    "org": "University of Illinois",
+    "level": "NCAA D-I FBS",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016 Linebackers Coach Illinois"
+   },
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Linebackers Coach/Run Game Coordinator",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2014-15 Linebackers Coach/Run Game Coordinator Western Michigan"
+   },
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2012-13 Linebackers Coach Western Michigan"
+   },
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2011 Graduate Assistant Northwestern"
+   },
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "linebacker (player)",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2005,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "As a senior in 2005, he posted 156 tackles"
+   },
+   {
+    "org": "St. Louis Rams",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2008,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "drafted in the seventh round of the 2006 NFL Draft by the St. Louis Rams and played three seasons"
+   },
+   {
+    "org": "Florida Tuskers (UFL)",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "played two seasons in the United Football League for the Florida Tuskers"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS. 2018 news snippet says he was hired as safeties coach; career table says linebackers coach 2018-23. Playing start year derived from four seasons ending 2005."
+ },
+ {
+  "name": "Jerry Neuheisel",
+  "program_id": "ncaa-509",
+  "current_title": "Jerry Neuheisel",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/jerry-neuheisel",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "UCLA",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Coordinator (Quarterbacks)",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jerry Neuheisel joined Northwestern's staff as the new quarterbacks coach in January 2026."
+   },
+   {
+    "org": "UCLA",
+    "level": "NCAA D-I FBS",
+    "role": "Interim Offensive Coordinator / Assistant Head Coach / Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2025 Interim Offensive Coordinator / Assistant Head Coach / Tight Ends Coach UCLA"
+   },
+   {
+    "org": "UCLA",
+    "level": "NCAA D-I FBS",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024 Tight Ends Coach UCLA"
+   },
+   {
+    "org": "UCLA",
+    "level": "NCAA D-I FBS",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2021-23 Wide Receivers Coach UCLA"
+   },
+   {
+    "org": "UCLA",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018-20 Graduate Assistant UCLA"
+   },
+   {
+    "org": "Texas A&M University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Quality Control Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017 Offensive Quality Control Coach Texas A&M"
+   },
+   {
+    "org": "UCLA",
+    "level": "NCAA D-I FBS",
+    "role": "quarterback (player)",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "earned UCLA's Charles Pike Memorial Award as the most outstanding scout-team player on offense after the 2012 season"
+   },
+   {
+    "org": "Obic Seagulls (Japan X League)",
+    "level": "pro/semi-pro",
+    "role": "quarterback (player)",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "In 2016, he led the Obic Seagulls of the Japanese X League to the Japan X Bowl"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS."
+ },
+ {
+  "name": "Bob Bicknell",
+  "program_id": "ncaa-509",
+  "current_title": "Bob Bicknell",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/bob-bicknell",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Boston College",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Co-Offensive Coordinator (Tight Ends)",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Bob Bicknell joined Northwestern football's coaching staff as the team's Tight Ends Coach in January 2026."
+   },
+   {
+    "org": "Las Vegas Raiders",
+    "level": "pro/semi-pro",
+    "role": "Senior Offensive Assistant",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2025 Senior Offensive Assistant Las Vegas Raiders"
+   },
+   {
+    "org": "New England Patriots",
+    "level": "pro/semi-pro",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024 Tight Ends Coach New England Patriots"
+   },
+   {
+    "org": "New Orleans Saints",
+    "level": "pro/semi-pro",
+    "role": "Senior Offensive Assistant",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022-23 Senior Offensive Assistant New Orleans Saints"
+   },
+   {
+    "org": "Cincinnati Bengals",
+    "level": "pro/semi-pro",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018-20 Wide Receivers Coach Cincinnati Bengals"
+   },
+   {
+    "org": "Baylor University",
+    "level": "NCAA D-I FBS",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017 Wide Receivers Coach Baylor"
+   },
+   {
+    "org": "San Francisco 49ers",
+    "level": "pro/semi-pro",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016 Wide Receivers Coach San Francisco 49ers"
+   },
+   {
+    "org": "Philadelphia Eagles",
+    "level": "pro/semi-pro",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2013-15 Wide Receivers Coach Philadelphia Eagles"
+   },
+   {
+    "org": "Buffalo Bills",
+    "level": "pro/semi-pro",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2012 Wide Receivers Coach Buffalo Bills"
+   },
+   {
+    "org": "Buffalo Bills",
+    "level": "pro/semi-pro",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2010-11 Tight Ends Coach Buffalo Bills"
+   },
+   {
+    "org": "Kansas City Chiefs",
+    "level": "pro/semi-pro",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2009 Tight Ends Coach Kansas City Chiefs"
+   },
+   {
+    "org": "Kansas City Chiefs",
+    "level": "pro/semi-pro",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2008 Offensive Line Coach Kansas City Chiefs"
+   },
+   {
+    "org": "Kansas City Chiefs",
+    "level": "pro/semi-pro",
+    "role": "Assistant Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2007 Assistant Offensive Line Coach Kansas City Chiefs"
+   },
+   {
+    "org": "Temple University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2006 Offensive Line Coach Temple"
+   },
+   {
+    "org": "Cologne Centurions (NFL Europe)",
+    "level": "pro/semi-pro",
+    "role": "Offensive Coordinator / Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2004-05 Offensive Coordinator / Offensive Line Coach Cologne Centurions"
+   },
+   {
+    "org": "Berlin Thunder (NFL Europe)",
+    "level": "pro/semi-pro",
+    "role": "Offensive Coordinator / Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2001-03 Offensive Coordinator / Offensive Line Coach Berlin Thunder"
+   },
+   {
+    "org": "Berlin Thunder (NFL Europe)",
+    "level": "pro/semi-pro",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2000 Offensive Line Coach Berlin Thunder"
+   },
+   {
+    "org": "Frankfurt Galaxy (NFL Europe)",
+    "level": "pro/semi-pro",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1999 Offensive Line Coach Frankfurt Galaxy"
+   },
+   {
+    "org": "Frankfurt Galaxy (NFL Europe)",
+    "level": "pro/semi-pro",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 1998,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1998 Defensive Line Coach Frankfurt Galaxy"
+   },
+   {
+    "org": "Boston University",
+    "level": "NCAA D-I FCS",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1995-97 Linebackers Coach Boston University"
+   },
+   {
+    "org": "Boston University",
+    "level": "NCAA D-I FCS",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1994,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1994 Running Backs Coach Boston University"
+   },
+   {
+    "org": "Boston University",
+    "level": "NCAA D-I FCS",
+    "role": "Safeties Coach",
+    "sport": "football",
+    "start_year": 1993,
+    "end_year": 1993,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1993 Safeties Coach Boston University"
+   },
+   {
+    "org": "Boston College",
+    "level": "NCAA D-I FBS",
+    "role": "tight end (player)",
+    "sport": "football",
+    "start_year": 1989,
+    "end_year": 1991,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Bicknell was a letterwinner at Boston College from 1989–91, playing tight end"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS. Narrative says he joined Frankfurt in 1998 as offensive line coach; career table lists 1998 as Defensive Line Coach."
+ },
+ {
+  "name": "Paul Creighton",
+  "program_id": "ncaa-509",
+  "current_title": "Paul Creighton",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/paul-creighton",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Colorado",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Special Teams Coordinator (also Tight Ends Coach)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Paul Creighton joined Northwestern's staff ahead of the 2024 season."
+   },
+   {
+    "org": "University of Washington",
+    "level": "NCAA D-I FBS",
+    "role": "Special Teams Quality Control Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "worked the 2022 and 2023 seasons at Washington as a special teams quality control coach"
+   },
+   {
+    "org": "Fresno State University",
+    "level": "NCAA D-I FBS",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was the tight ends coach at Fresno State during the 2020 and 2021 seasons"
+   },
+   {
+    "org": "University of California, Davis",
+    "level": "NCAA D-I FCS",
+    "role": "Tight Ends Coach / Recruiting Coordinator / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent the previous six years as tight ends coach at UC Davis from 2014-19"
+   },
+   {
+    "org": "Colorado State University-Pueblo",
+    "level": "NCAA D-II",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "coached at Colorado State University-Pueblo for three seasons (2011-13) as defensive line coach"
+   },
+   {
+    "org": "University of Colorado",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Graduate Assistant",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He returned to Colorado in 2009, where he was a defensive graduate assistant for two seasons"
+   },
+   {
+    "org": "Auburn University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant Strength and Conditioning Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "first post-graduation move was to Auburn where he served two years as graduate assistant strength and conditioning coach"
+   },
+   {
+    "org": "University of Colorado",
+    "level": "NCAA D-I FBS",
+    "role": "fullback/tight end (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "walked on at Colorado, playing fullback and tight end"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS."
+ },
+ {
+  "name": "Aristotle Thompson",
+  "program_id": "ncaa-509",
+  "current_title": "Aristotle Thompson",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/aristotle-thompson",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Boise State University",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Head Coach / Running Backs Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "enters his second season as Northwestern’s running backs coach in 2026"
+   },
+   {
+    "org": "University of California, Berkeley",
+    "level": "NCAA D-I FBS",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spending the past five seasons coaching running backs at Cal"
+   },
+   {
+    "org": "Cal Poly",
+    "level": "NCAA D-I FCS",
+    "role": "Running Backs Coach and Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent 11 seasons (2009-19) at Cal Poly as the running backs coach and recruiting coordinator"
+   },
+   {
+    "org": "Boise State University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Football Operations",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "assistant director of football operations (2007-08)"
+   },
+   {
+    "org": "Boise State University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Strength and Conditioning Coach",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2001,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "an assistant strength and conditioning coach (2001)"
+   },
+   {
+    "org": "Eastern Oregon University",
+    "level": "NAIA",
+    "role": "unspecified coaching role",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "along with stops at Eastern Oregon, Grant High School (Oregon), and Nampa High School (Idaho)"
+   },
+   {
+    "org": "Grant High School (Oregon)",
+    "level": "high school",
+    "role": "unspecified coaching role",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "along with stops at Eastern Oregon, Grant High School (Oregon), and Nampa High School (Idaho)"
+   },
+   {
+    "org": "Nampa High School (Idaho)",
+    "level": "high school",
+    "role": "unspecified coaching role",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "along with stops at Eastern Oregon, Grant High School (Oregon), and Nampa High School (Idaho)"
+   },
+   {
+    "org": "Boise State University",
+    "level": "NCAA D-I FBS",
+    "role": "running back (player)",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 2000,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Thompson was a four-year letterwinner at Boise State (1997-2000)"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS. Cal years derived from 'past five seasons' before arriving in 2025."
+ },
+ {
+  "name": "LaMarcus Hicks",
+  "program_id": "ncaa-509",
+  "current_title": "LaMarcus Hicks",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/lamarcus-hicks",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Iowa State University",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hicks will take on the role of defensive backs coach after coaching cornerbacks from 2023-25."
+   },
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Cornerbacks Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hicks will take on the role of defensive backs coach after coaching cornerbacks from 2023-25."
+   },
+   {
+    "org": "Utah State University",
+    "level": "NCAA D-I FBS",
+    "role": "Cornerbacks Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spending the 2022 season in the same role at Utah State"
+   },
+   {
+    "org": "Eastern Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Cornerbacks Coach / Defensive Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Hicks spent two seasons as the cornerbacks coach at Eastern Michigan"
+   },
+   {
+    "org": "Bowling Green State University",
+    "level": "NCAA D-I FBS",
+    "role": "Secondary Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent the previous two years as the secondary coach at Bowling Green (2018-19)"
+   },
+   {
+    "org": "Jackson State University",
+    "level": "NCAA D-I FCS",
+    "role": "Safeties Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hicks spent two years (2016-17) at Jackson State as the safeties coach"
+   },
+   {
+    "org": "University of North Texas",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2014-15, Hicks worked as defensive backs coach at North Texas"
+   },
+   {
+    "org": "Concordia University (Mich.)",
+    "level": "NAIA",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hicks worked the 2013 season as the defensive backs coach at Concordia (Mich.)"
+   },
+   {
+    "org": "Truman High School (Taylor, Mich.)",
+    "level": "high school",
+    "role": "Defensive Coordinator and Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "two seasons (2011-12) at Truman High School in Taylor, Michigan, as the defensive coordinator and defensive backs coach"
+   },
+   {
+    "org": "Truman High School (Taylor, Mich.)",
+    "level": "high school",
+    "role": "Head Track Coach",
+    "sport": "track and field",
+    "start_year": 2011,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "While at Truman, he also served as the school's head track coach."
+   },
+   {
+    "org": "Rhodes College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hicks began his coaching career in 2010 at Rhodes College (Tenn.) as the wide receivers coach."
+   },
+   {
+    "org": "Detroit Lions",
+    "level": "pro/semi-pro",
+    "role": "defensive back (player)",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2008,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "spent two seasons as a defensive back for the Detroit Lions, appearing in 12 games"
+   },
+   {
+    "org": "Iowa State University",
+    "level": "NCAA D-I FBS",
+    "role": "safety (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "spent his collegiate career at Iowa State as a safety"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS."
+ },
+ {
+  "name": "Tim Drevno",
+  "program_id": "ncaa-509",
+  "current_title": "Tim Drevno",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/tim-drevno-1",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Cal State Fullerton",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Northwestern Football coaching staff as the team's offensive line coach in January of 2026"
+   },
+   {
+    "org": "University of Texas",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Consultant",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2025 Offensive Consultant Texas"
+   },
+   {
+    "org": "Ohio State University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Quality Control",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024 Offensive Quality Control Ohio State"
+   },
+   {
+    "org": "UCLA",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022-23 Offensive Line UCLA"
+   },
+   {
+    "org": "UCLA",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Assistant",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2021 Offensive Assistant UCLA"
+   },
+   {
+    "org": "University of Southern California",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line Coach / Run Game Coordinator / Pass Protection Coordinator",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2019-20 Offensive Line Coach / Run Game Coordinator / Pass Protection Coordinator USC"
+   },
+   {
+    "org": "University of Southern California",
+    "level": "NCAA D-I FBS",
+    "role": "Running Backs Coach / Run Game Coordinator / Pass Protection Coordinator",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018 Running Backs Coach / Run Game Coordinator / Pass Protection Coordinator USC"
+   },
+   {
+    "org": "University of Michigan",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Coordinator / Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2015-17 Offensive Coordinator / Offensive Line Coach Michigan"
+   },
+   {
+    "org": "University of Southern California",
+    "level": "NCAA D-I FBS",
+    "role": "Run Game Coordinator / Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2014 Run Game Coordinator / Offensive Line Coach USC"
+   },
+   {
+    "org": "San Francisco 49ers",
+    "level": "pro/semi-pro",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2011-13 Offensive Line Coach San Francisco 49ers"
+   },
+   {
+    "org": "Stanford University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2009-10 Offensive Line Coach Stanford"
+   },
+   {
+    "org": "Stanford University",
+    "level": "NCAA D-I FBS",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2007-08 Tight Ends Coach Stanford"
+   },
+   {
+    "org": "University of San Diego",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Coordinator / Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2003-06 Offensive Coordinator / Offensive Line Coach San Diego"
+   },
+   {
+    "org": "University of Idaho",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2000-02 Offensive Line Coach Idaho"
+   },
+   {
+    "org": "San Jose State University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1999 Offensive Line Coach San Jose State"
+   },
+   {
+    "org": "UNLV",
+    "level": "NCAA D-I FBS",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 1998,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1998 Running Backs Coach UNLV"
+   },
+   {
+    "org": "Montana State University",
+    "level": "NCAA D-I FCS",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": 1993,
+    "end_year": 1995,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Montana State (tight ends, 1993-95, and running backs, 1996, 1997)"
+   },
+   {
+    "org": "Montana State University",
+    "level": "NCAA D-I FCS",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Montana State (tight ends, 1993-95, and running backs, 1996, 1997)"
+   },
+   {
+    "org": "Cal State Fullerton",
+    "level": "unknown",
+    "role": "Student Assistant",
+    "sport": "football",
+    "start_year": 1991,
+    "end_year": 1992,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "as a student assistant at Cal State Fullerton, his alma mater, in 1991 and 1992"
+   },
+   {
+    "org": "El Camino College",
+    "level": "NJCAA/JUCO",
+    "role": "offensive lineman (player)",
+    "sport": "football",
+    "start_year": 1987,
+    "end_year": 1988,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "as an offensive lineman for two years (1987, 1988) at El Camino Junior College"
+   },
+   {
+    "org": "Cal State Fullerton",
+    "level": "unknown",
+    "role": "offensive lineman (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 1991,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "started on the Titan offensive line for two seasons (1990, 1991)"
+   },
+   {
+    "org": "South Torrance High School",
+    "level": "high school",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "after being an all-league player at South Torrance (Calif.) HS"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS. Career table truncated after 1998 in bundle."
+ },
+ {
+  "name": "Ross Kolodziej",
+  "program_id": "ncaa-509",
+  "current_title": "Ross Kolodziej",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/ross-kolodziej",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Wisconsin",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ross Kolodziej joined the Northwestern football coaching staff as the defensive line coach in January 2026."
+   },
+   {
+    "org": "Stanford University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023-25 Defensive Line Coach Stanford"
+   },
+   {
+    "org": "University of Wisconsin",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2021-22 Defensive Line Coach Wisconsin"
+   },
+   {
+    "org": "University of Wisconsin",
+    "level": "NCAA D-I FBS",
+    "role": "Head Strength & Conditioning Coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2015-20 Head Strength & Conditioning Coach Wisconsin"
+   },
+   {
+    "org": "University of Pittsburgh",
+    "level": "NCAA D-I FBS",
+    "role": "Head Strength & Conditioning Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2014 Head Strength & Conditioning Coach Pittsburgh"
+   },
+   {
+    "org": "University of Pittsburgh",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Strength & Conditioning Coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2013 Assistant Strength & Conditioning Coach Pittsburgh"
+   },
+   {
+    "org": "University of Wisconsin",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2012 Graduate Assistant Wisconsin"
+   },
+   {
+    "org": "University of Wisconsin",
+    "level": "NCAA D-I FBS",
+    "role": "Strength and Conditioning Intern",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent the 2009 offseason as a strength and conditioning intern at Wisconsin"
+   },
+   {
+    "org": "Las Vegas Locomotives (UFL)",
+    "level": "pro/semi-pro",
+    "role": "defensive lineman (player)",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2011,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "three seasons in the United Football League from 2009-11"
+   },
+   {
+    "org": "New York Giants",
+    "level": "pro/semi-pro",
+    "role": "defensive lineman (player)",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Selected by the New York Giants in the seventh round of the 2001 NFL Draft"
+   },
+   {
+    "org": "Minnesota Vikings",
+    "level": "pro/semi-pro",
+    "role": "defensive lineman (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "played for the Giants, Vikings, 49ers and Cardinals during his seven-year NFL career"
+   },
+   {
+    "org": "San Francisco 49ers",
+    "level": "pro/semi-pro",
+    "role": "defensive lineman (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "played for the Giants, Vikings, 49ers and Cardinals during his seven-year NFL career"
+   },
+   {
+    "org": "Arizona Cardinals",
+    "level": "pro/semi-pro",
+    "role": "defensive lineman (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "While with Arizona, he started 14 games during the 2005 season"
+   },
+   {
+    "org": "University of Wisconsin",
+    "level": "NCAA D-I FBS",
+    "role": "defensive lineman (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2000,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "a 45-game starter on the defensive line at Wisconsin"
+   },
+   {
+    "org": "University of Wisconsin",
+    "level": "NCAA D-I FBS",
+    "role": "shot put (athlete)",
+    "sport": "track and field",
+    "start_year": 2000,
+    "end_year": 2001,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Big Ten championship teams in indoor and outdoor track and field in 2000 and 2001, competing in shot put"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS. Wisconsin playing end year inferred from 2001 draft and Rose Bowl after 2000 season."
+ },
+ {
+  "name": "Armon Binns",
+  "program_id": "ncaa-509",
+  "current_title": "Armon Binns",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/armon-binns",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Cincinnati",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "enters his fourth season as Northwestern’s wide receivers coach in 2026"
+   },
+   {
+    "org": "Youngstown State University",
+    "level": "NCAA D-I FCS",
+    "role": "coach (wide receivers)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "During his time in Youngstown, he coached Bryce Oliver"
+   },
+   {
+    "org": "University of Cincinnati",
+    "level": "NCAA D-I FBS",
+    "role": "Quality Control Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Binns worked at his alma mater the Cincinnati as a Quality Control Coach during the 2021 and 2020 seasons."
+   },
+   {
+    "org": "Hampton University",
+    "level": "NCAA D-I FCS",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Binns was the wide receivers coach at Hampton in 2019"
+   },
+   {
+    "org": "University of Notre Dame",
+    "level": "NCAA D-I FBS",
+    "role": "Senior Offensive Analyst",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Binns was the senior offensive analyst at the Notre Dame in 2018"
+   },
+   {
+    "org": "Jacksonville Jaguars",
+    "level": "pro/semi-pro",
+    "role": "wide receiver (player)",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He signed with the Jacksonville Jaguars as an undrafted free agent in 2011"
+   },
+   {
+    "org": "Cincinnati Bengals",
+    "level": "pro/semi-pro",
+    "role": "wide receiver (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "also played for the Cincinnati Bengals, Miami Dolphins, and Kansas City Chiefs"
+   },
+   {
+    "org": "Miami Dolphins",
+    "level": "pro/semi-pro",
+    "role": "wide receiver (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "also played for the Cincinnati Bengals, Miami Dolphins, and Kansas City Chiefs"
+   },
+   {
+    "org": "Kansas City Chiefs",
+    "level": "pro/semi-pro",
+    "role": "wide receiver (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "also played for the Cincinnati Bengals, Miami Dolphins, and Kansas City Chiefs"
+   },
+   {
+    "org": "University of Cincinnati",
+    "level": "NCAA D-I FBS",
+    "role": "wide receiver (player)",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2010,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Binns was a standout wide receiver at Cincinnati from 2007-2010."
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS. NFL playing career overall 2011-2015. Youngstown State years not stated."
+ },
+ {
+  "name": "Drew Gray",
+  "program_id": "ncaa-509",
+  "current_title": "Drew Gray",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/drew-gray",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of South Dakota",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Safeties Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Gray will take on the role of safeties coach after two years as the Wildcats’ nickels coach."
+   },
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Nickels Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Drew Gray enters his third season at Northwestern in 2026."
+   },
+   {
+    "org": "Samford University",
+    "level": "NCAA D-I FCS",
+    "role": "Cornerbacks Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "two impactful seasons as a full-time assistant at Samford, where he served as the cornerbacks coach"
+   },
+   {
+    "org": "Samford University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Quality Control Coach / Defensive Backs Assistant",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In the fall of 2021, he assisted with the defensive backs"
+   },
+   {
+    "org": "University of Sioux Falls",
+    "level": "NCAA D-II",
+    "role": "Defensive Ends Coach / Assistant Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent the 2019 season at Sioux Falls, where he coached defensive ends"
+   },
+   {
+    "org": "University of South Dakota",
+    "level": "NCAA D-I FCS",
+    "role": "player (team captain)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Gray played at South Dakota, where he was a team captain"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS."
+ },
+ {
+  "name": "Ryan Olson",
+  "program_id": "ncaa-509",
+  "current_title": "Ryan Olson",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/ryan-olson-1",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Wisconsin-Whitewater",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Run Game Specialist/Offensive Assistant",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ryan Olson joined the Northwestern coaching staff in January of 2025"
+   },
+   {
+    "org": "South Dakota State University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Coordinator and Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "As the offensive coordinator and offensive line coach at SDSU in the fall of 2024"
+   },
+   {
+    "org": "South Dakota State University",
+    "level": "NCAA D-I FCS",
+    "role": "Run Game Coordinator and Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Olson served as run game coordinator and offensive line coach for the 2022 and 2023 Seasons."
+   },
+   {
+    "org": "South Dakota State University",
+    "level": "NCAA D-I FCS",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "During his first two seasons with the Jackrabbits, Olson coached the team's tight ends."
+   },
+   {
+    "org": "Bemidji State University",
+    "level": "NCAA D-II",
+    "role": "Co-Offensive Coordinator and Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "co-offensive coordinator and offensive line coach at Bemidji State (Minn.). Over three seasons (2017-19)"
+   },
+   {
+    "org": "Missouri Western State University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "began his collegiate coaching career in 2013 as a graduate assistant at Missouri Western State"
+   },
+   {
+    "org": "Iowa State University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "graduate assistant roles at Iowa State (2015) and Buffalo (2016)"
+   },
+   {
+    "org": "University at Buffalo",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "graduate assistant roles at Iowa State (2015) and Buffalo (2016)"
+   },
+   {
+    "org": "University of Wisconsin-Whitewater",
+    "level": "NCAA D-III",
+    "role": "right tackle (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Olson was an all-conference selection at right tackle for NCAA Division III powerhouse Wisconsin-Whitewater"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS. Played on UW-Whitewater national title teams 2009-2011."
+ },
+ {
+  "name": "Fred Wyatt",
+  "program_id": "ncaa-509",
+  "current_title": "Fred Wyatt",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/fred-wyatt",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Northwestern University",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Line Specialist",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Fred Wyatt joined the Northwestern football coaching staff as the Defensive Line Specialist in February 2026."
+   },
+   {
+    "org": "U.S. Air Force Academy",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Line Assistant",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as a defensive line assistant with the Air Force Academy in 2025"
+   },
+   {
+    "org": "University of Southern Mississippi",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He made the jump to the FBS level in 2024 with Southern Miss"
+   },
+   {
+    "org": "Eastern Illinois University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent one season as the defensive line coach at Eastern Illinois in 2023"
+   },
+   {
+    "org": "Missouri Western State University",
+    "level": "NCAA D-II",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In 2021, Wyatt joined the Missouri Western staff as the team's defensive line coach."
+   },
+   {
+    "org": "Kansas State University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant (defensive backs)",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Wyatt joined the Kansas State staff as a graduate assistant coach"
+   },
+   {
+    "org": "Tainai Deers (Japan)",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Wyatt also played professional football with Japan's Tainai Deers in 2019."
+   },
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive lineman (player)",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2018,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "A defensive lineman for the Wildcats from 2014 to 2018"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS. Kansas State years derived (two seasons incl. 2019 Liberty Bowl, before 2021 Missouri Western)."
+ },
+ {
+  "name": "Jeff Copp",
+  "program_id": "ncaa-509",
+  "current_title": "Jeff Copp",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/jeff-copp",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Boise State University",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Senior Defensive Assistant/Nickels Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "his first as a senior defensive assistant/nickels coach"
+   },
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Analyst",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Copp came to Northwestern in August 2024"
+   },
+   {
+    "org": "Eastern Washington University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "promoted to defensive coordinator in 2022"
+   },
+   {
+    "org": "Eastern Washington University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Tackles Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "two years on staff coaching the defensive tackles, beginning with the abbreviated 2020-21 spring season"
+   },
+   {
+    "org": "Florida International University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Copp took over the linebackers in addition to his Defensive Coordinator duties in 2019."
+   },
+   {
+    "org": "Florida International University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "The 2017 campaign saw Copp's defensive backs help the Panther defense"
+   },
+   {
+    "org": "Northern Arizona University",
+    "level": "NCAA D-I FCS",
+    "role": "Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Copp spent one season (2016) at Northern Arizona as the Lumberjacks’ special teams coordinator"
+   },
+   {
+    "org": "University of California, Davis",
+    "level": "NCAA D-I FCS",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Copp coached the linebackers for three seasons from 2013-15."
+   },
+   {
+    "org": "University of California, Davis",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Backs / Special Teams Coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "coaching the Aggies' defensive backfield and special teams from 2011-12"
+   },
+   {
+    "org": "University of California, Davis",
+    "level": "NCAA D-I FCS",
+    "role": "Safeties Coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Copp joined the UC Davis football program as a safeties coach in 2009"
+   },
+   {
+    "org": "Utah State University",
+    "level": "NCAA D-I FBS",
+    "role": "Safeties and Special Teams Coach",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spent the previous four seasons as a safeties and special teams coach at Utah State"
+   },
+   {
+    "org": "Idaho State University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Ends Coach",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as a defensive ends coach at Idaho State in 2004"
+   },
+   {
+    "org": "Arizona State University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "as a graduate assistant at Arizona State from 2001 to 2003"
+   },
+   {
+    "org": "Boise State University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive end (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2000,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "played collegiately at Boise State, where he was named All-Big West as a defensive end"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS. Bio text places FIU tenure (2017-19) though the FIU arrival year isn't stated; EWU DC end year inferred from move to NU in 2024."
+ },
+ {
+  "name": "D.J. Vokolek",
+  "program_id": "ncaa-509",
+  "current_title": "D.J. Vokolek",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/dj-vokolek",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Nebraska at Kearney",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Defensive Line Coach (Defensive Ends)",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "later moved into an assistant defensive line coach role, primarily working with defense ends, ahead of the 2025 campaign"
+   },
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Assistant",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "named a defensive assistant coach at Northwestern by Head Coach David Braun on Aug. 11, 2023"
+   },
+   {
+    "org": "Southern Illinois University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023 Offseason: Southern Illinois, Defensive Coordinator"
+   },
+   {
+    "org": "University of Nebraska",
+    "level": "NCAA D-I FBS",
+    "role": "Senior Defensive Quality Control",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022: Nebraska, Senior Defensive Quality Control"
+   },
+   {
+    "org": "University of Northern Iowa",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Head Coach/Linebackers",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017-21: Northern Iowa, Assistant Head Coach/Linebackers"
+   },
+   {
+    "org": "University at Buffalo",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Head Coach/Defensive Backs",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2015: Buffalo, Assistant Head Coach/Defensive Backs"
+   },
+   {
+    "org": "Missouri State University",
+    "level": "NCAA D-I FCS",
+    "role": "Associate Head Coach/Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2006-14: Missouri State, Associate Head Coach/Defensive Coordinator"
+   },
+   {
+    "org": "University of Northern Iowa",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Head Coach/Defensive Coordinator/Linebackers",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2004-2005: Northern Iowa, Assistant Head Coach/Defensive Coordinator/Linebackers"
+   },
+   {
+    "org": "University of Northern Iowa",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Head Coach/Linebackers",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2003: Northern Iowa, Assistant Head Coach/Linebackers"
+   },
+   {
+    "org": "University of Nebraska Omaha",
+    "level": "NCAA D-II",
+    "role": "Defensive Coordinator/Linebackers",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2000-02: Nebraska-Omaha, Defensive Coordinator/Linebackers"
+   },
+   {
+    "org": "University of Nebraska Omaha",
+    "level": "NCAA D-II",
+    "role": "Linebackers/Academic Coordinator",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1997-99: Nebraska-Omaha, Linebackers/Academic Coordinator"
+   },
+   {
+    "org": "Wayne State College (Neb.)",
+    "level": "NCAA D-II",
+    "role": "Defensive Line/Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 1996,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1996: Wayne State (Neb.), Defensive Line/Recruiting Coordinator"
+   },
+   {
+    "org": "University of Nebraska Omaha",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant/Defensive Line",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1995,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1995: Nebraska-Omaha, Graduate Assistant/Defensive Line"
+   },
+   {
+    "org": "University of Nebraska Omaha",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant/Linebackers",
+    "sport": "football",
+    "start_year": 1993,
+    "end_year": 1994,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1993-94: Nebraska-Omaha, Graduate Assistant/Linebackers"
+   },
+   {
+    "org": "University of Nebraska at Kearney",
+    "level": "NCAA D-II",
+    "role": "linebacker (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "three-time NCAA Division II All-Nebraska selection as a linebacker at Nebraska-Kearney"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS."
+ },
+ {
+  "name": "Jacob White",
+  "program_id": "ncaa-509",
+  "current_title": "Jacob White",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/jacob-white",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Ball State University",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Linebackers Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Jacob White enters his third season on the Northwestern staff as the assistant linebackers coach in 2026."
+   },
+   {
+    "org": "Ball State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Graduate Assistant",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "working as a defensive graduate assistant at Ball State during the 2023 season"
+   },
+   {
+    "org": "Butler University",
+    "level": "NCAA D-I FCS",
+    "role": "Secondary Assistant; Safeties and Outside Linebackers",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he coached at Butler from 2021 to 2023, first as a secondary assistant"
+   },
+   {
+    "org": "Hinsdale Central High School (Ill.)",
+    "level": "high school",
+    "role": "assistant coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "White began his coaching journey in 2020 at Hinsdale Central High School (Ill.)"
+   },
+   {
+    "org": "Ball State University",
+    "level": "NCAA D-I FBS",
+    "role": "linebacker (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2019,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A former First Team All-MAC linebacker and three-time team captain at Ball State"
+   },
+   {
+    "org": "Hinsdale Central High School (Ill.)",
+    "level": "high school",
+    "role": "player (team captain)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "he was a two-time all-conference player and team captain at Hinsdale Central"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS. Butler 2021-2023 overlaps Ball State GA 2023 as stated."
+ },
+ {
+  "name": "Zach Martin",
+  "program_id": "ncaa-509",
+  "current_title": "Zach Martin",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/zach-martin",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Northwest Missouri State University",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Tight Ends & Running Backs Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2026, he enters a role as Assistant Tight Ends & Running Backs Coach"
+   },
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Zach Martin joined the staff during the winter of 2024."
+   },
+   {
+    "org": "Northwest Missouri State University",
+    "level": "NCAA D-II",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He served as wide receivers coach from 2021 to 2023."
+   },
+   {
+    "org": "Northwest Missouri State University",
+    "level": "NCAA D-II",
+    "role": "Part-time Assistant",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was promoted to a part-time assistant in 2020"
+   },
+   {
+    "org": "Northwest Missouri State University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant (running backs; wide receivers)",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "working with running backs in 2018 and wide receivers in 2019"
+   },
+   {
+    "org": "Northwest Missouri State University",
+    "level": "NCAA D-II",
+    "role": "quarterback (player)",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A former Bearcat quarterback, Martin was an All-MIAA Honorable Mention selection in 2017"
+   },
+   {
+    "org": "Iowa Western Community College",
+    "level": "NJCAA/JUCO",
+    "role": "quarterback (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He began his collegiate playing career at Iowa Western Community College"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS."
+ },
+ {
+  "name": "Daniel Segal",
+  "program_id": "ncaa-509",
+  "current_title": "Daniel Segal",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/daniel-segal",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Miami University (Ohio)",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Senior Offensive Analyst",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Daniel Segal joined Northwestern's staff as a Senior Offensive Assistant in February 2026."
+   },
+   {
+    "org": "UCLA",
+    "level": "NCAA D-I FBS",
+    "role": "Senior Offensive Analyst / Interim Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was elevated to a senior offensive analyst in 2024"
+   },
+   {
+    "org": "UCLA",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Analyst",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "named an offensive analyst on Chip Kelly’s staff ahead of the 2022 season"
+   },
+   {
+    "org": "New York Giants",
+    "level": "pro/semi-pro",
+    "role": "Pro Personnel Intern",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "pro personnel intern with the New York Giants from August 2015 to February 2017"
+   },
+   {
+    "org": "University of Washington",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Assistant",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the University of Washington football staff as an offensive assistant in 2017"
+   },
+   {
+    "org": "University of Washington",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Graduate Assistant",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Segal served in that capacity from 2019 to 2022"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS. Washington GA dates (2018 elevation, 2019-2022 service) overlap UCLA 2022 as stated in bio."
+ },
+ {
+  "name": "Maurice Fleming",
+  "program_id": "ncaa-509",
+  "current_title": "Maurice Fleming",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/maurice-fleming",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Northwestern football staff as an assistant defensive backs coach in Feburary 2026"
+   },
+   {
+    "org": "Eastern Illinois University",
+    "level": "NCAA D-I FCS",
+    "role": "Cornerbacks Coach / Defensive Pass Game Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Fleming was hired onto Chris Wilkerson’s staff in 2023"
+   },
+   {
+    "org": "University of Houston",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Graduate Assistant",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he worked as a defensive graduate assistant at the University of Houston in 2022"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "defensive back (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Fleming began his collegiate playing career at Iowa"
+   },
+   {
+    "org": "West Virginia University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive back (player)",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He spent his final season at West Virginia"
+   },
+   {
+    "org": "Tampa Bay Buccaneers",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "In 2017, Fleming signed with the Tampa Bay Buccaneers as an undrafted free agent."
+   },
+   {
+    "org": "Ottawa Redblacks (CFL)",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Fleming signed with the Ottawa Redblacks of the CFL in 2019"
+   },
+   {
+    "org": "Louisville Xtreme (IFL)",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "indoor football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "played for the Louisville Xtreme of the Indoor Football League in 2021"
+   },
+   {
+    "org": "Curie Metropolitan High School",
+    "level": "high school",
+    "role": "quarterback/defensive back (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2010,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Curie Metropolitan High School, where he played quarterback and defensive back"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS."
+ },
+ {
+  "name": "Joe Montag",
+  "program_id": "ncaa-509",
+  "current_title": "Joe Montag",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/joe-montag",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Bridgewater College (Va.)",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Assistant",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Joe Montag joined Northwestern’s staff as a defensive assistant in July 2025."
+   },
+   {
+    "org": "Stanford University",
+    "level": "NCAA D-I FBS",
+    "role": "Senior Defensive Analyst",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as a Senior Defensive Analyst at Stanford during the 2024 season"
+   },
+   {
+    "org": "Morehead State University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Before that, he was the defensive coordinator at Morehead State."
+   },
+   {
+    "org": "University of Louisiana at Lafayette",
+    "level": "NCAA D-I FBS",
+    "role": "Quality Control Coach (linebackers)",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent the 2022 and 2023 seasons at Louisiana as a quality control coach for linebackers"
+   },
+   {
+    "org": "Alderson Broaddus University",
+    "level": "NCAA D-II",
+    "role": "Defensive Coordinator and Linebackers Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "defensive coordinator and linebackers coach at Alderson Broaddus (W.Va.) during the 2020 and 2021 seasons"
+   },
+   {
+    "org": "University of New Mexico",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "graduate assistant roles at New Mexico (2019), Houston (2018), and Purdue (2016–17)"
+   },
+   {
+    "org": "University of Houston",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "graduate assistant roles at New Mexico (2019), Houston (2018), and Purdue (2016–17)"
+   },
+   {
+    "org": "Purdue University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "graduate assistant roles at New Mexico (2019), Houston (2018), and Purdue (2016–17)"
+   },
+   {
+    "org": "University of Miami",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Assistant (linebackers)",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "a defensive assistant with the linebackers at Miami (Fla.) in 2014 and 2015"
+   },
+   {
+    "org": "Bridgewater College",
+    "level": "NCAA D-III",
+    "role": "coaching staff",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "working with the coaching staff at his alma mater, Bridgewater (Va.), during the 2013 season"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS. Morehead State DC years not stated."
+ },
+ {
+  "name": "Joe Seymour",
+  "program_id": "ncaa-509",
+  "current_title": "Joe Seymour",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/joe-seymour",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of North Dakota",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Special Teams Assistant",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Joe Seymour enters his second season on the Northwestern staff in 2026"
+   },
+   {
+    "org": "Indiana State University",
+    "level": "NCAA D-I FCS",
+    "role": "Special Teams Coordinator and Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as a special teams coordinator and recruiting coordinator at Indiana State during 2024"
+   },
+   {
+    "org": "University of North Dakota",
+    "level": "NCAA D-I FCS",
+    "role": "Intern / Graduate Assistant (special teams and offense)",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he spent six seasons at North Dakota, working with both the special teams and offensive units"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS."
+ },
+ {
+  "name": "Paul Grattan",
+  "program_id": "ncaa-509",
+  "current_title": "Paul Grattan",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/paul-grattan",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "UCLA",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Paul Grattan joined the Northwestern football staff as an offensive assistant in February 2026."
+   },
+   {
+    "org": "Duquesne University",
+    "level": "NCAA D-I FCS",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Grattan was elevated to the Dukes running backs coach – a role in which he served for two seasons."
+   },
+   {
+    "org": "Duquesne University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Assistant",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "from Duquesne, where he was hired as an offensive assistant in 2023"
+   },
+   {
+    "org": "UCLA",
+    "level": "NCAA D-I FBS",
+    "role": "offensive lineman (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Grattan was a two-year starter on the UCLA offensive line"
+   },
+   {
+    "org": "Villanova University",
+    "level": "NCAA D-I FCS",
+    "role": "offensive lineman (player)",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2019,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Grattan began his college career at Villanova in 2016. He started all but one game from 2017 to 2019."
+   },
+   {
+    "org": "Seattle Sea Dragons (XFL)",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "signing with the XFL’s Seattle Sea Dragons for the 2023 season"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS. Attended Seattle Seahawks rookie camp."
+ },
+ {
+  "name": "Christian Sarkisian",
+  "program_id": "ncaa-509",
+  "current_title": "Christian Sarkisian",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/christian-sarkisian",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Miami University",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "General Manager",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Christian Sarkisian joined Northwestern Athletics as General Manager in May 2025."
+   },
+   {
+    "org": "Cincinnati Bengals",
+    "level": "pro/semi-pro",
+    "role": "Scout (personnel department)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "returned to Northwestern after nearly seven years with the Cincinnati Bengals"
+   },
+   {
+    "org": "National Football Scouting/National Invitational Camp",
+    "level": "other",
+    "role": "Scouting Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Sarkisian was a Scouting Assistant with National Football Scouting/National Invitational Camp"
+   },
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Player Personnel and Recruiting Assistant",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Sarkisian worked at Northwestern as the Assistant Director of Player Personnel and Recruiting Assistant from 2015 to 2017."
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS. Also holds MA in Sports Administration from Northwestern."
+ },
+ {
+  "name": "Ean Deno",
+  "program_id": "ncaa-509",
+  "current_title": "Ean Deno",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/ean-deno",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Minnesota State University Moorhead",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Internal Relations/Assistant to the Head Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ahead of the 2025 season, he became Director of Internal Relations/Assistant to the Head Coach."
+   },
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Scouting",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ean Deno joined Northwestern Athletics in February 2024 as Director of Scouting"
+   },
+   {
+    "org": "North Dakota State University",
+    "level": "NCAA D-I FCS",
+    "role": "Director of Football Recruiting and Player Personnel",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "elevated to director of football recruiting and player personnel for the 2021-2023 seasons"
+   },
+   {
+    "org": "North Dakota State University",
+    "level": "NCAA D-I FCS",
+    "role": "Recruiting and Operations Assistant",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "as a recruiting and operations assistant in 2019"
+   },
+   {
+    "org": "Minnesota State University Moorhead",
+    "level": "NCAA D-II",
+    "role": "Director of Football Operations",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he was the director of football operations in 2018"
+   },
+   {
+    "org": "Minnesota State University Moorhead",
+    "level": "NCAA D-II",
+    "role": "Assistant Director of Football Operations",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "assistant director of football operations in 2017"
+   },
+   {
+    "org": "Minnesota State University Moorhead",
+    "level": "NCAA D-II",
+    "role": "Student Coach (offensive line)",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he transitioned into a student coaching role with the Dragons offensive line in 2016"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS."
+ },
+ {
+  "name": "Jim Meussling",
+  "program_id": "ncaa-509",
+  "current_title": "Jim Meussling",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/jim-meussling",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Aurora University",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Football Operations (joined as Assistant Director)",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jim Meussling joined Northwestern’s staff during the 2022 season as the Assistant Director of Football Operations."
+   },
+   {
+    "org": "Western Kentucky University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Football Operations",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Director of Football Operations at Western Kentucky in 2022"
+   },
+   {
+    "org": "Eastern Illinois University",
+    "level": "NCAA D-I FCS",
+    "role": "Football Operations Assistant",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Football Operations Assistant at Eastern Illinois from 2020 to 2022"
+   },
+   {
+    "org": "Aurora University",
+    "level": "NCAA D-III",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "where he was also a member of the Spartan football team"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS."
+ },
+ {
+  "name": "Demetrius Fields",
+  "program_id": "ncaa-509",
+  "current_title": "Demetrius Fields",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/demetrius-fields",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Northwestern University",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Player Engagement",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Demetrius Fields was named Northwestern football's director of player engagement in August 2021."
+   },
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "wide receiver (player)",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2012,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "A former wide receiver at Northwestern from 2008-12"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS. Non-sports jobs: academic advisor at UT Arlington; College Advisor and Marketing Manager, Academic Success Program (Dallas)."
+ },
+ {
+  "name": "Luke Walerius",
+  "program_id": "ncaa-509",
+  "current_title": "Luke Walerius",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/luke-walerius",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Kentucky",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "General Manager of Roster Development & Retention",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Luke Walerius joined Northwestern in January 2024"
+   },
+   {
+    "org": "University of Memphis",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Recruiting",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Director of Recruiting at the University of Memphis in 2023"
+   },
+   {
+    "org": "University of North Texas",
+    "level": "NCAA D-I FBS",
+    "role": "Football Chief of Staff",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "promoted to Football Chief of Staff ahead of the 2019 season"
+   },
+   {
+    "org": "University of North Texas",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Recruiting",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Director of Recruiting beginning in 2018"
+   },
+   {
+    "org": "University of Kentucky",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant (recruiting)",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as a graduate assistant for two seasons (2016–17)"
+   },
+   {
+    "org": "University of Kentucky",
+    "level": "NCAA D-I FBS",
+    "role": "Student Recruiting Assistant",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Walerius began as a student recruiting assistant for three seasons (2013–15)"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS."
+ },
+ {
+  "name": "Alex Spanos",
+  "program_id": "ncaa-509",
+  "current_title": "Alex Spanos",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/alex-spanos",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Football Performance",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Director of Football Performance"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS. Bio contains no career text."
+ },
+ {
+  "name": "Rick Perry",
+  "program_id": "ncaa-509",
+  "current_title": "Rick Perry",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/rick-perry",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Missouri State University",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Football Performance",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Rick Perry serves as Northwestern’s Assistant Director of Football Sports Performance."
+   },
+   {
+    "org": "Central Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Strength and Conditioning",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He previously was the director of strength and conditioning at Central Michigan"
+   },
+   {
+    "org": "University of Notre Dame",
+    "level": "NCAA D-I FBS",
+    "role": "Strength and Conditioning Staff",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Perry was on the Notre Dame strength and conditioning staff from 2006-2009"
+   },
+   {
+    "org": "Missouri State University",
+    "level": "NCAA D-I FCS",
+    "role": "Head Strength and Conditioning Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he was the head strength and conditioning coach at Missouri State for seven years"
+   },
+   {
+    "org": "University of Kansas",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent two years as a graduate assistant at Kansas"
+   },
+   {
+    "org": "Buena Vista University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach and Strength and Conditioning Coach",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1994,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 1994, Perry was the defensive line coach and strength and conditioning coach at Buena Vista."
+   },
+   {
+    "org": "Idaho State University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Tackles Coach and Assistant Defensive Line Coach",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1995,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the defensive tackles coach and assistant defensive line coach at Idaho State in 1995"
+   },
+   {
+    "org": "Garden City Community College",
+    "level": "NJCAA/JUCO",
+    "role": "player",
+    "sport": "football",
+    "start_year": 1988,
+    "end_year": 1989,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He played football for two seasons (1988-89) at Garden Community College"
+   },
+   {
+    "org": "Missouri State University",
+    "level": "NCAA D-I FCS",
+    "role": "player",
+    "sport": "football",
+    "start_year": 1990,
+    "end_year": 1992,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "two (1990-92) at Missouri State"
+   },
+   {
+    "org": "Detroit Lions",
+    "level": "pro/semi-pro",
+    "role": "free agent signee (player)",
+    "sport": "football",
+    "start_year": 1993,
+    "end_year": 1993,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He was a 1993 free agent signee with the Detroit Lions."
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS. Bio says 'Garden Community College' (likely Garden City CC)."
+ },
+ {
+  "name": "Jaime Cano",
+  "program_id": "ncaa-509",
+  "current_title": "Jaime Cano",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/jamie-cano",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Aurora University",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Football Sports Performance",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jaime Cano has served as the Assistant Director of Football Sports Performance since February 2024."
+   },
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "staff (strength and conditioning)",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He spent time on the Northwestern staff in 2018"
+   },
+   {
+    "org": "Saint Xavier University",
+    "level": "NAIA",
+    "role": "Head Athletic Performance Coach",
+    "sport": "multiple sports",
+    "start_year": 2020,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Head Athletic Performance Coach at Saint Xavier University from 2020-2024"
+   },
+   {
+    "org": "Michigan State University",
+    "level": "NCAA D-I FBS",
+    "role": "strength and conditioning",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "held various strength and conditioning positions at Michigan State, Texas A&M and UNLV"
+   },
+   {
+    "org": "Texas A&M University",
+    "level": "NCAA D-I FBS",
+    "role": "strength and conditioning",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "held various strength and conditioning positions at Michigan State, Texas A&M and UNLV"
+   },
+   {
+    "org": "UNLV",
+    "level": "NCAA D-I FBS",
+    "role": "strength and conditioning",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "held various strength and conditioning positions at Michigan State, Texas A&M and UNLV"
+   },
+   {
+    "org": "Southwest Minnesota State University",
+    "level": "NCAA D-II",
+    "role": "unspecified role",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He has also held roles at Southwest Minnesota State University and Iowa."
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "unspecified role",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He has also held roles at Southwest Minnesota State University and Iowa."
+   },
+   {
+    "org": "Aurora University",
+    "level": "NCAA D-III",
+    "role": "offensive lineman (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He played offensive line for the Aurora football program."
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS. Michigan State/Texas A&M/UNLV positions held 2016 to January 2020 collectively."
+ },
+ {
+  "name": "Troy Sutton",
+  "program_id": "ncaa-509",
+  "current_title": "Troy Sutton",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/troy-sutton",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Ohio State University",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Football Performance",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Troy Sutton joined Northwestern University Athletics in April 2024 as Assistant Director of Football Performance."
+   },
+   {
+    "org": "Minnesota Timberwolves",
+    "level": "pro/semi-pro",
+    "role": "Assistant Strength & Conditioning Coach; Director of Strength & Conditioning",
+    "sport": "basketball",
+    "start_year": 2016,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From September 2016 to June 2019, Sutton worked with the Minnesota Timberwolves"
+   },
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Strength & Conditioning for Football",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2012 to 2016, Sutton served as the Assistant Director of Strength & Conditioning for Football at Northwestern University."
+   },
+   {
+    "org": "Ohio State University",
+    "level": "NCAA D-I FBS",
+    "role": "Strength and Conditioning Coordinator",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ohio State Football program as a Strength and Conditioning Coordinator from 2008 to 2012"
+   },
+   {
+    "org": "Ohio State University",
+    "level": "other",
+    "role": "Assistant Strength & Conditioning Coach (Olympic sports)",
+    "sport": "olympic sports",
+    "start_year": 2005,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Strength & Conditioning Coach working with OSU Olympic Sports teams from 2005 to 2008"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS. Non-sports job: strength and conditioning specialist with Marine Special Operations (4 years); sports massage therapist."
+ },
+ {
+  "name": "EJ Hibbler",
+  "program_id": "ncaa-509",
+  "current_title": "EJ Hibbler",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/ej-hibbler",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Wheaton College (Ill.)",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Football Sports Performance",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "EJ Hibbler was hired on June 13, 2025, as the Assistant Director of Football Sports Performance."
+   },
+   {
+    "org": "Detroit Lions",
+    "level": "pro/semi-pro",
+    "role": "Strength and Conditioning Assistant Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "a 2023 stint with the Detroit Lions as an strength and conditioning assistant coach"
+   },
+   {
+    "org": "University of Tulsa",
+    "level": "NCAA D-I FBS",
+    "role": "strength and conditioning",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "University of Tulsa football program from February to June 2023"
+   },
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "strength and conditioning",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "three seasons with the University of Arkansas football program from 2020 through 2022"
+   },
+   {
+    "org": "Michigan State University",
+    "level": "other",
+    "role": "strength and conditioning (women's basketball and volleyball)",
+    "sport": "women's basketball and volleyball",
+    "start_year": 2018,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Michigan State University (women’s basketball and volleyball, 2018–2020)"
+   },
+   {
+    "org": "University of Louisville",
+    "level": "NCAA D-I FBS",
+    "role": "strength and conditioning",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "University of Louisville (football, 2017–2018)"
+   },
+   {
+    "org": "Northern Illinois University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Sports Performance",
+    "sport": "multiple sports",
+    "start_year": 2014,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "At Northern Illinois University (2014–2017), Hibbler served as Assistant Director of Sports Performance."
+   },
+   {
+    "org": "Louisiana State University",
+    "level": "NCAA D-I FBS",
+    "role": "Volunteer Intern (strength and conditioning)",
+    "sport": "multiple sports",
+    "start_year": 2013,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "at LSU (2013–2014) as a volunteer intern"
+   },
+   {
+    "org": "Western Carolina University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Performance Coach",
+    "sport": "multiple sports",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent the summer of 2014 at Western Carolina University as an assistant performance coach"
+   },
+   {
+    "org": "Wheaton College (Ill.)",
+    "level": "NCAA D-III",
+    "role": "wide receiver (player)",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2011,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Hibbler played collegiate football as a wide receiver at Wheaton College from 2008 to 2011"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS."
+ },
+ {
+  "name": "Brenden Seki",
+  "program_id": "ncaa-509",
+  "current_title": "Brenden Seki",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/brenden-seki",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "UC Santa Barbara",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Football Sports Performance",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Brenden Seki has served as an Assistant Director of Football Sports Performance at Northwestern since August 2025"
+   },
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "RTP Strength and Conditioning Intern",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "RTP Strength and Conditioning Intern from July 2024-August 2025"
+   },
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Student Physical Therapist / Strength and Conditioning Intern",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Seki spent four months as a student physical therapist with the Wildcat football program in 2023"
+   },
+   {
+    "org": "Nike",
+    "level": "other",
+    "role": "Nike Athlete",
+    "sport": "unknown",
+    "start_year": 2015,
+    "end_year": 2020,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He was also a Nike Athlete from 2015 to 2020."
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS. Non-sports jobs: physical therapist at Unbroken Rehab & Athletics; conservation associate, City of Chula Vista. DPT from Northwestern Feinberg; residency at University of Miami."
+ },
+ {
+  "name": "John Schaefer",
+  "program_id": "ncaa-509",
+  "current_title": "John Schaefer",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/john-schaefer",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Western Michigan University",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Football Video Operations",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "John Schaefer joined Northwestern in July 2024 and serves as the Director of Football Video Operations"
+   },
+   {
+    "org": "University of Wisconsin",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Football Video & Technology",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Schaefer joined Wisconsin in 2013"
+   },
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Football Video Staff / Head Video Coordinator",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "three years on the football video staff at Western Michigan"
+   },
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Student Assistant Coach (offensive line)",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "student assistant coach working with the offensive line from 2007–09"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS."
+ },
+ {
+  "name": "John Lintner",
+  "program_id": "ncaa-509",
+  "current_title": "John Lintner",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/john-lintner-1",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Miami University (Ohio)",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Football Video and Data Security",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "John Lintner began his role as Northwestern's Assistant Director of Football Video and Data Security in June 2026."
+   },
+   {
+    "org": "Stanford University",
+    "level": "NCAA D-I FBS",
+    "role": "Video Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Lintner most recently worked as a video assistant at Stanford, where he spent two seasons."
+   },
+   {
+    "org": "University of Kansas",
+    "level": "NCAA D-I FBS",
+    "role": "college role (video)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Lintner held college roles at Kansas, New Mexico, Oregon, Pitt, Michigan State and Sacramento State"
+   },
+   {
+    "org": "University of New Mexico",
+    "level": "NCAA D-I FBS",
+    "role": "college role (video)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Lintner held college roles at Kansas, New Mexico, Oregon, Pitt, Michigan State and Sacramento State"
+   },
+   {
+    "org": "University of Oregon",
+    "level": "NCAA D-I FBS",
+    "role": "college role (video)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Lintner held college roles at Kansas, New Mexico, Oregon, Pitt, Michigan State and Sacramento State"
+   },
+   {
+    "org": "University of Pittsburgh",
+    "level": "NCAA D-I FBS",
+    "role": "college role (video)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Lintner held college roles at Kansas, New Mexico, Oregon, Pitt, Michigan State and Sacramento State"
+   },
+   {
+    "org": "Michigan State University",
+    "level": "NCAA D-I FBS",
+    "role": "college role (video)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Lintner held college roles at Kansas, New Mexico, Oregon, Pitt, Michigan State and Sacramento State"
+   },
+   {
+    "org": "Sacramento State University",
+    "level": "NCAA D-I FCS",
+    "role": "Video Coordinator",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "in 2013, when Lintner served as a video coordinator for Sacramento State"
+   },
+   {
+    "org": "Atlanta Falcons",
+    "level": "pro/semi-pro",
+    "role": "Video Assistant",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "working as a video assistant for the Atlanta Falcons in 2015"
+   },
+   {
+    "org": "Miami University (Ohio)",
+    "level": "NCAA D-I FBS",
+    "role": "Student Video Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he spent three years as a student video assistant for the RedHawks football program"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS."
+ },
+ {
+  "name": "Keith McCall",
+  "program_id": "ncaa-509",
+  "current_title": "Keith McCall",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/keith-mccall-1",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Penn State University",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Football Creative Video",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Keith McCall joined Northwestern in May 2024 and serves as the Assistant Director of Football Creative Video."
+   },
+   {
+    "org": "Temple University",
+    "level": "NCAA D-I FBS",
+    "role": "Video Coordinator/Video Assistant",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Video Coordinator/Video Assistant at Temple during the 2023 season"
+   },
+   {
+    "org": "Penn State University",
+    "level": "NCAA D-I FBS",
+    "role": "Video Manager",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Video Manager with the football program at Penn State, his alma mater, from 2020 to 2023"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS."
+ },
+ {
+  "name": "Griffin Quinn",
+  "program_id": "ncaa-509",
+  "current_title": "Griffin Quinn",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/griffin-quinn",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Dayton",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Design and Photography (football)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In May of 2024, Griffin became the Assistant Director of Design and Photography for Northwestern Football"
+   },
+   {
+    "org": "Northwestern University Athletics",
+    "level": "other",
+    "role": "Assistant Director of Design and Brand",
+    "sport": "multiple sports",
+    "start_year": 2022,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Griffin Quinn joined Northwestern Athletics as the Assistant Director of Design and Brand in October 2022."
+   },
+   {
+    "org": "Boston Red Sox",
+    "level": "pro/semi-pro",
+    "role": "Intern",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "completed internships with the Boston Red Sox, Syracuse University Athletics, and the University of Dayton Athletics"
+   },
+   {
+    "org": "Syracuse University Athletics",
+    "level": "other",
+    "role": "Intern",
+    "sport": "multiple sports",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "completed internships with the Boston Red Sox, Syracuse University Athletics, and the University of Dayton Athletics"
+   },
+   {
+    "org": "University of Dayton Athletics",
+    "level": "other",
+    "role": "Intern",
+    "sport": "multiple sports",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "completed internships with the Boston Red Sox, Syracuse University Athletics, and the University of Dayton Athletics"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS."
+ },
+ {
+  "name": "Carolyn Fleming",
+  "program_id": "ncaa-509",
+  "current_title": "Carolyn Fleming",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/carolyn-fleming",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Administrative Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Administrative Assistant"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS. Bio contains no career text."
+ },
+ {
+  "name": "Zach Peters",
+  "program_id": "ncaa-509",
+  "current_title": "Zach Peters",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/zach-peters-1",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Director of High School Scouting",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Director of High School Scouting"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS. Bio contains no career text."
+ },
+ {
+  "name": "Drew Smith",
+  "program_id": "ncaa-509",
+  "current_title": "Drew Smith",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/drew-smith",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Northwestern University",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Director of College Scouting",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Drew Smith was elevated to Director of College Scouting in September 2025"
+   },
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Recruiting and Scouting Analyst",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "after serving as a recruiting and scouting analyst since June 2024"
+   },
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Football Operations Intern",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He returned to his alma mater in 2021 as a football operations intern"
+   },
+   {
+    "org": "Eastern Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Recruiting and Operations Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Smith also spent time at Eastern Michigan as a recruiting and operations assistant"
+   },
+   {
+    "org": "University of Minnesota",
+    "level": "NCAA D-I FBS",
+    "role": "Recruiting and Personnel Department",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "at the University of Minnesota in 2022-23, working in the recruiting and personnel department"
+   },
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "linebacker (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "while playing linebacker for the Wildcats football team"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS. Non-sports job: Pepsico for five years after 2015 graduation."
+ },
+ {
+  "name": "Sam Mulford",
+  "program_id": "ncaa-509",
+  "current_title": "Sam Mulford",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/sam-mulford",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Lake Forest College",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Recruiting",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Sam Mulford was elevated to a Director of Recruiting role in July 2024"
+   },
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Recruiting Analyst / Director of Recruiting Operations/Pro Liaison",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "after spending the past 2.5 years as a recruiting analyst and director of recruiting operations/pro liaison"
+   },
+   {
+    "org": "University at Buffalo",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Athletic Director-General Manager / Director of Football Operations",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Athletic Director-General Manager / Director of Football Operations at the University of Buffalo in 2021"
+   },
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "various assistant roles",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He spent the prior 16 months in various assistant roles with the Wildcat football program."
+   },
+   {
+    "org": "Lake Forest College",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach (wide receivers, assistant special teams coordinator)",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spent two seasons as an assistant football coach with the Lake Forest football team"
+   },
+   {
+    "org": "Lake Forest College",
+    "level": "NCAA D-III",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Lake Forest College, where he played for the school’s football program"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS."
+ },
+ {
+  "name": "Jerome Grey",
+  "program_id": "ncaa-509",
+  "current_title": "Jerome Grey",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/jerome-gray",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Wheaton College",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Recruiting & Scouting Analyst",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jerome Grey has served as a recruiting and scouting analyst at Northwestern since October 2024."
+   },
+   {
+    "org": "Drake University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Football Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent three years as an assistant football coach at Drake University from March 2020 to June 2023"
+   },
+   {
+    "org": "Cleveland Browns",
+    "level": "pro/semi-pro",
+    "role": "Part-time External Scout",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "part-time external scout with the Cleveland Browns in November 2022"
+   },
+   {
+    "org": "Minnesota Vikings",
+    "level": "pro/semi-pro",
+    "role": "Nunn-Wooten Scouting Fellow",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spending two months as the Minnesota Vikings’ Nunn-Wooten Scouting Fellow"
+   },
+   {
+    "org": "Cleveland Browns",
+    "level": "pro/semi-pro",
+    "role": "External Film Analyst",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He returned to the Browns as an external film analyst from August 2023 to March 2024."
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS. Held unspecified coaching positions 2018-2020 (organizations not named)."
+ },
+ {
+  "name": "Jonah Isaac",
+  "program_id": "ncaa-509",
+  "current_title": "Jonah Isaac",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/jonah-isaac",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Recruiting & Scouting Analyst",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Recruiting & Scouting Analyst"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS. Bio contains no career text."
+ },
+ {
+  "name": "Ben Durbala",
+  "program_id": "ncaa-509",
+  "current_title": "Ben Durbala",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/ben-durbala",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Missouri",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Recruiting & Scouting Analyst",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ben Durbala was promoted to Scouting & Recruiting Analyst for Northwestern Football in March 2026"
+   },
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Scouting & Recruiting Assistant",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "after spending seven months as a Scouting & Recruiting Assistant"
+   },
+   {
+    "org": "University of Missouri",
+    "level": "NCAA D-I FBS",
+    "role": "Equipment Manager",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Equipment Manager for the University of Missouri Football program during the 2022 season"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS. Non-sports job: Financial Analyst at Bradford Allen."
+ },
+ {
+  "name": "Evan Klepec",
+  "program_id": "ncaa-509",
+  "current_title": "Evan Klepec",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/evan-klepec",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Miami University",
+  "stints": [
+   {
+    "org": "Northwestern University Athletics",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant A.D. for Equipment Services",
+    "sport": "multiple sports",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Evan Klepec joined Northwestern Athletics as Assistant Athletic Director for Equipment Services in June 2023."
+   },
+   {
+    "org": "Northern Illinois University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant AD / Director of Equipment Services",
+    "sport": "multiple sports",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He served  in similar capacity the last 10 years at Northern Illinois University"
+   },
+   {
+    "org": "Indianapolis Colts",
+    "level": "pro/semi-pro",
+    "role": "Equipment Intern",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he spent the summer of 2012 as an intern with the Indianapolis Colts"
+   },
+   {
+    "org": "Miami University",
+    "level": "unknown",
+    "role": "student-athlete",
+    "sport": "unknown",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Klepec was a Division I student-athlete at Miami University"
+   },
+   {
+    "org": "Miami University",
+    "level": "unknown",
+    "role": "student-manager",
+    "sport": "multiple sports",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he served as a student-manager for multiple teams on campus"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS."
+ },
+ {
+  "name": "Curtis Shaner",
+  "program_id": "ncaa-509",
+  "current_title": "Curtis Shaner",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/curtis-shaner",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Ashland College",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Associate Director of Equipment Services (FB)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Curtis Shaner is the associate director of equipment services for the Northwestern football program."
+   },
+   {
+    "org": "Ashland College",
+    "level": "NCAA D-II",
+    "role": "Head Equipment Manager",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Shaner became the head equipment manager at Ashland for one year"
+   },
+   {
+    "org": "Oklahoma State University",
+    "level": "NCAA D-I FBS",
+    "role": "Equipment Manager",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he worked as an equipment manager at Oklahoma State University for five years"
+   },
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Equipment Manager",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Western Michigan University for one year"
+   },
+   {
+    "org": "Bowling Green State University",
+    "level": "NCAA D-I FBS",
+    "role": "Equipment Aide and Ball Boy",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "became an equipment aide and ball boy at Bowling Green State University"
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS."
+ },
+ {
+  "name": "Alec Kass",
+  "program_id": "ncaa-509",
+  "current_title": "Alec Kass",
+  "bio_url": "https://nusports.com/sports/football/roster/season/2026/staff/alec-kass",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Colorado Boulder",
+  "stints": [
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Strength & Conditioning Assistant / Football Sports Performance Data Analyst",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Alec Kass was elevated to Football Sports Performance Data Analyst in 2026"
+   },
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Performance Science Intern",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "nearly two years as a performance science intern"
+   },
+   {
+    "org": "Hatch Valley High School (N.M.)",
+    "level": "high school",
+    "role": "Strength and Conditioning Consultant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "strength and conditioning consultant at Hatch Valley High School in New Mexico"
+   },
+   {
+    "org": "University of Tennessee",
+    "level": "NCAA D-I FBS",
+    "role": "Strength and Conditioning Intern",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He held strength and conditioning internships at the University of Tennessee and the University of South Carolina."
+   },
+   {
+    "org": "University of South Carolina",
+    "level": "NCAA D-I FBS",
+    "role": "Strength and Conditioning Intern",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He held strength and conditioning internships at the University of Tennessee and the University of South Carolina."
+   }
+  ],
+  "notes": "Bundle header lists Northwestern as NCAA Division III, but the bio text places it in the Big Ten/FBS; level set to FBS."
+ }
+]

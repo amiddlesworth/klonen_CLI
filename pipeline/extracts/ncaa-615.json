@@ -1,0 +1,847 @@
+[
+ {
+  "name": "James Kilian",
+  "program_id": "ncaa-615",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://athletics.stolaf.edu/sports/football/roster/coaches/james-kilian/1624",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Tulsa",
+  "stints": [
+   {
+    "org": "St. Olaf College",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017-pres. - St. Olaf College - Head Coach"
+   },
+   {
+    "org": "University of St. Thomas (Minnesota)",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2015 and 2016, he was the Tommies' offensive coordinator and quarterbacks coach"
+   },
+   {
+    "org": "University of St. Thomas (Minnesota)",
+    "level": "NCAA D-I FCS",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2014 - University of St. Thomas - Wide Receivers"
+   },
+   {
+    "org": "Carleton College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He spent the 2013 season as offensive coordinator/quarterbacks coach and was wide receivers coach in 2012"
+   },
+   {
+    "org": "Carleton College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2012 - Carleton College - Wide Receivers"
+   },
+   {
+    "org": "Louisiana State University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Analyst",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Kilian served as an offensive analyst at Louisiana State University in 2011"
+   },
+   {
+    "org": "The University of Tulsa",
+    "level": "NCAA D-I FBS",
+    "role": "Quarterbacks Coach (spring)",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as quarterbacks coach at his alma mater, the University of Tulsa, in the spring of 2011"
+   },
+   {
+    "org": "The University of Tulsa",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "as graduate assistant for the 2010 season"
+   },
+   {
+    "org": "Del City High School",
+    "level": "high school",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2009 - Del City High School - Offensive Coordinator/Quarterbacks"
+   },
+   {
+    "org": "Kansas City Chiefs",
+    "level": "pro/semi-pro",
+    "role": "Quarterback (seventh-round draft pick)",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Kilian was a seventh-round NFL draft pick by the Kansas City Chiefs in 2005"
+   },
+   {
+    "org": "The University of Tulsa",
+    "level": "NCAA D-I FBS",
+    "role": "Quarterback (two-year starter, captain)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2004,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "As a collegiate player, Kilian was a two-year starting quarterback and captain for Tulsa"
+   },
+   {
+    "org": "Atlanta Falcons",
+    "level": "pro/semi-pro",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "His five-year pro career included service with the Chiefs and Atlanta Falcons"
+   },
+   {
+    "org": "Hamburg Sea Devils",
+    "level": "pro/semi-pro",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Hamburg in NFL Europe"
+   },
+   {
+    "org": "Nashville Kats",
+    "level": "pro/semi-pro",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Nashville in the Arena League"
+   },
+   {
+    "org": "Winnipeg Blue Bombers",
+    "level": "pro/semi-pro",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Winnipeg in the Canadian Football League"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Lucas Kleinschrodt",
+  "program_id": "ncaa-615",
+  "current_title": "Defensive Coordinator",
+  "bio_url": "https://athletics.stolaf.edu/sports/football/roster/coaches/lucas-kleinschrodt/1627",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Gustavus Adolphus College",
+  "stints": [
+   {
+    "org": "St. Olaf College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022-Pres - St. Olaf College - Defensive Coordinator / Linebackers"
+   },
+   {
+    "org": "St. Olaf College",
+    "level": "NCAA D-III",
+    "role": "Inside Linebackers",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2021 - St. Olaf College - Inside Linebackers"
+   },
+   {
+    "org": "Gustavus Adolphus College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018-2020 - Gustavus Adolphus College - Defensive Coordinator / Linebackers"
+   },
+   {
+    "org": "Gustavus Adolphus College",
+    "level": "NCAA D-III",
+    "role": "Co-Defensive Coordinator / Defensive Backs",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017 - Gustavus Adolphus College - Co-Defensive Coordinator / Defensive Backs"
+   },
+   {
+    "org": "Gustavus Adolphus College",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016 Fall - Gustavus Adolphus College - Defensive Backs"
+   },
+   {
+    "org": "South Dakota State University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Quality Control (spring)",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Kleinschrodt spent the 2016 spring at South Dakota State University as a defensive quality control coach"
+   },
+   {
+    "org": "Augustana University (South Dakota)",
+    "level": "NCAA D-II",
+    "role": "Cornerbacks Coach / Director of On-Campus Recruiting",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2015, Kleinschrodt was promoted to corner backs coach and director of on-campus recruiting"
+   },
+   {
+    "org": "Augustana University (South Dakota)",
+    "level": "NCAA D-II",
+    "role": "Defensive Graduate Assistant / Defensive Backs",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2014, Kleinschrodt got his start in coaching at Augustana University (S.D.), serving as a defensive graduate assistant"
+   },
+   {
+    "org": "Gustavus Adolphus College",
+    "level": "NCAA D-III",
+    "role": "Linebacker (four-year letterwinner)",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2013,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Kleinschrodt was a four-year letterwinner for the Gusties as a linebacker"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Matthew Paulson",
+  "program_id": "ncaa-615",
+  "current_title": "Offensive Coordinator / Offensive Line",
+  "bio_url": "https://athletics.stolaf.edu/sports/football/roster/coaches/matthew-paulson/1626",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Northwestern-St. Paul",
+  "stints": [
+   {
+    "org": "St. Olaf College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Offensive Line",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Since being promoted to offensive coordinator and offensive line coach prior to the 2023 season"
+   },
+   {
+    "org": "St. Olaf College",
+    "level": "NCAA D-III",
+    "role": "Video Coordinator / Offensive Line",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He spent the 2022 season as the program's video coordinator and offensive line coach"
+   },
+   {
+    "org": "St. Olaf College",
+    "level": "NCAA D-III",
+    "role": "Tight Ends",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Paulson joined the coaching staff in the spring of 2020 as the tight ends coach"
+   },
+   {
+    "org": "University of Minnesota, Twin Cities",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Quality Control Assistant",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Paulson spent the 2019 season at the University of Minnesota as an offensive quality control assistant coach"
+   },
+   {
+    "org": "Springfield College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2017-18, Paulson served as the wide receivers coach at Springfield College (Mass.)"
+   },
+   {
+    "org": "St. Olaf College",
+    "level": "NCAA D-III",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016 - St. Olaf College - Running Backs"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mitchell Kleinschrodt",
+  "program_id": "ncaa-615",
+  "current_title": "Special Teams Coordinator",
+  "bio_url": "https://athletics.stolaf.edu/sports/football/roster/coaches/mitchell-kleinschrodt/1628",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Gustavus Adolphus College",
+  "stints": [
+   {
+    "org": "St. Olaf College",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Defensive Backs",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023-pres - St. Olaf College - Special Teams Coordinator/Defensive Backs"
+   },
+   {
+    "org": "Gustavus Adolphus College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers / Return Units",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022 - Gustavus Adolphus College - Wide Receivers"
+   },
+   {
+    "org": "Ellsworth Community College",
+    "level": "NJCAA/JUCO",
+    "role": "Head Coach / Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2019-21 - Ellsworth Community College (IA) - Head Coach"
+   },
+   {
+    "org": "University of New Mexico",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Recruiting (also NFL liaison and travel liaison)",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spending 2018 as the director of recruiting at the University of New Mexico"
+   },
+   {
+    "org": "Upper Iowa University",
+    "level": "NCAA D-II",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017 - Upper Iowa University - Offensive Coordinator/Quarterbacks"
+   },
+   {
+    "org": "University of New Mexico",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Kleinschrodt served as a graduate assistant at the University of New Mexico in 2015 and 2016"
+   },
+   {
+    "org": "Highland Community College",
+    "level": "NJCAA/JUCO",
+    "role": "Running Backs / Wide Receivers / Recruiting Coordinator / Video Coordinator",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Kleinschrodt spent the 2014 season at Highland Community College in Kansas as the running backs and wide receivers coach"
+   },
+   {
+    "org": "St. Cloud State University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant / Video Coordinator",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2012-13, he assisted with coaching the running backs and defensive backs and was video coordinator"
+   },
+   {
+    "org": "Gustavus Adolphus College",
+    "level": "NCAA D-III",
+    "role": "Quarterback / Wide Receiver / Defensive Back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He went on to play at Gustavus Adolphus, where he saw action on both sides of the ball"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Eric Pulley",
+  "program_id": "ncaa-615",
+  "current_title": "Assistant Football Coach - Running Backs",
+  "bio_url": "https://athletics.stolaf.edu/sports/football/roster/coaches/eric-pulley/1625",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Colorado Technical University",
+  "stints": [
+   {
+    "org": "St. Olaf College",
+    "level": "NCAA D-III",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Eric Pulley is in his ninth season with the St. Olaf football program in 2026-27"
+   },
+   {
+    "org": "Burnsville High School",
+    "level": "high school",
+    "role": "Passing Game Coordinator / Wide Receivers",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Pulley was a passing game coordinator and wide receivers coach at Burnsville High School in 2017"
+   },
+   {
+    "org": "Chaska High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2014-16, he was an assistant coach at Chaska High School"
+   },
+   {
+    "org": "University of St. Thomas (Minnesota)",
+    "level": "NCAA D-I FCS",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spent two years at the University of St. Thomas from 2009-11 as the running backs coach"
+   },
+   {
+    "org": "Burnsville High School",
+    "level": "high school",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2008, Pulley was the offensive coordinator for Burnsville High School"
+   },
+   {
+    "org": "Macalester College",
+    "level": "NCAA D-III",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He served as the running backs coach for Macalester College from 2006-07"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Eric Mattson",
+  "program_id": "ncaa-615",
+  "current_title": "Assistant Football Coach - Safeties",
+  "bio_url": "https://athletics.stolaf.edu/sports/football/roster/coaches/eric-mattson/1629",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "St. Olaf College",
+    "level": "NCAA D-III",
+    "role": "Safeties",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Eric Mattson is in his fourth season as a member of the St. Olaf football program's coaching staff"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Billy Raible",
+  "program_id": "ncaa-615",
+  "current_title": "Assistant Football Coach - Tight Ends",
+  "bio_url": "https://athletics.stolaf.edu/sports/football/roster/coaches/billy-raible/1630",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Saint John's University (Minnesota)",
+  "stints": [
+   {
+    "org": "St. Olaf College",
+    "level": "NCAA D-III",
+    "role": "Tight Ends",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023 - pres. - St. Olaf College - Tight Ends"
+   },
+   {
+    "org": "Briar Cliff University",
+    "level": "NAIA",
+    "role": "Running Backs / Tight Ends",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Raible spent two seasons at Briar Cliff University in Sioux City, Iowa, serving as the running backs"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tony Barnack",
+  "program_id": "ncaa-615",
+  "current_title": "Assistant Football Coach - Wide Receivers",
+  "bio_url": "https://athletics.stolaf.edu/sports/football/roster/coaches/tony-barnack/1631",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Minnesota State University, Mankato",
+  "stints": [
+   {
+    "org": "St. Olaf College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Barnack returned to the Hill in 2025"
+   },
+   {
+    "org": "Tri-City United High School",
+    "level": "high school",
+    "role": "Defensive Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016 \u2013 2024 | Tri-City United High School \u2013 Linebackers Coach / Defensive Coordinator"
+   },
+   {
+    "org": "St. Olaf College",
+    "level": "NCAA D-III",
+    "role": "Kickers, Punters, Long Snappers, Tight Ends, Wide Receivers",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He previously served on the Ole football staff from 2009-15"
+   },
+   {
+    "org": "Montgomery-Lonsdale High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2003 \u2013 2008 | Montgomery-Lonsdale High School \u2013 Head Coach"
+   },
+   {
+    "org": "Montgomery-Lonsdale High School",
+    "level": "high school",
+    "role": "Offensive & Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "2002 \u2013 2003 | Montgomery-Lonsdale High School \u2013 Offensive & Defensive Line Coach"
+   },
+   {
+    "org": "Glenville-Emmons High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2001,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2000 \u2013 2001 | Glenville-Emmons High School \u2013 Head Coach"
+   },
+   {
+    "org": "Glenville-Emmons High School",
+    "level": "high school",
+    "role": "Offensive & Defensive Line Coach",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1997 \u2013 1999 | Glenville-Emmons High School \u2013 Offensive & Defensive Line Coach"
+   },
+   {
+    "org": "Mankato Loyola High School",
+    "level": "high school",
+    "role": "Offensive & Defensive Line Coach",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1996,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1995 \u2013 1996 | Mankato Loyola High School \u2013 Offensive & Defensive Line Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jon Chhay",
+  "program_id": "ncaa-615",
+  "current_title": "Assistant Football Coach - Cornerbacks",
+  "bio_url": "https://athletics.stolaf.edu/sports/football/roster/coaches/jon-chhay/1632",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "St. Cloud State University",
+  "stints": [
+   {
+    "org": "St. Olaf College",
+    "level": "NCAA D-III",
+    "role": "Cornerbacks",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2025\u2013Present \u2013 St. Olaf College \u2013 Cornerbacks Coach"
+   },
+   {
+    "org": "Bartow High School",
+    "level": "high school",
+    "role": "Offensive Coordinator (QB)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024 \u2013 Bartow High School (Fla. \u2013 Offensive Coordinator (QB)"
+   },
+   {
+    "org": "St. Petersburg High School",
+    "level": "high school",
+    "role": "Offensive Coordinator (QB)",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022\u20132023 \u2013 St. Pete High School (Fla.) \u2013 Offensive Coordinator (QB)"
+   },
+   {
+    "org": "Ellsworth Community College",
+    "level": "NJCAA/JUCO",
+    "role": "Wide Receivers / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2021 \u2013 Ellsworth CC (Iowa) \u2013 Wide Receivers / Special Teams Coordinator"
+   },
+   {
+    "org": "Ellsworth Community College",
+    "level": "NJCAA/JUCO",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2020 \u2013 Ellsworth CC (Iowa) \u2013 Offensive Line"
+   },
+   {
+    "org": "Mounds View High School",
+    "level": "high school",
+    "role": "Varsity Assistant (RB)",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017\u20132019 \u2013 Mounds View High School (Minn.) \u2013 Varsity Assistant (RB)"
+   },
+   {
+    "org": "Irondale High School",
+    "level": "high school",
+    "role": "Varsity Assistant (WR, DL, LB)",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2014\u20132016 \u2013 Irondale High School (Minn.) \u2013 Varsity (WR, DL, LB)"
+   },
+   {
+    "org": "St. Francis High School",
+    "level": "high school",
+    "role": "Varsity Assistant (RB, DB)",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2012\u20132013 \u2013 St. Francis High School \u2013 Varsity Assistant (RB, DB)"
+   },
+   {
+    "org": "Southwest High School (Minneapolis)",
+    "level": "high school",
+    "role": "Assistant (RB)",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2011-2012 \u2013 Southwest Minneapolis High School \u2013 (RB)"
+   },
+   {
+    "org": "Robbinsdale Cooper High School",
+    "level": "high school",
+    "role": "Varsity Assistant (LB, RB)",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2009\u20132011 \u2013 Robbinsdale Cooper HS \u2013 Varsity Assistant (LB, RB)"
+   },
+   {
+    "org": "University of St. Thomas (Minnesota)",
+    "level": "NCAA D-I FCS",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "before playing college football at the University of St. Thomas"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

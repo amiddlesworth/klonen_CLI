@@ -1,0 +1,306 @@
+[
+ {
+  "name": "Marty Hoffmann",
+  "program_id": "ncaa-1226",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://morriscougars.com/sports/football/roster/coaches/marty-hoffmann/1148",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Minnesota, Morris",
+  "stints": [
+   {
+    "org": "University of Minnesota, Morris",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "enters his ninth season as the head coach of the Cougar football program in 2025"
+   },
+   {
+    "org": "South Dakota State University",
+    "level": "NCAA D-I FCS",
+    "role": "Graduate Assistant (Secondary / Special Teams)",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hoffmann joined the SDSU staff in June 2006"
+   },
+   {
+    "org": "University of Minnesota, Morris",
+    "level": "NCAA D-III",
+    "role": "Defensive Secondary Coach",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "after working for a year as a defensive secondary coach at his alma mater, UMN Morris"
+   },
+   {
+    "org": "University of Minnesota, Morris",
+    "level": "NCAA D-III",
+    "role": "Linebacker / Defensive Back",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2004,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "he was a linebacker and defensive back at Morris"
+   },
+   {
+    "org": "Carleton College",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Secondary",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Hoffmann spent three years at Carleton College where he worked as the special teams coordinator"
+   },
+   {
+    "org": "Minnesota State University Moorhead",
+    "level": "NCAA D-II",
+    "role": "Special Teams Coordinator / Co-Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Hoffmann was the special teams and co-defensive coordinator for Minnesota State University, Moorhead"
+   },
+   {
+    "org": "University of Minnesota, Morris",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Strength and Conditioning Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "was a member on staff as the defensive and strength/conditioning coordinator"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Hunter Glenn",
+  "program_id": "ncaa-1226",
+  "current_title": "Offensive Coordinator",
+  "bio_url": "https://morriscougars.com/sports/football/roster/coaches/hunter-glenn/1149",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Presbyterian College",
+  "stints": [
+   {
+    "org": "University of Minnesota, Morris",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "begins his sixth season on the staff of the Minnesota Morris football program in 2025"
+   },
+   {
+    "org": "Lodz Wolves (Polish League of American Football)",
+    "level": "pro/semi-pro",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "going to Poland for three months in 2018 to be the offensive coordinator for the Lodz Wolves"
+   },
+   {
+    "org": "Wingate University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "wrapping up a graduate assistantship at Wingate University, an NCAA Division II school in North Carolina"
+   },
+   {
+    "org": "Northern Guilford High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "then spent two seasons at Northern Guilford High School in Greensboro, N.C."
+   },
+   {
+    "org": "Greensboro College",
+    "level": "NCAA D-III",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he spent a year on the staff of Greensboro College as a tight ends coach"
+   },
+   {
+    "org": "Presbyterian College",
+    "level": "NCAA D-I FCS",
+    "role": "Student Coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Glenn was a student coach for all four years of his undergraduate career"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Nate Gehlen",
+  "program_id": "ncaa-1226",
+  "current_title": "Defensive Line Coach / Recruiting Coordinator",
+  "bio_url": "https://morriscougars.com/sports/football/roster/coaches/nate-gehlen/1150",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "University of Minnesota, Morris",
+  "stints": [
+   {
+    "org": "University of Minnesota, Morris",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "now begins his eighth season as a member of the Minnesota Morris football coaching staff in 2026"
+   },
+   {
+    "org": "University of Minnesota, Morris",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2018,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "After a four-year playing career with the Cougars"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Sam Rolle",
+  "program_id": "ncaa-1226",
+  "current_title": "Running Back Coach",
+  "bio_url": "https://morriscougars.com/sports/football/roster/coaches/sam-rolle/1151",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Minnesota, Morris",
+    "level": "NCAA D-III",
+    "role": "Running Back Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Running Back Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "John Roland",
+  "program_id": "ncaa-1226",
+  "current_title": "Defensive Back Coach",
+  "bio_url": "https://morriscougars.com/sports/football/roster/coaches/john-roland/1152",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "University of Mount Union",
+  "stints": [
+   {
+    "org": "University of Minnesota, Morris",
+    "level": "NCAA D-III",
+    "role": "Defensive Back Coach / Video Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "John Roland enters second year as the Defensive Back Coach before the 2026 season."
+   },
+   {
+    "org": "University of Mount Union",
+    "level": "NCAA D-III",
+    "role": "Safety",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Roland played collegiate football at the University of Mount Union."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ethan Tang",
+  "program_id": "ncaa-1226",
+  "current_title": "Wide Receiver Coach",
+  "bio_url": "https://morriscougars.com/sports/football/roster/coaches/ethan-tang/1153",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Minnesota, Morris",
+    "level": "NCAA D-III",
+    "role": "Wide Receiver Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Wide Receiver Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Victor Lopez",
+  "program_id": "ncaa-1226",
+  "current_title": "Offensive Line Coach",
+  "bio_url": "https://morriscougars.com/sports/football/roster/coaches/victor-lopez/1154",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Minnesota, Morris",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Offensive Line Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

@@ -1,0 +1,538 @@
+[
+ {
+  "name": "Luke Venne",
+  "program_id": "ncaa-802",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://athletics.uwsp.edu/sports/football/roster/coaches/luke-venne/3351",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Wisconsin-Oshkosh",
+  "stints": [
+   {
+    "org": "University of Wisconsin-Stevens Point",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Luke Venne was hired as the 33rd head football coach in program history on April 25, 2022"
+   },
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He spent the last 14 years as a full-time assistant and the last six as the Titans' offensive coordinator"
+   },
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He began his coaching career as the offensive line coach at UWO in 2002"
+   },
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Offensive Lineman (Offensive Tackle)",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 2001,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "a three-year starter and four-year letterwinner as an offensive lineman for UW-Oshkosh from 1998 to 2001"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Austin Archer",
+  "program_id": "ncaa-802",
+  "current_title": "Assistant Coach (OC / OL)",
+  "bio_url": "https://athletics.uwsp.edu/sports/football/roster/coaches/austin-archer/3353",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Ohio State University",
+  "stints": [
+   {
+    "org": "University of Wisconsin-Stevens Point",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Offensive Coordinator / Offensive Line)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Archer enters his fourth season at UWSP"
+   },
+   {
+    "org": "Avon High School",
+    "level": "high school",
+    "role": "Varsity Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "two years as a varsity assistant coach for Avon High School in Indiana"
+   },
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Archer spent two seasons as a graduate assistant coach at UWO"
+   },
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Offensive Line)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "a seven-year stint as an assistant coach with Venne at UW-Oshkosh"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Trent LaCombe",
+  "program_id": "ncaa-802",
+  "current_title": "Assistant Coach (DC / LB)",
+  "bio_url": "https://athletics.uwsp.edu/sports/football/roster/coaches/trent-lacombe/3354",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Wisconsin-Oshkosh",
+  "stints": [
+   {
+    "org": "University of Wisconsin-Stevens Point",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Defensive Coordinator / Linebackers)",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "LaCombe enters his fourth season at UWSP in 2025."
+   },
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Defensive Lineman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "In 2017, he played on the defensive line for the Titans in the National Championship Semifinal Game."
+   },
+   {
+    "org": "Omro High School",
+    "level": "high school",
+    "role": "Defensive Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He also coached one year with Omro High School as a defensive assistant."
+   },
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Defensive Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he spent a short time as a defensive assistant helping with practice planning, recruiting and film breakdown"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Shaun Behrend",
+  "program_id": "ncaa-802",
+  "current_title": "Assistant Coach (QB)",
+  "bio_url": "https://athletics.uwsp.edu/sports/football/roster/coaches/shaun-behrend/3361",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Wisconsin-Stevens Point",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (QB)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach (QB)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Lorenzo Bocanegra",
+  "program_id": "ncaa-802",
+  "current_title": "Assistant Coach (DL)",
+  "bio_url": "https://athletics.uwsp.edu/sports/football/roster/coaches/lorenzo-bocanegra/3359",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Wisconsin-Stevens Point",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (DL)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach (DL)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Heath Weir",
+  "program_id": "ncaa-802",
+  "current_title": "Assistant Coach (OL)",
+  "bio_url": "https://athletics.uwsp.edu/sports/football/roster/coaches/heath-weir/3355",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Wisconsin-Stevens Point",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (OL)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach (OL)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Marcus May",
+  "program_id": "ncaa-802",
+  "current_title": "Assistant Coach (OL)",
+  "bio_url": "https://athletics.uwsp.edu/sports/football/roster/coaches/marcus-may/3357",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Wisconsin-Stevens Point",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (OL)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach (OL)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Lance Lewis",
+  "program_id": "ncaa-802",
+  "current_title": "Assistant Coach (WR)",
+  "bio_url": "https://athletics.uwsp.edu/sports/football/roster/coaches/lance-lewis/3360",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Wisconsin-Stevens Point",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (WR)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach (WR)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Zach Kriegel",
+  "program_id": "ncaa-802",
+  "current_title": "Assistant Coach (RB)",
+  "bio_url": "https://athletics.uwsp.edu/sports/football/roster/coaches/zach-kriegel/3364",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Wisconsin-Stevens Point",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (RB)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach (RB)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jon Russell",
+  "program_id": "ncaa-802",
+  "current_title": "Assistant Coach (LB)",
+  "bio_url": "https://athletics.uwsp.edu/sports/football/roster/coaches/jon-russell/3366",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Wisconsin-Stevens Point",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (LB)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach (LB)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Caleb DeJong",
+  "program_id": "ncaa-802",
+  "current_title": "Assistant Coach (LB)",
+  "bio_url": "https://athletics.uwsp.edu/sports/football/roster/coaches/caleb-dejong/3395",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Wisconsin-Stevens Point",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (LB)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach (LB)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Cooper Kennedy",
+  "program_id": "ncaa-802",
+  "current_title": "Assistant Coach (WR)",
+  "bio_url": "https://athletics.uwsp.edu/sports/football/roster/coaches/cooper-kennedy/3396",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Wisconsin-Stevens Point",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (WR)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach (WR)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Teagan Herschleb",
+  "program_id": "ncaa-802",
+  "current_title": "Assistant Coach (CB)",
+  "bio_url": "https://athletics.uwsp.edu/sports/football/roster/coaches/teagan-herschleb/3398",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Wisconsin-Stevens Point",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (CB)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach (CB)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Landon Matuszak",
+  "program_id": "ncaa-802",
+  "current_title": "Assistant Coach (Safeties)",
+  "bio_url": "https://athletics.uwsp.edu/sports/football/roster/coaches/landon-matuszak/3399",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Wisconsin-Stevens Point",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Safeties)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach (Safeties)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jack Spadoni",
+  "program_id": "ncaa-802",
+  "current_title": "Assistant Coach (RB)",
+  "bio_url": "https://athletics.uwsp.edu/sports/football/roster/coaches/jack-spadoni/3400",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Wisconsin-Stevens Point",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (RB)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach (RB)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ryan Weber",
+  "program_id": "ncaa-802",
+  "current_title": "Assistant Coach (DL)",
+  "bio_url": "https://athletics.uwsp.edu/sports/football/roster/coaches/ryan-weber/3401",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Wisconsin-Stevens Point",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (DL)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach (DL)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Bryce Braunel",
+  "program_id": "ncaa-802",
+  "current_title": "Hauser Family Graduate Assistant (TE)",
+  "bio_url": "https://athletics.uwsp.edu/sports/football/roster/coaches/bryce-braunel/3394",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Wisconsin-Stevens Point",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant (Tight Ends)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Hauser Family Graduate Assistant (TE)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Brayden Klahn",
+  "program_id": "ncaa-802",
+  "current_title": "Hauser Family Graduate Assistant (OLB)",
+  "bio_url": "https://athletics.uwsp.edu/sports/football/roster/coaches/brayden-klahn/3397",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Wisconsin-Stevens Point",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant (Outside Linebackers)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Hauser Family Graduate Assistant (OLB)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Hunter Schultz",
+  "program_id": "ncaa-802",
+  "current_title": "Strength and Conditioning Coach",
+  "bio_url": "https://athletics.uwsp.edu/sports/football/roster/coaches/hunter-schultz/3356",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Wisconsin-Stevens Point",
+    "level": "NCAA D-III",
+    "role": "Strength and Conditioning Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Strength and Conditioning Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

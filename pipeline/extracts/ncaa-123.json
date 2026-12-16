@@ -1,0 +1,565 @@
+[
+ {
+  "name": "Tyler Higley",
+  "program_id": "ncaa-123",
+  "current_title": "Head Coach",
+  "bio_url": "https://castletonsports.com/sports/football/roster/coaches/tyler-higley/1159",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Vermont State University Castleton",
+  "stints": [
+   {
+    "org": "Vermont State University Castleton",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was named Head Coach in 2024"
+   },
+   {
+    "org": "Vermont State University Castleton",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Recruiting Coordinator / Community Service Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "after spending the previous two seasons as Castleton's Defensive Coordinator, Recruiting Coordinator, and Community Service Coordinator"
+   },
+   {
+    "org": "Western New England University",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "a stint as the Defensive Backs Coach and Special Teams Coordinator at Western New England University"
+   },
+   {
+    "org": "Vermont State University Castleton",
+    "level": "NCAA D-III",
+    "role": "Quarterback / Defensive Back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "During his playing career at Castleton, Higley was successful on both sides of the ball."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Zach Brehmeyer",
+  "program_id": "ncaa-123",
+  "current_title": "Offensive Coordinator / Offensive Line Coach / Academic Coordinator",
+  "bio_url": "https://castletonsports.com/sports/football/roster/coaches/zach-brehmeyer/1160",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Franklin Pierce University",
+  "stints": [
+   {
+    "org": "Vermont State University Castleton",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Offensive Line Coach / Academic Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Zach Brehmeyer joined the Spartan football staff as an assistant coach in the Spring of 2024"
+   },
+   {
+    "org": "Franklin Pierce University",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach (offensive line, running backs, tight ends) / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "after two seasons on staff at Division II Franklin Pierce University"
+   },
+   {
+    "org": "Franklin Pierce University",
+    "level": "NCAA D-II",
+    "role": "Strength & Conditioning Staff",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Brehmeyer also spent a year as a Strength & Conditioning staff member for the Ravens"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Lukas Carlson",
+  "program_id": "ncaa-123",
+  "current_title": "Defensive Coordinator / Inside Linebackers / Community Service Coordinator",
+  "bio_url": "https://castletonsports.com/sports/football/roster/coaches/lukas-carlson/1164",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Vermont State University Castleton",
+  "stints": [
+   {
+    "org": "Vermont State University Castleton",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Inside Linebackers / Community Service Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Lukas Carlson was named Defensive Coordinator in the Spring of 2025"
+   },
+   {
+    "org": "Vermont State University Castleton",
+    "level": "NCAA D-III",
+    "role": "Position Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "following stints as a graduate assistant and two seasons as a positional coach for the team"
+   },
+   {
+    "org": "Vermont State University Castleton",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Carlson joined the Castleton football coaching staff in the fall of 2020 following a four-year playing career"
+   },
+   {
+    "org": "Vermont State University Castleton",
+    "level": "NCAA D-III",
+    "role": "Outside Linebacker",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2019,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Carlson was a captain for the Spartans in his senior season in 2019"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Kyle Ouillette",
+  "program_id": "ncaa-123",
+  "current_title": "Director of Football Operations / Outside Linebackers",
+  "bio_url": "https://castletonsports.com/sports/football/roster/coaches/kyle-ouillette/1165",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Springfield College",
+  "stints": [
+   {
+    "org": "Vermont State University Castleton",
+    "level": "NCAA D-III",
+    "role": "Director of Football Operations / Outside Linebackers",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In the summer of 2026, Ouillette transitioned into the Director of Football Operations role"
+   },
+   {
+    "org": "Vermont State University Castleton",
+    "level": "NCAA D-III",
+    "role": "Defensive Graduate Assistant / Outside Linebackers Coach / Assistant Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ouillette joined the Castleton coaching staff in the summer of 2024 as a defensive graduate assistant"
+   },
+   {
+    "org": "Springfield College",
+    "level": "NCAA D-III",
+    "role": "Offensive Line / Defensive Line",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2023,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "A three-time NEWMAC Champion from 2021\u20132023, Ouillette spent time on both the offensive and defensive lines"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jordan Wright",
+  "program_id": "ncaa-123",
+  "current_title": "Assistant Coach / Defensive Backs",
+  "bio_url": "https://castletonsports.com/sports/football/roster/coaches/jordan-wright/1161",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Vermont State University Castleton",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Defensive Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach / Defensive Backs"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Steve Wolf",
+  "program_id": "ncaa-123",
+  "current_title": "Assistant Coach / Kickers & Punters",
+  "bio_url": "https://castletonsports.com/sports/football/roster/coaches/steve-wolf/1162",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Kentucky Wesleyan College",
+  "stints": [
+   {
+    "org": "Vermont State University Castleton",
+    "level": "NCAA D-III",
+    "role": "Volunteer Kicking / Punting Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Wolf enters his third season as a volunteer kicking/punting coach at Castleton"
+   },
+   {
+    "org": "Vermont State University Castleton",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2009-2011 Wolf served as the Special Teams Coordinator at Castleton"
+   },
+   {
+    "org": "MSJ",
+    "level": "high school",
+    "role": "Special Teams Coordinator / Wide Receivers Coach / JV Defensive Coordinator",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "a four-year stint from 1999-200 under Brian Grady at MSJ as special teams coordinator"
+   },
+   {
+    "org": "Kentucky Wesleyan College",
+    "level": "NCAA D-II",
+    "role": "Punter",
+    "sport": "football",
+    "start_year": 1983,
+    "end_year": 1987,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "before going on to a record-setting career at Kentucky Wesleyan from 1983-87"
+   },
+   {
+    "org": "Auburn University",
+    "level": "NCAA D-I FBS",
+    "role": "Punter (redshirt freshman)",
+    "sport": "football",
+    "start_year": 1982,
+    "end_year": 1982,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Wolf redshirted as a freshman punter at Auburn in 1982"
+   },
+   {
+    "org": "Rutland High School",
+    "level": "high school",
+    "role": "Special Teams Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Wolf spent five seasons as Special Teams Coordinator with Rutland High School"
+   },
+   {
+    "org": "Wolf Kicking",
+    "level": "unknown",
+    "role": "Founder / Clinical Director",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "founder and clinical director of Wolf Kicking"
+   },
+   {
+    "org": "Houston Oilers",
+    "level": "pro/semi-pro",
+    "role": "Punter (signed, waived before season)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Wolf did sign an NFL contract with the Houston Oilers before being waived"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Gordon Brown",
+  "program_id": "ncaa-123",
+  "current_title": "Assistant Coach / Safeties",
+  "bio_url": "https://castletonsports.com/sports/football/roster/coaches/gordon-brown/1166",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Vermont State University Castleton",
+  "stints": [
+   {
+    "org": "Vermont State University Castleton",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant, now Assistant Coach / Safeties",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Gordon Brown began as a graduate assistant for Castleton in 2021"
+   },
+   {
+    "org": "Vermont State University Castleton",
+    "level": "NCAA D-III",
+    "role": "Student Assistant Coach (inside linebackers, then defensive backs)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He began as a player, but moved to coaching his junior year where he helped oversee inside linebackers"
+   },
+   {
+    "org": "Vermont State University Castleton",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "after spending time as both a player and student assistant for the Spartans as a student"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jordan Tolar",
+  "program_id": "ncaa-123",
+  "current_title": "Assistant Coach / Running Backs / Video Coordinator",
+  "bio_url": "https://castletonsports.com/sports/football/roster/coaches/jordan-tolar/1167",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Vermont State University Castleton",
+  "stints": [
+   {
+    "org": "Vermont State University Castleton",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant / Running Backs / Video Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jordan Tolar returned to his alma mater in the fall of 2025 to serve as a graduate assistant"
+   },
+   {
+    "org": "Vermont State University Castleton",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2016,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Tolar played for the Spartans from 2013 to 2016"
+   },
+   {
+    "org": "Hartwick College",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Tolar served as the running backs and special teams coordinator at Hartwick College"
+   },
+   {
+    "org": "Unnamed high school",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Before that, he coached at the high school level."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jim Shortle",
+  "program_id": "ncaa-123",
+  "current_title": "Assistant Coach / Quarterbacks",
+  "bio_url": "https://castletonsports.com/sports/football/roster/coaches/jim-shortle/1168",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Vermont State University Castleton",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Quarterbacks",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach / Quarterbacks"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mitch Gunther",
+  "program_id": "ncaa-123",
+  "current_title": "Assistant Coach / Tight End",
+  "bio_url": "https://castletonsports.com/sports/football/roster/coaches/mitch-gunther/1169",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Vermont State University Castleton",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Tight End",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach / Tight End"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Wyatt Jackson",
+  "program_id": "ncaa-123",
+  "current_title": "Assistant Coach / Wide Receivers",
+  "bio_url": "https://castletonsports.com/sports/football/roster/coaches/wyatt-jackson/1170",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Vermont State University Castleton",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Wide Receivers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach / Wide Receivers"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Rob Guerin",
+  "program_id": "ncaa-123",
+  "current_title": "Defensive Line / Video Coordinator",
+  "bio_url": "https://castletonsports.com/sports/football/roster/coaches/rob-guerin/1199",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Vermont State University Castleton",
+  "stints": [
+   {
+    "org": "Vermont State University Castleton",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach / Video Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Robert Guerin joined the Castleton football coaching staff as defensive line coach and video coordinator for the 2026 season"
+   },
+   {
+    "org": "The Taft School",
+    "level": "high school",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Guerin spent two years coaching the defensive line at The Taft School"
+   },
+   {
+    "org": "Vermont State University Castleton",
+    "level": "NCAA D-III",
+    "role": "Defensive Lineman",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2023,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Guerin originally joined the Spartans as a student-athlete in 2019 and played five seasons as a defensive lineman"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jake McCarthy",
+  "program_id": "ncaa-123",
+  "current_title": "Tight Ends / Special Teams Coordinator",
+  "bio_url": "https://castletonsports.com/sports/football/roster/coaches/jake-mccarthy/1200",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Vermont State University Castleton",
+    "level": "NCAA D-III",
+    "role": "Tight Ends / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Tight Ends/Special Teams Coordinator"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

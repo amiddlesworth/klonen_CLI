@@ -1,0 +1,297 @@
+[
+ {
+  "name": "Robbie Schomaker",
+  "program_id": "ncaa-1111",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://greenvillepanthers.com/sports/football/roster/coaches/robbie-schomaker/334",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Trinity International University",
+  "stints": [
+   {
+    "org": "Greenville University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Robbie Schomaker has served as head football coach since 2013."
+   },
+   {
+    "org": "Greenville University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "During Schomaker's first three seasons he coordinated the offense and coached the quarterbacks."
+   },
+   {
+    "org": "Trinity International University",
+    "level": "NAIA",
+    "role": "Offensive Line Coach / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Schomaker was at Trinity International University where he spent four seasons as the offensive line coach"
+   },
+   {
+    "org": "Trinity International University",
+    "level": "NAIA",
+    "role": "Defensive End",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "at Trinity International in 2005 where he was a two-year starter at defensive end"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Lee Tenenoff",
+  "program_id": "ncaa-1111",
+  "current_title": "Assistant Football Coach / Defensive Coordinator",
+  "bio_url": "https://greenvillepanthers.com/sports/football/roster/coaches/lee-tenenoff/356",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Bethel University",
+  "stints": [
+   {
+    "org": "Greenville University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "enters his first season as part of the Greenville University staff as Defensive Coordinator"
+   },
+   {
+    "org": "Wisconsin Lutheran College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Tenenoff spent a two-year stint at Wisconsin Lutheran College coaching the Defensive Line."
+   },
+   {
+    "org": "Southwest Minnesota State University",
+    "level": "NCAA D-II",
+    "role": "Running Backs Coach / Assistant Recruiting Coordinator / Head Strength and Conditioning Coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spent one season at Division II Southwest Minnesota State University functioning as Running Backs Coach"
+   },
+   {
+    "org": "Briar Cliff University",
+    "level": "NAIA",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "served as the Defensive Coordinator at Briar Cliff University and Illinois College"
+   },
+   {
+    "org": "Illinois College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "During the 2019 season at Illinois College, the Blueboy Defense led the Midwest conference in Pass Defense"
+   },
+   {
+    "org": "Central Methodist University",
+    "level": "NAIA",
+    "role": "Defensive Line Coach / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "was the Defensive Line Coach and Recruiting Coordinator at Central Methodist University in Fayette, Mo."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ian Leib",
+  "program_id": "ncaa-1111",
+  "current_title": "Assistant Football Coach / Recruiting Coordinator / Offensive Coordinator",
+  "bio_url": "https://greenvillepanthers.com/sports/football/roster/coaches/ian-leib/364",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Greenville University",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach / Recruiting Coordinator / Offensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach | Recruiting Coordinator | Offensive Coordinator"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Logan Kirk",
+  "program_id": "ncaa-1111",
+  "current_title": "Assistant Football Coach / Defensive Backs Coach / Special Teams Coordinator",
+  "bio_url": "https://greenvillepanthers.com/sports/football/roster/coaches/logan-kirk/365",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Greenville University",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach / Defensive Backs Coach / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach | Defensive Backs Coach | Special Teams Coordinator"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Cam Davis",
+  "program_id": "ncaa-1111",
+  "current_title": "Assistant Football Coach",
+  "bio_url": "https://greenvillepanthers.com/sports/football/roster/coaches/cam-davis/373",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Greenville University",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Brandon Martin",
+  "program_id": "ncaa-1111",
+  "current_title": "Assistant Football Coach",
+  "bio_url": "https://greenvillepanthers.com/sports/football/roster/coaches/brandon-martin/374",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Greenville University",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Delrey Crowder",
+  "program_id": "ncaa-1111",
+  "current_title": "Assistant Football Coach",
+  "bio_url": "https://greenvillepanthers.com/sports/football/roster/coaches/delrey-crowder/372",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Greenville University",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Brandon Butler",
+  "program_id": "ncaa-1111",
+  "current_title": "Assistant Football Coach / Running Backs Coach",
+  "bio_url": "https://greenvillepanthers.com/sports/football/roster/coaches/brandon-butler/341",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Greenville University",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach / Running Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach | Running Backs Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Bill Schomaker",
+  "program_id": "ncaa-1111",
+  "current_title": "Assistant Football Coach",
+  "bio_url": "https://greenvillepanthers.com/sports/football/roster/coaches/bill-schomaker/409",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Greenville University",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

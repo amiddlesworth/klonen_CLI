@@ -1,0 +1,540 @@
+[
+ {
+  "name": "Scott Donaldson",
+  "program_id": "ncaa-278",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://bergathletics.com/sports/football/roster/coaches/scott-donaldson/907",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "SUNY Brockport",
+  "stints": [
+   {
+    "org": "Heidelberg University",
+    "level": "NCAA D-III",
+    "role": "Head Football Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Coached Heidelberg to a 6-4 (6-3 OAC) record in his first season as head coach"
+   },
+   {
+    "org": "Heidelberg University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Served as defensive coordinator from 2011-15"
+   },
+   {
+    "org": "Heidelberg University",
+    "level": "NCAA D-III",
+    "role": "Full-time Defensive Assistant Coach",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Worked as a full-time defensive assistant coach for Heidelberg"
+   },
+   {
+    "org": "Heidelberg University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Served as a graduate assistant at Heidelberg"
+   },
+   {
+    "org": "State University of New York at Brockport",
+    "level": "NCAA D-III",
+    "role": "Outside Linebacker (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "As an outside linebacker, led the Eagles to the NCAA Division III playoffs three times"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Branden Jakubcin",
+  "program_id": "ncaa-278",
+  "current_title": "Defensive Coordinator",
+  "bio_url": "https://bergathletics.com/sports/football/roster/coaches/branden-jakubcin/908",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Heidelberg University",
+  "stints": [
+   {
+    "org": "Heidelberg University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "After the 2015 season, Jakubcin was promoted to defensive coordinator by head coach Scott Donaldson"
+   },
+   {
+    "org": "Heidelberg University",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Defensive Secondary",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Began his first season as special teams coordinator and continued work with defensive secondary"
+   },
+   {
+    "org": "Heidelberg University",
+    "level": "NCAA D-III",
+    "role": "Full-time Assistant (Secondary, assisted with Special Teams)",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "As a full time assistant, coached the secondary and assisted with special teams"
+   },
+   {
+    "org": "Heidelberg University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Served his alma mater as a graduate assistant"
+   },
+   {
+    "org": "Heidelberg University",
+    "level": "NCAA D-III",
+    "role": "Student Assistant Coach (volunteer)",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Volunteered as a student assistant coach at Heidelberg"
+   },
+   {
+    "org": "Ohio Dominican University",
+    "level": "NCAA D-II",
+    "role": "Player (started college career)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Started career at Ohio Dominican before transferring to Heidelberg"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jason Lewis",
+  "program_id": "ncaa-278",
+  "current_title": "Offensive Coordinator",
+  "bio_url": "https://bergathletics.com/sports/football/roster/coaches/jason-lewis/909",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Mount Union",
+  "stints": [
+   {
+    "org": "Heidelberg University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Following the 2016 season, Lewis was named offensive coordinator by head coach Scott Donaldson"
+   },
+   {
+    "org": "Heidelberg University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line (full-time assistant)",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "As a full time assistant, continued his work with the offensive line"
+   },
+   {
+    "org": "Heidelberg University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2009-2010 Served as a graduate assistant"
+   },
+   {
+    "org": "University of Mount Union",
+    "level": "NCAA D-III",
+    "role": "Offensive Lineman (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Won two national championships with the Purple Raiders"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jemar Lewis",
+  "program_id": "ncaa-278",
+  "current_title": "Assistant Coach - Pass Game Coordinator / Wide Receivers",
+  "bio_url": "https://bergathletics.com/sports/football/roster/coaches/jemar-lewis/910",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Heidelberg University",
+  "stints": [
+   {
+    "org": "Heidelberg University",
+    "level": "NCAA D-III",
+    "role": "Pass Game Coordinator / Wide Receivers",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Led the Student Prince receivers to 3,273 yards and 26 touchdowns"
+   },
+   {
+    "org": "North Carolina Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Served as running backs coach and recruiting coordinator for the Battling Bishops"
+   },
+   {
+    "org": "Heidelberg University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "After serving as a graduate assistant at Heidelberg from 2011-12"
+   },
+   {
+    "org": "Heidelberg University",
+    "level": "NCAA D-III",
+    "role": "Running Back (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "First team All-OAC running back in 2009 and was all-conference in 2008"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tate Schorr",
+  "program_id": "ncaa-278",
+  "current_title": "Assistant Coach - Quarterbacks",
+  "bio_url": "https://bergathletics.com/sports/football/roster/coaches/tate-schorr/911",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Southwestern University",
+  "stints": [
+   {
+    "org": "Heidelberg University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Quarterbacks",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "The 2026 season is Schorr's third as an assistant coach with the Heidelberg football program"
+   },
+   {
+    "org": "Susquehanna University",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Served as Wide Receivers coach at Susquehanna University"
+   },
+   {
+    "org": "Houston Christian University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Quality Control Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Worked as an offensive quality control coach for two seasons at Houston Christian University"
+   },
+   {
+    "org": "Southwestern University (Texas)",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Played football for four seasons with the Pirates"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Isaac Wilson",
+  "program_id": "ncaa-278",
+  "current_title": "Assistant Coach - Defensive Line",
+  "bio_url": "https://bergathletics.com/sports/football/roster/coaches/isaac-wilson/965",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "John Carroll University",
+  "stints": [
+   {
+    "org": "Heidelberg University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Defensive Line",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "The 2026 season is Wilson's first season as an assistant coach with the Heidelberg football program"
+   },
+   {
+    "org": "Franklin College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (defensive ends)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Previously coached at Franklin College"
+   },
+   {
+    "org": "John Carroll University",
+    "level": "NCAA D-III",
+    "role": "Defensive Lineman (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Played Defensive Lineman for four seasons with the Blue Streaks"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Gunner Lesher",
+  "program_id": "ncaa-278",
+  "current_title": "Coaching Intern - Football",
+  "bio_url": "https://bergathletics.com/sports/football/roster/coaches/gunner-lesher/913",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Juniata College",
+  "stints": [
+   {
+    "org": "Heidelberg University",
+    "level": "NCAA D-III",
+    "role": "Coaching Intern",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "The 2026 season is Lesher's second with the Heidelberg Football program"
+   },
+   {
+    "org": "Juniata College",
+    "level": "NCAA D-III",
+    "role": "Spring Football Intern",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Previously served as a spring football intern for Juniata College"
+   },
+   {
+    "org": "Juniata College",
+    "level": "NCAA D-III",
+    "role": "Linebacker (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Played four years at linebacker for the Eagles"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Andrew Munger",
+  "program_id": "ncaa-278",
+  "current_title": "Graduate Assistant - Football",
+  "bio_url": "https://bergathletics.com/sports/football/roster/coaches/andrew-munger/915",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Kalamazoo College",
+  "stints": [
+   {
+    "org": "Heidelberg University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "The 2026 season is Munger's second with the Heidelberg Football program"
+   },
+   {
+    "org": "Kalamazoo College",
+    "level": "NCAA D-III",
+    "role": "Spring Football Intern",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Previously served as the spring football inter for Kalamazoo College"
+   },
+   {
+    "org": "Kalamazoo College",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Appeared in over 30 games for the Hornets as a student athlete"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Kingston Mabatah",
+  "program_id": "ncaa-278",
+  "current_title": "Graduate Assistant - Football",
+  "bio_url": "https://bergathletics.com/sports/football/roster/coaches/kingston-mabatah/964",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Heidelberg University",
+  "stints": [
+   {
+    "org": "Heidelberg University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "The 2026 season is Mabatah's first with the Heidelberg Football program"
+   },
+   {
+    "org": "Unnamed high school",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Previously coached one year at the High School level"
+   },
+   {
+    "org": "Heidelberg University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Played four years for the Student Princes"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Troy Miller",
+  "program_id": "ncaa-278",
+  "current_title": "Graduate Assistant - Football",
+  "bio_url": "https://bergathletics.com/sports/football/roster/coaches/troy-miller/967",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Trine University",
+  "stints": [
+   {
+    "org": "Heidelberg University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "The 2026 season is Miller's first with the Heidelberg football program"
+   },
+   {
+    "org": "Margaretta High School",
+    "level": "high school",
+    "role": "Running Backs & Linebackers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Spent one year at Margaretta High School coaching Running Backs & Linebackers"
+   },
+   {
+    "org": "Trine University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Played four years for the Thunder"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

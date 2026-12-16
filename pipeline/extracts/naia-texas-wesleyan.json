@@ -1,0 +1,895 @@
+[
+ {
+  "name": "Fran Johnson",
+  "program_id": "naia-texas-wesleyan",
+  "current_title": "Head Coach - Offensive Coordinator - Running Backs Coach",
+  "bio_url": "https://ramsports.net/sports/football/roster/coaches/fran-johnson/2329",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Benedictine College",
+  "stints": [
+   {
+    "org": "Texas Wesleyan University",
+    "level": "NAIA",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "named Fran Johnson as its new Head Football Coach"
+   },
+   {
+    "org": "Texas Wesleyan University",
+    "level": "NAIA",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "serving as the team's Offensive Coordinator for the past five seasons"
+   },
+   {
+    "org": "Benedictine College",
+    "level": "NAIA",
+    "role": "coach",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served from 2005 to 2020 before joining the Texas Wesleyan Rams"
+   },
+   {
+    "org": "Benedictine College",
+    "level": "NAIA",
+    "role": "quarterback",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2004,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "played quarterback for the Ravens from 2001 to 2004"
+   }
+  ],
+  "notes": "HC start year inferred from five seasons as OC after joining from Benedictine (2005-2020). Bundle header lists NCAA D-III, but bio references NAIA playoffs; Texas Wesleyan used NAIA."
+ },
+ {
+  "name": "Darren Drago",
+  "program_id": "naia-texas-wesleyan",
+  "current_title": "Defensive Coordinator - Inside Linebacker Coach - Strength Coach",
+  "bio_url": "https://ramsports.net/sports/football/roster/coaches/darren-drago/2330",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Northwestern State University",
+  "stints": [
+   {
+    "org": "Texas Wesleyan University",
+    "level": "NAIA",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "enters his second season (2026) as Defensive Coordinator at Texas Wesleyan University"
+   },
+   {
+    "org": "Cistercian Preparatory Academy",
+    "level": "high school",
+    "role": "Defensive Coordinator and Director of Strength & Conditioning",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Cistercian Preparatory Academy in Irving, Texas, for two seasons (2022–23)"
+   },
+   {
+    "org": "Johnson High School (Buda, TX)",
+    "level": "high school",
+    "role": "Outside Linebackers Coach and Director of Strength & Conditioning",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Johnson High School in Buda, Texas, for the 2022 season"
+   },
+   {
+    "org": "Southern University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Line Coach and Co-Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2021, Drago was the Defensive Line Coach and Co-Defensive Coordinator at Southern University"
+   },
+   {
+    "org": "University of Texas at San Antonio",
+    "level": "NCAA D-I FBS",
+    "role": "Outside Linebackers Coach and Interior Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Outside Linebackers Coach and Interior Defensive Line Coach at UTSA"
+   },
+   {
+    "org": "University of Arkansas at Monticello",
+    "level": "NCAA D-II",
+    "role": "Defensive Coordinator and Linebackers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive Coordinator and Linebackers Coach at the University of Arkansas–Monticello"
+   },
+   {
+    "org": "Henderson State University",
+    "level": "NCAA D-II",
+    "role": "Linebackers Coach and Director of Strength and Conditioning",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Linebackers Coach and Director of Strength and Conditioning at Henderson State University"
+   },
+   {
+    "org": "Louisiana College",
+    "level": "unknown",
+    "role": "Secondary Coach/Special Teams Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Secondary Coach/Special Teams Coordinator at both Louisiana College and Evangel Christian Academy"
+   },
+   {
+    "org": "Evangel Christian Academy",
+    "level": "high school",
+    "role": "Secondary Coach/Special Teams Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Secondary Coach/Special Teams Coordinator at both Louisiana College and Evangel Christian Academy"
+   },
+   {
+    "org": "Northwestern State University",
+    "level": "NCAA D-I FCS",
+    "role": "assistant coach (multiple positions), recruiting coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "two stints at Northwestern State University, where he coached multiple positions, coordinated recruiting"
+   },
+   {
+    "org": "Louisiana State University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive analyst and outside linebackers coach",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "working at LSU as a defensive analyst and outside linebackers coach during the Tigers’ 2008 Chick-fil-A Bowl"
+   },
+   {
+    "org": "Stephen F. Austin State University",
+    "level": "NCAA D-I FCS",
+    "role": "recruiting coordinator and defensive line coach",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "recruiting coordinator and defensive line coach (2006)"
+   },
+   {
+    "org": "Stephen F. Austin State University",
+    "level": "NCAA D-I FCS",
+    "role": "defensive coordinator",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "defensive coordinator (2007) at Stephen F. Austin"
+   },
+   {
+    "org": "Northwestern State University",
+    "level": "NCAA D-I FCS",
+    "role": "running back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "A four-year letterman at running back for Northwestern State"
+   }
+  ],
+  "notes": "Two stints at Northwestern State recorded as one coaching entry (years not given). Played in 1997 and 1998 I-AA semifinals; exact playing years not stated."
+ },
+ {
+  "name": "Michael Rosas",
+  "program_id": "naia-texas-wesleyan",
+  "current_title": "Chief of Staff - Outside Linebackers Coach",
+  "bio_url": "https://ramsports.net/sports/football/roster/coaches/michael-rosas/2331",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of North Texas",
+  "stints": [
+   {
+    "org": "Texas Wesleyan University",
+    "level": "NAIA",
+    "role": "Chief of Staff / Inside Linebackers Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "begins his 10th season in 2026 as an assistant on the Texas Wesleyan staff"
+   },
+   {
+    "org": "Nolan Catholic High School",
+    "level": "high school",
+    "role": "Linebackers Coach, Statistical Analyst, and Assistant Strength & Conditioning Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "coached 12 seasons with former Rams Head Coach Joe Prud’homme at Nolan Catholic High School"
+   },
+   {
+    "org": "Nolan Catholic High School",
+    "level": "high school",
+    "role": "coach",
+    "sport": "track",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "While at NCHS, Rosas also coached track and baseball"
+   },
+   {
+    "org": "Nolan Catholic High School",
+    "level": "high school",
+    "role": "coach",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "While at NCHS, Rosas also coached track and baseball"
+   },
+   {
+    "org": "Nolan Catholic High School",
+    "level": "high school",
+    "role": "Linebacker and Running Back, team captain",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Rosas played Linebacker and Running Back and was a team captain at Nolan Catholic"
+   }
+  ],
+  "notes": "Bio says Inside Linebackers Coach; header says Outside Linebackers Coach."
+ },
+ {
+  "name": "Ryan Glover",
+  "program_id": "naia-texas-wesleyan",
+  "current_title": "Pass Game Coordinator - Quarterbacks Coach - Recruiting Coordinator",
+  "bio_url": "https://ramsports.net/sports/football/roster/coaches/ryan-glover/2332",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Angelo State University",
+  "stints": [
+   {
+    "org": "Texas Wesleyan University",
+    "level": "NAIA",
+    "role": "Assistant Coach (Pass Game Coordinator / Quarterbacks / Recruiting Coordinator)",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "entering his seventh season (2026) as an Assistant Coach for Texas Wesleyan"
+   },
+   {
+    "org": "Angelo State University",
+    "level": "NCAA D-II",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2017-2019, Glover was the Running Backs Coach at Angelo State University"
+   },
+   {
+    "org": "St. Ambrose University",
+    "level": "NAIA",
+    "role": "Wide Receiver Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2016, Glover was the Wide Receiver Coach at St. Ambrose University"
+   },
+   {
+    "org": "Angelo State University",
+    "level": "NCAA D-II",
+    "role": "Wide Receivers Assistant",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2015, Glover coached at Angelo State University as the Wide Receivers Assistant"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "Jourdyn Thompson",
+  "program_id": "naia-texas-wesleyan",
+  "current_title": "Wide Receivers Coach - Co-Director of Equipment",
+  "bio_url": "https://ramsports.net/sports/football/roster/coaches/jourdyn-thompson/2333",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Central Michigan University",
+  "stints": [
+   {
+    "org": "Texas Wesleyan University",
+    "level": "NAIA",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jourdyn Thompson enters his second season (2026) with the Rams as the Wide Receivers Coach"
+   },
+   {
+    "org": "University of Charleston",
+    "level": "NCAA D-II",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as Wide Receivers Coach at University of Charleston during the 2025 season"
+   },
+   {
+    "org": "Texas Wesleyan University",
+    "level": "NAIA",
+    "role": "assistant coach (wide receivers)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2024, while at Texas Wesleyan University, Thompson helped engineer one of the most dominant offenses"
+   },
+   {
+    "org": "University of Miami",
+    "level": "NCAA D-I FBS",
+    "role": "recruiting assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Initially hired as a recruiting assistant"
+   },
+   {
+    "org": "University of Miami",
+    "level": "NCAA D-I FBS",
+    "role": "assistant wide receivers coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he was promoted in 2022 to assistant wide receiver’s coach"
+   },
+   {
+    "org": "ASA College Miami",
+    "level": "NJCAA/JUCO",
+    "role": "coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Thompson began his college coaching career at ASA Miami in Florida"
+   }
+  ],
+  "notes": "Second season at TWU counts 2024 and 2026 (2025 at Charleston). Miami end year 2023 from 'In 2023, he was part of an offense'. Master's from Michigan State University."
+ },
+ {
+  "name": "Judah Lewis",
+  "program_id": "naia-texas-wesleyan",
+  "current_title": "Defensive Backs Coach - Co-Director of Equipment",
+  "bio_url": "https://ramsports.net/sports/football/roster/coaches/judah-lewis/2334",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Liberty University",
+  "stints": [
+   {
+    "org": "Texas Wesleyan University",
+    "level": "NAIA",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "transition back to the defensive side of the ball in 2026 as the Rams’ defensive backs coach"
+   },
+   {
+    "org": "Texas Wesleyan University",
+    "level": "NAIA",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "after serving as wide receivers coach during the 2025 season"
+   },
+   {
+    "org": "Northwestern Oklahoma State University",
+    "level": "NCAA D-II",
+    "role": "Wide Receivers Coach; Safeties Coach and Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "coached wide receivers at Northwestern Oklahoma State in 2024"
+   },
+   {
+    "org": "Texas A&M University-Kingsville",
+    "level": "NCAA D-II",
+    "role": "Assistant Safeties Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent the 2023 season at Texas A&M–Kingsville as assistant safeties coach"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "Charles Welde",
+  "program_id": "naia-texas-wesleyan",
+  "current_title": "Offensive Line Coach - Video Coordinator",
+  "bio_url": "https://ramsports.net/sports/football/roster/coaches/charles-welde/2347",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Oklahoma",
+  "stints": [
+   {
+    "org": "Texas Wesleyan University",
+    "level": "NAIA",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "entering his second season (2026) as the offensive line coach at Texas Wesleyan University"
+   },
+   {
+    "org": "Lake Havasu High School",
+    "level": "high school",
+    "role": "Offensive Line Coach and Offensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Offensive Line Coach and Offensive Coordinator at Lake Havasu High School"
+   },
+   {
+    "org": "Bloomington Edge",
+    "level": "pro/semi-pro",
+    "role": "General Manager",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "General Manager of the Bloomington Edge professional indoor football team"
+   },
+   {
+    "org": "Victor Valley College",
+    "level": "NJCAA/JUCO",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "offensive coordinator at Victor Valley College in Victorville, California"
+   },
+   {
+    "org": "College of the Canyons",
+    "level": "NJCAA/JUCO",
+    "role": "coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "College of the Canyons in Southern California"
+   },
+   {
+    "org": "Los Angeles Valley College",
+    "level": "NJCAA/JUCO",
+    "role": "coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Los Angeles Valley College"
+   },
+   {
+    "org": "U.S. Grant High School",
+    "level": "high school",
+    "role": "coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "U.S. Grant High School in Oklahoma City"
+   },
+   {
+    "org": "Norman High School",
+    "level": "high school",
+    "role": "coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Norman High School in Norman, Oklahoma"
+   },
+   {
+    "org": "University of Oklahoma",
+    "level": "NCAA D-I FBS",
+    "role": "track athlete",
+    "sport": "track",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Coach Welde ran track at the University of Oklahoma"
+   }
+  ],
+  "notes": "California community colleges are CCCAA, not NJCAA; level NJCAA/JUCO used for junior college."
+ },
+ {
+  "name": "Miles Brandon",
+  "program_id": "naia-texas-wesleyan",
+  "current_title": "Defensive Line Coach - Strength Coach - Nutrition",
+  "bio_url": "https://ramsports.net/sports/football/roster/coaches/miles-brandon/2336",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Texas Wesleyan University",
+    "level": "NAIA",
+    "role": "Defensive Line Coach / Strength Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "in his third season (2026) brings over 27 years of coaching experience to Texas Wesleyan University"
+   },
+   {
+    "org": "Alabama State University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022-2023: Defensive Line Coach, Alabama State University"
+   },
+   {
+    "org": "Sul Ross State University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018-2020: Defensive Line Coach, Sul Ross State University"
+   },
+   {
+    "org": "Hempstead High School",
+    "level": "high school",
+    "role": "Defensive Line/Linebackers Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016-2018: Defensive Line/Linebackers Coach Hempstead High School"
+   },
+   {
+    "org": "Texas Southern University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Line Coach/Interim Strength & Conditioning Coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2015: Defensive Line Coach/Interim Strength & Conditioning Coach, Texas Southern University"
+   },
+   {
+    "org": "Prairie View A&M University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Line Coach/Strength & Conditioning Coordinator",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2005-2014: Defensive Line Coach/Strength & Conditioning Coordinator, Prairie View A&M University"
+   },
+   {
+    "org": "Lane College",
+    "level": "NCAA D-II",
+    "role": "Defensive Coordinator/Assistant Head Coach",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2000-2003: Defensive Coordinator/Assistant Head Coach, Lane College"
+   },
+   {
+    "org": "Lane College",
+    "level": "NCAA D-II",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2001, he was promoted to Head Coach"
+   },
+   {
+    "org": "Morehead State University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Line Coach/Head Strength & Conditioning Coach",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1995-2000: Defensive Line Coach/Head Strength & Conditioning Coach, Morehead State University"
+   },
+   {
+    "org": "Pittsburgh Steelers",
+    "level": "pro/semi-pro",
+    "role": "Bill Walsh Minority Internship (Defensive Line)",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2009- Bill Walsh Minority Internship-Pittsburgh Steelers- (Defensive Line)"
+   }
+  ],
+  "notes": "Lane College head coach end year not stated (past job). Participated in NCAA Coaches Academy 2006 (not a job)."
+ },
+ {
+  "name": "Dylan Pettway",
+  "program_id": "naia-texas-wesleyan",
+  "current_title": "Graduate Assistant - Tight Ends Coach",
+  "bio_url": "https://ramsports.net/sports/football/roster/coaches/dylan-pettway/2337",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Texas Wesleyan University",
+  "stints": [
+   {
+    "org": "Texas Wesleyan University",
+    "level": "NAIA",
+    "role": "Graduate Assistant - Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Dylan Pettway enters his first season (2026) with Texas Wesleyan as the Tight Ends Coach"
+   },
+   {
+    "org": "Texas Wesleyan University",
+    "level": "NAIA",
+    "role": "linebacker",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "A former standout linebacker at Texas Wesleyan University Athletics"
+   },
+   {
+    "org": "Unnamed team in Romania",
+    "level": "pro/semi-pro",
+    "role": "player and Head Coach/Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "competing internationally in Romania, where he served in the dual role of player and Head Coach/Defensive Coordinator"
+   },
+   {
+    "org": "Omaha Beef",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Pettway also spent time with the Omaha Beef"
+   },
+   {
+    "org": "Tulsa Oilers",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He later joined the Tulsa Oilers"
+   }
+  ],
+  "notes": "Professional career overall 2023-2026; per-team years not stated. Romania stint was both playing and coaching (as_player false since coaching role)."
+ },
+ {
+  "name": "Mark Benjamin",
+  "program_id": "naia-texas-wesleyan",
+  "current_title": "Graduate Assistant - Assistant Running Backs Coach",
+  "bio_url": "https://ramsports.net/sports/football/roster/coaches/mark-benjamin/2338",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Texas Wesleyan University",
+    "level": "NAIA",
+    "role": "Graduate Assistant - Assistant Running Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Graduate Assistant - Assistant Running Backs Coach"
+   }
+  ],
+  "notes": "No bio text on page."
+ },
+ {
+  "name": "Javhi Blomquist",
+  "program_id": "naia-texas-wesleyan",
+  "current_title": "Graduate Assistant - Assistant Defensive Backs Coach",
+  "bio_url": "https://ramsports.net/sports/football/roster/coaches/javhi-blomquist/2339",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Texas Wesleyan University",
+    "level": "NAIA",
+    "role": "Assistant Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Javhi Blomquist enters his first season (2026) with Texas Wesleyan as the Assistant Defensive Backs Coach"
+   },
+   {
+    "org": "University of St. Thomas (Minnesota)",
+    "level": "NCAA D-I FCS",
+    "role": "defensive back",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "finishing his playing career at St. Thomas University in St. Paul, MN"
+   },
+   {
+    "org": "Benedictine College",
+    "level": "NAIA",
+    "role": "defensive back",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "a defensive back for Benedictine College from 2021-2024"
+   }
+  ],
+  "notes": "St. Thomas season year inferred as after Benedictine 2021-2024; degree/alma mater not stated."
+ },
+ {
+  "name": "Kennedy Brantley",
+  "program_id": "naia-texas-wesleyan",
+  "current_title": "Student Assistant - Assistant Wide Receivers Coach",
+  "bio_url": "https://ramsports.net/sports/football/roster/coaches/kennedy-brantley/2343",
+  "exclude": true,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Texas Wesleyan University",
+    "level": "NAIA",
+    "role": "Student Assistant - Assistant Wide Receivers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Student Assistant - Assistant Wide Receivers Coach"
+   }
+  ],
+  "notes": "No bio text on page. Student assistant."
+ },
+ {
+  "name": "Hunter Schultz",
+  "program_id": "naia-texas-wesleyan",
+  "current_title": "Student Assistant - Assistant Offensive and Defensive Line Coach",
+  "bio_url": "https://ramsports.net/sports/football/roster/coaches/hunter-schultz/2344",
+  "exclude": true,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Texas Wesleyan University",
+    "level": "NAIA",
+    "role": "Student Assistant - Assistant Offensive and Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Student Assistant - Assistant Offensive and Defensive Line Coach"
+   }
+  ],
+  "notes": "No bio text on page. Student assistant."
+ }
+]

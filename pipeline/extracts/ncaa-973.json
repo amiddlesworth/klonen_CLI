@@ -1,0 +1,596 @@
+[
+ {
+  "name": "Tony Kunczewski",
+  "program_id": "ncaa-973",
+  "current_title": "Head Coach / Safeties Coach",
+  "bio_url": "https://berryvikings.com/sports/football/roster/coaches/tony-kunczewski/675",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Grove City College",
+  "stints": [
+   {
+    "org": "Berry College",
+    "level": "NCAA D-III",
+    "role": "Head Coach / Safeties Coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Tony Kunczewski was named the first head football coach in Berry College history on April 16, 2012."
+   },
+   {
+    "org": "LaGrange College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Head Strength and Conditioning Coach",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Kunczewski was the defensive coordinator and head strength and conditioning coach at LaGrange for seven seasons"
+   },
+   {
+    "org": "Bowdoin College",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was at Bowdoin during the 2004-05 academic year as the defensive backs coach."
+   },
+   {
+    "org": "Allegheny College",
+    "level": "NCAA D-III",
+    "role": "Outside Linebackers / Inside Linebackers",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He served at Allegheny from 2001-2004, coaching outside linebackers his first season and inside linebackers the next two years"
+   },
+   {
+    "org": "Allegheny College",
+    "level": "NCAA D-III",
+    "role": "Co-Special Teams Coordinator / Strength and Conditioning Coach",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He served at Allegheny from 2001-2004, coaching outside linebackers his first season and inside linebackers the next two years"
+   },
+   {
+    "org": "Grove City College",
+    "level": "NCAA D-III",
+    "role": "Strong Safety / Outside Linebacker / Cornerback (team captain)",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 1999,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "was a two-time first-team All-Conference player at Grove City College, in Grove City, Penn."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Joel Elliott",
+  "program_id": "ncaa-973",
+  "current_title": "Defensive Coordinator / Linebackers Coach",
+  "bio_url": "https://berryvikings.com/sports/football/roster/coaches/joel-elliott/676",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Berry College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Linebackers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Coordinator / Linebackers Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "John Sikora",
+  "program_id": "ncaa-973",
+  "current_title": "Offensive Coordinator / Offensive Line Coach",
+  "bio_url": "https://berryvikings.com/sports/football/roster/coaches/john-sikora/678",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Waynesburg University",
+  "stints": [
+   {
+    "org": "Berry College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was promoted to offensive coordinator in the spring of 2024"
+   },
+   {
+    "org": "Berry College",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "John Sikora joined Berry College's Football Program in the summer of 2022 as their offensive line coach"
+   },
+   {
+    "org": "Stanford University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Assistant / Offensive Line Assistant",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2018-21, Sikora worked for Stanford University as an offensive assistant and an offensive line assistant."
+   },
+   {
+    "org": "Waynesburg University",
+    "level": "NCAA D-III",
+    "role": "Assistant Defensive Line Coach / Linebackers Coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He served as linebackers coach in 2016 and assistant defensive line coach in 2015"
+   },
+   {
+    "org": "Waynesburg University",
+    "level": "NCAA D-III",
+    "role": "Strength and conditioning, recruiting, video operations",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He served as linebackers coach in 2016 and assistant defensive line coach in 2015"
+   },
+   {
+    "org": "Waynesburg University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Sikora played collegiate football at Waynesburg"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Bernard Granville",
+  "program_id": "ncaa-973",
+  "current_title": "Assistant Coach - Defensive Line",
+  "bio_url": "https://berryvikings.com/sports/football/roster/coaches/bernard-granville/677",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Berry College",
+  "stints": [
+   {
+    "org": "Berry College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Defensive Line",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "returns to Berry College as an assistant football coach responsible for the defensive line in 2022"
+   },
+   {
+    "org": "Cedar Shoals High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Granville was the defensive line coach for the 2021 season, the offensive line coach for the 2020 season"
+   },
+   {
+    "org": "Cedar Shoals High School",
+    "level": "high school",
+    "role": "Assistant Wrestling Coach",
+    "sport": "wrestling",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Granville worked as an assistant wrestling coach at Cedar Shoals from October 2019"
+   },
+   {
+    "org": "Berry College",
+    "level": "NCAA D-III",
+    "role": "Player (four-year starter)",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2016,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Granville was a four-year starter for the Vikings from 2013-16."
+   },
+   {
+    "org": "Campbell High School",
+    "level": "high school",
+    "role": "Assistant Coach (defensive line)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Prior to Cedar Shoals, Granville was an assistant football coach"
+   },
+   {
+    "org": "Campbell High School",
+    "level": "high school",
+    "role": "Assistant Wrestling Coach",
+    "sport": "wrestling",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "assistant wrestling coach, and assistant track & field coach at Campbell High School in Smyrna, Ga."
+   },
+   {
+    "org": "Campbell High School",
+    "level": "high school",
+    "role": "Assistant Track & Field Coach",
+    "sport": "track and field",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "assistant wrestling coach, and assistant track & field coach at Campbell High School in Smyrna, Ga."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Max James",
+  "program_id": "ncaa-973",
+  "current_title": "Assistant Coach - Quarterbacks",
+  "bio_url": "https://berryvikings.com/sports/football/roster/coaches/max-james/680",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Berry College",
+    "level": "NCAA D-III",
+    "role": "Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "James joined the Vikings for the 2024 season to serve as the Quarterbacks coach."
+   },
+   {
+    "org": "Eastern Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive and Defensive Graduate Assistant",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He most recently served as an Offensive and Defensive Graduate Assistant at Eastern Michigan University since 2022."
+   },
+   {
+    "org": "Valparaiso University",
+    "level": "NCAA D-I FCS",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "With James serving as running backs coach, the team rushed for 23 touchdowns in Fall 2021"
+   },
+   {
+    "org": "University of Tennessee, Knoxville",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant (quarterbacks / wide receivers)",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spending time on staff at the University of Tennessee from 2019-2021 as a graduate assistant"
+   },
+   {
+    "org": "Cincinnati Christian University",
+    "level": "NAIA",
+    "role": "Offensive Coordinator / Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "James was the offensive coordinator and quarterbacks coach at Cincinnati Christian University from 2017-2019"
+   },
+   {
+    "org": "St. Xavier High School",
+    "level": "high school",
+    "role": "Offensive Coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as an offensive coach at his alma mater, St. Xavier High School in Cincinnati, from 2011-2017"
+   },
+   {
+    "org": "Valparaiso University",
+    "level": "NCAA D-I FCS",
+    "role": "Quarterbacks Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he served as the Quarterbacks coach at Valparaiso University after being promoted from the Running Backs Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tobin Sharp",
+  "program_id": "ncaa-973",
+  "current_title": "Assistant Coach",
+  "bio_url": "https://berryvikings.com/sports/football/roster/coaches/tobin-sharp/682",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "North Carolina Wesleyan College",
+  "stints": [
+   {
+    "org": "Berry College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Sharp joins the Vikings"
+   },
+   {
+    "org": "Dakota State University",
+    "level": "NAIA",
+    "role": "Graduate Assistant / Area Recruiter / Camp Coordinator (running backs and wide receivers)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "serving a year at Dakota State University with the Trojans as a graduate assistant/area recruiter and camp coordinator"
+   },
+   {
+    "org": "Taylor University",
+    "level": "NAIA",
+    "role": "Position Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Sharp was a position coach for three seasons at NAIA Taylor University."
+   },
+   {
+    "org": "University of Michigan",
+    "level": "NCAA D-I FBS",
+    "role": "Recruiting and Scouting Intern",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "an internship for recruiting and scouting with the University of Michigan football program"
+   },
+   {
+    "org": "Sports Info Solutions",
+    "level": "unknown",
+    "role": "Video and Draft Scout",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "time as a video and draft scout for Sports Info Solutions"
+   },
+   {
+    "org": "North Carolina Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Quarterback / Tight End",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Sharp played as a quarterback and tight end during his collegiate career on the gridiron at North Carolina Wesleyan College"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Andrew Brookes",
+  "program_id": "ncaa-973",
+  "current_title": "Assistant Coach - Tight Ends",
+  "bio_url": "https://berryvikings.com/sports/football/roster/coaches/andrew-brookes/688",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Virginia Commonwealth University",
+  "stints": [
+   {
+    "org": "Berry College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Tight Ends",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Berry College football staff in March of 2026"
+   },
+   {
+    "org": "University of Richmond",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Quality Control Coach / Operations & Player Personnel Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he served as Defensive Quality Control Coach and Operations & Player Personnel Assistant"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mo Houshieh",
+  "program_id": "ncaa-973",
+  "current_title": "Assistant Coach - Safeties",
+  "bio_url": "https://berryvikings.com/sports/football/roster/coaches/mo-houshieh/689",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Berry College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Safeties",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach - Safeties"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Christopher Lewis",
+  "program_id": "ncaa-973",
+  "current_title": "Graduate Assistant - Wide Receivers",
+  "bio_url": "https://berryvikings.com/sports/football/roster/coaches/christopher-lewis/690",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Berry College",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant - Wide Receivers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Graduate Assistant - Wide Receivers"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Braxton Goodwin",
+  "program_id": "ncaa-973",
+  "current_title": "Graduate Assistant - Cornerbacks",
+  "bio_url": "https://berryvikings.com/sports/football/roster/coaches/braxton-goodwin/691",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Salve Regina University",
+  "stints": [
+   {
+    "org": "Berry College",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant - Cornerbacks",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Braxton Goodwin enters his first season at Berry College in 2026 as the Cornerbacks Coach"
+   },
+   {
+    "org": "Salve Regina University",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "before being promoted to Defensive Backs Coach in 2025"
+   },
+   {
+    "org": "Salve Regina University",
+    "level": "NCAA D-III",
+    "role": "Cornerbacks Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Goodwin began his coaching career as the Cornerbacks Coach in 2023 and 2024"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Brock Skinner",
+  "program_id": "ncaa-973",
+  "current_title": "Strength & Conditioning Coordinator",
+  "bio_url": "https://berryvikings.com/sports/football/roster/coaches/brock-skinner/681",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Berry College",
+  "stints": [
+   {
+    "org": "Berry College",
+    "level": "NCAA D-III",
+    "role": "Strength & Conditioning Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2024, Skinner coached three All-SAA selections that combined for a total of 1,630 receiving yards"
+   },
+   {
+    "org": "Berry College",
+    "level": "NCAA D-III",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2023,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Skinner joined the Berry Football staff after playing five seasons as a Viking from 2019-2023."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

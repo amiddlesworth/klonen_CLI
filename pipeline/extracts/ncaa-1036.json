@@ -1,0 +1,664 @@
+[
+ {
+  "name": "Greg Etter",
+  "program_id": "ncaa-1036",
+  "current_title": "Head Coach",
+  "bio_url": "https://cuwfalcons.com/sports/football/roster/coaches/greg-etter/788",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Concordia University Wisconsin",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Greg Etter completed his 18th season as Concordia University Wisconsin\u2019s head football coach in 2025"
+   },
+   {
+    "org": "Carthage College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Prior to CUW, he served as defensive coordinator at Carthage College"
+   },
+   {
+    "org": "South Dakota State University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Coordinator / Special Teams Coordinator / Defensive Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Etter spent 12 seasons at South Dakota State University, serving as defensive coordinator, special teams coordinator, and defensive backs coach."
+   },
+   {
+    "org": "University of Wisconsin-Madison",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant (defensive backs)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Etter began his collegiate coaching career at the University of Wisconsin, where he assisted with the defensive backs"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Curran White",
+  "program_id": "ncaa-1036",
+  "current_title": "Offensive Coordinator / Offensive Line",
+  "bio_url": "https://cuwfalcons.com/sports/football/roster/coaches/curran-white/789",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Wayne State College",
+  "stints": [
+   {
+    "org": "Concordia University Wisconsin",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Offensive Line",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Curran White has served as Offensive Coordinator at Concordia Wisconsin since 2020 and coaches the Falcons Offensive Line."
+   },
+   {
+    "org": "Bethany College",
+    "level": "NAIA",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2019 White was Head Football Coach at Bethany College in Kansas."
+   },
+   {
+    "org": "Ottawa University",
+    "level": "NAIA",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "White Spent the 2017 and 2018 seasons as the Offensive Coordinator at Ottawa University in Ottawa, Kansas."
+   },
+   {
+    "org": "Concordia University Nebraska",
+    "level": "NAIA",
+    "role": "Assistant Head Coach / Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2012 to 2016, White was the Assistant Head Coach and Offensive Coordinator at Concordia University Nebraska"
+   },
+   {
+    "org": "Missouri Valley College",
+    "level": "NAIA",
+    "role": "Offensive Line Coach / Run Game Coordinator",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Offensive Line Coach and Run Game Coordinator at Missouri Valley College in Marshall, Missouri from 2005 to 2011"
+   },
+   {
+    "org": "Wayne State College (Nebraska)",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "where he was an assistant football coach and recruiting coordinator from 2001 to 2005"
+   },
+   {
+    "org": "Wayne State College (Nebraska)",
+    "level": "NCAA D-II",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "White played collegiately at Wayne State College in Wayne, Nebraska"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Joseph Federico",
+  "program_id": "ncaa-1036",
+  "current_title": "Pass Game Coordinator / QB Coach / Recruiting Coordinator",
+  "bio_url": "https://cuwfalcons.com/sports/football/roster/coaches/joseph-federico/790",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Concordia University Wisconsin",
+  "stints": [
+   {
+    "org": "Concordia University Wisconsin",
+    "level": "NCAA D-III",
+    "role": "Pass Game Coordinator / Quarterbacks Coach / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Joseph Federico enters his fourth season with the Falcons in 2026"
+   },
+   {
+    "org": "University of Jamestown",
+    "level": "NCAA D-II",
+    "role": "Quarterbacks Coach / Co-Special Teams Coordinator / Academic Coordinator",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Federico came to Concordia from the University of Jamestown in North Dakota, where he spent six seasons."
+   },
+   {
+    "org": "Concordia University Wisconsin",
+    "level": "NCAA D-III",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2016,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "continuing his playing career at Concordia University Wisconsin from 2015-2016"
+   },
+   {
+    "org": "Phoenix College",
+    "level": "NJCAA/JUCO",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2014,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Federico played quarterback at Phoenix College (Ariz.) from 2012-2014"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jeff Merritt",
+  "program_id": "ncaa-1036",
+  "current_title": "Defensive Coordinator / DB Coach",
+  "bio_url": "https://cuwfalcons.com/sports/football/roster/coaches/jeff-merritt/798",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Doane University",
+  "stints": [
+   {
+    "org": "Concordia University Wisconsin",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Jeff Merritt is in his second season with the Concordia University Wisconsin football staff in 2026"
+   },
+   {
+    "org": "Hastings College",
+    "level": "NAIA",
+    "role": "Defensive Secondary Coach / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Merritt arrived in Mequon after four seasons at Hastings College, where he served as the Defensive Secondary Coach"
+   },
+   {
+    "org": "Midland University",
+    "level": "NAIA",
+    "role": "Safeties Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "from Midland University in December 2020 while serving as the Safeties Coach"
+   },
+   {
+    "org": "Doane University",
+    "level": "NAIA",
+    "role": "Student Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he remained with the program as a Student Assistant before earning his bachelor\u2019s degree in history in 2018"
+   },
+   {
+    "org": "Doane University",
+    "level": "NAIA",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Merritt played four years at Doane University"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Nicholas Erling",
+  "program_id": "ncaa-1036",
+  "current_title": "Defensive Line Coach",
+  "bio_url": "https://cuwfalcons.com/sports/football/roster/coaches/nicholas-erling/791",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Culver-Stockton College",
+  "stints": [
+   {
+    "org": "Concordia University Wisconsin",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach (elevated from Offensive Graduate Assistant)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Erling is in his third season with the CUW football program in 2026"
+   },
+   {
+    "org": "Culver-Stockton College",
+    "level": "NAIA",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "he played Offensive Line at Culver-Stockton College (Canton, Mo) for 5 seasons"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tristan Simpson-King",
+  "program_id": "ncaa-1036",
+  "current_title": "Outside Linebacker Coach",
+  "bio_url": "https://cuwfalcons.com/sports/football/roster/coaches/tristan-simpson-king/799",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Eureka College",
+  "stints": [
+   {
+    "org": "Concordia University Wisconsin",
+    "level": "NCAA D-III",
+    "role": "Defensive Graduate Assistant (Outside Linebackers)",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Simpson-King will enter his second season as the Defensive Graduate Assistant for the CUW football program in 2026."
+   },
+   {
+    "org": "East Peoria High School",
+    "level": "high school",
+    "role": "Wide Receivers Coach / Pass Game Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2024, he served as the Wide Receivers Coach and Pass Game Coordinator at East Peoria High School"
+   },
+   {
+    "org": "Eureka College",
+    "level": "NCAA D-III",
+    "role": "Wide Receiver / Special Teams",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2023,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "While attending Eureka College from 2020-2023, Simpson-King played wide receiver"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ashar Thomas",
+  "program_id": "ncaa-1036",
+  "current_title": "Wide Receivers Coach",
+  "bio_url": "https://cuwfalcons.com/sports/football/roster/coaches/ashar-thomas/821",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Concordia University Wisconsin",
+  "stints": [
+   {
+    "org": "Concordia University Wisconsin",
+    "level": "NCAA D-III",
+    "role": "Offensive Graduate Assistant (Wide Receivers)",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Thomas will be in his first season as the Offensive Graduate Assistant for the CUW football program in 2026."
+   },
+   {
+    "org": "Concordia University Wisconsin",
+    "level": "NCAA D-III",
+    "role": "Running Back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "he played running back over his five seasons with the Falcons"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Richie Dehnel",
+  "program_id": "ncaa-1036",
+  "current_title": "Assistant Defensive Backs Coach",
+  "bio_url": "https://cuwfalcons.com/sports/football/roster/coaches/richie-dehnel/794",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Concordia University Wisconsin",
+    "level": "NCAA D-III",
+    "role": "Assistant Defensive Backs Coach (also linebackers and returners)",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Richie Dehnel enters his 13th season with the Concordia Wisconsin football program in 2026."
+   },
+   {
+    "org": "Riverside University High School",
+    "level": "high school",
+    "role": "Running Backs / Linebackers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Dehnel spent three years at Riverside University High School coaching running backs and linebackers."
+   },
+   {
+    "org": "St. Mary's Springs Academy",
+    "level": "high school",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "played high school football at St. Mary's Springs Academy"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Zak DeWindt",
+  "program_id": "ncaa-1036",
+  "current_title": "Assistant Linebackers Coach",
+  "bio_url": "https://cuwfalcons.com/sports/football/roster/coaches/zak-dewindt/793",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Concordia University Wisconsin",
+  "stints": [
+   {
+    "org": "Concordia University Wisconsin",
+    "level": "NCAA D-III",
+    "role": "Assistant Linebackers Coach (outside linebackers, previously defensive backs)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Since joining the coaching staff, he has worked with the defensive backs and now primarily coaches the Falcons\u2019 outside linebackers."
+   },
+   {
+    "org": "Concordia University Wisconsin",
+    "level": "NCAA D-III",
+    "role": "Defensive Back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "deWindt was a four-year member of the CUW football program, primarily playing defensive back"
+   },
+   {
+    "org": "Concordia University Wisconsin",
+    "level": "NCAA D-III",
+    "role": "Athlete",
+    "sport": "track and field",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He also competed on the Falcons\u2019 track and field team for two years."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Whitney Dobson",
+  "program_id": "ncaa-1036",
+  "current_title": "Linebackers Coach",
+  "bio_url": "https://cuwfalcons.com/sports/football/roster/coaches/whitney-dobson/792",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Concordia University Wisconsin",
+  "stints": [
+   {
+    "org": "Concordia University Wisconsin",
+    "level": "NCAA D-III",
+    "role": "Inside Linebackers Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Whitney Dobson is in his seventh year as the Concordia University Wisconsin Football inside linebackers coach in the 2026 season."
+   },
+   {
+    "org": "Cedarburg High School",
+    "level": "high school",
+    "role": "Defensive Coordinator / Co-Defensive Coordinator / Defensive Backs",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "defensive backs coach for Cedarburg High School in Wisconsin from 2017 to 2019"
+   },
+   {
+    "org": "Cedarburg High School",
+    "level": "high school",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Dobson also served as the defensive backs coach for Cedarburg from 2014 to 2015."
+   },
+   {
+    "org": "West Bend West High School",
+    "level": "high school",
+    "role": "Running Backs / Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "running backs coach and defensive backs coach for West Bend West High School from 2010 to 2013"
+   },
+   {
+    "org": "Concordia University Wisconsin",
+    "level": "NCAA D-III",
+    "role": "Wide Receiver / Defensive Back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "he played four years of football, two years as a wide receiver and two as a defensive back"
+   },
+   {
+    "org": "Concordia University Wisconsin",
+    "level": "NCAA D-III",
+    "role": "Athlete",
+    "sport": "track and field",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "ran two years on the track team"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tyler Ryan",
+  "program_id": "ncaa-1036",
+  "current_title": "Assistant Offensive Line",
+  "bio_url": "https://cuwfalcons.com/sports/football/roster/coaches/tyler-ryan/795",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Concordia University Wisconsin",
+  "stints": [
+   {
+    "org": "Concordia University Wisconsin",
+    "level": "NCAA D-III",
+    "role": "Assistant Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Tyler Ryan enters his seventh season as the assistant offensive line coach with Concordia University Wisconsin in 2026."
+   },
+   {
+    "org": "Concordia University Wisconsin",
+    "level": "NCAA D-III",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "While attending CUW he played football for two seasons for the Falcons on the offensive line."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Keith Casey",
+  "program_id": "ncaa-1036",
+  "current_title": "Assistant Defensive Line Coach",
+  "bio_url": "https://cuwfalcons.com/sports/football/roster/coaches/keith-casey/796",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "University of Wisconsin-Oshkosh",
+  "stints": [
+   {
+    "org": "Concordia University Wisconsin",
+    "level": "NCAA D-III",
+    "role": "Assistant Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Keith Casey enters his fifth season with the Concordia Wisconsin football program in 2026."
+   },
+   {
+    "org": "George S. Parker High School",
+    "level": "high school",
+    "role": "Defensive Back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "played his high school football at George S. Parker High School and lettered three years as a defensive back"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jake Riportella",
+  "program_id": "ncaa-1036",
+  "current_title": "Running Backs Coach",
+  "bio_url": "https://cuwfalcons.com/sports/football/roster/coaches/jake-riportella/797",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Concordia University Wisconsin",
+  "stints": [
+   {
+    "org": "Concordia University Wisconsin",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Jake Riportella is in his fourth season coaching for the Falcons in 2026."
+   },
+   {
+    "org": "Waukesha South High School",
+    "level": "high school",
+    "role": "Tight Ends / Linebackers Coach / Head Strength and Conditioning Coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He comes to Concordia from Waukesha South High School, where he spent the last three years."
+   },
+   {
+    "org": "Concordia University Wisconsin",
+    "level": "NCAA D-III",
+    "role": "Fullback / Tight End",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2019,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Rip played fullback/tight end at Concordia University Wisconsin from 2016 to 2020."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

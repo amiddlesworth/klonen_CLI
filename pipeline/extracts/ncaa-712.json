@@ -1,0 +1,528 @@
+[
+ {
+  "name": "Tyler Moody",
+  "program_id": "ncaa-712",
+  "current_title": "Head Coach / Slots",
+  "bio_url": "https://tcnjathletics.com/sports/football/roster/coaches/tyler-moody/2755",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Centre College",
+  "stints": [
+   {
+    "org": "The College of New Jersey",
+    "level": "NCAA D-III",
+    "role": "Head Coach / Slots",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Tyler Moody became the 14th head coach in TCNJ football history in March of 2025."
+   },
+   {
+    "org": "Stonehill College",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Coordinator / Associate Head Coach / Quarterbacks",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the Skyhawks went 8-2 in 2021 before officially joining the Division I ranks in 2022"
+   },
+   {
+    "org": "Stonehill College",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Line / Run Game Coordinator / Offensive Coordinator / Associate Head Coach / Quarterbacks",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Moody came to TCNJ after a 14-year stint at Stonehill College"
+   },
+   {
+    "org": "University of Massachusetts, Amherst",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Moody spent one season at the University of Massachusetts, where he served as assistant offensive line coach"
+   },
+   {
+    "org": "Amherst College",
+    "level": "NCAA D-III",
+    "role": "Defensive Assistant",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Moody spent two seasons as a defensive assistant at Amherst College"
+   },
+   {
+    "org": "Centre College",
+    "level": "NCAA D-III",
+    "role": "Player (four-year starter, senior captain)",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2007,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Moody is a 2008 graduate of Centre College, where he was a four-year starter and senior captain"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Bobby Jones",
+  "program_id": "ncaa-712",
+  "current_title": "Offensive Coordinator / Quarterbacks",
+  "bio_url": "https://tcnjathletics.com/sports/football/roster/coaches/bobby-jones/2758",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Washington and Lee University",
+  "stints": [
+   {
+    "org": "The College of New Jersey",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Bobby Jones joined new head coach Tyler Moody's staff as offensive coordinator in June of 2025."
+   },
+   {
+    "org": "Archbishop Curley High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "after a year as head coach at Baltimore powerhouse Archbishop Curley High School"
+   },
+   {
+    "org": "Washington and Lee University",
+    "level": "NCAA D-III",
+    "role": "Associate Head Coach / Offensive Coordinator / Offensive Line / Tight Ends / Quarterbacks / Wide Receivers",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "During his time at W&L (2018-23), Jones served as associate head coach and offensive coordinator"
+   },
+   {
+    "org": "Springfield College",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant (A Backs)",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jones coached the A backs as a graduate assistant at Springfield from 2015 to 2017"
+   },
+   {
+    "org": "Rutgers, The State University of New Jersey, New Brunswick",
+    "level": "NCAA D-I FBS",
+    "role": "Player Development (helped coach tight ends and offensive line)",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jones spent a year working in player development at Rutgers"
+   },
+   {
+    "org": "Washington and Lee University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line (four-year starter)",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2013,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Jones was a four-year starter on the offensive line at W&L"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Dean Schofield",
+  "program_id": "ncaa-712",
+  "current_title": "Defensive Coordinator / Defensive Backs",
+  "bio_url": "https://tcnjathletics.com/sports/football/roster/coaches/dean-schofield/2763",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Pennsylvania State University",
+  "stints": [
+   {
+    "org": "The College of New Jersey",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Defensive Backs",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Dean Schofield was promoted to defensive coordinator in the spring of 2026"
+   },
+   {
+    "org": "The College of New Jersey",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Defensive Backs",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Schofield made the jump to DC following a year on staff as special teams coordinator and defensive backs coach"
+   },
+   {
+    "org": "The College of New Jersey",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers / Pass Game Coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he also coached outside linebackers and strong safeties in 2019"
+   },
+   {
+    "org": "The College of New Jersey",
+    "level": "NCAA D-III",
+    "role": "Outside Linebackers / Strong Safeties",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he also coached outside linebackers and strong safeties in 2019"
+   },
+   {
+    "org": "Maranatha High School",
+    "level": "high school",
+    "role": "Offensive Coordinator / Quarterbacks / Strength and Conditioning Coordinator",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2018, he served as offensive coordinator, quarterbacks coach, and strength and conditioning coordinator at Maranatha High School"
+   },
+   {
+    "org": "Whittier College",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Cornerbacks / Wide Receivers / Pass Game Coordinator",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Whittier, where he spent the 2016 and 2017 campaigns as special teams coordinator"
+   },
+   {
+    "org": "Princeton University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive and Special Teams Quality Control / Video Coordinator / Director of Analytics",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Schofield spent three years at Princeton, first as defensive and special teams quality control coach (2013-14)"
+   },
+   {
+    "org": "Princeton University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive and Special Teams Quality Control",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Schofield spent three years at Princeton, first as defensive and special teams quality control coach (2013-14)"
+   },
+   {
+    "org": "Pennsbury High School",
+    "level": "high school",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Schofield played his high school football at Pennsbury"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Rusty McKinney",
+  "program_id": "ncaa-712",
+  "current_title": "Special Teams Coordinator / Defensive Line",
+  "bio_url": "https://tcnjathletics.com/sports/football/roster/coaches/rusty-mckinney/2779",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Towson University",
+  "stints": [
+   {
+    "org": "The College of New Jersey",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Defensive Line",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the TCNJ coaching staff before the 2026 season, serving as special teams coordinator and defensive line coach"
+   },
+   {
+    "org": "Davenport University",
+    "level": "NCAA D-II",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "after a season as defensive line coach at Division II Davenport University"
+   },
+   {
+    "org": "Arizona Cardinals",
+    "level": "pro/semi-pro",
+    "role": "Defensive Assistant (Defensive Line)",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "as a defensive assistant working with the defensive line with the Arizona Cardinals (2019-23)"
+   },
+   {
+    "org": "Miami Dolphins",
+    "level": "pro/semi-pro",
+    "role": "Defensive Quality Control Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "as a defensive quality control coach with the Miami Dolphins (2016-19)"
+   },
+   {
+    "org": "Cleveland Browns",
+    "level": "pro/semi-pro",
+    "role": "Coaching Intern",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "McKinney made stops as a coaching intern with the Cleveland Browns (2014-16)"
+   },
+   {
+    "org": "Bentley University",
+    "level": "NCAA D-II",
+    "role": "Special Teams Coordinator / Linebackers / Defensive Coordinator / Strength and Conditioning Coordinator",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He then went on to Division II Bentley University, where he spent five seasons"
+   },
+   {
+    "org": "Saint Anselm College",
+    "level": "NCAA D-II",
+    "role": "Outside Linebackers / Assistant Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "McKinney began his coaching career as outside linebackers coach at Division II Saint Anselm College in 2008"
+   },
+   {
+    "org": "Towson University",
+    "level": "NCAA D-I FCS",
+    "role": "Linebacker (four-year letterman, senior co-captain)",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 2001,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "McKinney played at Towson University, where he was a four-year letterman at linebacker."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Khani Glover",
+  "program_id": "ncaa-712",
+  "current_title": "Running Backs",
+  "bio_url": "https://tcnjathletics.com/sports/football/roster/coaches/khani-glover-18/2756",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "The College of New Jersey",
+  "stints": [
+   {
+    "org": "The College of New Jersey",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Glover is in his second season as running backs coach at his alma mater."
+   },
+   {
+    "org": "The College of New Jersey",
+    "level": "NCAA D-III",
+    "role": "Running Back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Glover was a standout back in his own right at TCNJ"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Max Hayford",
+  "program_id": "ncaa-712",
+  "current_title": "Wide Receivers",
+  "bio_url": "https://tcnjathletics.com/sports/football/roster/coaches/max-hayford-22/2778",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "The College of New Jersey",
+  "stints": [
+   {
+    "org": "The College of New Jersey",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Max Hayford joined his alma mater's staff as wide receivers coach before the 2026 season."
+   },
+   {
+    "org": "The College of New Jersey",
+    "level": "NCAA D-III",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2021,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Hayford played wide receiver himself for the Lions, breaking out as a senior with 18 receptions"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Beau Lanzidelle",
+  "program_id": "ncaa-712",
+  "current_title": "Tight Ends",
+  "bio_url": "https://tcnjathletics.com/sports/football/roster/coaches/beau-lanzidelle/2780",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "The College of New Jersey",
+    "level": "NCAA D-III",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Beau Lanzidelle joined the TCNJ football coaching staff in the summer of 2026"
+   },
+   {
+    "org": "Merrimack College",
+    "level": "NCAA D-I FCS",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "before transferring to Merrimack to play out the rest of his career (2023-25)"
+   },
+   {
+    "org": "Rutgers, The State University of New Jersey, New Brunswick",
+    "level": "NCAA D-I FBS",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Lanzidelle was a two-year member of the football team at Rutgers"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Drew Clugsten",
+  "program_id": "ncaa-712",
+  "current_title": "Inside Linebackers",
+  "bio_url": "https://tcnjathletics.com/sports/football/roster/coaches/drew-clugsten/2762",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "The College of New Jersey",
+    "level": "NCAA D-III",
+    "role": "Inside Linebackers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Inside Linebackers"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Yaniv Kovalski",
+  "program_id": "ncaa-712",
+  "current_title": "Graduate Assistant / Offensive Line",
+  "bio_url": "https://tcnjathletics.com/sports/football/roster/coaches/yaniv-kovalski/2757",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "The College of New Jersey",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant / Offensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Graduate Assistant/Offensive Line"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

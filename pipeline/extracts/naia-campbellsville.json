@@ -1,0 +1,571 @@
+[
+ {
+  "name": "Hunter Brown",
+  "program_id": "naia-campbellsville",
+  "current_title": "Head Coach",
+  "bio_url": "https://campbellsvilletigers.com/sports/football/roster/coaches/hunter-brown/1984",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Campbellsville University",
+  "stints": [
+   {
+    "org": "Campbellsville University",
+    "level": "unknown",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Entering 2026-27 : Eighth year"
+   },
+   {
+    "org": "Campbellsville University",
+    "level": "unknown",
+    "role": "quarterbacks coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined Campbellsville’s coaching staff as quarterbacks coach in January 2019"
+   },
+   {
+    "org": "Campbellsville University",
+    "level": "NAIA",
+    "role": "quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2017,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Led the NAIA in passing yards per game in 2016 and 2017"
+   }
+  ],
+  "notes": "Eighth year in 2026-27 at Campbellsville implies staff since 2019 (consistent with Jan 2019 hire); year promoted to head coach not stated. Graduated 2018. Native of Hendersonville, TN. Program header lists NCAA Division III; current level left unknown as bio text does not state it."
+ },
+ {
+  "name": "Jody Ford",
+  "program_id": "naia-campbellsville",
+  "current_title": "Assistant Coach / Defensive Coordinator",
+  "bio_url": "https://campbellsvilletigers.com/sports/football/roster/coaches/jody-ford/1985",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Central Missouri",
+  "stints": [
+   {
+    "org": "Campbellsville University",
+    "level": "unknown",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Entering 2025-26: 3rd Year"
+   },
+   {
+    "org": "Texas Lutheran University",
+    "level": "NCAA D-III",
+    "role": "Recruiting Coordinator / assistant coach (defense)",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Jody was at Texas Lutheran University as a Recruiting Coordinator and an assistant coach on defense for 8 years"
+   },
+   {
+    "org": "University of the Incarnate Word",
+    "level": "NCAA D-I FCS",
+    "role": "assistant coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "one of those years working as an assistant at the University of the Incarnate Word"
+   },
+   {
+    "org": "Missouri Valley College",
+    "level": "NAIA",
+    "role": "Secondary Coach and Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Secondary Coach and Special Teams Coordinator at Missouri Valley College for the 2016 season"
+   },
+   {
+    "org": "Central Methodist University",
+    "level": "NAIA",
+    "role": "Head Coach and Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Head Coach and Defensive Coordinator at Central Methodist University in Missouri from 2012 to 2015"
+   },
+   {
+    "org": "Mayville State University",
+    "level": "NAIA",
+    "role": "Head Coach and Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Ford was the Head Coach and Defensive Coordinator at Mayville State University in North Dakota"
+   },
+   {
+    "org": "Quincy University",
+    "level": "NCAA D-II",
+    "role": "coach (role not stated)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Ford had stops at Quincy University in Illinois"
+   },
+   {
+    "org": "Culver-Stockton College",
+    "level": "NAIA",
+    "role": "coach (role not stated)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Culver-Stockton College in Missouri, and Occidental College in Los Angeles"
+   },
+   {
+    "org": "Occidental College",
+    "level": "NCAA D-III",
+    "role": "coach (role not stated)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Culver-Stockton College in Missouri, and Occidental College in Los Angeles"
+   }
+  ],
+  "notes": "Bio text says 31st year coaching college football, 14th as DC. TLU start 2017 inferred from Missouri Valley 2016 preceding it; TLU tenure (8 years incl. one at UIW) overlaps Campbellsville dates, so end left null. Master's from Northeastern State University (OK). Program header lists NCAA Division III; current level left unknown as bio text does not state it."
+ },
+ {
+  "name": "Matt Atwood",
+  "program_id": "naia-campbellsville",
+  "current_title": "Assistant Coach / Running Backs",
+  "bio_url": "https://campbellsvilletigers.com/sports/football/roster/coaches/matt-atwood/1986",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Campbellsville University",
+  "stints": [
+   {
+    "org": "Campbellsville University",
+    "level": "unknown",
+    "role": "Assistant Coach / Running Backs (previously wide receivers, outside linebackers)",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Matt Atwood returned to his alma mater in the fall of 2013 to coach wide receivers"
+   },
+   {
+    "org": "Allen County-Scottsville High School (KY)",
+    "level": "high school",
+    "role": "assistant coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Atwood spent the previous four years (2009-2013) coaching at Allen County-Scottsville High School"
+   },
+   {
+    "org": "Campbellsville University",
+    "level": "NAIA",
+    "role": "student assistant coach",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as a student assistant coach for Perry Thomas’ first year staff in 2008"
+   },
+   {
+    "org": "Campbellsville University",
+    "level": "NAIA",
+    "role": "wide receiver / special teams",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2007,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Atwood played wide receiver from 2004-2007 as well as playing on special teams"
+   },
+   {
+    "org": "Allen County-Scottsville High School (KY)",
+    "level": "high school",
+    "role": "player (four-year letter winner)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He was a four-year letter winner at Allen County-Scottsville High School"
+   }
+  ],
+  "notes": "Entering 2025-26 listed as 14th year at Campbellsville. Bio lists position as Outside Linebackers; header title says Running Backs. Program header lists NCAA Division III; current level left unknown as bio text does not state it."
+ },
+ {
+  "name": "Chris Lane",
+  "program_id": "naia-campbellsville",
+  "current_title": "Assistant Coach / Offensive Line / Director of Performance",
+  "bio_url": "https://campbellsvilletigers.com/sports/football/roster/coaches/chris-lane/1987",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Campbellsville University",
+    "level": "unknown",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Entering 2025-26: 3rd year"
+   },
+   {
+    "org": "Kentucky Christian University",
+    "level": "NAIA",
+    "role": "Offensive Line Coach and Head Strength and Conditioning Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Offensive Line Coach and Head Strength and Conditioning Coach at Kentucky Christian University"
+   },
+   {
+    "org": "Morehead State University",
+    "level": "NCAA D-I FCS",
+    "role": "assistant Strength and Conditioning Coach",
+    "sport": "strength and conditioning",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "assistant Strength and Conditioning Coach at Morehead State University"
+   },
+   {
+    "org": "Kentucky middle and high schools (unspecified)",
+    "level": "high school",
+    "role": "coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "coaching experience at both the middle school and high school levels in Kentucky"
+   },
+   {
+    "org": "Kentucky Wesleyan College",
+    "level": "NCAA D-II",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "was a former player at Kentucky Wesleyan College"
+   }
+  ],
+  "notes": "Combat veteran, US Marine Corps (non-sports). Also worked with Team Kentucky in the KYMSFA. Program header lists NCAA Division III; current level left unknown as bio text does not state it."
+ },
+ {
+  "name": "Jeff Owens",
+  "program_id": "naia-campbellsville",
+  "current_title": "Assistant Coach / Defensive Line",
+  "bio_url": "https://campbellsvilletigers.com/sports/football/roster/coaches/jeff-owens/1988",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Georgia",
+  "stints": [
+   {
+    "org": "Campbellsville University",
+    "level": "unknown",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Years at CU : 3rd Year"
+   },
+   {
+    "org": "Kentucky Christian University",
+    "level": "NAIA",
+    "role": "assistant coach (role not stated)",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Coach Owens joined Coach Russell's staff at Kentucky Christian University in 2022"
+   },
+   {
+    "org": "Savannah State University",
+    "level": "unknown",
+    "role": "Assistant Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Defensive Line Coach at Savannah State University"
+   },
+   {
+    "org": "Plantation High School (FL)",
+    "level": "high school",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Line Coach at Plantation High School"
+   },
+   {
+    "org": "West Forsyth High School",
+    "level": "high school",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Owens began his coaching career in 2011 at West Forsyth High School where he served as Defensive Line Coach"
+   },
+   {
+    "org": "Philadelphia Eagles",
+    "level": "pro/semi-pro",
+    "role": "draft pick",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Owens was drafted by the Philadelphia Eagles in the 2010 NFL Draft in the seventh round"
+   },
+   {
+    "org": "University of Georgia",
+    "level": "NCAA D-I FBS",
+    "role": "player",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2009,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "playing for the University of Georgia from 2005-2009"
+   }
+  ],
+  "notes": "Years at CU listed as 3rd year with no reference season. NFL stint is draft only; no playing time stated. Program header lists NCAA Division III; current level left unknown as bio text does not state it."
+ },
+ {
+  "name": "Bobby Burns",
+  "program_id": "naia-campbellsville",
+  "current_title": "Assistant Coach / Defensive Backs /  Recruiting Coordinator",
+  "bio_url": "https://campbellsvilletigers.com/sports/football/roster/coaches/bobby-burns/1989",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Louisville",
+  "stints": [
+   {
+    "org": "Campbellsville University",
+    "level": "unknown",
+    "role": "defensive backs coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "On Thursday, Feb. 8, 2018 head coach Perry Thomas announced the hiring of Bobby Burns"
+   },
+   {
+    "org": "Langston University",
+    "level": "NAIA",
+    "role": "wide receivers coach (spring) / defensive backs coach (fall)",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Burns coached for one season at Langston University"
+   },
+   {
+    "org": "Mercer Island High School (WA)",
+    "level": "high school",
+    "role": "defensive backs coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he coached the defensive backs at Mercer Island High School in Washington during the 2016 season"
+   },
+   {
+    "org": "Spanaway Lake High School (WA)",
+    "level": "high school",
+    "role": "coach (role not stated)",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2012 and 2013, Burns started coaching at Spanaway Lake High School in Washington"
+   },
+   {
+    "org": "University of Louisville",
+    "level": "NCAA D-I FBS",
+    "role": "cornerback",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2010,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "he earned Big East Athletic Academic Honors in both 2009 and 2010"
+   },
+   {
+    "org": "Butte College",
+    "level": "NJCAA/JUCO",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Burns' playing career included two seasons at Louisville and two seasons at Butte College"
+   }
+  ],
+  "notes": "Bio is stale (Entering 2020-21: 3rd year; updated December 2019). Langston year inferred as the season before the Feb 2018 hire. Program header lists NCAA Division III; current level left unknown as bio text does not state it."
+ },
+ {
+  "name": "Dominique Lewis",
+  "program_id": "naia-campbellsville",
+  "current_title": "Director of Football Operations",
+  "bio_url": "https://campbellsvilletigers.com/sports/football/roster/coaches/dominique-lewis/1990",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Union College",
+  "stints": [
+   {
+    "org": "Campbellsville University",
+    "level": "unknown",
+    "role": "Director of Football Operations",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Lewis enters his third season as the Director of Football Operations"
+   },
+   {
+    "org": "Kentucky Rush Soccer Club",
+    "level": "other",
+    "role": "coach",
+    "sport": "soccer",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2021-2022, Lewis was a coach at the Kentucky Rush Soccer Club"
+   },
+   {
+    "org": "Knox Central High School (KY)",
+    "level": "high school",
+    "role": "assistant girls' soccer coach",
+    "sport": "soccer",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "an assistant girls' soccer coach with Knox Central High School"
+   },
+   {
+    "org": "Union College (KY)",
+    "level": "NAIA",
+    "role": "athlete (soccer and track)",
+    "sport": "soccer; track",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Lewis was a two-sport athlete during his time at Union College (soccer and track)"
+   }
+  ],
+  "notes": "Third season derived from 'Entering 2025-26: 3rd Year'. Interned at Eastern Kentucky University and The Skill Factory (roles not stated). Non-sports: Community Coordinator of Residential Housing at Union College. Program header lists NCAA Division III; current level left unknown as bio text does not state it."
+ },
+ {
+  "name": "Robbie Gribbins",
+  "program_id": "naia-campbellsville",
+  "current_title": "Assistant Coach / Linebackers",
+  "bio_url": "https://campbellsvilletigers.com/sports/football/roster/coaches/robbie-gribbins/1991",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Campbellsville University",
+  "stints": [
+   {
+    "org": "Campbellsville University",
+    "level": "unknown",
+    "role": "Linebackers coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Gribbins, a Campbellsville, Ky. native, was hired in February 2020"
+   },
+   {
+    "org": "Campbellsville High School (KY)",
+    "level": "high school",
+    "role": "Defensive Coordinator, Linebackers Coach, and Strength Coordinator",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "finding a home at Campbellsville High School since 2007"
+   },
+   {
+    "org": "Campbellsville University",
+    "level": "NAIA",
+    "role": "linebacker",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2006,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "During his playing days (2004-2006), Gribbins led the Mid-South Conference in tackles"
+   },
+   {
+    "org": "Campbellsville High School (KY)",
+    "level": "high school",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "played for his father, head coach Perry Thomas , while he led the Campbellsville Eagles in the late 90s"
+   }
+  ],
+  "notes": "US Marine Corps veteran, served in Iraq 2003 (non-sports). End year of Campbellsville HS coaching not stated. Program header lists NCAA Division III; current level left unknown as bio text does not state it."
+ }
+]

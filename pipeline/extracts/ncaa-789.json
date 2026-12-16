@@ -1,0 +1,771 @@
+[
+ {
+  "name": "Mark Raymond",
+  "program_id": "ncaa-789",
+  "current_title": "Head Coach",
+  "bio_url": "https://ephsports.williams.edu/sports/football/roster/coaches/mark-raymond/1096",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University at Buffalo",
+  "stints": [
+   {
+    "org": "Williams College",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was named head coach on Feb. 24, 2016."
+   },
+   {
+    "org": "St. Lawrence University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "having spent six years as head coach at St. Lawrence University in Canton, New York"
+   },
+   {
+    "org": "Ithaca College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Then in 1999, he moved to Ithaca College, spending seven years as Defensive Coordinator."
+   },
+   {
+    "org": "State University of New York at Canton",
+    "level": "NCAA D-III",
+    "role": "Associate Head Coach",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 1998,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "before taking an Associate Head Coaching position at SUNY Canton in 1998"
+   },
+   {
+    "org": "Syracuse University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant Coach / Head Strength Coach",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He spent two years at Syracuse University as a Graduate Assistant Coach and Head Strength Coach"
+   },
+   {
+    "org": "St. Lawrence University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Linebackers / Defensive Ends / Wide Receivers) / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 1993,
+    "end_year": 1995,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "where he served as an Assistant Coach for three years (August 1993-May 1996)"
+   },
+   {
+    "org": "University at Buffalo, the State University of New York",
+    "level": "NCAA D-I FBS",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 1990,
+    "end_year": 1992,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Raymond was a three-year starter and team captain (1992) at the University at Buffalo"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mark McDonough",
+  "program_id": "ncaa-789",
+  "current_title": "Defensive Coordinator / Defensive Backs",
+  "bio_url": "https://ephsports.williams.edu/sports/football/roster/coaches/mark-mcdonough/1099",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Ithaca College",
+  "stints": [
+   {
+    "org": "Williams College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Defensive Backs",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "McDonough enters his 10th year as the defensive coordinator and defensive backs coach for the Williams College football team"
+   },
+   {
+    "org": "USA Football (U.S. National Team)",
+    "level": "unknown",
+    "role": "Linebackers",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "McDonough was the linebackers coach for the USA Football team that won the gold medal at the 2014 World Championships"
+   },
+   {
+    "org": "Ithaca College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "McDonough spent six seasons coaching at Ithaca College (2011-16), serving as the defensive coordinator and linebackers coach"
+   },
+   {
+    "org": "College of the Holy Cross",
+    "level": "NCAA D-I FCS",
+    "role": "Inside Linebackers / Outside Linebackers / Special Teams / Film-Video Coordinator",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He then joined the staff at Holy Cross and spent seven seasons (2005-11) with the Crusaders"
+   },
+   {
+    "org": "Springfield College",
+    "level": "NCAA D-III",
+    "role": "Inside Linebackers",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "McDonough's first intercollegiate coaching opportunity was at Springfield College from 2003-04"
+   },
+   {
+    "org": "Ithaca College",
+    "level": "NCAA D-III",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2001,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "McDonough played linebacker at Ithaca College and earned Third-Team All-American honors."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Nick Hennessey",
+  "program_id": "ncaa-789",
+  "current_title": "Offensive Coordinator",
+  "bio_url": "https://ephsports.williams.edu/sports/football/roster/coaches/nick-hennessey/1098",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Colgate University",
+  "stints": [
+   {
+    "org": "Williams College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In his first year as the offensive coordinator in 2021"
+   },
+   {
+    "org": "Williams College",
+    "level": "NCAA D-III",
+    "role": "Running Backs / Tight Ends",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In Hennessey's first season at Williams, he served as running backs and tight ends coach."
+   },
+   {
+    "org": "University of Tennessee at Chattanooga",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the University of Tennessee at Chattanooga (2017-18)"
+   },
+   {
+    "org": "John Carroll University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "John Carroll University (2016)"
+   },
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Western Michigan University (2014-15)"
+   },
+   {
+    "org": "St. Lawrence University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line, then Running Backs",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the offensive line coach then the running backs coach at St. Lawrence University (2010-13)"
+   },
+   {
+    "org": "Buffalo Bills",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A veteran of the NFL (Buffalo Bills)"
+   },
+   {
+    "org": "Omaha Nighthawks",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "the United Football League (Omaha Nighthawks)"
+   },
+   {
+    "org": "Hamilton Tiger-Cats",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "the Canadian Football League (Hamilton Tiger-Cats/British Columbia Lions)"
+   },
+   {
+    "org": "BC Lions",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "the Canadian Football League (Hamilton Tiger-Cats/British Columbia Lions)"
+   },
+   {
+    "org": "Colgate University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Tackle",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Hennessey was an All-American offensive tackle at Colgate University before embarking on a professional career."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ramon Mignott",
+  "program_id": "ncaa-789",
+  "current_title": "Linebackers Coach / Special Teams Coordinator / Assistant Recruiting Coordinator",
+  "bio_url": "https://ephsports.williams.edu/sports/football/roster/coaches/ramon-mignott/1097",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "St. Lawrence University",
+  "stints": [
+   {
+    "org": "Williams College",
+    "level": "NCAA D-III",
+    "role": "Linebackers / Special Teams Coordinator / Assistant Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Ramon Mignott enters his 11th year as an assistant coach for the Williams College football team in 2026"
+   },
+   {
+    "org": "St. Lawrence University",
+    "level": "NCAA D-III",
+    "role": "Running Back, then Outside Linebacker (senior year)",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2011,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A four-year letterman at St. Lawrence, Mignott played two years under Raymond (2010-11)."
+   },
+   {
+    "org": "St. Lawrence University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "was a member of Raymond's coaching staff that led the Saints to their second Liberty League Championship in 2015"
+   },
+   {
+    "org": "Unnamed high school",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "where he coached high school football for three years"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Chris Rorke",
+  "program_id": "ncaa-789",
+  "current_title": "Quarterbacks Coach",
+  "bio_url": "https://ephsports.williams.edu/sports/football/roster/coaches/chris-rorke/1100",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Dartmouth College",
+  "stints": [
+   {
+    "org": "Williams College",
+    "level": "NCAA D-III",
+    "role": "Quarterbacks",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Chris Rorke enters his fourth year as the quarterbacks coach for the Williams College football team in 2026."
+   },
+   {
+    "org": "Tabor Academy",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as head football coach and was a class dean at Tabor Academy in Marion, Massachusetts, from 2017-22"
+   },
+   {
+    "org": "Dartmouth College",
+    "level": "NCAA D-I FCS",
+    "role": "Pass Game Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2011-17, Rorke was the pass game coordinator at Dartmouth College, coaching the quarterbacks"
+   },
+   {
+    "org": "Trinity College (Connecticut)",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "having served as the offensive coordinator at Trinity College from 2006-11"
+   },
+   {
+    "org": "Lehigh University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Lehigh University, where he was the offensive coordinator from 2003-06"
+   },
+   {
+    "org": "Plymouth State University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Rorke was the head football coach and a physical education instructor at Plymouth State from 1999-2003"
+   },
+   {
+    "org": "Illinois Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 1993,
+    "end_year": 1998,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He wore two hats as the offensive coordinator of the football program and the head golf coach at Illinois Wesleyan"
+   },
+   {
+    "org": "Illinois Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "golf",
+    "start_year": 1993,
+    "end_year": 1998,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the head golf coach at Illinois Wesleyan in Bloomington, Illinois, from 1993-99"
+   },
+   {
+    "org": "Dartmouth College",
+    "level": "NCAA D-I FCS",
+    "role": "Receivers",
+    "sport": "football",
+    "start_year": 1991,
+    "end_year": 1993,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Rorke began his coaching career at his alma mater as the receivers coach from 1991-93"
+   },
+   {
+    "org": "Dartmouth College",
+    "level": "NCAA D-I FCS",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A 1989 graduate and a quarterback at Dartmouth College"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Dayna Moneta",
+  "program_id": "ncaa-789",
+  "current_title": "Running Backs Coach",
+  "bio_url": "https://ephsports.williams.edu/sports/football/roster/coaches/dayna-moneta/1102",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "SUNY Cortland",
+  "stints": [
+   {
+    "org": "Williams College",
+    "level": "NCAA D-III",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "enters her fourth season with the Williams College football program and second year as running backs coach in 2026"
+   },
+   {
+    "org": "Williams College",
+    "level": "NCAA D-III",
+    "role": "Assistant Offensive Line",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Previously, she was an assistant offensive line coach for the Ephs"
+   },
+   {
+    "org": "State University of New York at Cortland",
+    "level": "NCAA D-III",
+    "role": "Goalkeeper",
+    "sport": "women's soccer",
+    "start_year": 2007,
+    "end_year": 2010,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "she was a four-year participant for the Red Dragons, as a goalkeeper for the women's soccer team"
+   },
+   {
+    "org": "Lehman Educational Campus",
+    "level": "high school",
+    "role": "Athletic Director",
+    "sport": "athletics administration",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Moneta was a physical education teacher and athletic director at Lehman Educational Campus in the Bronx"
+   },
+   {
+    "org": "New York Sharks",
+    "level": "pro/semi-pro",
+    "role": "Center",
+    "sport": "football (women's)",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "New York Sharks (2018)"
+   },
+   {
+    "org": "New York Wolves",
+    "level": "pro/semi-pro",
+    "role": "Center",
+    "sport": "football (women's)",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "New York Wolves (2023)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Quinn Girard",
+  "program_id": "ncaa-789",
+  "current_title": "Secondary Coach",
+  "bio_url": "https://ephsports.williams.edu/sports/football/roster/coaches/quinn-girard/1245",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Plymouth State University",
+  "stints": [
+   {
+    "org": "Williams College",
+    "level": "NCAA D-III",
+    "role": "Secondary",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Quinn Girard joined the staff in the summer of 2026 and will serve as the secondary coach"
+   },
+   {
+    "org": "Union College (New York)",
+    "level": "NCAA D-III",
+    "role": "Cornerbacks",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "after spending the 2025 season at Union College where he worked primarily with the cornerbacks"
+   },
+   {
+    "org": "Plymouth State University",
+    "level": "NCAA D-III",
+    "role": "Defensive Back",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Girard was a five-year letter winner, playing in 30 games from 2018-22."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Sam Serrano",
+  "program_id": "ncaa-789",
+  "current_title": "Wide Receivers Coach",
+  "bio_url": "https://ephsports.williams.edu/sports/football/roster/coaches/sam-serrano/1231",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Utica University",
+  "stints": [
+   {
+    "org": "Williams College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Sam Serrano enters his first season as an assistant coach for the Williams College football and men's lacrosse programs"
+   },
+   {
+    "org": "Williams College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "men's lacrosse",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Sam Serrano enters his first season as an assistant coach for the Williams College football and men's lacrosse programs"
+   },
+   {
+    "org": "Springfield College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "men's lacrosse",
+    "start_year": 2025,
+    "end_year": 2026,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as an assistant men's lacrosse coach at Springfield College during the 2025-26 academic year"
+   },
+   {
+    "org": "Arsenal Lacrosse Club",
+    "level": "unknown",
+    "role": "Coach",
+    "sport": "lacrosse",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he worked as a coach for the Arsenal Lacrosse Club in Hudson Valley, New York, during the summer of 2025"
+   },
+   {
+    "org": "3d Lacrosse New England",
+    "level": "unknown",
+    "role": "Assistant",
+    "sport": "lacrosse",
+    "start_year": 2025,
+    "end_year": 2026,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "assisted with 3d Lacrosse New England in Boston during this past school year"
+   },
+   {
+    "org": "Springfield College",
+    "level": "NCAA D-III",
+    "role": "Player (graduate student)",
+    "sport": "men's lacrosse",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He played one year of lacrosse as a graduate student at Springfield in 2025"
+   },
+   {
+    "org": "Utica University",
+    "level": "NCAA D-III",
+    "role": "Player (senior-year captain)",
+    "sport": "men's lacrosse",
+    "start_year": 2020,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Serrano was a lacrosse student-athlete at Utica from 2020-24"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Joe Doyle",
+  "program_id": "ncaa-789",
+  "current_title": "Volunteer Assistant Coach",
+  "bio_url": "https://ephsports.williams.edu/sports/football/roster/coaches/joe-doyle/1103",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Williams College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Linebackers / Defensive Line / Offensive Line / Running Backs / Special Teams) / Operations Volunteer",
+    "sport": "football",
+    "start_year": 1985,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Joe Doyle came to Williams College in 1985 to join Head Coach Bob Odell's staff"
+   },
+   {
+    "org": "University of Massachusetts, Amherst",
+    "level": "NCAA D-I FBS",
+    "role": "Player",
+    "sport": "lacrosse",
+    "start_year": 1963,
+    "end_year": 1964,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Doyle played lacrosse at UMass in 1963 and 1964"
+   },
+   {
+    "org": "Hoosac Valley High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "For 17 years, Doyle was the Head Football Coach at Hoosac Valley High School"
+   },
+   {
+    "org": "University of Massachusetts, Amherst",
+    "level": "NCAA D-I FBS",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 1964,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "playing on the 1964 Yankee Conference Championship football team that played in the Tangerine Bowl"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mike Hennessey",
+  "program_id": "ncaa-789",
+  "current_title": "Volunteer Assistant Coach",
+  "bio_url": "https://ephsports.williams.edu/sports/football/roster/coaches/mike-hennessey/1104",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Williams College",
+    "level": "NCAA D-III",
+    "role": "Volunteer Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Volunteer Assistant Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

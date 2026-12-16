@@ -1,0 +1,841 @@
+[
+ {
+  "name": "Mike Leonard",
+  "program_id": "ncaa-2694",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://franklingrizzlies.com/sports/football/roster/coaches/mike-leonard/484",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Hanover College",
+  "stints": [
+   {
+    "org": "Franklin College",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "returned for his second stint as the head coach of the Franklin College football program in December of 2024"
+   },
+   {
+    "org": "Franklin College",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "his 17 years leading the program from 2003-19"
+   },
+   {
+    "org": "Hanover College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hanover College Offensive Coordinator 1999-2002"
+   },
+   {
+    "org": "Recruit Seagulls (Tokyo, Japan)",
+    "level": "pro/semi-pro",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 1998,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Tokyo Seagulls Offensive Coordinator 1998"
+   },
+   {
+    "org": "Wittenberg University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Wittenberg University Offensive Coordinator 1996-97"
+   },
+   {
+    "org": "Recruit Seagulls (Tokyo, Japan)",
+    "level": "pro/semi-pro",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 1993,
+    "end_year": 1995,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Tokyo Segulls Offensive Coordinator 1993-95"
+   },
+   {
+    "org": "Butler University",
+    "level": "NCAA D-I FCS",
+    "role": "Quarterbacks",
+    "sport": "football",
+    "start_year": 1992,
+    "end_year": 1992,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Butler University Quarterbacks 1992"
+   },
+   {
+    "org": "Holy Cross College",
+    "level": "unknown",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 1991,
+    "end_year": 1991,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Holy Cross College Wide Receivers 1991"
+   },
+   {
+    "org": "Hanover College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 1987,
+    "end_year": 1990,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hanover College Offensive Coordinator 1987-90"
+   },
+   {
+    "org": "University of Alabama",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 1986,
+    "end_year": 1986,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "University of Alabama Graduate Assistant 1986"
+   },
+   {
+    "org": "DePauw University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 1984,
+    "end_year": 1985,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "DePauw University Graduate Assistant 1984-85"
+   },
+   {
+    "org": "Hanover College",
+    "level": "NCAA D-III",
+    "role": "Player (quarterback, team captain)",
+    "sport": "football",
+    "start_year": 1980,
+    "end_year": 1983,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "As a quarterback at Hanover College, he lettered four years."
+   },
+   {
+    "org": "The University of Tulsa",
+    "level": "NCAA D-I FBS",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "the University of Alabama, the University of Tulsa, Hanover College"
+   },
+   {
+    "org": "Hanover College",
+    "level": "NCAA D-III",
+    "role": "Head Track & Field Coach",
+    "sport": "track and field",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Leonard had been both the head track & field coach at Hanover College"
+   },
+   {
+    "org": "Hanover College",
+    "level": "NCAA D-III",
+    "role": "Head Men's Tennis Coach",
+    "sport": "tennis",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "as well as the head men\u2019s tennis coach"
+   },
+   {
+    "org": "Franklin Community High School",
+    "level": "high school",
+    "role": "JV Softball Coach",
+    "sport": "softball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "as well as JV softball coach at Franklin Community High School"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Steve Rock",
+  "program_id": "ncaa-2694",
+  "current_title": "Associate Head Coach / Special Teams Coordinator",
+  "bio_url": "https://franklingrizzlies.com/sports/football/roster/coaches/steve-rock/486",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Indiana University Indianapolis",
+  "stints": [
+   {
+    "org": "Franklin College",
+    "level": "NCAA D-III",
+    "role": "Associate Head Coach / Special Teams Coordinator (also Recruiting Coordinator / Linebackers)",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Franklin coaching staff in the spring of 2007"
+   },
+   {
+    "org": "Center Grove High School",
+    "level": "high school",
+    "role": "Varsity Assistant (Special Teams Coordinator / Running Backs / Receivers)",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "has served as a varsity assistant coach at Center Grove High School since 2004"
+   },
+   {
+    "org": "Bloomington High School South",
+    "level": "high school",
+    "role": "Varsity Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he was a varsity assistant at Bloomington South, Lawrence Central, Plainfield and Cascade high schools"
+   },
+   {
+    "org": "Lawrence Central High School",
+    "level": "high school",
+    "role": "Varsity Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he was a varsity assistant at Bloomington South, Lawrence Central, Plainfield and Cascade high schools"
+   },
+   {
+    "org": "Plainfield High School",
+    "level": "high school",
+    "role": "Varsity Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he was a varsity assistant at Bloomington South, Lawrence Central, Plainfield and Cascade high schools"
+   },
+   {
+    "org": "Cascade High School",
+    "level": "high school",
+    "role": "Varsity Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he was a varsity assistant at Bloomington South, Lawrence Central, Plainfield and Cascade high schools"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Daniel Hill",
+  "program_id": "ncaa-2694",
+  "current_title": "Offensive Coordinator",
+  "bio_url": "https://franklingrizzlies.com/sports/football/roster/coaches/daniel-hill/483",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Ball State University",
+  "stints": [
+   {
+    "org": "Franklin College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Offensive Line",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Daniel Hill is entering his fourth season as the offensive coordinator and play caller for the Grizzlies."
+   },
+   {
+    "org": "Monmouth College (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Quarterbacks / Offensive Skill / Special Teams",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hill spent a pair of seasons at Monmouth College in Illinois, where he coached quarterbacks"
+   },
+   {
+    "org": "Berry College",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Wide Receivers / Tight Ends",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "a successful two-year run at Berry College in Georgia, where Hill was the special teams coordinator"
+   },
+   {
+    "org": "Illinois Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant (Wide Receivers / Punt Team)",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hill started his coaching career as a graduate assistant at Illinois Wesleyan (2017-18)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Kenny Kuzmuk",
+  "program_id": "ncaa-2694",
+  "current_title": "Defensive Coordinator / Defensive Backs Coach",
+  "bio_url": "https://franklingrizzlies.com/sports/football/roster/coaches/kenny-kuzmuk/485",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Western New England University",
+  "stints": [
+   {
+    "org": "Franklin College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Defensive Backs",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "enters his third season as Franklin College's defensive coordinator in 2026"
+   },
+   {
+    "org": "Methodist University",
+    "level": "NCAA D-III",
+    "role": "Cornerbacks, later Special Teams Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Kuzmuk was hired at Methodist for the spring 2021 season, coaching the cornerbacks"
+   },
+   {
+    "org": "Alfred State College",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he was the coach of the defensive backs at Alfred State College in 2020"
+   },
+   {
+    "org": "Juniata College",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Kuzmuk began his coaching career in 2018 at Juniata College, where he was in charge of the defensive backs"
+   },
+   {
+    "org": "Western New England University",
+    "level": "NCAA D-III",
+    "role": "Player (multiple positions)",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2017,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "he was a member of the Golden Bears football team from 2014-17"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Logan Haston",
+  "program_id": "ncaa-2694",
+  "current_title": "Quarterbacks & Wide Receivers Coach",
+  "bio_url": "https://franklingrizzlies.com/sports/football/roster/coaches/logan-haston/482",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Manchester University",
+  "stints": [
+   {
+    "org": "Franklin College",
+    "level": "NCAA D-III",
+    "role": "Quarterbacks & Wide Receivers / Passing Game",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Logan Haston joined the Franklin coaching staff in June 2026"
+   },
+   {
+    "org": "Columbus North High School",
+    "level": "high school",
+    "role": "Head Coach (and Assistant Athletic Director)",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "after four years at Columbus North High School, where he served as the head football coach"
+   },
+   {
+    "org": "Fishers High School",
+    "level": "high school",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he was the offensive coordinator and quarterbacks coach at Fishers High School"
+   },
+   {
+    "org": "Manchester University",
+    "level": "NCAA D-III",
+    "role": "Quarterbacks",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Haston began his coaching career as the quarterbacks coach at his alma mater of Manchester University"
+   },
+   {
+    "org": "Manchester University",
+    "level": "NCAA D-III",
+    "role": "Player (quarterback, team captain)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "as a former quarterback himself, he was a team captain and part of the winningest senior class in school history"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Coby Martin",
+  "program_id": "ncaa-2694",
+  "current_title": "Defensive Ends Coach",
+  "bio_url": "https://franklingrizzlies.com/sports/football/roster/coaches/coby-martin/523",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Austin College",
+  "stints": [
+   {
+    "org": "Franklin College",
+    "level": "NCAA D-III",
+    "role": "Defensive Ends",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Ends Coach"
+   },
+   {
+    "org": "Austin College",
+    "level": "NCAA D-III",
+    "role": "Offensive Student Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he became an offensive student assistant on the Austin coaching staff"
+   },
+   {
+    "org": "Austin College",
+    "level": "NCAA D-III",
+    "role": "Player (cornerback / punter)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "where he competed at the Division III level for three seasons as a cornerback"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mike Wynn",
+  "program_id": "ncaa-2694",
+  "current_title": "Running Backs Coach",
+  "bio_url": "https://franklingrizzlies.com/sports/football/roster/coaches/mike-wynn-88/494",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Franklin College",
+  "stints": [
+   {
+    "org": "Franklin College",
+    "level": "NCAA D-III",
+    "role": "Running Backs / Snappers / Holders / Kickers",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Mike Wynn joined the Franklin College staff in 2018"
+   },
+   {
+    "org": "Whiteland Community High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": 1989,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Coach Wynn joined the staff after coaching at nearby Whiteland High School from 1989-2018"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Aaron Karrer",
+  "program_id": "ncaa-2694",
+  "current_title": "Offensive Line Coach",
+  "bio_url": "https://franklingrizzlies.com/sports/football/roster/coaches/aaron-karrer/487",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Indiana State University",
+  "stints": [
+   {
+    "org": "Franklin College",
+    "level": "NCAA D-III",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Aaron Karrer joined the Franklin College football staff in 2026 as the offensive line coach"
+   },
+   {
+    "org": "Columbus North High School",
+    "level": "high school",
+    "role": "Assistant Coach (Offensive Line / Tight Ends)",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "helped the Bull Dogs amass a 157-107 record from 2000 through 2023"
+   },
+   {
+    "org": "Indiana State University",
+    "level": "NCAA D-I FCS",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Karrer went on to Indiana State, where he played football"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Kendal Kendrick",
+  "program_id": "ncaa-2694",
+  "current_title": "Defensive Line Coach",
+  "bio_url": "https://franklingrizzlies.com/sports/football/roster/coaches/kendal-kendrick/488",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Ball State University",
+  "stints": [
+   {
+    "org": "Franklin College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Kendal Kendrick is in his first season as the defensive line coach for Franklin College."
+   },
+   {
+    "org": "Ball State University",
+    "level": "NCAA D-I FBS",
+    "role": "Player (walk-on, later scholarship)",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "originally walking on at Ball State in 2017 before earning a scholarship two years later"
+   },
+   {
+    "org": "Franklin Central High School",
+    "level": "high school",
+    "role": "Defensive Line (and freshman Defensive Coordinator)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "His coaching career started back at Franklin Central, where he spent two seasons coaching the defensive line"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tim Bless",
+  "program_id": "ncaa-2694",
+  "current_title": "Cornerbacks Coach",
+  "bio_url": "https://franklingrizzlies.com/sports/football/roster/coaches/tim-bless/493",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Indianapolis",
+  "stints": [
+   {
+    "org": "Franklin College",
+    "level": "NCAA D-III",
+    "role": "Cornerbacks",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Tim Bless joined the Franklin College football staff in 2026 as cornerbacks coach."
+   },
+   {
+    "org": "Columbus North High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "guided the Bull Dogs to a 147-95 record and school-best .607 win percentage from 2000 through 2021"
+   },
+   {
+    "org": "Paoli High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He then served as Paoli's head coach in 1998 and 1999"
+   },
+   {
+    "org": "Lebanon High School",
+    "level": "high school",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was the defensive coordinator at Lebanon High School from 1995 through 1997."
+   },
+   {
+    "org": "Pike High School",
+    "level": "high school",
+    "role": "Junior Varsity Assistant",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1994,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Tim Bless began his career in coaching as a Pike High School junior varsity assistant in 1994."
+   },
+   {
+    "org": "University of Indianapolis",
+    "level": "NCAA D-II",
+    "role": "Player (defensive back / outside linebacker)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He went on to the University of Indianapolis, where he was a defensive back and outside linebacker"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Rob Henkle",
+  "program_id": "ncaa-2694",
+  "current_title": "Assistant Wide Receivers Coach",
+  "bio_url": "https://franklingrizzlies.com/sports/football/roster/coaches/rob-henkle/491",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Franklin College",
+    "level": "NCAA D-III",
+    "role": "Assistant Wide Receivers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Wide Receivers Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jon Acton",
+  "program_id": "ncaa-2694",
+  "current_title": "Assistant Defensive Backs Coach",
+  "bio_url": "https://franklingrizzlies.com/sports/football/roster/coaches/jon-acton/495",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Franklin College",
+    "level": "NCAA D-III",
+    "role": "Assistant Defensive Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Defensive Backs Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Michael Keown",
+  "program_id": "ncaa-2694",
+  "current_title": "Recruiting Intern",
+  "bio_url": "https://franklingrizzlies.com/sports/football/roster/coaches/michael-keown/541",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Franklin College",
+    "level": "NCAA D-III",
+    "role": "Recruiting Intern",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Recruiting Intern"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Bud Boughton",
+  "program_id": "ncaa-2694",
+  "current_title": "Chaplain / Director of Professional Development",
+  "bio_url": "https://franklingrizzlies.com/sports/football/roster/coaches/bud-boughton/489",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Franklin College",
+    "level": "NCAA D-III",
+    "role": "Chaplain / Director of Professional Development / assistant position coach (offensive line, tight ends, wide receivers)",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "has been actively involved with the Franklin College football program for 12 seasons (2007)"
+   },
+   {
+    "org": "Ball State University",
+    "level": "NCAA D-I FBS",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Coach Boughton\u2019s previous coaching experience includes stints at Ball State University and Earlham College."
+   },
+   {
+    "org": "Earlham College",
+    "level": "NCAA D-III",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Coach Boughton\u2019s previous coaching experience includes stints at Ball State University and Earlham College."
+   },
+   {
+    "org": "University at Buffalo, the State University of New York",
+    "level": "NCAA D-I FBS",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Bud played his college football at the University of Buffalo and Ashland University (OH)"
+   },
+   {
+    "org": "Ashland University",
+    "level": "NCAA D-II",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Bud played his college football at the University of Buffalo and Ashland University (OH)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

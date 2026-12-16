@@ -1,0 +1,373 @@
+[
+ {
+  "name": "Chris Douglas",
+  "program_id": "ncaa-22989",
+  "current_title": "Head Coach / Quarterbacks",
+  "bio_url": "https://lyonscots.com/sports/football/roster/coaches/chris-douglas/947",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Southwestern College",
+  "stints": [
+   {
+    "org": "Lyon College",
+    "level": "NCAA D-III",
+    "role": "Head Coach / Quarterbacks",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Chris Douglas serves as the head coach for the Lyon Football program and has been leading the team since 2020."
+   },
+   {
+    "org": "MacMurray College",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "During his tenure at MacMurray College, Coach Douglas spent nine seasons with the team"
+   },
+   {
+    "org": "Southwestern College",
+    "level": "NAIA",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Coach Douglas served as the head coach at his alma mater, Southwestern College."
+   },
+   {
+    "org": "Abilene Christian University",
+    "level": "NCAA D-I FCS",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "including Abilene Christian University, Jamestown College, and Highland Community College"
+   },
+   {
+    "org": "University of Jamestown",
+    "level": "NCAA D-II",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "including Abilene Christian University, Jamestown College, and Highland Community College"
+   },
+   {
+    "org": "Highland Community College",
+    "level": "NJCAA/JUCO",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "including Abilene Christian University, Jamestown College, and Highland Community College"
+   },
+   {
+    "org": "Stigler High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he served as the head coach at Stigler High School in Oklahoma"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Andy Paider",
+  "program_id": "ncaa-22989",
+  "current_title": "Defensive Coordinator / Defensive Line",
+  "bio_url": "https://lyonscots.com/sports/football/roster/coaches/andy-paider/948",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Lawrence University",
+  "stints": [
+   {
+    "org": "Lyon College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Defensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Andy Paider joins the Scots' football program as the Defensive Coordinator."
+   },
+   {
+    "org": "Lawrence University",
+    "level": "NCAA D-III",
+    "role": "Co-Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "before returning to Lawrence as the co-defensive coordinator in 2021."
+   },
+   {
+    "org": "Gannon University",
+    "level": "NCAA D-II",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2020, Paider took on the role of defensive line coach at Gannon University"
+   },
+   {
+    "org": "MacMurray College",
+    "level": "NCAA D-III",
+    "role": "Associate Head Coach and Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "As the associate head coach and defensive coordinator from 2017 to 2019"
+   },
+   {
+    "org": "Wilmington College (Ohio)",
+    "level": "NCAA D-III",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "transitioning to coach linebackers at Wilmington College in 2016."
+   },
+   {
+    "org": "St. Norbert College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as the defensive line coach at St. Norbert College in 2015"
+   },
+   {
+    "org": "Lawrence University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "assumed the role of defensive line coach at his alma mater during the 2014 season"
+   },
+   {
+    "org": "Lawrence University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A standout player during his time at Lawrence University, Paider graduated in 2014"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Will Lawhorn",
+  "program_id": "ncaa-22989",
+  "current_title": "Offensive Coordinator / Offensive Line Coach",
+  "bio_url": "https://lyonscots.com/sports/football/roster/coaches/will-lawhorn/958",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Rockford University",
+  "stints": [
+   {
+    "org": "Lyon College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "began his second stint on the Lyon College football staff last season, and will be taking on a new role"
+   },
+   {
+    "org": "Rockford University",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Offensive Line Coach / Strength and Conditioning Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Rockford University, where he made a significant impact as the special teams coordinator, offensive line coach"
+   },
+   {
+    "org": "MacMurray College",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach / Assistant Strength and Conditioning Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "During his tenure at MacMurray, he played a crucial role as the offensive line coach"
+   },
+   {
+    "org": "Lyon College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach / Head Strength and Conditioning Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Lawhorn previously served Lyon College as both the defensive line coach and head strength and conditioning coach"
+   },
+   {
+    "org": "Rockford University",
+    "level": "NCAA D-III",
+    "role": "Player (offensive line, First Team All-NACC)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Lawhorn was a four-year member of the Rockford University football team."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Alex Townsend",
+  "program_id": "ncaa-22989",
+  "current_title": "Co-Special Teams Coordinator / Defensive Backs",
+  "bio_url": "https://lyonscots.com/sports/football/roster/coaches/alex-townsend/950",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Lyon College",
+    "level": "NCAA D-III",
+    "role": "Co-Special Teams Coordinator / Defensive Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Co-Special Teams Coordinator/Defensive Backs"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Beau Parkevich",
+  "program_id": "ncaa-22989",
+  "current_title": "Co-Special Teams Coordinator / Runningbacks & Tight Ends Coach",
+  "bio_url": "https://lyonscots.com/sports/football/roster/coaches/beau-parkevich/980",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Lyon College",
+    "level": "NCAA D-III",
+    "role": "Co-Special Teams Coordinator / Running Backs & Tight Ends Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Co-Special Teams Coordinator/Runningbacks & Tight Ends Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Matthew Jones",
+  "program_id": "ncaa-22989",
+  "current_title": "Linebackers Coach",
+  "bio_url": "https://lyonscots.com/sports/football/roster/coaches/matthew-jones/960",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Lyon College",
+    "level": "NCAA D-III",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Linebackers Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Xavier Long",
+  "program_id": "ncaa-22989",
+  "current_title": "Wide Recievers Coach",
+  "bio_url": "https://lyonscots.com/sports/football/roster/coaches/xavier-long/952",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Lyon College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Wide Recievers Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Andrew Smith",
+  "program_id": "ncaa-22989",
+  "current_title": "Conerbacks Coach",
+  "bio_url": "https://lyonscots.com/sports/football/roster/coaches/andrew-smith/990",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Lyon College",
+    "level": "NCAA D-III",
+    "role": "Cornerbacks Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Conerbacks Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

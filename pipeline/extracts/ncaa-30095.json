@@ -1,0 +1,1314 @@
+[
+ {
+  "name": "Lance Anderson",
+  "program_id": "ncaa-30095",
+  "current_title": "Head Coach",
+  "bio_url": "https://utahtechtrailblazers.com/sports/football/roster/coaches/lance-anderson/1304",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Idaho State University",
+  "stints": [
+   {
+    "org": "Brigham Young University",
+    "level": "NCAA D-I FBS",
+    "role": "walk-on",
+    "sport": "football",
+    "start_year": 1989,
+    "end_year": 1989,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "1989: BYU – Walk-on"
+   },
+   {
+    "org": "Idaho State University",
+    "level": "NCAA D-I FCS",
+    "role": "walk-on linebacker",
+    "sport": "football",
+    "start_year": 1993,
+    "end_year": 1994,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "played two seasons as a walk-on linebacker at Idaho State in 1993-94"
+   },
+   {
+    "org": "Idaho State University",
+    "level": "NCAA D-I FCS",
+    "role": "running backs coach",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1997-98: Idaho State – 1997 – Running Backs"
+   },
+   {
+    "org": "Idaho State University",
+    "level": "NCAA D-I FCS",
+    "role": "tight ends / assistant offensive line coach",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 1998,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1998 - Tight Ends/Assistant Offensive Line"
+   },
+   {
+    "org": "Mobile Admirals (Regional Football League)",
+    "level": "pro/semi-pro",
+    "role": "running backs coach",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Mobile Admirals (Regional Football League) – Running Backs"
+   },
+   {
+    "org": "Bucknell University",
+    "level": "NCAA D-I FCS",
+    "role": "tight ends / assistant offensive line coach",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1999 – Tight Ends/Assistant Offensive Line"
+   },
+   {
+    "org": "Bucknell University",
+    "level": "NCAA D-I FCS",
+    "role": "tight ends / assistant offensive line / recruiting coordinator",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2000 - Tight Ends/Assistant Offensive Line/Recruiting Coordinator"
+   },
+   {
+    "org": "Bucknell University",
+    "level": "NCAA D-I FCS",
+    "role": "defensive line / recruiting coordinator",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2001-02 – Defensive Line/Recruiting Coordinator"
+   },
+   {
+    "org": "Saint Mary's College of California",
+    "level": "unknown",
+    "role": "co-defensive coordinator / defensive line",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2003: Saint Mary’s – Co-Defensive Coordinator/Defensive Line"
+   },
+   {
+    "org": "Utah State University",
+    "level": "NCAA D-I FBS",
+    "role": "outside linebackers coach",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2004: Utah State – Outside Linebackers"
+   },
+   {
+    "org": "University of San Diego",
+    "level": "NCAA D-I FCS",
+    "role": "defensive line / recruiting coordinator",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "coached the defensive line and served as recruiting coordinator under Harbaugh at the University of San Diego from 2005-06"
+   },
+   {
+    "org": "Stanford University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive line / recruiting coordinator",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2007-09 – Defensive Line/Recruiting Coordinator"
+   },
+   {
+    "org": "Stanford University",
+    "level": "NCAA D-I FBS",
+    "role": "outside linebackers / recruiting coordinator",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2010-13 – Outside Linebackers/Recruiting Coordinator"
+   },
+   {
+    "org": "Stanford University",
+    "level": "NCAA D-I FBS",
+    "role": "Willie Shaw Director of Defense / outside linebackers",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2014-17 – Willie Shaw Director of Defense/Outside Linebackers"
+   },
+   {
+    "org": "Stanford University",
+    "level": "NCAA D-I FBS",
+    "role": "associate head coach / Willie Shaw Director of Defense / outside linebackers",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018-22 – Associate Head Coach/Willie Shaw Director of Defense/Outside Linebackers"
+   },
+   {
+    "org": "Stanford University",
+    "level": "NCAA D-I FBS",
+    "role": "interim head coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "November 2022-December 2022 – Interim Head Coach"
+   },
+   {
+    "org": "Boise State University",
+    "level": "NCAA D-I FBS",
+    "role": "senior offensive analyst",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as an offensive senior analyst at Boise State during the 2023 season"
+   },
+   {
+    "org": "Utah Tech University",
+    "level": "NCAA D-I FCS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024-current: Utah Tech – Head Football Coach"
+   }
+  ],
+  "notes": "Bachelor's in Biology, Idaho State 1997. Name header has a double space ('Lance  Anderson'). Program header lists Utah Tech as NCAA Division III; Utah Tech football is FCS, used NCAA D-I FCS."
+ },
+ {
+  "name": "Greg Stevens",
+  "program_id": "ncaa-30095",
+  "current_title": "Offensive Coordinator/QB Coach",
+  "bio_url": "https://utahtechtrailblazers.com/sports/football/roster/coaches/greg-stevens/1305",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Eastern Oregon University",
+  "stints": [
+   {
+    "org": "Snow College",
+    "level": "NJCAA/JUCO",
+    "role": "quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "was an All-Conference quarterback at Snow College"
+   },
+   {
+    "org": "Eastern Oregon University",
+    "level": "NAIA",
+    "role": "quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "concluding his career at his alma mater, where he was team MVP as a senior"
+   },
+   {
+    "org": "Colorado Mesa University",
+    "level": "NCAA D-II",
+    "role": "staff",
+    "sport": "football",
+    "start_year": 1992,
+    "end_year": 1994,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent time on the staffs at Colorado Mesa (1992-94)"
+   },
+   {
+    "org": "Eastern Arizona College",
+    "level": "NJCAA/JUCO",
+    "role": "staff",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Eastern Arizona (1995-97)"
+   },
+   {
+    "org": "Snow College",
+    "level": "NJCAA/JUCO",
+    "role": "staff",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 1998,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "and Snow College (1998)"
+   },
+   {
+    "org": "University of Arkansas at Monticello",
+    "level": "NCAA D-II",
+    "role": "offensive coordinator",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2001,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "offensive coordinator stints at Stephen F. Austin (2002-04) and Arkansas-Monticello (1999-2001)"
+   },
+   {
+    "org": "Stephen F. Austin State University",
+    "level": "NCAA D-I FCS",
+    "role": "offensive coordinator",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "offensive coordinator stints at Stephen F. Austin (2002-04) and Arkansas-Monticello (1999-2001)"
+   },
+   {
+    "org": "Utah State University",
+    "level": "NCAA D-I FBS",
+    "role": "wide receivers coach",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "wide receivers coach for four seasons at Utah State (2005-08)"
+   },
+   {
+    "org": "Delta State University",
+    "level": "NCAA D-II",
+    "role": "offensive coordinator",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Stevens served as offensive coordinator at Delta State (2010-11)"
+   },
+   {
+    "org": "Southeastern Louisiana University",
+    "level": "NCAA D-I FCS",
+    "role": "coach (role not stated)",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "his second stint with the Lion program (also 2012-13)"
+   },
+   {
+    "org": "Eastern Illinois University",
+    "level": "NCAA D-I FCS",
+    "role": "offensive coordinator",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Stevens served as offensive coordinator at Eastern Illinois for four seasons (2014-17)"
+   },
+   {
+    "org": "Southeastern Louisiana University",
+    "level": "NCAA D-I FCS",
+    "role": "offensive coordinator / quarterbacks coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spending the last six seasons in the same capacity at Southeastern Louisiana (2018-23)"
+   },
+   {
+    "org": "Utah Tech University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Coordinator/QB Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Trailblazer program as its offensive coordinator and quarterbacks coach ahead of the 2024 season"
+   }
+  ],
+  "notes": "1992 graduate of Eastern Oregon; playing years not stated. Role in first SE Louisiana stint not specified. Program header lists Utah Tech as NCAA Division III; Utah Tech football is FCS, used NCAA D-I FCS."
+ },
+ {
+  "name": "Ray Clark",
+  "program_id": "ncaa-30095",
+  "current_title": "Defensive Coordinator/Defensive Backs Coach",
+  "bio_url": "https://utahtechtrailblazers.com/sports/football/roster/coaches/ray-clark/1313",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of San Diego",
+    "level": "NCAA D-I FCS",
+    "role": "safety",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2017,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Clark played four seasons at San Diego from 2014-17"
+   },
+   {
+    "org": "Montana State University-Northern",
+    "level": "NAIA",
+    "role": "defensive backs coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Montana State-Northern (2018 - defensive backs coach)"
+   },
+   {
+    "org": "University of Idaho",
+    "level": "NCAA D-I FCS",
+    "role": "defensive graduate assistant",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2019 - defensive graduate assistant coach"
+   },
+   {
+    "org": "University of San Diego",
+    "level": "NCAA D-I FCS",
+    "role": "nickels coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "San Diego (2020 - nickels coach)"
+   },
+   {
+    "org": "University of Idaho",
+    "level": "NCAA D-I FCS",
+    "role": "nickels coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Idaho (2021 - nickels coach"
+   },
+   {
+    "org": "Stanford University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive line quality control",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Stanford (2022 - defensive line quality control)"
+   },
+   {
+    "org": "Arizona State University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive backs graduate assistant",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "defensive backs graduate assistant coach at Arizona State in 2023"
+   },
+   {
+    "org": "Utah Tech University",
+    "level": "NCAA D-I FCS",
+    "role": "defensive backs coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Clark had served as defensive backs coach in 2024 and in the spring of 2025"
+   },
+   {
+    "org": "Utah Tech University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Coordinator/Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "new defensive coordinator and defensive backs coach ahead of the 2026 season"
+   }
+  ],
+  "notes": "Utah Tech DB coach stint ended spring 2025 (no 2025 fall season stated). Program header lists Utah Tech as NCAA Division III; Utah Tech football is FCS, used NCAA D-I FCS."
+ },
+ {
+  "name": "Kyan Brumfield",
+  "program_id": "ncaa-30095",
+  "current_title": "Special Teams Coordinator",
+  "bio_url": "https://utahtechtrailblazers.com/sports/football/roster/coaches/kyan-brumfield/1306",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Colgate University",
+  "stints": [
+   {
+    "org": "Colgate University",
+    "level": "NCAA D-I FCS",
+    "role": "defensive back",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2019,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Brumfield played collegiately at Colgate (2017-19), Texas Tech (2020), Nebraska (2021) and Florida International (2022)"
+   },
+   {
+    "org": "Texas Tech University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive back",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Brumfield played collegiately at Colgate (2017-19), Texas Tech (2020), Nebraska (2021) and Florida International (2022)"
+   },
+   {
+    "org": "University of Nebraska",
+    "level": "NCAA D-I FBS",
+    "role": "defensive back",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Brumfield played collegiately at Colgate (2017-19), Texas Tech (2020), Nebraska (2021) and Florida International (2022)"
+   },
+   {
+    "org": "Florida International University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive back",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Brumfield played collegiately at Colgate (2017-19), Texas Tech (2020), Nebraska (2021) and Florida International (2022)"
+   },
+   {
+    "org": "Brigham Young University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive graduate assistant",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He spent the 2023 season as a defensive graduate assistant at BYU"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "running backs quality control coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "running backs quality control coach at Georgia Tech in 2024"
+   },
+   {
+    "org": "Utah Tech University",
+    "level": "NCAA D-I FCS",
+    "role": "Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "in his second season as special teams coordinator"
+   }
+  ],
+  "notes": "Master's from Nebraska 2021. Father Ricky Brumfield is special teams coordinator at Syracuse. Program header lists Utah Tech as NCAA Division III; Utah Tech football is FCS, used NCAA D-I FCS."
+ },
+ {
+  "name": "McKel Brumfield",
+  "program_id": "ncaa-30095",
+  "current_title": "Assistant Offensive Line Coach",
+  "bio_url": "https://utahtechtrailblazers.com/sports/football/roster/coaches/mckel-brumfield/1347",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Utah Tech University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Offensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Offensive Line Coach"
+   }
+  ],
+  "notes": "No bio text. Program header lists Utah Tech as NCAA Division III; Utah Tech football is FCS, used NCAA D-I FCS."
+ },
+ {
+  "name": "Jamison Clark",
+  "program_id": "ncaa-30095",
+  "current_title": "Tight Ends Coach / Recruiting Coordinator",
+  "bio_url": "https://utahtechtrailblazers.com/sports/football/roster/coaches/jamison-clark/1307",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Brigham Young University",
+  "stints": [
+   {
+    "org": "Brigham Young University",
+    "level": "NCAA D-I FBS",
+    "role": "student assistant (running backs, receivers, tight ends)",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "a four-year stint as a student assistant at BYU"
+   },
+   {
+    "org": "Utah Tech University",
+    "level": "NCAA D-I FCS",
+    "role": "defensive assistant (defensive line)",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He spent his first two seasons as a defensive assistant working with the defensive line"
+   },
+   {
+    "org": "Utah Tech University",
+    "level": "NCAA D-I FCS",
+    "role": "running backs coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "his previous three years as running backs coach"
+   },
+   {
+    "org": "Utah Tech University",
+    "level": "NCAA D-I FCS",
+    "role": "Tight Ends Coach / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "currently serves as Tight Ends Coach and Recruiting Coordinator"
+   }
+  ],
+  "notes": "Years derived from 'sixth season' in 2026 and final BYU season 2020. Program header lists Utah Tech as NCAA Division III; Utah Tech football is FCS, used NCAA D-I FCS."
+ },
+ {
+  "name": "Jake Hiltscher",
+  "program_id": "ncaa-30095",
+  "current_title": "Defensive Analyst",
+  "bio_url": "https://utahtechtrailblazers.com/sports/football/roster/coaches/jake-hiltscher/1309",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Brigham Young University",
+  "stints": [
+   {
+    "org": "Brigham Young University",
+    "level": "NCAA D-I FBS",
+    "role": "personnel supporter management intern",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "personnel supporter management intern with the Cougar football program from 2019-23"
+   },
+   {
+    "org": "Brigham Young University",
+    "level": "NCAA D-I FBS",
+    "role": "student defensive and special teams assistant coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "student defensive and special teams assistant coach for two seasons from 2023-25"
+   },
+   {
+    "org": "Utah Tech University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Analyst",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "in his second season with the Utah Tech football program as a defensive analyst"
+   }
+  ],
+  "notes": "Program header lists Utah Tech as NCAA Division III; Utah Tech football is FCS, used NCAA D-I FCS."
+ },
+ {
+  "name": "Karl Kumpin",
+  "program_id": "ncaa-30095",
+  "current_title": "Assistant Wide Receivers Coach",
+  "bio_url": "https://utahtechtrailblazers.com/sports/football/roster/coaches/karl-kumpin/1350",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Utah Tech University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Wide Receivers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Wide Receivers Coach"
+   }
+  ],
+  "notes": "No bio text. Program header lists Utah Tech as NCAA Division III; Utah Tech football is FCS, used NCAA D-I FCS."
+ },
+ {
+  "name": "Blaine Monkres",
+  "program_id": "ncaa-30095",
+  "current_title": "Running Backs Coach",
+  "bio_url": "https://utahtechtrailblazers.com/sports/football/roster/coaches/blaine-monkres/1310",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Weber State University",
+  "stints": [
+   {
+    "org": "Bonneville High School",
+    "level": "high school",
+    "role": "assistant coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "started his coaching career at Bonneville HS as an assistant under the late Thom Budge"
+   },
+   {
+    "org": "Roy Junior High School",
+    "level": "other",
+    "role": "head football coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "his first head coaching job at Roy Junior High"
+   },
+   {
+    "org": "Roy Junior High School",
+    "level": "other",
+    "role": "head basketball coach",
+    "sport": "basketball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as the head coach for football, basketball, and baseball"
+   },
+   {
+    "org": "Roy Junior High School",
+    "level": "other",
+    "role": "head baseball coach",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as the head coach for football, basketball, and baseball"
+   },
+   {
+    "org": "Roy High School",
+    "level": "high school",
+    "role": "assistant football coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Roy High as an assistant football and baseball coach under Fred Thompson for four years"
+   },
+   {
+    "org": "Roy High School",
+    "level": "high school",
+    "role": "assistant baseball coach",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Roy High as an assistant football and baseball coach under Fred Thompson for four years"
+   },
+   {
+    "org": "Morgan High School",
+    "level": "high school",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 1989,
+    "end_year": 1993,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He received his first head football coaching position at Morgan HS in 1989"
+   },
+   {
+    "org": "Fremont High School (Utah)",
+    "level": "high school",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 1994, Monkres was named the first head football coach at Fremont HS"
+   },
+   {
+    "org": "Fremont High School (Utah)",
+    "level": "high school",
+    "role": "athletic director",
+    "sport": "athletics administration",
+    "start_year": 1994,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "also served as the school’s athletic director for 10 years"
+   },
+   {
+    "org": "Dixie High School",
+    "level": "high school",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2008, he began his first head coaching stint at Dixie HS, a position he held until 2014"
+   },
+   {
+    "org": "Dixie State University (now Utah Tech University)",
+    "level": "NCAA D-II",
+    "role": "offensive coordinator",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2015, Monkres served as offensive coordinator for the Trailblazer program"
+   },
+   {
+    "org": "Murray High School",
+    "level": "high school",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "head coach at both Murray HS (2016) and Riverton HS (2017)"
+   },
+   {
+    "org": "Riverton High School",
+    "level": "high school",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "head coach at both Murray HS (2016) and Riverton HS (2017)"
+   },
+   {
+    "org": "Dixie High School",
+    "level": "high school",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "his second go-around as head coach at Dixie High School (2018-24)"
+   },
+   {
+    "org": "Utah Tech University",
+    "level": "NCAA D-I FCS",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "in his second season of his second stint with the Utah Tech football program"
+   }
+  ],
+  "notes": "Bio says he is in his first season as wide receivers coach, while header title is Running Backs Coach. Fremont HS head coaching end year not stated. Master's from Utah State. Program was Dixie State in 2015; level D-II at that time from general knowledge. Program header lists Utah Tech as NCAA Division III; Utah Tech football is FCS, used NCAA D-I FCS."
+ },
+ {
+  "name": "Ben Robertson",
+  "program_id": "ncaa-30095",
+  "current_title": "Inside Linebackers Coach",
+  "bio_url": "https://utahtechtrailblazers.com/sports/football/roster/coaches/ben-robertson/1311",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Utah Tech University",
+    "level": "NCAA D-I FCS",
+    "role": "Inside Linebackers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Inside Linebackers Coach"
+   }
+  ],
+  "notes": "No bio text. Program header lists Utah Tech as NCAA Division III; Utah Tech football is FCS, used NCAA D-I FCS."
+ },
+ {
+  "name": "Kris Sweet",
+  "program_id": "ncaa-30095",
+  "current_title": "Offensive Line Coach",
+  "bio_url": "https://utahtechtrailblazers.com/sports/football/roster/coaches/kris-sweet/1314",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Carson-Newman College",
+  "stints": [
+   {
+    "org": "Carson-Newman College",
+    "level": "unknown",
+    "role": "center",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "a three-year starter at center at Carson-Newman College"
+   },
+   {
+    "org": "Tennessee Technological University",
+    "level": "NCAA D-I FCS",
+    "role": "graduate assistant",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "as a graduate assistant at Tennessee Tech in 1997"
+   },
+   {
+    "org": "College of the Holy Cross",
+    "level": "NCAA D-I FCS",
+    "role": "assistant offensive line coach",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 1998,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Holy Cross (assistant o-line coach) in 1998"
+   },
+   {
+    "org": "Elon University",
+    "level": "NCAA D-I FCS",
+    "role": "defensive end coach",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "at Elon (defensive end coach) in 1999"
+   },
+   {
+    "org": "Presbyterian College",
+    "level": "unknown",
+    "role": "tight ends / fullbacks / offensive line coach; offensive coordinator; recruiting coordinator",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent four seasons at Presbyterian College from 2000-04"
+   },
+   {
+    "org": "Kentucky State University",
+    "level": "NCAA D-II",
+    "role": "offensive line coach",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "offensive line coach at both Kentucky State (2005) and Columbia (2006)"
+   },
+   {
+    "org": "Columbia University",
+    "level": "NCAA D-I FCS",
+    "role": "offensive line coach",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "offensive line coach at both Kentucky State (2005) and Columbia (2006)"
+   },
+   {
+    "org": "Calgary Stampeders",
+    "level": "pro/semi-pro",
+    "role": "offensive line coach",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "offensive line coach with Calgary (2007-11) in 2008"
+   },
+   {
+    "org": "Saskatchewan Roughriders",
+    "level": "pro/semi-pro",
+    "role": "offensive line coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as offensive line coach at Saskatchewan (2012), Edmonton (2013) and Montreal (2014)"
+   },
+   {
+    "org": "Edmonton Elks",
+    "level": "pro/semi-pro",
+    "role": "offensive line coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as offensive line coach at Saskatchewan (2012), Edmonton (2013) and Montreal (2014)"
+   },
+   {
+    "org": "Montreal Alouettes",
+    "level": "pro/semi-pro",
+    "role": "offensive line coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as offensive line coach at Saskatchewan (2012), Edmonton (2013) and Montreal (2014)"
+   },
+   {
+    "org": "Norfolk State University",
+    "level": "NCAA D-I FCS",
+    "role": "offensive coordinator",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "first stop being at Norfolk State, where he was offensive coordinator in 2018"
+   },
+   {
+    "org": "Howard University",
+    "level": "NCAA D-I FCS",
+    "role": "offensive line coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "offensive line coach at Howard University in 2021"
+   },
+   {
+    "org": "Toronto Argonauts",
+    "level": "pro/semi-pro",
+    "role": "offensive line coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "four-year stint as offensive line coach for the Toronto Argonauts"
+   },
+   {
+    "org": "Utah Tech University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Kris Sweet begins his first season with the Utah Tech football program"
+   }
+  ],
+  "notes": "Bachelor's 1996 and Master's 1998 from Carson-Newman. Also academic coordinator at Presbyterian. Bio's '2000-04' is called four seasons. Program header lists Utah Tech as NCAA Division III; Utah Tech football is FCS, used NCAA D-I FCS."
+ },
+ {
+  "name": "Vae Tata",
+  "program_id": "ncaa-30095",
+  "current_title": "Defensive Line Coach",
+  "bio_url": "https://utahtechtrailblazers.com/sports/football/roster/coaches/vae-tata/1312",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of California, Los Angeles",
+  "stints": [
+   {
+    "org": "St. Louis High School (Hawaii)",
+    "level": "high school",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Tata played for Coach Cal Lee at St. Louis High School"
+   },
+   {
+    "org": "University of California, Los Angeles",
+    "level": "NCAA D-I FBS",
+    "role": "defensive end",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1998,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "where he played defensive end from 1994 to 1998"
+   },
+   {
+    "org": "University of California, Los Angeles",
+    "level": "NCAA D-I FBS",
+    "role": "special teams intern",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as a Special Teams Intern from 2008 to 2009"
+   },
+   {
+    "org": "San Jose State University",
+    "level": "NCAA D-I FBS",
+    "role": "graduate assistant",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Graduate Assistant at San Jose State (2010–2011)"
+   },
+   {
+    "org": "Pittsburgh Steelers",
+    "level": "pro/semi-pro",
+    "role": "Bill Walsh Minority Coaching Fellow",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Bill Walsh Minority Coaching Fellowship program with the Pittsburgh Steelers (2011)"
+   },
+   {
+    "org": "Stanford University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive assistant",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "two seasons at Stanford as a defensive assistant during back-to-back Pac-12 Championship runs (2012–2013)"
+   },
+   {
+    "org": "Santa Monica College",
+    "level": "NJCAA/JUCO",
+    "role": "defensive coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive Coordinator at Santa Monica College"
+   },
+   {
+    "org": "Cerritos College",
+    "level": "NJCAA/JUCO",
+    "role": "defensive line coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive Line Coach at Cerritos College"
+   },
+   {
+    "org": "Kahuku High School",
+    "level": "high school",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He led Kahuku High School—one of Hawaii’s premier football programs—to an undefeated state championship in 2015"
+   },
+   {
+    "org": "Tampa Bay Buccaneers",
+    "level": "pro/semi-pro",
+    "role": "Bill Walsh Minority Coaching Fellow",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the Tampa Bay Buccaneers (2018)"
+   },
+   {
+    "org": "Utah Tech University",
+    "level": "NCAA D-I FCS",
+    "role": "outside linebackers coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "after coaching the outside linebackers position in 2025"
+   },
+   {
+    "org": "Utah Tech University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "currently serves as defensive line coach"
+   }
+  ],
+  "notes": "Kahuku role inferred as head coach from 'led'; 24-2 over two seasons (2014-15 derived). Program header lists Utah Tech as NCAA Division III; Utah Tech football is FCS, used NCAA D-I FCS."
+ },
+ {
+  "name": "Teilor Tuioti",
+  "program_id": "ncaa-30095",
+  "current_title": "Outside Linebackers Coach",
+  "bio_url": "https://utahtechtrailblazers.com/sports/football/roster/coaches/teilor-tuioti/1348",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Utah Tech University",
+    "level": "NCAA D-I FCS",
+    "role": "Outside Linebackers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Outside Linebackers Coach"
+   }
+  ],
+  "notes": "No bio text. Program header lists Utah Tech as NCAA Division III; Utah Tech football is FCS, used NCAA D-I FCS."
+ },
+ {
+  "name": "CJ Turner",
+  "program_id": "ncaa-30095",
+  "current_title": "Wide Receivers Coach",
+  "bio_url": "https://utahtechtrailblazers.com/sports/football/roster/coaches/cj-turner/1349",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Southeastern Louisiana University",
+  "stints": [
+   {
+    "org": "Southeastern Louisiana University",
+    "level": "NCAA D-I FCS",
+    "role": "wide receiver",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2021,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Turner played wide receiver collegiately for four seasons for current Utah Tech offensive coordinator Greg Stevens"
+   },
+   {
+    "org": "Pittsburgh Maulers (USFL)",
+    "level": "pro/semi-pro",
+    "role": "wide receiver",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Turner then went on to play for the Pittsburgh Maulers of the USFL in 2023"
+   },
+   {
+    "org": "Utah Tech University",
+    "level": "NCAA D-I FCS",
+    "role": "staff (role not stated)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "is in his third season with the Trailblazers' coaching staff"
+   },
+   {
+    "org": "Utah Tech University",
+    "level": "NCAA D-I FCS",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "begins his second year as wide receivers coach"
+   }
+  ],
+  "notes": "Playing years derived from sophomore season 2019 and four seasons. Program header lists Utah Tech as NCAA Division III; Utah Tech football is FCS, used NCAA D-I FCS."
+ }
+]

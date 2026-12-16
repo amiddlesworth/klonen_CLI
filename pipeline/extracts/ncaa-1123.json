@@ -1,0 +1,806 @@
+[
+ {
+  "name": "Greg Holsworth",
+  "program_id": "ncaa-1123",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://hsusports.com/sports/football/roster/coaches/greg-holsworth/3079",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Occidental College",
+  "stints": [
+   {
+    "org": "Henderson State University",
+    "level": "NCAA D-II",
+    "role": "Head Football Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "named the 19th head football coach at Henderson State University on June 26, 2024"
+   },
+   {
+    "org": "Henderson State University",
+    "level": "NCAA D-II",
+    "role": "Defensive Coordinator / Assistant Head Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "joined the Henderson State football staff in February of 2017 and served as the Reddies defensive coordinator for seven years"
+   },
+   {
+    "org": "Saint Joseph's College",
+    "level": "unknown",
+    "role": "Defensive Coordinator (same capacity)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Holsworth spent a year at Saint Joseph’s College prior to arriving to Henderson serving in the same capacity"
+   },
+   {
+    "org": "University of Wyoming",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach - Defensive Ends",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "served as assistant coach in charge of the defensive ends at the University of Wyoming"
+   },
+   {
+    "org": "Occidental College",
+    "level": "NCAA D-III",
+    "role": "Linebackers Coach / Head Strength and Conditioning Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he coached at Occidental College in Los Angeles, California, where he worked with the linebackers"
+   },
+   {
+    "org": "Hoover High School (Glendale, CA)",
+    "level": "high school",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "simultaneously served as the Defensive Coordinator at Hoover High School in Glendale, California"
+   },
+   {
+    "org": "Occidental College",
+    "level": "NCAA D-III",
+    "role": "Linebacker / Tight End",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2011,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Holsworth was an outstanding player at Occidental College from 2008-11"
+   }
+  ],
+  "notes": "Henderson State listed as D-III in bundle header but bio references NCAA Division II/GAC; level set to D-II. Saint Joseph's College campus not specified; year at Saint Joseph's likely 2016 but not stated."
+ },
+ {
+  "name": "Will Wagner",
+  "program_id": "ncaa-1123",
+  "current_title": "Assistant Head Coach / Special Teams Coordinator / Safeties",
+  "bio_url": "https://hsusports.com/sports/football/roster/coaches/will-wagner/3080",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Hardin-Simmons University",
+  "stints": [
+   {
+    "org": "Henderson State University",
+    "level": "NCAA D-II",
+    "role": "Assistant Head Coach / Safeties / Special Teams Coordinator (also cornerbacks, defensive line)",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Will Wagner is back for his fourth season with Henderson State"
+   },
+   {
+    "org": "West Texas A&M University",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach (outside linebackers, defensive backs, special teams)",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "serving as West Texas A&M's assistant coach for the past three seasons"
+   },
+   {
+    "org": "Angelo State University",
+    "level": "NCAA D-II",
+    "role": "Head Football Coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Wagner was the head football coach at Angelo State from 2011-18"
+   },
+   {
+    "org": "Northwest Missouri State University",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach (defensive backs)",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "His first coaching stint in college was with Northwest Missouri State, where he served 11 seasons as an assistant coach"
+   },
+   {
+    "org": "Hardin-Simmons University",
+    "level": "NCAA D-III",
+    "role": "Defensive Back",
+    "sport": "football",
+    "start_year": 1992,
+    "end_year": 1995,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Wagner was an All-American defensive back at Hardin-Simmons, where he played from 1992-95"
+   }
+  ],
+  "notes": "NW Missouri State years derived from 11 seasons ending before 2011 Angelo State hire. Alma mater inferred from playing career (no degree stated)."
+ },
+ {
+  "name": "Chuck Ross",
+  "program_id": "ncaa-1123",
+  "current_title": "Defensive Coordinator / Cornerbacks",
+  "bio_url": "https://hsusports.com/sports/football/roster/coaches/chuck-ross/3081",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Central Michigan University",
+  "stints": [
+   {
+    "org": "Henderson State University",
+    "level": "NCAA D-II",
+    "role": "Cornerbacks Coach / Defensive Coordinator (DC from 2026)",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Charles (Chuck) Ross enters his second season as the Reddies’ corners coach in 2026"
+   },
+   {
+    "org": "New Mexico State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Graduate Assistant / Nickels Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Ross was a defensive graduate assistant and nickels coach at New Mexico State"
+   },
+   {
+    "org": "Sam Houston State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Graduate Assistant",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was a defensive graduate assistant at Sam Houston State in 2023"
+   },
+   {
+    "org": "Bemidji State University",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach / Cornerbacks Coach / Defensive Passing Game Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In 2022, he worked with a Beaver defense that won an NSIC title"
+   },
+   {
+    "org": "Central Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant - Defensive Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Chuck coached defensive backs as a graduate assistant at Division I FBS member Central Michigan"
+   }
+  ],
+  "notes": "NMSU year derived as the gap between Sam Houston (2023) and Henderson (2025)."
+ },
+ {
+  "name": "Ryan O'Hara",
+  "program_id": "ncaa-1123",
+  "current_title": "Offensive Coordinator / Quarterbacks",
+  "bio_url": "https://hsusports.com/sports/football/roster/coaches/ryan-o-hara/3087",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Henderson State University",
+    "level": "NCAA D-II",
+    "role": "Offensive Coordinator / Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ryan O’Hara enters his first year as offensive coordinator and quarterbacks coach in 2026"
+   },
+   {
+    "org": "University of Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Analyst / Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "the University of Florida, where he spent the last four seasons as an offensive analyst and quarterbacks coach"
+   },
+   {
+    "org": "University of Louisiana at Lafayette",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Intern / QB Quality Control / Offensive Analyst-QB Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he started as a defensive intern before moving on to quarterback quality control coach and offensive analyst"
+   },
+   {
+    "org": "Alabama A&M University",
+    "level": "NCAA D-I FCS",
+    "role": "Wide Receivers Coach / Interim Playcaller",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "O’Hara spent two seasons as wide receivers coach at Alabama A&M University"
+   },
+   {
+    "org": "Mt. San Antonio College",
+    "level": "NJCAA/JUCO",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he spent two seasons at Mount San Antonio College"
+   },
+   {
+    "org": "Santa Monica College",
+    "level": "NJCAA/JUCO",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "After a year at Santa Monica College"
+   },
+   {
+    "org": "Central Valley Coyotes (AFL2)",
+    "level": "pro/semi-pro",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "in the AFL2 as the starting quarterback for the Central Valley Coyotes"
+   },
+   {
+    "org": "University of Central Oklahoma",
+    "level": "NCAA D-II",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "O’Hara went to Central Oklahoma, where he was named All-Lone Star Conference at quarterback"
+   },
+   {
+    "org": "University of Arizona",
+    "level": "NCAA D-I FBS",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "he started at quarterback for the Wildcats while also lettering on the Arizona basketball team"
+   },
+   {
+    "org": "University of Arizona",
+    "level": "NCAA D-I FBS",
+    "role": "Player",
+    "sport": "basketball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "lettering on the Arizona basketball team"
+   }
+  ],
+  "notes": "Alabama A&M stint includes the 2017 season (interim playcaller). No degree/alma mater stated."
+ },
+ {
+  "name": "Jake Warehime",
+  "program_id": "ncaa-1123",
+  "current_title": "Offensive Line Coach / Running Game Coordinator",
+  "bio_url": "https://hsusports.com/sports/football/roster/coaches/jake-warehime/3082",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Emporia State University",
+  "stints": [
+   {
+    "org": "Henderson State University",
+    "level": "NCAA D-II",
+    "role": "Offensive Line Coach / Running Game Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Coach Jake Warehime enters his third year as the Reddies' offensive line coach"
+   },
+   {
+    "org": "William Penn University",
+    "level": "NAIA",
+    "role": "Offensive Coordinator / Offensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Warehime was previously an offensive coordinator and offensive line coach for William Penn University"
+   },
+   {
+    "org": "Southwestern Oklahoma State University",
+    "level": "NCAA D-II",
+    "role": "Offensive Line Coach / NFL Liaison",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Warehime was an offensive line coach and NFL liaison for the Great American Conference’s Southwestern Oklahoma State"
+   },
+   {
+    "org": "Trinity Valley Community College",
+    "level": "NJCAA/JUCO",
+    "role": "Offensive Line Coach / Strength and Conditioning Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spent a season at Trinity Valley Community College"
+   },
+   {
+    "org": "Emporia State University",
+    "level": "NCAA D-II",
+    "role": "Center",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2017,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Warehime was a center for Emporia State University"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "Dalton Bowles",
+  "program_id": "ncaa-1123",
+  "current_title": "Wide Receivers Coach",
+  "bio_url": "https://hsusports.com/sports/football/roster/coaches/dalton-bowles/3083",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "New Mexico State University",
+  "stints": [
+   {
+    "org": "Henderson State University",
+    "level": "NCAA D-II",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Dalton Bowles enters his second year as Henderson State's wide receivers coach in 2026"
+   },
+   {
+    "org": "New Mexico State University",
+    "level": "NCAA D-I FBS",
+    "role": "Analyst",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "New Mexico State University in Las Cruces, New Mexico, where he spent the last two seasons serving as an analyst"
+   },
+   {
+    "org": "New Mexico State University",
+    "level": "NCAA D-I FBS",
+    "role": "Linebacker / Strong Safety",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He played linebacker and strong safety for the Aggies, where he started at strong safety for the 2021 season"
+   },
+   {
+    "org": "New Mexico Military Institute",
+    "level": "NJCAA/JUCO",
+    "role": "Strong Safety",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "New Mexico Military Institute, a junior college program in Roswell"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "Logan Moragne",
+  "program_id": "ncaa-1123",
+  "current_title": "Running Backs Coach",
+  "bio_url": "https://hsusports.com/sports/football/roster/coaches/logan-moragne/3085",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Henderson State University",
+  "stints": [
+   {
+    "org": "Henderson State University",
+    "level": "NCAA D-II",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Logan Moragne joins the Reddie Football staff as running backs coach in 2025"
+   },
+   {
+    "org": "Henderson State University",
+    "level": "NCAA D-II",
+    "role": "Running Back",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Moragne was a two time All-GAC selection in 2018 and 2019 at running back"
+   },
+   {
+    "org": "Arkansas State University",
+    "level": "NCAA D-I FBS",
+    "role": "Running Back / Special Teams",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Moragne played two years at the FBS level for Arkansas State University"
+   },
+   {
+    "org": "Raiders Tirol",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He spent part of 2022 in Innsbruck, Austria with Raiders Tirol"
+   },
+   {
+    "org": "Kiel Baltic Hurricanes (German Football League)",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Kiel Baltic Hurricanes of the German Football League, where he finished out his career"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "Gavin Pruett",
+  "program_id": "ncaa-1123",
+  "current_title": "Tight Ends Coach",
+  "bio_url": "https://hsusports.com/sports/football/roster/coaches/gavin-pruett/3088",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Sacred Heart University",
+  "stints": [
+   {
+    "org": "Henderson State University",
+    "level": "NCAA D-II",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Gavin Pruett enters his first season as tight ends coach at Henderson State in 2026"
+   },
+   {
+    "org": "Point Loma High School",
+    "level": "high school",
+    "role": "Offensive Coordinator / Quarterbacks Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Point Loma High School in California, where he served as offensive coordinator and quarterbacks coach"
+   },
+   {
+    "org": "University of North Carolina at Charlotte",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant - Quarterbacks",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Pruett spent one year as a graduate assistant for quarterbacks at the University of North Carolina-Charlotte"
+   },
+   {
+    "org": "University of Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Staff (QB development)",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "University of Florida from 2022-2023, where he served on the offensive staff"
+   },
+   {
+    "org": "University of Louisiana at Lafayette",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "University of Louisana, where he worked for coach Billy Napier as an offensive assistant"
+   },
+   {
+    "org": "Wagner College",
+    "level": "NCAA D-I FCS",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Pruett was a collegiate quarterback at Wagner College and Sacred Heart University at the FCS level"
+   },
+   {
+    "org": "Sacred Heart University",
+    "level": "NCAA D-I FCS",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Pruett was a collegiate quarterback at Wagner College and Sacred Heart University at the FCS level"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "Timothy Wilkinson",
+  "program_id": "ncaa-1123",
+  "current_title": "Defensive Line Coach",
+  "bio_url": "https://hsusports.com/sports/football/roster/coaches/timothy-wilkinson/3094",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Northern Arizona University",
+  "stints": [
+   {
+    "org": "Henderson State University",
+    "level": "NCAA D-II",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Timothy Wilkinson enters his first year as defensive line coach at Henderson State in 2026"
+   },
+   {
+    "org": "New Mexico State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Line Quality Control Analyst",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "New Mexico State, where he served as a defensive line quality control analyst beginning in 2024"
+   },
+   {
+    "org": "Northern Arizona University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Line Graduate Assistant",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Northern Arizona as a defensive line graduate assistant from 2018 to 2020"
+   },
+   {
+    "org": "Northern Arizona University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Lineman",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2013,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Wilkinson played at Northern Arizona from 2010 to 2013"
+   },
+   {
+    "org": "Arizona Rattlers (IFL)",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Arizona Rattlers of the Indoor Football League in 2015"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "Blake Blackman",
+  "program_id": "ncaa-1123",
+  "current_title": "Assistant Defensive Line",
+  "bio_url": "https://hsusports.com/sports/football/roster/coaches/blake-blackman/3089",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Henderson State University",
+    "level": "NCAA D-II",
+    "role": "Assistant Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Blake Blackman enters his first year as Assistant Defensive Line Coach in 2026"
+   },
+   {
+    "org": "William Penn University",
+    "level": "NAIA",
+    "role": "Student Assistant (DBs, DL) / JV Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "William Penn University in Oskaloosa, Iowa, where he served as a student assistant"
+   },
+   {
+    "org": "William Penn University",
+    "level": "NAIA",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Blackman played one year at William Penn after transferring from Culver-Stockton College"
+   },
+   {
+    "org": "Culver-Stockton College",
+    "level": "NAIA",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "transferring from Culver-Stockton College in Canton, Missouri"
+   },
+   {
+    "org": "Jackson High School (MO)",
+    "level": "high school",
+    "role": "Defensive Back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He was a three-year starter at defensive back for Jackson (MO) high school"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "Jamahreon Smith",
+  "program_id": "ncaa-1123",
+  "current_title": "Assistant Defensive Backs",
+  "bio_url": "https://hsusports.com/sports/football/roster/coaches/jamahreon-smith/3129",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Henderson State University",
+    "level": "NCAA D-II",
+    "role": "Assistant Defensive Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Defensive Backs"
+   }
+  ],
+  "notes": "No bio text."
+ },
+ {
+  "name": "Andrew Rivera",
+  "program_id": "ncaa-1123",
+  "current_title": "Assistant Offensive Line",
+  "bio_url": "https://hsusports.com/sports/football/roster/coaches/andrew-rivera/3130",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Henderson State University",
+    "level": "NCAA D-II",
+    "role": "Assistant Offensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Offensive Line"
+   }
+  ],
+  "notes": "No bio text."
+ }
+]

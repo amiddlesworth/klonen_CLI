@@ -1,0 +1,673 @@
+[
+ {
+  "name": "Nate Milne",
+  "program_id": "ncaa-453",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://muhlenbergsports.com/sports/football/roster/coaches/nate-milne/1339",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Hobart College",
+  "stints": [
+   {
+    "org": "Muhlenberg College",
+    "level": "NCAA D-III",
+    "role": "Head Football Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Became just the second coach in CC history to lead his team to a championship in his first season"
+   },
+   {
+    "org": "Muhlenberg College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2015-17 Assistant coach/offensive coordinator at Muhlenberg"
+   },
+   {
+    "org": "Susquehanna University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach / Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2008-14 Offensive line coach/offensive coordinator at Susquehanna University"
+   },
+   {
+    "org": "Montreal Alouettes",
+    "level": "pro/semi-pro",
+    "role": "Guest Coach",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2007 Guest coach with the Montreal Alouettes of the Canadian Football League"
+   },
+   {
+    "org": "State University of New York at Cortland",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Offensive Line)",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2005-07 Assistant coach (offensive line) at SUNY Cortland"
+   },
+   {
+    "org": "Hamilton College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Tight Ends)",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2004 Assistant coach (tight ends) at Hamilton College"
+   },
+   {
+    "org": "Hobart and William Smith Colleges",
+    "level": "NCAA D-III",
+    "role": "Player (four-year letterwinner)",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2002,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "1999-2002 Four-year letterwinner at Hobart College"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Trey Brown",
+  "program_id": "ncaa-453",
+  "current_title": "Assistant Football Coach, Special Teams Coordinator",
+  "bio_url": "https://muhlenbergsports.com/sports/football/roster/coaches/trey-brown/1340",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Muhlenberg College",
+    "level": "NCAA D-III",
+    "role": "Quarterbacks Coach / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Quarterbacks coach and special teams coordinator since 2020"
+   },
+   {
+    "org": "Muhlenberg College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Wide receivers coach in 2019"
+   },
+   {
+    "org": "Lehigh University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Assistant",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018 Offensive assistant at Lehigh University"
+   },
+   {
+    "org": "Wilkes University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2014-17 Head coach at Wilkes University"
+   },
+   {
+    "org": "Muhlenberg College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2010-13 Assistant coach/special teams coordinator at Muhlenberg"
+   },
+   {
+    "org": "Lehigh University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach / Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2007-09 Assistant coach/offensive coordinator at Lehigh University"
+   },
+   {
+    "org": "University of Pennsylvania",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach (Tight Ends and Wide Receivers)",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2001-06 Assistant coach (tight ends and wide receivers) at University of Pennsylvania"
+   },
+   {
+    "org": "Stanford University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Assistant / Assistant to the Coordinators",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1998-2000 Offensive assistant/assistant to the coordinators at Stanford University"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Greg Frantz",
+  "program_id": "ncaa-453",
+  "current_title": "Assistant Football Coach, Defensive Coordinator",
+  "bio_url": "https://muhlenbergsports.com/sports/football/roster/coaches/greg-frantz/1342",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Millersville University",
+  "stints": [
+   {
+    "org": "Muhlenberg College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Greg Frantz joined the Muhlenberg football coaching staff in 2023."
+   },
+   {
+    "org": "Widener University",
+    "level": "NCAA D-III",
+    "role": "Linebackers Coach / Special Teams Coordinator / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spending the 2022 season as linebackers coach, special teams coordinator and recruiting coordinator at Widener University"
+   },
+   {
+    "org": "Lafayette College",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Assistant / Special Teams Coordinator / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Frantz was a defensive assistant, special teams coordinator and recruiting coordinator at Division I Lafayette College for two seasons"
+   },
+   {
+    "org": "State University of New York at Cortland",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (special teams)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Frantz also spent four seasons at Cortland State University, where he coached three All-America special teams players."
+   },
+   {
+    "org": "Arizona Rattlers",
+    "level": "pro/semi-pro",
+    "role": "Offensive Quality Control / Assistant to Offensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spent one season as offensive quality control and assistant to offensive line coach for the Arizona Rattlers"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jadin Davis",
+  "program_id": "ncaa-453",
+  "current_title": "Assistant Football Coach, Recruiting Coordinator / Defensive Backs",
+  "bio_url": "https://muhlenbergsports.com/sports/football/roster/coaches/jadin-davis/1345",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Muhlenberg College",
+  "stints": [
+   {
+    "org": "Muhlenberg College",
+    "level": "NCAA D-III",
+    "role": "Recruiting Coordinator / Defensive Backs",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "rejoined the coaching staff at his alma mater as recruiting coordinator and defensive backs coach for the 2026 season"
+   },
+   {
+    "org": "Hampden-Sydney College",
+    "level": "NCAA D-III",
+    "role": "Cornerbacks Coach / Assistant Special Teams Coordinator / Assistant Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2024 and 2025, Davis was an assistant coach at Hampden-Sydney College"
+   },
+   {
+    "org": "Muhlenberg College",
+    "level": "NCAA D-III",
+    "role": "Offensive Assistant / Wide Receivers / Cornerbacks",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Davis previously coached at Muhlenberg for three seasons, serving as an offensive assistant in 2021"
+   },
+   {
+    "org": "Muhlenberg College",
+    "level": "NCAA D-III",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2020,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Davis suited up for the Mules as a wide receiver from 2017 to 2020"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jeremy Estremera",
+  "program_id": "ncaa-453",
+  "current_title": "Assistant Football Coach, Wide Receivers",
+  "bio_url": "https://muhlenbergsports.com/sports/football/roster/coaches/jeremy-estremera/1341",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Mansfield University of Pennsylvania",
+  "stints": [
+   {
+    "org": "Muhlenberg College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Muhlenberg coaching staff for the 2021 season"
+   },
+   {
+    "org": "Mansfield University of Pennsylvania",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Follow graduation, he served as an assistant coach for his alma mater."
+   },
+   {
+    "org": "Mansfield University of Pennsylvania",
+    "level": "NCAA D-II",
+    "role": "Receiver / Running Back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "a former standout receiver and running back for Mansfield University"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Dan Jennings",
+  "program_id": "ncaa-453",
+  "current_title": "Assistant Football Coach, Offensive Line",
+  "bio_url": "https://muhlenbergsports.com/sports/football/roster/coaches/dan-jennings/1344",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Lycoming College",
+  "stints": [
+   {
+    "org": "Muhlenberg College",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Dan Jennings joined the Muhlenberg coaching staff, working with the offensive line, for the 2024 season."
+   },
+   {
+    "org": "Whitehall High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jennings coached at Whitehall High School during the 2023 football season."
+   },
+   {
+    "org": "Lycoming College",
+    "level": "NCAA D-III",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Jennings played on the offensive line at Lycoming College"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Aaron Moore",
+  "program_id": "ncaa-453",
+  "current_title": "Assistant Football Coach, Defensive Backs",
+  "bio_url": "https://muhlenbergsports.com/sports/football/roster/coaches/aaron-moore/1343",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Bridgewater University",
+  "stints": [
+   {
+    "org": "Muhlenberg College",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Aaron Moore joined the Muhlenberg coaching staff for the 2025 season"
+   },
+   {
+    "org": "Bridgewater College (Virginia)",
+    "level": "NCAA D-III",
+    "role": "Defensive Back",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "in his four years as a starting defensive back for the Eagles"
+   },
+   {
+    "org": "Glenville State University",
+    "level": "NCAA D-II",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Moore began his collegiate career at Division II Glenville State."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Marco Soto",
+  "program_id": "ncaa-453",
+  "current_title": "Assistant Football Coach, Defensive Line",
+  "bio_url": "https://muhlenbergsports.com/sports/football/roster/coaches/marco-soto/1346",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Salve Regina University",
+  "stints": [
+   {
+    "org": "Muhlenberg College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Marco Soto joined the Muhlenberg staff to coach the defensive line in 2026."
+   },
+   {
+    "org": "Salve Regina University",
+    "level": "NCAA D-III",
+    "role": "Student Assistant (Defensive Line)",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": 2026,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Soto helped coach the defensive line at Salve Regina in the spring following his last season"
+   },
+   {
+    "org": "Salve Regina University",
+    "level": "NCAA D-III",
+    "role": "Defensive Lineman",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2025,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "where he played for four years on the defensive line"
+   },
+   {
+    "org": "Irvington High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "has served as an assistant coach at Irvington (N.J.) High School"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Maurice Stallings",
+  "program_id": "ncaa-453",
+  "current_title": "Assistant Football Coach, Running Backs",
+  "bio_url": "https://muhlenbergsports.com/sports/football/roster/coaches/maurice-stallings/1338",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "East Stroudsburg University of Pennsylvania",
+  "stints": [
+   {
+    "org": "Muhlenberg College",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Maurice Stallings (Coach Moe) joined the Muhlenberg coaching staff as running backs coach in 2015."
+   },
+   {
+    "org": "Liberty High School",
+    "level": "high school",
+    "role": "Running Backs / Linebackers / Special Teams Coordinator / JV Head Coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Liberty High School in Bethlehem under head coach John Truby in the 2013 and 2014 seasons"
+   },
+   {
+    "org": "Pleasant Valley School District",
+    "level": "high school",
+    "role": "Eighth-Grade Head Coach",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "where he was the eighth-grade head coach for the 2010-12 seasons"
+   },
+   {
+    "org": "Pleasant Valley School District",
+    "level": "high school",
+    "role": "Seventh-Grade Assistant Coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "an assistant with the seventh-grade team in 2009"
+   },
+   {
+    "org": "East Stroudsburg University of Pennsylvania",
+    "level": "NCAA D-II",
+    "role": "Running Back",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2005,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He transferred to East Stroudsburg University for the 2003-05 seasons"
+   },
+   {
+    "org": "Fairfield University",
+    "level": "NCAA D-I",
+    "role": "Running Back / Fullback",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2002,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Stallings spent 2001-2002 at Fairfield University"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Joseph Stern",
+  "program_id": "ncaa-453",
+  "current_title": "Assistant Football Coach, Offensive Assistant",
+  "bio_url": "https://muhlenbergsports.com/sports/football/roster/coaches/joseph-stern/1347",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Muhlenberg College",
+  "stints": [
+   {
+    "org": "Muhlenberg College",
+    "level": "NCAA D-III",
+    "role": "Offensive Assistant",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Joseph Stern joined the Muhlenberg coaching staff as an offensive assistant for the 2026 season."
+   },
+   {
+    "org": "Muhlenberg College",
+    "level": "NCAA D-III",
+    "role": "Pitcher",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A left-handed pitcher on the Mule baseball team"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Berkeley Wagner",
+  "program_id": "ncaa-453",
+  "current_title": "Assistant Football Coach, Offensive Assistant",
+  "bio_url": "https://muhlenbergsports.com/sports/football/roster/coaches/berkeley-wagner/1358",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Susquehanna University",
+  "stints": [
+   {
+    "org": "Muhlenberg College",
+    "level": "NCAA D-III",
+    "role": "Offensive Assistant",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Berkeley Wagner joined the Muhlenberg coaching staff as an offensive assistant for the 2026 season."
+   },
+   {
+    "org": "Susquehanna University",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach (spring)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In the spring following his final season, Wagner coached the Susquehanna wide receivers."
+   },
+   {
+    "org": "Lampeter-Strasburg High School",
+    "level": "high school",
+    "role": "Volunteer Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He has also served as a volunteer assistant coach at Lampeter-Strasburg High School, which he attended."
+   },
+   {
+    "org": "Susquehanna University",
+    "level": "NCAA D-III",
+    "role": "Defensive Back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Wagner was a four-year defensive back at Susquehanna University"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

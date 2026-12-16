@@ -1,0 +1,952 @@
+[
+ {
+  "name": "Mike Sirianni",
+  "program_id": "ncaa-751",
+  "current_title": "Head Coach",
+  "bio_url": "https://gopresidents.com/sports/football/roster/coaches/mike-sirianni/1342",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": "University of Mount Union",
+  "stints": [
+   {
+    "org": "Washington and Jefferson College",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "entering his 24th season as the head coach at Washington & Jefferson College in 2026"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Andrew Cregan",
+  "program_id": "ncaa-751",
+  "current_title": "Assistant Coach (Offensive Coordinator)",
+  "bio_url": "https://gopresidents.com/sports/football/roster/coaches/andrew-cregan/1375",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Baldwin Wallace University",
+  "stints": [
+   {
+    "org": "Washington and Jefferson College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Offensive Coordinator)",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Andrew Cregan was hired by the W&J football staff as Assistant Coach (Offensive Coordinator) in April of 2026."
+   },
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Quarterbacks Coach / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Cregan spent the past four seasons at his alma mater, Baldwin Wallace University"
+   },
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Cregan spent the past four seasons at his alma mater, Baldwin Wallace University"
+   },
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Player (Punter / Tight End / Wide Receiver)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Cregan was a three year letterwinner that appeared in 15 games at punter, tight end, and wide receiver"
+   },
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Student-Coach",
+    "sport": "women's basketball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "one season as a student-coach for the women\u2019s basketball program"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Phillip Bobich",
+  "program_id": "ncaa-751",
+  "current_title": "Defensive Coordinator (Linebackers)",
+  "bio_url": "https://gopresidents.com/sports/football/roster/coaches/phillip-bobich/1343",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Washington & Jefferson College",
+  "stints": [
+   {
+    "org": "Washington and Jefferson College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator (Linebackers)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In January of 2024, Bobich was elevated to the position of Defensive Coordinator."
+   },
+   {
+    "org": "Washington and Jefferson College",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Linebackers Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Bobich was promoted to a full-time position as Special Teams Coordinator/Linebackers Coach in October 2020."
+   },
+   {
+    "org": "Washington and Jefferson College",
+    "level": "NCAA D-III",
+    "role": "Coaching Intern",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "After serving as a coaching intern for the 2019 season"
+   },
+   {
+    "org": "Washington and Jefferson College",
+    "level": "NCAA D-III",
+    "role": "Player (Left Tackle)",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2018,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "he was a standout performer for the Red and Black at left tackle from 2015-18."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ken Cranston",
+  "program_id": "ncaa-751",
+  "current_title": "Special Teams Coordinator (Defensive Backs)",
+  "bio_url": "https://gopresidents.com/sports/football/roster/coaches/ken-cranston/1346",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "West Virginia University",
+  "stints": [
+   {
+    "org": "Washington and Jefferson College",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Defensive Backs",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He will serve as a full-time assistant coach in 2024 after being promoted"
+   },
+   {
+    "org": "Washington and Jefferson College",
+    "level": "NCAA D-III",
+    "role": "Intern Assistant Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "being promoted from his role as an Intern Assistant Coach the past two seasons"
+   },
+   {
+    "org": "Doane University",
+    "level": "NAIA",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Cranston has served as the defensive backs coach at Doane since March 2022."
+   },
+   {
+    "org": "Waynesburg University",
+    "level": "NCAA D-III",
+    "role": "Defensive Quality Control Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From August 2021 through March 2022, Cranston served as a defensive quality control coach at Waynesburg."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Terry Swanson",
+  "program_id": "ncaa-751",
+  "current_title": "Assistant Coach (Defensive Backs)",
+  "bio_url": "https://gopresidents.com/sports/football/roster/coaches/terry-swanson/1421",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Toledo",
+  "stints": [
+   {
+    "org": "Washington and Jefferson College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Defensive Backs)",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Terry Swanson was hired by the W&J football staff as Assistant Coach in the offseason of 2026."
+   },
+   {
+    "org": "Houston Texans",
+    "level": "pro/semi-pro",
+    "role": "Running Back (undrafted acquisition)",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Swanson spent time as an NFL undrafted acquisition with the Houston Texans in 2018."
+   },
+   {
+    "org": "Northern Arizona University",
+    "level": "NCAA D-I FCS",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Swanson joins the Presidents from Northern Arizona University, where he served as the Running Backs Coach."
+   },
+   {
+    "org": "University of Toledo",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Player Development",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Swanson initially returned to his alma mater postgraduation to become the Director of Player Development."
+   },
+   {
+    "org": "University of Toledo",
+    "level": "NCAA D-I FBS",
+    "role": "Player (Running Back)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Swanson played Division I football for the Toledo Rockets."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mark DeRosa",
+  "program_id": "ncaa-751",
+  "current_title": "Equipment Manager / Game Operations Coordinator / Defensive Line",
+  "bio_url": "https://gopresidents.com/sports/football/roster/coaches/mark-derosa/1347",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Washington Institute of Technology",
+  "stints": [
+   {
+    "org": "Washington and Jefferson College",
+    "level": "NCAA D-III",
+    "role": "Volunteer / Part-time Assistant Coach (running backs, defensive line, linebackers)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "DeRosa has served in a part-time capacity as a coach with the W&J football program for more than two decades."
+   },
+   {
+    "org": "Washington and Jefferson College",
+    "level": "NCAA D-III",
+    "role": "Equipment Manager / Game Operations Coordinator",
+    "sport": "athletics (department-wide)",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Mark DeRosa assumed the role of Equipment Manager / Game Operations Coordinator on Feb. 1, 2022."
+   },
+   {
+    "org": "Unnamed high school",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "DeRosa previously served as a high school assistant football coach throughout the surrounding area."
+   },
+   {
+    "org": "Chartiers-Houston High School",
+    "level": "high school",
+    "role": "Player (Linebacker)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "DeRosa was a two-time all-conference and all-county linebacker at Chartiers Houston High School."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Anthony Rosati",
+  "program_id": "ncaa-751",
+  "current_title": "Assistant Coach (Wide Receivers)",
+  "bio_url": "https://gopresidents.com/sports/football/roster/coaches/anthony-rosati/1350",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Washington & Jefferson College",
+  "stints": [
+   {
+    "org": "Washington and Jefferson College",
+    "level": "NCAA D-III",
+    "role": "Intern Assistant Coach / Assistant Coach (Wide Receivers)",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Anthony Rosati joined the staff in January of 2025 as an Intern Assistant Coach"
+   },
+   {
+    "org": "Washington and Jefferson College",
+    "level": "NCAA D-III",
+    "role": "Player (Wide Receiver)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Rosati wrapped his career with the W&J offense racking up 111 receptions for 1325 yards."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Chace Johnston",
+  "program_id": "ncaa-751",
+  "current_title": "Assistant Coach (Offensive Line / Tight Ends)",
+  "bio_url": "https://gopresidents.com/sports/football/roster/coaches/chace-johnston/1428",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Waynesburg University",
+  "stints": [
+   {
+    "org": "Washington and Jefferson College",
+    "level": "NCAA D-III",
+    "role": "Tight Ends Coach / Assistant Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Chace Johnston enters his first season at Washington & Jefferson College as Tight Ends Coach"
+   },
+   {
+    "org": "Saint Vincent College",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach / Recruiting Coordinator / Manager of Football Operations",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spending the previous two seasons at Presidents\u2019 Athletic Conference (PAC) rival Saint Vincent College"
+   },
+   {
+    "org": "Our Lady of the Sacred Heart High School",
+    "level": "high school",
+    "role": "Assistant Head Coach / Run Game Coordinator / Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Johnston spent the 2023 season at Our Lady of the Sacred Heart High School"
+   },
+   {
+    "org": "Carmichaels Area High School",
+    "level": "high school",
+    "role": "Defensive Coordinator / Offensive Line-Defensive Line Coach / Manager of Football Operations",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Johnston completed two coaching stints at Carmichaels Area High School (2018\u201319 and 2021\u201322)"
+   },
+   {
+    "org": "Washington High School",
+    "level": "high school",
+    "role": "Offensive Line / Defensive Line Coach / Manager of Football Operations",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he spent the 2020 season at nearby Washington High School as Offensive Line/Defensive Line Coach"
+   },
+   {
+    "org": "Carmichaels Area High School",
+    "level": "high school",
+    "role": "Defensive Coordinator / Offensive Line-Defensive Line Coach / Manager of Football Operations",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Johnston completed two coaching stints at Carmichaels Area High School (2018\u201319 and 2021\u201322)"
+   },
+   {
+    "org": "Mapletown Junior-Senior High School",
+    "level": "high school",
+    "role": "Player (four-sport athlete)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Johnston is a graduate of Mapletown Junior-Senior High School, where he was a four-sport athlete."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Sam London",
+  "program_id": "ncaa-751",
+  "current_title": "Assistant Coach (Offensive Line)",
+  "bio_url": "https://gopresidents.com/sports/football/roster/coaches/sam-london/1354",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Southern New Hampshire University",
+  "stints": [
+   {
+    "org": "Washington and Jefferson College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Offensive Line)",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Sam London joins the W&J football coaching staff after a season with PAC rival Saint Vincent College."
+   },
+   {
+    "org": "Saint Vincent College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Last season, London was the offensive coordinator and recruiting coordinator for the Bearcats."
+   },
+   {
+    "org": "Waynesburg University",
+    "level": "NCAA D-III",
+    "role": "Associate Head Coach / Recruiting Coordinator / Running Backs & Tight Ends",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he spent three seasons at Waynesburg University, where he held multiple roles including associate head coach"
+   },
+   {
+    "org": "J.P. McCaskey High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as the head coach at J.P. McCaskey High School in Lancaster, Pennsylvania, during the 2019 and 2020 seasons"
+   },
+   {
+    "org": "Lincoln University (Pennsylvania)",
+    "level": "NCAA D-II",
+    "role": "Co-Offensive Coordinator / Recruiting Coordinator / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he honed his skills at Division II Lincoln University from 2015 to 2019 as Co-offensive coordinator"
+   },
+   {
+    "org": "Cheyney University of Pennsylvania",
+    "level": "NCAA D-II",
+    "role": "Running Backs / Special Teams / Offensive Tackles / Tight Ends / recruiting",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "London\u2019s coaching journey began at Division II Cheyney University"
+   },
+   {
+    "org": "Capital Christian High School",
+    "level": "high school",
+    "role": "Running Backs / Defensive Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "His coaching career commenced at Capital Christian High School in Sacramento, California"
+   },
+   {
+    "org": "Millersville University of Pennsylvania",
+    "level": "NCAA D-II",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "London played at Millersville University before serving in the United States Air Force"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jordan West",
+  "program_id": "ncaa-751",
+  "current_title": "Assistant Coach (Running Backs)",
+  "bio_url": "https://gopresidents.com/sports/football/roster/coaches/jordan-west/1351",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Washington & Jefferson College",
+  "stints": [
+   {
+    "org": "Washington and Jefferson College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Running Backs)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "enters his first season as a member of the coaching staff. West will coach the running backs."
+   },
+   {
+    "org": "Washington and Jefferson College",
+    "level": "NCAA D-III",
+    "role": "Player (Running Back)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "No stranger to W&J football, West put together a strong career in the Red and Black."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Dave Arnold",
+  "program_id": "ncaa-751",
+  "current_title": "Assistant Coach (Defensive Backs)",
+  "bio_url": "https://gopresidents.com/sports/football/roster/coaches/dave-arnold/1430",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Michigan",
+  "stints": [
+   {
+    "org": "Washington and Jefferson College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Defensive Backs)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Dave Arnold enters his first season as a member of the coaching staff. Arnold will coach the defensive backs."
+   },
+   {
+    "org": "Waynesburg University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Arnold was the defensive coordinator for three season before coming to W&J."
+   },
+   {
+    "org": "Bethany College (West Virginia)",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Secondary Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Arnold came to Waynesburg after four years at fellow PAC member Bethany, where he served as the Bison\u2019s defensive coordinator"
+   },
+   {
+    "org": "Mercyhurst University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he served as Defensive Backs Coach at Mercyhurst University from 2010 to 2014."
+   },
+   {
+    "org": "Kentucky Wesleyan College",
+    "level": "NCAA D-II",
+    "role": "Defensive Coordinator / Secondary Coach",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Arnold made his first stop at Kentucky Wesleyan as its Defensive Coordinator and Secondary Coach from 2007 to 2009"
+   },
+   {
+    "org": "Gannon University",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "made his first stop in Division II when he arrived at Gannon University in 2004"
+   },
+   {
+    "org": "Central Connecticut State University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he made his collegiate coaching debut with NCAA Division I FCS member Central Connecticut State in 2001"
+   },
+   {
+    "org": "Hamilton Tiger-Cats",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 1992,
+    "end_year": 1994,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "he spent three years (1992-94) with the Hamilton Tiger-Cats"
+   },
+   {
+    "org": "Pittsburgh Steelers",
+    "level": "pro/semi-pro",
+    "role": "Player (fifth-round draft pick)",
+    "sport": "football",
+    "start_year": 1989,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "drafted in the fifth round of the 1989 NFL draft by the Pittsburgh Steelers"
+   },
+   {
+    "org": "University of Michigan",
+    "level": "NCAA D-I FBS",
+    "role": "Player (Defensive Back)",
+    "sport": "football",
+    "start_year": 1985,
+    "end_year": 1988,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Arnold put on the Maize and Blue of the University of Michigan as a defensive back for the Wolverines"
+   },
+   {
+    "org": "Kentucky Wesleyan College",
+    "level": "NCAA D-II",
+    "role": "Offensive Passing Game Coordinator / Wide Receivers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spent three years as the Offensive Passing Game Coordinator and Wide Receivers Coach at NCAA Division II member Kentucky Wesleyan"
+   },
+   {
+    "org": "Scottish Claymores",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 1996,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "a member of the Scottish Claymores of the World Football League"
+   },
+   {
+    "org": "Houston Oilers",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "before leaving the Steel City and spending time with the Houston Oilers"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Dave Brozeski",
+  "program_id": "ncaa-751",
+  "current_title": "Volunteer Assistant Coach (Linebackers)",
+  "bio_url": "https://gopresidents.com/sports/football/roster/coaches/dave-brozeski/1348",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Washington & Jefferson College",
+  "stints": [
+   {
+    "org": "Washington and Jefferson College",
+    "level": "NCAA D-III",
+    "role": "Volunteer Assistant Coach (Linebackers)",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Dave Brozeski '96 joined the W&J football staff in August of 2023."
+   },
+   {
+    "org": "Norwin High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Brozeski joins W&J after having spent the past nine seasons leading the Norwin Knights as head coach."
+   },
+   {
+    "org": "Washington and Jefferson College",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 1992,
+    "end_year": 1995,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He played four years of football for the Presidents"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jonathan Widich",
+  "program_id": "ncaa-751",
+  "current_title": "Volunteer Assistant Coach (Specialists)",
+  "bio_url": "https://gopresidents.com/sports/football/roster/coaches/jonathan-widich/1345",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Saint Vincent College",
+  "stints": [
+   {
+    "org": "Washington and Jefferson College",
+    "level": "NCAA D-III",
+    "role": "Volunteer Assistant Coach (Specialists - kickers and punters)",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jonathan Widich has been a veteran of the staff since 2012."
+   },
+   {
+    "org": "Saint Vincent College",
+    "level": "NCAA D-III",
+    "role": "Defensive and Special Teams Assistant",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Widich coached four years at his alma mater, Saint Vincent College, as a defensive and special teams assistant"
+   },
+   {
+    "org": "German American Football League (Frankfurt, Germany)",
+    "level": "pro/semi-pro",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "stints with the German American Football League in Frankfurt, Germany"
+   },
+   {
+    "org": "Unnamed high school",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "scholastic football in Tokyo, Japan"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Bob Jazwinski",
+  "program_id": "ncaa-751",
+  "current_title": "Volunteer Assistant Coach (Offensive Line)",
+  "bio_url": "https://gopresidents.com/sports/football/roster/coaches/bob-jazwinski/1344",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Washington & Jefferson College",
+  "stints": [
+   {
+    "org": "Washington and Jefferson College",
+    "level": "NCAA D-III",
+    "role": "Part-time / Volunteer Assistant Coach (Offensive Line)",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "before moving to a part-time role last season"
+   },
+   {
+    "org": "Washington and Jefferson College",
+    "level": "NCAA D-III",
+    "role": "Full-time Assistant Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "has served as an assistant for the program since April 2020"
+   },
+   {
+    "org": "Bryant University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Division I Bryant University (Feb. 2011 through June 2011)"
+   },
+   {
+    "org": "Dickinson College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (offensive and defensive lines) / Special Teams Coordinator / Strength & Conditioning Coordinator",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jazwinski spent the previous 11 football seasons coaching at fellow NCAA Division III member Dickinson College."
+   },
+   {
+    "org": "Susquehanna University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Division III Susquehanna University (July 2006 through May 2009)"
+   },
+   {
+    "org": "Washington and Jefferson College",
+    "level": "NCAA D-III",
+    "role": "Player (Offensive Line)",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2003,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "During his playing career at W&J, Jazwinski earned First-team All-Presidents Athletic Conference honors"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Todd Pivnick",
+  "program_id": "ncaa-751",
+  "current_title": "Volunteer Assistant Coach (Offensive Line)",
+  "bio_url": "https://gopresidents.com/sports/football/roster/coaches/todd-pivnick/1355",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Washington & Jefferson College",
+  "stints": [
+   {
+    "org": "Washington and Jefferson College",
+    "level": "NCAA D-III",
+    "role": "Volunteer Assistant Coach (Offensive Line)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "returns to his alma mater to aid in the coaching of the current day Presidents offensive line."
+   },
+   {
+    "org": "Washington and Jefferson College",
+    "level": "NCAA D-III",
+    "role": "Player (Offensive Tackle)",
+    "sport": "football",
+    "start_year": 1990,
+    "end_year": 1993,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "W&J claimed four PAC championships with Pivnick as offensive tackle and the Presidents compiled a 37-6 record."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

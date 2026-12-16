@@ -1,0 +1,989 @@
+[
+ {
+  "name": "Doug Mandigo",
+  "program_id": "ncaa-420",
+  "current_title": "Michael G. Heinecken Head Coach of Football",
+  "bio_url": "https://athletics.middlebury.edu/sports/football/roster/coaches/doug-mandigo/1445",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Middlebury College",
+  "stints": [
+   {
+    "org": "Middlebury College",
+    "level": "NCAA D-III",
+    "role": "Michael G. Heinecken Head Coach of Football",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Michael G. Heinecken Head Coach of Football - Middlebury College (2022-present)"
+   },
+   {
+    "org": "Middlebury College",
+    "level": "NCAA D-III",
+    "role": "Associate Head Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Associate Head Coach - Middlebury College (2022)"
+   },
+   {
+    "org": "Middlebury College",
+    "level": "NCAA D-III",
+    "role": "Defensive coordinator/linebackers coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive coordinator/linebackers coach - Middlebury College (2011-2022)"
+   },
+   {
+    "org": "Middlebury College",
+    "level": "NCAA D-III",
+    "role": "Assistant softball coach",
+    "sport": "softball",
+    "start_year": 2012,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant softball coach - Middlebury College (2012-2018)"
+   },
+   {
+    "org": "Hartford Colonials (UFL)",
+    "level": "pro/semi-pro",
+    "role": "Assistant football coach",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant football coach - United Football League’s (UFL) Hartford Colonials (2010)"
+   },
+   {
+    "org": "Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Assistant women's hockey coach",
+    "sport": "women's ice hockey",
+    "start_year": 2009,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant women’s hockey coach - Wesleyan University (2009-2010)"
+   },
+   {
+    "org": "Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Defensive coordinator",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive coordinator - Wesleyan University (2006-2009)"
+   },
+   {
+    "org": "Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Assistant baseball coach",
+    "sport": "baseball",
+    "start_year": 2009,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant baseball coach - Wesleyan University (2009)"
+   },
+   {
+    "org": "Piedmont High School",
+    "level": "high school",
+    "role": "Head football coach",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Head football coach - Piedmont High School (2005)"
+   },
+   {
+    "org": "Ohlone College",
+    "level": "NJCAA/JUCO",
+    "role": "Assistant baseball coach",
+    "sport": "baseball",
+    "start_year": 2005,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant baseball coach - Ohlone College (2005)"
+   },
+   {
+    "org": "Middlebury College",
+    "level": "NCAA D-III",
+    "role": "Defensive coordinator and secondary football coach",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive coordinator and secondary football coach - Middlebury College (2000-2004)"
+   },
+   {
+    "org": "Boston College",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate assistant football coach",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Graduate assistant football coach - Boston College (1998-1999)"
+   },
+   {
+    "org": "Saint Anselm College",
+    "level": "NCAA D-II",
+    "role": "Defensive coordinator and secondary football coach",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive coordinator and secondary football coach - St. Anselm College (1997)"
+   },
+   {
+    "org": "Middlebury College",
+    "level": "NCAA D-III",
+    "role": "Assistant football coach",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant football, women’s hockey and baseball coach - Middlebury College (1996-1997)"
+   },
+   {
+    "org": "Middlebury College",
+    "level": "NCAA D-III",
+    "role": "Assistant women's hockey coach",
+    "sport": "women's ice hockey",
+    "start_year": 1996,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant football, women’s hockey and baseball coach - Middlebury College (1996-1997)"
+   },
+   {
+    "org": "Middlebury College",
+    "level": "NCAA D-III",
+    "role": "Assistant baseball coach",
+    "sport": "baseball",
+    "start_year": 1996,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant football, women’s hockey and baseball coach - Middlebury College (1996-1997)"
+   },
+   {
+    "org": "Middlebury College",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Three-sport athlete at Middlebury (football, ice hockey and baseball)"
+   },
+   {
+    "org": "Middlebury College",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "ice hockey",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Three-sport athlete at Middlebury (football, ice hockey and baseball)"
+   },
+   {
+    "org": "Middlebury College",
+    "level": "NCAA D-III",
+    "role": "Player (team captain, senior year)",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Served as team captain of the baseball team during his senior year"
+   }
+  ],
+  "notes": "Named head coach December 2022. Master's in Education from Boston College (2001)."
+ },
+ {
+  "name": "Ryan Paquette",
+  "program_id": "ncaa-420",
+  "current_title": "Defensive Coordinator/Defensive Backs",
+  "bio_url": "https://athletics.middlebury.edu/sports/football/roster/coaches/ryan-paquette/1447",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Endicott College",
+  "stints": [
+   {
+    "org": "Middlebury College",
+    "level": "NCAA D-III",
+    "role": "Defensive coordinator/defensive backs coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive coordinator - Middlebury College (2023-present)"
+   },
+   {
+    "org": "Middlebury College",
+    "level": "NCAA D-III",
+    "role": "Director of strength and conditioning",
+    "sport": "strength and conditioning (all sports)",
+    "start_year": 2014,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Director of strength and conditioning - Middlebury College (2014-present)"
+   },
+   {
+    "org": "Middlebury College",
+    "level": "NCAA D-III",
+    "role": "Assistant football coach (defensive backs) and recruiting coordinator",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant football coach (defensive backs) and recruiting coordinator - Middlebury College (2014-2023)"
+   },
+   {
+    "org": "Maine Maritime Academy",
+    "level": "NCAA D-III",
+    "role": "Defensive coordinator and strength and conditioning coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive coordinator and strength and conditioning coach - Maine Maritime Academy (2012-2014)"
+   },
+   {
+    "org": "Salve Regina University",
+    "level": "NCAA D-III",
+    "role": "Assistant football coach",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant football coach - Salve Regina University (2008-2012)"
+   },
+   {
+    "org": "The Pingree School",
+    "level": "high school",
+    "role": "Assistant football coach",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant football coach - The Pingree School (2007)"
+   },
+   {
+    "org": "Endicott College",
+    "level": "NCAA D-III",
+    "role": "Player (three-year letter winner)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Three-year letter winner for the Endicott football team"
+   }
+  ],
+  "notes": "Narrative says recruiting coordinator title held 2014-2022; resume lists 2014-2023."
+ },
+ {
+  "name": "Anthony Marsella",
+  "program_id": "ncaa-420",
+  "current_title": "Offensive Coordinator/Recruiting Coordinator/Quarterbacks Coach",
+  "bio_url": "https://athletics.middlebury.edu/sports/football/roster/coaches/anthony-marsella/1451",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Wesleyan University",
+  "stints": [
+   {
+    "org": "Middlebury College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator/Recruiting Coordinator/Quarterbacks Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Offensive Coordinator/Recruiting Coordinator/Quarterbacks Coach"
+   },
+   {
+    "org": "Middlebury College",
+    "level": "NCAA D-III",
+    "role": "Wide receivers coach/recruiting coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Wide receivers coach/recruiting coordinator - Middlebury College (2025-present)"
+   },
+   {
+    "org": "Middlebury College",
+    "level": "NCAA D-III",
+    "role": "Running backs/tight ends coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Running backs/tight ends coach - Middlebury College (2024)"
+   },
+   {
+    "org": "Castleton University",
+    "level": "NCAA D-III",
+    "role": "Assistant football coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant football coach - Castleton University (2019-2024)"
+   },
+   {
+    "org": "Salve Regina University",
+    "level": "NCAA D-III",
+    "role": "Assistant football coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant football coach - Salve Regina University (2016-2019)"
+   },
+   {
+    "org": "Middlebury College",
+    "level": "NCAA D-III",
+    "role": "Assistant football coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant football coach - Middlebury College (2011-2016)"
+   },
+   {
+    "org": "Mount Ida College",
+    "level": "NCAA D-III",
+    "role": "Assistant football coach",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant football coach - Mount Ida College (2010-2011)"
+   },
+   {
+    "org": "Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Assistant football coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant football coach - Wesleyan University (2009-2010)"
+   },
+   {
+    "org": "Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2008,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Member of the Wesleyan football team, earning varsity letters in 2007 and 2008"
+   }
+  ],
+  "notes": "Current title (OC/RC/QB) not in resume; promotion year not stated."
+ },
+ {
+  "name": "Dave Caputi",
+  "program_id": "ncaa-420",
+  "current_title": "Wide Receivers",
+  "bio_url": "https://athletics.middlebury.edu/sports/football/roster/coaches/dave-caputi/1446",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Middlebury College",
+  "stints": [
+   {
+    "org": "Middlebury College",
+    "level": "NCAA D-III",
+    "role": "Wide receivers coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Wide receivers coach - Middlebury College (2026-present)"
+   },
+   {
+    "org": "Middlebury College",
+    "level": "NCAA D-III",
+    "role": "Running backs/tight ends coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Running backs/tight ends coach - Middlebury College (2025)"
+   },
+   {
+    "org": "Middlebury College",
+    "level": "NCAA D-III",
+    "role": "Offensive line coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Offensive line coach - Middlebury College (2023-2025)"
+   },
+   {
+    "org": "Middlebury College",
+    "level": "NCAA D-III",
+    "role": "Offensive coordinator",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Offensive coordinator - Middlebury College (2015-2023)"
+   },
+   {
+    "org": "Bowdoin College",
+    "level": "NCAA D-III",
+    "role": "Head football coach",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Head football coach - Bowdoin College (1999-2014)"
+   },
+   {
+    "org": "Williams College",
+    "level": "NCAA D-III",
+    "role": "Offensive coordinator",
+    "sport": "football",
+    "start_year": 1986,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Offensive coordinator - Williams College (1986-1999)"
+   },
+   {
+    "org": "Tufts University",
+    "level": "NCAA D-III",
+    "role": "Quarterback and secondary coach",
+    "sport": "football",
+    "start_year": 1985,
+    "end_year": 1986,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Quarterback and secondary coach - Tufts University (1985-1986)"
+   },
+   {
+    "org": "Amherst College",
+    "level": "NCAA D-III",
+    "role": "Offensive backfield and receivers coach",
+    "sport": "football",
+    "start_year": 1983,
+    "end_year": 1985,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Offensive backfield and receivers coach - Amherst College (1983-1985)"
+   },
+   {
+    "org": "Middlebury College",
+    "level": "NCAA D-III",
+    "role": "Starting quarterback",
+    "sport": "football",
+    "start_year": 1980,
+    "end_year": 1980,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Starting quarterback for the Middlebury squad that finished the 1980 season with a 6-1-1 record"
+   }
+  ],
+  "notes": "Master's in Education from North Adams State College (1994)."
+ },
+ {
+  "name": "Gus Brakeley",
+  "program_id": "ncaa-420",
+  "current_title": "Defensive Line",
+  "bio_url": "https://athletics.middlebury.edu/sports/football/roster/coaches/gus-brakeley/1448",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Canterbury (New Zealand)",
+  "stints": [
+   {
+    "org": "Middlebury College",
+    "level": "NCAA D-III",
+    "role": "Defensive line coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive line coach - Middlebury College (2012-present)"
+   },
+   {
+    "org": "Middlebury College",
+    "level": "NCAA D-III",
+    "role": "Assistant football coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant football coach - Middlebury College (2009-present)"
+   },
+   {
+    "org": "Middlebury College",
+    "level": "NCAA D-III",
+    "role": "Assistant men's lacrosse coach",
+    "sport": "men's lacrosse",
+    "start_year": 2009,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant men’s lacrosse coach - Middlebury College (2009-present)"
+   },
+   {
+    "org": "Middlebury College",
+    "level": "NCAA D-III",
+    "role": "Running backs/tight ends coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Running backs/tight ends coach - Middlebury College (2009-2011)"
+   },
+   {
+    "org": "Middlebury Union High School",
+    "level": "high school",
+    "role": "Assistant football coach",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant football and men’s lacrosse coach - Middlebury Union High School - (2006-2009)"
+   },
+   {
+    "org": "Middlebury Union High School",
+    "level": "high school",
+    "role": "Assistant men's lacrosse coach",
+    "sport": "men's lacrosse",
+    "start_year": 2006,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant football and men’s lacrosse coach - Middlebury Union High School - (2006-2009)"
+   },
+   {
+    "org": "Vermont Shrine Maple Sugar Bowl",
+    "level": "high school",
+    "role": "All-Star player",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 1998,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "1998 Vermont Shrine Maple Sugar All-Star"
+   }
+  ],
+  "notes": "Master's in Political Science & Government from University of Canterbury (2006)."
+ },
+ {
+  "name": "Patrick Madden",
+  "program_id": "ncaa-420",
+  "current_title": "Inside Linebackers",
+  "bio_url": "https://athletics.middlebury.edu/sports/football/roster/coaches/patrick-madden/1453",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Wesleyan University",
+  "stints": [
+   {
+    "org": "Middlebury College",
+    "level": "NCAA D-III",
+    "role": "Inside linebackers coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Inside linebackers coach - Middlebury College (2026-present)"
+   },
+   {
+    "org": "Norwich University",
+    "level": "NCAA D-III",
+    "role": "Assistant head coach for offense/offensive coordinator/offensive line coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2026,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant head coach for offense/offensive coordinator/offensive line coach - Norwich University (2024-2026)"
+   },
+   {
+    "org": "Benedictine University",
+    "level": "NCAA D-III",
+    "role": "Defensive backs coach/special teams coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive backs coach/special teams coordinator - Benedictine University (2022-2023)"
+   },
+   {
+    "org": "Norwich University",
+    "level": "NCAA D-III",
+    "role": "Defensive backs coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive backs coach - Norwich University (2019-2021)"
+   },
+   {
+    "org": "Elon University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive coordinator/linebacker coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive coordinator/linebacker coach - Elon University (2016-2017)"
+   },
+   {
+    "org": "Elon University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive line coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive line coach - Elon University (2014-2016)"
+   },
+   {
+    "org": "Elon University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant secondary coach/special teams co-coordinator",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant secondary coach/special teams co-coordinator - Elon University (2014)"
+   },
+   {
+    "org": "Tufts University",
+    "level": "NCAA D-III",
+    "role": "Linebacker coach/special teams co-coordinator",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Linebacker coach/special teams co-coordinator - Tufts University (2013-2014)"
+   },
+   {
+    "org": "Tufts University",
+    "level": "NCAA D-III",
+    "role": "Defensive line coach/special teams co-coordinator",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive line coach/special teams co-coordinator - Tufts University (2012-2013)"
+   },
+   {
+    "org": "Lawrence Academy",
+    "level": "high school",
+    "role": "Defensive coordinator",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive coordinator - Lawrence Academy (2011)"
+   },
+   {
+    "org": "Omaha Nighthawks",
+    "level": "pro/semi-pro",
+    "role": "Defense/assistant secondary coach",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defense/assistant secondary coach - Omaha Nighthawks (2010)"
+   },
+   {
+    "org": "University of New Hampshire",
+    "level": "NCAA D-I FCS",
+    "role": "Outside linebackers coach",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Outside linebackers coach - University of New Hampshire (2010)"
+   },
+   {
+    "org": "Boston College",
+    "level": "NCAA D-I FBS",
+    "role": "Game Day Defensive Analyst",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Game Day Defensive Analyst - Boston College (2010)"
+   },
+   {
+    "org": "Boston College",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate assistant defense/assistant linebacker coach",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Graduate assistant defense/assistant linebacker coach - Boston College (2007-2009)"
+   },
+   {
+    "org": "Columbia University",
+    "level": "NCAA D-I FCS",
+    "role": "Secondary coach/special teams coordinator",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Secondary coach/special teams coordinator - Columbia University (2005)"
+   },
+   {
+    "org": "Columbia University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive assistant/assistant defensive line coach",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive assistant/assistant defensive line coach - Columbia University (2003-2005)"
+   },
+   {
+    "org": "Columbia University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant secondary coach",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant secondary coach - Columbia University (2000-2003)"
+   },
+   {
+    "org": "Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Secondary coach",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Secondary coach - Wesleyan University (1999-2000)"
+   },
+   {
+    "org": "Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Four-year player for the Wesleyan football team"
+   }
+  ],
+  "notes": "Benedictine University assumed to be the D-III Illinois school (Lisle); not specified."
+ },
+ {
+  "name": "Kevin Woodring",
+  "program_id": "ncaa-420",
+  "current_title": "Run Game Coordinator/Offensive Line",
+  "bio_url": "https://athletics.middlebury.edu/sports/football/roster/coaches/kevin-woodring/1452",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Middlebury College",
+  "stints": [
+   {
+    "org": "Middlebury College",
+    "level": "NCAA D-III",
+    "role": "Assistant coach/run game coordinator/offensive line coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant coach/run game coordinator/offensive line coach - Middlebury College (2025-present)"
+   },
+   {
+    "org": "Sacred Heart University",
+    "level": "NCAA D-I FCS",
+    "role": "Tight ends coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Tight ends coach - Sacred Heart University (2023-2025)"
+   },
+   {
+    "org": "Springfield College",
+    "level": "NCAA D-III",
+    "role": "Graduate assistant defensive line coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Graduate assistant defensive line coach - Springfield College (2021-2022)"
+   },
+   {
+    "org": "Middlebury College",
+    "level": "NCAA D-III",
+    "role": "Player (team captain 2019)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2019,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Served as team captain on the 2019 football squad that went 9-0"
+   },
+   {
+    "org": "Middlebury College",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Four-year member of the Middlebury football and baseball programs"
+   }
+  ],
+  "notes": "Master of Education from Springfield College (2023)."
+ },
+ {
+  "name": "Patrick Peluso",
+  "program_id": "ncaa-420",
+  "current_title": "Running Backs/Tight Ends",
+  "bio_url": "https://athletics.middlebury.edu/sports/football/roster/coaches/patrick-peluso/1454",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Fairleigh Dickinson University-Florham",
+  "stints": [
+   {
+    "org": "Middlebury College",
+    "level": "NCAA D-III",
+    "role": "Running backs and tight ends coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Running backs and tight ends coach - Middlebury College (2026-present)"
+   },
+   {
+    "org": "Princeton University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive quality control coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2026,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Offensive quality control coach - Princeton University (2024-2026)"
+   },
+   {
+    "org": "Immaculata High School",
+    "level": "high school",
+    "role": "Assistant football coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant football coach - Immaculata High School (N.J.) - (2023-2024)"
+   },
+   {
+    "org": "Q4 Lacrosse and Elite Exposure Lacrosse",
+    "level": "other",
+    "role": "Event Coordinator/Coach",
+    "sport": "lacrosse",
+    "start_year": 2020,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Event Coordinator/Coach - Q4 Lacrosse and Elite Exposure Lacrosse (N.J.) - (2020-2024)"
+   },
+   {
+    "org": "Fairleigh Dickinson University-Florham",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Member of the Fairleigh Dickinson University-Florham football and men’s lacrosse teams"
+   },
+   {
+    "org": "Fairleigh Dickinson University-Florham",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "men's lacrosse",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Member of the Fairleigh Dickinson University-Florham football and men’s lacrosse teams"
+   }
+  ],
+  "notes": ""
+ }
+]

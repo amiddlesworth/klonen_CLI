@@ -1,0 +1,543 @@
+[
+ {
+  "name": "Kyle Rooker",
+  "program_id": "ncaa-496",
+  "current_title": "Head Coach",
+  "bio_url": "https://athletics.northpark.edu/sports/football/roster/coaches/kyle-rooker/1363",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "The College of Wooster",
+  "stints": [
+   {
+    "org": "North Park University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Coaching Career, Season-by-Season (2019-)"
+   },
+   {
+    "org": "Carthage College",
+    "level": "NCAA D-III",
+    "role": "Assistant Head Coach / Offensive Coordinator / Offensive Line / Quarterbacks / Tight Ends / Academic Coordinator",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Rooker had a six-year stint (2012-2018) as the assistant head coach and offensive coordinator"
+   },
+   {
+    "org": "The College of Wooster",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Defensive Coordinator / Special Teams Coordinator / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "recruiting coordinator of his alma mater, The College of Wooster (OH) from July 2001 until December 2012"
+   },
+   {
+    "org": "The College of Wooster",
+    "level": "NCAA D-III",
+    "role": "Linebacker (3-year letterman, 2-year starter)",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 2000,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "a 2-year varsity starter at linebacker, and a member of the 1997 NCAC championship team"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jason Stapf",
+  "program_id": "ncaa-496",
+  "current_title": "Assistant Head Coach / Co-Defensive Coordinator / Defensive Line",
+  "bio_url": "https://athletics.northpark.edu/sports/football/roster/coaches/jason-stapf/1365",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Sam Houston State University",
+  "stints": [
+   {
+    "org": "North Park University",
+    "level": "NCAA D-III",
+    "role": "Assistant Head Coach / Co-Defensive Coordinator / Defensive Line",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "The 2026 season will be the eighth with the Vikings for Coach Jason Stapf."
+   },
+   {
+    "org": "Concordia Lutheran High School",
+    "level": "high school",
+    "role": "Special Teams Coordinator / Offensive and Defensive Line / Strength and Conditioning Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Stapf served at a variety of positions at Concordia Lutheran High School (TX)"
+   },
+   {
+    "org": "Concordia Lutheran High School",
+    "level": "high school",
+    "role": "Head Softball Coach",
+    "sport": "softball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "strength & conditioning coach, and head softball coach"
+   },
+   {
+    "org": "Salem Lutheran School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Stapf was the head football coach at first-year program Salem Lutheran School (TX)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Egan Bender",
+  "program_id": "ncaa-496",
+  "current_title": "Co-Defensive Coordinator / Linebackers",
+  "bio_url": "https://athletics.northpark.edu/sports/football/roster/coaches/egan-bender/1368",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "North Park University",
+    "level": "NCAA D-III",
+    "role": "Co-Defensive Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Coach Egan Bender was hired in the summer of 2025 by Coach Kyle Rooker and North Park Football"
+   },
+   {
+    "org": "North Park University",
+    "level": "NCAA D-III",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "The Vikings\u2019 top tackler from 2024"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Josh De Luca",
+  "program_id": "ncaa-496",
+  "current_title": "Offensive Line / Academic Coordinator",
+  "bio_url": "https://athletics.northpark.edu/sports/football/roster/coaches/josh-de-luca/1369",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "North Park University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line / Academic Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "The 2025 season will be the first year on staff for coach Josh De Luca"
+   },
+   {
+    "org": "North Park University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "using his thorough experience on the North Park offensive line to coach that same position"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Gyanni Kanellakis",
+  "program_id": "ncaa-496",
+  "current_title": "Strength and Speed Coordinator / Defensive Backs",
+  "bio_url": "https://athletics.northpark.edu/sports/football/roster/coaches/gyanni-kanellakis/1372",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Wisconsin-Eau Claire",
+  "stints": [
+   {
+    "org": "North Park University",
+    "level": "NCAA D-III",
+    "role": "Strength and Speed Coordinator / Defensive Backs",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Gyanni Kanellakis joined North Park in the spring of 2026"
+   },
+   {
+    "org": "University of Wisconsin-Madison",
+    "level": "NCAA D-I FBS",
+    "role": "Strength and Performance Intern",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Kanellakis worked as a Strength and Performance intern at the University of Wisconsin-Madison"
+   },
+   {
+    "org": "University of Wisconsin-Eau Claire",
+    "level": "NCAA D-III",
+    "role": "Player (two-time team captain)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He was a five-year member of the Blugolds, earning All-Conference honors in 2023"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Matt Eck",
+  "program_id": "ncaa-496",
+  "current_title": "Quarterbacks",
+  "bio_url": "https://athletics.northpark.edu/sports/football/roster/coaches/matt-eck/1370",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "North Park University",
+    "level": "NCAA D-III",
+    "role": "Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Coach Matt Eck will stay on the sidelines to develop the Quarterbacks in 2025."
+   },
+   {
+    "org": "North Park University",
+    "level": "NCAA D-III",
+    "role": "Quarterback (four-year starter)",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "After four years as the starting quarterback for NPU Football"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Anthony Prentice",
+  "program_id": "ncaa-496",
+  "current_title": "Recruiting Coordinator / Player Personnel Director",
+  "bio_url": "https://athletics.northpark.edu/sports/football/roster/coaches/anthony-prentice/1366",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "North Park University",
+    "level": "NCAA D-III",
+    "role": "Recruiting Coordinator / Player Personnel Director",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Recruiting Coordinator / Player Personnel Director"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ramon Palma",
+  "program_id": "ncaa-496",
+  "current_title": "Social Media Coordinator / Defensive Line",
+  "bio_url": "https://athletics.northpark.edu/sports/football/roster/coaches/ramon-palma/1364",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "North Park University",
+    "level": "NCAA D-III",
+    "role": "Social Media Coordinator / Defensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Social Media Coordinator / Defensive Line"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jakob Dreksler",
+  "program_id": "ncaa-496",
+  "current_title": "Wide Receivers",
+  "bio_url": "https://athletics.northpark.edu/sports/football/roster/coaches/jakob-dreksler/1367",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "North Park University",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Wide Receivers"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Arnell Anderson",
+  "program_id": "ncaa-496",
+  "current_title": "Nickels",
+  "bio_url": "https://athletics.northpark.edu/sports/football/roster/coaches/arnell-anderson/1380",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Davenport University",
+  "stints": [
+   {
+    "org": "North Park University",
+    "level": "NCAA D-III",
+    "role": "Nickels Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Arnell Anderson was hired as North Park Football's Nickels Coach in the summer of 2026"
+   },
+   {
+    "org": "Maine Maritime Academy",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "with previous stops at Maine Maritime Academy, McKendree University, Mascoutah High School, and Davenport University"
+   },
+   {
+    "org": "McKendree University",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "with previous stops at Maine Maritime Academy, McKendree University, Mascoutah High School, and Davenport University"
+   },
+   {
+    "org": "Mascoutah High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "with previous stops at Maine Maritime Academy, McKendree University, Mascoutah High School, and Davenport University"
+   },
+   {
+    "org": "Davenport University",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "with previous stops at Maine Maritime Academy, McKendree University, Mascoutah High School, and Davenport University"
+   },
+   {
+    "org": "Oregon Lightning",
+    "level": "pro/semi-pro",
+    "role": "Defensive Back / Linebacker",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "including recent stops with the Oregon Lightning and Louisiana Rouxgaroux"
+   },
+   {
+    "org": "Louisiana Rouxgaroux",
+    "level": "pro/semi-pro",
+    "role": "Defensive Back / Linebacker",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "including recent stops with the Oregon Lightning and Louisiana Rouxgaroux"
+   },
+   {
+    "org": "Chicago Bears",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "His professional experience also includes time with the Chicago Bears organization and the St. Louis Battlehawks."
+   },
+   {
+    "org": "St. Louis Battlehawks",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "His professional experience also includes time with the Chicago Bears organization and the St. Louis Battlehawks."
+   },
+   {
+    "org": "McKendree University",
+    "level": "NCAA D-II",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "All-Conference Honorable Mention honors as a linebacker at McKendree University"
+   },
+   {
+    "org": "Davenport University",
+    "level": "NCAA D-II",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He later earned Preseason FAF Second Team All-American honors at Davenport University"
+   },
+   {
+    "org": "Illinois State University",
+    "level": "NCAA D-I FCS",
+    "role": "Safety / Nickel",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Anderson was a member of Illinois State University's FCS National Championship runner-up team"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Lance Morris",
+  "program_id": "ncaa-496",
+  "current_title": "Offensive Graduate Assistant Coach",
+  "bio_url": "https://athletics.northpark.edu/sports/football/roster/coaches/lance-morris/1377",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "North Park University",
+    "level": "NCAA D-III",
+    "role": "Offensive Graduate Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Offensive Graduate Assistant Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Anthony Lambert",
+  "program_id": "ncaa-496",
+  "current_title": "Defensive Graduate Assistant Coach",
+  "bio_url": "https://athletics.northpark.edu/sports/football/roster/coaches/anthony-lambert/1378",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "North Park University",
+    "level": "NCAA D-III",
+    "role": "Defensive Graduate Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Graduate Assistant Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Michael Messersmith III",
+  "program_id": "ncaa-496",
+  "current_title": "Assistant Coach",
+  "bio_url": "https://athletics.northpark.edu/sports/football/roster/coaches/michael-messersmith-iii/1379",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "North Park University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

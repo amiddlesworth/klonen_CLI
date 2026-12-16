@@ -1,0 +1,521 @@
+[
+ {
+  "name": "Eric Treske",
+  "program_id": "ncaa-8911",
+  "current_title": "Head Coach",
+  "bio_url": "https://wlcsports.com/sports/football/roster/coaches/eric-treske/936",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Wisconsin Lutheran College",
+  "stints": [
+   {
+    "org": "Wisconsin Lutheran College",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Eric Treske is in his seventh season as head football coach at Wisconsin Lutheran College."
+   },
+   {
+    "org": "Lakeland University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Strength and Conditioning Director (also Wide Receivers / Strength and Speed Coordinator)",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "The Cedarburg native joined the Lakeland University coaching staff in 2015"
+   },
+   {
+    "org": "Wisconsin Lutheran College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "As an assistant coach in 2014, he helped lead the Warriors to their first conference championship"
+   },
+   {
+    "org": "Lakeland University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "after previously serving as a graduate assistant there for two years"
+   },
+   {
+    "org": "Wisconsin Lutheran College",
+    "level": "NCAA D-III",
+    "role": "Wide Receiver / Returner",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2007,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Treske was a four-year letterwinner (2004-2007) as a wide receiver and returner for WLC."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Steve Donovan",
+  "program_id": "ncaa-8911",
+  "current_title": "Assistant Head Coach / Defensive Coordinator",
+  "bio_url": "https://wlcsports.com/sports/football/roster/coaches/steve-donovan/937",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Benedictine University",
+  "stints": [
+   {
+    "org": "Wisconsin Lutheran College",
+    "level": "NCAA D-III",
+    "role": "Assistant Head Coach / Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Steve Donovan is in his 12th season as defensive coordinator for the Wisconsin Lutheran College football team"
+   },
+   {
+    "org": "Valparaiso University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Line / Tight Ends / Assistant Strength Coach, Film Coordinator, Camp Director",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Donovan joined the Warriors football coaching staff after spending four seasons on the sidelines at Valparaiso University"
+   },
+   {
+    "org": "Benedictine University (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Defensive Line / Linebackers",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Donovan spent one year coaching the defensive line and linebackers at his alma mater"
+   },
+   {
+    "org": "Benedictine University (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Defensive Lineman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "The Chicago, Illinois, native was a four-year letterwinner and a two-year starter for the Eagles."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Nick Schroeder",
+  "program_id": "ncaa-8911",
+  "current_title": "Offensive Line Coach / Recruiting Coordinator",
+  "bio_url": "https://wlcsports.com/sports/football/roster/coaches/nick-schroeder/952",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Lakeland University",
+  "stints": [
+   {
+    "org": "Wisconsin Lutheran College",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "the hiring of Nick Schroeder as the program\u2019s offensive line coach and recruiting coordinator"
+   },
+   {
+    "org": "Barron High School",
+    "level": "high school",
+    "role": "Head Coach (also Head Strength and Speed Coach)",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Since taking over in 2023, Schroeder ended a 19-game losing streak"
+   },
+   {
+    "org": "Kettle Moraine High School",
+    "level": "high school",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Schroeder was the offensive coordinator and quarterbacks coach at Kettle Moraine High School from 2020-2022"
+   },
+   {
+    "org": "Lakeland University",
+    "level": "NCAA D-III",
+    "role": "Offensive Graduate Assistant / Passing Game Coordinator",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Schroeder began his collegiate coaching career at Lakeland University as an offensive graduate assistant and passing game coordinator from 2017-2020."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Kyle Kubacki",
+  "program_id": "ncaa-8911",
+  "current_title": "Defensive Line Coach",
+  "bio_url": "https://wlcsports.com/sports/football/roster/coaches/kyle-kubacki/946",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Wisconsin Lutheran College",
+  "stints": [
+   {
+    "org": "Wisconsin Lutheran College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Kyle Kubacki is in his second season as an assistant coach for the Wisconsin Lutheran College football program."
+   },
+   {
+    "org": "Wisconsin Lutheran College",
+    "level": "NCAA D-III",
+    "role": "Defensive Lineman",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "A dominant force for the Warriors from 2020-2024"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Patrick Wagner",
+  "program_id": "ncaa-8911",
+  "current_title": "Defensive Backs Coach",
+  "bio_url": "https://wlcsports.com/sports/football/roster/coaches/patrick-wagner/939",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Wisconsin-Whitewater",
+  "stints": [
+   {
+    "org": "Wisconsin Lutheran College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Defensive Backs",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "is in his fourth season as an assistant coach at Wisconsin Lutheran College"
+   },
+   {
+    "org": "Riverside University High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as head coach at Riverside University High School from 2001-2022"
+   },
+   {
+    "org": "Riverside University High School",
+    "level": "high school",
+    "role": "Assistant Defensive Coordinator",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He joined the Riverside University High School coaching staff in 1997 as assistant defensive coordinator"
+   },
+   {
+    "org": "University of Wisconsin-Whitewater",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 1993,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Wagner began his coaching career as a graduate assistant at UW-Whitewater in 1993."
+   },
+   {
+    "org": "University of Wisconsin-Whitewater",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Wagner was coached by Bob Berezowitz at the UW-Whitewater"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Sam Bartlett",
+  "program_id": "ncaa-8911",
+  "current_title": "Tight Ends Coach",
+  "bio_url": "https://wlcsports.com/sports/football/roster/coaches/sam-bartlett/953",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Wisconsin Lutheran College",
+    "level": "NCAA D-III",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Tight Ends Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Nate Griffeth",
+  "program_id": "ncaa-8911",
+  "current_title": "Wide Receivers Coach",
+  "bio_url": "https://wlcsports.com/sports/football/roster/coaches/nate-griffeth/954",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Wisconsin Lutheran College",
+  "stints": [
+   {
+    "org": "Wisconsin Lutheran College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Nate Griffeth is in his first season as wide receivers coach for the Wisconsin Lutheran College football program."
+   },
+   {
+    "org": "Wisconsin Lutheran College",
+    "level": "NCAA D-III",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2025,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Griffeth joins the Warriors' coaching staff after a four-year playing career at WLC."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Layson Handwork",
+  "program_id": "ncaa-8911",
+  "current_title": "Inside Linebackers Coach",
+  "bio_url": "https://wlcsports.com/sports/football/roster/coaches/layson-handwork/955",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Wisconsin Lutheran College",
+  "stints": [
+   {
+    "org": "Wisconsin Lutheran College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Inside Linebackers",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "serving as the Warriors\u2019 inside linebackers coach"
+   },
+   {
+    "org": "Wisconsin Lutheran College",
+    "level": "NCAA D-III",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2025,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "a standout four-year playing career for the Warriors from 2022-2025"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Connor Martin",
+  "program_id": "ncaa-8911",
+  "current_title": "Defensive Backs Coach",
+  "bio_url": "https://wlcsports.com/sports/football/roster/coaches/connor-martin/956",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": "Wisconsin Lutheran College",
+  "stints": [
+   {
+    "org": "Wisconsin Lutheran College",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Wisconsin Lutheran College 2025"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Nathan Nevad",
+  "program_id": "ncaa-8911",
+  "current_title": "Outside Linebackers Coach",
+  "bio_url": "https://wlcsports.com/sports/football/roster/coaches/nathan-nevad/957",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Wisconsin Lutheran College",
+  "stints": [
+   {
+    "org": "Wisconsin Lutheran College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Outside Linebackers",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Nathan Nevad is in his first season as an assistant coach for the Wisconsin Lutheran College football program"
+   },
+   {
+    "org": "Wisconsin Lutheran College",
+    "level": "NCAA D-III",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2025,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Nevad returns to the Warriors after a four-year playing career from 2022-2025."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Kenneth Taylor",
+  "program_id": "ncaa-8911",
+  "current_title": "Running Backs Coach",
+  "bio_url": "https://wlcsports.com/sports/football/roster/coaches/kenneth-taylor/958",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Clarke University",
+  "stints": [
+   {
+    "org": "Wisconsin Lutheran College",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Kenneth Taylor is in his first season as running backs coach with the Wisconsin Lutheran College football program."
+   },
+   {
+    "org": "Saginaw Valley State University",
+    "level": "NCAA D-II",
+    "role": "Assistant Offensive Line Coach / Head of Program Development",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "where he served as an assistant offensive line coach and head of program development for SVSU football"
+   },
+   {
+    "org": "Clarke University",
+    "level": "NAIA",
+    "role": "Bowler",
+    "sport": "bowling",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "While at Clarke, Taylor competed in collegiate bowling for two seasons"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mike Farley",
+  "program_id": "ncaa-8911",
+  "current_title": "Specialists",
+  "bio_url": "https://wlcsports.com/sports/football/roster/coaches/mike-farley/948",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Wisconsin Lutheran College",
+    "level": "NCAA D-III",
+    "role": "Specialists",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Specialists"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Emauri Stewart",
+  "program_id": "ncaa-8911",
+  "current_title": "Assistant Offensive Line Coach / Recruiting Assistant",
+  "bio_url": "https://wlcsports.com/sports/football/roster/coaches/emauri-stewart/945",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Wisconsin Lutheran College",
+    "level": "NCAA D-III",
+    "role": "Assistant Offensive Line Coach / Recruiting Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Offensive Line Coach/Recruiting Assistant"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

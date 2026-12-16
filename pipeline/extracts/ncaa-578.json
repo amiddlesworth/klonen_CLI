@@ -1,0 +1,630 @@
+[
+ {
+  "name": "Bryan Stinespring",
+  "program_id": "ncaa-578",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://roanokemaroons.com/sports/football/roster/coaches/bryan-stinespring/836",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Roanoke College",
+    "level": "NCAA D-III",
+    "role": "Head Football Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Roanoke College announced Monday that Bryan Stinespring will be the new head coach for the Maroons football program"
+   },
+   {
+    "org": "Virginia Military Institute",
+    "level": "NCAA D-I FCS",
+    "role": "Associate Head Football Coach / Offensive Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "previously the associate head football coach and offensive assistant at Virginia Military Institute"
+   },
+   {
+    "org": "Virginia Polytechnic Institute and State University",
+    "level": "NCAA D-I FBS",
+    "role": "Coaching staff under Frank Beamer",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "including 26 years under legendary coach Frank Beamer at Virginia Tech"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mike Giancola",
+  "program_id": "ncaa-578",
+  "current_title": "Associate Head Coach / Defensive Coordinator",
+  "bio_url": "https://roanokemaroons.com/sports/football/roster/coaches/mike-giancola/837",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Virginia Tech",
+  "stints": [
+   {
+    "org": "Roanoke College",
+    "level": "NCAA D-III",
+    "role": "Associate Head Coach / Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Mike Giancola was named Associate Head Coach and Defensive Coordinator in December of 2023."
+   },
+   {
+    "org": "Bridgewater College (Virginia)",
+    "level": "NCAA D-III",
+    "role": "Assistant Head Coach / Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Before coming to Roanoke he spent seven seasons at Bridgewater College serving as the Assistant Head Coach and Defensive Coordinator"
+   },
+   {
+    "org": "Westfield High School",
+    "level": "high school",
+    "role": "Assistant Coach (Defensive Coordinator / Special Teams Coordinator / Defensive Backs / Defensive Line)",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Giancola spent 6 seasons as an assistant coach at Westfield High School in Chantilly, VA."
+   },
+   {
+    "org": "Westfield High School",
+    "level": "high school",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "winning the state championship twice as a coach (2015, 2016) and once as a player (2003)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mitch Ferrick",
+  "program_id": "ncaa-578",
+  "current_title": "Offensive Coordinator",
+  "bio_url": "https://roanokemaroons.com/sports/football/roster/coaches/mitch-ferrick/838",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Guilford College",
+  "stints": [
+   {
+    "org": "Roanoke College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Mitch Ferrick joined the Maroons as the offensive coordinator in late January 2024."
+   },
+   {
+    "org": "University of Wisconsin-Madison",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He previously served as assistant tight ends coach at the University of Wisconsin for one season."
+   },
+   {
+    "org": "University of North Carolina, Chapel Hill",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Prior to that he served in the same capacity at the University of North Carolina"
+   },
+   {
+    "org": "East Texas A&M University",
+    "level": "NCAA D-I FCS",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was named the wide receiver coach in 2020 and served in that role for two years"
+   },
+   {
+    "org": "East Texas A&M University",
+    "level": "NCAA D-I FCS",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Prior to that, he was the tight ends coach for the 2019 season."
+   },
+   {
+    "org": "Bridgewater College (Virginia)",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach / Quarterbacks Coach / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was the Eagles\u2019 wide receiver\u2019s coach in the 2018 season"
+   },
+   {
+    "org": "Guilford College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2016-18 he was the wide receiver\u2019s coach at his alma mater, Guilford College."
+   },
+   {
+    "org": "Guilford College",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He has a strong background in this state and in the ODAC as a player and coach."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "BT Sherman",
+  "program_id": "ncaa-578",
+  "current_title": "Co-Special Teams Coordinator, Wide Receivers Coach",
+  "bio_url": "https://roanokemaroons.com/sports/football/roster/coaches/bt-sherman/853",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Roanoke College",
+    "level": "NCAA D-III",
+    "role": "Co-Special Teams Coordinator, Wide Receivers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Co-Special Teams Coordinator, Wide Receivers Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Dere' Hicks",
+  "program_id": "ncaa-578",
+  "current_title": "Secondary Coach / Assistant Recruiting Coordinator",
+  "bio_url": "https://roanokemaroons.com/sports/football/roster/coaches/dere-hicks/841",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Illinois Urbana-Champaign",
+  "stints": [
+   {
+    "org": "Roanoke College",
+    "level": "NCAA D-III",
+    "role": "Secondary Coach / Assistant Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "The Roanoke College football team announced in late June 2025 the hiring of Dere' Hicks as the secondary coach"
+   },
+   {
+    "org": "Virginia Military Institute",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Secondary Coach / Safeties Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "after serving as the assistant secondary coach/safeties coach at Division I VMI last year"
+   },
+   {
+    "org": "Morehead State University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Morehead State (Defensive Backs Coach, June 2023-March 2024)"
+   },
+   {
+    "org": "Mississippi Valley State University",
+    "level": "NCAA D-I FCS",
+    "role": "Cornerbacks Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Mississippi Valley State (Cornerbacks Coach, June 2022-May 2023)"
+   },
+   {
+    "org": "Savannah State University",
+    "level": "NCAA D-II",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He also served at Savannah State and the Virginia University of Lynchburg"
+   },
+   {
+    "org": "Virginia University of Lynchburg",
+    "level": "unknown",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He also served at Savannah State and the Virginia University of Lynchburg"
+   },
+   {
+    "org": "University of Illinois Urbana-Champaign",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Back (secondary)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He started 39 of 45 games at the University of Illinois in the secondary"
+   },
+   {
+    "org": "Arizona Rattlers",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Hicks played professionally in the Arena Football League for the Arizona Rattlers"
+   },
+   {
+    "org": "Pittsburgh Power",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Arena Football League for the Arizona Rattlers, Pittsburgh Power, Tampa Storm and the Portland Steel"
+   },
+   {
+    "org": "Tampa Bay Storm",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Arena Football League for the Arizona Rattlers, Pittsburgh Power, Tampa Storm and the Portland Steel"
+   },
+   {
+    "org": "Portland Steel",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Arena Football League for the Arizona Rattlers, Pittsburgh Power, Tampa Storm and the Portland Steel"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Daryl Robertson",
+  "program_id": "ncaa-578",
+  "current_title": "Defensive Line Coach, Assistant Director of Player Personnel",
+  "bio_url": "https://roanokemaroons.com/sports/football/roster/coaches/daryl-robertson/846",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Roanoke College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach / Assistant Director of Player Personnel",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Daryl Robertson joined the Maroons staff in July 2025"
+   },
+   {
+    "org": "Liberty High School",
+    "level": "high school",
+    "role": "Head Football Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "after serving as the head football coach at Liberty High School (Bedford, VA)"
+   },
+   {
+    "org": "William Fleming High School",
+    "level": "high school",
+    "role": "Staff",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Robertson served on staff for five seasons at William Fleming High School (Roanoke, VA)"
+   },
+   {
+    "org": "E.C. Glass High School",
+    "level": "high school",
+    "role": "Staff",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "for five seasons at E.C. Glass High School (Lynchburg, VA)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ben Boyd",
+  "program_id": "ncaa-578",
+  "current_title": "Defensive Line Coach",
+  "bio_url": "https://roanokemaroons.com/sports/football/roster/coaches/ben-boyd/840",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Roanoke College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Line Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Dwayne Priest",
+  "program_id": "ncaa-578",
+  "current_title": "Running Backs Coach",
+  "bio_url": "https://roanokemaroons.com/sports/football/roster/coaches/dwayne-priest/854",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Roanoke College",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Running Backs Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jeff Highfill",
+  "program_id": "ncaa-578",
+  "current_title": "Tight Ends Coach",
+  "bio_url": "https://roanokemaroons.com/sports/football/roster/coaches/jeff-highfill/855",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Roanoke College",
+    "level": "NCAA D-III",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Tight Ends Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Nicholas Conte",
+  "program_id": "ncaa-578",
+  "current_title": "Co-Special Teams Coordinator, Specialists Coach",
+  "bio_url": "https://roanokemaroons.com/sports/football/roster/coaches/nicholas-conte/843",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Virginia",
+  "stints": [
+   {
+    "org": "Roanoke College",
+    "level": "NCAA D-III",
+    "role": "Co-Special Teams Coordinator / Specialists Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Conte joined the Roanoke College staff in the summer of 2025."
+   },
+   {
+    "org": "Virginia Military Institute",
+    "level": "NCAA D-I FCS",
+    "role": "Specialists Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He coached the Specialists Unit at VMI for three years"
+   },
+   {
+    "org": "Cincinnati Bengals",
+    "level": "pro/semi-pro",
+    "role": "Rookie mini camp participant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Conte participated in Rookie Mini Camps with the Cincinnati Bengals, Cleveland Browns, and Washington Redskins."
+   },
+   {
+    "org": "Cleveland Browns",
+    "level": "pro/semi-pro",
+    "role": "Rookie mini camp participant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Conte participated in Rookie Mini Camps with the Cincinnati Bengals, Cleveland Browns, and Washington Redskins."
+   },
+   {
+    "org": "Washington Redskins",
+    "level": "pro/semi-pro",
+    "role": "Rookie mini camp participant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Conte participated in Rookie Mini Camps with the Cincinnati Bengals, Cleveland Browns, and Washington Redskins."
+   },
+   {
+    "org": "University of Virginia",
+    "level": "NCAA D-I FBS",
+    "role": "Punter",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He graduated from UVA where he was First Team All-ACC and led the ACC in punting in 2016."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Remington Hinshaw",
+  "program_id": "ncaa-578",
+  "current_title": "Specialists Coach",
+  "bio_url": "https://roanokemaroons.com/sports/football/roster/coaches/remington-hinshaw/844",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Virginia Tech",
+  "stints": [
+   {
+    "org": "Roanoke College",
+    "level": "NCAA D-III",
+    "role": "Special Teams Assistant Coach / Specialists Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Remington Hinshaw joined the Maroons as a special teams assistant coach in September 2024."
+   },
+   {
+    "org": "University of Richmond",
+    "level": "NCAA D-I FCS",
+    "role": "Place Kicker",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Hinshaw played football for two seasons at the University of Richmond"
+   },
+   {
+    "org": "Virginia Polytechnic Institute and State University",
+    "level": "NCAA D-I FBS",
+    "role": "Player (kicker / punter)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "and then two seasons at Virginia Tech"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Dre Tillery",
+  "program_id": "ncaa-578",
+  "current_title": "Director of Player Personnel",
+  "bio_url": "https://roanokemaroons.com/sports/football/roster/coaches/dre-tillery/865",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Roanoke College",
+    "level": "NCAA D-III",
+    "role": "Director of Player Personnel",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Director of Player Personnel"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

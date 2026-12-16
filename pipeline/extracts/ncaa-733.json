@@ -1,0 +1,622 @@
+[
+ {
+  "name": "Blaise Faggiano",
+  "program_id": "ncaa-733",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://uticapioneers.com/sports/football/roster/coaches/blaise-faggiano/2759",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Ithaca College",
+  "stints": [
+   {
+    "org": "Utica University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Blaise Faggiano has been the head coach at Utica University since 2008."
+   },
+   {
+    "org": "St. John Fisher University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He previously served on the coaching staffs at St. John Fisher University (College), Ithaca, and the University at Albany."
+   },
+   {
+    "org": "Ithaca College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He previously served on the coaching staffs at St. John Fisher University (College), Ithaca, and the University at Albany."
+   },
+   {
+    "org": "University at Albany",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He previously served on the coaching staffs at St. John Fisher University (College), Ithaca, and the University at Albany."
+   },
+   {
+    "org": "Ithaca College",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He graduated from Ithaca College, where he was a member of the 1991 National Championship team."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jerrod Clowes",
+  "program_id": "ncaa-733",
+  "current_title": "Assistant Head Football Coach",
+  "bio_url": "https://uticapioneers.com/sports/football/roster/coaches/jerrod-clowes/2760",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Utica University",
+  "stints": [
+   {
+    "org": "Utica University",
+    "level": "NCAA D-III",
+    "role": "Assistant Head Coach (hired as Offensive Line / Strength and Conditioning)",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "hired in the summer of 2017 as an assistant coach for the offensive line and strength and conditioning"
+   },
+   {
+    "org": "Utica University",
+    "level": "NCAA D-III",
+    "role": "Defensive Lineman",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2012,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Clowes was a four-year member of the Pioneers, suiting up for the orange and blue from 2009-2012."
+   },
+   {
+    "org": "University of Rochester",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Clowes returns to Utica after a brief stint at the University of Rochester."
+   },
+   {
+    "org": "Utica University",
+    "level": "NCAA D-III",
+    "role": "Athletic Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Clowes was an athletic assistant with the Pioneers for two seasons."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Braeden Zenelovic",
+  "program_id": "ncaa-733",
+  "current_title": "Offensive Coordinator, Recruiting Coordinator, Quarterbacks",
+  "bio_url": "https://uticapioneers.com/sports/football/roster/coaches/braeden-zenelovic/2763",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Utica University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator, Recruiting Coordinator, Quarterbacks",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Offensive Coordinator, Recruiting Coordinator, Quarterbacks"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Holden Whitehead",
+  "program_id": "ncaa-733",
+  "current_title": "Defensive Coordinator, Strength and Conditioning Coordinator",
+  "bio_url": "https://uticapioneers.com/sports/football/roster/coaches/holden-whitehead/2882",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Alfred University",
+  "stints": [
+   {
+    "org": "Utica University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Strength and Conditioning Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Utica University | 2026 - Present (Defensive Coordinator)"
+   },
+   {
+    "org": "Buffalo State, State University of New York",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Linebackers Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Buffalo State University | 2022-2026 (Defensive Coordinator/Linebackers Coach)"
+   },
+   {
+    "org": "Alfred University",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Defensive Backs Coach / JV Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Alfred University | 2020-2022 (Special Teams Coordinator/Defensive Backs Coach, JV Coach)"
+   },
+   {
+    "org": "Alfred University",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Alfred University | 2019-2020 (Special Teams Coordinator/D-Line Coach)"
+   },
+   {
+    "org": "Alfred University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant - Linebackers & Defensive Line",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Alfred University | 2016-2019 (Graduate Assistant - Linebackers & D-Line)"
+   },
+   {
+    "org": "Alfred University",
+    "level": "NCAA D-III",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2015,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Whitehead would begin his career as a Saxon during his four years playing for the team from 2012-2016."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Matt Kaires",
+  "program_id": "ncaa-733",
+  "current_title": "Special Teams Coordinator, Assistant Coach, Tight Ends",
+  "bio_url": "https://uticapioneers.com/sports/football/roster/coaches/matt-kaires/2766",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Utica University",
+  "stints": [
+   {
+    "org": "Utica University",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Tight Ends Coach (graduate assistant)",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Coach Kaires returned to the Utica University football program in August 2025, directly ahead of the 2025 season."
+   },
+   {
+    "org": "Utica University",
+    "level": "NCAA D-III",
+    "role": "Tight End",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "graduated from Smithtown East High School in 2021 before joining the Pioneer football program that fall"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Logan Kraft",
+  "program_id": "ncaa-733",
+  "current_title": "Video & Technology Coordinator, Assistant Coach, Wide Receivers",
+  "bio_url": "https://uticapioneers.com/sports/football/roster/coaches/logan-kraft/2767",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Utica University",
+    "level": "NCAA D-III",
+    "role": "Video & Technology Coordinator, Assistant Coach, Wide Receivers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Video & Technology Coordinator, Assistant Coach, Wide Receivers"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jimmy Polito",
+  "program_id": "ncaa-733",
+  "current_title": "Social Media Coordinator, Assistant Coach, Defensive Backs",
+  "bio_url": "https://uticapioneers.com/sports/football/roster/coaches/jimmy-polito/2768",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Utica University",
+  "stints": [
+   {
+    "org": "Utica University",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach / Social Media Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Coach Polito joined Utica University's football coaching staff in August 2025."
+   },
+   {
+    "org": "Utica University",
+    "level": "NCAA D-III",
+    "role": "Running Back",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He played for Utica's varsity football team from 2022-2024 as a running back."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Amarie Jones",
+  "program_id": "ncaa-733",
+  "current_title": "Equipment Manager, Assistant Coach, Outside Linebackers",
+  "bio_url": "https://uticapioneers.com/sports/football/roster/coaches/amarie-jones/2883",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Utica University",
+    "level": "NCAA D-III",
+    "role": "Outside Linebackers Coach / Equipment Manager (graduate assistant)",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Coach Jones joined the Utica University football program in August of 2026."
+   },
+   {
+    "org": "Earl J. Lennard High School",
+    "level": "high school",
+    "role": "Varsity Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Lennard High School, where he assisted the varsity program as a defensive line coach"
+   },
+   {
+    "org": "Earl J. Lennard High School",
+    "level": "high school",
+    "role": "Junior Varsity Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Jones was also the Lennard junior varsity head coach"
+   },
+   {
+    "org": "Bethune-Cookman University",
+    "level": "NCAA D-I FCS",
+    "role": "Linebacker / Defensive End / Tight End",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "following an impressive playing career at Division I program Bethune-Cookman"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Josh Rogers",
+  "program_id": "ncaa-733",
+  "current_title": "Assistant Coach, Running Backs",
+  "bio_url": "https://uticapioneers.com/sports/football/roster/coaches/josh-rogers/2884",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Berry College",
+  "stints": [
+   {
+    "org": "Utica University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach, Running Backs",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Coach Rogers joins the Utica University football program in August 2026, prior to the 2026 season."
+   },
+   {
+    "org": "Berry College",
+    "level": "NCAA D-III",
+    "role": "Running Back",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2025,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Rogers graduated from Berry College in Georgia, where he learned sports leadership and strategy."
+   },
+   {
+    "org": "Youth football",
+    "level": "unknown",
+    "role": "Youth Football Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Rogers' prior experience includes youth football coaching in Atlanta, Georiga"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Gary Oliver",
+  "program_id": "ncaa-733",
+  "current_title": "Assistant Coach, Linebackers",
+  "bio_url": "https://uticapioneers.com/sports/football/roster/coaches/gary-oliver/2770",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Utica University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach, Linebackers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach, Linebackers"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Bob Jones",
+  "program_id": "ncaa-733",
+  "current_title": "Assistant Coach - Offensive Line",
+  "bio_url": "https://uticapioneers.com/sports/football/roster/coaches/bob-jones/2764",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Utica University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Offensive Line",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Bob Jones was hired in the summer of 2012 and will assist with the offensive line."
+   },
+   {
+    "org": "New Hartford High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "most recently served as Head Coach from 2006-2011"
+   },
+   {
+    "org": "New Hartford High School",
+    "level": "high school",
+    "role": "Assistant Coach (under Don Edick)",
+    "sport": "football",
+    "start_year": 1974,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "with the New Hartford High School Football program where he coached under Don Edick for 32 years"
+   },
+   {
+    "org": "Utica College",
+    "level": "unknown",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "was a member of the UC Football team in the 1970\u2019s"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tracy Branch",
+  "program_id": "ncaa-733",
+  "current_title": "Assistant Coach, Defensive Line",
+  "bio_url": "https://uticapioneers.com/sports/football/roster/coaches/tracy-branch/3081",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Utica University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach, Defensive Line",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Coach Branch returned to the Utica Pioneers football program in August 2026."
+   },
+   {
+    "org": "Utica University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the familiar role of defensive line coach, which he coached from 2014 - 2020"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ben Atwood",
+  "program_id": "ncaa-733",
+  "current_title": "Assistant Coach, Kickers & Punters",
+  "bio_url": "https://uticapioneers.com/sports/football/roster/coaches/ben-atwood/2773",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Utica University",
+  "stints": [
+   {
+    "org": "Utica University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach, Kickers & Punters (special teams, out-of-state recruiting)",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ben Atwood was named an assistant coach for the Utica College football program in the Summer of 2009."
+   },
+   {
+    "org": "Utica University",
+    "level": "NCAA D-III",
+    "role": "Punter",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2008,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Atwood was a punter for the UC football program from 2005-2008"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Gary Spatuzzi",
+  "program_id": "ncaa-733",
+  "current_title": "Assistant Coach, Quality Control",
+  "bio_url": "https://uticapioneers.com/sports/football/roster/coaches/gary-spatuzzi/2771",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Utica University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach, Quality Control",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach, Quality Control"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Brian McQueen",
+  "program_id": "ncaa-733",
+  "current_title": "Assistant Coach - Community Outreach",
+  "bio_url": "https://uticapioneers.com/sports/football/roster/coaches/brian-mcqueen/2761",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Daemen College",
+  "stints": [
+   {
+    "org": "Utica University",
+    "level": "NCAA D-III",
+    "role": "Volunteer Assistant Coach - Community Outreach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Brian McQueen joined the Utica College football coaching staff as a volunteer coach in the Summer of 2014"
+   },
+   {
+    "org": "Oriskany Central School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "McQueen coached high school football for 14 years at Oriskany Central School."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

@@ -1,0 +1,420 @@
+[
+ {
+  "name": "Hugh Kirwan",
+  "program_id": "ncaa-30047",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://www.gokcgiants.com/sports/football/roster/coaches/hugh-kirwan-24-ms/1354",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Marist College",
+  "stints": [
+   {
+    "org": "Keystone College",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "promoted to head football coach at Keystone College in April 2025"
+   },
+   {
+    "org": "Keystone College",
+    "level": "NCAA D-III",
+    "role": "Pass Game and Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "in 2024 he was elevated to Pass Game and Special Teams Coordinator"
+   },
+   {
+    "org": "Keystone College",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Receivers Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2021\u20132023, he served as the Special Teams Coordinator and Receivers Coach"
+   },
+   {
+    "org": "Keystone College",
+    "level": "NCAA D-III",
+    "role": "Offensive Assistant",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Kirwan joined Keystone in March 2020 as an offensive assistant"
+   },
+   {
+    "org": "Riverdale High School",
+    "level": "high school",
+    "role": "Offensive Coordinator / Special Teams Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Offensive Coordinator and Special Teams Coach at Riverdale High School in Florida from 2018\u20132020"
+   },
+   {
+    "org": "Pascack Hills High School",
+    "level": "high school",
+    "role": "Quarterbacks / Linebackers Coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Kirwan began his coaching career at Pascack Hills High School in New Jersey, where he coached from 2015\u20132017"
+   },
+   {
+    "org": "Marist University",
+    "level": "NCAA D-I FCS",
+    "role": "Player (team captain senior season)",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2014,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Kirwan played collegiately at Marist College from 2011\u20132014"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Dontavius Smith",
+  "program_id": "ncaa-30047",
+  "current_title": "Offensive Coordinator",
+  "bio_url": "https://www.gokcgiants.com/sports/football/roster/coaches/dontavius-smith/1361",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Georgia Southern University",
+  "stints": [
+   {
+    "org": "Keystone College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "returned to the Keystone College football program as Offensive Coordinator for the 2026 season"
+   },
+   {
+    "org": "Greensboro College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He spent the 2025 season as Offensive Coordinator and Quarterbacks Coach at Greensboro College"
+   },
+   {
+    "org": "Waldorf University",
+    "level": "NAIA",
+    "role": "Wide Receivers / Running Backs",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2014 to 2016, he coached the wide receivers (2014\u201315) and running backs (2015\u201316) at Waldorf University"
+   },
+   {
+    "org": "Widener University",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He began his collegiate coaching career at Widener University from 2012\u201313 as Wide Receivers Coach"
+   },
+   {
+    "org": "River Ridge High School",
+    "level": "high school",
+    "role": "Secondary / Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "as Secondary and Wide Receivers Coach at River Ridge High School from 2010\u201312"
+   },
+   {
+    "org": "Metter High School",
+    "level": "high school",
+    "role": "Offensive Coordinator / Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Offensive Coordinator and Wide Receivers Coach at Metter High School from 2005\u201309"
+   },
+   {
+    "org": "Keystone College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Associate Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "where he previously spent six seasons as Offensive Coordinator and Associate Head Coach"
+   },
+   {
+    "org": "Sul Ross State University",
+    "level": "NCAA D-II",
+    "role": "Wide Receivers / Quarterbacks Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "served as the Wide Receivers and Quarterbacks Coach at Sul Ross State University for two seasons"
+   },
+   {
+    "org": "Atlanta Sports Academy",
+    "level": "high school",
+    "role": "Offensive Coordinator / Quarterbacks Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Smith also spent a season at Atlanta Sports Academy as Offensive Coordinator and Quarterbacks Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Donald Leach III",
+  "program_id": "ncaa-30047",
+  "current_title": "Quarterbacks Coach",
+  "bio_url": "https://www.gokcgiants.com/sports/football/roster/coaches/donald-leach-iii-25/1359",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Keystone College",
+    "level": "NCAA D-III",
+    "role": "Quarterbacks Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Quarterbacks Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Da'Jaun Vales",
+  "program_id": "ncaa-30047",
+  "current_title": "Wide Receivers Coach",
+  "bio_url": "https://www.gokcgiants.com/sports/football/roster/coaches/da-jaun-vales-24/1356",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Keystone College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Wide Receivers Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Keith Johnson",
+  "program_id": "ncaa-30047",
+  "current_title": "Linebackers Coach",
+  "bio_url": "https://www.gokcgiants.com/sports/football/roster/coaches/keith-johnson-25/1355",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Keystone College",
+    "level": "NCAA D-III",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Linebackers Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Josh Moore",
+  "program_id": "ncaa-30047",
+  "current_title": "Running Backs / Tight End Coach",
+  "bio_url": "https://www.gokcgiants.com/sports/football/roster/coaches/josh-moore-25/1358",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Keystone College",
+    "level": "NCAA D-III",
+    "role": "Running Backs / Tight End Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Running Backs/Tight End Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Enrique Barreto",
+  "program_id": "ncaa-30047",
+  "current_title": "Defensive Line Coach",
+  "bio_url": "https://www.gokcgiants.com/sports/football/roster/coaches/enrique-barreto-25/1357",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Keystone College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Line Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jack Meussner",
+  "program_id": "ncaa-30047",
+  "current_title": "Offensive Line Coach",
+  "bio_url": "https://www.gokcgiants.com/sports/football/roster/coaches/jack-meussner/1360",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Keystone College",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Offensive Line Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jeremiah Ortiz",
+  "program_id": "ncaa-30047",
+  "current_title": "Specialist Coach",
+  "bio_url": "https://www.gokcgiants.com/sports/football/roster/coaches/jeremiah-ortiz/1362",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Keystone College",
+    "level": "NCAA D-III",
+    "role": "Specialist Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Ortiz joins the football coaching staff"
+   },
+   {
+    "org": "Unnamed high school",
+    "level": "high school",
+    "role": "Kicker",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "the former kicker saw a 2024 All-Landmark Conference nod"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Richie Crews",
+  "program_id": "ncaa-30047",
+  "current_title": "Safeties Coach",
+  "bio_url": "https://www.gokcgiants.com/sports/football/roster/coaches/richie-crews/1373",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Keystone College",
+    "level": "NCAA D-III",
+    "role": "Safeties Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Safeties Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "David Paffie",
+  "program_id": "ncaa-30047",
+  "current_title": "Cornerbacks Coach",
+  "bio_url": "https://www.gokcgiants.com/sports/football/roster/coaches/david-paffie/1384",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Keystone College",
+    "level": "NCAA D-III",
+    "role": "Cornerbacks Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Cornerbacks Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

@@ -1,0 +1,530 @@
+[
+ {
+  "name": "Scott Yoder",
+  "program_id": "ncaa-637",
+  "current_title": "Head Coach",
+  "bio_url": "https://suhornets.com/sports/football/roster/coaches/scott-yoder/1078",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Hobart College",
+  "stints": [
+   {
+    "org": "Shenandoah University",
+    "level": "NCAA D-III",
+    "role": "Head Coach / Offensive Line",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "in January 2013 with the addition of Scott Yoder as its head coach"
+   },
+   {
+    "org": "Hobart and William Smith Colleges",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "For the last six years of his time at the Geneva, N.Y. school, Yoder was the defensive coordinator"
+   },
+   {
+    "org": "Hobart and William Smith Colleges",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Wide Receivers",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Yoder came to SU after 12 years as an assistant coach at his alma mater."
+   },
+   {
+    "org": "Hobart and William Smith Colleges",
+    "level": "NCAA D-III",
+    "role": "Lacrosse Player",
+    "sport": "lacrosse",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "The economics major was also a member of the Division I Hobart lacrosse team."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Stan Hodgin",
+  "program_id": "ncaa-637",
+  "current_title": "Associate Head Coach / Offensive Coordinator",
+  "bio_url": "https://suhornets.com/sports/football/roster/coaches/stan-hodgin/1079",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Shenandoah University",
+    "level": "NCAA D-III",
+    "role": "Associate Head Coach / Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In June, 2022, Hodgin was promoted to associate head coach."
+   },
+   {
+    "org": "Shenandoah University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hodgin came to Shenandoah in 2013"
+   },
+   {
+    "org": "Emory & Henry University",
+    "level": "NCAA D-II",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "after two seasons as the offensive coordinator at now-former ODAC member Emory & Henry"
+   },
+   {
+    "org": "Averett University",
+    "level": "NCAA D-III",
+    "role": "Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hodgin was the quarterbacks coach at Averett University in 2010"
+   },
+   {
+    "org": "Unnamed high school",
+    "level": "high school",
+    "role": "Head Coach / Offensive Coordinator / Quarterbacks Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "a high school head coach, offensive coordinator, and quarterbacks coach for 20 years"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Kalvin Oliver",
+  "program_id": "ncaa-637",
+  "current_title": "Defensive Coordinator",
+  "bio_url": "https://suhornets.com/sports/football/roster/coaches/kalvin-oliver-04/1081",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Shenandoah University",
+  "stints": [
+   {
+    "org": "Shenandoah University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Defensive Line",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In June, 2022, after 10 years as full-time assistant coach, Oliver took on the role of defensive coordinator."
+   },
+   {
+    "org": "Shenandoah University",
+    "level": "NCAA D-III",
+    "role": "Full-time Assistant Coach / Defensive Line / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Oliver transitioned from a part-time role to a full-time spot in June, 2012"
+   },
+   {
+    "org": "Shenandoah University",
+    "level": "NCAA D-III",
+    "role": "Player (defensive front)",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2003,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "came to SU to help start the program in 2000 and stayed all four years"
+   },
+   {
+    "org": "Shenandoah University",
+    "level": "NCAA D-III",
+    "role": "Part-time Assistant Coach / Defensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "The Hornets defensive line coach during his entire tenure on staff"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Brock McCullough",
+  "program_id": "ncaa-637",
+  "current_title": "Special Teams Coordinator",
+  "bio_url": "https://suhornets.com/sports/football/roster/coaches/brock-mccullough/1083",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Grove City College",
+  "stints": [
+   {
+    "org": "Shenandoah University",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Brock McCullough returns to the Shenandoah Football staff for the 2024 season"
+   },
+   {
+    "org": "Shenandoah University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In August 2017, it was announced that McCullough would return to his defensive coordinator role"
+   },
+   {
+    "org": "Shenandoah University",
+    "level": "NCAA D-III",
+    "role": "Associate Head Coach / Offensive Line",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "after having served as the offensive line coach from 2013-16"
+   },
+   {
+    "org": "Shenandoah University",
+    "level": "NCAA D-III",
+    "role": "Acting Head Coach / Interim Head Coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From November 2012 until January 2013, McCullough served as the program's interim head coach."
+   },
+   {
+    "org": "Shenandoah University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "McCullough coordinated the Hornets defense from March 2008 thru the end of the 2012 season."
+   },
+   {
+    "org": "Shenandoah University",
+    "level": "NCAA D-III",
+    "role": "Full-time Assistant Coach",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In March 2007, McCullough was promoted to full-time status"
+   },
+   {
+    "org": "Shenandoah University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "McCullough originally came to Shenandoah in August 2004"
+   },
+   {
+    "org": "Grove City College",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs / Strength Coach",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "after serving as the defensive backs and strength coach at Grove City in 2003"
+   },
+   {
+    "org": "Pennsylvania Western University, Clarion",
+    "level": "NCAA D-II",
+    "role": "Outside Linebackers / Wide Receivers",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "McCullough worked for two seasons as the outside linebackers and wide receivers coach at Division II Clarion University."
+   },
+   {
+    "org": "Grove City College",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "As a player at Grove City, McCullough was selected to the 2000 Aztec Bowl."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Hayden Bauserman",
+  "program_id": "ncaa-637",
+  "current_title": "Assistant Coach",
+  "bio_url": "https://suhornets.com/sports/football/roster/coaches/hayden-bauserman-18/1080",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Shenandoah University",
+  "stints": [
+   {
+    "org": "Shenandoah University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (offensive backfield)",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Former Shenandoah standout Hayden Bauserman '18 joined Scott Yoder's staff in August, 2021."
+   },
+   {
+    "org": "Unnamed high school",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Bauserman returns to the Hornets staff after serving one year as a high school assistant coach."
+   },
+   {
+    "org": "Shenandoah University",
+    "level": "NCAA D-III",
+    "role": "Part-time Assistant Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served on Yoder's staff as a part-time assistant for the 2019 season"
+   },
+   {
+    "org": "Shenandoah University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A three-time first team All-ODAC honoree as a player"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jake Shaffer",
+  "program_id": "ncaa-637",
+  "current_title": "Assistant Coach",
+  "bio_url": "https://suhornets.com/sports/football/roster/coaches/jake-shaffer-17-18/1082",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Shenandoah University",
+  "stints": [
+   {
+    "org": "Shenandoah University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Shenandoah University football staff in the spring of 2019"
+   },
+   {
+    "org": "John Handley High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "after two seasons with the John Handley High School Judges"
+   },
+   {
+    "org": "Shenandoah University",
+    "level": "NCAA D-III",
+    "role": "Player (four-year starter, team captain)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A four-year starter at SU, and former team captain for the Hornets"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "David Agyei",
+  "program_id": "ncaa-637",
+  "current_title": "Assistant Coach",
+  "bio_url": "https://suhornets.com/sports/football/roster/coaches/david-agyei-22-23/1084",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Shenandoah University",
+  "stints": [
+   {
+    "org": "Shenandoah University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Outside Linebackers)",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the SU Football coaching staff in 2023"
+   },
+   {
+    "org": "Shenandoah University",
+    "level": "NCAA D-III",
+    "role": "Player (three-year starter)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "a three year starter for the Hornets"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Grant Derflinger",
+  "program_id": "ncaa-637",
+  "current_title": "Assistant Coach",
+  "bio_url": "https://suhornets.com/sports/football/roster/coaches/grant-derflinger/1085",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Shenandoah University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "David Munoz",
+  "program_id": "ncaa-637",
+  "current_title": "Assistant Coach",
+  "bio_url": "https://suhornets.com/sports/football/roster/coaches/david-munoz-24-25/1086",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Shenandoah University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Patrick Orender",
+  "program_id": "ncaa-637",
+  "current_title": "Assistant Coach",
+  "bio_url": "https://suhornets.com/sports/football/roster/coaches/patrick-orender/1129",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Shenandoah University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Sean Perry",
+  "program_id": "ncaa-637",
+  "current_title": "Assistant Coach",
+  "bio_url": "https://suhornets.com/sports/football/roster/coaches/sean-perry-25/1130",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Shenandoah University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

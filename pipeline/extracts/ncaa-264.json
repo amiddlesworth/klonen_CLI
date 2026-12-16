@@ -1,0 +1,393 @@
+[
+ {
+  "name": "Brent Barnes",
+  "program_id": "ncaa-264",
+  "current_title": "Head Football Coach (Linebackers)",
+  "bio_url": "https://pioneers.grinnell.edu/sports/football/roster/coaches/brent-barnes/3202",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Rice University",
+  "stints": [
+   {
+    "org": "Grinnell College",
+    "level": "NCAA D-III",
+    "role": "Head Coach (Linebackers)",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Brent Barnes was named head coach of the Pioneer football program in December 2019."
+   },
+   {
+    "org": "Alfred State College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He most recently served as defensive coordinator at Alfred State College, an NCAA Division III school in New York."
+   },
+   {
+    "org": "SBB Vukovi Beograd",
+    "level": "unknown",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "serve as head coach of SBB Vukovi Beograd, an American football team in Belgrade, Serbia"
+   },
+   {
+    "org": "Simon Fraser University",
+    "level": "NCAA D-II",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "During his time at Simon Fraser University, the team led the league in rushing offense"
+   },
+   {
+    "org": "Middlebury College",
+    "level": "NCAA D-III",
+    "role": "Passing Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "as passing coordinator at Middlebury College his squad rolled up impressive passing numbers"
+   },
+   {
+    "org": "Rhodes College",
+    "level": "NCAA D-III",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Barnes has also enjoyed success during stops at Rhodes College, Millikin University, University of Chicago and Eastern Illinois University."
+   },
+   {
+    "org": "Millikin University",
+    "level": "NCAA D-III",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Barnes has also enjoyed success during stops at Rhodes College, Millikin University, University of Chicago and Eastern Illinois University."
+   },
+   {
+    "org": "University of Chicago",
+    "level": "NCAA D-III",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Barnes has also enjoyed success during stops at Rhodes College, Millikin University, University of Chicago and Eastern Illinois University."
+   },
+   {
+    "org": "Eastern Illinois University",
+    "level": "NCAA D-I FCS",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Barnes has also enjoyed success during stops at Rhodes College, Millikin University, University of Chicago and Eastern Illinois University."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Gene Blalock",
+  "program_id": "ncaa-264",
+  "current_title": "Assistant Football Coach (Defensive Coordinator / Defensive Line)",
+  "bio_url": "https://pioneers.grinnell.edu/sports/football/roster/coaches/gene-blalock/3201",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Upper Iowa University",
+  "stints": [
+   {
+    "org": "Grinnell College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Defensive Coordinator / Defensive Line)",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Blalock began as an assistant coach at Grinnell in 2014."
+   },
+   {
+    "org": "T.R. Robinson High School",
+    "level": "high school",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he served as defensive line coach at T.R Robinson High School from 2004-2006 and 2008-2012"
+   },
+   {
+    "org": "North Carolina Academy",
+    "level": "high school",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Blalock also served as defensive line coach at North Carolina Academy from 2007-2008"
+   },
+   {
+    "org": "T.R. Robinson High School",
+    "level": "high school",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he served as defensive line coach at T.R Robinson High School from 2004-2006 and 2008-2012"
+   },
+   {
+    "org": "Upper Iowa University",
+    "level": "NCAA D-II",
+    "role": "Player - Defensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "played football at Upper Iowa University where he was a three-year starter on the defensive line"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Malcolm J. Gibson",
+  "program_id": "ncaa-264",
+  "current_title": "Assistant Football Coach (Offensive Coordinator / Quarterbacks)",
+  "bio_url": "https://pioneers.grinnell.edu/sports/football/roster/coaches/malcolm-j-gibson/3204",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Grinnell College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined Grinnell College as the Pioneers\u2019 new offensive coordinator in May of 2025"
+   },
+   {
+    "org": "Washington and Lee University",
+    "level": "NCAA D-III",
+    "role": "Pass Game Coordinator / Running Backs / Wide Receivers / Special Teams Assistant",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In just two seasons as the Generals\u2019 Pass Game Coordinator/Running Backs and Wide Receivers Coach"
+   },
+   {
+    "org": "Salisbury University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Prior to Washington and Lee, Gibson served as assistant coach at Salisbury University"
+   },
+   {
+    "org": "Coe College",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "As a player, Gibson was a member of conference championship teams at both Coe College and Salisbury."
+   },
+   {
+    "org": "Salisbury University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "As a player, Gibson was a member of conference championship teams at both Coe College and Salisbury."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Eddie Arias",
+  "program_id": "ncaa-264",
+  "current_title": "Assistant Football Coach (Defensive Backs)",
+  "bio_url": "https://pioneers.grinnell.edu/sports/football/roster/coaches/eddie-arias/3203",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Northern Iowa",
+  "stints": [
+   {
+    "org": "Grinnell College",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Eddie Arias joined the Grinnell College football staff in the summer of 2021."
+   },
+   {
+    "org": "Gavilan College",
+    "level": "NJCAA/JUCO",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "As a coach at Gavilan College, he helped the team establish the second-best junior college defense in California."
+   },
+   {
+    "org": "Cornell College",
+    "level": "NCAA D-III",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He also served at Cornell College, Independence High School and Grinnell High School."
+   },
+   {
+    "org": "Independence High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He also served at Cornell College, Independence High School and Grinnell High School."
+   },
+   {
+    "org": "Grinnell High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He also served at Cornell College, Independence High School and Grinnell High School."
+   },
+   {
+    "org": "University of Dubuque",
+    "level": "NCAA D-III",
+    "role": "Player - Strong Safety",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "attended the University of Dubuque where he was a four-year football letter winner while playing strong safety"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Sean Grande",
+  "program_id": "ncaa-264",
+  "current_title": "Assistant Football Coach (Special Teams Coordinator / Offensive Skills)",
+  "bio_url": "https://pioneers.grinnell.edu/sports/football/roster/coaches/sean-grande/3205",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Grinnell College",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach (Special Teams Coordinator / Offensive Skills)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach (Special Teams Coordinator/Offensive Skills)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Owen Tuckey",
+  "program_id": "ncaa-264",
+  "current_title": "Assistant Football Coach (Offensive Line)",
+  "bio_url": "https://pioneers.grinnell.edu/sports/football/roster/coaches/owen-tuckey/3251",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "St. Norbert College",
+  "stints": [
+   {
+    "org": "Grinnell College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Offensive Line",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Owen Tuckey has joined Grinnell College as an assistant football coach in the spring of 2026."
+   },
+   {
+    "org": "St. Norbert College",
+    "level": "NCAA D-III",
+    "role": "Player - Offensive Line",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2023,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Tuckey played offensive line at St. Norbert College from 2019-23"
+   },
+   {
+    "org": "Gogebic Miners (Bessemer / Wakefield-Marenisco co-op)",
+    "level": "high school",
+    "role": "Coach (offensive line, defensive line, special teams)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Tuckey spent three years coaching the Gogebic Miners, a high school co-op program"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

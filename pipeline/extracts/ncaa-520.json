@@ -1,0 +1,652 @@
+[
+ {
+  "name": "Tom Watts",
+  "program_id": "ncaa-520",
+  "current_title": "Head Coach",
+  "bio_url": "https://battlingbishops.com/sports/football/roster/coaches/tom-watts/1478",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Hanover College",
+  "stints": [
+   {
+    "org": "Ohio Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Tom Watts is in his 15th season as head football coach at Ohio Wesleyan University in 2026-27."
+   },
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Defensive Backs / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Watts came to Ohio Wesleyan after three seasons at Baldwin Wallace, where he served as special teams coordinator"
+   },
+   {
+    "org": "Westminster College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Watts was defensive coordinator and linebackers coach at Westminster (Pa.) College during the 2008 season"
+   },
+   {
+    "org": "University of Wisconsin-Platteville",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Defensive Backs",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "defensive coordinator and defensive backs coach at the University of Wisconsin-Platteville for four seasons"
+   },
+   {
+    "org": "Waynesburg University",
+    "level": "NCAA D-III",
+    "role": "Co-Defensive Coordinator / Defensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He began his coaching career as co-defensive coordinator and defensive line coach at Waynesburg (Pa.) College"
+   },
+   {
+    "org": "Hanover College",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Watts is a 2002 graduate of Hanover (Ind.) College, where he helped the Panthers win a pair of conference championships."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Hayden Thomas",
+  "program_id": "ncaa-520",
+  "current_title": "Offensive Coordinator / Quarterbacks Coach",
+  "bio_url": "https://battlingbishops.com/sports/football/roster/coaches/hayden-thomas/1483",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Bluffton University",
+  "stints": [
+   {
+    "org": "Ohio Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Hayden Thomas is in his second season as a member of the Ohio Wesleyan University coaching staff in 2026."
+   },
+   {
+    "org": "Thomas More University",
+    "level": "NCAA D-II",
+    "role": "Run Game Coordinator / Offensive Line",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Thomas More University, where he was run game coordinator and offensive line coach during the 2024 season"
+   },
+   {
+    "org": "Wilmington College (Ohio)",
+    "level": "NCAA D-III",
+    "role": "Assistant Head Coach / Offensive Coordinator / Quarterbacks / Tight Ends",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "During his last three seasons at Wilmington, Thomas was assistant head coach and offensive coordinator"
+   },
+   {
+    "org": "Wilmington College (Ohio)",
+    "level": "NCAA D-III",
+    "role": "Quarterbacks",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "then coached running backs and tight ends in 2018 and quarterbacks in 2019"
+   },
+   {
+    "org": "Wilmington College (Ohio)",
+    "level": "NCAA D-III",
+    "role": "Running Backs / Tight Ends",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "then coached running backs and tight ends in 2018 and quarterbacks in 2019"
+   },
+   {
+    "org": "Wilmington College (Ohio)",
+    "level": "NCAA D-III",
+    "role": "Tight Ends / Assistant Offensive Line",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He began his stint with the Quakers as tight ends coach and assistant offensive line coach in 2017"
+   },
+   {
+    "org": "Wilmington College (Ohio)",
+    "level": "NCAA D-III",
+    "role": "Interim Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "most recently serving as interim head coach"
+   },
+   {
+    "org": "Bluffton University",
+    "level": "NCAA D-III",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Bluffton University, where he played four seasons as an offensive lineman"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Brady Thomas",
+  "program_id": "ncaa-520",
+  "current_title": "Defensive Coordinator / Safeties Coach",
+  "bio_url": "https://battlingbishops.com/sports/football/roster/coaches/brady-thomas/1484",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Bowling Green State University",
+  "stints": [
+   {
+    "org": "Ohio Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Safeties Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Brady Thomas is in his second season as a member of the Ohio Wesleyan University coaching staff in 2026."
+   },
+   {
+    "org": "Walsh University",
+    "level": "NCAA D-II",
+    "role": "Inside Linebackers / Recruiting Coordinator - Defense (initially Defensive Backs)",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "originally serving as defensive backs coach upon joining the Cavalier staff in March of 2025"
+   },
+   {
+    "org": "Bowling Green State University",
+    "level": "NCAA D-I FBS",
+    "role": "Quality Control - Defense",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Thomas was quality control coach - defense at Bowling Green State University for one year"
+   },
+   {
+    "org": "Bowling Green State University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "working with the Falcon defensive backs in 2022 and inside linebackers in 2023"
+   },
+   {
+    "org": "Bowling Green State University",
+    "level": "NCAA D-I FBS",
+    "role": "Student Assistant Coach (Running Backs / Offensive Line)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he served as a student assistant coach, working with the Falcon running backs for two seasons"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Bobby Johnson III",
+  "program_id": "ncaa-520",
+  "current_title": "Offensive Line Coach",
+  "bio_url": "https://battlingbishops.com/sports/football/roster/coaches/bobby-johnson-iii/1489",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Worcester State University",
+  "stints": [
+   {
+    "org": "Ohio Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Bobby Johnson III is in his first season as an assistant football coach at Ohio Wesleyan University in 2026"
+   },
+   {
+    "org": "Ohio Dominican University",
+    "level": "NCAA D-II",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": 2026,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "following a short spring stint as the offensive line coach at Ohio Dominican University"
+   },
+   {
+    "org": "Norwich University",
+    "level": "NCAA D-III",
+    "role": "Associate Head Coach / Offensive Coordinator / Offensive Line",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he spent the previous two seasons as the associate head coach, offensive coordinator, and offensive line coach at Norwich University"
+   },
+   {
+    "org": "Albion College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "including stops at Albion College, the University of New England, and the University at Albany"
+   },
+   {
+    "org": "University of New England",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "including stops at Albion College, the University of New England, and the University at Albany"
+   },
+   {
+    "org": "University at Albany",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "including stops at Albion College, the University of New England, and the University at Albany"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Daryl Lydon",
+  "program_id": "ncaa-520",
+  "current_title": "Defensive Line Coach",
+  "bio_url": "https://battlingbishops.com/sports/football/roster/coaches/daryl-lydon/1490",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Ohio Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Daryl Lydon is in his first season as an assistant football coach at Ohio Wesleyan University in 2026"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Casey King",
+  "program_id": "ncaa-520",
+  "current_title": "Defensive Tackles Coach",
+  "bio_url": "https://battlingbishops.com/sports/football/roster/coaches/casey-king/1480",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Toledo",
+  "stints": [
+   {
+    "org": "Ohio Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Defensive Tackles Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Casey King is in his eighth season as an assistant football coach at Ohio Wesleyan University in 2026"
+   },
+   {
+    "org": "Toledo Whitmer High School",
+    "level": "high school",
+    "role": "Assistant Coach (defense)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "coaching at Toledo Whitmer, Buckeye Valley, and Delaware Hayes High Schools"
+   },
+   {
+    "org": "Buckeye Valley High School",
+    "level": "high school",
+    "role": "Assistant Coach (defense)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "coaching at Toledo Whitmer, Buckeye Valley, and Delaware Hayes High Schools"
+   },
+   {
+    "org": "Delaware Hayes High School",
+    "level": "high school",
+    "role": "Assistant Coach (defense)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "coaching at Toledo Whitmer, Buckeye Valley, and Delaware Hayes High Schools"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Pat Delaney",
+  "program_id": "ncaa-520",
+  "current_title": "Linebackers Coach",
+  "bio_url": "https://battlingbishops.com/sports/football/roster/coaches/pat-delaney/1491",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "University of Toledo",
+  "stints": [
+   {
+    "org": "Ohio Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Pat Delaney rejoins the Ohio Wesleyan University coaching staff for his 31st season in 2026, coaching linebackers."
+   },
+   {
+    "org": "Ohio Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Delaney previously spent 30 seasons as the Battling Bishops' defensive coordinator."
+   },
+   {
+    "org": "University of Toledo",
+    "level": "NCAA D-I FBS",
+    "role": "Free Safety",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He was a four-year letterman at free safety for the Rockets"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Desmond Andrews-Ogbogu",
+  "program_id": "ncaa-520",
+  "current_title": "Cornerbacks Coach",
+  "bio_url": "https://battlingbishops.com/sports/football/roster/coaches/desmond-andrews-ogbogu/1482",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Eastern Kentucky University",
+  "stints": [
+   {
+    "org": "Ohio Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Cornerbacks Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Desmond Andrews-Ogbogu is in his second season as an assistant football coach at Ohio Wesleyan University in 2026"
+   },
+   {
+    "org": "St. Xavier High School (Louisville)",
+    "level": "high school",
+    "role": "Varsity Assistant Cornerbacks / Freshman Secondary Coach and Passing Game Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "St. Xavier High School in Louisville, Kentucky, where he served as varsity assistant cornerbacks coach"
+   },
+   {
+    "org": "Eastern Kentucky University",
+    "level": "NCAA D-I FCS",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A wide receiver by trade, Andrews-Ogbogu was part of the Colonels' Atlantic Sun Conference co-championship squad in 2022."
+   },
+   {
+    "org": "Jacksonville University",
+    "level": "NCAA D-I",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He began his playing career at Jacksonville University."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Cade Cradlebaugh",
+  "program_id": "ncaa-520",
+  "current_title": "Wide Receivers Coach",
+  "bio_url": "https://battlingbishops.com/sports/football/roster/coaches/cade-cradlebaugh/1486",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Pikeville",
+  "stints": [
+   {
+    "org": "Ohio Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Cade Cradlebaugh is in his second season as an assistant football coach at Ohio Wesleyan University in 2026"
+   },
+   {
+    "org": "Concord University",
+    "level": "NCAA D-II",
+    "role": "Running Backs / Video Coordinator / Assistant Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Concord (W.Va.) University, where he was running backs coach, video coordinator, and assistant recruiting coordinator in 2024"
+   },
+   {
+    "org": "University of Pikeville",
+    "level": "NAIA",
+    "role": "Tight End",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Cradlebaugh played two seasons as a tight end at Pikeville."
+   },
+   {
+    "org": "Chowan University",
+    "level": "NCAA D-II",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "playing in four games as a quarterback in 2021 after redshirting in 2020"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Charlie Hornacek",
+  "program_id": "ncaa-520",
+  "current_title": "Linebackers Coach",
+  "bio_url": "https://battlingbishops.com/sports/football/roster/coaches/charlie-hornacek/1488",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Ohio Wesleyan University",
+  "stints": [
+   {
+    "org": "Ohio Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Charlie Hornacek is in his second year as an assistant football coach at Ohio Wesleyan University in 2026"
+   },
+   {
+    "org": "Ohio Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He played his junior and senior seasons as a linebacker at OWU"
+   },
+   {
+    "org": "Otterbein University",
+    "level": "NCAA D-III",
+    "role": "Strong Safety",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "following two seasons of strong safety at Otterbein University"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Nick Rhodes",
+  "program_id": "ncaa-520",
+  "current_title": "Running Backs Coach",
+  "bio_url": "https://battlingbishops.com/sports/football/roster/coaches/nick-rhodes/1492",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Ohio Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Nick Rhodes is in his first season as an assistant football coach at Ohio Wesleyan University in 2026"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jim Stoyle",
+  "program_id": "ncaa-520",
+  "current_title": "Tight Ends Coach",
+  "bio_url": "https://battlingbishops.com/sports/football/roster/coaches/jim-stoyle/1493",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Ohio Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jim Stoyle is in his first season as an assistant football coach at Ohio Wesleyan University in 2026"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

@@ -1,0 +1,598 @@
+[
+ {
+  "name": "Chris Brown",
+  "program_id": "ncaa-9011",
+  "current_title": "Head Football Coach/Running Backs",
+  "bio_url": "https://fhsuathletics.com/sports/football/roster/coaches/chris-brown/1519",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Fort Hays State University",
+    "level": "NCAA D-II",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "After finishing with a 4-7 mark in Brown's first year (2011)"
+   },
+   {
+    "org": "Washburn University",
+    "level": "NCAA D-II",
+    "role": "Defensive coordinator and defensive secondary coach",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as the defensive coordinator and defensive secondary coach from 2002-2010"
+   },
+   {
+    "org": "Washburn University",
+    "level": "NCAA D-II",
+    "role": "Assistant head coach",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "assistant head coach in 2010"
+   }
+  ],
+  "notes": "Bundle header lists NCAA Division III, but bio text places FHSU in NCAA Division II (MIAA); level set to NCAA D-II. Bio says 'enters his 15th season ... in 2026' (implies 2012) but explicitly names 2011 as first year; used 2011. Pittsburg State Hall of Fame (2006) listed but no playing/coaching stint described there; bio text truncated."
+ },
+ {
+  "name": "Cooper Harris",
+  "program_id": "ncaa-9011",
+  "current_title": "Assistant Head Coach/Co-Defensive Coordinator/Linebackers",
+  "bio_url": "https://fhsuathletics.com/sports/football/roster/coaches/cooper-harris/1520",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Pittsburg State University",
+  "stints": [
+   {
+    "org": "Fort Hays State University",
+    "level": "NCAA D-II",
+    "role": "Assistant Head Coach/Co-Defensive Coordinator/Linebackers",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Cooper Harris enters his 14th season at Fort Hays State in 2026."
+   },
+   {
+    "org": "Washburn University",
+    "level": "NCAA D-II",
+    "role": "Assistant coach (linebackers, special teams, safeties)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Harris spent 10 seasons as an assistant coach at Washburn University"
+   },
+   {
+    "org": "Washburn University",
+    "level": "NCAA D-II",
+    "role": "Defensive coordinator/safeties",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was the defensive coordinator and coached safeties for the Ichabods in 2011"
+   },
+   {
+    "org": "University of North Dakota",
+    "level": "NCAA D-II",
+    "role": "Graduate assistant (tight ends)",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2001,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "one season as a graduate assistant for the 2001 NCAA Division II Champion North Dakota Fighting Sioux"
+   },
+   {
+    "org": "William Aberhart High School (Calgary, Alberta)",
+    "level": "high school",
+    "role": "Defensive coordinator",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2000, Harris was the defensive coordinator at William Aberhart High School in Calgary, Alberta"
+   },
+   {
+    "org": "Toronto Argonauts (CFL)",
+    "level": "pro/semi-pro",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "played in the Canadian Football League from 1995-2000 for the Toronto Argonauts and Hamilton Tiger-Cats"
+   },
+   {
+    "org": "Hamilton Tiger-Cats (CFL)",
+    "level": "pro/semi-pro",
+    "role": "Linebacker/special teams captain",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He was a linebacker, special teams captain and special teams MVP in 1998 for Hamilton"
+   },
+   {
+    "org": "Pittsburg State University",
+    "level": "NCAA D-II",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": 1992,
+    "end_year": 1994,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Harris played collegiately at Pittsburg State University from 1992-1994"
+   },
+   {
+    "org": "Independence Community College",
+    "level": "NJCAA/JUCO",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "all-conference first team choice at Independence (Kan.) Community College"
+   }
+  ],
+  "notes": "Bundle header lists NCAA Division III, but bio text places FHSU in NCAA Division II (MIAA); level set to NCAA D-II. CFL career 1995-2000 split across Toronto and Hamilton without per-team years. Washburn 10 seasons, exact years not stated."
+ },
+ {
+  "name": "Layton Hickel",
+  "program_id": "ncaa-9011",
+  "current_title": "Co-Defensive Coordinator/Defensive Line/Recruiting Coordinator",
+  "bio_url": "https://fhsuathletics.com/sports/football/roster/coaches/layton-hickel/1522",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Fort Hays State University",
+  "stints": [
+   {
+    "org": "Fort Hays State University",
+    "level": "NCAA D-II",
+    "role": "Co-Defensive Coordinator/Defensive Line/Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He came back to Fort Hays State as an assistant coach in 2022."
+   },
+   {
+    "org": "Hays High School",
+    "level": "high school",
+    "role": "Assistant coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Hickel served as an assistant coach at the Hays High School for eight years"
+   },
+   {
+    "org": "Fort Hays State University",
+    "level": "NCAA D-II",
+    "role": "Assistant coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "After his initial stint as an assistant at FHSU in 2013"
+   },
+   {
+    "org": "Fort Hays State University",
+    "level": "NCAA D-II",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "member of the Fort Hays State University football team for five years as a linebacker"
+   },
+   {
+    "org": "Claflin High School",
+    "level": "high school",
+    "role": "Linebacker/running back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Hickel played his prep career at Claflin High School"
+   }
+  ],
+  "notes": "Bundle header lists NCAA Division III, but bio text places FHSU in NCAA Division II (MIAA); level set to NCAA D-II. Hays HS years derived from 'eight years' between 2013 and 2022 return."
+ },
+ {
+  "name": "Tom Ross",
+  "program_id": "ncaa-9011",
+  "current_title": "Offensive Coordinator/Quarterbacks",
+  "bio_url": "https://fhsuathletics.com/sports/football/roster/coaches/tom-ross/1527",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Adams State University",
+  "stints": [
+   {
+    "org": "Fort Hays State University",
+    "level": "NCAA D-II",
+    "role": "Offensive Coordinator/Quarterbacks",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Tom Ross is in his third season as an assistant coach and offensive coordinator at Fort Hays State in 2026."
+   },
+   {
+    "org": "Morehead State University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive quality control assistant",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He first served as a quality control assistant in 2019"
+   },
+   {
+    "org": "Morehead State University",
+    "level": "NCAA D-I FCS",
+    "role": "Quarterbacks coach and director of video",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as quarterbacks coach and director of video from 2020-2023"
+   },
+   {
+    "org": "Adams State University",
+    "level": "NCAA D-II",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "was a four-year student-athlete and quarterback at Adams State University"
+   }
+  ],
+  "notes": "Bundle header lists NCAA Division III, but bio text places FHSU in NCAA Division II (MIAA); level set to NCAA D-II. "
+ },
+ {
+  "name": "Amari Angram-Boldin",
+  "program_id": "ncaa-9011",
+  "current_title": "Offensive Line/Pro Liason",
+  "bio_url": "https://fhsuathletics.com/sports/football/roster/coaches/amari-angram-boldin/1523",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Fort Hays State University",
+  "stints": [
+   {
+    "org": "Fort Hays State University",
+    "level": "NCAA D-II",
+    "role": "Offensive Line/Pro Liaison",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He will coach the offensive line for the third-straight year"
+   },
+   {
+    "org": "Fort Hays State University",
+    "level": "NCAA D-II",
+    "role": "Tight ends coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "after coaching tight ends for the two years prior"
+   },
+   {
+    "org": "Fort Hays State University",
+    "level": "NCAA D-II",
+    "role": "Graduate assistant coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "after spending a year as a graduate assistant coach following his playing career"
+   },
+   {
+    "org": "Fort Hays State University",
+    "level": "NCAA D-II",
+    "role": "Offensive lineman (guard)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2021,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Angram-Boldin was a standout player on the offensive line at Fort Hays State."
+   }
+  ],
+  "notes": "Bundle header lists NCAA Division III, but bio text places FHSU in NCAA Division II (MIAA); level set to NCAA D-II. Staff start 2022 derived from 'fifth year ... in 2026'; GA/TE years overlap ambiguously in bio."
+ },
+ {
+  "name": "Hunter Brown",
+  "program_id": "ncaa-9011",
+  "current_title": "Defensive Secondary/Camp Coordinator",
+  "bio_url": "https://fhsuathletics.com/sports/football/roster/coaches/hunter-brown/1524",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Fort Hays State University",
+  "stints": [
+   {
+    "org": "Fort Hays State University",
+    "level": "NCAA D-II",
+    "role": "Defensive Secondary/Camp Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "will coach the defensive secondary for a third-straight year"
+   },
+   {
+    "org": "Fort Hays State University",
+    "level": "NCAA D-II",
+    "role": "Graduate assistant",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He spent his first two years as a graduate assistant"
+   },
+   {
+    "org": "Fort Hays State University",
+    "level": "NCAA D-II",
+    "role": "Defensive back",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Brown was a member of the football team at Fort Hays State for five years from 2018 to 2022."
+   }
+  ],
+  "notes": "Bundle header lists NCAA Division III, but bio text places FHSU in NCAA Division II (MIAA); level set to NCAA D-II. Start 2023 derived from 'fourth year ... in 2026'; GA and secondary-coach years overlap in the bio's arithmetic."
+ },
+ {
+  "name": "L'liott Curry",
+  "program_id": "ncaa-9011",
+  "current_title": "Wide Receivers/Travel Coordinator",
+  "bio_url": "https://fhsuathletics.com/sports/football/roster/coaches/l-liott-curry/1541",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Henderson State University",
+  "stints": [
+   {
+    "org": "Fort Hays State University",
+    "level": "NCAA D-II",
+    "role": "Wide Receivers/Travel Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "L'liott Curry enters his first year as an assistant coach at Fort Hays State in 2026."
+   },
+   {
+    "org": "Henderson State University",
+    "level": "NCAA D-II",
+    "role": "Wide receivers coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Curry was previously a wide receivers coach at Henderson State University in Arkansas"
+   },
+   {
+    "org": "Henderson State University",
+    "level": "NCAA D-II",
+    "role": "Wide receiver",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2021,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "as a senior in 2021"
+   },
+   {
+    "org": "University of Central Oklahoma",
+    "level": "NCAA D-II",
+    "role": "Wide receiver",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "playing his first three years collegiately at the University of Central Oklahoma"
+   }
+  ],
+  "notes": "Bundle header lists NCAA Division III, but bio text places FHSU in NCAA Division II (MIAA); level set to NCAA D-II. Alma mater: master's from Henderson State (2021); undergraduate degree not stated."
+ },
+ {
+  "name": "Mitch Harris",
+  "program_id": "ncaa-9011",
+  "current_title": "Assistant Defensive Line Coach",
+  "bio_url": "https://fhsuathletics.com/sports/football/roster/coaches/mitch-harris/1529",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Fort Hays State University",
+    "level": "NCAA D-II",
+    "role": "Assistant Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Defensive Line Coach"
+   }
+  ],
+  "notes": "Bundle header lists NCAA Division III, but bio text places FHSU in NCAA Division II (MIAA); level set to NCAA D-II. No bio text on page."
+ },
+ {
+  "name": "Brenden Sanders",
+  "program_id": "ncaa-9011",
+  "current_title": "Assistant Secondary Coach",
+  "bio_url": "https://fhsuathletics.com/sports/football/roster/coaches/brenden-sanders/1542",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Bethel College (Kansas)",
+  "stints": [
+   {
+    "org": "Fort Hays State University",
+    "level": "NCAA D-II",
+    "role": "Assistant Secondary Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Brenden Sanders enters his first season as an assistant football coach at Fort Hays State."
+   },
+   {
+    "org": "Sterling College",
+    "level": "NAIA",
+    "role": "Defensive backs coach; defensive coordinator (second season)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Sterling College, where he was an assistant coach for two years"
+   },
+   {
+    "org": "Bethel College (Kansas)",
+    "level": "NAIA",
+    "role": "Defensive back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "defensive back at Bethel College in Kansas"
+   }
+  ],
+  "notes": "Bundle header lists NCAA Division III, but bio text places FHSU in NCAA Division II (MIAA); level set to NCAA D-II. Current start year 2026 assumed from 'first season' with season context of 2026. Pursuing master's at East Texas Baptist University (academic, not a stint)."
+ },
+ {
+  "name": "Aaron Corbin",
+  "program_id": "ncaa-9011",
+  "current_title": "Graduate Assistant Coach/Tight Ends",
+  "bio_url": "https://fhsuathletics.com/sports/football/roster/coaches/aaron-corbin/1606",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Fort Hays State University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant Coach/Tight Ends",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Graduate Assistant Coach/Tight Ends"
+   }
+  ],
+  "notes": "Bundle header lists NCAA Division III, but bio text places FHSU in NCAA Division II (MIAA); level set to NCAA D-II. No bio text on page."
+ },
+ {
+  "name": "Colin Shields",
+  "program_id": "ncaa-9011",
+  "current_title": "Graduate Assistant Coach/Assistant Secondary",
+  "bio_url": "https://fhsuathletics.com/sports/football/roster/coaches/colin-shields/1543",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Fort Hays State University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant Coach/Assistant Secondary",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Graduate Assistant Coach/Assistant Secondary"
+   }
+  ],
+  "notes": "Bundle header lists NCAA Division III, but bio text places FHSU in NCAA Division II (MIAA); level set to NCAA D-II. No bio text on page."
+ },
+ {
+  "name": "Thatcher Allen",
+  "program_id": "ncaa-9011",
+  "current_title": "Graduate Assistant Coach/Offense",
+  "bio_url": "https://fhsuathletics.com/sports/football/roster/coaches/thatcher-allen/1604",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Fort Hays State University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant Coach/Offense",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Graduate Assistant Coach/Offense"
+   }
+  ],
+  "notes": "Bundle header lists NCAA Division III, but bio text places FHSU in NCAA Division II (MIAA); level set to NCAA D-II. No bio text on page."
+ },
+ {
+  "name": "Jacob Vasquez",
+  "program_id": "ncaa-9011",
+  "current_title": "Graduate Assistant Coach/Defense",
+  "bio_url": "https://fhsuathletics.com/sports/football/roster/coaches/jacob-vasquez/1605",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Fort Hays State University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant Coach/Defense",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Graduate Assistant Coach/Defense"
+   }
+  ],
+  "notes": "Bundle header lists NCAA Division III, but bio text places FHSU in NCAA Division II (MIAA); level set to NCAA D-II. No bio text on page."
+ }
+]

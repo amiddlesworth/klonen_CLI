@@ -1,0 +1,481 @@
+[
+ {
+  "name": "Garrett LeRose",
+  "program_id": "ncaa-752",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://generalssports.com/sports/football/roster/coaches/garrett-lerose-07/1252",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Washington and Lee University",
+  "stints": [
+   {
+    "org": "Washington and Lee University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Head Coach (2018-Present)"
+   },
+   {
+    "org": "Washington and Lee University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Coach (2008-18)"
+   },
+   {
+    "org": "Washington and Lee University",
+    "level": "NCAA D-III",
+    "role": "Player (four-year letterwinner)",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2006,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "PLAYING CAREER (W&L) Four-year letterwinner 2006 ODAC Champion"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Vaughn Johnson",
+  "program_id": "ncaa-752",
+  "current_title": "Associate Head Football Coach - Defensive Coordinator / Linebackers",
+  "bio_url": "https://generalssports.com/sports/football/roster/coaches/vaughn-johnson/1254",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Husson University",
+  "stints": [
+   {
+    "org": "Washington and Lee University",
+    "level": "NCAA D-III",
+    "role": "Associate Head Coach / Defensive Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive Coordinator (2022-Present)"
+   },
+   {
+    "org": "Washington and Lee University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Linebackers / Special Teams)",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Coach (2020-21)"
+   },
+   {
+    "org": "Dartmouth College",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Quality Control Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive Quality Control Coach at Dartmouth College (2018-19)"
+   },
+   {
+    "org": "Miami Dolphins",
+    "level": "pro/semi-pro",
+    "role": "Bill Walsh Minority Fellowship (training camp, defensive staff)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Bill Walsh Minority Fellowship with the Miami Dolphins"
+   },
+   {
+    "org": "Becker College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach at Becker College"
+   },
+   {
+    "org": "Hiram College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach at Hiram College"
+   },
+   {
+    "org": "Knox College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach at Knox College"
+   },
+   {
+    "org": "Husson University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach at Husson University"
+   },
+   {
+    "org": "Husson University",
+    "level": "NCAA D-III",
+    "role": "Player (defensive back, three-year letterwinner)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "PLAYING CAREER (Husson University) Three-year letterwinner as a defensive back"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mat Rapoza",
+  "program_id": "ncaa-752",
+  "current_title": "Offensive Coordinator / Offensive Line & Tight Ends Coach / Recruiting Coordinator",
+  "bio_url": "https://generalssports.com/sports/football/roster/coaches/mat-rapoza-03/1255",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Washington and Lee University",
+  "stints": [
+   {
+    "org": "Washington and Lee University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Offensive Line & Tight Ends / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Rapoza was elevated to the Offensive Coordinator prior to the 2024 season."
+   },
+   {
+    "org": "Washington and Lee University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach, Offensive Line",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Coach, Offensive Line (2022-Present)"
+   },
+   {
+    "org": "Rockbridge County High School",
+    "level": "high school",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Rockbridge County High School Defensive Coordinator (2014-2021)"
+   },
+   {
+    "org": "Rockbridge County High School",
+    "level": "high school",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Offensive Coordinator (2011-2014)"
+   },
+   {
+    "org": "Rockbridge County High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Coach (2008-2010)"
+   },
+   {
+    "org": "Widener University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Coach Widener University (2005)"
+   },
+   {
+    "org": "Washington and Lee University",
+    "level": "NCAA D-III",
+    "role": "Player (offensive lineman, two-year letter winner)",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2002,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Two-year letter winner as an offensive lineman"
+   },
+   {
+    "org": "Swarthmore College",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2000,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Swarthmore College All-America Selection (2000)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Nick Kazandjian",
+  "program_id": "ncaa-752",
+  "current_title": "Assistant Football Coach - Running Backs & Wide Receivers Coach / Pass Game Coordinator",
+  "bio_url": "https://generalssports.com/sports/football/roster/coaches/nick-kazandjian/1257",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Washington and Lee University",
+    "level": "NCAA D-III",
+    "role": "Running Backs & Wide Receivers Coach / Pass Game Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Running Backs and Wide Reciever Coach (2025-Present)"
+   },
+   {
+    "org": "University of Rhode Island",
+    "level": "NCAA D-I FCS",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "University of Rhode Island (2025 Spring)"
+   },
+   {
+    "org": "Princeton University",
+    "level": "NCAA D-I FCS",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Princeton University (2024-25)"
+   },
+   {
+    "org": "University of Mount Union",
+    "level": "NCAA D-III",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "University of Mount Union (2023-24) Coached Two All-Region and All-OAC Running Backs"
+   },
+   {
+    "org": "Kenyon College",
+    "level": "NCAA D-III",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Kenyon College (2022-23)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Kenny Treschitta",
+  "program_id": "ncaa-752",
+  "current_title": "Assistant Football Coach - Defensive Backs / Special Teams Coordinator",
+  "bio_url": "https://generalssports.com/sports/football/roster/coaches/kenny-treschitta/1269",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "The Catholic University of America",
+  "stints": [
+   {
+    "org": "Washington and Lee University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach, Defensive Backs / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Coach, Defensive Backs (2026-Pres.)"
+   },
+   {
+    "org": "Elmhurst University",
+    "level": "NCAA D-III",
+    "role": "Associate Head Coach & Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Elmhurst University (Illinois) Associate Head Coach & Defensive Coordinator (2025)"
+   },
+   {
+    "org": "Schreiner University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Head Coach at Schreiner University (2024-25)"
+   },
+   {
+    "org": "University of New England",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive Coordinator at the University of New England (2016-24)"
+   },
+   {
+    "org": "Western Connecticut State University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Coach at Western Connecticut State University (2015-16)"
+   },
+   {
+    "org": "Becker College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Coach at Becker College (2014-15)"
+   },
+   {
+    "org": "McKendree University",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Coach at McKendree University (2013-14)"
+   },
+   {
+    "org": "Catholic University",
+    "level": "NCAA D-III",
+    "role": "Player (defensive back, two-year starter)",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2008,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "The Catholic University of America (2005-09) Two-year Starter at Defensive Back"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Clay Denstorff",
+  "program_id": "ncaa-752",
+  "current_title": "Assistant Football Coach - Defensive Line / Video Coordinator",
+  "bio_url": "https://generalssports.com/sports/football/roster/coaches/clay-denstorff/1317",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Denison University",
+  "stints": [
+   {
+    "org": "Washington and Lee University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach, Defensive Line / Video Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Coach, Defensive Line (2026-Pres.)"
+   },
+   {
+    "org": "Allegheny College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach & Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive Line Coach & Recruiting Coordinator (2025)"
+   },
+   {
+    "org": "Allegheny College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach, Outside Linebackers",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Coach, Outside Linebackers (2024)"
+   },
+   {
+    "org": "Denison University",
+    "level": "NCAA D-III",
+    "role": "Player (team captain)",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2023,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Denison University (2019-2023) Team Captain (2022 & 2023)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

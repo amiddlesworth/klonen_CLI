@@ -1,0 +1,694 @@
+[
+ {
+  "name": "Adrian Jones",
+  "program_id": "ncaa-210",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://ecsuvikings.com/sports/football/roster/coaches/adrian-jones/380",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "North Carolina Central University",
+  "stints": [
+   {
+    "org": "Elizabeth City State University",
+    "level": "NCAA D-II",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Adrian Jones enters his second season as the Head Coach of the Elizabeth City State Vikings."
+   },
+   {
+    "org": "Shaw University",
+    "level": "NCAA D-II",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jones joined Elizabeth City State after nine seasons (2016-2024) at the helm for the Shaw Bears"
+   },
+   {
+    "org": "North Carolina Central University",
+    "level": "NCAA D-I FCS",
+    "role": "Running Backs Coach / Camp Coordinator",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "second stint as a running backs coach and camp coordinator for the 2014 and 2015 seasons"
+   },
+   {
+    "org": "Southern Durham High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In the seven years (2007-2013) prior, Jones led his high school alma mater, Southern High School"
+   },
+   {
+    "org": "South Georgia Wildcats (AF2)",
+    "level": "pro/semi-pro",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "During the Summer of 2006, Jones served as the defensive coordinator with the AFL 2 South Georgia Wildcats"
+   },
+   {
+    "org": "North Carolina Central University",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach (defensive backs, outside linebackers)",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "first stint at N.C. Central from 2003-06 as an assistant coach working with defensive backs and outside linebackers"
+   },
+   {
+    "org": "Greensboro Prowlers",
+    "level": "pro/semi-pro",
+    "role": "Player (Arena Football)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Jones played Arena Football with the Greensboro Prowlers, Augusta Stallions, and Carolina Cobras over a four-year career."
+   },
+   {
+    "org": "Augusta Stallions",
+    "level": "pro/semi-pro",
+    "role": "Player (Arena Football)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Jones played Arena Football with the Greensboro Prowlers, Augusta Stallions, and Carolina Cobras over a four-year career."
+   },
+   {
+    "org": "Carolina Cobras",
+    "level": "pro/semi-pro",
+    "role": "Player (Arena Football)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Jones played Arena Football with the Greensboro Prowlers, Augusta Stallions, and Carolina Cobras over a four-year career."
+   },
+   {
+    "org": "North Carolina Central University",
+    "level": "NCAA D-II",
+    "role": "Player (defensive back)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "played collegiately at N.C. Central as a defensive back earning First Team All-CIAA"
+   }
+  ],
+  "notes": "ECSU start derived from 'second season' and end of Shaw tenure in 2024. 'Southern High School' identified with Southern Durham HS (per other staff bios); org name kept close. NCCU 2014-15 coded FCS (MEAC); 2003-06 D-II per bio. Played at NCCU in the 1990s (1996, 1997 seasons mentioned), graduated 2001; master's in School Administration (school not named). Bundle header lists ECSU as NCAA Division III, but bio text references CIAA and Division II national rankings; ECSU stints coded NCAA D-II."
+ },
+ {
+  "name": "Toryeon Hester",
+  "program_id": "ncaa-210",
+  "current_title": "Associate Head Football Coach/Offensive Coordinator",
+  "bio_url": "https://ecsuvikings.com/sports/football/roster/coaches/toryeon-hester/381",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "North Carolina Central University",
+  "stints": [
+   {
+    "org": "Elizabeth City State University",
+    "level": "NCAA D-II",
+    "role": "Associate Head Coach / Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Toryeon Hester enters his second season on staff for the Elizabeth City State Football program."
+   },
+   {
+    "org": "Shaw University",
+    "level": "NCAA D-II",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Offensive Coordinator under Coach Adrian Jones for the past four seasons (2021-25) at Shaw."
+   },
+   {
+    "org": "Shaw University",
+    "level": "NCAA D-II",
+    "role": "Pass Game Coordinator",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hester spent the previous five years (2016-21) as the Pass Game Coordinator at Shaw."
+   },
+   {
+    "org": "USA Football U18 National Team",
+    "level": "other",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Hester helped coach the USA 18u National Team in the International Bowl"
+   },
+   {
+    "org": "Southern Durham High School",
+    "level": "high school",
+    "role": "Wide Receivers Coach / Passing Game & Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Hester spent five seasons as a wide receivers coach, passing game and special teams coordinator at Southern Durham High School"
+   },
+   {
+    "org": "South Georgia Wildcats",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2007,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "including the South Georgia Wildcats (2005-2007), the Ohio Valley Greyhounds, the Summit County Rumble (2007-2008)"
+   },
+   {
+    "org": "Ohio Valley Greyhounds",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "including the South Georgia Wildcats (2005-2007), the Ohio Valley Greyhounds, the Summit County Rumble (2007-2008)"
+   },
+   {
+    "org": "Summit County Rumble",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2008,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "the Summit County Rumble (2007-2008) and the Fayetteville Guard (2008-2010)"
+   },
+   {
+    "org": "Fayetteville Guard",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2010,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "the Summit County Rumble (2007-2008) and the Fayetteville Guard (2008-2010)"
+   },
+   {
+    "org": "North Carolina Central University",
+    "level": "NCAA D-II",
+    "role": "Player (wide receiver)",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2006,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "was a three-year letterman wide receiver at North Carolina Central (2003-2006)"
+   }
+  ],
+  "notes": "Shaw year ranges converted to fall seasons ('2021-25' -> 2021-2024; '2016-21' -> 2016-2020). Southern Durham HS years derived (five seasons before Shaw 2016). Master's from Shaw (2022). NCAA/NFL Coaching Academy 2019, 2022. Bundle header lists ECSU as NCAA Division III, but bio text references CIAA and Division II national rankings; ECSU stints coded NCAA D-II."
+ },
+ {
+  "name": "Andre George",
+  "program_id": "ncaa-210",
+  "current_title": "Assistant Head Coach/Defensive Coordinator/Recruiting Coordinator",
+  "bio_url": "https://ecsuvikings.com/sports/football/roster/coaches/andre-george/382",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "North Carolina Central University",
+  "stints": [
+   {
+    "org": "Elizabeth City State University",
+    "level": "NCAA D-II",
+    "role": "Assistant Head Coach / Defensive Coordinator / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Andre George enters the 2025–2026 season as the Defensive Coordinator at Elizabeth City State University."
+   },
+   {
+    "org": "Shaw University",
+    "level": "NCAA D-II",
+    "role": "Running Backs Coach / Recruiting Coordinator / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Andre served at Shaw University through the 2024 season, where he held multiple roles including Running Backs Coach"
+   },
+   {
+    "org": "Shaw University",
+    "level": "NCAA D-II",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he previously served as Defensive Coordinator from 2016 to 2018"
+   },
+   {
+    "org": "North Carolina Central University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Backs Coach / Assistant Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Andre’s coaching journey began at North Carolina Central University (2010–2014), where he coached defensive backs"
+   },
+   {
+    "org": "Southern Durham High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "high school roles at Southern Durham High School and Durham Riverside High School"
+   },
+   {
+    "org": "Riverside High School (Durham)",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "high school roles at Southern Durham High School and Durham Riverside High School"
+   },
+   {
+    "org": "North Carolina Central University",
+    "level": "NCAA D-II",
+    "role": "Player (defensive back)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Andre was a first-team All-CIAA defensive back, CIAA Champion, and two-time team captain"
+   }
+  ],
+  "notes": "Second Shaw tenure start year not stated. High school roles unspecified and undated. Playing level coded D-II from CIAA references. Bundle header lists ECSU as NCAA Division III, but bio text references CIAA and Division II national rankings; ECSU stints coded NCAA D-II."
+ },
+ {
+  "name": "Elijah Sessoms",
+  "program_id": "ncaa-210",
+  "current_title": "Assistant Football Coach/Special Teams Coordinator/Wide Receivers",
+  "bio_url": "https://ecsuvikings.com/sports/football/roster/coaches/elijah-sessoms/383",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Fayetteville State University",
+  "stints": [
+   {
+    "org": "Elizabeth City State University",
+    "level": "NCAA D-II",
+    "role": "Wide Receivers Coach / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Elijah Sessoms enters his second season as an Assistant Coach for the ECSU Football program"
+   },
+   {
+    "org": "Shaw University",
+    "level": "NCAA D-II",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Sessoms comes to the Vikings after a season at Shaw coaching the Wide Receivers."
+   },
+   {
+    "org": "Southern Durham High School",
+    "level": "high school",
+    "role": "Associate Head Coach / Pass Game Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Sessoms returned for his second stint in 2023 at Southern Durham HS as an Associate Head Coach and Pass Game Coordinator"
+   },
+   {
+    "org": "J.F. Webb High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Sessoms would spend the 2022 season as the Head Coach at JF Webb HS in Oxford, N.C."
+   },
+   {
+    "org": "Southern Durham High School",
+    "level": "high school",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "started his coaching career at his alma mater Southern Durham HS for his first stint"
+   },
+   {
+    "org": "Fayetteville State University",
+    "level": "NCAA D-II",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "played his collegiate career at Fayetteville State before finishing his career at Winston-Salem State"
+   },
+   {
+    "org": "Winston-Salem State University",
+    "level": "NCAA D-II",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "played his collegiate career at Fayetteville State before finishing his career at Winston-Salem State"
+   }
+  ],
+  "notes": "Shaw year derived (one season before ECSU 2025). First Southern Durham stint years derived (five seasons before 2022). Also a Carolina Bowl All-Star game coach in 2020, 2022, 2023 (not coded as a stint). Southern Durham HS is his high school alma mater. Bundle header lists ECSU as NCAA Division III, but bio text references CIAA and Division II national rankings; ECSU stints coded NCAA D-II."
+ },
+ {
+  "name": "Nicholas Sanders",
+  "program_id": "ncaa-210",
+  "current_title": "Assistant Football Coach - Running Backs",
+  "bio_url": "https://ecsuvikings.com/sports/football/roster/coaches/nicholas-sanders/384",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Alcorn State University",
+  "stints": [
+   {
+    "org": "Elizabeth City State University",
+    "level": "NCAA D-II",
+    "role": "Running Backs Coach (previously WR coach 2024, Pass Game Coordinator/WR 2023, Run Game Coordinator 2022, secondary 2021, RB/special teams earlier)",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Nicholas Sanders enters his ninth season on staff at Elizabeth City State University"
+   },
+   {
+    "org": "Southern Arkansas University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant (running backs)",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "launched his coaching career at Southern Arkansas University as a graduate assistant with the running backs from 2015–16"
+   },
+   {
+    "org": "Alcorn State University",
+    "level": "NCAA D-I FCS",
+    "role": "Player (defensive back, wide receiver)",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2014,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Sanders was a four-year letterman at Alcorn State, playing defensive back and wide receiver"
+   }
+  ],
+  "notes": "ECSU start derived from 'ninth season' in 2026. Alcorn years derived from four-year letterman ending with 2014 squad. Master's in Kinesiology from Southern Arkansas (2017). Bundle header lists ECSU as NCAA Division III, but bio text references CIAA and Division II national rankings; ECSU stints coded NCAA D-II."
+ },
+ {
+  "name": "Ryan Gould",
+  "program_id": "ncaa-210",
+  "current_title": "Assistant Coach - Offensive Line",
+  "bio_url": "https://ecsuvikings.com/sports/football/roster/coaches/ryan-gould/385",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Hampton University",
+  "stints": [
+   {
+    "org": "Elizabeth City State University",
+    "level": "NCAA D-II",
+    "role": "Assistant Football Coach (offensive line)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Ryan Gould joins the Elizabeth City State University Vikings football program as an Assistant Football Coach"
+   },
+   {
+    "org": "Virginia Union University",
+    "level": "NCAA D-II",
+    "role": "Defensive Ends Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Gould served at Virginia Union University, where he coached defensive ends"
+   },
+   {
+    "org": "Richard J. Reynolds High School",
+    "level": "high school",
+    "role": "Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "coached high school programs at RJ Reynolds High School and Mallard Creek High School"
+   },
+   {
+    "org": "Mallard Creek High School",
+    "level": "high school",
+    "role": "Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "coached high school programs at RJ Reynolds High School and Mallard Creek High School"
+   }
+  ],
+  "notes": "Years not stated; Virginia Union tenure included 2023 and 2024 seasons. ECSU start year not stated (new hire). B.S. Sports Management, Hampton 2019; no playing career mentioned. Bundle header lists ECSU as NCAA Division III, but bio text references CIAA and Division II national rankings; ECSU stints coded NCAA D-II."
+ },
+ {
+  "name": "Roy Scott II",
+  "program_id": "ncaa-210",
+  "current_title": "Assistant Coach - Defensive Line",
+  "bio_url": "https://ecsuvikings.com/sports/football/roster/coaches/roy-scott-ii/386",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Tabor College",
+  "stints": [
+   {
+    "org": "Elizabeth City State University",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach / Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Roy Scott II currently serves as the Assistant Coach and Defensive Line Coach at Elizabeth City State University"
+   },
+   {
+    "org": "Louisburg College",
+    "level": "NJCAA/JUCO",
+    "role": "Tight Ends/Fullbacks and Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Scott spent April 2024 through March 2026 at Louisburg College (NJCAA), where he coached Tight Ends/Fullbacks and Defensive Line"
+   },
+   {
+    "org": "Greensboro College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as the Defensive Line coach during the 2021–2022 seasons"
+   },
+   {
+    "org": "Greensboro College",
+    "level": "NCAA D-III",
+    "role": "Outside Linebackers Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "after coaching Outside Linebackers in 2020"
+   },
+   {
+    "org": "Tabor College",
+    "level": "NAIA",
+    "role": "Player (offensive lineman, captain)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Tabor College, where he was a two-year starting offensive lineman and served as a team captain"
+   }
+  ],
+  "notes": "Louisburg April 2024-March 2026 coded as 2024-2025 seasons; ECSU start derived as 2026. Bundle header lists ECSU as NCAA Division III, but bio text references CIAA and Division II national rankings; ECSU stints coded NCAA D-II."
+ },
+ {
+  "name": "Roosevelt Chestnut",
+  "program_id": "ncaa-210",
+  "current_title": "Volunteer Assistant Coach",
+  "bio_url": "https://ecsuvikings.com/sports/football/roster/coaches/roosevelt-chestnut/387",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Elizabeth City State University",
+    "level": "NCAA D-II",
+    "role": "Volunteer Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Volunteer Assistant Coach"
+   }
+  ],
+  "notes": "No bio text on page. Bundle header lists ECSU as NCAA Division III, but bio text references CIAA and Division II national rankings; ECSU stints coded NCAA D-II."
+ },
+ {
+  "name": "Aaron Harris",
+  "program_id": "ncaa-210",
+  "current_title": "Volunteer Assistant Coach",
+  "bio_url": "https://ecsuvikings.com/sports/football/roster/coaches/aaron-harris/391",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "North Carolina A&T State University",
+  "stints": [
+   {
+    "org": "Elizabeth City State University",
+    "level": "NCAA D-II",
+    "role": "Volunteer Assistant Coach (defense, special teams)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Aaron Harris joins the Elizabeth City State University football program as a Volunteer Assistant Coach"
+   },
+   {
+    "org": "North Carolina A&T State University",
+    "level": "NCAA D-I FCS",
+    "role": "Player (defensive back, returner)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "after a standout playing career at North Carolina A&T State University"
+   },
+   {
+    "org": "Cleveland Browns",
+    "level": "pro/semi-pro",
+    "role": "Rookie minicamp invitee",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "an NFL rookie minicamp invitation with the Cleveland Browns"
+   }
+  ],
+  "notes": "First collegiate coaching job. Northeastern High School graduate (playing not stated). Browns stint was a rookie minicamp invitation only. Bundle header lists ECSU as NCAA Division III, but bio text references CIAA and Division II national rankings; ECSU stints coded NCAA D-II."
+ },
+ {
+  "name": "D'Andre Tolson",
+  "program_id": "ncaa-210",
+  "current_title": "Volunteer Assistant Coach",
+  "bio_url": "https://ecsuvikings.com/sports/football/roster/coaches/d-andre-tolson/392",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Elizabeth City State University",
+    "level": "NCAA D-II",
+    "role": "Volunteer Assistant Coach (defensive backs)",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Following the conclusion of his playing career, Tolson transitions into coaching with the Vikings"
+   },
+   {
+    "org": "Elizabeth City State University",
+    "level": "NCAA D-II",
+    "role": "Player (defensive back, team captain)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Tolson competed for the Vikings during the 2024 and 2025 seasons"
+   }
+  ],
+  "notes": "Current ECSU Sport Management student (degree in progress) serving as volunteer assistant coach; not excluded since title is a coaching role, but is a student. Coaching start derived as 2026 after 2025 final season. Bundle header lists ECSU as NCAA Division III, but bio text references CIAA and Division II national rankings; ECSU stints coded NCAA D-II."
+ }
+]

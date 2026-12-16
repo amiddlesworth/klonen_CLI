@@ -1,0 +1,620 @@
+[
+ {
+  "name": "Coby Gipson",
+  "program_id": "ncaa-2741",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://hpusports.com/sports/football/roster/coaches/coby-gipson/1123",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "LeTourneau University",
+  "stints": [
+   {
+    "org": "Howard Payne University",
+    "level": "NCAA D-III",
+    "role": "Head Football Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Coby Gipson took over the Howard Payne football program in February of 2025"
+   },
+   {
+    "org": "Lamar University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Head Coach / Recruiting Coordinator / Running Backs / Wide Receivers",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "D-I Lamar University where he served five seasons as Assistant Head Coach and Recruiting Coordinator"
+   },
+   {
+    "org": "East Texas Baptist University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spending the 2019 campaign as the defensive line coach at East Texas Baptist University"
+   },
+   {
+    "org": "Howard Payne University",
+    "level": "NCAA D-III",
+    "role": "Assistant Head Coach / Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as the Yellow Jackets' assistant head coach and offensive coordinator in 2017 and 2018"
+   },
+   {
+    "org": "Bishop T.K. Gorman Catholic School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spending the previous five years as the head coach at Bishop T.K. Gorman in Tyler"
+   },
+   {
+    "org": "FCA Heart of a Champion Bowl",
+    "level": "unknown",
+    "role": "Assistant Director",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "as the bowl game's assistant director from 2011-2016"
+   },
+   {
+    "org": "Grace Community School",
+    "level": "high school",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Gipson served as the Offensive Coordinator at Grace Community High School in Tyler, Texas"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Will Snyder",
+  "program_id": "ncaa-2741",
+  "current_title": "Assistant Head Coach / Defensive Coordinator",
+  "bio_url": "https://hpusports.com/sports/football/roster/coaches/will-snyder/1124",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Washington Bible College",
+  "stints": [
+   {
+    "org": "Howard Payne University",
+    "level": "NCAA D-III",
+    "role": "Assistant Head Coach / Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Will Snyder returned to Howard Payne in the Spring of 2025"
+   },
+   {
+    "org": "McMurry University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Associate Head Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spending three seasons (2022-2024) at McMurry University in Abilene, Texas"
+   },
+   {
+    "org": "Howard Payne University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (DBs / DL, Special Teams) / Interim Defensive Coordinator / Co-Defensive Coordinator / Co-Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In 2018, Snyder joined the HPU staff and served many roles"
+   },
+   {
+    "org": "Campbellsville University",
+    "level": "NAIA",
+    "role": "Defensive Backs / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "then after four seasons moved on to Campbellsville to coach defensive backs again"
+   },
+   {
+    "org": "Cornell College",
+    "level": "NCAA D-III",
+    "role": "Outside Linebackers",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In 2011, he began coaching outside linebackers at Mount Vernon"
+   },
+   {
+    "org": "Waldorf University",
+    "level": "NAIA",
+    "role": "Graduate Assistant / Defensive Backs",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He started his career in 2009 as a graduate assistant with Waldorf, coaching defensive backs."
+   },
+   {
+    "org": "Washington Bible College",
+    "level": "unknown",
+    "role": "Player",
+    "sport": "soccer",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He was a two-sport athlete at Washington Bible College, playing soccer and basketball."
+   },
+   {
+    "org": "Washington Bible College",
+    "level": "unknown",
+    "role": "Player",
+    "sport": "basketball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He was a two-sport athlete at Washington Bible College, playing soccer and basketball."
+   },
+   {
+    "org": "Kitsap County Bears",
+    "level": "pro/semi-pro",
+    "role": "Player (semi-pro)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Snyder also played semi-pro football for the Kitsap County Bears in Washington."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "James Douglas III",
+  "program_id": "ncaa-2741",
+  "current_title": "Offensive Coordinator / WR Coach",
+  "bio_url": "https://hpusports.com/sports/football/roster/coaches/james-douglas-iii/1125",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Eureka College",
+  "stints": [
+   {
+    "org": "Howard Payne University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / WR Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "James Douglas III came to Howard Payne from D-I Lamar University in the spring of 2025"
+   },
+   {
+    "org": "Lamar University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as a Cardinals' assistant wide receivers coach for two seasons (2023-2024)"
+   },
+   {
+    "org": "Briar Cliff University",
+    "level": "NAIA",
+    "role": "Receivers Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Coach Douglas spent two seasons at Briar Cliff University as a receivers' coach"
+   },
+   {
+    "org": "Eureka College",
+    "level": "NCAA D-III",
+    "role": "Wide Receiver / Return Specialist",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2020,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "a D-III All-Region honoree at Eureka College in 2019 and 2020"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "John Eastman",
+  "program_id": "ncaa-2741",
+  "current_title": "Assistant Coach - Offinsive Line",
+  "bio_url": "https://hpusports.com/sports/football/roster/coaches/john-eastman/1127",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Stephen F. Austin State University",
+  "stints": [
+   {
+    "org": "Howard Payne University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Offensive Line",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "John Eastman came to Howard Payne in the spring of 2025"
+   },
+   {
+    "org": "West Rusk High School",
+    "level": "high school",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "West Rusk \u2013 New London, Texas (2024) - Offensive Line Coach"
+   },
+   {
+    "org": "Carlisle ISD",
+    "level": "high school",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Carlisle ISD \u2013 Carlisle, Texas (2023) - Offensive Line Coach"
+   },
+   {
+    "org": "Troup High School",
+    "level": "high school",
+    "role": "Athletic Director / Head Football Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Troup ISD \u2013 Troup, Texas (2016-2022) - Athletic Director/Head Football Coach"
+   },
+   {
+    "org": "Troup High School",
+    "level": "high school",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Troup ISD \u2013 Troup, Texas (2012-2016) - Defensive Coordinator"
+   },
+   {
+    "org": "West Rusk High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "West Rusk \u2013 New London, Texas (2010-2012) - Assistant Coach"
+   },
+   {
+    "org": "Troup High School",
+    "level": "high school",
+    "role": "Athletic Director / Head Football Coach",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Troup ISD \u2013 Troup, Texas (2005-2010) - Athletic Director/Head Football Coach"
+   },
+   {
+    "org": "Troup High School",
+    "level": "high school",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Troup ISD \u2013 Troup, Texas (2003-2005) - Defensive Coordinator"
+   },
+   {
+    "org": "Gladewater High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Gladewater ISD \u2013 Gladewater, Texas (1994-2003) - Assistant Coach"
+   },
+   {
+    "org": "Big Sandy High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 1992,
+    "end_year": 1994,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Big Sandy ISD \u2013 Big Sandy, Texas (1992-1994) - Assistant Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Reed Collins",
+  "program_id": "ncaa-2741",
+  "current_title": "Special Teams Coordinator, Recruiting Coordinator, Linebackers",
+  "bio_url": "https://hpusports.com/sports/football/roster/coaches/reed-collins/1120",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Howard Payne University",
+  "stints": [
+   {
+    "org": "Howard Payne University",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator, Recruiting Coordinator, Linebackers",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Joining the HPU staff at the end of 2023"
+   },
+   {
+    "org": "McMurry University",
+    "level": "NCAA D-III",
+    "role": "Tight Ends / Running Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "previously served as the tight ends and running backs coach at McMurry University in Abilene, Texas"
+   },
+   {
+    "org": "Howard Payne University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Reed served as a graduate assistant at Howard Payne"
+   },
+   {
+    "org": "Howard Payne University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "As a player at HPU, Collins was a 5-year letterman"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Hunter Knapczyk",
+  "program_id": "ncaa-2741",
+  "current_title": "Assistant Special Teams Coordinator, Running Backs, Specialists",
+  "bio_url": "https://hpusports.com/sports/football/roster/coaches/hunter-knapczyk/1121",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Howard Payne University",
+    "level": "NCAA D-III",
+    "role": "Assistant Special Teams Coordinator, Running Backs, Specialists",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Special Teams Coordinator, Running Backs, Specialists"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Brad Bowden",
+  "program_id": "ncaa-2741",
+  "current_title": "Director of Football Alumni Relations",
+  "bio_url": "https://hpusports.com/sports/football/roster/coaches/brad-bowden/1128",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Howard Payne University",
+    "level": "NCAA D-III",
+    "role": "Director of Football Alumni Relations",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Director of Football Alumni Relations"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "KD Carr",
+  "program_id": "ncaa-2741",
+  "current_title": "Part-Time Assistant Coach",
+  "bio_url": "https://hpusports.com/sports/football/roster/coaches/kd-carr/1136",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Howard Payne University",
+    "level": "NCAA D-III",
+    "role": "Part-Time Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Part-Time Assistant Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Justin Kay",
+  "program_id": "ncaa-2741",
+  "current_title": "Part-Time Assistant Coach",
+  "bio_url": "https://hpusports.com/sports/football/roster/coaches/justin-kay/1137",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Howard Payne University",
+    "level": "NCAA D-III",
+    "role": "Part-Time Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Part-Time Assistant Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Justin Tesno",
+  "program_id": "ncaa-2741",
+  "current_title": "Graduate Assistant Coach",
+  "bio_url": "https://hpusports.com/sports/football/roster/coaches/justin-tesno/1122",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Howard Payne University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Graduate Assistant Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Daryl Hawkins",
+  "program_id": "ncaa-2741",
+  "current_title": "Graduate Assistant Coach",
+  "bio_url": "https://hpusports.com/sports/football/roster/coaches/daryl-hawkins/1138",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Howard Payne University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Graduate Assistant Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Dominik Reed",
+  "program_id": "ncaa-2741",
+  "current_title": "Graduate Assistant Coach",
+  "bio_url": "https://hpusports.com/sports/football/roster/coaches/dominik-reed/1139",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Howard Payne University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Graduate Assistant Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Kahliq Paulette",
+  "program_id": "ncaa-2741",
+  "current_title": "Graduate Assistant Coach",
+  "bio_url": "https://hpusports.com/sports/football/roster/coaches/kahliq-paulette/1140",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Howard Payne University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Graduate Assistant Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

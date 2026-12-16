@@ -1,0 +1,276 @@
+[
+ {
+  "name": "Keven Williams",
+  "program_id": "ncaa-412",
+  "current_title": "Head Coach",
+  "bio_url": "https://mumonarchs.com/sports/football/roster/coaches/keven-williams/2424",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Dickinson College",
+  "stints": [
+   {
+    "org": "Methodist University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Williams was named head coach of Methodist football prior to the 2016 campaign"
+   },
+   {
+    "org": "Methodist University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Assistant Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Williams was promoted to offensive coordinator in 2011, as well as assistant recruiting coordinator in 2013."
+   },
+   {
+    "org": "Methodist University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In February of 2009, Williams joined the Monarchs after spending four seasons coaching at Dickinson College."
+   },
+   {
+    "org": "Dickinson College",
+    "level": "NCAA D-III",
+    "role": "Co-Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Williams moved to the sidelines and became the co-offensive coordinator for Dickinson"
+   },
+   {
+    "org": "Dickinson College",
+    "level": "NCAA D-III",
+    "role": "Quarterback (four-year starter)",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2004,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "after being a four-year starting quarterback for the Red Devils"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jakob Woods",
+  "program_id": "ncaa-412",
+  "current_title": "Defensive Coordinator / Defensive Line Coach",
+  "bio_url": "https://mumonarchs.com/sports/football/roster/coaches/jakob-woods/2430",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Methodist University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Coordinator / Defensive Line Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Travon Williams",
+  "program_id": "ncaa-412",
+  "current_title": "Offensive Coordinator / Wide Receivers Coach",
+  "bio_url": "https://mumonarchs.com/sports/football/roster/coaches/travon-williams/2426",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Methodist University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Wide Receivers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Offensive Coordinator / Wide Receivers Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Blaine Phillips",
+  "program_id": "ncaa-412",
+  "current_title": "Running Backs Coach",
+  "bio_url": "https://mumonarchs.com/sports/football/roster/coaches/blaine-phillips-24/2433",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Methodist University",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Running Backs Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Colin Hughes",
+  "program_id": "ncaa-412",
+  "current_title": "Defensive Backs Coach",
+  "bio_url": "https://mumonarchs.com/sports/football/roster/coaches/colin-hughes/2467",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Methodist University",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Backs Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tristan Howell",
+  "program_id": "ncaa-412",
+  "current_title": "Linebackers Coach",
+  "bio_url": "https://mumonarchs.com/sports/football/roster/coaches/tristan-howell/2468",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Methodist University",
+    "level": "NCAA D-III",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Linebackers Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jeremy Priebe",
+  "program_id": "ncaa-412",
+  "current_title": "Tight Ends Coach",
+  "bio_url": "https://mumonarchs.com/sports/football/roster/coaches/jeremy-priebe/2469",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Methodist University",
+    "level": "NCAA D-III",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Tight Ends Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Marquis Watson",
+  "program_id": "ncaa-412",
+  "current_title": "Defensive Backs Coach",
+  "bio_url": "https://mumonarchs.com/sports/football/roster/coaches/marquis-watson/2470",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Methodist University",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Backs Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "John Alicea",
+  "program_id": "ncaa-412",
+  "current_title": "Offensive Line Coach",
+  "bio_url": "https://mumonarchs.com/sports/football/roster/coaches/john-alicea/2471",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Methodist University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Offensive Line Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Risan Garland",
+  "program_id": "ncaa-412",
+  "current_title": "Assistant Football Coach",
+  "bio_url": "https://mumonarchs.com/sports/football/roster/coaches/risan-garland-25/2494",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Methodist University",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

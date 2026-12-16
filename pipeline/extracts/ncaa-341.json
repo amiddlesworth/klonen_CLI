@@ -1,0 +1,871 @@
+[
+ {
+  "name": "Richard Sanchez",
+  "program_id": "ncaa-341",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://leopardathletics.com/sports/football/roster/coaches/richard-sanchez/641",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "New Mexico State University",
+  "stints": [
+   {
+    "org": "University of La Verne",
+    "level": "NCAA D-III",
+    "role": "Head Football Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Richard Sanchez joined the University of La Verne as its head football coach in March 2025"
+   },
+   {
+    "org": "Cardinal Newman High School",
+    "level": "high school",
+    "role": "Head Football Coach / Associate Director of Athletics",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "head football coach and associate director of athletics at Cardinal Newman High School in Santa Rosa"
+   },
+   {
+    "org": "BC Lions",
+    "level": "pro/semi-pro",
+    "role": "Coaching Intern",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "completing an internship with the British Columbia Lions of the Canadian football league during the summer of 2022"
+   },
+   {
+    "org": "Southeastern University",
+    "level": "NAIA",
+    "role": "Offensive Coordinator / Assistant Head Coach / Quarterbacks",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Sanchez spent the 2020 and 2021 seasons at NAIA Southeastern University in Lakeland, Florida"
+   },
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Backs / Special Teams Assistant",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Sanchez spent three seasons under legendary coach Rocky Long at San Diego State University, where he coached defensive backs"
+   },
+   {
+    "org": "St. Augustine High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "head coach at St. Augustine High School in San Diego from 2009 to 2017"
+   },
+   {
+    "org": "California State University, Sacramento",
+    "level": "NCAA D-I FBS",
+    "role": "Special Teams Coordinator (also running backs and tight ends)",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He served as special teams coordinator at Sacramento State from 2005 to 2008"
+   },
+   {
+    "org": "Montclair High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1998,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "at Montclair High School. He was the Cavaliers\u2019 head coach from 1994-1998"
+   },
+   {
+    "org": "Valparaiso University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Backs Coach / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In his lone season as Valparaiso\u2019s defensive backs coach and special teams coordinator"
+   },
+   {
+    "org": "University of San Diego",
+    "level": "NCAA D-I FCS",
+    "role": "Running Backs / Special Teams",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In two seasons at USD, Sanchez led the running back and the special teams units."
+   },
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant (offensive line)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In his first stint at San Diego State, Sanchez worked with the offensive line as a graduate assistant."
+   },
+   {
+    "org": "San Diego High School",
+    "level": "high school",
+    "role": "Head Football Coach / Athletic Director",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Sanchez then moved to San Diego High School where he worked as the head football coach and athletic director"
+   },
+   {
+    "org": "New Mexico State University",
+    "level": "NCAA D-I FBS",
+    "role": "Player (wide receiver / kick returner)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Sanchez played two seasons at New Mexico State University"
+   },
+   {
+    "org": "Southwestern College",
+    "level": "NJCAA/JUCO",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He played for Southwestern College in Chula Vista"
+   },
+   {
+    "org": "San Bernardino Blitz",
+    "level": "pro/semi-pro",
+    "role": "Player (semi-pro)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Sanchez furthered his playing career in semi-professional football with the San Bernardino Blitz."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "John Roberts",
+  "program_id": "ncaa-341",
+  "current_title": "Offiensive Coordinator",
+  "bio_url": "https://leopardathletics.com/sports/football/roster/coaches/john-roberts/642",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Utah State University",
+  "stints": [
+   {
+    "org": "University of La Verne",
+    "level": "NCAA D-III",
+    "role": "Offiensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Currently serving as the Quarterbacks Coach and Director of Football Operations at the University of La Verne"
+   },
+   {
+    "org": "Southeastern University",
+    "level": "NAIA",
+    "role": "Assistant Coach (first full-time position)",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "held his first full-time coaching position at Southeastern University (NAIA) in Florida during the 2020 season"
+   },
+   {
+    "org": "Savannah State University",
+    "level": "NCAA D-II",
+    "role": "Offensive Coordinator / Offensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he served as the Offensive Coordinator and Offensive Line Coach at NCAA Division II Savannah State University"
+   },
+   {
+    "org": "San Diego Mesa College",
+    "level": "NJCAA/JUCO",
+    "role": "Offensive Line / Wide Receivers / Special Teams",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Roberts spent four seasons at San Diego Mesa College, where he coached offensive line, wide receivers, and special teams."
+   },
+   {
+    "org": "El Camino High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "two seasons as Head Coach at El Camino High School"
+   },
+   {
+    "org": "St. Augustine High School",
+    "level": "high school",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Additional high school roles included Offensive Coordinator at St. Augustine High School"
+   },
+   {
+    "org": "Mount Miguel High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "coaching stops at Mount Miguel, Cathedral Catholic, and his alma mater, Utah State University"
+   },
+   {
+    "org": "Cathedral Catholic High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "coaching stops at Mount Miguel, Cathedral Catholic, and his alma mater, Utah State University"
+   },
+   {
+    "org": "Utah State University",
+    "level": "NCAA D-I FBS",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "coaching stops at Mount Miguel, Cathedral Catholic, and his alma mater, Utah State University"
+   },
+   {
+    "org": "Utah State University",
+    "level": "NCAA D-I FBS",
+    "role": "Player (four-year letter winner)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "As a student-athlete at Utah State, Roberts was a four-year letter winner"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Sid Robertson",
+  "program_id": "ncaa-341",
+  "current_title": "Defensive Coordinator",
+  "bio_url": "https://leopardathletics.com/sports/football/roster/coaches/sid-robertson/645",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Mt. San Antonio College",
+  "stints": [
+   {
+    "org": "University of La Verne",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Sid Robertson returns to the University of La Verne as the Leopards' Defensive Coordinator"
+   },
+   {
+    "org": "University of La Verne",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "having previously served as the Defensive Line Coach and Recruiting Coordinator from 2019 to 2022"
+   },
+   {
+    "org": "Mater Dei High School",
+    "level": "high school",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Robertson coached at national powerhouse Mater Dei High School in Santa Ana, California"
+   },
+   {
+    "org": "New Mexico State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Analyst (defensive line / linebackers)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he served as a Defensive Analyst at New Mexico State, working with the defensive line and linebackers"
+   },
+   {
+    "org": "Mt. San Antonio College",
+    "level": "NJCAA/JUCO",
+    "role": "Offensive Line / Running Backs / Outside Linebackers / Run Game Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Robertson coached at Mount San Antonio College (mt. SAC)\u2014his alma mater\u2014where he assisted with the offensive line"
+   },
+   {
+    "org": "American River College",
+    "level": "NJCAA/JUCO",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "His experience also includes a successful run at American River College"
+   },
+   {
+    "org": "Pasadena City College",
+    "level": "NJCAA/JUCO",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He began his collegiate coaching career at Pasadena City College, focusing on the defensive line."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Michael Owens",
+  "program_id": "ncaa-341",
+  "current_title": "Assistant Coach",
+  "bio_url": "https://leopardathletics.com/sports/football/roster/coaches/michael-owens/646",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Whittier College",
+  "stints": [
+   {
+    "org": "University of La Verne",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Michael joined the University of La Verne football program in May 2025"
+   },
+   {
+    "org": "Chapman University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (quarterbacks / wide receivers coach)",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Michael also had two impactful coaching stints at Chapman University (2006\u20132010 and 2014\u20132024)"
+   },
+   {
+    "org": "Chapman University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Michael also had two impactful coaching stints at Chapman University (2006\u20132010 and 2014\u20132024)"
+   },
+   {
+    "org": "Whittier College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (quarterbacks)",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "a successful tenure at Whittier College from 1995 to 1999"
+   },
+   {
+    "org": "Whittier College",
+    "level": "NCAA D-III",
+    "role": "Player (quarterback)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "earning SCIAC Offensive Player of the Year honors as a quarterback for Whittier College in 1985 and 1986"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Anthony Garcia",
+  "program_id": "ncaa-341",
+  "current_title": "Assistant Coach",
+  "bio_url": "https://leopardathletics.com/sports/football/roster/coaches/anthony-garcia/647",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Knox College",
+  "stints": [
+   {
+    "org": "University of La Verne",
+    "level": "NCAA D-III",
+    "role": "Assistant Linebackers Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Anthony Garcia joined the University of La Verne football program in 2025 as an assistant linebackers coach"
+   },
+   {
+    "org": "Knox College",
+    "level": "NCAA D-III",
+    "role": "Player (linebacker, four-year starter)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Garcia was a four-year starter at linebacker for Knox College"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Trent Dagan",
+  "program_id": "ncaa-341",
+  "current_title": "Assistant Coach",
+  "bio_url": "https://leopardathletics.com/sports/football/roster/coaches/trent-dagan/648",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Pacific University",
+  "stints": [
+   {
+    "org": "University of La Verne",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant Coach (safeties)",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the University of La Verne football program in 2025 as a Graduate Assistant Coach working with the safeties"
+   },
+   {
+    "org": "Pacific University (Oregon)",
+    "level": "NCAA D-III",
+    "role": "Player (quarterback / defensive back)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Dagan was a four-year member of the Pacific University football team"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Martin Bacon",
+  "program_id": "ncaa-341",
+  "current_title": "Assistant Coach",
+  "bio_url": "https://leopardathletics.com/sports/football/roster/coaches/martin-bacon/649",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "California State University, Northridge",
+  "stints": [
+   {
+    "org": "University of La Verne",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "to the University of La Verne football program, where he joins the staff for the 2025 season"
+   },
+   {
+    "org": "Montclair High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "As Head Coach at Montclair, Bacon led the program to its first-ever CIF Division 13 Runner-Up finish in 2021"
+   },
+   {
+    "org": "Oak Hills High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "impactful stops at Citrus College, Burbank, Covina, Oak Hills, and Montclair High Schools"
+   },
+   {
+    "org": "Covina High School",
+    "level": "high school",
+    "role": "Defensive coach (defensive units)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "At Covina, his defensive units ranked among the top in Division 11"
+   },
+   {
+    "org": "Burbank High School",
+    "level": "high school",
+    "role": "Defensive coach (defenses)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "While at Burbank High, his defenses earned Top 5 rankings three times in four years"
+   },
+   {
+    "org": "Citrus College",
+    "level": "NJCAA/JUCO",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "five seasons at Citrus College, where he served as Defensive Coordinator"
+   },
+   {
+    "org": "Etiwanda High School",
+    "level": "high school",
+    "role": "Coach (career began)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "His career began at his alma mater, Etiwanda High School"
+   },
+   {
+    "org": "California State University, Northridge",
+    "level": "NCAA D-I",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Cal State Northridge, where he was the Big Sky Newcomer of the Year in 2000"
+   },
+   {
+    "org": "Chaffey College",
+    "level": "NJCAA/JUCO",
+    "role": "Player (defensive back)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He also played at Chaffey College, earning All-Conference honors as a defensive back."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tristan Eames",
+  "program_id": "ncaa-341",
+  "current_title": "Assistant Coach",
+  "bio_url": "https://leopardathletics.com/sports/football/roster/coaches/tristan-eames/650",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Waldorf University",
+  "stints": [
+   {
+    "org": "University of La Verne",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Tristan Eames joined the University of La Verne football staff in 2025 and currently serves as the Wide Receivers Coach"
+   },
+   {
+    "org": "Waldorf University",
+    "level": "NAIA",
+    "role": "Quarterbacks Coach and Camp Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "at Waldorf University (IA), where he coached both running backs and quarterbacks over a two-year span"
+   },
+   {
+    "org": "Waldorf University",
+    "level": "NAIA",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "at Waldorf University (IA), where he coached both running backs and quarterbacks over a two-year span"
+   },
+   {
+    "org": "Ottawa University Arizona",
+    "level": "NAIA",
+    "role": "Player (quarterback)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Eames played at Ottawa University Arizona\u2014winning a Sooner Athletic Conference Championship"
+   },
+   {
+    "org": "West Hills College",
+    "level": "NJCAA/JUCO",
+    "role": "Player (quarterback)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "previously earned Second Team All-Conference recognition at West Hills College (CA)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jai Martinez",
+  "program_id": "ncaa-341",
+  "current_title": "Assistant Coach",
+  "bio_url": "https://leopardathletics.com/sports/football/roster/coaches/jai-martinez/651",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of La Verne",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "James Lewis",
+  "program_id": "ncaa-341",
+  "current_title": "Assistant Coach",
+  "bio_url": "https://leopardathletics.com/sports/football/roster/coaches/james-lewis/703",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of La Verne",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach"
+   },
+   {
+    "org": "Graceland University",
+    "level": "NAIA",
+    "role": "Wide Receivers / Tight Ends / Running Backs Coach / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "before transitioning to coach Wide Receivers, Tight Ends, and Running Backs. He also served as the program's Recruiting Coordinator"
+   },
+   {
+    "org": "Graceland University",
+    "level": "NAIA",
+    "role": "Offensive Coordinator / Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he served as Offensive Coordinator and Quarterbacks Coach for one season"
+   },
+   {
+    "org": "Santa Monica College",
+    "level": "NJCAA/JUCO",
+    "role": "Assistant Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Coach Lewis served as an Assistant Wide Receivers Coach at Santa Monica College from 2016\u20132017"
+   },
+   {
+    "org": "Unnamed professional team",
+    "level": "pro/semi-pro",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He also gained international coaching experience in China, working with an NFL development team during the 2015\u20132016 period"
+   },
+   {
+    "org": "Venice High School",
+    "level": "high school",
+    "role": "Defensive Coordinator / Special Teams Coordinator / Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "His coaching career began at Venice High School, where he coached from 2012 through 2021"
+   },
+   {
+    "org": "Adidas / Steve Clarkson quarterback development",
+    "level": "unknown",
+    "role": "Player development / quarterback training / recruiting",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "For nine years, Coach Lewis worked with Adidas and renowned quarterback development coach Steve Clarkson"
+   },
+   {
+    "org": "Mississippi State University",
+    "level": "NCAA D-I FBS",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "playing at Mississippi State University, Eastern Arizona College, and Northwestern Oklahoma State University"
+   },
+   {
+    "org": "Eastern Arizona College",
+    "level": "NJCAA/JUCO",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "playing at Mississippi State University, Eastern Arizona College, and Northwestern Oklahoma State University"
+   },
+   {
+    "org": "Northwestern Oklahoma State University",
+    "level": "NCAA D-II",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "playing at Mississippi State University, Eastern Arizona College, and Northwestern Oklahoma State University"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tyler Martin",
+  "program_id": "ncaa-341",
+  "current_title": "Assistant Coach",
+  "bio_url": "https://leopardathletics.com/sports/football/roster/coaches/tyler-martin/704",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of La Verne",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

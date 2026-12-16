@@ -1,0 +1,702 @@
+[
+ {
+  "name": "Drew Davis",
+  "program_id": "naia-saint-thomas",
+  "current_title": "Head Coach",
+  "bio_url": "https://stubobcats.com/sports/football/roster/coaches/drew-davis/2526",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Mississippi",
+  "stints": [
+   {
+    "org": "East Chapel Hill High School",
+    "level": "high school",
+    "role": "quarterback (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2011,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "three-year starting quarterback at East Chapel Hill High School in North Carolina"
+   },
+   {
+    "org": "University of Mississippi",
+    "level": "NCAA D-I FBS",
+    "role": "backup quarterback (player)",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2016,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "backup quarterback for the Ole Miss Rebels from 2014-16"
+   },
+   {
+    "org": "Florida International University",
+    "level": "NCAA D-I FBS",
+    "role": "graduate assistant",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Davis served as a graduate assistant at FIU in 2017"
+   },
+   {
+    "org": "Florida International University",
+    "level": "NCAA D-I FBS",
+    "role": "assistant coach (tight ends)",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "serving as an assistant coach overseeing the tight ends"
+   },
+   {
+    "org": "St. Thomas University (Florida)",
+    "level": "NAIA",
+    "role": "wide receivers coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "While coaching the wide receivers in 2023"
+   },
+   {
+    "org": "St. Thomas University (Florida)",
+    "level": "NAIA",
+    "role": "passing game coordinator/quarterbacks coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In his first season working with the quarterbacks, STU rewrote the record book in 2024"
+   },
+   {
+    "org": "St. Thomas University (Florida)",
+    "level": "NAIA",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "one of the most successful seasons in program history in 2026"
+   }
+  ],
+  "notes": "St. Thomas (FL) competes in the NAIA Sun Conference; bundle header's 'NCAA Division III' label appears wrong. Bio is internally inconsistent on timing ('second season' as HC after 2026 debut season vs. 'fifth season with the Bobcats'); STU assistant start year left unstated. Committed to North Carolina in 2012 but did not play there. Son of Butch Davis."
+ },
+ {
+  "name": "Mickey O'Rourke",
+  "program_id": "naia-saint-thomas",
+  "current_title": "Defensive Coordinator | Linebackers",
+  "bio_url": "https://stubobcats.com/sports/football/roster/coaches/mickey-o-rourke/2528",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "St. Thomas University (Florida)",
+    "level": "NAIA",
+    "role": "Defensive Coordinator | Linebackers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Coordinator | Linebackers"
+   }
+  ],
+  "notes": "St. Thomas (FL) competes in the NAIA Sun Conference; bundle header's 'NCAA Division III' label appears wrong. No bio text."
+ },
+ {
+  "name": "Ben Hughes",
+  "program_id": "naia-saint-thomas",
+  "current_title": "Tight End Coach | Player Personnel",
+  "bio_url": "https://stubobcats.com/sports/football/roster/coaches/ben-hughes/2529",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Baldwin Wallace University",
+  "stints": [
+   {
+    "org": "Riverside High School (Ellwood City, Pa.)",
+    "level": "high school",
+    "role": "quarterback (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "four year starter at Riverside High School in Ellwood City, Pa"
+   },
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "quarterback (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "played quarterback for four seasons at Baldwin Wallace University"
+   },
+   {
+    "org": "St. Thomas University (Florida)",
+    "level": "NAIA",
+    "role": "football analyst/offensive skills coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "entering his first season as the Football Analyst and Offensive Skills coach for St. Thomas"
+   }
+  ],
+  "notes": "St. Thomas (FL) competes in the NAIA Sun Conference; bundle header's 'NCAA Division III' label appears wrong. Start year derived from 'entering his first season' assuming 2026."
+ },
+ {
+  "name": "Khalil Pope",
+  "program_id": "naia-saint-thomas",
+  "current_title": "Running Backs Coach | Camp Coordinator",
+  "bio_url": "https://stubobcats.com/sports/football/roster/coaches/khalil-pope/2530",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "St. Thomas University (Florida)",
+    "level": "NAIA",
+    "role": "Running Backs Coach | Camp Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Running Backs Coach | Camp Coordinator"
+   }
+  ],
+  "notes": "St. Thomas (FL) competes in the NAIA Sun Conference; bundle header's 'NCAA Division III' label appears wrong. No bio text."
+ },
+ {
+  "name": "Chris Jones",
+  "program_id": "naia-saint-thomas",
+  "current_title": "Wide Receivers Coach",
+  "bio_url": "https://stubobcats.com/sports/football/roster/coaches/chris-jones/2531",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "University of Maryland",
+  "stints": [
+   {
+    "org": "University of Maryland",
+    "level": "NCAA D-I FBS",
+    "role": "wide receiver (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Went on to play WR at the University of Maryland."
+   },
+   {
+    "org": "University of Maryland",
+    "level": "NCAA D-I FBS",
+    "role": "running backs graduate assistant",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Running Backs Grad Assistant coach for University of Maryland football team during the 2019 and 2020 season"
+   },
+   {
+    "org": "St. Thomas University (Florida)",
+    "level": "NAIA",
+    "role": "wide receivers coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "his fourth season at St. Thomas"
+   }
+  ],
+  "notes": "St. Thomas (FL) competes in the NAIA Sun Conference; bundle header's 'NCAA Division III' label appears wrong. No anchor year for 'fourth season at St. Thomas'; start left null. Attended DeMatha Catholic HS (class of 2014); playing there not stated. Master's in supply chain management 2020."
+ },
+ {
+  "name": "Ja'lon Hudgins",
+  "program_id": "naia-saint-thomas",
+  "current_title": "Offensive Graduate Assistant",
+  "bio_url": "https://stubobcats.com/sports/football/roster/coaches/ja-lon-hudgins/2532",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "St. Thomas University (Florida)",
+    "level": "NAIA",
+    "role": "Offensive Graduate Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Offensive Graduate Assistant"
+   }
+  ],
+  "notes": "St. Thomas (FL) competes in the NAIA Sun Conference; bundle header's 'NCAA Division III' label appears wrong. No bio text."
+ },
+ {
+  "name": "Ertonn Chatelain",
+  "program_id": "naia-saint-thomas",
+  "current_title": "Defensive Line Coach",
+  "bio_url": "https://stubobcats.com/sports/football/roster/coaches/ertonn-chatelain/2535",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "St. Thomas University (Florida)",
+  "stints": [
+   {
+    "org": "St. Thomas University (Florida)",
+    "level": "NAIA",
+    "role": "defensive lineman (player)",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "following his playing career with the Bobcats from 2019-2022"
+   },
+   {
+    "org": "St. Thomas University (Florida)",
+    "level": "NAIA",
+    "role": "defensive graduate assistant (defensive line)",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "starting as a defensive graduate assistant working with the defensive line"
+   },
+   {
+    "org": "St. Thomas University (Florida)",
+    "level": "NAIA",
+    "role": "defensive ends coach (now defensive line coach)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2024, Chatelain was promoted to being the defensive end’s coach"
+   }
+  ],
+  "notes": "St. Thomas (FL) competes in the NAIA Sun Conference; bundle header's 'NCAA Division III' label appears wrong. "
+ },
+ {
+  "name": "Sidney Porter",
+  "program_id": "naia-saint-thomas",
+  "current_title": "Defensive Graduate Assistant",
+  "bio_url": "https://stubobcats.com/sports/football/roster/coaches/sidney-porter/2537",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "St. Thomas University (Florida)",
+    "level": "NAIA",
+    "role": "Defensive Graduate Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Graduate Assistant"
+   }
+  ],
+  "notes": "St. Thomas (FL) competes in the NAIA Sun Conference; bundle header's 'NCAA Division III' label appears wrong. No bio text. (A Sidney Porter is mentioned as a former player in Steven Everson's bio.)"
+ },
+ {
+  "name": "Steven Everson",
+  "program_id": "naia-saint-thomas",
+  "current_title": "Defensive Backs Coach | Recruiting Coordinator",
+  "bio_url": "https://stubobcats.com/sports/football/roster/coaches/steven-everson/2538",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Thomas More University",
+  "stints": [
+   {
+    "org": "Thomas More University",
+    "level": "unknown",
+    "role": "defensive back (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A former standout defensive back at Thomas More University"
+   },
+   {
+    "org": "St. Thomas University (Florida) (as 'St. Thomas More University')",
+    "level": "NAIA",
+    "role": "defensive backs coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Under Everson’s leadership, St. Thomas More University saw standout performances"
+   }
+  ],
+  "notes": "St. Thomas (FL) competes in the NAIA Sun Conference; bundle header's 'NCAA Division III' label appears wrong. Bio names his coaching employer 'St. Thomas More University' for 2020-2024; players named (e.g., Sidney Porter, now an STU GA) suggest St. Thomas (FL), but this is ambiguous. Playing years not stated."
+ },
+ {
+  "name": "Kevin Weston",
+  "program_id": "naia-saint-thomas",
+  "current_title": "Assistant Coach | Special Teams Coordinator",
+  "bio_url": "https://stubobcats.com/sports/football/roster/coaches/kevin-weston/2539",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "St. Thomas University (Florida)",
+    "level": "NAIA",
+    "role": "Assistant Coach | Special Teams Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach | Special Teams Coordinator"
+   }
+  ],
+  "notes": "St. Thomas (FL) competes in the NAIA Sun Conference; bundle header's 'NCAA Division III' label appears wrong. No bio text."
+ },
+ {
+  "name": "Tyler Thomas",
+  "program_id": "naia-saint-thomas",
+  "current_title": "Director of Athletic Compliance | Director of Football Operations | Video Coordinator | Player Personnel",
+  "bio_url": "https://stubobcats.com/sports/football/roster/coaches/tyler-thomas/2540",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "St. Thomas University (Florida)",
+    "level": "NAIA",
+    "role": "Director of Athletic Compliance | Director of Football Operations | Video Coordinator | Player Personnel",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Director of Athletic Compliance | Director of Football Operations | Video Coordinator | Player Personnel"
+   }
+  ],
+  "notes": "St. Thomas (FL) competes in the NAIA Sun Conference; bundle header's 'NCAA Division III' label appears wrong. No bio text."
+ },
+ {
+  "name": "Jordan Heldreth",
+  "program_id": "naia-saint-thomas",
+  "current_title": "Offensive Line Coach | Academic Coordinator",
+  "bio_url": "https://stubobcats.com/sports/football/roster/coaches/jordan-heldreth/2557",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Southeastern University",
+  "stints": [
+   {
+    "org": "Southeastern University",
+    "level": "NAIA",
+    "role": "offensive lineman (player)",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2018,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "From 2014-18, he developed into one of the most decorated offensive linemen"
+   },
+   {
+    "org": "Southeastern University",
+    "level": "NAIA",
+    "role": "graduate assistant/assistant offensive line coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Southeastern University, in 2018 as a Graduate Assistant and Assistant Offensive Line Coach"
+   },
+   {
+    "org": "Atlantic High School (Port Orange, Fla.)",
+    "level": "high school",
+    "role": "offensive line coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2019, Heldreth served as the Offensive Line Coach at Atlantic High School"
+   },
+   {
+    "org": "Lake Erie College",
+    "level": "NCAA D-II",
+    "role": "tight ends coach/assistant offensive line",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Heldreth spent the 2020 season at NCAA Division II Lake Erie College"
+   },
+   {
+    "org": "Lake Gibson High School",
+    "level": "high school",
+    "role": "associate head coach/offensive line coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2021, Heldreth served as Associate Head Coach and Offensive Line Coach at Lake Gibson High School"
+   },
+   {
+    "org": "Flagler Palm Coast High School",
+    "level": "high school",
+    "role": "associate head coach/offensive coordinator/offensive line coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Offensive Line Coach at Flagler Palm Coast High School in 2022"
+   },
+   {
+    "org": "Southeastern University",
+    "level": "NAIA",
+    "role": "offensive line coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "three seasons as the Offensive Line Coach at Southeastern University"
+   },
+   {
+    "org": "Southeastern University",
+    "level": "NAIA",
+    "role": "interim head coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Following the conclusion of the 2025 season, he was elevated to Interim Head Coach"
+   },
+   {
+    "org": "St. Thomas University (Florida)",
+    "level": "NAIA",
+    "role": "offensive line coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the St. Thomas University football staff in May of 2026"
+   }
+  ],
+  "notes": "St. Thomas (FL) competes in the NAIA Sun Conference; bundle header's 'NCAA Division III' label appears wrong. Southeastern OL years derived from 'three seasons' ending 2025."
+ },
+ {
+  "name": "Brennen Cooke",
+  "program_id": "naia-saint-thomas",
+  "current_title": "Offensive Graduate Assistant",
+  "bio_url": "https://stubobcats.com/sports/football/roster/coaches/brennen-cooke/2558",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "St. Thomas University (Florida)",
+    "level": "NAIA",
+    "role": "Offensive Graduate Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Offensive Graduate Assistant"
+   }
+  ],
+  "notes": "St. Thomas (FL) competes in the NAIA Sun Conference; bundle header's 'NCAA Division III' label appears wrong. No bio text."
+ },
+ {
+  "name": "Corey Prince",
+  "program_id": "naia-saint-thomas",
+  "current_title": "Defensive Graduate Assistant",
+  "bio_url": "https://stubobcats.com/sports/football/roster/coaches/corey-prince/2559",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "St. Thomas University (Florida)",
+    "level": "NAIA",
+    "role": "Defensive Graduate Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Graduate Assistant"
+   }
+  ],
+  "notes": "St. Thomas (FL) competes in the NAIA Sun Conference; bundle header's 'NCAA Division III' label appears wrong. No bio text."
+ },
+ {
+  "name": "Sam Ebuka",
+  "program_id": "naia-saint-thomas",
+  "current_title": "Defensive Line Assistant",
+  "bio_url": "https://stubobcats.com/sports/football/roster/coaches/sam-ebuka/2560",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "St. Thomas University (Florida)",
+    "level": "NAIA",
+    "role": "Defensive Line Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Line Assistant"
+   }
+  ],
+  "notes": "St. Thomas (FL) competes in the NAIA Sun Conference; bundle header's 'NCAA Division III' label appears wrong. No bio text."
+ },
+ {
+  "name": "Nester Puertas",
+  "program_id": "naia-saint-thomas",
+  "current_title": "Linebackers Assistant",
+  "bio_url": "https://stubobcats.com/sports/football/roster/coaches/nester-puertas/2561",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "St. Thomas University (Florida)",
+    "level": "NAIA",
+    "role": "Linebackers Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Linebackers Assistant"
+   }
+  ],
+  "notes": "St. Thomas (FL) competes in the NAIA Sun Conference; bundle header's 'NCAA Division III' label appears wrong. No bio text."
+ },
+ {
+  "name": "Matt Holecek",
+  "program_id": "naia-saint-thomas",
+  "current_title": "Offensive Coordinator | Quarterbacks",
+  "bio_url": "https://stubobcats.com/sports/football/roster/coaches/matt-holecek/2572",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "St. Thomas University (Florida)",
+    "level": "NAIA",
+    "role": "Offensive Coordinator | Quarterbacks",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Offensive Coordinator | Quarterbacks"
+   }
+  ],
+  "notes": "St. Thomas (FL) competes in the NAIA Sun Conference; bundle header's 'NCAA Division III' label appears wrong. No bio text."
+ },
+ {
+  "name": "Danny Espinosa",
+  "program_id": "naia-saint-thomas",
+  "current_title": "Assistant Coach | Linebackers",
+  "bio_url": "https://stubobcats.com/sports/football/roster/coaches/danny-espinosa/2573",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "John A. Ferguson Senior High School",
+    "level": "high school",
+    "role": "defensive coordinator/special teams coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Coordinator and Special Teams Coordinator at John A. Ferguson Senior High School"
+   },
+   {
+    "org": "Southwest Miami Senior High School",
+    "level": "high school",
+    "role": "defensive coordinator/special teams coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Coordinator and Special Teams Coordinator at Southwest Miami Senior High School"
+   },
+   {
+    "org": "Mater Academy Charter",
+    "level": "high school",
+    "role": "defensive coordinator/special teams coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Coordinator and Special Teams Coordinator at Mater Academy Charter"
+   },
+   {
+    "org": "St. Thomas University (Florida)",
+    "level": "NAIA",
+    "role": "defensive assistant",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Espinosa joined the Bobcats' coaching staff in 2023 as a Defensive Assistant"
+   },
+   {
+    "org": "St. Thomas University (Florida)",
+    "level": "NAIA",
+    "role": "linebackers coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In 2024, Espinosa guided linebacker Kendall Wilson to All-American honors"
+   },
+   {
+    "org": "St. Thomas University (Florida)",
+    "level": "NAIA",
+    "role": "head coach, developmental team",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "serves as the Head Coach of the St. Thomas University Developmental Team"
+   }
+  ],
+  "notes": "St. Thomas (FL) competes in the NAIA Sun Conference; bundle header's 'NCAA Division III' label appears wrong. Bio uses 'Daniel Espinosa'. High school coordinator years not stated."
+ }
+]

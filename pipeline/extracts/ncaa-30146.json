@@ -1,0 +1,816 @@
+[
+ {
+  "name": "A.J. Parnell",
+  "program_id": "ncaa-30146",
+  "current_title": "Head Coach",
+  "bio_url": "https://athletics.apu.edu/sports/football/roster/coaches/a-j-parnell/1953",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Bethel University (Minnesota)",
+  "stints": [
+   {
+    "org": "Azusa Pacific University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "A.J. Parnell was named head football coach at Azusa Pacific University on June 6, 2025"
+   },
+   {
+    "org": "Winona State University",
+    "level": "NCAA D-II",
+    "role": "Quarterbacks / Running Backs Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as quarterbacks and running backs coach at Winona State University (2024)"
+   },
+   {
+    "org": "Bethel University (Minnesota)",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Parnell spent seven seasons at Bethel University (Minn.), including three as offensive coordinator (2021\u201323)"
+   },
+   {
+    "org": "Bethel University (Minnesota)",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Parnell began his Bethel tenure coaching defensive line and coordinating special teams (2017\u201320)"
+   },
+   {
+    "org": "Lake Washington High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He served as head coach at Lake Washington High School (2014\u201316)"
+   },
+   {
+    "org": "Bethel University (Minnesota)",
+    "level": "NCAA D-III",
+    "role": "Player (quarterback)",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2005,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Parnell played quarterback at Bethel University (2002\u201305)"
+   },
+   {
+    "org": "Juanita High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He previously coached at Juanita High School, his alma mater."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Bo Beatty",
+  "program_id": "ncaa-30146",
+  "current_title": "Assistant Head Coach / Linebackers",
+  "bio_url": "https://athletics.apu.edu/sports/football/roster/coaches/bo-beatty/1954",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Azusa Pacific University",
+  "stints": [
+   {
+    "org": "Azusa Pacific University",
+    "level": "NCAA D-III",
+    "role": "Assistant Head Coach / Linebackers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Bo is a vital part of APU Football"
+   },
+   {
+    "org": "Azusa Pacific University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (whips and bandits)",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He returned for coaching stints in 2006\u201307 and again in 2009-10, where he oversaw the whips and bandits"
+   },
+   {
+    "org": "Azusa Pacific University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (whips and bandits)",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He returned for coaching stints in 2006\u201307 and again in 2009-10, where he oversaw the whips and bandits"
+   },
+   {
+    "org": "Azusa Pacific University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (linebackers)",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Beatty began his coaching career almost immediately, joining Vic Shealy's staff in 1995"
+   },
+   {
+    "org": "Azusa Pacific University",
+    "level": "NCAA D-III",
+    "role": "Player (linebacker)",
+    "sport": "football",
+    "start_year": 1992,
+    "end_year": 1993,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He played in 18 games with 12 starts during the 1992 and 1993 seasons"
+   },
+   {
+    "org": "San Bernardino Valley College",
+    "level": "NJCAA/JUCO",
+    "role": "Player (linebacker)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "first arrived at Azusa Pacific as a transfer linebacker from San Bernardino Valley College"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mark Speckman",
+  "program_id": "ncaa-30146",
+  "current_title": "Offensive Coordinator / Quarterbacks",
+  "bio_url": "https://athletics.apu.edu/sports/football/roster/coaches/mark-speckman/1955",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Azusa Pacific University",
+  "stints": [
+   {
+    "org": "Azusa Pacific University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Speckman arrived at APU following three seasons with Clarion University"
+   },
+   {
+    "org": "Pennsylvania Western University, Clarion",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach (offense)",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Speckman arrived at APU following three seasons with Clarion University"
+   },
+   {
+    "org": "University of California, Davis",
+    "level": "NCAA D-I FCS",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Before his time at Clarion, Speckman spent five seasons at UC Davis"
+   },
+   {
+    "org": "Montreal Alouettes",
+    "level": "pro/semi-pro",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "stints in the Canadian Football League (Montreal Alouettes), Menlo College, and Willamette University"
+   },
+   {
+    "org": "Menlo College",
+    "level": "NCAA D-II",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "stints in the Canadian Football League (Montreal Alouettes), Menlo College, and Willamette University"
+   },
+   {
+    "org": "Willamette University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Willamette University, where he enjoyed a 14-year tenure as head coach"
+   },
+   {
+    "org": "Azusa Pacific University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Like all APU football alums, I was saddened when the school discontinued football."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Thomas Webb",
+  "program_id": "ncaa-30146",
+  "current_title": "Defensive Coordinator / Defensive Backs",
+  "bio_url": "https://athletics.apu.edu/sports/football/roster/coaches/thomas-webb/1956",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Western New Mexico University",
+  "stints": [
+   {
+    "org": "Azusa Pacific University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Defensive Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Thomas Webb joins Azusa Pacific after serving on the coaching staff at Colorado State University Pueblo"
+   },
+   {
+    "org": "Mica Mountain High School",
+    "level": "high school",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Webb began his coaching career at Mica Mountain High School in Arizona, where he worked with the defensive backs"
+   },
+   {
+    "org": "Colorado State University Pueblo",
+    "level": "NCAA D-II",
+    "role": "Cornerbacks Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "where he coached the cornerbacks and helped guide the ThunderWolves to one of the nation's most dominant defenses"
+   },
+   {
+    "org": "Western New Mexico University",
+    "level": "NCAA D-II",
+    "role": "Player (safety)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "six-year NCAA Division II playing career at Western New Mexico, the University of Central Oklahoma, and Colorado State University Pueblo"
+   },
+   {
+    "org": "University of Central Oklahoma",
+    "level": "NCAA D-II",
+    "role": "Player (safety)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "six-year NCAA Division II playing career at Western New Mexico, the University of Central Oklahoma, and Colorado State University Pueblo"
+   },
+   {
+    "org": "Colorado State University Pueblo",
+    "level": "NCAA D-II",
+    "role": "Player (safety)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "six-year NCAA Division II playing career at Western New Mexico, the University of Central Oklahoma, and Colorado State University Pueblo"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Craig Robbins",
+  "program_id": "ncaa-30146",
+  "current_title": "Running Backs Coach / Recruiting Coordinator",
+  "bio_url": "https://athletics.apu.edu/sports/football/roster/coaches/craig-robbins/1957",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Azusa Pacific University",
+  "stints": [
+   {
+    "org": "Azusa Pacific University",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Robbins now returns to the program that shaped his collegiate career"
+   },
+   {
+    "org": "University of Redlands",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Robbins served as the Running Backs Coach at the University of Redlands, joining the Bulldogs in Spring 2021"
+   },
+   {
+    "org": "Azusa Pacific University",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2019, Robbins returned to Azusa Pacific to coach the running backs during the program's final season"
+   },
+   {
+    "org": "Chaffey College",
+    "level": "NJCAA/JUCO",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spending three seasons as the Running Backs Coach at Chaffey College"
+   },
+   {
+    "org": "Cantwell-Sacred Heart of Mary High School",
+    "level": "high school",
+    "role": "Assistant Coach (running game)",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Cantwell-Sacred Heart of Mary High School, where he helped lead the Cardinals to a 2,000+ yard rushing season in 2013"
+   },
+   {
+    "org": "Azusa Pacific University",
+    "level": "NCAA D-III",
+    "role": "Player (running back)",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2006,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "competing as a running back during the 2005 and 2006 seasons"
+   },
+   {
+    "org": "Occidental College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (coached running backs)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "stops at East Los Angeles College, Occidental College, and Cantwell-Sacred Heart of Mary High School"
+   },
+   {
+    "org": "East Los Angeles College",
+    "level": "NJCAA/JUCO",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "stops at East Los Angeles College, Occidental College, and Cantwell-Sacred Heart of Mary High School"
+   },
+   {
+    "org": "New Mexico State University",
+    "level": "NCAA D-I FBS",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "before spending one season at New Mexico State University"
+   },
+   {
+    "org": "El Camino College",
+    "level": "NJCAA/JUCO",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "continued his academic and athletic career at El Camino College, earning his Associate of Arts degree"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Dakota Ridgeway",
+  "program_id": "ncaa-30146",
+  "current_title": "Wide Receivers Coach",
+  "bio_url": "https://athletics.apu.edu/sports/football/roster/coaches/dakota-ridgeway/1958",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Azusa Pacific University",
+  "stints": [
+   {
+    "org": "Azusa Pacific University",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Ridgeway returns to Azusa Pacific, where he competed as a wide receiver from 2018 to 2020"
+   },
+   {
+    "org": "East Los Angeles College",
+    "level": "NJCAA/JUCO",
+    "role": "Quarterbacks Coach / Pass Game Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "before being promoted to Quarterbacks Coach and Pass Game Coordinator in 2025"
+   },
+   {
+    "org": "East Los Angeles College",
+    "level": "NJCAA/JUCO",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "where he served as Wide Receivers Coach in 2024"
+   },
+   {
+    "org": "Army Best of the West Bowl",
+    "level": "unknown",
+    "role": "Southern California Offensive Coordinator / Director of Scouting",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Southern California Offensive Coordinator and Director of Scouting for the Army Best of the West Bowl (2023\u20132024)"
+   },
+   {
+    "org": "Salesian High School",
+    "level": "high school",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he launched his coaching career at Salesian High School (2021\u20132024) as Wide Receivers Coach"
+   },
+   {
+    "org": "Azusa Pacific University",
+    "level": "NCAA D-III",
+    "role": "Player (wide receiver)",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2020,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Ridgeway returns to Azusa Pacific, where he competed as a wide receiver from 2018 to 2020"
+   },
+   {
+    "org": "Pasadena City College",
+    "level": "NJCAA/JUCO",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Ridgeway began his college career at East Los Angeles College (2015) and Pasadena City College (2016)"
+   },
+   {
+    "org": "East Los Angeles College",
+    "level": "NJCAA/JUCO",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Ridgeway began his college career at East Los Angeles College (2015) and Pasadena City College (2016)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jericho Silvernail",
+  "program_id": "ncaa-30146",
+  "current_title": "Defensive Line Coach",
+  "bio_url": "https://athletics.apu.edu/sports/football/roster/coaches/jericho-silvernail/1965",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Louisiana State University",
+  "stints": [
+   {
+    "org": "Azusa Pacific University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Jericho Silvernail enters his first season at Azusa Pacific University as the Cougars' defensive line coach."
+   },
+   {
+    "org": "Long Beach City College",
+    "level": "NJCAA/JUCO",
+    "role": "Associate Head Coach / Special Teams Coordinator / Defensive Front Coordinator / Defensive Line & Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "where he held several leadership and coaching roles since arriving in 2018"
+   },
+   {
+    "org": "Cerritos High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he coached at Cerritos High School and Peninsula High School"
+   },
+   {
+    "org": "Peninsula High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he coached at Cerritos High School and Peninsula High School"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mark Pasquarella",
+  "program_id": "ncaa-30146",
+  "current_title": "Offensive Line Coach",
+  "bio_url": "https://athletics.apu.edu/sports/football/roster/coaches/mark-pasquarella/1959",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Azusa Pacific University",
+  "stints": [
+   {
+    "org": "Azusa Pacific University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Pasquarella joins the staff after a highly decorated 36-year career in public education"
+   },
+   {
+    "org": "Bonita High School",
+    "level": "high school",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "most recently serving as the Offensive Line Coach at Bonita High School"
+   },
+   {
+    "org": "Alta Loma High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "seven seasons as the Head Coach at Alta Loma High School"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Duane Russell",
+  "program_id": "ncaa-30146",
+  "current_title": "Offensive Line / Football Operations",
+  "bio_url": "https://athletics.apu.edu/sports/football/roster/coaches/duane-russell/1960",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Azusa Pacific University",
+  "stints": [
+   {
+    "org": "Azusa Pacific University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line / Director of Football Operations",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Russell brings an elite administrative background to the Director of Football Operations role"
+   },
+   {
+    "org": "Azusa Pacific University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 1993,
+    "end_year": 1995,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "having coached the offensive line in 1984 and from 1993 to 1995"
+   },
+   {
+    "org": "Azusa Pacific University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 1984,
+    "end_year": 1984,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "having coached the offensive line in 1984 and from 1993 to 1995"
+   },
+   {
+    "org": "Mark Keppel High School",
+    "level": "high school",
+    "role": "Head Varsity Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "a five-year stint as the Head Varsity Coach at Mark Keppel High School"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Isaiah Harris",
+  "program_id": "ncaa-30146",
+  "current_title": "Defensive Backs Coach",
+  "bio_url": "https://athletics.apu.edu/sports/football/roster/coaches/isaiah-harris/1966",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Azusa Pacific University",
+  "stints": [
+   {
+    "org": "Azusa Pacific University",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach (cornerbacks)",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Isaiah Harris enters the 2026 season as an assistant coach with the Azusa Pacific football program"
+   },
+   {
+    "org": "Azusa Pacific University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "track and field",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Harris also serves as a coach with the APU track and field program"
+   },
+   {
+    "org": "Azusa Pacific University",
+    "level": "NCAA D-III",
+    "role": "Student-Athlete",
+    "sport": "track and field",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He competed as a student-athlete for the Cougars' track and field program before transitioning into coaching."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Steve Zenner",
+  "program_id": "ncaa-30146",
+  "current_title": "Equipment / Specialists Coach",
+  "bio_url": "https://athletics.apu.edu/sports/football/roster/coaches/steve-zenner/1961",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Azusa Pacific University",
+    "level": "NCAA D-III",
+    "role": "Specialists Coach / Equipment Manager",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "joining the coaching staff to lead the Specialists"
+   },
+   {
+    "org": "Bonita High School",
+    "level": "high school",
+    "role": "Kicking / Specialists Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "After returning to the sidelines in 2020 at Bonita High School"
+   },
+   {
+    "org": "Sylmar High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 1990,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He spent a decade coaching at Sylmar from 1990 to 2000"
+   },
+   {
+    "org": "Los Angeles Pierce College",
+    "level": "NJCAA/JUCO",
+    "role": "Player (kicker)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Zenner's career began as a standout kicker at Sylmar High School and LA Pierce College"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

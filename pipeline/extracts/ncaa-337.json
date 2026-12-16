@@ -1,0 +1,219 @@
+[
+ {
+  "name": "Adam Gonzaga",
+  "program_id": "ncaa-337",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://prairiefire.knox.edu/sports/football/roster/coaches/adam-gonzaga/1201",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Knox College",
+    "level": "NCAA D-III",
+    "role": "Head Football Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Head Football Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Kalama Kaluhiokalani",
+  "program_id": "ncaa-337",
+  "current_title": "Assistant Football Coach - Linebackers and Special Teams Coordinator",
+  "bio_url": "https://prairiefire.knox.edu/sports/football/roster/coaches/kalama-kaluhiokalani/1202",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Knox College",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach - Linebackers and Special Teams Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach - Linebackers and Special Teams Coordinator"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ty Rogers",
+  "program_id": "ncaa-337",
+  "current_title": "Offensive Coordinator - Offensive Line",
+  "bio_url": "https://prairiefire.knox.edu/sports/football/roster/coaches/ty-rogers/1203",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Knox College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator - Offensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Offensive Coordinator - Offensive Line"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Peyton Doughty",
+  "program_id": "ncaa-337",
+  "current_title": "Assistant Football Coach - Running Backs",
+  "bio_url": "https://prairiefire.knox.edu/sports/football/roster/coaches/peyton-doughty/1204",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Eureka College",
+  "stints": [
+   {
+    "org": "Knox College",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Peyton Doughty enters his third season as the running backs coach for the Knox College."
+   },
+   {
+    "org": "Eureka College",
+    "level": "NCAA D-III",
+    "role": "Running Back (player)",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A running back for the Red Devils football team for five years, he ran for 306 yards"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jacob Verduin",
+  "program_id": "ncaa-337",
+  "current_title": "Assistant Football Coach - Quarterbacks",
+  "bio_url": "https://prairiefire.knox.edu/sports/football/roster/coaches/jacob-verduin-23/1205",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Knox College",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach - Quarterbacks",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach - Quarterbacks"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Eric Farbes",
+  "program_id": "ncaa-337",
+  "current_title": "Assistant Football Coach - Defensive Backs",
+  "bio_url": "https://prairiefire.knox.edu/sports/football/roster/coaches/eric-farbes/1206",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Southwestern College (Kansas)",
+  "stints": [
+   {
+    "org": "Knox College",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach - Defensive Backs",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Farbes, hired in February of 2025"
+   },
+   {
+    "org": "MidAmerica Nazarene University",
+    "level": "NAIA",
+    "role": "Cornerbacks",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent the 2024 season coaching the cornerbacks at MidAmerica Nazarene University in Olathe, Kansas"
+   },
+   {
+    "org": "Southwestern College",
+    "level": "NAIA",
+    "role": "Player (rostered)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "The Moundbuilders won two Kansas Collegiate Athletic Conference championships during his time on the roster."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jonathan Sarich",
+  "program_id": "ncaa-337",
+  "current_title": "Assistant Football Coach - Defensive Line",
+  "bio_url": "https://prairiefire.knox.edu/sports/football/roster/coaches/jonathan-sarich-24/1207",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Knox College",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach - Defensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach - Defensive Line"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "James Gunter",
+  "program_id": "ncaa-337",
+  "current_title": "Assistant Football Coach - Wide Receivers",
+  "bio_url": "https://prairiefire.knox.edu/sports/football/roster/coaches/james-gunter/1208",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Knox College",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach - Wide Receivers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach - Wide Receivers"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

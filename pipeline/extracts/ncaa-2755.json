@@ -1,0 +1,341 @@
+[
+ {
+  "name": "Paul Hansen",
+  "program_id": "ncaa-2755",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://www.sbubearcats.com/sports/football/roster/coaches/paul-hansen/1088",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Evangel University",
+  "stints": [
+   {
+    "org": "Southwest Baptist University",
+    "level": "NCAA D-II",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Paul Hansen enters his second season (2026-27) as the head coach"
+   },
+   {
+    "org": "MidAmerica Nazarene University",
+    "level": "NAIA",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Hansen joined Southwest Baptist after leading MidAmerica Nazarene University for five seasons"
+   },
+   {
+    "org": "Western New Mexico University",
+    "level": "NCAA D-II",
+    "role": "Assistant Head Coach, Offensive Coordinator and Recruiting Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "assistant head coach, offensive coordinator and recruiting coordinator at NCAA Division II Western New Mexico University"
+   },
+   {
+    "org": "Evangel University",
+    "level": "NAIA",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He was a four-year letterman and helped the Valor win two conference championships."
+   }
+  ],
+  "notes": "MNU years derived from five seasons ending before first SBU season (2025). Western New Mexico years not stated (coached 2019 LSC Freshman of the Year). Bio cites 20 years of coaching experience; other earlier stops not named. Program header says NCAA Division III; bios reference GLVC (NCAA D-II), so SBU level set to NCAA D-II."
+ },
+ {
+  "name": "Donavan Newman",
+  "program_id": "ncaa-2755",
+  "current_title": "Wide Receivers Coach",
+  "bio_url": "https://www.sbubearcats.com/sports/football/roster/coaches/donavan-newman/1089",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "North American University",
+  "stints": [
+   {
+    "org": "Southwest Baptist University",
+    "level": "NCAA D-II",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Donovan Newman is in his 1st season (2025-26) as the football Wide Receivers coach."
+   },
+   {
+    "org": "Millsaps College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach and Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "wide receivers coach and recruiting coordinator for Division III Millsaps College"
+   },
+   {
+    "org": "Houston Christian University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Quality Control Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he spent two seasons as an offensive quality control coach at Houston Christian University"
+   },
+   {
+    "org": "North American University",
+    "level": "unknown",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "During college he played quarterback and earned his Bachelor of Science in interdisciplinary studies from North American University"
+   }
+  ],
+  "notes": "Bio spells first name 'Donovan'. Millsaps (one season) and Houston Christian (two seasons) years derived backward from 2025 SBU start. Program header says NCAA Division III; bios reference GLVC (NCAA D-II), so SBU level set to NCAA D-II."
+ },
+ {
+  "name": "Ethan Smith",
+  "program_id": "ncaa-2755",
+  "current_title": "Defensive Coordinator/Defensive Backs",
+  "bio_url": "https://www.sbubearcats.com/sports/football/roster/coaches/ethan-smith/1090",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Southwest Baptist University",
+    "level": "NCAA D-II",
+    "role": "Special Teams Coordinator and Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ethan Smith is in his first season (2025-26) as the Special Teams Coordinator and Defensive Line Coach"
+   },
+   {
+    "org": "Rock Bridge High School",
+    "level": "high school",
+    "role": "Defensive coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He comes to the Bearcats after two seasons at Rock Bridge High School."
+   },
+   {
+    "org": "Alma mater (school not named)",
+    "level": "unknown",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he coached at his Alma Mater as a linebackers coach from 2019-2022"
+   }
+  ],
+  "notes": "Header title is Defensive Coordinator/Defensive Backs but bio text says Special Teams Coordinator and Defensive Line Coach (bio may be outdated). Bio says both 'two seasons' and 'three seasons' at Rock Bridge HS; years left null. Alma mater not named. Program header says NCAA Division III; bios reference GLVC (NCAA D-II), so SBU level set to NCAA D-II."
+ },
+ {
+  "name": "Kenny Thomason",
+  "program_id": "ncaa-2755",
+  "current_title": "Offensive Line Coach/Run Game Coordinator",
+  "bio_url": "https://www.sbubearcats.com/sports/football/roster/coaches/kenny-thomason/1091",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Southwest Baptist University",
+    "level": "NCAA D-II",
+    "role": "Offensive Line Coach/Run Game Coordinator/Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Kenny Thomason is in his 2nd season as the Offensive Line Coach/Run Game Coordinator/Recruiting Coordinator."
+   },
+   {
+    "org": "Missouri Baptist University",
+    "level": "NAIA",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "two years as the Offensive Line Coach at Missouri Baptist University"
+   },
+   {
+    "org": "McKendree University",
+    "level": "NCAA D-II",
+    "role": "Right Tackle",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He played in 45 games at right tackle from 2018-22"
+   }
+  ],
+  "notes": "SBU start derived assuming 2nd season is 2026 (bio has no explicit year); Missouri Baptist years derived as the two years before. Degree school not stated. Program header says NCAA Division III; bios reference GLVC (NCAA D-II), so SBU level set to NCAA D-II."
+ },
+ {
+  "name": "Ben Brummer",
+  "program_id": "ncaa-2755",
+  "current_title": "Defensive Line Coach",
+  "bio_url": "https://www.sbubearcats.com/sports/football/roster/coaches/ben-brummer/1100",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Southwest Baptist University",
+    "level": "NCAA D-II",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive Line Coach"
+   }
+  ],
+  "notes": "No bio text on page. Program header says NCAA Division III; bios reference GLVC (NCAA D-II), so SBU level set to NCAA D-II."
+ },
+ {
+  "name": "Imante Griffin",
+  "program_id": "ncaa-2755",
+  "current_title": "Assistant Football Coach/Linebackers",
+  "bio_url": "https://www.sbubearcats.com/sports/football/roster/coaches/imante-griffin/1112",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "MidAmerica Nazarene University",
+  "stints": [
+   {
+    "org": "Southwest Baptist University",
+    "level": "NCAA D-II",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Coach Griffin is entering his first season (2026-27) with the SBU football program leading the linebackers."
+   },
+   {
+    "org": "MidAmerica Nazarene University",
+    "level": "NAIA",
+    "role": "Assistant Coach (defense)",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "before joining Hansen's coaching staff from 2022-24"
+   },
+   {
+    "org": "MidAmerica Nazarene University",
+    "level": "NAIA",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "playing under him at MidAmerica Nazarene during the 2020 and 2021 seasons"
+   }
+  ],
+  "notes": "Attended Cardinal Ritter College Prep (St. Louis); HS playing not stated. Program header says NCAA Division III; bios reference GLVC (NCAA D-II), so SBU level set to NCAA D-II."
+ },
+ {
+  "name": "Collin Sutton",
+  "program_id": "ncaa-2755",
+  "current_title": "Football Graduate Assistant",
+  "bio_url": "https://www.sbubearcats.com/sports/football/roster/coaches/collin-sutton/1093",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Southwest Baptist University",
+    "level": "NCAA D-II",
+    "role": "Football Graduate Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Football Graduate Assistant"
+   }
+  ],
+  "notes": "No bio text on page. Program header says NCAA Division III; bios reference GLVC (NCAA D-II), so SBU level set to NCAA D-II."
+ },
+ {
+  "name": "Jacob Owen",
+  "program_id": "ncaa-2755",
+  "current_title": "Football Graduate Assistant",
+  "bio_url": "https://www.sbubearcats.com/sports/football/roster/coaches/jacob-owen/1094",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Southwest Baptist University",
+    "level": "NCAA D-II",
+    "role": "Football Graduate Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Football Graduate Assistant"
+   }
+  ],
+  "notes": "No bio text on page. Program header says NCAA Division III; bios reference GLVC (NCAA D-II), so SBU level set to NCAA D-II."
+ },
+ {
+  "name": "Austin Huls",
+  "program_id": "ncaa-2755",
+  "current_title": "Football Graduate Assistant",
+  "bio_url": "https://www.sbubearcats.com/sports/football/roster/coaches/austin-huls/1095",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Southwest Baptist University",
+    "level": "NCAA D-II",
+    "role": "Football Graduate Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Football Graduate Assistant"
+   }
+  ],
+  "notes": "No bio text on page. Program header says NCAA Division III; bios reference GLVC (NCAA D-II), so SBU level set to NCAA D-II."
+ }
+]

@@ -1,0 +1,807 @@
+[
+ {
+  "name": "Mike Cebrosky",
+  "program_id": "ncaa-336",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://kingscollegeathletics.com/sports/football/roster/coaches/mike-cebrosky/3249",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Delaware Valley University",
+  "stints": [
+   {
+    "org": "King's College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "announced the promotion of Mike Cebrosky to head coach for his first season at the helm in 2024"
+   },
+   {
+    "org": "King's College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Associate Head Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Associate Head Coach, King's College (2023-24)"
+   },
+   {
+    "org": "King's College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Coach, Defensive Coordinator/Linebackers, King's College (2014-24)"
+   },
+   {
+    "org": "King's College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Linebackers",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Coach, Linebackers, King's College (2010-14)"
+   },
+   {
+    "org": "Nazareth Area High School",
+    "level": "high school",
+    "role": "Assistant Coach (Offensive Line / Defensive Line)",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Coach, Offensive Lineman/Defensive Lineman, Nazareth Area High School (2007-10)"
+   },
+   {
+    "org": "Delaware Valley University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2008,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Was a four-year member of the Aggies football team, leading the program to MAC Championships in 2005 and 2008."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Casey Tosches",
+  "program_id": "ncaa-336",
+  "current_title": "Assistant Football Coach / Offensive Coordinator / Quarterbacks",
+  "bio_url": "https://kingscollegeathletics.com/sports/football/roster/coaches/casey-tosches/3254",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Susquehanna University",
+  "stints": [
+   {
+    "org": "King's College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Casey Tosches was named Offensive Coordinator in spring 2024 and also coaches the quarterbacks"
+   },
+   {
+    "org": "Marist University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Coordinator / Wide Receivers",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Offensive Coordinator, Wide Receivers (2023)"
+   },
+   {
+    "org": "Marist University",
+    "level": "NCAA D-I FCS",
+    "role": "Running Backs / Assistant Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Running Backs, Assistant Special Teams Coordinator (2022-23)"
+   },
+   {
+    "org": "Marist University",
+    "level": "NCAA D-I FCS",
+    "role": "Tight Ends / Assistant Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Tight Ends, Assistant Special Teams Coordinator (2018-22)"
+   },
+   {
+    "org": "Springfield College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Wide Receivers (2016)"
+   },
+   {
+    "org": "Springfield College",
+    "level": "NCAA D-III",
+    "role": "Fullbacks",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Fullbacks (2015)"
+   },
+   {
+    "org": "Princeton University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Quality Control / Wide Receivers",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Football Coach, Offensive Quality Control/Wide Receivers, Princeton University (2014)"
+   },
+   {
+    "org": "Susquehanna University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Three-year letter winner for the River Hawks football team."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mickey Rehring",
+  "program_id": "ncaa-336",
+  "current_title": "Assistant Football Coach / Defensive Coordinator / Safeties",
+  "bio_url": "https://kingscollegeathletics.com/sports/football/roster/coaches/mickey-rehring/3255",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Franklin & Marshall College",
+  "stints": [
+   {
+    "org": "King's College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Mickey Rehring was named Defensive Coordinator during their spring 2024 session and also coaches the linebackers"
+   },
+   {
+    "org": "State University of New York Maritime College",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Head Football Coach, SUNY Maritime College (2019-24)"
+   },
+   {
+    "org": "State University of New York Maritime College",
+    "level": "NCAA D-III",
+    "role": "Assistant Athletic Director for Recruitment and Development",
+    "sport": "athletics administration",
+    "start_year": 2019,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Athletic Director for Recruitment and Development, SUNY Maritime (2019-24)"
+   },
+   {
+    "org": "Johns Hopkins University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive Coordinator and Linebackers Coach (2013-18)"
+   },
+   {
+    "org": "Johns Hopkins University",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Special Teams Coordinator and Linebackers Coach (2012)"
+   },
+   {
+    "org": "Bowdoin College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Football Coach, Bowdoin College (2009-12)"
+   },
+   {
+    "org": "Franklin & Marshall College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Football Coach, Defensive Line Coach, Franklin & Marshall (2008-09)"
+   },
+   {
+    "org": "Franklin & Marshall College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line (four-year starter)",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2007,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Competed for the Diplomats from 2004-07 as a four-year starter on the defensive line."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ben Bakanas",
+  "program_id": "ncaa-336",
+  "current_title": "Assistant Football Coach / Director of Football Operations / Academic Coordinator / Run Game Coordinator / Offensive Line",
+  "bio_url": "https://kingscollegeathletics.com/sports/football/roster/coaches/ben-bakanas/3251",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "King's College (Pennsylvania)",
+  "stints": [
+   {
+    "org": "King's College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Run Game Coordinator / Offensive Line / Director of Football Operations",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Bakanas completed his seventh season on staff in 2025"
+   },
+   {
+    "org": "King's College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Volunteer Student Assistant",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "after serving as a volunteer assistant as a student in 2019"
+   },
+   {
+    "org": "King's College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2019,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Bakanas was a four-year contributor for the Monarchs on the offensive line from 2016-19"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Joe Gorton",
+  "program_id": "ncaa-336",
+  "current_title": "Assistant Football Coach / Co-Defensive Coordinator / Cornerbacks",
+  "bio_url": "https://kingscollegeathletics.com/sports/football/roster/coaches/joe-gorton/3250",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Wilkes University",
+  "stints": [
+   {
+    "org": "King's College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Co-Defensive Coordinator / Defensive Backs (Cornerbacks)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "his second as Co-Defensive Coordinator in 2025"
+   },
+   {
+    "org": "King's College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Joe Gorton completed his sixth season as defensive backs coach for King's College"
+   },
+   {
+    "org": "Scranton High School",
+    "level": "high school",
+    "role": "Assistant Coach / Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "at his alma mater, Scranton High School, from 2011-2012 and 2016-2019"
+   },
+   {
+    "org": "Pittston Area Senior High School",
+    "level": "high school",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Gorton was the Defensive Coordinator at Pittston Area Senior High School from January 2013 through March of 2016."
+   },
+   {
+    "org": "Scranton High School",
+    "level": "high school",
+    "role": "Assistant Coach / Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "at his alma mater, Scranton High School, from 2011-2012 and 2016-2019"
+   },
+   {
+    "org": "Wilkes University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Competed for the Colonels football team for four seasons, including the 2006 MAC title team."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mike Karycinski",
+  "program_id": "ncaa-336",
+  "current_title": "Assistant Football Coach / Special Teams Coordinator / Defensive Line",
+  "bio_url": "https://kingscollegeathletics.com/sports/football/roster/coaches/mike-karycinski/3258",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "King's College (Pennsylvania)",
+  "stints": [
+   {
+    "org": "King's College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Defensive Line / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Mike Karycinski joined the King's College football coaching staff ahead of the 2024 season"
+   },
+   {
+    "org": "King's College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Defensive Lineman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Four-year member of the Monarch football program as a defensive lineman."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Sean Lavine",
+  "program_id": "ncaa-336",
+  "current_title": "Assistant Football Coach / Co-Special Teams Coordinator / Tight Ends",
+  "bio_url": "https://kingscollegeathletics.com/sports/football/roster/coaches/sean-lavine/3261",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "King's College (Pennsylvania)",
+  "stints": [
+   {
+    "org": "King's College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Tight Ends / Co-Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "announced by Head Coach Mike Cebrosky as the tight ends coach in 2025"
+   },
+   {
+    "org": "King's College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Defensive Lineman",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Five-year member of the Monarchs as a defensive lineman"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Matt Blakemore",
+  "program_id": "ncaa-336",
+  "current_title": "Assistant Football Coach / Safeties",
+  "bio_url": "https://kingscollegeathletics.com/sports/football/roster/coaches/matt-blakemore/3285",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "King's College (Pennsylvania)",
+  "stints": [
+   {
+    "org": "King's College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Safeties",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "The King's College football program added Matthew Blakemore to its coaching staff ahead of the 2026 season"
+   },
+   {
+    "org": "King's College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Safety",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2025,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Blakemore joins the Monarchs' staff following a four-year playing career at King's."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Brennan Robinson",
+  "program_id": "ncaa-336",
+  "current_title": "Assistant Football Coach / Running Backs",
+  "bio_url": "https://kingscollegeathletics.com/sports/football/roster/coaches/brennan-robinson/3286",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "King's College (Pennsylvania)",
+  "stints": [
+   {
+    "org": "King's College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "The King's College football program added Brennan Robinson to its coaching staff ahead of the 2026 season"
+   },
+   {
+    "org": "King's College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Running Back",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2025,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "A two-time All-MAC First Team selection and 2021 MAC Rookie of the Year"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ethan Tallo",
+  "program_id": "ncaa-336",
+  "current_title": "Assistant Football Coach / Wide Receivers",
+  "bio_url": "https://kingscollegeathletics.com/sports/football/roster/coaches/ethan-tallo/3287",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "East Stroudsburg University",
+  "stints": [
+   {
+    "org": "King's College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "The King's College football program added Ethan Tallo to its coaching staff ahead of the 2026 season"
+   },
+   {
+    "org": "Old Forge Junior/Senior High School",
+    "level": "high school",
+    "role": "Part-time Volunteer Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Part-time Volunteer Coach at Old Forge Junior/Senior High School (2023-26)"
+   },
+   {
+    "org": "East Stroudsburg University of Pennsylvania",
+    "level": "NCAA D-II",
+    "role": "Tight End",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Played tight end for the East Stroudsburg University football program"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Brendan Mozeleski",
+  "program_id": "ncaa-336",
+  "current_title": "Assistant Football Coach / Defensive Assistant",
+  "bio_url": "https://kingscollegeathletics.com/sports/football/roster/coaches/brendan-mozeleski/3253",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "King's College (Pennsylvania)",
+  "stints": [
+   {
+    "org": "King's College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Defensive Assistant",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "returns to the sidelines for his fourth season in 2026"
+   },
+   {
+    "org": "King's College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Competed in football for King's as a linebacker (2018-22)."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Bill Brong",
+  "program_id": "ncaa-336",
+  "current_title": "Senior Consultant to the Head Coach and Staff",
+  "bio_url": "https://kingscollegeathletics.com/sports/football/roster/coaches/bill-brong/3252",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Mansfield University",
+  "stints": [
+   {
+    "org": "King's College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Senior Consultant to the Head Coach and Staff",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ahead of the 2025 campaign, Brong assumed the role of Senior Consultant to the Head Coach and Staff"
+   },
+   {
+    "org": "King's College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "back in 2021 to assist with the defensive line"
+   },
+   {
+    "org": "Lehigh Valley/McDonald's Senior All-Star Classic",
+    "level": "unknown",
+    "role": "Head Coach, Red Team",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Head Coach, Red Team, Lehigh Valley/McDonald's Senior All-Star Classic (2005)"
+   },
+   {
+    "org": "Lehigh Valley/McDonald's Senior All-Star Classic",
+    "level": "unknown",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Coach, Lehigh Valley/McDonald's Senior All-Star Classic (2002, 2004)"
+   },
+   {
+    "org": "Lehighton Area High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Head Coach, Lehighton Area High School (2001-07)"
+   },
+   {
+    "org": "King's College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Bill Brong returned to the King's program after a three-year hiatus"
+   },
+   {
+    "org": "Nazareth Area High School",
+    "level": "high school",
+    "role": "Assistant Coach / Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach, Defensive Coordinator, Nazareth Area High School"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tony Grandinetti",
+  "program_id": "ncaa-336",
+  "current_title": "Assistant Football Coach / Offensive Line Assistant",
+  "bio_url": "https://kingscollegeathletics.com/sports/football/roster/coaches/tony-grandinetti/3284",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Delaware Valley University",
+  "stints": [
+   {
+    "org": "King's College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Assistant",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "The King's College football program added Tony Grandinetti to its coaching staff ahead of the 2026 season"
+   },
+   {
+    "org": "Donovan Catholic High School",
+    "level": "high school",
+    "role": "Special Teams Coordinator / Offensive Line",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Special Teams Coordinator and Offensive Line Coach, Donovan Catholic High School (2025)"
+   },
+   {
+    "org": "The College of New Jersey",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Defensive Line",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Special Teams Coordinator and Defensive Line Coach, The College of New Jersey (2024)"
+   },
+   {
+    "org": "Montclair State University",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Safeties / Strength & Conditioning",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Special Teams Coordinator, Safeties Coach, and Strength & Conditioning Coach, Montclair State University (2022-23)"
+   },
+   {
+    "org": "Wall High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Head Football Coach at Wall High School (2017-21)"
+   },
+   {
+    "org": "Moorestown High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Wall High School, Moorestown High School, and Haddon Township High School"
+   },
+   {
+    "org": "Haddon Township High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Wall High School, Moorestown High School, and Haddon Township High School"
+   },
+   {
+    "org": "Delaware Valley University",
+    "level": "NCAA D-III",
+    "role": "Fullback / Long Snapper",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Fullback and long snapper for the Delaware Valley University football team"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

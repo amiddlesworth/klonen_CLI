@@ -1,0 +1,630 @@
+[
+ {
+  "name": "Bob Davies",
+  "program_id": "ncaa-268",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://hamlineathletics.com/sports/football/roster/coaches/bob-davies/1874",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Monmouth University",
+  "stints": [
+   {
+    "org": "Hamline University",
+    "level": "NCAA D-III",
+    "role": "Head Football Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Bob Davies was named Head Football Coach at Hamline University in December 2025."
+   },
+   {
+    "org": "Gustavus Adolphus College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Most recently at Gustavus Adolphus College, his offense increased scoring by more than a touchdown per game"
+   },
+   {
+    "org": "Carleton College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he helped Carleton College break 23 school records and guided the program to its first winning season in 13 years"
+   },
+   {
+    "org": "Princeton University",
+    "level": "NCAA D-I FCS",
+    "role": "Staff member",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "including a Princeton team that set the Ivy League\u2019s all-time passing record"
+   },
+   {
+    "org": "Marist University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He became one of the youngest offensive coordinators in Division I history during his time at Marist College."
+   },
+   {
+    "org": "Monmouth University",
+    "level": "NCAA D-I FCS",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "earned his bachelor\u2019s degree from Monmouth University in 2017, where he was a quarterback"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Michael Harris",
+  "program_id": "ncaa-268",
+  "current_title": "Assistant Football Coach / Offensive Coordinator",
+  "bio_url": "https://hamlineathletics.com/sports/football/roster/coaches/michael-harris/1875",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of California, Los Angeles",
+  "stints": [
+   {
+    "org": "Hamline University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "his first as the Pipers\u2019 offensive coordinator after being promoted ahead of the season"
+   },
+   {
+    "org": "Hamline University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Offensive Line",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Michael Harris enters his fifth season at Hamline University in 2026"
+   },
+   {
+    "org": "Minnesota Vikings",
+    "level": "pro/semi-pro",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "In 2015, Harris started all 16 games as the Vikings captured the NFC North title."
+   },
+   {
+    "org": "San Diego Chargers",
+    "level": "pro/semi-pro",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He was signed by the San Diego Chargers in 2012 before joining the Minnesota Vikings in 2014."
+   },
+   {
+    "org": "Macalester College",
+    "level": "NCAA D-III",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Harris began his collegiate coaching career at MIAC rival Macalester College, where he spent three seasons coaching the offensive line."
+   },
+   {
+    "org": "Hopkins High School",
+    "level": "high school",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he spent one season coaching the offensive line at Hopkins High School in Minnesota"
+   },
+   {
+    "org": "University of California, Los Angeles",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Harris was a three-year starter for the UCLA Bruins, finishing his collegiate career with 42 starts as an offensive lineman"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Dennis Lee",
+  "program_id": "ncaa-268",
+  "current_title": "Assistant Football Coach / Defensive Coordinator",
+  "bio_url": "https://hamlineathletics.com/sports/football/roster/coaches/dennis-lee/1876",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Hamline University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Dennis Lee joined the Hamline University football coaching staff as the defensive coordinator in 2026."
+   },
+   {
+    "org": "New York Jets",
+    "level": "pro/semi-pro",
+    "role": "Bill Walsh Diversity Coaching Fellow (special teams / defensive line)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2024, Lee was selected as a recipient of the Bill Walsh Diversity Coaching Fellowship with the New York Jets"
+   },
+   {
+    "org": "Unnamed high school",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "at the high school level in Minnesota, where he spent 10 seasons from 2005 to 2015"
+   },
+   {
+    "org": "Carleton College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he served as the defensive line coach and recruiting coordinator at Carleton College"
+   },
+   {
+    "org": "Abilene Christian University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Additional coaching stops include Abilene Christian University at the Division I FCS level."
+   },
+   {
+    "org": "University of Minnesota, Twin Cities",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Intern",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "His collegiate experience includes a stop as a defensive intern at the University of Minnesota"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jordan Hendy",
+  "program_id": "ncaa-268",
+  "current_title": "Assistant Football Coach / Defensive Backs Coach & Def Pass Game Coordinator",
+  "bio_url": "https://hamlineathletics.com/sports/football/roster/coaches/jordan-hendy/1877",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Hamline University",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs / Defensive Pass Game Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jordan Hendy joined the Hamline University football coaching staff in 2026 as an assistant coach"
+   },
+   {
+    "org": "Pittsburg State University",
+    "level": "NCAA D-II",
+    "role": "Cornerbacks",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he coached cornerbacks in 2024 and safeties in 2023"
+   },
+   {
+    "org": "Pittsburg State University",
+    "level": "NCAA D-II",
+    "role": "Safeties",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he coached cornerbacks in 2024 and safeties in 2023"
+   },
+   {
+    "org": "Pittsburg State University",
+    "level": "NCAA D-II",
+    "role": "Offensive Graduate Assistant (offensive line)",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "following a season as an offensive graduate assistant in 2022 where he assisted with the offensive line"
+   },
+   {
+    "org": "Pittsburg State University",
+    "level": "NCAA D-II",
+    "role": "Cornerback (graduate transfer)",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "he earned third-team All-MIAA honors at cornerback as a graduate transfer at Pittsburg State in 2021"
+   },
+   {
+    "org": "University of Toledo",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Back",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2020,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Hendy began his collegiate playing career at the University of Toledo, where he competed from 2018 to 2020"
+   },
+   {
+    "org": "College of San Mateo",
+    "level": "NJCAA/JUCO",
+    "role": "Defensive Back",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Hendy spent two seasons at San Mateo"
+   },
+   {
+    "org": "University of Minnesota, Twin Cities",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Analyst",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Hendy also spent one season at the University of Minnesota as an offensive analyst."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Terry Newsome",
+  "program_id": "ncaa-268",
+  "current_title": "Assistant Football Coach / Wide Receivers",
+  "bio_url": "https://hamlineathletics.com/sports/football/roster/coaches/terry-newsome/1878",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Mary",
+  "stints": [
+   {
+    "org": "Hamline University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Wide Receivers",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Terry Newsome will embark on his second season as Hamline assistant football coach in 2024."
+   },
+   {
+    "org": "Cretin-Derham Hall High School",
+    "level": "high school",
+    "role": "Wide Receivers / Defensive Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He followed that with a stint as wide receivers and defensive backs coach at Cretin Derham Hall."
+   },
+   {
+    "org": "Rochester Community and Technical College",
+    "level": "NJCAA/JUCO",
+    "role": "Defensive Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he began coaching defensive backs at Rochester Community and Technical College"
+   },
+   {
+    "org": "University of Mary",
+    "level": "NCAA D-II",
+    "role": "Wide Receiver / Kick Returner",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "played wide receiver at the University of Mary (NCAA Division II)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Matthew Wood",
+  "program_id": "ncaa-268",
+  "current_title": "Assistant Football Coach / Linebackers Coach",
+  "bio_url": "https://hamlineathletics.com/sports/football/roster/coaches/matthew-wood/1886",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Wisconsin-River Falls",
+  "stints": [
+   {
+    "org": "Hamline University",
+    "level": "NCAA D-III",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Matthew Wood enters the 2026 season beginning his second stint at Hamline University"
+   },
+   {
+    "org": "St. Olaf College",
+    "level": "NCAA D-III",
+    "role": "Linebackers / Defensive Run Game Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Wood spent the 2024 and 2025 seasons on the St. Olaf coaching staff"
+   },
+   {
+    "org": "Hamline University",
+    "level": "NCAA D-III",
+    "role": "Co-Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "before being promoted to co-defensive coordinator in 2023"
+   },
+   {
+    "org": "Hamline University",
+    "level": "NCAA D-III",
+    "role": "Linebackers / Nickels",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Wood previously coached at Hamline University from 2020\u20132022, serving as the linebackers and nickels coach"
+   },
+   {
+    "org": "Spring Lake Park High School",
+    "level": "high school",
+    "role": "Outside Linebackers / Safeties",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Wood served as the outside linebackers and safeties coach at Spring Lake Park High School"
+   },
+   {
+    "org": "United South Central High School",
+    "level": "high school",
+    "role": "Junior High Head Coach / Defensive Backs",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as junior high head coach while also coaching the defensive backs during the 2014 and 2015 seasons"
+   },
+   {
+    "org": "University of Wisconsin-River Falls",
+    "level": "NCAA D-III",
+    "role": "Defensive Back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A former defensive back at the University of Wisconsin\u2013River Falls"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Cade Johnson",
+  "program_id": "ncaa-268",
+  "current_title": "Assistant Football Coach / Secondary Coach",
+  "bio_url": "https://hamlineathletics.com/sports/football/roster/coaches/cade-johnson/1879",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Hamline University",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach / Secondary Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach / Secondary Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Isaac Mouacheupao",
+  "program_id": "ncaa-268",
+  "current_title": "Assistant Football Coach / Tight Ends Coach",
+  "bio_url": "https://hamlineathletics.com/sports/football/roster/coaches/isaac-mouacheupao/1880",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Hamline University",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach / Tight Ends Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach / Tight Ends Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ellie Biggins",
+  "program_id": "ncaa-268",
+  "current_title": "Assistant Football Coach / Offensive Line",
+  "bio_url": "https://hamlineathletics.com/sports/football/roster/coaches/ellie-biggins/1881",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Hamline University",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach / Offensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach / Offensive Line"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Durham Welch",
+  "program_id": "ncaa-268",
+  "current_title": "Assistant Football Coach / Co-Special Teams Coordinator, Kickers and Punters",
+  "bio_url": "https://hamlineathletics.com/sports/football/roster/coaches/durham-welch/1882",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Hamline University",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach / Co-Special Teams Coordinator, Kickers and Punters",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach / Co-Special Teams Coordinator, Kickers and Punters"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Dan Spriggs",
+  "program_id": "ncaa-268",
+  "current_title": "Assistant Football Coach",
+  "bio_url": "https://hamlineathletics.com/sports/football/roster/coaches/dan-spriggs/1885",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Hamline University",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Steve Abundis",
+  "program_id": "ncaa-268",
+  "current_title": "Assistant Football Coach",
+  "bio_url": "https://hamlineathletics.com/sports/football/roster/coaches/steve-abundis/1884",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Hamline University",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

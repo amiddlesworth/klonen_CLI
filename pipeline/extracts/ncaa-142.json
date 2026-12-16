@@ -1,0 +1,558 @@
+[
+ {
+  "name": "Kyle Sweeney",
+  "program_id": "ncaa-142",
+  "current_title": "Head Coach",
+  "bio_url": "https://cmsathletics.org/sports/football/roster/coaches/kyle-sweeney/550",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Occidental College",
+  "stints": [
+   {
+    "org": "Claremont McKenna-Harvey Mudd-Scripps Colleges",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Kyle Sweeney was named the head coach of the CMS football program in 2011"
+   },
+   {
+    "org": "University of Chicago",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "two years as the defensive coordinator at the University of Chicago in 2009 and 2010"
+   },
+   {
+    "org": "MacMurray College",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Sweeney was the head coach at MacMurray College in Jacksonville, Illinois for the 2007 and 2008 seasons."
+   },
+   {
+    "org": "Endicott College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Coach Sweeney served as the defensive coordinator at Endicott College in Beverly, Massachusetts for four seasons"
+   },
+   {
+    "org": "Occidental College",
+    "level": "NCAA D-III",
+    "role": "Recruiter",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he worked as a recruiter at his alma mater, Occidental College, during the spring of 2002"
+   },
+   {
+    "org": "Occidental College",
+    "level": "NCAA D-III",
+    "role": "Strong Safety / Wide Receiver",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "As an undergraduate, Coach Sweeney was a four-year starter at strong safety for Occidental College."
+   },
+   {
+    "org": "Occidental College",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He was also a four-year starter on the baseball team at Occidental."
+   },
+   {
+    "org": "Illinois Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Coach Sweeney\u2019s first coaching stop was as the defensive back coach at Illinois Wesleyan University"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Marvin Sanders",
+  "program_id": "ncaa-142",
+  "current_title": "Defensive Coordinator / Defensive Backs",
+  "bio_url": "https://cmsathletics.org/sports/football/roster/coaches/marvin-sanders/551",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Nebraska-Lincoln",
+  "stints": [
+   {
+    "org": "Claremont McKenna-Harvey Mudd-Scripps Colleges",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Defensive Backs",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In his first season with the Stags in 2021, Sanders helped the program to a 7-3 record"
+   },
+   {
+    "org": "Dallas Renegades",
+    "level": "pro/semi-pro",
+    "role": "Defensive Backs Coach (XFL)",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "most recently as the defensive backs coach with the Dallas Renegades of the XFL from 2019-20"
+   },
+   {
+    "org": "Coastal Carolina University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "returning to the college game that December as the defensive coordinator at Coastal Carolina"
+   },
+   {
+    "org": "Los Angeles Rams",
+    "level": "pro/semi-pro",
+    "role": "Defensive Intern",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He served a defensive internship with the Los Angeles Rams in the fall of 2017"
+   },
+   {
+    "org": "Loyola High School (Los Angeles)",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "to become the head coach at Loyola High School in Los Angeles from 2013-17"
+   },
+   {
+    "org": "University of Southern California",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "After spending one season at USC under Head Coach Lane Kiffin in 2012"
+   },
+   {
+    "org": "University of Nebraska-Lincoln",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Head Coach",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Sanders returned to Nebraska again under Head Coach Bo Pelini as the assistant head coach from 2008-10"
+   },
+   {
+    "org": "University of North Carolina, Chapel Hill",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "earning the defensive coordinator position at North Carolina, where he coached from 2004-06"
+   },
+   {
+    "org": "University of Nebraska-Lincoln",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Sanders returned to his alma mater to coach defensive backs in 2003 at Nebraska under head coach Frank Solich"
+   },
+   {
+    "org": "Colorado State University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "After two years at Colorado State, where he helped the Rams to a Mountain West title"
+   },
+   {
+    "org": "New Mexico State University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "before joining his first FBS staff at New Mexico State in 2000"
+   },
+   {
+    "org": "University of Nebraska at Omaha",
+    "level": "NCAA D-I",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He then spent two years at Minnesota-Morris and five years at Nebraska-Omaha"
+   },
+   {
+    "org": "University of Minnesota, Morris",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 1993,
+    "end_year": 1994,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He then spent two years at Minnesota-Morris and five years at Nebraska-Omaha"
+   },
+   {
+    "org": "Nebraska Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 1992,
+    "end_year": 1992,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "began his coaching career right in Lincoln as a defensive backs coach at Nebraska Wesleyan from 1992-93"
+   },
+   {
+    "org": "University of Nebraska-Lincoln",
+    "level": "NCAA D-I FBS",
+    "role": "Safety",
+    "sport": "football",
+    "start_year": 1985,
+    "end_year": 1990,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "As a member of the Nebraska football team from 1985-90"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tim Sternfeld",
+  "program_id": "ncaa-142",
+  "current_title": "Offensive Coordinator / Quarterbacks",
+  "bio_url": "https://cmsathletics.org/sports/football/roster/coaches/tim-sternfeld/555",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Stevenson University",
+  "stints": [
+   {
+    "org": "Claremont McKenna-Harvey Mudd-Scripps Colleges",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Tim Sternfeld enters his third season as an assistant coach with the Claremont-Mudd-Scripps football team in 2026."
+   },
+   {
+    "org": "William Paterson University of New Jersey",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Sternfeld served as the offensive coordinator at William Paterson University in New Jersey"
+   },
+   {
+    "org": "Stevenson University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Sternfeld previously served as an assistant coach for two different stints at Stevenson University, his alma mater"
+   },
+   {
+    "org": "Johns Hopkins University",
+    "level": "NCAA D-III",
+    "role": "Recruiting Coordinator / Offensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "with a one-year stint as the recruiting coordinator and offensive line coach at Johns Hopkins in between"
+   },
+   {
+    "org": "Stevenson University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "two different stints at Stevenson University, his alma mater, with a one-year stint as the recruiting coordinator"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jordan Mynatt",
+  "program_id": "ncaa-142",
+  "current_title": "Linebackers",
+  "bio_url": "https://cmsathletics.org/sports/football/roster/coaches/jordan-mynatt/554",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Towson University",
+  "stints": [
+   {
+    "org": "Claremont McKenna-Harvey Mudd-Scripps Colleges",
+    "level": "NCAA D-III",
+    "role": "Linebackers",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Jordan Mynatt enters his third season as an assistant coach with the Claremont-Mudd-Scripps football team in 2026"
+   },
+   {
+    "org": "St. Frances Academy",
+    "level": "high school",
+    "role": "Outside Linebackers / Special Teams",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Mynatt most recently coached at the scholastic level at St. Frances Academy in Baltimore"
+   },
+   {
+    "org": "Towson University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Quality Control Assistant",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "where he was a defensive quality control assistant from 2022-23"
+   },
+   {
+    "org": "Wilde Lake High School",
+    "level": "high school",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2017-21, Mynatt served as the defensive coordinator at Wilde Lake High School in Columbia, Maryland"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Sam Meinhard",
+  "program_id": "ncaa-142",
+  "current_title": "Defensive Line",
+  "bio_url": "https://cmsathletics.org/sports/football/roster/coaches/sam-meinhard/556",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Lewis & Clark College",
+  "stints": [
+   {
+    "org": "Claremont McKenna-Harvey Mudd-Scripps Colleges",
+    "level": "NCAA D-III",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Sam Meinhard enters his second season as a member of the CMS football coaching staff in 2026"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Strength and Conditioning Intern",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Meinhard served as a strength and conditioning intern at Georgia Tech from January-May of 2023"
+   },
+   {
+    "org": "Lewis & Clark College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Meinhard most recently served as the defensive line coach at Lewis & Clark College in Oregon for two seasons"
+   },
+   {
+    "org": "Lewis & Clark College",
+    "level": "NCAA D-III",
+    "role": "Player (team captain)",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He then transferred to Lewis & Clark, where he was selected to an eight-player leadership committee"
+   },
+   {
+    "org": "Occidental College",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2020,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "beginning his collegiate playing career at Occidental from 2018-20"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tarquin Stephenson",
+  "program_id": "ncaa-142",
+  "current_title": "Offensive Line",
+  "bio_url": "https://cmsathletics.org/sports/football/roster/coaches/tarquin-stephenson/558",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Hertfordshire",
+  "stints": [
+   {
+    "org": "Claremont McKenna-Harvey Mudd-Scripps Colleges",
+    "level": "NCAA D-III",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Tarquin Stephenson enters his first season as an assistant coach with the Claremont-Mudd-Scripps football team in 2026"
+   },
+   {
+    "org": "Mission Viejo High School",
+    "level": "high school",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Stephenson has most recently worked as an offensive line coach at Mission Viejo High School"
+   },
+   {
+    "org": "Dana Hills High School",
+    "level": "high school",
+    "role": "Offensive Line Coach / Run Game Coordinator",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Stephenson also held coaching positions at Dana Hills High School (2019-21)"
+   },
+   {
+    "org": "Laguna Beach High School",
+    "level": "high school",
+    "role": "Offensive Line Coach / Run Game Coordinator",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Laguna Beach High School (2013-19), serving an offensive line coach and run game coordinator at both places"
+   },
+   {
+    "org": "Colchester Gladiators",
+    "level": "unknown",
+    "role": "Assistant Head Coach / Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as an assistant head coach and offensive coordinator for the Colchester Gladiators in England from 2007-13"
+   },
+   {
+    "org": "University of Essex Blades",
+    "level": "unknown",
+    "role": "Assistant Head Coach / Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He also held a similar role for the University of Essex Blades from 2006-11"
+   },
+   {
+    "org": "Great Britain Bulldogs",
+    "level": "unknown",
+    "role": "Offensive and Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "was an offensive and defensive line coach for the Great Britain Bulldogs"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

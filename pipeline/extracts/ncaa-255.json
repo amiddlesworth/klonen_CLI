@@ -1,0 +1,4246 @@
+[
+ {
+  "name": "Brent Key",
+  "program_id": "ncaa-255",
+  "current_title": "Head Coach",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/brent-key",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Georgia Tech, 2001",
+  "stints": [
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 2000,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "1996-2000 Georgia Tech Offensive Line"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2001-02 Georgia Tech Graduate Assistant"
+   },
+   {
+    "org": "Western Carolina University",
+    "level": "NCAA D-I FCS",
+    "role": "Tight Ends/Running Backs",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2004 Western Carolina Tight Ends/Running Backs"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2005 UCF Graduate Assistant"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Tight Ends",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2006 UCF Tight Ends"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Tight Ends/Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2007 UCF Tight Ends/Recruiting Coordinator"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Tight Ends/Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2008 UCF Tight Ends/Special Teams Coordinator"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2009 UCF Offensive Line"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line/Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2010-11 UCF Offensive Line/Recruiting Coordinator"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Head Coach/Offensive Line/Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2012-13 UCF Assistant Head Coach/Offensive Line/Recruiting Coordinator"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Head Coach/Offensive Coordinator/Offensive Line/Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2014 UCF Assistant Head Coach/Offensive Coordinator/Offensive Line/Recruiting Coordinator"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Head Coach/Offensive Coordinator/Running Backs",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2015 UCF Assistant Head Coach/Offensive Coordinator/Running Backs"
+   },
+   {
+    "org": "University of Alabama",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016-18 Alabama Offensive Line"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Head Coach/Run Game Coordinator/Offensive Line",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2019-22 Georgia Tech Assistant Head Coach/Run Game Coordinator/Offensive Line"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Interim Head Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022 Georgia Tech Interim Head Coach"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023- Georgia Tech Head Coach"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Narrative says four-year starter 1997-2000; table lists playing years 1996-2000."
+ },
+ {
+  "name": "Cris Reisert",
+  "program_id": "ncaa-255",
+  "current_title": "Offensive Coordinator",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/cris-reisert",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Ohio Dominican, 2009",
+  "stints": [
+   {
+    "org": "Archbishop Moeller High School",
+    "level": "high school",
+    "role": "quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Archbishop Moeller H.S. in Cincinnati, where he played quarterback"
+   },
+   {
+    "org": "Ohio Dominican University",
+    "level": "NAIA",
+    "role": "quarterback",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2008,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2005-08 Ohio Dominican (QB)"
+   },
+   {
+    "org": "Ohio Dominican University",
+    "level": "unknown",
+    "role": "Graduate assistant",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2009 Ohio Dominican Graduate assistant"
+   },
+   {
+    "org": "Ohio Dominican University",
+    "level": "NCAA D-II",
+    "role": "Quarterbacks",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2010 Ohio Dominican Quarterbacks"
+   },
+   {
+    "org": "Ohio Dominican University",
+    "level": "NCAA D-II",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2011-12 Ohio Dominican Wide Receivers"
+   },
+   {
+    "org": "Ball State University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate assistant",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2013 Ball State Graduate assistant"
+   },
+   {
+    "org": "Elon University",
+    "level": "NCAA D-I FCS",
+    "role": "Tight ends",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2014-16 Elon Tight ends"
+   },
+   {
+    "org": "Ohio Dominican University",
+    "level": "NCAA D-II",
+    "role": "Offensive coordinator/quarterbacks",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017-18 Ohio Dominican Offensive coordinator/quarterbacks"
+   },
+   {
+    "org": "Tiffin University",
+    "level": "NCAA D-II",
+    "role": "Head coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2019-23 Tiffin Head coach"
+   },
+   {
+    "org": "Gardner-Webb University",
+    "level": "NCAA D-I FCS",
+    "role": "Head coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024-25 Gardner-Webb Head coach"
+   },
+   {
+    "org": "University of Toledo",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive coordinator/quarterbacks",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": 2026,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2026 Toledo Offensive coordinator/quarterbacks"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive coordinator",
+    "sport": "football",
+    "start_year": 2027,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2027 Georgia Tech Offensive coordinator"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Ohio Dominican level during 2009 transition left unknown; he was an NAIA all-American as a player."
+ },
+ {
+  "name": "Jordon Hankins",
+  "program_id": "ncaa-255",
+  "current_title": "Defensive Coordinator",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/jordon-hankins",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "UT Martin, 2005",
+  "stints": [
+   {
+    "org": "Lewis County High School",
+    "level": "high school",
+    "role": "player (football and baseball)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 1998,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "all-state honoree in both football and baseball at Lewis County H.S."
+   },
+   {
+    "org": "University of Tennessee at Martin",
+    "level": "NCAA D-I FCS",
+    "role": "linebacker",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2003,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2001-03 UT Martin (LB)"
+   },
+   {
+    "org": "Riverdale High School (Murfreesboro, Tenn.)",
+    "level": "high school",
+    "role": "Assistant coach, head strength and conditioning coach",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2006-09 Riverdale (Tenn.) H.S. Assistant coach, head strength and conditioning coach"
+   },
+   {
+    "org": "University of Tennessee at Martin",
+    "level": "NCAA D-I FCS",
+    "role": "Running backs, strength and conditioning",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2010-12 UT Martin Running backs, strength and conditioning"
+   },
+   {
+    "org": "University of Tennessee at Martin",
+    "level": "NCAA D-I FCS",
+    "role": "Linebackers, strength and conditioning",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2013-14 UT Martin Linebackers, strength and conditioning"
+   },
+   {
+    "org": "University of Tennessee at Martin",
+    "level": "NCAA D-I FCS",
+    "role": "Linebackers, special teams coordinator",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2015 UT Martin Linebackers, special teams coordinator"
+   },
+   {
+    "org": "University of Tennessee at Martin",
+    "level": "NCAA D-I FCS",
+    "role": "Linebackers",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016 UT Martin Linebackers"
+   },
+   {
+    "org": "University of Tennessee at Martin",
+    "level": "NCAA D-I FCS",
+    "role": "Associate head coach, defensive coordinator, linebackers",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017-19 UT Martin Associate head coach, defensive coordinator, linebackers"
+   },
+   {
+    "org": "Marshall University",
+    "level": "NCAA D-I FBS",
+    "role": "Linebackers, special teams coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2020 Marshall Linebackers, special teams coordinator"
+   },
+   {
+    "org": "University of Memphis",
+    "level": "NCAA D-I FBS",
+    "role": "Linebackers, assistant special teams coordinator",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2021-23 Memphis Linebackers, assistant special teams coordinator"
+   },
+   {
+    "org": "University of Memphis",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive coordinator, linebackers",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024-25 Memphis Defensive coordinator, linebackers"
+   },
+   {
+    "org": "East Carolina University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive coordinator, linebackers",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": 2026,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2026 East Carolina Defensive coordinator, linebackers"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive coordinator",
+    "sport": "football",
+    "start_year": 2027,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2027 Georgia Tech Defensive coordinator"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Lewis County HS end year 1998 is his senior year (Mr. Football finalist)."
+ },
+ {
+  "name": "Tim Salem",
+  "program_id": "ncaa-255",
+  "current_title": "Special Teams Coordinator",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/tim-salem",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Arizona State, 1985",
+  "stints": [
+   {
+    "org": "University of Minnesota",
+    "level": "NCAA D-I FBS",
+    "role": "quarterback",
+    "sport": "football",
+    "start_year": 1980,
+    "end_year": 1982,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "1980-82 Minnesota (QB)"
+   },
+   {
+    "org": "Arizona State University",
+    "level": "NCAA D-I FBS",
+    "role": "quarterback",
+    "sport": "football",
+    "start_year": 1983,
+    "end_year": 1984,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "1983-84 Arizona State (QB)"
+   },
+   {
+    "org": "Arizona State University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate assistant (WRs)",
+    "sport": "football",
+    "start_year": 1985,
+    "end_year": 1986,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1985-86 Arizona State Graduate assistant (WRs)"
+   },
+   {
+    "org": "Phoenix College",
+    "level": "NJCAA/JUCO",
+    "role": "Offensive coordinator/QBs",
+    "sport": "football",
+    "start_year": 1987,
+    "end_year": 1988,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1987-88 Phoenix College Offensive coordinator/QBs"
+   },
+   {
+    "org": "Colorado State University",
+    "level": "NCAA D-I FBS",
+    "role": "Running backs/special teams",
+    "sport": "football",
+    "start_year": 1989,
+    "end_year": 1990,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1989-90 Colorado State Running backs/special teams"
+   },
+   {
+    "org": "Purdue University",
+    "level": "NCAA D-I FBS",
+    "role": "Quarterbacks",
+    "sport": "football",
+    "start_year": 1991,
+    "end_year": 1993,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1991-93 Purdue Quarterbacks"
+   },
+   {
+    "org": "Purdue University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive coordinator",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1996,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1994-96 Purdue Offensive coordinator"
+   },
+   {
+    "org": "The Ohio State University",
+    "level": "NCAA D-I FBS",
+    "role": "Quarterbacks",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1997-99 Ohio State Quarterbacks"
+   },
+   {
+    "org": "The Ohio State University",
+    "level": "NCAA D-I FBS",
+    "role": "Quarterbacks/wide receivers",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2000 Ohio State Quarterbacks/wide receivers"
+   },
+   {
+    "org": "Eastern Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive coordinator/QBs",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2003 Eastern Michigan Offensive coordinator/QBs"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive coordinator/QBs",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2004 UCF Offensive coordinator/QBs"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive coordinator/TEs",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2005 UCF Offensive coordinator/TEs"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive coordinator/WRs",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2006 UCF Offensive coordinator/WRs"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive coordinator/RBs",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2007-08 UCF Offensive coordinator/RBs"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Special teams coordinator/TEs",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2009-11 UCF Special teams coordinator/TEs"
+   },
+   {
+    "org": "University of Illinois",
+    "level": "NCAA D-I FBS",
+    "role": "Special teams coordinator",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2012-13 Illinois Special teams coordinator"
+   },
+   {
+    "org": "University of Pittsburgh",
+    "level": "NCAA D-I FBS",
+    "role": "Tight ends",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2015-23 Pitt Tight ends"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Senior advisor to head coach (defense/special teams)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024 Georgia Tech Senior advisor to head coach (defense/special teams)"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Special teams coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2025- Georgia Tech Special teams coordinator"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Illinois rows 2012-13 and 2014 merged (narrative: special teams/running backs 2012-14)."
+ },
+ {
+  "name": "Jess Simpson",
+  "program_id": "ncaa-255",
+  "current_title": "Assistant Head Coach/Defensive Line",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/jess-simpson",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Auburn, 1993",
+  "stints": [
+   {
+    "org": "Auburn University",
+    "level": "NCAA D-I FBS",
+    "role": "tight end",
+    "sport": "football",
+    "start_year": 1989,
+    "end_year": 1991,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "1989-91 Auburn (TE)"
+   },
+   {
+    "org": "Auburn University",
+    "level": "NCAA D-I FBS",
+    "role": "Student assistant",
+    "sport": "football",
+    "start_year": 1992,
+    "end_year": 1993,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1992-93 Auburn Student assistant"
+   },
+   {
+    "org": "Marietta High School (Ga.)",
+    "level": "high school",
+    "role": "Assistant coach",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1994,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1994 Marietta (Ga.) H.S. Assistant coach"
+   },
+   {
+    "org": "Buford High School (Ga.)",
+    "level": "high school",
+    "role": "Offensive coordinator",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1996,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1995-96 Buford (Ga.) H.S. Offensive coordinator"
+   },
+   {
+    "org": "East Paulding High School (Ga.)",
+    "level": "high school",
+    "role": "Head coach",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1997 East Paulding (Ga.) H.S. Head coach"
+   },
+   {
+    "org": "Buford High School (Ga.)",
+    "level": "high school",
+    "role": "Offensive coordinator/strength and speed coordinator",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 1998,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1998 Buford H.S. Offensive coordinator/strength and speed coordinator"
+   },
+   {
+    "org": "Buford High School (Ga.)",
+    "level": "high school",
+    "role": "Defensive coordinator/strength and speed coordinator",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1999-2004 Buford H.S. Defensive coordinator/strength and speed coordinator"
+   },
+   {
+    "org": "Buford High School (Ga.)",
+    "level": "high school",
+    "role": "Head coach",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2005-16 Buford H.S. Head coach"
+   },
+   {
+    "org": "Atlanta Falcons",
+    "level": "pro/semi-pro",
+    "role": "Defensive assistant",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017 Atlanta Falcons Defensive assistant"
+   },
+   {
+    "org": "University of Miami",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant head coach/defensive line",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018 Miami (Fla.) Assistant head coach/defensive line"
+   },
+   {
+    "org": "Atlanta Falcons",
+    "level": "pro/semi-pro",
+    "role": "Defensive line",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2019-20 Atlanta Falcons Defensive line"
+   },
+   {
+    "org": "University of Miami",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant head coach/defensive line",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2021 Miami (Fla.) Assistant head coach/defensive line"
+   },
+   {
+    "org": "Duke University",
+    "level": "NCAA D-I FBS",
+    "role": "Co-defensive coordinator/defensive line",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022 Duke Co-defensive coordinator/defensive line"
+   },
+   {
+    "org": "Duke University",
+    "level": "NCAA D-I FBS",
+    "role": "Associate head coach/defensive line",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023 Duke Associate head coach/defensive line"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive line",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024-25 Georgia Tech Defensive line"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant head coach/defensive line",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2026- Georgia Tech Assistant head coach/defensive line"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program."
+ },
+ {
+  "name": "Jimmy Smith",
+  "program_id": "ncaa-255",
+  "current_title": "Running Backs",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/jimmy-smith",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Fayetteville State, 2002",
+  "stints": [
+   {
+    "org": "Tennessee State University",
+    "level": "NCAA D-I FCS",
+    "role": "quarterback",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 1999,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "1998-99 Tennessee State (QB)"
+   },
+   {
+    "org": "Darlington High School (S.C.)",
+    "level": "high school",
+    "role": "Offensive coordinator/quarterbacks",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2005 Darlington (S.C.) H.S. Offensive coordinator/quarterbacks"
+   },
+   {
+    "org": "Cedar Grove High School (Ga.)",
+    "level": "high school",
+    "role": "Receivers and defensive backs",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2007-09 Cedar Grove (Ga.) H.S. Receivers and defensive backs"
+   },
+   {
+    "org": "Cedar Grove High School (Ga.)",
+    "level": "high school",
+    "role": "Offensive coordinator",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2010-12 Cedar Grove (Ga.) H.S. Offensive coordinator"
+   },
+   {
+    "org": "Cedar Grove High School (Ga.)",
+    "level": "high school",
+    "role": "Head coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2013-18 Cedar Grove (Ga.) H.S. Head coach"
+   },
+   {
+    "org": "Cedar Grove High School (Ga.)",
+    "level": "high school",
+    "role": "track and field head coach",
+    "sport": "track and field",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "in addition to serving as athletics director and track and field head coach"
+   },
+   {
+    "org": "Georgia State University",
+    "level": "NCAA D-I FBS",
+    "role": "Running backs",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2019 Georgia State Running backs"
+   },
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Running backs",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2020-22 Arkansas Running backs"
+   },
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant head coach/running backs",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023 Arkansas Assistant head coach/running backs"
+   },
+   {
+    "org": "Texas Christian University",
+    "level": "NCAA D-I FBS",
+    "role": "Running backs",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024-25 TCU Running backs"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Running backs coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "returned to Atlanta in 2026 as Georgia Tech’s running backs coach"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Also served as Cedar Grove athletics director (administrative)."
+ },
+ {
+  "name": "Nathan Brock",
+  "program_id": "ncaa-255",
+  "current_title": "Tight Ends",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/nathan-brock",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Ohio State, 2020",
+  "stints": [
+   {
+    "org": "Olentangy Liberty High School",
+    "level": "high school",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "graduated from Olentangy Liberty H.S., where he played football for four years"
+   },
+   {
+    "org": "The Ohio State University",
+    "level": "NCAA D-I FBS",
+    "role": "offensive lineman",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2020,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2016-20 Ohio State (OL)"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate assistant (OL)",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2021-22 Georgia Tech Graduate assistant (OL)"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate assistant (TE)",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023 Georgia Tech Graduate assistant (TE)"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Tight ends",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024- Georgia Tech Tight ends"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Served as GT interim offensive line coach for final eight games of 2022."
+ },
+ {
+  "name": "Vinnie Sunseri",
+  "program_id": "ncaa-255",
+  "current_title": "Defensive Backs",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/vinnie-sunseri",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": "Alabama, 2015",
+  "stints": [
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Backs Vinnie Sunseri"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. No biography text; only news listings. Year at Tech: 1st."
+ },
+ {
+  "name": "Kobie Jones",
+  "program_id": "ncaa-255",
+  "current_title": "Cornerbacks",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/kobie-jones",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Alabama State, 2019",
+  "stints": [
+   {
+    "org": "Alabama State University",
+    "level": "NCAA D-I FCS",
+    "role": "quarterback/defensive back",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2019,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2016-19 Alabama State (QB/DB)"
+   },
+   {
+    "org": "Alabama State University",
+    "level": "NCAA D-I FCS",
+    "role": "Graduate assistant",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2020-21 Alabama State Graduate assistant"
+   },
+   {
+    "org": "IMG Academy",
+    "level": "high school",
+    "role": "Defensive backs",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2021-22 IMG Academy Defensive backs"
+   },
+   {
+    "org": "University of Alabama",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate assistant",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023 Alabama Graduate assistant"
+   },
+   {
+    "org": "University of Alabama",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant cornerbacks",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024 Alabama Assistant cornerbacks"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Cornerbacks",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2025 Georgia Tech Cornerbacks"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program."
+ },
+ {
+  "name": "Mike Judge",
+  "program_id": "ncaa-255",
+  "current_title": "Senior Offensive Analyst",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/mike-judge",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Springfield College, 2005",
+  "stints": [
+   {
+    "org": "Springfield College",
+    "level": "NCAA D-III",
+    "role": "quarterback",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2005,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Judge played quarterback at Springfield College"
+   },
+   {
+    "org": "Springfield College",
+    "level": "NCAA D-III",
+    "role": "baseball player",
+    "sport": "baseball",
+    "start_year": 2001,
+    "end_year": 2005,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "four-year letterwinner in both football and baseball from 2001-05"
+   },
+   {
+    "org": "New England Patriots",
+    "level": "pro/semi-pro",
+    "role": "Defensive assistant",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "New England Patriots’ coaching staff as a defensive assistant in 2005"
+   },
+   {
+    "org": "New England Patriots",
+    "level": "pro/semi-pro",
+    "role": "Offensive assistant",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "an offensive assistant in 2006"
+   },
+   {
+    "org": "Harvard University",
+    "level": "NCAA D-I FCS",
+    "role": "Wide receivers coach",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Harvard’s wide receivers coach in 2007"
+   },
+   {
+    "org": "United States Naval Academy",
+    "level": "NCAA D-I FBS",
+    "role": "Fullbacks",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "11 seasons coaching fullbacks at the U.S. Naval Academy (2008-18)"
+   },
+   {
+    "org": "Miami Dolphins",
+    "level": "pro/semi-pro",
+    "role": "Quality control coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "beginning as a quality control coach in 2019 and 20"
+   },
+   {
+    "org": "Miami Dolphins",
+    "level": "pro/semi-pro",
+    "role": "Assistant tight ends coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "then as assistant tight ends coach in 2021"
+   },
+   {
+    "org": "Miami Dolphins",
+    "level": "pro/semi-pro",
+    "role": "Assistant, personnel department",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "as an assistant in the personnel department in 2022"
+   },
+   {
+    "org": "Miami Dolphins",
+    "level": "pro/semi-pro",
+    "role": "Offensive assistant",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "as an offensive assistant in 2023"
+   },
+   {
+    "org": "San Jose State University",
+    "level": "NCAA D-I FBS",
+    "role": "Tight ends coach/run game coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "San Jose State (2024-25) as tight ends coach and run game coordinator"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Senior offensive analyst",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined Georgia Tech football’s coaching staff in 2026 as senior offensive analyst"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Also interned with the Patriots during college (years not stated)."
+ },
+ {
+  "name": "Brandon Torrey",
+  "program_id": "ncaa-255",
+  "current_title": "Assistant Offensive Line",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/brandon-torrey",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Howard, 2015",
+  "stints": [
+   {
+    "org": "Howard University",
+    "level": "NCAA D-I FCS",
+    "role": "offensive lineman (guard)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2004,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "three-time all-MEAC selection at Howard"
+   },
+   {
+    "org": "Cologne Centurions (NFL Europe)",
+    "level": "pro/semi-pro",
+    "role": "offensive lineman",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2006,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Cologne Centurions of NFL Europe (2006)"
+   },
+   {
+    "org": "Pittsburgh Steelers",
+    "level": "pro/semi-pro",
+    "role": "offensive lineman",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2007,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Steelers (2006-07)"
+   },
+   {
+    "org": "Arizona Cardinals",
+    "level": "pro/semi-pro",
+    "role": "offensive lineman",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2007,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Cardinals (2007)"
+   },
+   {
+    "org": "New York Giants",
+    "level": "pro/semi-pro",
+    "role": "offensive lineman",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2008,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Giants (2007-08)"
+   },
+   {
+    "org": "Oakland Raiders",
+    "level": "pro/semi-pro",
+    "role": "offensive lineman",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2009,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Raiders (2008-09)"
+   },
+   {
+    "org": "Las Vegas Locomotives (UFL)",
+    "level": "pro/semi-pro",
+    "role": "offensive lineman",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Las Vegas Locomotives of the United Football League (2011)"
+   },
+   {
+    "org": "Howard University",
+    "level": "NCAA D-I FCS",
+    "role": "Volunteer assistant coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "began his coaching career as a volunteer assistant coach in 2015"
+   },
+   {
+    "org": "Howard University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive line coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "went on to be the Bison’s offensive line coach in 2016 and 2022"
+   },
+   {
+    "org": "Monroe College",
+    "level": "NJCAA/JUCO",
+    "role": "Tight ends coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "two seasons as the tight ends coach at Monroe (2017-18)"
+   },
+   {
+    "org": "Norfolk State University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive line coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "three seasons as offensive line coach at Norfolk State (2019-21)"
+   },
+   {
+    "org": "Howard University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive line coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "went on to be the Bison’s offensive line coach in 2016 and 2022"
+   },
+   {
+    "org": "Central Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Tackles and tight ends coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "tackles and tight ends coach at Central Michigan (2023-24)"
+   },
+   {
+    "org": "Monroe University",
+    "level": "NJCAA/JUCO",
+    "role": "Offensive tackles coach/special teams coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "offensive tackles coach and special teams coordinator at Monroe University in New Rochelle, N.Y. (2025)"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant offensive line coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined Georgia Tech football’s staff in 2026 as assistant offensive line coach"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Howard playing years not stated beyond all-America honors in 2004."
+ },
+ {
+  "name": "DeAndre Hopkins",
+  "program_id": "ncaa-255",
+  "current_title": "Assistant Wide Receivers",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/deandre-hopkins",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Clemson University",
+    "level": "NCAA D-I FBS",
+    "role": "wide receiver",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2012,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Hopkins played collegiately at Clemson from 2010-12"
+   },
+   {
+    "org": "Houston Texans",
+    "level": "pro/semi-pro",
+    "role": "wide receiver",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2019,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Houston Texans (2013-19)"
+   },
+   {
+    "org": "Arizona Cardinals",
+    "level": "pro/semi-pro",
+    "role": "wide receiver",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Arizona Cardinals (2020-22)"
+   },
+   {
+    "org": "Tennessee Titans",
+    "level": "pro/semi-pro",
+    "role": "wide receiver",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Tennessee Titans (2023-24)"
+   },
+   {
+    "org": "Kansas City Chiefs",
+    "level": "pro/semi-pro",
+    "role": "wide receiver",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Kansas City Chiefs (2024)"
+   },
+   {
+    "org": "Baltimore Ravens",
+    "level": "pro/semi-pro",
+    "role": "wide receiver",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Baltimore Ravens (2025)"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant wide receivers coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined Georgia Tech football’s coaching staff as assistant wide receivers coach in 2026"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program."
+ },
+ {
+  "name": "Robbie Bell",
+  "program_id": "ncaa-255",
+  "current_title": "Offensive Quality Control",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/robbie-bell",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Louisville, 2020",
+  "stints": [
+   {
+    "org": "University of Louisville",
+    "level": "NCAA D-I FBS",
+    "role": "offensive lineman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Bell was a two-year starter on the offensive line at Louisville"
+   },
+   {
+    "org": "Eastern Kentucky University",
+    "level": "NCAA D-I FCS",
+    "role": "Quality control coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "quality control coach at Eastern Kentucky in 2022"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive quality control assistant",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Bell went to Sac State after his first season at Georgia Tech in 2024"
+   },
+   {
+    "org": "California State University, Sacramento",
+    "level": "NCAA D-I FCS",
+    "role": "Tight ends coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spending the 2025 season as tight ends coach at Sacramento State"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive quality control assistant",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "returned to Georgia Tech in 2026 for his second stint as an offensive quality control assistant"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Louisville starts in 2017 and 2019 seasons."
+ },
+ {
+  "name": "Brody Rhodes",
+  "program_id": "ncaa-255",
+  "current_title": "Offensive Quality Control",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/brody-rhodes",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Georgia Tech, 2025",
+  "stints": [
+   {
+    "org": "Creekview High School",
+    "level": "high school",
+    "role": "quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "three-year starting quarterback at Creekview H.S."
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "reserve quarterback",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "member of the Yellow Jackets’ football team for four years (2021-24) as a reserve quarterback"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive quality control",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "accept an offer to begin his coaching career at Tech"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Coaching start 2025 derived from the end of his 2021-24 playing career."
+ },
+ {
+  "name": "Jack Tyler",
+  "program_id": "ncaa-255",
+  "current_title": "Senior Defensive Analyst",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/jack-tyler",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Virginia Tech, 2014",
+  "stints": [
+   {
+    "org": "Oakton High School (Va.)",
+    "level": "high school",
+    "role": "linebacker",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2008,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Oakton (Va.) H.S. school record with 147 tackles as a senior in 2008"
+   },
+   {
+    "org": "Virginia Tech",
+    "level": "NCAA D-I FBS",
+    "role": "linebacker",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2013,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "four-year letterwinner from 2010-13"
+   },
+   {
+    "org": "James Madison University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive intern",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "defensive intern at James Madison in 2015"
+   },
+   {
+    "org": "Virginia Tech",
+    "level": "NCAA D-I FBS",
+    "role": "Student assistant",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "student assistant (2016)"
+   },
+   {
+    "org": "Virginia Tech",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate assistant",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "graduate assistant (2017-18)"
+   },
+   {
+    "org": "Virginia Tech",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive quality control coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "defensive quality control coach (2019-20)"
+   },
+   {
+    "org": "Virginia Tech",
+    "level": "NCAA D-I FBS",
+    "role": "Linebackers coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "working his way up to linebackers coach in his final season with the Hokies"
+   },
+   {
+    "org": "East Texas A&M University",
+    "level": "NCAA D-I FCS",
+    "role": "Linebackers coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "two seasons as linebackers coach (2022-23)"
+   },
+   {
+    "org": "East Texas A&M University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive coordinator/linebackers coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "promoted to defensive coordinator and linebackers coach for the 2024 and 2025 seasons"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Senior defensive analyst",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined Georgia Tech football’s coaching staff as senior defensive analyst in 2026"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. East Texas A&M was transitioning from D-II to FCS during his tenure."
+ },
+ {
+  "name": "Ayinde Eley",
+  "program_id": "ncaa-255",
+  "current_title": "Defensive Quality Control",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/ayinde-eley",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Maryland, 2020",
+  "stints": [
+   {
+    "org": "University of Maryland",
+    "level": "NCAA D-I FBS",
+    "role": "linebacker",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Eley played collegiately at Maryland"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "linebacker",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "208 tackles in just two seasons as a Yellow Jacket (2021-22)"
+   },
+   {
+    "org": "Carolina Panthers",
+    "level": "pro/semi-pro",
+    "role": "linebacker",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Eley signed with the National Football League's Carolina Panthers in 2023"
+   },
+   {
+    "org": "Houston Texans",
+    "level": "pro/semi-pro",
+    "role": "linebacker",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "spent time with the NFL's Houston Texans in 2024"
+   },
+   {
+    "org": "BC Lions (CFL)",
+    "level": "pro/semi-pro",
+    "role": "linebacker",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "British Columbia Lions (2024)"
+   },
+   {
+    "org": "Ottawa Redblacks (CFL)",
+    "level": "pro/semi-pro",
+    "role": "linebacker",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Ottawa RedBlacks (2025)"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive quality control assistant",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "returned to The Flats in 2026 as a defensive quality control assistant"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Maryland playing years not stated (honorable-mention all-Big Ten as junior in 2019)."
+ },
+ {
+  "name": "Herbert Gamboa",
+  "program_id": "ncaa-255",
+  "current_title": "Defensive Quality Control",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/herbert-gamboa",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": "Montana, 2016",
+  "stints": [
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Quality Control",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Quality Control Herbert Gamboa"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Empty bio. Year at Tech: 1st."
+ },
+ {
+  "name": "Jason Moore",
+  "program_id": "ncaa-255",
+  "current_title": "Defensive Quality Control",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/jason-moore",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Georgia Tech, 2023 (M.S. 2025)",
+  "stints": [
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "defensive tackle (walk-on)",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2025,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Moore arrived at Tech as a walk-on in 2020"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive quality control assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "has transitioned to the Yellow Jackets' coaching staff as a defensive quality control assistant"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Played through 2025 season; coaching start likely 2026 but not stated."
+ },
+ {
+  "name": "Brendan Farrell",
+  "program_id": "ncaa-255",
+  "current_title": "Senior Advisor/Game Management & Special Teams",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/brendan-farrell",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Notre Dame, 2000",
+  "stints": [
+   {
+    "org": "University of Notre Dame",
+    "level": "NCAA D-I FBS",
+    "role": "linebacker/safety",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 1999,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Farrell was a linebacker and safety at Notre Dame from 1996-99"
+   },
+   {
+    "org": "Wayne State University",
+    "level": "NCAA D-II",
+    "role": "Special teams coordinator/running backs coach",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "special teams coordinator and running backs coach at Wayne State from 2002-03"
+   },
+   {
+    "org": "Middle Tennessee State University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate assistant",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "graduate assistant at Middle Tennessee (2004-05)"
+   },
+   {
+    "org": "Louisiana State University",
+    "level": "NCAA D-I FBS",
+    "role": "Special teams and offensive quality control",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "three seasons in the SEC at LSU (2006-08)"
+   },
+   {
+    "org": "Northwestern State University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant head coach/special teams coordinator/tight ends coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "assistant head coach/special teams coordinator/tight ends coach at Northwestern State for four seasons (2009-12)"
+   },
+   {
+    "org": "University of Alabama",
+    "level": "NCAA D-I FBS",
+    "role": "Special teams analyst",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "six seasons as a special teams analyst at Alabama (2013-18)"
+   },
+   {
+    "org": "Miami Dolphins",
+    "level": "pro/semi-pro",
+    "role": "Assistant special teams coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "five seasons (2019-23) as assistant special teams coach for the Miami Dolphins"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Senior strategist for special teams and game management",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined Georgia Tech’s staff as senior strategist for special teams and game management in 2025"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program."
+ },
+ {
+  "name": "John Morrison",
+  "program_id": "ncaa-255",
+  "current_title": "Special Teams Quality Control",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/john-morrison",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Alabama, 2017 (J.D. - Harvard, 2021)",
+  "stints": [
+   {
+    "org": "University of Alabama",
+    "level": "NCAA D-I FBS",
+    "role": "long snapper",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "A long snapper at Alabama from 2014-15"
+   },
+   {
+    "org": "University of Alabama",
+    "level": "NCAA D-I FBS",
+    "role": "Student assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "got his start in coaching as a student assistant with the Crimson Tide"
+   },
+   {
+    "org": "University of West Alabama",
+    "level": "NCAA D-II",
+    "role": "Assistant coach (special teams)",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "in 2025 to return to the gridiron as an assistant coach working with special teams at West Alabama"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Special teams quality control assistant",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined Georgia Tech football as special teams quality control assistant in 2026"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Practiced law in Washington, D.C. for nearly four years after 2021 Harvard J.D. (non-sports, excluded)."
+ },
+ {
+  "name": "A.J. Artis",
+  "program_id": "ncaa-255",
+  "current_title": "Director of Football Strength and Performance",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/aj-artis",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Campbell, 2015",
+  "stints": [
+   {
+    "org": "Campbell University",
+    "level": "NCAA D-I FCS",
+    "role": "wide receiver/tight end",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2014,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "three-year football letterwinner at Campbell from 2012-14"
+   },
+   {
+    "org": "Campbell University",
+    "level": "NCAA D-I FCS",
+    "role": "Strength and conditioning intern",
+    "sport": "multiple",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "an intern at his alma mater, Campbell (2014-15)"
+   },
+   {
+    "org": "Appalachian State University",
+    "level": "NCAA D-I FBS",
+    "role": "Strength and conditioning graduate assistant",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "graduate assistant at Appalachian State (2015-16)"
+   },
+   {
+    "org": "Duke University",
+    "level": "NCAA D-I FBS",
+    "role": "Strength and conditioning staff",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "two years on the strength and conditioning staff at Duke (2016-17)"
+   },
+   {
+    "org": "University of Tennessee",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant director of football sports performance",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "assistant director of football sports performance at UT for two seasons (2018 and 2019)"
+   },
+   {
+    "org": "University of Tennessee",
+    "level": "NCAA D-I FBS",
+    "role": "Director of football sports performance",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "director of football sports performance at Tennessee in 2020"
+   },
+   {
+    "org": "University of South Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Director of football strength and conditioning",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "director of football strength and conditioning at USF in 2021 and 2022"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Director of football strength and performance",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "is in his fourth season as director of football strength and performance at Georgia Tech"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. GT start 2023 derived from USF 2021-22 tenure preceding it."
+ },
+ {
+  "name": "Byron Jerideau",
+  "program_id": "ncaa-255",
+  "current_title": "Associate Director of Football Strength and Performance/Accountability",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/byron-jerideau",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "South Carolina, 2012",
+  "stints": [
+   {
+    "org": "Fort Scott Community College",
+    "level": "NJCAA/JUCO",
+    "role": "defensive tackle",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2009,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Fort Scott (Kan.) Community College, where he helped lead the Greyhounds to the 2009"
+   },
+   {
+    "org": "University of South Carolina",
+    "level": "NCAA D-I FBS",
+    "role": "defensive tackle",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2012,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "earned three letters with the Gamecocks from 2010-12"
+   },
+   {
+    "org": "San Diego Chargers",
+    "level": "pro/semi-pro",
+    "role": "defensive tackle",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He spent the 2013 season with the Chargers"
+   },
+   {
+    "org": "University of Houston",
+    "level": "NCAA D-I FBS",
+    "role": "Strength and conditioning intern",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "internship at Houston for five months"
+   },
+   {
+    "org": "Appalachian State University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant strength and conditioning coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Appalachian State (2015-16), serving as an assistant strength and conditioning coach"
+   },
+   {
+    "org": "University of South Carolina",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant strength and conditioning coach/recruiting assistant",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "South Carolina (2016-17; 2020-22)"
+   },
+   {
+    "org": "University of Tennessee",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant director of football sports performance",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Tennessee (2018-19)"
+   },
+   {
+    "org": "University of South Carolina",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant director of sports performance",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "South Carolina (2016-17; 2020-22)"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Associate director of football strength and performance/accountability",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "brought an extensive background at the Power Five conference level to The Flats in 2023"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program."
+ },
+ {
+  "name": "Sean Boyle",
+  "program_id": "ncaa-255",
+  "current_title": "Performance Manager/Assistant Director of Football Strength and Performance",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/sean-boyle",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Temple, 2012",
+  "stints": [
+   {
+    "org": "Temple University",
+    "level": "NCAA D-I FBS",
+    "role": "offensive lineman",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2013,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Boyle played collegiately at Temple from 2008-13"
+   },
+   {
+    "org": "Temple University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate assistant strength and conditioning coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "graduate assistant strength and conditioning coach at his alma mater, Temple, for the 2019 season"
+   },
+   {
+    "org": "Colorado State University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant strength and conditioning coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Colorado State, where he spent 2020 as an assistant strength and conditioning coach"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant strength and performance coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He came to Georgia Tech in 2021 from Colorado State"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Also six years as a private personal trainer and performance coach (not an institutional sports job)."
+ },
+ {
+  "name": "Keishaun Creel",
+  "program_id": "ncaa-255",
+  "current_title": "Strength and Performance Quality Control",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/keishaun-creel",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": "Chadron State, 2023",
+  "stints": [
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Strength and Performance Quality Control",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Strength and Performance Quality Control Keishaun Creel"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Empty bio. Year at Tech: 1st."
+ },
+ {
+  "name": "Zakary Thor Lawler",
+  "program_id": "ncaa-255",
+  "current_title": "Assistant Director of Football Strength and Performance",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/zakary-thor-lawler",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": "Tennessee, 2019",
+  "stints": [
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Football Strength and Performance",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Director of Football Strength and Performance Zakary Thor Lawler"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Empty bio. Year at Tech: 1st."
+ },
+ {
+  "name": "Tyler Smith",
+  "program_id": "ncaa-255",
+  "current_title": "Assistant Director of Football Strength and Performance",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/tyler-smith",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "South Carolina State, 2016",
+  "stints": [
+   {
+    "org": "South Carolina State University",
+    "level": "NCAA D-I FCS",
+    "role": "player (special teams captain)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Smith played collegiately at South Carolina State"
+   },
+   {
+    "org": "Duke University",
+    "level": "NCAA D-I FBS",
+    "role": "Strength and conditioning intern",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "at Duke in 2016"
+   },
+   {
+    "org": "Airport High School (West Columbia, S.C.)",
+    "level": "high school",
+    "role": "Head strength and conditioning coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Airport H.S. (West Columbia, S.C. – 2017-18)"
+   },
+   {
+    "org": "River Bluff High School (Lexington, S.C.)",
+    "level": "high school",
+    "role": "Head strength and conditioning coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "River Bluff H.S. (Lexington, S.C. – 2018-19)"
+   },
+   {
+    "org": "University of South Carolina",
+    "level": "NCAA D-I FBS",
+    "role": "Strength and conditioning intern",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "strength and conditioning intern at South Carolina in 2019"
+   },
+   {
+    "org": "St. Joseph's Catholic School (Greenville, S.C.)",
+    "level": "high school",
+    "role": "Head strength and conditioning coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "St. Joseph’s Catholic School (Greenville, S.C. – 2020)"
+   },
+   {
+    "org": "University of Tennessee",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant director of football performance",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "assistant director of football performance at UT in January 2021"
+   },
+   {
+    "org": "University of South Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant strength and conditioning coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "went to USF to be an assistant strength and conditioning under Artis three months later"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant director of football strength and performance",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Smith came to Georgia Tech in 2023"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Played at SC State around 2013-14 (special teams captain 2014)."
+ },
+ {
+  "name": "Brian Bohannon",
+  "program_id": "ncaa-255",
+  "current_title": "Associate Head Coach",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/brian-bohannon",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": "Georgia, 1993",
+  "stints": [
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Associate Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Associate Head Coach Brian Bohannon"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. No biography text; only news listings. Year at Tech: 7th. Another bio calls him GT senior offensive assistant and former Kennesaw State coach."
+ },
+ {
+  "name": "Josh Thompson",
+  "program_id": "ncaa-255",
+  "current_title": "Assistant AD / Football Administration",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/josh-thompson",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Appalachian State, 2002",
+  "stints": [
+   {
+    "org": "Northwestern High School (Rock Hill, S.C.)",
+    "level": "high school",
+    "role": "Equipment manager/assistant athletics administrator",
+    "sport": "multiple",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "equipment manager, assistant athletics administrator and junior varsity girls basketball coach at Northwestern H.S."
+   },
+   {
+    "org": "Northwestern High School (Rock Hill, S.C.)",
+    "level": "high school",
+    "role": "Junior varsity girls basketball coach",
+    "sport": "basketball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "junior varsity girls basketball coach at Northwestern H.S."
+   },
+   {
+    "org": "Troy University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate assistant, football equipment operations",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "graduate assistant in football equipment operations at Troy (2005-07)"
+   },
+   {
+    "org": "Texas State University",
+    "level": "unknown",
+    "role": "Athletic equipment manager",
+    "sport": "multiple",
+    "start_year": 2007,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "athletic equipment manager at Texas State (2007-08)"
+   },
+   {
+    "org": "Appalachian State University",
+    "level": "NCAA D-I FCS",
+    "role": "Director of team services",
+    "sport": "multiple",
+    "start_year": 2009,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "director of team services for five years (2009-14)"
+   },
+   {
+    "org": "Appalachian State University",
+    "level": "unknown",
+    "role": "Assistant athletics director for football and equipment operations",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "assistant athletics director for football and equipment operations at Appalachian State (2014-18)"
+   },
+   {
+    "org": "University of Louisville",
+    "level": "NCAA D-I FBS",
+    "role": "Director of football operations",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "director of football operations at Louisville (2019-22)"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Director of football operations",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "director of football operations at Georgia Tech (2023-25)"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant athletics director for football administration",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "his first as assistant athletics director for football administration"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. App State moved from FCS to FBS in 2014, so 2014-18 level left unknown."
+ },
+ {
+  "name": "Donald Hill-Eley",
+  "program_id": "ncaa-255",
+  "current_title": "Chief of Staff",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/donald-hill-eley",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Virginia Union, 1990",
+  "stints": [
+   {
+    "org": "Virginia Union University",
+    "level": "NCAA D-II",
+    "role": "player",
+    "sport": "football",
+    "start_year": 1987,
+    "end_year": 1990,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Hill-Eley played collegiately at Virginia Union from 1987-90"
+   },
+   {
+    "org": "Virginia Union University",
+    "level": "NCAA D-II",
+    "role": "Assistant coach",
+    "sport": "football",
+    "start_year": 1991,
+    "end_year": 1991,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Virginia Union (1991)"
+   },
+   {
+    "org": "Hampton University",
+    "level": "NCAA D-I FCS",
+    "role": "Graduate assistant",
+    "sport": "football",
+    "start_year": 1992,
+    "end_year": 1993,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "graduate assistant – 1992-93"
+   },
+   {
+    "org": "Baltimore Stallions (CFL)",
+    "level": "pro/semi-pro",
+    "role": "Wide receivers",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1995,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Baltimore Stallions (wide receivers – 1994-95)"
+   },
+   {
+    "org": "Toronto Argonauts (CFL)",
+    "level": "pro/semi-pro",
+    "role": "Guest assistant",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 1996,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Toronto Argonauts (guest assistant – 1996)"
+   },
+   {
+    "org": "Hampton University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive coordinator",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hampton (offensive coordinator – 1997-2000"
+   },
+   {
+    "org": "Morgan State University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive coordinator",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2001,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Morgan State (offensive coordinator – 2001)"
+   },
+   {
+    "org": "Morgan State University",
+    "level": "NCAA D-I FCS",
+    "role": "Head coach",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "12 at Morgan State"
+   },
+   {
+    "org": "Norfolk State University",
+    "level": "NCAA D-I FCS",
+    "role": "Wide receivers/tight ends/special teams",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Norfolk State (wide receivers/tight ends/special teams – 2014)"
+   },
+   {
+    "org": "Alabama State University",
+    "level": "NCAA D-I FCS",
+    "role": "Tight ends/special teams",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Alabama State (tight ends/special teams – 2015-17)"
+   },
+   {
+    "org": "Alabama State University",
+    "level": "NCAA D-I FCS",
+    "role": "Head coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "five at Alabama State (2017-21)"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive analyst",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "came to Georgia Tech in 2022 as an offensive analyst"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Running backs coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "promoted to running backs coach during the ’22 campaign"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Chief of staff",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He became head coach Brent Key’s chief of staff in 2023"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Morgan State head coach years 2002-13 derived from first season 2002 (MEAC COY) and 12 seasons."
+ },
+ {
+  "name": "Anthony Parker",
+  "program_id": "ncaa-255",
+  "current_title": "Director of Player Development",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/anthony-parker",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Tennessee, 2008",
+  "stints": [
+   {
+    "org": "University of Tennessee",
+    "level": "NCAA D-I FBS",
+    "role": "offensive lineman",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2008,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "three-year starter on the offensive line at Tennessee from 2005-08"
+   },
+   {
+    "org": "Morgan State University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive graduate assistant",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Morgan State (2009-10)"
+   },
+   {
+    "org": "Mississippi State University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive graduate assistant",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "offensive graduate assistant at Mississippi State (2011-12)"
+   },
+   {
+    "org": "University of Tennessee",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive quality control assistant",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "offensive quality control assistant at his alma mater, Tennessee (2013-14)"
+   },
+   {
+    "org": "Norfolk State University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive line coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "three seasons as the offensive line coach at Norfolk State (2015-17)"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive analyst",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined Georgia Tech’s football staff as a defensive analyst in 2019"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Director of player development",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "moved to the role of director of player development during the 2022 season"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program."
+ },
+ {
+  "name": "LaMiles Brooks",
+  "program_id": "ncaa-255",
+  "current_title": "Assistant Director of Player Personnel",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/lamiles-brooks",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": "Georgia Tech, 2024",
+  "stints": [
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Player Personnel",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Director of Player Personnel LaMiles Brooks"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. No biography text; only news listings. Year at Tech: 1st."
+ },
+ {
+  "name": "Pat Boyle",
+  "program_id": "ncaa-255",
+  "current_title": "Assistant AD / Football Research",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/pat-boyle",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Temple, 2012",
+  "stints": [
+   {
+    "org": "Temple University",
+    "level": "NCAA D-I FBS",
+    "role": "offensive lineman",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2011,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "two-year starter on the offensive line at Temple from 2008-11"
+   },
+   {
+    "org": "Detroit Lions",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "played professionally for the NFL’s Detroit Lions and Washington Redskins"
+   },
+   {
+    "org": "Washington Redskins",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "played professionally for the NFL’s Detroit Lions and Washington Redskins"
+   },
+   {
+    "org": "Temple University",
+    "level": "NCAA D-I FBS",
+    "role": "Weight room volunteer",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "volunteered in TU’s weight room during the 2014 campaign"
+   },
+   {
+    "org": "Temple University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate assistant (operations and strength and conditioning)",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "graduate assistant working in operations and strength and conditioning (2015-16)"
+   },
+   {
+    "org": "Temple University",
+    "level": "NCAA D-I FBS",
+    "role": "Strategic specialist",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "then as a strategic specialist (2017-18)"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Football research/analytics staff; Assistant AD for football research",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "is in his eighth season with Georgia Tech football"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. GT start 2019 derived from Temple tenure ending 2018."
+ },
+ {
+  "name": "Tim McFarlin",
+  "program_id": "ncaa-255",
+  "current_title": "Director of High School Relations",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/tim-mcfarlin",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Milton High School",
+    "level": "high school",
+    "role": "player",
+    "sport": "multiple",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Milton High School, where he earned 12 varsity letters"
+   },
+   {
+    "org": "Roswell High School",
+    "level": "high school",
+    "role": "Head coach",
+    "sport": "football",
+    "start_year": 1988,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Roswell H.S. (1988-2007)"
+   },
+   {
+    "org": "Blessed Trinity High School",
+    "level": "high school",
+    "role": "Head coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Blessed Trinity H.S. (2011-20)"
+   },
+   {
+    "org": "Fellowship Christian School",
+    "level": "high school",
+    "role": "Head coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Fellowship Christian School (2021-22)"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Director of high school relations",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "is in his third season as Georgia Tech’s director of high school relations"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Roswell HS: 30 years coaching at the school per hall of fame note."
+ },
+ {
+  "name": "Ginny Thompson",
+  "program_id": "ncaa-255",
+  "current_title": "Director of Head Football Coach Operations",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/ginny-thompson",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": "Appalachian State, 2011",
+  "stints": [
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Head Football Coach Operations",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Director of Head Football Coach Operations Ginny Thompson"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Empty bio. Year at Tech: 2nd."
+ },
+ {
+  "name": "Jon Blake",
+  "program_id": "ncaa-255",
+  "current_title": "Director of Football Operations",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/jon-blake",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Arkansas, 2015",
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Football video operations (student)",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent one season with the Razorbacks’ football video operations department (2014)"
+   },
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Football operations graduate assistant",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "football operations at Arkansas (graduate assistant – 2016-18)"
+   },
+   {
+    "org": "Miami Dolphins",
+    "level": "pro/semi-pro",
+    "role": "Staff assistant",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Miami Dolphins (staff assistant – 2019)"
+   },
+   {
+    "org": "University of Southern California",
+    "level": "NCAA D-I FBS",
+    "role": "Associate director of football operations",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Southern California (associate director – 2020)"
+   },
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant director of men's basketball administration",
+    "sport": "basketball",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "assistant director of men’s basketball administration at Arkansas since July 2021"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant/associate/director of football operations",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "assistant director of football operations in February 2022, was promoted to associate director in 2024 and director in 2026"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Worked in TV production at KNWA-TV/Fox 24 (2011-14), excluded as non-sports-organization job."
+ },
+ {
+  "name": "Amanda Skipwith",
+  "program_id": "ncaa-255",
+  "current_title": "Associate Director of Football Operations and Recruiting",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/amanda-skipwith",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Alabama, 2021",
+  "stints": [
+   {
+    "org": "University of Alabama",
+    "level": "NCAA D-I FBS",
+    "role": "Recruiting logistics and operations student worker",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "two years as a recruiting logistics and operations student worker for the Crimson Tide football program"
+   },
+   {
+    "org": "University of Alabama",
+    "level": "NCAA D-I FBS",
+    "role": "Recruiting operations coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "recruiting operations coordinator in 2022"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Director of recruiting operations",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Skipwith came to Georgia Tech in 2023 from Alabama"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program."
+ },
+ {
+  "name": "Liam Klein",
+  "program_id": "ncaa-255",
+  "current_title": "Director of Player Personnel",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/liam-klein",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Monmouth, 2001",
+  "stints": [
+   {
+    "org": "Monmouth University",
+    "level": "NCAA D-I FCS",
+    "role": "offensive lineman",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 2000,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "three-year starter as an offensive lineman at Monmouth (1997-2000)"
+   },
+   {
+    "org": "Lafayette College",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive line coach",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2001,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "defensive line coach at Lafayette (2001)"
+   },
+   {
+    "org": "Harvard University",
+    "level": "NCAA D-I FCS",
+    "role": "Outside linebackers/safeties coach",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "outside linebackers/safeties coach at Harvard (2002)"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Football operations",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "six months in football operations at Tech (2003)"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive graduate assistant",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "defensive graduate assistant (2004-06)"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Director of player personnel",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "director of player personnel (2007-12)"
+   },
+   {
+    "org": "Kennesaw State University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive line coach/recruiting coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "served as KSU’s defensive line coach for his first nine seasons at the school"
+   },
+   {
+    "org": "Kennesaw State University",
+    "level": "NCAA D-I FBS",
+    "role": "Inside linebackers coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "coaching inside linebackers in his final season (2024)"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Director of player personnel",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "rejoined the Yellow Jackets in 2025 as director of player personnel"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. 11 years at Kennesaw State; DL years not explicit (program moved from FCS to FBS in 2023)."
+ },
+ {
+  "name": "T.J. Anderson",
+  "program_id": "ncaa-255",
+  "current_title": "Associate Director of Player Personnel",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/tj-anderson",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Associate Director of Player Personnel",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Associate Director of Player Personnel T.J. Anderson"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Empty bio. Year at Tech: 1st."
+ },
+ {
+  "name": "Trevor Twehous",
+  "program_id": "ncaa-255",
+  "current_title": "Associate Director of Player Personnel (Offense)",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/trevor-twehous",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Associate Director of Player Personnel (Offense)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Associate Director of Player Personnel (Offense) Trevor Twehous"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Empty bio. Year at Tech: 1st."
+ },
+ {
+  "name": "Nate Marr",
+  "program_id": "ncaa-255",
+  "current_title": "Associate Director of Player Personnel (Defense)",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/nate-marr",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Associate Director of Player Personnel (Defense)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Associate Director of Player Personnel (Defense) Nate Marr"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Empty bio. Year at Tech: 1st."
+ },
+ {
+  "name": "Trudy Cobb",
+  "program_id": "ncaa-255",
+  "current_title": "Director of On-Campus Recruiting",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/trudy-cobb",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Director of On-Campus Recruiting",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Director of On-Campus Recruiting Trudy Cobb"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Empty bio. Year at Tech: 1st."
+ },
+ {
+  "name": "Ted Bahhur",
+  "program_id": "ncaa-255",
+  "current_title": "Recruiting Coordinator",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/ted-bahhur",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Recruiting Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Recruiting Coordinator Ted Bahhur"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Empty bio. Year at Tech: 4th."
+ },
+ {
+  "name": "Jack Boras",
+  "program_id": "ncaa-255",
+  "current_title": "Assistant Director of Player Personnel",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/jack-boras",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Player Personnel",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Director of Player Personnel Jack Boras"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Empty bio. Year at Tech: 1st."
+ },
+ {
+  "name": "T.J. Demas",
+  "program_id": "ncaa-255",
+  "current_title": "Assistant Director of Player Personnel",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/tj-demas",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Player Personnel",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Director of Player Personnel T.J. Demas"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Empty bio. Year at Tech: 1st."
+ },
+ {
+  "name": "Sam Edwards",
+  "program_id": "ncaa-255",
+  "current_title": "Assistant Director of Player Personnel",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/sam-edwards-fb",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Player Personnel",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Director of Player Personnel Sam Edwards"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Empty bio. Year at Tech: 1st."
+ },
+ {
+  "name": "Josh McDade",
+  "program_id": "ncaa-255",
+  "current_title": "Assistant Director of Player Personnel",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/josh-mcdade",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Player Personnel",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Director of Player Personnel Josh McDade"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Empty bio. Year at Tech: 1st."
+ },
+ {
+  "name": "Ebenezer Mesfin",
+  "program_id": "ncaa-255",
+  "current_title": "Assistant Director of Player Personnel",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/ebenezer-mesfin",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Player Personnel",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Director of Player Personnel Ebenezer Mesfin"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Empty bio. Year at Tech: 1st."
+ },
+ {
+  "name": "Aldo Muria",
+  "program_id": "ncaa-255",
+  "current_title": "Assistant Director of Player Personnel",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/aldo-muria",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Player Personnel",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Director of Player Personnel Aldo Muria"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Empty bio. Year at Tech: 1st."
+ },
+ {
+  "name": "Deanna Doheny",
+  "program_id": "ncaa-255",
+  "current_title": "Assistant AD / Football Sports Medicine",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/deanna-doheny",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant AD / Football Sports Medicine",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant AD / Football Sports Medicine Deanna Doheny"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Empty bio. Year at Tech: 1st."
+ },
+ {
+  "name": "Michael Ainbinder",
+  "program_id": "ncaa-255",
+  "current_title": "Assistant AD / Sports Medicine - Rehabilitation",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/michael-ainbinder",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Indiana, 2013",
+  "stints": [
+   {
+    "org": "Indiana University",
+    "level": "NCAA D-I FBS",
+    "role": "Student manager, men's basketball",
+    "sport": "basketball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "student manager with Indiana’s men’s basketball"
+   },
+   {
+    "org": "Wofford College",
+    "level": "unknown",
+    "role": "Postgrad intern, men's basketball",
+    "sport": "basketball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "a postgrad intern with Wofford men’s basketball"
+   },
+   {
+    "org": "University of Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Strength and conditioning intern",
+    "sport": "unknown",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "a strength and conditioning intern at Florida"
+   },
+   {
+    "org": "Carmel High School (Ind.)",
+    "level": "high school",
+    "role": "Strength and conditioning coach, ice hockey",
+    "sport": "ice hockey",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "strength and conditioning coach for Carmel (Ind.) H.S. ice hockey"
+   },
+   {
+    "org": "Indiana Pacers",
+    "level": "pro/semi-pro",
+    "role": "Physical therapy student rotation",
+    "sport": "basketball",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "a rotation with the NBA’s Indiana Pacers in 2023"
+   },
+   {
+    "org": "University of Cincinnati / NovaCare Rehabilitation",
+    "level": "NCAA D-I FBS",
+    "role": "Sports physical therapy resident",
+    "sport": "multiple",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "sports physical therapy residency at the University of Cincinnati and NovaCare Rehabilitation"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Director of rehabilitation",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined Georgia Tech’s sports medicine staff as director of rehabilitation in July 2024"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Indiana/Florida level refers to the schools generally (non-football roles)."
+ },
+ {
+  "name": "Andy Jarosz",
+  "program_id": "ncaa-255",
+  "current_title": "Assistant Athletic Trainer (Football)",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/andy-jarosz",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Athletic Trainer (Football)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Athletic Trainer (Football) Andy Jarosz"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Empty bio. Year at Tech: 1st."
+ },
+ {
+  "name": "Haylee Coulson",
+  "program_id": "ncaa-255",
+  "current_title": "Assistant Athletic Trainer (Football)",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/haylee-coulson",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Athletic Trainer (Football)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Athletic Trainer (Football) Haylee Coulson"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Empty bio."
+ },
+ {
+  "name": "Hannah Davis",
+  "program_id": "ncaa-255",
+  "current_title": "Assistant Athletic Trainer (Football)",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/hannah-davis",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "USF, 2020",
+  "stints": [
+   {
+    "org": "University of South Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Student athletic trainer",
+    "sport": "multiple",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "As a student at USF, she worked with the Bulls’ football and men’s soccer programs"
+   },
+   {
+    "org": "Saint Leo University",
+    "level": "NCAA D-II",
+    "role": "Student athletic trainer (volleyball, men's lacrosse)",
+    "sport": "multiple",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "the volleyball and men’s lacrosse programs at nearby Saint Leo University"
+   },
+   {
+    "org": "University of Alabama",
+    "level": "NCAA D-I FBS",
+    "role": "Summer intern",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "a summer internship with Alabama football in 2022"
+   },
+   {
+    "org": "University of Alabama",
+    "level": "NCAA D-I FBS",
+    "role": "Athletic training intern",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "two seasons as an athletic training intern at Alabama"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant athletic trainer",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined Georgia Tech’s sports medicine staff in June 2025"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program."
+ },
+ {
+  "name": "Erin Wesolowski",
+  "program_id": "ncaa-255",
+  "current_title": "Director / Performance Nutrition (Football)",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/erin-wesolowski",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Kentucky, 2020",
+  "stints": [
+   {
+    "org": "University of Kentucky",
+    "level": "NCAA D-I FBS",
+    "role": "Athletics nutrition/dietetics",
+    "sport": "multiple",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "athletics nutrition/dietetics at Northern Kentucky, Louisville and her alma mater, Kentucky"
+   },
+   {
+    "org": "Northern Kentucky University",
+    "level": "unknown",
+    "role": "Athletics nutrition/dietetics",
+    "sport": "multiple",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "athletics nutrition/dietetics at Northern Kentucky, Louisville and her alma mater, Kentucky"
+   },
+   {
+    "org": "University of Louisville",
+    "level": "NCAA D-I FBS",
+    "role": "Athletics nutrition/dietetics",
+    "sport": "multiple",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "athletics nutrition/dietetics at Northern Kentucky, Louisville and her alma mater, Kentucky"
+   },
+   {
+    "org": "University of Mississippi",
+    "level": "NCAA D-I FBS",
+    "role": "Football nutrition graduate assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "two years a football nutrition graduate assistant at Ole Miss"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Director of performance nutrition for football",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Director of performance nutrition for football Erin Wesolowski came to Georgia Tech in 2023"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program."
+ },
+ {
+  "name": "Marisa Lewis",
+  "program_id": "ncaa-255",
+  "current_title": "Assistant Director / Performance Nutrition (Football)",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/marisa-lewis",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director / Performance Nutrition (Football)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Director / Performance Nutrition (Football) Marisa Lewis"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Empty bio. Year at Tech: 1st."
+ },
+ {
+  "name": "Carsen Chakarian",
+  "program_id": "ncaa-255",
+  "current_title": "Football Performance Nutrition Fellow",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/carsen-chakarian",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Football Performance Nutrition Fellow",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Football Performance Nutrition Fellow Carsen Chakarian"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Empty bio. Year at Tech: 1st."
+ },
+ {
+  "name": "Punt Windham",
+  "program_id": "ncaa-255",
+  "current_title": "Assistant Equipment Manager",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/punt-windham",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Georgia Tech, 1994",
+  "stints": [
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Student manager",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He was a student manager for the Yellow Jackets’ football team during his time as an undergrad"
+   },
+   {
+    "org": "University of Texas",
+    "level": "NCAA D-I FBS",
+    "role": "Head baseball equipment manager and assistant football equipment manager",
+    "sport": "multiple",
+    "start_year": 1995,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "eight years at the University of Texas (1995-2002)"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant equipment manager",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He has been in a full-time role at his alma mater since 2003"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program."
+ },
+ {
+  "name": "Kane Ivers-Osthus",
+  "program_id": "ncaa-255",
+  "current_title": "Assistant Equipment Manager",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/kane-ivers-osthus",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Florida, 2016",
+  "stints": [
+   {
+    "org": "University of Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Scholarship student equipment manager",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "scholarship student equipment manager for three seasons (2014-16)"
+   },
+   {
+    "org": "Rome Generals (New York Collegiate Baseball League)",
+    "level": "other",
+    "role": "Multimedia intern",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "interned in the multimedia department of the New York Collegiate Baseball League’s Rome Generals"
+   },
+   {
+    "org": "Temple University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate assistant / assistant equipment manager",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He arrived at Temple in January 2017 as a graduate assistant"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant equipment manager",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Kane Ivers-Osthus joined Georgia Tech’s athletics equipment staff in 2019"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program."
+ },
+ {
+  "name": "Cole Metcalfe",
+  "program_id": "ncaa-255",
+  "current_title": "Assistant Equipment Manager",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/cole-metcalfe",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Equipment Manager",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Equipment Manager Cole Metcalfe"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Empty bio."
+ },
+ {
+  "name": "Todd McCarthy",
+  "program_id": "ncaa-255",
+  "current_title": "Assistant AD / Video Operations",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/todd-mccarthy",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "VCU, 1992",
+  "stints": [
+   {
+    "org": "University of Richmond",
+    "level": "NCAA D-I FCS",
+    "role": "Director of sports video",
+    "sport": "multiple",
+    "start_year": 1993,
+    "end_year": 1996,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "three years (1993-96) in the same capacity at Richmond"
+   },
+   {
+    "org": "University of Pittsburgh",
+    "level": "NCAA D-I FBS",
+    "role": "Director of sports video",
+    "sport": "multiple",
+    "start_year": 1996,
+    "end_year": 1998,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "director of sports video at Pittsburgh (1996-98)"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Video operations; Assistant AD for video operations (from 2017)",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "McCarthy, who joined the Tech staff in 1998"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Worked as videographer/editor at WRIC-TV (non-sports-organization job, excluded)."
+ },
+ {
+  "name": "John Bellovary",
+  "program_id": "ncaa-255",
+  "current_title": "Football Video Coordinator",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/john-bellovary",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Football Video Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Football Video Coordinator John Bellovary"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Empty bio. Year at Tech: 2nd."
+ },
+ {
+  "name": "Reese Mathewson",
+  "program_id": "ncaa-255",
+  "current_title": "Assistant Football Video Coordinator",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/reese-mathewson",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Football Video Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Video Coordinator Reese Mathewson"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Empty bio. Year at Tech: 2nd."
+ },
+ {
+  "name": "Augusta Thramer",
+  "program_id": "ncaa-255",
+  "current_title": "Director of Football Digital Strategy",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/augusta-thramer",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Football Digital Strategy",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Director of Football Digital Strategy Augusta Thramer"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Empty bio. Year at Tech: 2nd."
+ },
+ {
+  "name": "Ali Edwards",
+  "program_id": "ncaa-255",
+  "current_title": "Football Graphic Designer",
+  "bio_url": "https://ramblinwreck.com/sports/m-footbl/roster/season/2027-28/staff/ali-edwards",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Football Graphic Designer",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Football Graphic Designer Ali Edwards"
+   }
+  ],
+  "notes": "BIO header title field is empty; current_title taken from the first line of the bio text. Program header says NCAA Division III but Georgia Tech is an ACC (FBS) program. Empty bio. Year at Tech: 3rd."
+ }
+]

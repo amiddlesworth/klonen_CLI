@@ -1,0 +1,343 @@
+[
+ {
+  "name": "Andy Frye",
+  "program_id": "ncaa-132",
+  "current_title": "Head Coach",
+  "bio_url": "https://centrecolonels.com/sports/football/roster/coaches/andy-frye/663",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Muskingum University",
+  "stints": [
+   {
+    "org": "Centre College",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "has been the head football coach of the Colonels since the 1998 season"
+   },
+   {
+    "org": "Centre College",
+    "level": "NCAA D-III",
+    "role": "Associate Head Coach / Defensive Coordinator",
+    "sport": "football",
+    "start_year": 1989,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he served as the associate head coach and defensive coordinator at Centre prior to being named head coach in 1998"
+   },
+   {
+    "org": "Muskingum University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "While at Muskingum, he served as the defensive coordinator and head wrestling coach"
+   },
+   {
+    "org": "Muskingum University",
+    "level": "NCAA D-III",
+    "role": "Head Wrestling Coach",
+    "sport": "wrestling",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "While at Muskingum, he served as the defensive coordinator and head wrestling coach"
+   },
+   {
+    "org": "Ohio University",
+    "level": "NCAA D-I FBS",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Frye also coached football for two years at Ohio University and Defiance College"
+   },
+   {
+    "org": "Defiance College",
+    "level": "NCAA D-III",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Frye also coached football for two years at Ohio University and Defiance College"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Carter Conley",
+  "program_id": "ncaa-132",
+  "current_title": "Defensive Coordinator",
+  "bio_url": "https://centrecolonels.com/sports/football/roster/coaches/carter-conley-02/664",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Centre College",
+  "stints": [
+   {
+    "org": "Centre College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "has served as the defensive coordinator for the Colonels since 2010"
+   },
+   {
+    "org": "Centre College",
+    "level": "NCAA D-III",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Carter Conley has been coaching at Centre since 2003"
+   },
+   {
+    "org": "Centre College",
+    "level": "NCAA D-III",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 2001,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A former all-conference linebacker and four-year starter at Centre"
+   },
+   {
+    "org": "Unnamed professional team",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Conley played professionally in Europe for five seasons following his career at Centre"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Michael Orts",
+  "program_id": "ncaa-132",
+  "current_title": "Offensive Coordinator",
+  "bio_url": "https://centrecolonels.com/sports/football/roster/coaches/michael-orts/673",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Centre College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Offensive Coordinator"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Sam Murray",
+  "program_id": "ncaa-132",
+  "current_title": "Special Teams Coordinator / Wide Receivers Coach",
+  "bio_url": "https://centrecolonels.com/sports/football/roster/coaches/sam-murray-22/670",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": "Centre College",
+  "stints": [
+   {
+    "org": "Centre College",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Wide Receivers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Special Teams Coordinator/Wide Receivers Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Josh Elfers",
+  "program_id": "ncaa-132",
+  "current_title": "Offensive Line Coach",
+  "bio_url": "https://centrecolonels.com/sports/football/roster/coaches/josh-elfers/675",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Centre College",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Offensive Line Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Connor Durdan",
+  "program_id": "ncaa-132",
+  "current_title": "Tight Ends Coach",
+  "bio_url": "https://centrecolonels.com/sports/football/roster/coaches/connor-durdan/676",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Centre College",
+    "level": "NCAA D-III",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Tight Ends Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Nick Grant",
+  "program_id": "ncaa-132",
+  "current_title": "Safeties Coach",
+  "bio_url": "https://centrecolonels.com/sports/football/roster/coaches/nick-grant-25/671",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": "Centre College",
+  "stints": [
+   {
+    "org": "Centre College",
+    "level": "NCAA D-III",
+    "role": "Safeties Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Safeties Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Will Kunselman",
+  "program_id": "ncaa-132",
+  "current_title": "Running Backs Coach",
+  "bio_url": "https://centrecolonels.com/sports/football/roster/coaches/will-kunselman/679",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Centre College",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Running Backs Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Lance Walker",
+  "program_id": "ncaa-132",
+  "current_title": "Cornerbacks Coach",
+  "bio_url": "https://centrecolonels.com/sports/football/roster/coaches/lance-walker/680",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Centre College",
+    "level": "NCAA D-III",
+    "role": "Cornerbacks Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Cornerbacks Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Daulson Fitzpatrick",
+  "program_id": "ncaa-132",
+  "current_title": "Defensive Line Coach",
+  "bio_url": "https://centrecolonels.com/sports/football/roster/coaches/daulson-fitzpatrick/674",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Centre College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Line Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Andy Smith",
+  "program_id": "ncaa-132",
+  "current_title": "Kickers / Punters Coach",
+  "bio_url": "https://centrecolonels.com/sports/football/roster/coaches/andy-smith/681",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Centre College",
+    "level": "NCAA D-III",
+    "role": "Kickers / Punters Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Kickers/Punters Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

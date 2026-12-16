@@ -1,0 +1,443 @@
+[
+ {
+  "name": "Anthony Lugo",
+  "program_id": "ncaa-105",
+  "current_title": "Head Coach",
+  "bio_url": "https://clusports.com/sports/football/roster/coaches/anthony-lugo/901",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Iona College",
+  "stints": [
+   {
+    "org": "California Lutheran University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was named the head coach of Cal Lutheran football in May of 2021"
+   },
+   {
+    "org": "California Lutheran University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Before coming the head coach, Lugo has been the offensive coordinator for the past five seasons."
+   },
+   {
+    "org": "California Lutheran University",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Lugo was the special teams coordinator and linebackers coach from 2013-15"
+   },
+   {
+    "org": "California Lutheran University",
+    "level": "NCAA D-III",
+    "role": "Secondary",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the secondary coach from 2008-12"
+   },
+   {
+    "org": "Iona University",
+    "level": "NCAA D-I",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "In college, Lugo played wide receiver at Iona College in New Rochelle, N.Y."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Casey Blum",
+  "program_id": "ncaa-105",
+  "current_title": "Defensive Coordinator / Recruiting Coordinator",
+  "bio_url": "https://clusports.com/sports/football/roster/coaches/casey-blum/899",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Tulane University",
+  "stints": [
+   {
+    "org": "California Lutheran University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Recruiting Coordinator (joined as Defensive Line Coach)",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Cal Lutheran football staff in the Spring of 2022 as the defensive line coach"
+   },
+   {
+    "org": "Unnamed high school",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Prior to joining Cal Lutheran, Blum coached at the high school level for five years."
+   },
+   {
+    "org": "Tulane University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive End",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He played defensive end at Tulane University"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Matt Sciumbato",
+  "program_id": "ncaa-105",
+  "current_title": "Offensive Coordinator",
+  "bio_url": "https://clusports.com/sports/football/roster/coaches/matt-sciumbato/900",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "California Lutheran University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator (works with tight ends)",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Cal Lutheran football staff in the summer of 2019"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Cheyne Caldwell",
+  "program_id": "ncaa-105",
+  "current_title": "Special Teams Coordinator / Linebackers Coach",
+  "bio_url": "https://clusports.com/sports/football/roster/coaches/cheyne-caldwell/909",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "California Lutheran University",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Special Teams Coordinator/Linebackers Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Scott Glicksberg",
+  "program_id": "ncaa-105",
+  "current_title": "Offensive Line Coach / Run Game Coordinator",
+  "bio_url": "https://clusports.com/sports/football/roster/coaches/scott-glicksberg/905",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "California Lutheran University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line / Run Game Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Offensive Line Coach/Run Game Coordinator"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Bill Culpepper",
+  "program_id": "ncaa-105",
+  "current_title": "Running Backs Coach",
+  "bio_url": "https://clusports.com/sports/football/roster/coaches/bill-culpepper/903",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "California Lutheran University",
+    "level": "NCAA D-III",
+    "role": "Running Backs / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Cal Lutheran football staff in the fall of 2015 and is the Special Teams Coordinator"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jeff Nikora",
+  "program_id": "ncaa-105",
+  "current_title": "Assistant Offensive Line Coach",
+  "bio_url": "https://clusports.com/sports/football/roster/coaches/jeff-nikora/904",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Brown University",
+  "stints": [
+   {
+    "org": "California Lutheran University",
+    "level": "NCAA D-III",
+    "role": "Assistant Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2018, he was hired as an assistant offensive line coach for the football team."
+   },
+   {
+    "org": "California Lutheran University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Throwers)",
+    "sport": "track and field",
+    "start_year": 2017,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Cal Lutheran track and field programs in 2017 as an assistant coach"
+   },
+   {
+    "org": "Malibu High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Nikora coached both football and track and field at Malibu High School"
+   },
+   {
+    "org": "Malibu High School",
+    "level": "high school",
+    "role": "Coach (throwers)",
+    "sport": "track and field",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Nikora coached both football and track and field at Malibu High School"
+   },
+   {
+    "org": "New York Jets",
+    "level": "pro/semi-pro",
+    "role": "Player (training camp)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "attended training camp with the New York Jets"
+   },
+   {
+    "org": "Brown University",
+    "level": "NCAA D-I FCS",
+    "role": "Player (Honorable Mention All-America)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "In football he received numerous awards including Honorable Mention All-America"
+   },
+   {
+    "org": "Brown University",
+    "level": "NCAA D-I FCS",
+    "role": "Thrower / Captain (indoor and outdoor)",
+    "sport": "track and field",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "In track and field he was the captain of the indoor and uutdoor teams"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "John Austin",
+  "program_id": "ncaa-105",
+  "current_title": "Defensive Backs Coach",
+  "bio_url": "https://clusports.com/sports/football/roster/coaches/john-austin/902",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Southwest Baptist University",
+  "stints": [
+   {
+    "org": "California Lutheran University",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "John Austin Jr. was named the Defensive Backs Coach at Cal Lutheran football in July of 2023."
+   },
+   {
+    "org": "Antelope Valley College",
+    "level": "NJCAA/JUCO",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Austin was the Wide Receivers Coach at Antelope Valley College from 2020-2022"
+   },
+   {
+    "org": "Los Angeles Pierce College",
+    "level": "NJCAA/JUCO",
+    "role": "Offensive Coordinator / Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he coached at Los Angeles Pierce College from 2014-2019 as the Offensive Coordinator (2017-2018) and Wide Receivers Coach"
+   },
+   {
+    "org": "Southwest Baptist University",
+    "level": "NCAA D-II",
+    "role": "Wide Receiver (team captain)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He was voted Team Captain and earned an All-Conference Honor while at Southwest Baptist as a Wide Receiver."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tanner Bradley",
+  "program_id": "ncaa-105",
+  "current_title": "Assistant Running Backs Coach / Video Coordinator",
+  "bio_url": "https://clusports.com/sports/football/roster/coaches/tanner-bradley/906",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "California Lutheran University",
+    "level": "NCAA D-III",
+    "role": "Assistant Running Backs Coach / Video Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Running Backs Coach/Video Coordinator"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Dylan Doyle",
+  "program_id": "ncaa-105",
+  "current_title": "Quarterbacks Coach",
+  "bio_url": "https://clusports.com/sports/football/roster/coaches/dylan-doyle/924",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "California Lutheran University",
+    "level": "NCAA D-III",
+    "role": "Quarterbacks Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Quarterbacks Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Sam Melvin",
+  "program_id": "ncaa-105",
+  "current_title": "Defensive Line Coach",
+  "bio_url": "https://clusports.com/sports/football/roster/coaches/sam-melvin/925",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "California Lutheran University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Line Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jacob Young",
+  "program_id": "ncaa-105",
+  "current_title": "Defensive Analyst",
+  "bio_url": "https://clusports.com/sports/football/roster/coaches/jacob-young/926",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "California Lutheran University",
+    "level": "NCAA D-III",
+    "role": "Defensive Analyst",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Analyst"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

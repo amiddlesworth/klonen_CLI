@@ -1,0 +1,661 @@
+[
+ {
+  "name": "Cory White",
+  "program_id": "ncaa-781",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://wcpoets.com/sports/football/roster/coaches/cory-white/429",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Humboldt State University",
+  "stints": [
+   {
+    "org": "Whittier College",
+    "level": "NCAA D-III",
+    "role": "Head Football Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was named head coach of the Whittier College football team on Feb. 10, 2025"
+   },
+   {
+    "org": "University of San Diego",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Coordinator / Running Backs",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He later had a stint at USD as the offensive coordinator and running backs coach in 2022"
+   },
+   {
+    "org": "New Mexico State University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach (offensive line)",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "During his stop at New Mexico State between 2020 and 2022"
+   },
+   {
+    "org": "University of San Diego",
+    "level": "NCAA D-I FCS",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "As the tight ends coach at USD in 2018"
+   },
+   {
+    "org": "California State Polytechnic University, Humboldt",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach / Interim Head Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "returned to his alma mater for almost two years between 2016 and 2018"
+   },
+   {
+    "org": "Whittier College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He spent two seasons on the Whittier staff between 2004 and 2006 under Head Coach Greg Carlson"
+   },
+   {
+    "org": "Northern Illinois University",
+    "level": "NCAA D-I FBS",
+    "role": "Tight Ends / Fullbacks",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "White most recently spent time at Northern Illinois University as an assistant coach for tight ends and fullbacks"
+   },
+   {
+    "org": "New Mexico State University",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Player Development",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He then springboarded in the Director of Player Development position at New Mexico State"
+   },
+   {
+    "org": "Chapman University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (offensive line) / Recruiting Coordinator / Assistant Athletics Director",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "would serve two different stints as a member of the Chapman University coaching staff"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mark Odin",
+  "program_id": "ncaa-781",
+  "current_title": "Associate Head Coach / Defensive Coordinator",
+  "bio_url": "https://wcpoets.com/sports/football/roster/coaches/mark-odin/430",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of La Verne",
+  "stints": [
+   {
+    "org": "Whittier College",
+    "level": "NCAA D-III",
+    "role": "Associate Head Coach / Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "his second season as Associate Head Coach and Defensive Coordinator for Whittier College Football"
+   },
+   {
+    "org": "Damien High School",
+    "level": "high school",
+    "role": "Offensive Coordinator / Offensive Line",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "where he was also the Offensive Coordinator and Offensive Line Coach in 2024"
+   },
+   {
+    "org": "Claremont McKenna-Harvey Mudd-Scripps Colleges",
+    "level": "NCAA D-III",
+    "role": "Offensive Line / Linebackers / Special Teams Coordinator / Associate Head Coach / Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2011\u20132021, Odin coached at Claremont-Mudd-Scripps (CMS)"
+   },
+   {
+    "org": "University of La Verne",
+    "level": "NCAA D-III",
+    "role": "Assistant Head Coach / Defensive Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Head Coach, Defensive Coordinator, and Linebackers Coach at the University of La Verne (2009\u20132010)"
+   },
+   {
+    "org": "University of La Verne",
+    "level": "NCAA D-III",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was the Offensive Line Coach in 2008"
+   },
+   {
+    "org": "Chaffey College",
+    "level": "NJCAA/JUCO",
+    "role": "Offensive Line / Run Game Coordinator",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Offensive Line Coach/Run Game Coordinator at Chaffey College (2007)"
+   },
+   {
+    "org": "California State University, Sacramento",
+    "level": "NCAA D-I FBS",
+    "role": "Tight Ends / H-Backs / Tackles",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Tight Ends/H-Backs/Tackles Coach at Sacramento State (2006)"
+   },
+   {
+    "org": "Ganesha High School",
+    "level": "high school",
+    "role": "Offensive Coordinator / Assistant Head Coach",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Offensive Coordinator/Assistant Head Coach at Ganesha High School (2002\u20132004)"
+   },
+   {
+    "org": "University of La Verne",
+    "level": "NCAA D-III",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 1997,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "the University of La Verne (1996\u20131997)"
+   },
+   {
+    "org": "Citrus College",
+    "level": "NJCAA/JUCO",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": 1992,
+    "end_year": 1994,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Citrus College (1992\u20131994)"
+   },
+   {
+    "org": "Pasadena City College",
+    "level": "NJCAA/JUCO",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "held multiple assistant roles at Pasadena City College"
+   },
+   {
+    "org": "Diamond Bar High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Diamond Bar High School, San Dimas High School, and Northview High School"
+   },
+   {
+    "org": "San Dimas High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Diamond Bar High School, San Dimas High School, and Northview High School"
+   },
+   {
+    "org": "Northview High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Diamond Bar High School, San Dimas High School, and Northview High School"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Lucas Govan",
+  "program_id": "ncaa-781",
+  "current_title": "Offensive Coordinator",
+  "bio_url": "https://wcpoets.com/sports/football/roster/coaches/lucas-govan/431",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Humboldt State University",
+  "stints": [
+   {
+    "org": "Whittier College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Lucas Govan returns to Whittier College for his second stint with the Poets, now serving as Offensive Coordinator."
+   },
+   {
+    "org": "University of San Diego",
+    "level": "NCAA D-I FCS",
+    "role": "Tight Ends / Tackles",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he coached Tight Ends and Tackles at the University of San Diego in 2024"
+   },
+   {
+    "org": "University of California, Davis",
+    "level": "NCAA D-I FCS",
+    "role": "Director of Player Personnel",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Govan served as Director of Player Personnel at UC Davis in 2023"
+   },
+   {
+    "org": "University of San Diego",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Offensive Line / Tight Ends / Fullbacks",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "held multiple coaching roles at the University of San Diego, including Assistant Offensive Line Coach"
+   },
+   {
+    "org": "Whittier College",
+    "level": "NCAA D-III",
+    "role": "Run Game Coordinator / Offensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Govan previously served on the Whittier College staff as Run Game Coordinator and Offensive Line Coach"
+   },
+   {
+    "org": "Feather River College",
+    "level": "NJCAA/JUCO",
+    "role": "Quarterbacks / Special Teams",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "At Feather River, he coached quarterbacks and special teams"
+   },
+   {
+    "org": "California State Polytechnic University, Humboldt",
+    "level": "NCAA D-II",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "At Humboldt State, his alma mater, he coached multiple All-Conference offensive linemen"
+   },
+   {
+    "org": "California State Polytechnic University, Humboldt",
+    "level": "NCAA D-II",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Govan was an accomplished player at both Carmel High School and Humboldt State University."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "David Aoyagi",
+  "program_id": "ncaa-781",
+  "current_title": "Special Teams Coordinator / Defensive Backs / Assistant Strength Coach",
+  "bio_url": "https://wcpoets.com/sports/football/roster/coaches/david-aoyagi/487",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Whittier College",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Defensive Backs / Assistant Strength Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Special Teams Coordinator | Defensive Backs | Assistant Strength Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Andrew Jacobs",
+  "program_id": "ncaa-781",
+  "current_title": "Offensive Line",
+  "bio_url": "https://wcpoets.com/sports/football/roster/coaches/andrew-jacobs/486",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Whittier College",
+    "level": "NCAA D-III",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Andrew Jacobs brings nearly two decades of coaching and educational experience to the collegiate level"
+   },
+   {
+    "org": "San Juan Hills High School",
+    "level": "high school",
+    "role": "Assistant Head Coach / Run Game Coordinator / Offensive Line",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2018\u20132025, Jacobs was a key member of the San Juan Hills High School football staff"
+   },
+   {
+    "org": "El Toro High School",
+    "level": "high school",
+    "role": "Offensive Line / Defensive Line",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spending 2010\u20132018 at El Toro High School as an Offensive Line and Defensive Line Coach"
+   },
+   {
+    "org": "Segerstrom High School",
+    "level": "high school",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He began his coaching career at Segerstrom High School (2008\u20132009) as an Offensive Line Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Branden Thomas",
+  "program_id": "ncaa-781",
+  "current_title": "Defensive Line",
+  "bio_url": "https://wcpoets.com/sports/football/roster/coaches/branden-thomas/503",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Morehouse College",
+  "stints": [
+   {
+    "org": "Whittier College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Recently named the Defensive Line Coach at Whittier College"
+   },
+   {
+    "org": "Eastern Washington University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Analyst",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Most recently, Thomas served as a Defensive Analyst at Eastern Washington University"
+   },
+   {
+    "org": "Chaffey College",
+    "level": "NJCAA/JUCO",
+    "role": "Defensive Coordinator / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Thomas served as the Defensive Coordinator and Recruiting Coordinator at Chaffey College"
+   },
+   {
+    "org": "Eagle's Landing Christian Academy",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Thomas has also held key coaching positions at prominent high school programs in Georgia, including Eagles Landing Christian Academy"
+   },
+   {
+    "org": "Westlake High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Westlake High School, where he contributed to four consecutive state championships"
+   },
+   {
+    "org": "Morehouse College",
+    "level": "NCAA D-II",
+    "role": "Defensive Back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "As a defensive back during his time at Morehouse"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Miguel Gutierrez",
+  "program_id": "ncaa-781",
+  "current_title": "Wide Receivers",
+  "bio_url": "https://wcpoets.com/sports/football/roster/coaches/miguel-gutierrez/439",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Whittier College",
+  "stints": [
+   {
+    "org": "Whittier College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Coach Gutierrez is entering his second stint here at Whittier College, this time as the wide receivers coach."
+   },
+   {
+    "org": "Whittier College",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Back in 2022 he was tasked with coaching the offensive line"
+   },
+   {
+    "org": "Whittier College",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Coach then transferred to Whittier College in the fall of 2020 to continue his academic and athletic journey."
+   },
+   {
+    "org": "Pasadena City College",
+    "level": "NJCAA/JUCO",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2019,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He decided to continue his career at Pasadena City College, where he earned an All-Academic team selection."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Rick Zepeda",
+  "program_id": "ncaa-781",
+  "current_title": "Defensive Assistant",
+  "bio_url": "https://wcpoets.com/sports/football/roster/coaches/rick-zepeda/437",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Whittier College",
+    "level": "NCAA D-III",
+    "role": "Defensive Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Assistant"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tyler Smith",
+  "program_id": "ncaa-781",
+  "current_title": "Quarterbacks",
+  "bio_url": "https://wcpoets.com/sports/football/roster/coaches/tyler-smith/504",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Whittier College",
+    "level": "NCAA D-III",
+    "role": "Quarterbacks",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Quarterbacks"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Riki Ichiho",
+  "program_id": "ncaa-781",
+  "current_title": "Faculty Liason",
+  "bio_url": "https://wcpoets.com/sports/football/roster/coaches/riki-ichiho/467",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Whittier College",
+    "level": "NCAA D-III",
+    "role": "Faculty Liaison",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Faculty Liason"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

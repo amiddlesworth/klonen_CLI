@@ -1,0 +1,409 @@
+[
+ {
+  "name": "Andrew Dresner",
+  "program_id": "ncaa-478",
+  "current_title": "Head Coach",
+  "bio_url": "https://maritimeathletics.com/sports/football/roster/coaches/andrew-dresner/1576",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Union College",
+  "stints": [
+   {
+    "org": "State University of New York Maritime College",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Andrew Dresner was introduced as Maritime\u2019s Head Football Coach in April 2026."
+   },
+   {
+    "org": "College of the Holy Cross",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024-25 Holy Cross (Offensive Coordinator/Quarterbacks)"
+   },
+   {
+    "org": "Stony Brook University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Coordinator / Quarterbacks / Interim Head Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023 Stony Brook (Offensive Coordinator/Quarterbacks)"
+   },
+   {
+    "org": "University of Maine",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Coordinator / Quarterbacks (also a stint as Interim Head Coach)",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2019-22 Maine (Offensive Coordinator/Quarterbacks)"
+   },
+   {
+    "org": "University of Maine",
+    "level": "NCAA D-I FCS",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018 Maine (Wide Receivers)"
+   },
+   {
+    "org": "Pace University",
+    "level": "NCAA D-II",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017 Pace (Offensive Coordinator/Quarterbacks)"
+   },
+   {
+    "org": "Merrimack College",
+    "level": "NCAA D-I FCS",
+    "role": "Pass Game Coordinator / Recruiting Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2013-16 Merrimack (Pass Game Coordinator/Recruiting Coordinator/Quarterbacks)"
+   },
+   {
+    "org": "Worcester Polytechnic Institute",
+    "level": "NCAA D-III",
+    "role": "Quarterbacks",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Following one year as Quarterbacks Coach at Worcester Polytechnic Institute (2012)"
+   },
+   {
+    "org": "Union College (New York)",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Wide Receivers",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2011 Union (Offensive Coordinator/Wide Receivers)"
+   },
+   {
+    "org": "Union College (New York)",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2010 Union (Wide Receivers)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Domenic Isabell",
+  "program_id": "ncaa-478",
+  "current_title": "Offensive Coordinator / Tight Ends Coach",
+  "bio_url": "https://maritimeathletics.com/sports/football/roster/coaches/domenic-isabell/1577",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "State University of New York Maritime College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Tight Ends",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Offensive Coordinator/Tight Ends Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jason Calman",
+  "program_id": "ncaa-478",
+  "current_title": "Recruiting Coordinator / Offensive Line Coach",
+  "bio_url": "https://maritimeathletics.com/sports/football/roster/coaches/jason-calman/1578",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "State University of New York Maritime College",
+    "level": "NCAA D-III",
+    "role": "Recruiting Coordinator / Offensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Recruiting Coordinator/Offensive Line Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tom Lindley",
+  "program_id": "ncaa-478",
+  "current_title": "Defensive Coordinator / Defensive Line Coach",
+  "bio_url": "https://maritimeathletics.com/sports/football/roster/coaches/tom-lindley/1579",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "State University of New York Maritime College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Defensive Line (joined as Defensive Line Coach)",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2019, his first season on staff as the Defensive Line Coach"
+   },
+   {
+    "org": "Unnamed high school",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Lindley has coached at various High Schools on Long Island"
+   },
+   {
+    "org": "Unnamed organization",
+    "level": "unknown",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "1 championship while playing overseas in England"
+   },
+   {
+    "org": "University of Michigan",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive / Defensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A former Division 1 football player at University of Michigan and Wagner College"
+   },
+   {
+    "org": "Wagner College",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive / Defensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A former Division 1 football player at University of Michigan and Wagner College"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Andrew Lalama",
+  "program_id": "ncaa-478",
+  "current_title": "Wide Receivers Coach",
+  "bio_url": "https://maritimeathletics.com/sports/football/roster/coaches/andrew-lalama/1580",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Hofstra University",
+  "stints": [
+   {
+    "org": "State University of New York Maritime College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "enters his seventh season with the Maritime football team in 2021"
+   },
+   {
+    "org": "Holy Cross High School",
+    "level": "high school",
+    "role": "Varsity Assistant Coach / Offensive and Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Lalama worked at Holy Cross High School in Flushing, New York serving as a varsity assistant coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ryan Soules",
+  "program_id": "ncaa-478",
+  "current_title": "Running Backs Coach",
+  "bio_url": "https://maritimeathletics.com/sports/football/roster/coaches/ryan-soules/1581",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "State University of New York Maritime College",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Running Backs Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Quincy Banks",
+  "program_id": "ncaa-478",
+  "current_title": "Cornerbacks Coach",
+  "bio_url": "https://maritimeathletics.com/sports/football/roster/coaches/quincy-banks/1582",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "State University of New York Maritime College",
+    "level": "NCAA D-III",
+    "role": "Cornerbacks Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Cornerbacks Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Bill Crean",
+  "program_id": "ncaa-478",
+  "current_title": "Assistant Defensive Line Coach",
+  "bio_url": "https://maritimeathletics.com/sports/football/roster/coaches/bill-crean/1583",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "State University of New York Maritime College",
+    "level": "NCAA D-III",
+    "role": "Assistant Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Defensive Line Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Martin Weir",
+  "program_id": "ncaa-478",
+  "current_title": "Linebackers Coach",
+  "bio_url": "https://maritimeathletics.com/sports/football/roster/coaches/martin-weir/1584",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "State University of New York Maritime College",
+    "level": "NCAA D-III",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Linebackers Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tim Wienclaw",
+  "program_id": "ncaa-478",
+  "current_title": "Defensive Backs Coach",
+  "bio_url": "https://maritimeathletics.com/sports/football/roster/coaches/tim-wienclaw/1585",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "State University of New York Maritime College",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Backs Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Steve Dresner",
+  "program_id": "ncaa-478",
+  "current_title": "Football Operations Director",
+  "bio_url": "https://maritimeathletics.com/sports/football/roster/coaches/steve-dresner/1586",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "State University of New York Maritime College",
+    "level": "NCAA D-III",
+    "role": "Football Operations Director",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Football Operations Director"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

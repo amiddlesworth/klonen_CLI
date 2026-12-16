@@ -1,0 +1,362 @@
+[
+ {
+  "name": "Jacob Donohoe",
+  "program_id": "ncaa-462",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://nwusports.com/sports/football/roster/coaches/jacob-donohoe/1364",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Illinois State University",
+  "stints": [
+   {
+    "org": "Nebraska Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "begins his first season as head football coach at Nebraska Wesleyan University in 2026"
+   },
+   {
+    "org": "Coe College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Donohoe most recently served as offensive coordinator and quarterbacks coach at Coe College"
+   },
+   {
+    "org": "Coe College",
+    "level": "NCAA D-III",
+    "role": "Assistant Offensive Coach (wide receivers)",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Donohoe began his collegiate coaching career at Coe College in 2021 as an assistant offensive coach working with wide receivers"
+   },
+   {
+    "org": "Illinois State University",
+    "level": "NCAA D-I FCS",
+    "role": "Graduate Assistant Offensive Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "part of a Redbirds coaching staff that advanced to the FCS Championship Quarterfinals in 2019"
+   },
+   {
+    "org": "Illinois State University",
+    "level": "NCAA D-I FCS",
+    "role": "Quarterback / Wide Receiver",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2016,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Donohoe enjoyed his playing career at Illinois State University from 2014 to 2016 as a quarterback and wide receiver"
+   },
+   {
+    "org": "Tyler Junior College",
+    "level": "NJCAA/JUCO",
+    "role": "Offensive Line Coach / Run Game Coordinator / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Donohoe served as offensive line coach, run game coordinator and recruiting coordinator at Tyler Junior College"
+   },
+   {
+    "org": "Illinois State University",
+    "level": "NCAA D-I FCS",
+    "role": "Director of Recruiting / Offensive Quality Control",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "later serving as director of recruiting and offensive quality control"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Bear Earp",
+  "program_id": "ncaa-462",
+  "current_title": "Assistant Football Coach (Defensive Coordinator)",
+  "bio_url": "https://nwusports.com/sports/football/roster/coaches/bear-earp/1368",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Appalachian State University",
+  "stints": [
+   {
+    "org": "Nebraska Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "begins his first season as defensive coordinator at Nebraska Wesleyan University in 2026"
+   },
+   {
+    "org": "Truman State University",
+    "level": "NCAA D-II",
+    "role": "Linebackers Coach / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Earp comes to Nebraska Wesleyan after spending the 2025 season at Truman State University"
+   },
+   {
+    "org": "Tyler Junior College",
+    "level": "NJCAA/JUCO",
+    "role": "Linebackers Coach / Assistant Special Teams Coach / Director of Football Operations",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Earp spent two seasons at Tyler Junior College from 2023 to 2024 as linebackers coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ethan Heifner",
+  "program_id": "ncaa-462",
+  "current_title": "Assistant Football Coach (Special Teams Coordinator / Defensive Line)",
+  "bio_url": "https://nwusports.com/sports/football/roster/coaches/ethan-heifner/1374",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Central Florida",
+  "stints": [
+   {
+    "org": "Nebraska Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Defensive Line",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ethan Heifner joined the Nebraska Wesleyan University football staff in February 2026"
+   },
+   {
+    "org": "Southeast Missouri State University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Defensive Line Coach / Defensive Quality Control Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "where he served as assistant defensive line coach and defensive quality control coach from 2024\u201325"
+   },
+   {
+    "org": "Fort Hays State University",
+    "level": "NCAA D-II",
+    "role": "Assistant Inside Linebackers Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He spent the Spring of 2024 as the assistant inside linebackers coach at Fort Hays State University"
+   },
+   {
+    "org": "New Mexico State University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Outside Linebackers Coach / Recruiting Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "began his collegiate coaching career at New Mexico State University as an assistant outside linebackers coach and recruiting assistant"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Kyle Murphy",
+  "program_id": "ncaa-462",
+  "current_title": "Assistant Football Coach (Offensive Line)",
+  "bio_url": "https://nwusports.com/sports/football/roster/coaches/kyle-murphy/1369",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Kansas State University",
+  "stints": [
+   {
+    "org": "Nebraska Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "begins his first season as a member of the Nebraska Wesleyan football coaching staff in 2026"
+   },
+   {
+    "org": "Fort Hays State University",
+    "level": "NCAA D-II",
+    "role": "Tight Ends Coach / High School Camp Coordinator / Social Media Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spending the past three seasons at Fort Hays State University, where he coached the tight ends for the Tigers"
+   },
+   {
+    "org": "Kansas State University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Student Coach (offensive line)",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as an offensive student coach from 2020\u201323 after transferring into the program"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Kevin Hyland",
+  "program_id": "ncaa-462",
+  "current_title": "Assistant Football Coach (Wide Receivers)",
+  "bio_url": "https://nwusports.com/sports/football/roster/coaches/kevin-hyland/1375",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Nebraska Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach (Wide Receivers)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach (Wide Receivers)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Chris Claybon",
+  "program_id": "ncaa-462",
+  "current_title": "Assistant Football Coach (Defensive Backs)",
+  "bio_url": "https://nwusports.com/sports/football/roster/coaches/chris-claybon/1376",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Nebraska Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach (Defensive Backs)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach (Defensive Backs)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Dante Proctor Jr.",
+  "program_id": "ncaa-462",
+  "current_title": "Assistant Football Coach (Running Backs)",
+  "bio_url": "https://nwusports.com/sports/football/roster/coaches/dante-proctor-jr-/1377",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Lamar University",
+  "stints": [
+   {
+    "org": "Nebraska Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "enters his first season as an assistant coach for the Nebraska Wesleyan University football team in the 2026 season."
+   },
+   {
+    "org": "Texas Southern University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Running Backs and Special Teams Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was elevated to assistant running backs and special teams coach in May 2025."
+   },
+   {
+    "org": "Lamar University",
+    "level": "NCAA D-I FCS",
+    "role": "Sprinter",
+    "sport": "track and field",
+    "start_year": 2019,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Proctor was a four-year sprinter on the track and field team at Lamar University"
+   },
+   {
+    "org": "Texas Southern University",
+    "level": "NCAA D-I FCS",
+    "role": "Graduate Assistant (football operations, then running backs and special teams)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Proctor began his coaching career at Texas Southern University as a graduate assistant in football operations"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Dylan Kurtz",
+  "program_id": "ncaa-462",
+  "current_title": "Assistant Football Coach (Defensive Backs)",
+  "bio_url": "https://nwusports.com/sports/football/roster/coaches/dylan-kurtz/1378",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": "Nebraska Wesleyan University",
+  "stints": [
+   {
+    "org": "Nebraska Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Dylan Kurtz begins his first year on staff with the Prairie Wolves in 2025."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

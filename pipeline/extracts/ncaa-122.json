@@ -1,0 +1,970 @@
+[
+ {
+  "name": "Greg Debeljak",
+  "program_id": "ncaa-122",
+  "current_title": "Head Coach",
+  "bio_url": "https://athletics.case.edu/sports/football/roster/coaches/greg-debeljak/853",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "John Carroll University",
+  "stints": [
+   {
+    "org": "Case Western Reserve University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was named to the position on March 24, 2004. Entering his 23rd season with the team in 2026"
+   },
+   {
+    "org": "Case Western Reserve University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Debeljak served as CWRU's head coach/offensive coordinator for three seasons before being named head coach"
+   },
+   {
+    "org": "John Carroll University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant / Quarterbacks and Receivers Coach / Offensive Coordinator",
+    "sport": "football",
+    "start_year": 1988,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Debeljak spent 12 years as an assistant (1988-00) at his alma mater, John Carroll University"
+   },
+   {
+    "org": "John Carroll University",
+    "level": "NCAA D-III",
+    "role": "Player (defensive back, quarterback, receiver, four-time letterwinner)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "On the gridiron, he lettered four times, once as a defensive back"
+   },
+   {
+    "org": "John Carroll University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "basketball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "As a basketball player, he helped the Blue Streaks to a pair of Presidents' Athletic Conference titles"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Dereck Slesh",
+  "program_id": "ncaa-122",
+  "current_title": "Co-Offensive Coordinator / Recruiting Coordinator / Offensive Line",
+  "bio_url": "https://athletics.case.edu/sports/football/roster/coaches/dereck-slesh/854",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Marietta College",
+  "stints": [
+   {
+    "org": "Case Western Reserve University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Recruiting Coordinator / Offensive Line",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "The 2026 season marks Dereck Slesh\u2019s 23rd as offensive coordinator and 26th overall at CWRU"
+   },
+   {
+    "org": "Case Western Reserve University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Slesh joined the staff in 2001 and spent his first three seasons as the defensive coordinator"
+   },
+   {
+    "org": "John Carroll University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Slesh spent three seasons (1996-97, 2000) on the staff at John Carroll University"
+   },
+   {
+    "org": "Benedictine High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "head coach at Benedictine High School from 1998-99"
+   },
+   {
+    "org": "John Carroll University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Slesh spent three seasons (1996-97, 2000) on the staff at John Carroll University"
+   },
+   {
+    "org": "Beachwood High School",
+    "level": "high school",
+    "role": "Staff Member",
+    "sport": "football",
+    "start_year": 1990,
+    "end_year": 1995,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "as a staff member at Beachwood High School from 1990-95"
+   },
+   {
+    "org": "Hawken School",
+    "level": "high school",
+    "role": "Coach (began coaching career)",
+    "sport": "football",
+    "start_year": 1988,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 1988, Slesh began his coaching career at his high school alma mater, Hawken School"
+   },
+   {
+    "org": "Marietta College",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Slesh was a football and baseball student-athlete at Marietta College"
+   },
+   {
+    "org": "Marietta College",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Slesh was a football and baseball student-athlete at Marietta College"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Warren Miller",
+  "program_id": "ncaa-122",
+  "current_title": "Defensive Coordinator / Inside Linebackers",
+  "bio_url": "https://athletics.case.edu/sports/football/roster/coaches/warren-miller/855",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Baldwin Wallace University",
+  "stints": [
+   {
+    "org": "Case Western Reserve University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Inside Linebackers",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Warren Miller enters his 14th season at CWRU and 12th as defensive coordinator in 2026"
+   },
+   {
+    "org": "Case Western Reserve University",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Miller\u2019s first two seasons with the program were spent as special teams coordinator/linebackers coach"
+   },
+   {
+    "org": "Walsh University",
+    "level": "NCAA D-II",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Miller spent five seasons as the linebackers coach at NCAA Division II Walsh University"
+   },
+   {
+    "org": "University of Minnesota, Twin Cities",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Quality Control",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Miller served for three seasons (2005-07) in a defensive quality control position at the University of Minnesota"
+   },
+   {
+    "org": "Walsh University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant / Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Miller also served as a graduate assistant and tight ends coach at Walsh from 2003-05"
+   },
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Student Assistant (Offensive Line / Tight Ends)",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "a student assistant for offensive linemen and tight ends at his alma mater, Baldwin Wallace University, from 2001-03"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jeff Ramsey",
+  "program_id": "ncaa-122",
+  "current_title": "Special Teams Coordinator / Defensive Backs",
+  "bio_url": "https://athletics.case.edu/sports/football/roster/coaches/jeff-ramsey/856",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of California, Davis",
+  "stints": [
+   {
+    "org": "Case Western Reserve University",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Defensive Backs",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Special Teams Coordinator and defensive backs coach prior to the start of the 2022 season"
+   },
+   {
+    "org": "Wabash College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Strength and Conditioning Coordinator",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "most recently completed a six-year stint as the defensive coordinator and strength and conditioning coordinator at Wabash College"
+   },
+   {
+    "org": "University of Puget Sound",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he went on to be the defensive coordinator at the University of Puget Sound from 2014-15"
+   },
+   {
+    "org": "Oberlin College",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ramsey had previously served as the Head Coach at nearby Oberlin College from 1999-2013"
+   },
+   {
+    "org": "Sonoma State University",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 1993,
+    "end_year": 1995,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ramsey was also on the coaching staff at Division II Sonoma State (1993-95)"
+   },
+   {
+    "org": "University of Nevada, Reno",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 1989,
+    "end_year": 1992,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Division I-AA Nevada-Reno (1989-92)"
+   },
+   {
+    "org": "Marietta College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 1988,
+    "end_year": 1988,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Division III Marietta (1988-89)"
+   },
+   {
+    "org": "University of Illinois",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 1986,
+    "end_year": 1989,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as a graduate assistant coach at the University of Illinois from 1986-89"
+   },
+   {
+    "org": "University of California, Davis",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 1982,
+    "end_year": 1986,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He began his career as an assistant coach at his alma mater, the University of California, Davis, from 1982-86"
+   },
+   {
+    "org": "University of California, Davis",
+    "level": "NCAA D-I FCS",
+    "role": "Player (wide receiver / quarterback)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "where he was a wide receiver and quarterback on the football team"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ron Dolciato",
+  "program_id": "ncaa-122",
+  "current_title": "Co-Offensive Coordinator",
+  "bio_url": "https://athletics.case.edu/sports/football/roster/coaches/ron-dolciato/863",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "John Carroll University",
+  "stints": [
+   {
+    "org": "Case Western Reserve University",
+    "level": "NCAA D-III",
+    "role": "Co-Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "begins his second stint on the CWRU coaching staff in 2022, serving as the team's running backs coach"
+   },
+   {
+    "org": "Case Western Reserve University",
+    "level": "NCAA D-III",
+    "role": "Senior Offensive Assistant / Running Backs Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "in 2019, when he served as the Senior Offensive Assistant and Running Backs Coach"
+   },
+   {
+    "org": "John Carroll University",
+    "level": "NCAA D-III",
+    "role": "Associate Head Coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was named the team's Offensive Coordinator in 2001 and Associate Head Coach in 2012"
+   },
+   {
+    "org": "John Carroll University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was named the team's Offensive Coordinator in 2001 and Associate Head Coach in 2012"
+   },
+   {
+    "org": "Saint Vincent College",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "including the last five as the Head Coach at Saint Vincent College"
+   },
+   {
+    "org": "John Carroll University",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "where he spent nine years as the running backs coach"
+   },
+   {
+    "org": "John Carroll University",
+    "level": "NCAA D-III",
+    "role": "Player (defensive tackle)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He was an All-Ohio Athletic Conference Honorable Mention at defensive tackle during his senior season"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jim Kiernan",
+  "program_id": "ncaa-122",
+  "current_title": "Assistant Coach - Quarterbacks",
+  "bio_url": "https://athletics.case.edu/sports/football/roster/coaches/jim-kiernan/866",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "St. Lawrence University",
+  "stints": [
+   {
+    "org": "Case Western Reserve University",
+    "level": "NCAA D-III",
+    "role": "Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jim Kiernan joined the Case Western Reserve University football coaching staff before the 2026 season as the quarterbacks coach"
+   },
+   {
+    "org": "Shaker Heights High School",
+    "level": "high school",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "most recently served as the offensive coordinator at Shaker Heights High School since the 2023 season"
+   },
+   {
+    "org": "Lake Forest College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Concordia University of Chicago (2013-18) and Lake Forest College (2019-21)"
+   },
+   {
+    "org": "Concordia University Chicago",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he had spent the previous 10 years as a collegiate offensive coordinator at both Concordia University of Chicago (2013-18)"
+   },
+   {
+    "org": "Gannon University",
+    "level": "NCAA D-II",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "guiding the Gannon University squad from 2007-11"
+   },
+   {
+    "org": "Saginaw Valley State University",
+    "level": "NCAA D-II",
+    "role": "Coordinator",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "and Saginaw Valley State (1999-06)"
+   },
+   {
+    "org": "Lakeland University",
+    "level": "NCAA D-III",
+    "role": "Coordinator",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 1998,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Lakeland (1998-99)"
+   },
+   {
+    "org": "Mercyhurst University",
+    "level": "NCAA D-I FCS",
+    "role": "Coordinator",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1998,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Mercyhurst University (1995-98)"
+   },
+   {
+    "org": "Alabama A&M University",
+    "level": "NCAA D-I FCS",
+    "role": "Coordinator",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1994,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Alabama A&M (1994-95)"
+   },
+   {
+    "org": "Kentucky Wesleyan College",
+    "level": "NCAA D-II",
+    "role": "Coordinator",
+    "sport": "football",
+    "start_year": 1990,
+    "end_year": 1994,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He has also held coordinator positions at Kentucky Wesleyan (1990-94)"
+   },
+   {
+    "org": "St. Lawrence University",
+    "level": "NCAA D-III",
+    "role": "Player (four-year letterwinner)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "St. Lawrence University, where he was a four-year letterwinner for the football team"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "John Perse",
+  "program_id": "ncaa-122",
+  "current_title": "Assistant Coach - Defensive Line",
+  "bio_url": "https://athletics.case.edu/sports/football/roster/coaches/john-perse/860",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Virginia",
+  "stints": [
+   {
+    "org": "Case Western Reserve University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Defensive Line",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "John Perse will be entering his third year on the Case Western Reserve University football staff"
+   },
+   {
+    "org": "John Carroll University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (linebackers, defensive tackles, long snappers, tight ends)",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "working with the team\u2019s linebackers, defensive tackles, long snappers, and tight ends from 2004 to 2012"
+   },
+   {
+    "org": "Willoughby South High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "After leaving John Carroll, he coached at Willoughby South High School and Orange High School."
+   },
+   {
+    "org": "Orange High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "After leaving John Carroll, he coached at Willoughby South High School and Orange High School."
+   },
+   {
+    "org": "Beachwood High School",
+    "level": "high school",
+    "role": "Defensive Coordinator / Linebackers / Defensive Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Perse coached at Beachwood High School for seven years as the defensive coordinator, linebackers coach, and defensive backs coach"
+   },
+   {
+    "org": "Shaker Heights High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He also coached at Shaker Heights High School, Western Reserve Academy, Flint High School, and Catholic University of America."
+   },
+   {
+    "org": "Western Reserve Academy",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He also coached at Shaker Heights High School, Western Reserve Academy, Flint High School, and Catholic University of America."
+   },
+   {
+    "org": "Flint High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He also coached at Shaker Heights High School, Western Reserve Academy, Flint High School, and Catholic University of America."
+   },
+   {
+    "org": "Catholic University",
+    "level": "NCAA D-III",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He also coached at Shaker Heights High School, Western Reserve Academy, Flint High School, and Catholic University of America."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Logan Techentin",
+  "program_id": "ncaa-122",
+  "current_title": "Assistant Coach - Wide Receivers",
+  "bio_url": "https://athletics.case.edu/sports/football/roster/coaches/logan-techentin/858",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Elmhurst University",
+  "stints": [
+   {
+    "org": "Case Western Reserve University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Wide Receivers",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Logan Techentin was named an assistant coach for the Case Western Reserve University football team before the 2024 season"
+   },
+   {
+    "org": "Heidelberg University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Tight Ends",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as the Assistant Coach for Tight Ends at Heidelberg University for the 2022 and 2023 seasons"
+   },
+   {
+    "org": "Elmhurst University",
+    "level": "NCAA D-III",
+    "role": "Academic and Recruiting Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he was the Academic and Recruiting Assistant at his alma mater, Elmhurst University"
+   },
+   {
+    "org": "Elmhurst University",
+    "level": "NCAA D-III",
+    "role": "Player (wide receiver, three-year letter winner)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Techentin was a three-year letter winner at Elmhurst where he played wide receiver"
+   },
+   {
+    "org": "Elmhurst University",
+    "level": "NCAA D-III",
+    "role": "Player (javelin)",
+    "sport": "track and field",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He was also a member of the track and field team and earned two all-conference honors in the javelin."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Andrew Winkler",
+  "program_id": "ncaa-122",
+  "current_title": "Assistant Coach - Running Backs",
+  "bio_url": "https://athletics.case.edu/sports/football/roster/coaches/andrew-winkler/864",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "The Ohio State University",
+  "stints": [
+   {
+    "org": "Case Western Reserve University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Running Backs",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Andrew Winkler joined the Case Western Reserve University football coaching staff before the start of the 2026 season"
+   },
+   {
+    "org": "Medina City Schools",
+    "level": "high school",
+    "role": "Assistant Eighth- and Ninth-Grade Football Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he was the assistant eighth- and ninth-grade football coach at Medina in 2024 and 2025"
+   },
+   {
+    "org": "Fast Twitch Sports Performance",
+    "level": "unknown",
+    "role": "President and Director of Training / Senior Advisor",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "at Fast Twitch Sports Performance in Dayton, Ohio from 2008-2025"
+   },
+   {
+    "org": "The Ohio State University",
+    "level": "NCAA D-I FBS",
+    "role": "Football Performance Coach",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Winkler also served as the Football Performance Coach at the Ohio State University from 2005-08"
+   },
+   {
+    "org": "University of Mount Union",
+    "level": "NCAA D-III",
+    "role": "Player (quarterback)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Winkler was a quarterback at the University of Mount Union, helping his team win the 2002 National Championship"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Paul Yappel",
+  "program_id": "ncaa-122",
+  "current_title": "Assistant Coach - Assistant Offensive Line",
+  "bio_url": "https://athletics.case.edu/sports/football/roster/coaches/paul-yappel/865",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "John Carroll University",
+  "stints": [
+   {
+    "org": "Case Western Reserve University",
+    "level": "NCAA D-III",
+    "role": "Assistant Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Paul Yappel joined the Case Western Reserve University football coaching staff before the start of the 2026 season"
+   },
+   {
+    "org": "Saint Ignatius High School",
+    "level": "high school",
+    "role": "Offensive Line Coach / Junior Varsity Head Coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as the offensive line coach from 2012-21"
+   },
+   {
+    "org": "Archbishop Hoban High School",
+    "level": "high school",
+    "role": "Wide Receivers / Quarterbacks Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Yappel was the wide receivers and quarterbacks coach at Archbishop Hoban High School in Akron, Ohio"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Rocky Zingale",
+  "program_id": "ncaa-122",
+  "current_title": "Assistant Coach - Outside Linebackers",
+  "bio_url": "https://athletics.case.edu/sports/football/roster/coaches/rocky-zingale/913",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Ohio University",
+  "stints": [
+   {
+    "org": "Case Western Reserve University",
+    "level": "NCAA D-III",
+    "role": "Outside Linebackers Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "as the outside linebackers coach before the start of the 2026 campaign"
+   },
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Tight Ends Coach / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as the tight ends coach and special teams coordinator at Baldwin Wallace University during the 2024 and 2025 seasons"
+   },
+   {
+    "org": "Wittenberg University",
+    "level": "NCAA D-III",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "including at Wittenberg University, the Naval Academy, and Eastern Illinois University"
+   },
+   {
+    "org": "U.S. Naval Academy",
+    "level": "NCAA D-I FBS",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "including at Wittenberg University, the Naval Academy, and Eastern Illinois University"
+   },
+   {
+    "org": "Eastern Illinois University",
+    "level": "NCAA D-I FCS",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "including at Wittenberg University, the Naval Academy, and Eastern Illinois University"
+   },
+   {
+    "org": "Saint Ignatius High School",
+    "level": "high school",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Zingale prepped at Saint Ignatius High School in Cleveland, helping the team win the 2011 State Championship"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

@@ -1,0 +1,1295 @@
+[
+ {
+  "name": "Brian Polian",
+  "program_id": "ncaa-320",
+  "current_title": "Head Coach",
+  "bio_url": "https://jcusports.com/sports/football/roster/coaches/brian-polian/2583",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "John Carroll University",
+  "stints": [
+   {
+    "org": "John Carroll University",
+    "level": "NCAA D-III",
+    "role": "Head Football Coach / Vice President for Athletics",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was named the Head Football Coach at John Carroll on January 20, 2026"
+   },
+   {
+    "org": "Louisiana State University",
+    "level": "NCAA D-I FBS",
+    "role": "Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "where he served as Special Teams Coordinator in 2022"
+   },
+   {
+    "org": "University of Notre Dame",
+    "level": "NCAA D-I FBS",
+    "role": "Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Polian served as the Special Teams Coordinator at the University of Notre Dame from 2017-21"
+   },
+   {
+    "org": "University of Nevada, Reno",
+    "level": "NCAA D-I FBS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2013-17, Polian guided Nevada as head football coach."
+   },
+   {
+    "org": "Texas A&M University, College Station",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Texas A&M (2012)"
+   },
+   {
+    "org": "Stanford University",
+    "level": "NCAA D-I FBS",
+    "role": "Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He also served as special teams coordinator at the University of Notre Dame, Stanford University, and LSU"
+   },
+   {
+    "org": "University of Notre Dame",
+    "level": "NCAA D-I FBS",
+    "role": "Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Polian worked as the Special Teams Coordinator at Notre Dame from 2005-09"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "University of Central Florida (2004)"
+   },
+   {
+    "org": "University at Buffalo, the State University of New York",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "University of Buffalo 1998; 2001-03)"
+   },
+   {
+    "org": "Baylor University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Baylor University (1999-2000)"
+   },
+   {
+    "org": "University at Buffalo, the State University of New York",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 1998,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "University of Buffalo 1998; 2001-03)"
+   },
+   {
+    "org": "Michigan State University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant (under Nick Saban)",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "starting his career in 1997 at Michigan State under the legendary Nick Saban"
+   },
+   {
+    "org": "John Carroll University",
+    "level": "NCAA D-III",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": 1993,
+    "end_year": 1996,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "following a four-year stint on the JCU Football Team"
+   },
+   {
+    "org": "Louisiana State University",
+    "level": "NCAA D-I FBS",
+    "role": "Associate Athletics Director / General Manager",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "before transitioning to Associate Athletics Director and General Manager"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Dean Paul",
+  "program_id": "ncaa-320",
+  "current_title": "Defensive Coordinator / Associate Head Coach",
+  "bio_url": "https://jcusports.com/sports/football/roster/coaches/dean-paul/2572",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Mount Union",
+  "stints": [
+   {
+    "org": "John Carroll University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Associate Head Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Dean Paul enters his third season on the JCU Football coaching staff in 2026"
+   },
+   {
+    "org": "Ohio Northern University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Paul most recently enjoyed a successful 20-year run as the head coach for Ohio Northern."
+   },
+   {
+    "org": "Thomas More University",
+    "level": "NCAA D-II",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Paul enjoyed a successful run at Thomas More College. Paul worked as the head coach for the Saints"
+   },
+   {
+    "org": "University of Mount Union",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Paul also spent assistant coaching stints at Mount Union, Allegheny, Tulane, the College of Wooster, and Fordham."
+   },
+   {
+    "org": "Allegheny College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Paul also spent assistant coaching stints at Mount Union, Allegheny, Tulane, the College of Wooster, and Fordham."
+   },
+   {
+    "org": "Tulane University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Paul also spent assistant coaching stints at Mount Union, Allegheny, Tulane, the College of Wooster, and Fordham."
+   },
+   {
+    "org": "The College of Wooster",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Paul also spent assistant coaching stints at Mount Union, Allegheny, Tulane, the College of Wooster, and Fordham."
+   },
+   {
+    "org": "Fordham University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Paul also spent assistant coaching stints at Mount Union, Allegheny, Tulane, the College of Wooster, and Fordham."
+   },
+   {
+    "org": "University of Mount Union",
+    "level": "NCAA D-III",
+    "role": "Running Back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 1990,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He is a 1990 Mount Union graduate, earning All-OAC honors at running back in 1988 and 1990."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Scott Phillips",
+  "program_id": "ncaa-320",
+  "current_title": "Offensive Coordinator / Quarterback Coach",
+  "bio_url": "https://jcusports.com/sports/football/roster/coaches/scott-phillips/2608",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "The Ohio State University",
+  "stints": [
+   {
+    "org": "John Carroll University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "enters his first season as Offensive Coordinator / Quarterbacks Coach for the Blue Streaks in 2026"
+   },
+   {
+    "org": "Kent State University",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Player Personnel & Recruiting",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Phillips served as the Director of Player Personnel & Recruiting at Kent State in 2024"
+   },
+   {
+    "org": "Westminster College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Co-Offensive Coordinator / Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "During the 2023 season, Phillips worked as the co-offensive coordinator and Quarterback coach at Westminster College."
+   },
+   {
+    "org": "University of Toledo",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "For the 2022 season, Phillips worked as Assistant Quarterback Coach at the University of Toledo"
+   },
+   {
+    "org": "Hula Bowl",
+    "level": "unknown",
+    "role": "Assistant Director of Scouting / Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "assistant director of scouting and quarterbacks coach for the Hula Bowl College All-Star Game"
+   },
+   {
+    "org": "American Bowl",
+    "level": "unknown",
+    "role": "Executive Director / Offensive Coordinator (Warhawks) for the game",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Phillips most recently served as the Executive Director of the American Bowl."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Pat Denecke",
+  "program_id": "ncaa-320",
+  "current_title": "Offensive Line Coach / Run Game Coordinator",
+  "bio_url": "https://jcusports.com/sports/football/roster/coaches/pat-denecke/2609",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Washington & Jefferson College",
+  "stints": [
+   {
+    "org": "John Carroll University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach / Run Game Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "enters his first season as Offensive Line Coach for the Blue Streaks in 2026"
+   },
+   {
+    "org": "College of the Holy Cross",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he served as the offensive line coach at College of the Holy Cross"
+   },
+   {
+    "org": "Western Illinois University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Coordinator / Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Denecke was the offensive coordinator and offensive line coach at Western Illinois University in 2023"
+   },
+   {
+    "org": "Valparaiso University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He coached the offensive line at Valparaiso University in 2022"
+   },
+   {
+    "org": "University of Maine",
+    "level": "NCAA D-I FCS",
+    "role": "Tight Ends Coach / Assistant Head Coach / Run Game Coordinator / Offensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Denecke spent several seasons at University of Maine, where he worked as assistant head coach, run game coordinator"
+   },
+   {
+    "org": "University of Nevada, Reno",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He also served as a graduate assistant at University of Nevada, Reno"
+   },
+   {
+    "org": "Bethany College",
+    "level": "NAIA",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "began his coaching career as the offensive line coach at Bethany College"
+   },
+   {
+    "org": "Washington and Jefferson College",
+    "level": "NCAA D-III",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Denecke played collegiately on the offensive line at Washington & Jefferson College, where he was a three-year letterman"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Nate Dean",
+  "program_id": "ncaa-320",
+  "current_title": "Defensive Backs Coach / Recruiting Coordinator",
+  "bio_url": "https://jcusports.com/sports/football/roster/coaches/nate-dean/2577",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Ohio Northern University",
+  "stints": [
+   {
+    "org": "John Carroll University",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Nate Dean enters his second season on the JCU Football coaching staff in 2026"
+   },
+   {
+    "org": "Mount St. Joseph University",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Dean's last stop was at Mount St. Joseph, where he coached the defensive backs last season."
+   },
+   {
+    "org": "Hiram College",
+    "level": "NCAA D-III",
+    "role": "Cornerbacks Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Dean was the cornerbacks coach at Hiram College in 2023"
+   },
+   {
+    "org": "Villa Angela-St. Joseph High School",
+    "level": "high school",
+    "role": "Track Coach",
+    "sport": "track and field",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "The Euclid native also coached track at Villa Angela-Saint Joseph"
+   },
+   {
+    "org": "Speed & Strength Systems",
+    "level": "unknown",
+    "role": "Intern",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "interned at Speed & Strength Systems"
+   },
+   {
+    "org": "Ohio Northern University",
+    "level": "NCAA D-III",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "earned three football letters as a wideout at Ohio Northern, also competing in track & field"
+   },
+   {
+    "org": "Ohio Northern University",
+    "level": "NCAA D-III",
+    "role": "Sprinter (indoor 200m)",
+    "sport": "track and field",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Dean earned All-American honors in 2020 in the indoor 200m"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jack Bush",
+  "program_id": "ncaa-320",
+  "current_title": "Wide Receivers Coach",
+  "bio_url": "https://jcusports.com/sports/football/roster/coaches/jack-bush/2610",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Albion College",
+  "stints": [
+   {
+    "org": "John Carroll University",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "enters his first season as Wide Receivers Coach for the Blue Streaks in 2026"
+   },
+   {
+    "org": "Hillsdale College",
+    "level": "NCAA D-II",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Bush arrives in University Heights following a 2-season stint at Hillsdale College as the running backs coach."
+   },
+   {
+    "org": "Central Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Graduate Assistant",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "followed by a year as an offensive graduate assistant at Central Michigan University in 2023"
+   },
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Volunteer Offensive Quality Control / Assistant Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "first as a volunteer offensive quality control and assistant tight ends coach at Northwestern University in 2022"
+   },
+   {
+    "org": "Chelsea High School",
+    "level": "high school",
+    "role": "Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Bush spent a year as quarterbacks coach at his alma mater, Chelsea High School in 2018"
+   },
+   {
+    "org": "Albion College",
+    "level": "NCAA D-III",
+    "role": "Quarterback / Team Captain",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2021,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A four-year starting quarterback for the Britons"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "JT Monahan",
+  "program_id": "ncaa-320",
+  "current_title": "Defensive Line Coach",
+  "bio_url": "https://jcusports.com/sports/football/roster/coaches/jt-monahan/2579",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "University of Rochester",
+  "stints": [
+   {
+    "org": "John Carroll University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "enters his second season as Defensive Line Coach for the Blue Streaks in 2026"
+   },
+   {
+    "org": "University of Rochester",
+    "level": "NCAA D-III",
+    "role": "Defensive Lineman",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Monahan was an impact performer as a defensive lineman at the University of Rochester."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Alex Wood",
+  "program_id": "ncaa-320",
+  "current_title": "Tight Ends Coach",
+  "bio_url": "https://jcusports.com/sports/football/roster/coaches/alex-wood/2612",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Iowa",
+  "stints": [
+   {
+    "org": "John Carroll University",
+    "level": "NCAA D-III",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "enters his first season as Tight Ends Coach for the Blue Streaks in 2026"
+   },
+   {
+    "org": "Florida A&M University",
+    "level": "NCAA D-I FCS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Wood then served as head coach for the Florida A&M Rattlers from 2015\u201317."
+   },
+   {
+    "org": "University at Buffalo, the State University of New York",
+    "level": "NCAA D-I FBS",
+    "role": "Interim Head Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "four seasons at the University of Buffalo, where he served as the offensive coordinator and quarterbacks coach"
+   },
+   {
+    "org": "University at Buffalo, the State University of New York",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Coordinator / Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "four seasons at the University of Buffalo, where he served as the offensive coordinator and quarterbacks coach"
+   },
+   {
+    "org": "University of Arkansas, Fayetteville",
+    "level": "NCAA D-I FBS",
+    "role": "Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "moving back to the collegiate ranks in 2006 as quarterbacks coach at Arkansas for two seasons"
+   },
+   {
+    "org": "Minnesota Vikings",
+    "level": "pro/semi-pro",
+    "role": "Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "serve as quarterbacks coach with the Minnesota Vikings, where he worked for four seasons"
+   },
+   {
+    "org": "James Madison University",
+    "level": "NCAA D-I FBS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1998,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Wood became the head coach at James Madison University. From 1995\u201398"
+   },
+   {
+    "org": "Wake Forest University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Coordinator / Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 1993,
+    "end_year": 1994,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "a two-year stint as offensive coordinator / quarterbacks coach at Wake Forest from 1993-94"
+   },
+   {
+    "org": "University of Miami (Florida)",
+    "level": "NCAA D-I FBS",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 1989,
+    "end_year": 1992,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Wood spent four seasons as running backs coach for the Miami Hurricanes"
+   },
+   {
+    "org": "Washington State University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 1987,
+    "end_year": 1988,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Washington State (1987-88)"
+   },
+   {
+    "org": "University of Wyoming",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 1985,
+    "end_year": 1986,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Wyoming (1985-86)"
+   },
+   {
+    "org": "Southern University, Baton Rouge",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 1982,
+    "end_year": 1984,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Southern University (1982-84)"
+   },
+   {
+    "org": "Southern Illinois University at Carbondale",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 1981,
+    "end_year": 1981,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Southern Illinois (1981)"
+   },
+   {
+    "org": "Kent State University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 1978,
+    "end_year": 1979,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Kent State (1978-79)"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 1978,
+    "end_year": 1978,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "beginning his coaching career as a graduate assistant at Iowa in 1978"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Running Back / Special Teams",
+    "sport": "football",
+    "start_year": 1975,
+    "end_year": 1977,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Wood went on to play college football on the Iowa Hawkeyes football from 1975\u20131977 as a running back"
+   },
+   {
+    "org": "University of Delaware",
+    "level": "NCAA D-I FBS",
+    "role": "Wide Receivers / Quarterbacks Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "most recently served on the staff of the Delaware Fightin' Blue Hens football team"
+   },
+   {
+    "org": "Pittsburgh Maulers",
+    "level": "pro/semi-pro",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Wood worked as wide receivers coach for the Pittsburgh Maulers"
+   },
+   {
+    "org": "University of Delaware",
+    "level": "NCAA D-I FBS",
+    "role": "Quarterbacks / Wide Receivers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Wood spent two stints at the University of Delaware as quarterbacks / wide receivers coach."
+   },
+   {
+    "org": "Miami University (Ohio)",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "A one-year stint at Miami (Ohio)"
+   },
+   {
+    "org": "Cincinnati Bengals",
+    "level": "pro/semi-pro",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He also spent time with the Cincinnati Bengals and Arizona Cardinals"
+   },
+   {
+    "org": "Arizona Cardinals",
+    "level": "pro/semi-pro",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He also spent time with the Cincinnati Bengals and Arizona Cardinals"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Felicia Teeter",
+  "program_id": "ncaa-320",
+  "current_title": "Running Backs Coach",
+  "bio_url": "https://jcusports.com/sports/football/roster/coaches/felicia-teeter/2718",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Angelo State University",
+  "stints": [
+   {
+    "org": "John Carroll University",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Running Backs Coach for JCU Football in 2026-27"
+   },
+   {
+    "org": "John Carroll University",
+    "level": "NCAA D-III",
+    "role": "Head Coach, Women's Flag Football",
+    "sport": "women's flag football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "enters her first year as the Head Coach of Women's Flag Football"
+   },
+   {
+    "org": "American Bowl",
+    "level": "unknown",
+    "role": "Soldier Coach (Soldiers to Sidelines)",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": 2026,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Teeter received the opportunity to be a soldier coach for the 2026 American Bowl"
+   },
+   {
+    "org": "Bethel College",
+    "level": "NAIA",
+    "role": "Defensive Line / Running Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Teeter helped with the defensive line. Then when a new coach arrived, she worked with the running back room."
+   },
+   {
+    "org": "Bethel College",
+    "level": "NAIA",
+    "role": "Flag Football Coach (building the program)",
+    "sport": "women's flag football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "growing the nascent flag football program at Bethel"
+   },
+   {
+    "org": "Pratt Community College",
+    "level": "NJCAA/JUCO",
+    "role": "Head Flag Football Coach",
+    "sport": "women's flag football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Teeter then became head flag football coach at Pratt Community College"
+   },
+   {
+    "org": "Lubbock Independent School District (high school)",
+    "level": "high school",
+    "role": "Getback Coach / Varsity Tight Ends / Fullback Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Teeter soon earned a promotion to the varsity tight ends/fullback coach."
+   },
+   {
+    "org": "Lubbock Independent School District (middle school)",
+    "level": "unknown",
+    "role": "7th / 8th Grade Coach (Offensive and Defensive Lines, Offensive Play-Caller)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Her first football coaching position was with Lubbock Independent School District, coaching the 7th grade and 8th grade"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "RJ Bertini",
+  "program_id": "ncaa-320",
+  "current_title": "Inside Linebackers Coach",
+  "bio_url": "https://jcusports.com/sports/football/roster/coaches/rj-bertini/2670",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Cincinnati",
+  "stints": [
+   {
+    "org": "John Carroll University",
+    "level": "NCAA D-III",
+    "role": "Inside Linebackers Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "enters his first season as inside linebackers coach at John Carroll in 2026"
+   },
+   {
+    "org": "Kent State University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant (Defense / Linebackers)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Bertini previously served as a graduate assistant at Kent State University for two seasons."
+   },
+   {
+    "org": "University of Cincinnati",
+    "level": "NCAA D-I FBS",
+    "role": "Student Assistant Coach (Outside Linebackers)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Bertini served as a student assistant coach for the Bearcats"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Kenzel Kelly",
+  "program_id": "ncaa-320",
+  "current_title": "Outside Linebackers Coach",
+  "bio_url": "https://jcusports.com/sports/football/roster/coaches/kenzel-kelly/2611",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Grand Valley State University",
+  "stints": [
+   {
+    "org": "John Carroll University",
+    "level": "NCAA D-III",
+    "role": "Outside Linebackers Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "enters his first season as Outside Linebackers Coach for the Blue Streaks in 2026"
+   },
+   {
+    "org": "Louisiana State University",
+    "level": "NCAA D-I FBS",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "For the Tigers, Kelly appeared in 2 games in 2024 and 3 games in 2025."
+   },
+   {
+    "org": "Grand Valley State University",
+    "level": "NCAA D-II",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2023,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Kelly played for four seasons at Grand Valley State before transferring to Louisiana State University in 2024"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mike Soeder",
+  "program_id": "ncaa-320",
+  "current_title": "Defensive Assistant",
+  "bio_url": "https://jcusports.com/sports/football/roster/coaches/mike-soeder/2568",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "John Carroll University",
+  "stints": [
+   {
+    "org": "John Carroll University",
+    "level": "NCAA D-III",
+    "role": "Defensive Assistant",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Mike Soeder enters his fourth season on the JCU Football coaching staff in 2026"
+   },
+   {
+    "org": "John Carroll University",
+    "level": "NCAA D-III",
+    "role": "Cornerback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Soeder played football for John Carroll, graduating in 1999."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jeff Welsch",
+  "program_id": "ncaa-320",
+  "current_title": "Defensive Assistant",
+  "bio_url": "https://jcusports.com/sports/football/roster/coaches/jeff-welsch/2691",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "John Carroll University",
+    "level": "NCAA D-III",
+    "role": "Defensive Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Assistant"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "JP Germano",
+  "program_id": "ncaa-320",
+  "current_title": "Graduate Assistant (Offense)",
+  "bio_url": "https://jcusports.com/sports/football/roster/coaches/jp-germano/2693",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "John Carroll University",
+  "stints": [
+   {
+    "org": "John Carroll University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant (Offense)",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Germano serves as a graduate assistant on the offensive side of the ball."
+   },
+   {
+    "org": "John Carroll University",
+    "level": "NCAA D-III",
+    "role": "Safety",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Germano played in a total of 36 games at John Carroll."
+   },
+   {
+    "org": "John Carroll University",
+    "level": "NCAA D-III",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2025,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Germano played in a total of 36 games at John Carroll."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tommy Wasinski",
+  "program_id": "ncaa-320",
+  "current_title": "Graduate Assistant (Defense)",
+  "bio_url": "https://jcusports.com/sports/football/roster/coaches/tommy-wasinski/2694",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "John Carroll University",
+  "stints": [
+   {
+    "org": "John Carroll University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant (Defense)",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Wasinski serves as a graduate assistant on the offensive side of the ball."
+   },
+   {
+    "org": "John Carroll University",
+    "level": "NCAA D-III",
+    "role": "Defensive Lineman / Team Captain",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2025,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Wasinski starred as a defensive lineman for JCU, particularly during the 2025 season."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Chris Russo",
+  "program_id": "ncaa-320",
+  "current_title": "Director of Scouting",
+  "bio_url": "https://jcusports.com/sports/football/roster/coaches/chris-russo/2692",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Ohio University",
+  "stints": [
+   {
+    "org": "John Carroll University",
+    "level": "NCAA D-III",
+    "role": "Director of Scouting",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Chris Russo enters his first season on the staff for JCU Football in the 2026-27 academic year."
+   },
+   {
+    "org": "Ohio University",
+    "level": "NCAA D-I FBS",
+    "role": "Football Recruiting and Player Personnel Intern",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Russo served as a Football Recruiting and Player Personnel Intern at Ohio University from September 2025"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Brendan Joyce",
+  "program_id": "ncaa-320",
+  "current_title": "Quality Control",
+  "bio_url": "https://jcusports.com/sports/football/roster/coaches/brendan-joyce/2700",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "John Carroll University",
+    "level": "NCAA D-III",
+    "role": "Quality Control",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Brendan Joyce enters his first season on the staff for JCU Football in the 2026-27 academic year."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

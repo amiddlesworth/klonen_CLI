@@ -1,0 +1,135 @@
+[
+ {
+  "name": "Dr. Tredell Dorsey",
+  "program_id": "ncaa-270",
+  "current_title": "Director of Sports Performance - Football",
+  "bio_url": "https://hamptonpirates.com/staff-directory/dr-tredell-dorsey/1607",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Rhode Island",
+  "stints": [
+   {
+    "org": "Georgia Tech",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director, Sports Performance",
+    "sport": "strength and conditioning (sport unspecified)",
+    "start_year": 2002,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Director, Sports Performance, Georgia Tech, 2002-04"
+   },
+   {
+    "org": "Velocity Sports Performance (Memphis, Tenn.)",
+    "level": "other",
+    "role": "Director",
+    "sport": "strength and conditioning (sport unspecified)",
+    "start_year": 2004,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Director, Velocity Sports Performance (Memphis, Tenn.), 2004-05"
+   },
+   {
+    "org": "Georgia State University",
+    "level": "unknown",
+    "role": "Head Strength Coach",
+    "sport": "strength and conditioning (sport unspecified)",
+    "start_year": 2005,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Head Strength Coach, Georgia State, 2005-08"
+   },
+   {
+    "org": "Delaware State University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Athletics Director, Sports Performance",
+    "sport": "strength and conditioning (sport unspecified)",
+    "start_year": 2008,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Athletics Director, Sports Performance, Delaware State, 2008-09"
+   },
+   {
+    "org": "Alabama State University",
+    "level": "NCAA D-I FCS",
+    "role": "Head Strength Coach",
+    "sport": "strength and conditioning (sport unspecified)",
+    "start_year": 2009,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Head Strength Coach, Alabama State, 2009-10"
+   },
+   {
+    "org": "Cleveland State University",
+    "level": "unknown",
+    "role": "Head Strength & Conditioning Coach",
+    "sport": "strength and conditioning (sport unspecified)",
+    "start_year": 2010,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Head Strength & Conditioning Coach, Cleveland State, 2010-15"
+   },
+   {
+    "org": "University of Central Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Strength & Conditioning",
+    "sport": "strength and conditioning (sport unspecified)",
+    "start_year": 2013,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Director of Strength & Conditioning, Central Florida, 2013-16"
+   },
+   {
+    "org": "Georgia Southern University",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Strength & Conditioning",
+    "sport": "strength and conditioning (sport unspecified)",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Director of Strength & Conditioning, Georgia Southern, 2016"
+   },
+   {
+    "org": "Lane College",
+    "level": "NCAA D-II",
+    "role": "Head Strength & Conditioning Coach",
+    "sport": "strength and conditioning (sport unspecified)",
+    "start_year": 2018,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Head Strength & Conditioning Coach, Lane, 2018-20"
+   },
+   {
+    "org": "Morgan State University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Athletics Director of Sports Performance",
+    "sport": "strength and conditioning (sport unspecified)",
+    "start_year": 2020,
+    "end_year": 2026,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Athletics Director of Sports Performance, Morgan State, 2020-26"
+   },
+   {
+    "org": "Hampton University",
+    "level": "NCAA D-I FCS",
+    "role": "Director of Sports Performance-Football",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Director of Sports Performance-Football, Hampton, 2026-present"
+   }
+  ],
+  "notes": "Bio is a resume-style list. Strength/performance roles before Hampton do not name a sport (Georgia State and Cleveland State had no football then), so sport marked unspecified. Cleveland State (2010-15) and UCF (2013-16) years overlap as printed. Education: B.S. Rhode Island 1999, M.Ed. Springfield 2002, Ed.D. Argosy 2013. Bundle header lists Hampton as D-III; Hampton football is FCS, used for level."
+ }
+]

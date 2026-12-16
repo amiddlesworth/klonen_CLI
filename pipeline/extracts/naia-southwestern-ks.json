@@ -1,0 +1,774 @@
+[
+ {
+  "name": "Brad Griffin",
+  "program_id": "naia-southwestern-ks",
+  "current_title": "Head Coach",
+  "bio_url": "https://buildersports.com/sports/football/roster/coaches/brad-griffin/642",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Emporia State University",
+  "stints": [
+   {
+    "org": "Southwestern College (Kansas)",
+    "level": "NAIA",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "named the 28th head football coach in Southwestern College history in January 2015"
+   },
+   {
+    "org": "William Penn University",
+    "level": "NAIA",
+    "role": "Defensive Coordinator / Linebackers Coach",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Griffin spent 11 seasons at William Penn University in Oskaloosa, Iowa, where he served as defensive coordinator"
+   },
+   {
+    "org": "Emporia State University",
+    "level": "NCAA D-II",
+    "role": "Full-time Assistant Coach",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "remained with the program as a graduate assistant for two years before becoming a full-time assistant in 2003"
+   },
+   {
+    "org": "Emporia State University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "remained with the program as a graduate assistant for two years"
+   },
+   {
+    "org": "Emporia State University",
+    "level": "NCAA D-II",
+    "role": "running back",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2000,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Griffin attended Emporia State University, where he played running back from 1999-2000"
+   },
+   {
+    "org": "Hutchinson Community College",
+    "level": "NJCAA/JUCO",
+    "role": "running back",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 1997,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Hutchinson Community College in Hutchinson, Kansas, from 1996-1997, where he also played running back"
+   },
+   {
+    "org": "Hutchinson Community College",
+    "level": "NJCAA/JUCO",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He later served one season as an assistant coach at Hutchinson before moving on to Emporia State"
+   }
+  ],
+  "notes": "12th season in 2026. William Penn years derived (11 seasons ending before 2015). Graduated Emporia State 2000. Timing of Hutchinson assistant season unclear. Level set to NAIA per bio text (KCAC, NAIA playoffs); bundle header says NCAA D-III."
+ },
+ {
+  "name": "Ryan Nelson",
+  "program_id": "naia-southwestern-ks",
+  "current_title": "Offensive Coordinator / QB's",
+  "bio_url": "https://buildersports.com/sports/football/roster/coaches/ryan-nelson/643",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Tabor College",
+  "stints": [
+   {
+    "org": "Southwestern College (Kansas)",
+    "level": "NAIA",
+    "role": "Offensive Coordinator and Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ryan Nelson joined Southwestern as the Offensive Coordinator and Quarterback's coach in 2022"
+   },
+   {
+    "org": "Tabor College",
+    "level": "NAIA",
+    "role": "Offensive Coordinator (QBs and tight ends)",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Offensive Coordinator position at Tabor College. He served in that capacity for the last three seasons"
+   },
+   {
+    "org": "Santa Barbara City College",
+    "level": "NJCAA/JUCO",
+    "role": "Wide Receivers Coach and Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Wide Reciever's Coach and Recruiting Coordinator at Santa Barbara City College from 2016-19"
+   },
+   {
+    "org": "Lindenwood University",
+    "level": "NCAA D-II",
+    "role": "Offensive Assistant and Director of Football Operations",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "NCAA DII Lindenwood University where he was an Offensive Assistant and the Director of Football Operations"
+   },
+   {
+    "org": "Southwestern College (California)",
+    "level": "NJCAA/JUCO",
+    "role": "quarterback",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2008,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Following a strong two year run from 2007-08"
+   },
+   {
+    "org": "Northern Arizona University",
+    "level": "NCAA D-I FCS",
+    "role": "quarterback",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2011,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "transferred to Northern Arizona University where he competed with the Lumberjacks from 2009-11"
+   },
+   {
+    "org": "Tabor College",
+    "level": "NAIA",
+    "role": "quarterback / team captain",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "finished his playing career as the team captain and QB at Tabor College"
+   }
+  ],
+  "notes": "Tabor OC years derived from 'last three seasons' before 2022. Bachelor's from Tabor 2014. Level set to NAIA per bio text (KCAC, NAIA playoffs); bundle header says NCAA D-III."
+ },
+ {
+  "name": "Austin Jackson",
+  "program_id": "naia-southwestern-ks",
+  "current_title": "Defensive Coordinator/Defensive Line",
+  "bio_url": "https://buildersports.com/sports/football/roster/coaches/austin-jackson/644",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Southwestern College (Kansas)",
+    "level": "NAIA",
+    "role": "Defensive Coordinator/Defensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Coordinator/Defensive Line"
+   }
+  ],
+  "notes": "Bio page has no text; only current job recorded. Level set to NAIA per bio text (KCAC, NAIA playoffs); bundle header says NCAA D-III."
+ },
+ {
+  "name": "Conner Cheney",
+  "program_id": "naia-southwestern-ks",
+  "current_title": "Wide Receivers",
+  "bio_url": "https://buildersports.com/sports/football/roster/coaches/conner-cheney/646",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Southwestern College (Kansas)",
+  "stints": [
+   {
+    "org": "Southwestern College (Kansas)",
+    "level": "NAIA",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2025, he transitioned to coaching the wide receivers"
+   },
+   {
+    "org": "Southwestern College (Kansas)",
+    "level": "NAIA",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He began his coaching career at Southwestern in 2024 as the tight ends coach"
+   },
+   {
+    "org": "Southwestern College (Kansas)",
+    "level": "other",
+    "role": "Head Coach (flag football)",
+    "sport": "flag football",
+    "start_year": 2027,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "The 2027 season will mark his first year leading the flag football program"
+   },
+   {
+    "org": "Southwestern College (Kansas)",
+    "level": "NAIA",
+    "role": "player",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Cheney was a member of the Southwestern football program from 2020 to 2024"
+   }
+  ],
+  "notes": "Bachelor's 2023, master's 2024 from Southwestern. Flag football HC role begins 2027. Level set to NAIA per bio text (KCAC, NAIA playoffs); bundle header says NCAA D-III."
+ },
+ {
+  "name": "Keyshawn Wyatt",
+  "program_id": "naia-southwestern-ks",
+  "current_title": "Running Backs",
+  "bio_url": "https://buildersports.com/sports/football/roster/coaches/keyshawn-wyatt/648",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Southwestern College (Kansas)",
+  "stints": [
+   {
+    "org": "Southwestern College (Kansas)",
+    "level": "NAIA",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the coaching staff as the Running Backs' Coach in 2022"
+   },
+   {
+    "org": "Southwestern College (Kansas)",
+    "level": "NAIA",
+    "role": "running back",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2021,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Being an alumnus of Southwestern College, and the football team (2017-2021)"
+   }
+  ],
+  "notes": "Non-sports job: Admissions Representative for Southwestern College. Level set to NAIA per bio text (KCAC, NAIA playoffs); bundle header says NCAA D-III."
+ },
+ {
+  "name": "Tristan  Jeffers",
+  "program_id": "naia-southwestern-ks",
+  "current_title": "Offensive Line",
+  "bio_url": "https://buildersports.com/sports/football/roster/coaches/tristan-jeffers/649",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "McPherson College",
+  "stints": [
+   {
+    "org": "Southwestern College (Kansas)",
+    "level": "NAIA",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Tristan Jeffers joined the Southwestern College football coaching staff in 2026"
+   },
+   {
+    "org": "Cisco College",
+    "level": "NJCAA/JUCO",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": 2026,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "before coaching the offensive line in 2026"
+   },
+   {
+    "org": "Cisco College",
+    "level": "NJCAA/JUCO",
+    "role": "Tight Ends and Running Backs Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he worked with the tight ends and running backs in 2025"
+   },
+   {
+    "org": "Nebraska Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Tight Ends Coach / assistant offensive line",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jeffers spent the 2024-25 season at Nebraska Wesleyan, working with the tight ends"
+   },
+   {
+    "org": "McPherson College",
+    "level": "NAIA",
+    "role": "Assistant Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "McPherson College, serving as an assistant offensive line coach from 2023-24"
+   },
+   {
+    "org": "McPherson College",
+    "level": "NAIA",
+    "role": "offensive lineman",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "played collegiately at McPherson, competing on the offensive line from 2019-22"
+   }
+  ],
+  "notes": "Cisco 2026 OL stint as stated in bio (overlaps SWC 2026 start). Level set to NAIA per bio text (KCAC, NAIA playoffs); bundle header says NCAA D-III."
+ },
+ {
+  "name": "Justin Price",
+  "program_id": "naia-southwestern-ks",
+  "current_title": "Part-Time Assistant - Defensive Line",
+  "bio_url": "https://buildersports.com/sports/football/roster/coaches/justin-price/650",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Southwestern College (Kansas)",
+    "level": "NAIA",
+    "role": "Part-Time Assistant - Defensive Line",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Justin Price enters his tenth season as a member of the Moundbuilder coaching staff"
+   },
+   {
+    "org": "Winfield High School (KS)",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was the Head Coach of the Viking program from 2006-2015"
+   },
+   {
+    "org": "Winfield High School (KS)",
+    "level": "high school",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as the Defensive Coordinator from 2003-2005"
+   },
+   {
+    "org": "Rifle High School (CO)",
+    "level": "high school",
+    "role": "Defensive Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Price has also made coaching stops at Rifle High School in Colorado"
+   },
+   {
+    "org": "Medicine Lodge High School (KS)",
+    "level": "high school",
+    "role": "Defensive Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Medicine Lodge High School in Kansas"
+   }
+  ],
+  "notes": "Start year derived from tenth season in 2026. Level set to NAIA per bio text (KCAC, NAIA playoffs); bundle header says NCAA D-III."
+ },
+ {
+  "name": "Shawn Henry",
+  "program_id": "naia-southwestern-ks",
+  "current_title": "Tight Ends",
+  "bio_url": "https://buildersports.com/sports/football/roster/coaches/shawn-henry/652",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Alfred University",
+  "stints": [
+   {
+    "org": "Southwestern College (Kansas)",
+    "level": "NAIA",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Shawn Henry joined the Southwestern College football coaching staff in 2026"
+   },
+   {
+    "org": "Cumberland University",
+    "level": "NAIA",
+    "role": "Running Backs Coach / Special Teams Coordinator / Recruiting Coordinator / Equipment Manager",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Henry spent two seasons at Cumberland University, where he coached the running backs"
+   },
+   {
+    "org": "Doane University",
+    "level": "NAIA",
+    "role": "Defensive Coordinator / Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Henry previously spent two seasons at Doane University as defensive coordinator and defensive backs coach"
+   },
+   {
+    "org": "Waldorf University",
+    "level": "NAIA",
+    "role": "Co-Defensive Coordinator / Associate Head Coach / DL / LB Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Henry spent five seasons at Waldorf University in a variety of roles"
+   },
+   {
+    "org": "Culver-Stockton College",
+    "level": "NAIA",
+    "role": "TE / FB / OL / DB Coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Henry also spent four seasons at Culver-Stockton College"
+   },
+   {
+    "org": "SUNY Cortland",
+    "level": "NCAA D-III",
+    "role": "QB / OL / OLB Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "multiple stops at SUNY Cortland, where he worked with the quarterbacks, offensive line and outside linebackers"
+   },
+   {
+    "org": "Alfred State College",
+    "level": "NCAA D-III",
+    "role": "Offensive and Special Teams Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He began his collegiate coaching career at Alfred State College as an offensive and special teams assistant"
+   },
+   {
+    "org": "Alfred State College",
+    "level": "unknown",
+    "role": "quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Henry played quarterback collegiately at Alfred State, St. John Fisher College and Alfred University"
+   },
+   {
+    "org": "St. John Fisher College",
+    "level": "NCAA D-III",
+    "role": "quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Henry played quarterback collegiately at Alfred State, St. John Fisher College and Alfred University"
+   },
+   {
+    "org": "Alfred University",
+    "level": "NCAA D-III",
+    "role": "quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Henry played quarterback collegiately at Alfred State, St. John Fisher College and Alfred University"
+   }
+  ],
+  "notes": "Years for Cumberland/Doane/Waldorf/Culver-Stockton derived by chaining season counts back from 2026 (Waldorf includes 2019, consistent). Cortland seasons referenced: 2010, 2012. Degrees: Alfred State AS 2000, Alfred University BS 2002. Level set to NAIA per bio text (KCAC, NAIA playoffs); bundle header says NCAA D-III."
+ },
+ {
+  "name": "Trey Greer",
+  "program_id": "naia-southwestern-ks",
+  "current_title": "Graduate Assistant",
+  "bio_url": "https://buildersports.com/sports/football/roster/coaches/trey-greer/653",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Southwestern College (Kansas)",
+    "level": "NAIA",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Graduate Assistant"
+   }
+  ],
+  "notes": "Bio page has no text; only current job recorded. Level set to NAIA per bio text (KCAC, NAIA playoffs); bundle header says NCAA D-III."
+ },
+ {
+  "name": "Joey Mars",
+  "program_id": "naia-southwestern-ks",
+  "current_title": "Graduate Assistant/Linebackers",
+  "bio_url": "https://buildersports.com/sports/football/roster/coaches/joey-mars/655",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Southwestern College (Kansas)",
+  "stints": [
+   {
+    "org": "Southwestern College (Kansas)",
+    "level": "NAIA",
+    "role": "Graduate Assistant - Linebackers",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Joey Mars joined the Southwestern College football coaching staff in 2025"
+   },
+   {
+    "org": "Avila University",
+    "level": "NAIA",
+    "role": "linebacker",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "All-KCAC honors at Avila University in 2022"
+   },
+   {
+    "org": "William Penn University",
+    "level": "NAIA",
+    "role": "linebacker",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "In 2023, Mars earned Second Team All-Defense in the Heart of America Conference at William Penn University"
+   },
+   {
+    "org": "Southwestern College (Kansas)",
+    "level": "NAIA",
+    "role": "linebacker",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "at Southwestern College in 2024 (Second-Team Defense, Linebacker)"
+   }
+  ],
+  "notes": "Four-year starter; only honor years stated. Degree from Southwestern 2025. Level set to NAIA per bio text (KCAC, NAIA playoffs); bundle header says NCAA D-III."
+ },
+ {
+  "name": "Colin Hurley",
+  "program_id": "naia-southwestern-ks",
+  "current_title": "Graduate Assistant/Defensive Backs",
+  "bio_url": "https://buildersports.com/sports/football/roster/coaches/colin-hurley/656",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Oklahoma",
+  "stints": [
+   {
+    "org": "Southwestern College (Kansas)",
+    "level": "NAIA",
+    "role": "Graduate Assistant - Defensive Backs",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Colin Hurley joined the Southwestern College football coaching staff in 2025"
+   },
+   {
+    "org": "Westmoore High School (OK)",
+    "level": "high school",
+    "role": "Varsity Cornerbacks Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He coached the varsity cornerbacks in 2023"
+   },
+   {
+    "org": "Westmoore High School (OK)",
+    "level": "high school",
+    "role": "Varsity Safeties Coach / Pass Game Coordinator / JV Head Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "expanded role in 2024 as the varsity safeties coach, pass game coordinator and junior varsity head coach"
+   }
+  ],
+  "notes": "Graduated University of Oklahoma 2025 (no playing career stated). Level set to NAIA per bio text (KCAC, NAIA playoffs); bundle header says NCAA D-III."
+ },
+ {
+  "name": "Dakota  Crichton",
+  "program_id": "naia-southwestern-ks",
+  "current_title": "Graduate Assistant/Offensive Line",
+  "bio_url": "https://buildersports.com/sports/football/roster/coaches/dakota-crichton/657",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Kansas Wesleyan University",
+  "stints": [
+   {
+    "org": "Southwestern College (Kansas)",
+    "level": "NAIA",
+    "role": "Graduate Assistant - Offensive Line",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Dakota Crichton joined the Southwestern College football coaching staff in 2025"
+   },
+   {
+    "org": "Fort Hays State University",
+    "level": "NCAA D-II",
+    "role": "Assistant Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as an assistant offensive line coach at Fort Hays State University in 2025"
+   },
+   {
+    "org": "Oklahoma Panhandle State University",
+    "level": "NCAA D-II",
+    "role": "Offensive Line Coach / Run Game Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Oklahoma Panhandle State University from 2022-24, serving as the offensive line coach and run game coordinator"
+   },
+   {
+    "org": "Fort Scott Community College",
+    "level": "NJCAA/JUCO",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Crichton played collegiately at Fort Scott Community College and Kansas Wesleyan University"
+   },
+   {
+    "org": "Kansas Wesleyan University",
+    "level": "NAIA",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Crichton played collegiately at Fort Scott Community College and Kansas Wesleyan University"
+   }
+  ],
+  "notes": "Fort Hays State 2025 overlaps SWC 2025 as stated. Kansas Wesleyan seasons referenced 2018-2019; bachelor's 2020. Level set to NAIA per bio text (KCAC, NAIA playoffs); bundle header says NCAA D-III."
+ },
+ {
+  "name": "Trevor Johnson",
+  "program_id": "naia-southwestern-ks",
+  "current_title": "Student Assistant",
+  "bio_url": "https://buildersports.com/sports/football/roster/coaches/trevor-johnson/658",
+  "exclude": true,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Southwestern College (Kansas)",
+    "level": "NAIA",
+    "role": "Student Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Student Assistant"
+   }
+  ],
+  "notes": "Student assistant (student, not staff); no bio text."
+ }
+]

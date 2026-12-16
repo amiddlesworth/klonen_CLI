@@ -1,0 +1,726 @@
+[
+ {
+  "name": "Peter Jennings",
+  "program_id": "ncaa-798",
+  "current_title": "Head Coach",
+  "bio_url": "https://uwoshkoshtitans.com/sports/football/roster/coaches/peter-jennings/657",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Illinois College",
+  "stints": [
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "enters his fifth season as the head coach of the UW-Oshkosh football program in 2026"
+   },
+   {
+    "org": "University of Wisconsin-Whitewater",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jennings was the offensive coordinator for four seasons at UW-Whitewater from 2018-21"
+   },
+   {
+    "org": "Rhodes College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Associate Head Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "offensive coordinator and associate head coach at Rhodes College (Tenn.) from 2016-18"
+   },
+   {
+    "org": "Carroll University (Wisconsin)",
+    "level": "NCAA D-III",
+    "role": "Interim Head Baseball Coach",
+    "sport": "baseball",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the interim baseball head coach at Carroll University in 2013"
+   },
+   {
+    "org": "Carroll University (Wisconsin)",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the offensive coordinator at Carroll University from 2012-16"
+   },
+   {
+    "org": "Carroll University (Wisconsin)",
+    "level": "NCAA D-III",
+    "role": "Passing Game Coordinator",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "stints as the Carroll University passing game coordinator in 2011"
+   },
+   {
+    "org": "Iowa Wesleyan University",
+    "level": "unknown",
+    "role": "Interim Head Coach (offseason)",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as Iowa Wesleyan University's interim head football coach during the 2009 offseason"
+   },
+   {
+    "org": "Iowa Wesleyan University",
+    "level": "unknown",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the offensive coordinator at Iowa Wesleyan University from 2008-11"
+   },
+   {
+    "org": "Illinois College",
+    "level": "NCAA D-III",
+    "role": "Starting Quarterback",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2007,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "was the Illinois College starting quarterback for four years from 2004-07"
+   },
+   {
+    "org": "Bemidji State University",
+    "level": "NCAA D-II",
+    "role": "Player (transferred out)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "after transferring from Bemidji State University (Minn.)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tim Shields",
+  "program_id": "ncaa-798",
+  "current_title": "Offensive Coordinator and Offensive Line Coach",
+  "bio_url": "https://uwoshkoshtitans.com/sports/football/roster/coaches/tim-shields/675",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator and Offensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Offensive Coordinator and Offensive Line Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Craig Stenbroten",
+  "program_id": "ncaa-798",
+  "current_title": "Defensive Coordinator and Linebackers Coach",
+  "bio_url": "https://uwoshkoshtitans.com/sports/football/roster/coaches/craig-stenbroten/658",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Wisconsin-Oshkosh",
+  "stints": [
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "begins his 11th season as the Titans\u2019 defensive coordinator"
+   },
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Linebackers Coach (full-time assistant)",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Coaching the linebackers through the 2015 season"
+   },
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Part-Time Assistant Coach",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Stenbroten, who served as a part-time assistant from 2006-07"
+   },
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2005,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "A three-time letterman at linebacker for the Titans from 2002-05"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Joe Wagner",
+  "program_id": "ncaa-798",
+  "current_title": "Special Teams Coordinator and Outside Linebackers Coach",
+  "bio_url": "https://uwoshkoshtitans.com/sports/football/roster/coaches/joe-wagner/665",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator and Outside Linebackers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Special Teams Coordinator and Outside Linebackers Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Matthew Brown",
+  "program_id": "ncaa-798",
+  "current_title": "Assistant Defensive Line Coach",
+  "bio_url": "https://uwoshkoshtitans.com/sports/football/roster/coaches/matthew-brown/740",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Assistant Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Defensive Line Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Hunter Gibson",
+  "program_id": "ncaa-798",
+  "current_title": "Assistant Wide Receivers Coach",
+  "bio_url": "https://uwoshkoshtitans.com/sports/football/roster/coaches/hunter-gibson/741",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Assistant Wide Receivers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Wide Receivers Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Nolan Girdukas",
+  "program_id": "ncaa-798",
+  "current_title": "Assistant Quarterbacks Coach",
+  "bio_url": "https://uwoshkoshtitans.com/sports/football/roster/coaches/nolan-girdukas/673",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Assistant Quarterbacks Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Quarterbacks Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Nicholas Mazurczak",
+  "program_id": "ncaa-798",
+  "current_title": "Assistant Outside Linebackers Coach and Equipment Coordinator",
+  "bio_url": "https://uwoshkoshtitans.com/sports/football/roster/coaches/nicholas-mazurczak/661",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Assistant Outside Linebacker Coach and Analyst",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "UWO Assistant Outside Linebacker Coach and Analyst - 2023-present"
+   },
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Defensive Analyst",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "UW-Oshkosh Defensive Analyst - 2021-22"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Corey McDonald",
+  "program_id": "ncaa-798",
+  "current_title": "Running Backs Coach",
+  "bio_url": "https://uwoshkoshtitans.com/sports/football/roster/coaches/corey-mcdonald/672",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Running Backs Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Taylin Mecklenburg",
+  "program_id": "ncaa-798",
+  "current_title": "Assistant Running Backs Coach",
+  "bio_url": "https://uwoshkoshtitans.com/sports/football/roster/coaches/taylin-mecklenburg/739",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Assistant Running Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Running Backs Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Josh Mitchell",
+  "program_id": "ncaa-798",
+  "current_title": "Assistant Tight Ends and Fullbacks Coach",
+  "bio_url": "https://uwoshkoshtitans.com/sports/football/roster/coaches/josh-mitchell/742",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Assistant Tight Ends and Fullbacks Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Tight Ends and Fullbacks Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jose Mu\u00f1oz-Dominguez",
+  "program_id": "ncaa-798",
+  "current_title": "Cornerbacks Coach",
+  "bio_url": "https://uwoshkoshtitans.com/sports/football/roster/coaches/jose-mu-oz-dominguez/743",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Cornerbacks Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Cornerbacks Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jack Robinson",
+  "program_id": "ncaa-798",
+  "current_title": "Defensive Line Coach and On-Campus Recruiting Coordinator",
+  "bio_url": "https://uwoshkoshtitans.com/sports/football/roster/coaches/jack-robinson/663",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of North Carolina at Chapel Hill",
+  "stints": [
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach and On-Campus Recruiting",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive Line Coach and On-Campus Recruiting - Jan 2025 to present"
+   },
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Remote Recruiting Analyst",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Remote Recruiting Analyst, UW-Oshkosh - Jan 2023 to May 2023"
+   },
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Run Game Quality Control and Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Run Game Quality Control and Tight Ends Coach - May 2023 to Jan 2025"
+   },
+   {
+    "org": "Austin Peay State University",
+    "level": "NCAA D-I FCS",
+    "role": "Recruiting Analyst",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Recruiting Analyst, Austin Peay State University (Tenn.) - Nov 2021 to Jan 2023"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mason Robinson",
+  "program_id": "ncaa-798",
+  "current_title": "Wide Receivers Coach and Passing Game and Recruiting Coordinator",
+  "bio_url": "https://uwoshkoshtitans.com/sports/football/roster/coaches/mason-robinson/664",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach and Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "is entering his fourth year as the wide receiver coach and recruiting coordinator for UW-Oshkosh football in 2026"
+   },
+   {
+    "org": "Austin Peay State University",
+    "level": "NCAA D-I FCS",
+    "role": "Director of Recruiting",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "During the 2022 season, Robinson served as the director of recruiting at Austin Peay State University (Tenn.)."
+   },
+   {
+    "org": "Whittier College",
+    "level": "NCAA D-III",
+    "role": "Assistant Director of Recruiting Strategy and Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Robinson was the assistant director of recruiting strategy and defensive line coach at Whittier College (Calif.) in 2021."
+   },
+   {
+    "org": "University of Southern California",
+    "level": "NCAA D-I FBS",
+    "role": "Recruiting and Player Personnel Assistant",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2018-21, Robinson worked as a recruiting and player personnel assistant for Division I University of Southern California."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Max Schoening",
+  "program_id": "ncaa-798",
+  "current_title": "Tight Ends and Fullbacks Coach and Video Coordinator",
+  "bio_url": "https://uwoshkoshtitans.com/sports/football/roster/coaches/max-schoening/667",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "University of Wisconsin-Oshkosh",
+  "stints": [
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Tight Ends and Fullbacks Coach and Video Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Tight Ends and Fullbacks Coach and Video Coordinator"
+   },
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2023,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "A key contributor to the Titans from 2019-2023"
+   },
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Assistant Offensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "now serves as the assistant offensive line coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Eli Sergott",
+  "program_id": "ncaa-798",
+  "current_title": "Assistant Offensive Line Coach",
+  "bio_url": "https://uwoshkoshtitans.com/sports/football/roster/coaches/eli-sergott/669",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Assistant Offensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Offensive Line Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Caleb Smith",
+  "program_id": "ncaa-798",
+  "current_title": "Assistant Inside Linebackers Coach",
+  "bio_url": "https://uwoshkoshtitans.com/sports/football/roster/coaches/caleb-smith/744",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Assistant Inside Linebackers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Inside Linebackers Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Drew Sperry",
+  "program_id": "ncaa-798",
+  "current_title": "Safeties Coach",
+  "bio_url": "https://uwoshkoshtitans.com/sports/football/roster/coaches/drew-sperry/662",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Safeties Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Sperry returned to UW-Oshkosh in 2021, rejoining the program as the safeties coach."
+   },
+   {
+    "org": "Evansville High School",
+    "level": "high school",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "become the defensive coordinator at Evansville High School, his hometown"
+   },
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Safeties Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Sperry took on a new challenge, transitioning to coaching safeties."
+   },
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Assistant Linebackers Coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Sperry began his coaching journey at UW-Oshkosh as an assistant linebacker coach."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ben Wellhoefer",
+  "program_id": "ncaa-798",
+  "current_title": "Defensive Backs Coach and Technology Coordinator",
+  "bio_url": "https://uwoshkoshtitans.com/sports/football/roster/coaches/ben-wellhoefer/678",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach and Technology Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Backs Coach and Technology Coordinator"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Javon West",
+  "program_id": "ncaa-798",
+  "current_title": "Assistant Offensive Line Coach",
+  "bio_url": "https://uwoshkoshtitans.com/sports/football/roster/coaches/javon-west/745",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Wisconsin-Oshkosh",
+    "level": "NCAA D-III",
+    "role": "Assistant Offensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Offensive Line Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

@@ -1,0 +1,662 @@
+[
+ {
+  "name": "Josh Hoeg",
+  "program_id": "ncaa-21852",
+  "current_title": "Head Coach",
+  "bio_url": "https://gomustangsports.com/sports/football/roster/coaches/josh-hoeg/1002",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Coe College",
+  "stints": [
+   {
+    "org": "Stevenson University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "enters his first season as head coach for the 2026 season"
+   },
+   {
+    "org": "Stevenson University",
+    "level": "NCAA D-III",
+    "role": "Associate Head Coach / Offensive Coordinator / Recruiting",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hoeg previously served as associate head coach and offensive coordinator since 2019"
+   },
+   {
+    "org": "Gannon University",
+    "level": "NCAA D-II",
+    "role": "Offensive Coordinator / Assistant Head Coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "seven years on the staff at Division II Gannon University in Erie, Pennsylvania"
+   },
+   {
+    "org": "USA National Football Team",
+    "level": "unknown",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hoeg helped the USA National Football Team win the 2011 World Championship in Austria"
+   },
+   {
+    "org": "Wabash College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Hoeg spent four seasons as the offensive coordinator, quarterback coach and recruiting coordinator at Wabash College"
+   },
+   {
+    "org": "Lake Forest College",
+    "level": "NCAA D-III",
+    "role": "Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hoeg spent the 2007 season as quarterbacks coach at Lake Forest College"
+   },
+   {
+    "org": "Coe College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers / Video Coordinator (Graduate Assistant)",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "three seasons on staff at his alma mater, Coe College, where he worked with the wide receivers"
+   },
+   {
+    "org": "Coe College",
+    "level": "NCAA D-III",
+    "role": "Wide Receiver (player), team captain",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2003,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A 2004 graduate of Coe College, Hoeg was a wide receiver and served as a team captain"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ken Emmons",
+  "program_id": "ncaa-21852",
+  "current_title": "Assistant Coach, Offensive Coordinator",
+  "bio_url": "https://gomustangsports.com/sports/football/roster/coaches/ken-emmons/1011",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Frostburg State University",
+  "stints": [
+   {
+    "org": "Stevenson University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ken Emmons enters his sixth year with the Mustangs, entering the 2026 season."
+   },
+   {
+    "org": "Frostburg State University",
+    "level": "NCAA D-II",
+    "role": "Pass Game Coordinator / Quarterbacks / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Emmons served at Frostburg State University from 2024\u20132025 as pass game coordinator, quarterbacks coach, and recruiting coordinator"
+   },
+   {
+    "org": "Stevenson University",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Wide Receivers / JV Head Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Emmons spent five seasons at Stevenson from 2019\u20132024 as special teams coordinator, wide receivers coach"
+   },
+   {
+    "org": "Frostburg State University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant / Wide Receivers",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Emmons began his collegiate coaching career at Frostburg State from 2016\u20132018, serving as a graduate assistant"
+   },
+   {
+    "org": "Frostburg State University",
+    "level": "NCAA D-II",
+    "role": "Quarterback (player), three-year starter, two-time captain",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2015,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "A former standout quarterback at Frostburg State from 2011\u20132015"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Cory Pietrzyk",
+  "program_id": "ncaa-21852",
+  "current_title": "Defensive Coordinator & Linebackers Coach, Football",
+  "bio_url": "https://gomustangsports.com/sports/football/roster/coaches/cory-pietrzyk/1004",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Stevenson University",
+  "stints": [
+   {
+    "org": "Stevenson University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Linebackers / Punt and Field Goal Block Coordinator / Video Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Since taking over as defensive coordinator in 2023"
+   },
+   {
+    "org": "Johns Hopkins University",
+    "level": "NCAA D-III",
+    "role": "Defensive Pass Game Coordinator / Linebackers / Kickoff and Field Goal Block Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive Pass Game Coordinator, Linebackers Coach, and Kickoff and Field Goal Block Coordinator from 2022-23"
+   },
+   {
+    "org": "Johns Hopkins University",
+    "level": "NCAA D-III",
+    "role": "Linebackers / Special Teams Assistant / Offensive Scout Team Coordinator",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2019-22, Pietrzyk coached linebackers and assisted with special teams"
+   },
+   {
+    "org": "Johns Hopkins University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line / Offensive Scout Team Coordinator",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Johns Hopkins as the defensive line coach and offensive scout team coordinator during the 2018 season"
+   },
+   {
+    "org": "Stevenson University",
+    "level": "NCAA D-III",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joining his alumni the Mustangs staff in 2017 as linebackers coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Nick White",
+  "program_id": "ncaa-21852",
+  "current_title": "Defensive Line Coach",
+  "bio_url": "https://gomustangsports.com/sports/football/roster/coaches/nick-white/1013",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Gannon University",
+  "stints": [
+   {
+    "org": "Stevenson University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Nike White enter his first season with he Mustangs, for the 2026 season."
+   },
+   {
+    "org": "Quincy University",
+    "level": "NCAA D-II",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "serving as the defensive line coach at Quincy University"
+   },
+   {
+    "org": "University of Central Oklahoma",
+    "level": "NCAA D-II",
+    "role": "Assistant Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "White spent the 2024 season as an assistant defensive line coach at the University of Central Oklahoma"
+   },
+   {
+    "org": "Monmouth University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive End (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2023,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He concluded his playing career at Monmouth"
+   },
+   {
+    "org": "Gannon University",
+    "level": "NCAA D-II",
+    "role": "Defensive End (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "White competed as a defensive end at both Gannon University and Monmouth University"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "George Coles",
+  "program_id": "ncaa-21852",
+  "current_title": "Offensive Line Coach",
+  "bio_url": "https://gomustangsports.com/sports/football/roster/coaches/george-coles/1012",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Ferrum College",
+  "stints": [
+   {
+    "org": "Stevenson University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "George Coles enters his first season with the Mustangs, for the 2026 season."
+   },
+   {
+    "org": "Catholic University",
+    "level": "NCAA D-III",
+    "role": "Assistant Head Coach / Offensive Coordinator / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Recruiting Coordinator at the Catholic University of America beginning in March 2025"
+   },
+   {
+    "org": "Catholic University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Coles' time at Catholic University followed a stint as the offensive line coach"
+   },
+   {
+    "org": "Wilkes University",
+    "level": "NCAA D-III",
+    "role": "Running Backs / Tight Ends / Offensive Line",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Coles coached at Wilkes University during the 2023-24 season"
+   },
+   {
+    "org": "Hoke County High School",
+    "level": "high school",
+    "role": "Offensive Line / Tight Ends",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "offensive line and tight ends coach at Hoke County High School from 2020 to 2023"
+   },
+   {
+    "org": "West Hoke Middle School",
+    "level": "unknown",
+    "role": "Head Coach (middle school)",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "head coaching experience at West Hoke Middle School in 2019"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jyair Thomas",
+  "program_id": "ncaa-21852",
+  "current_title": "Defensive Backs Coach",
+  "bio_url": "https://gomustangsports.com/sports/football/roster/coaches/jyair-thomas/1018",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Monmouth University",
+  "stints": [
+   {
+    "org": "Stevenson University",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jyair Thomas enters his first season with the Mustangs as the defensive back coach, during the 2026 season."
+   },
+   {
+    "org": "Thiel College",
+    "level": "NCAA D-III",
+    "role": "Corners / Nickels Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Thomas spent the 2025 season at Thiel College as the corners and nickels coach"
+   },
+   {
+    "org": "Baltimore Ravens",
+    "level": "pro/semi-pro",
+    "role": "Performance Fellow",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as a performance fellow from April 2024 through February 2025"
+   },
+   {
+    "org": "Lock Haven University of Pennsylvania",
+    "level": "NCAA D-II",
+    "role": "Safety / Nickel (player)",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Thomas played at Lock Haven University in 2023"
+   },
+   {
+    "org": "Monmouth University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Back (player)",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He previously played at Monmouth University from 2019-22"
+   },
+   {
+    "org": "Kutztown University of Pennsylvania",
+    "level": "NCAA D-II",
+    "role": "Safeties / Nickels Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Thomas most recently served as the safeties and nickels coach at Kutztown University"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Chris Montanez",
+  "program_id": "ncaa-21852",
+  "current_title": "Volunteer Assistant Coach, Running Backs",
+  "bio_url": "https://gomustangsports.com/sports/football/roster/coaches/chris-montanez/1005",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Northern Virginia Community College",
+  "stints": [
+   {
+    "org": "Stevenson University",
+    "level": "NCAA D-III",
+    "role": "Volunteer Assistant Coach / Running Backs",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Chris Montanez enters his sixth season with the Mustangs, in the 2026 season."
+   },
+   {
+    "org": "Osbourn Park High School",
+    "level": "high school",
+    "role": "Offensive Coordinator / Running Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "offensive coordinator and running backs coach at Osbourn Park High School and Brentsville District High School"
+   },
+   {
+    "org": "Brentsville District High School",
+    "level": "high school",
+    "role": "Offensive Coordinator / Running Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "offensive coordinator and running backs coach at Osbourn Park High School and Brentsville District High School"
+   },
+   {
+    "org": "Stonewall Jackson High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "His coaching career also includes stops at Stonewall Jackson High School, Osbourn High School, and Potomac High School"
+   },
+   {
+    "org": "Osbourn High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "His coaching career also includes stops at Stonewall Jackson High School, Osbourn High School, and Potomac High School"
+   },
+   {
+    "org": "Potomac High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "His coaching career also includes stops at Stonewall Jackson High School, Osbourn High School, and Potomac High School"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Billy Gunther",
+  "program_id": "ncaa-21852",
+  "current_title": "Volunteer Assistant Coach, Offensive Quality Control",
+  "bio_url": "https://gomustangsports.com/sports/football/roster/coaches/billy-gunther/1007",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Stevenson University",
+  "stints": [
+   {
+    "org": "Stevenson University",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach / Volunteer Assistant Coach, Offensive Quality Control",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Transitioning to the coaching staff in 2015"
+   },
+   {
+    "org": "Stevenson University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line (player)",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2014,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Gunther was a four-year member of the Mustangs and a mainstay on the offensive line"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Nick Kortises",
+  "program_id": "ncaa-21852",
+  "current_title": "Volunteer Assistant Coach, Tight Ends",
+  "bio_url": "https://gomustangsports.com/sports/football/roster/coaches/nick-kortises/1025",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Liberty University",
+  "stints": [
+   {
+    "org": "Stevenson University",
+    "level": "NCAA D-III",
+    "role": "Volunteer Assistant Coach / Tight Ends",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Nicholas Kortises enters his first year on the Mustangs coaching staff, come in the 2026-27 season."
+   },
+   {
+    "org": "Central Maryland Christian Crusaders",
+    "level": "unknown",
+    "role": "Assistant Coach and Communication Coordinator",
+    "sport": "unspecified",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Kortises served as an Assistant Coach and Communication Coordinator with the Central Maryland Christian Crusaders"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Louie Clouser",
+  "program_id": "ncaa-21852",
+  "current_title": "Volunteer Assistant Coach, Running Backs",
+  "bio_url": "https://gomustangsports.com/sports/football/roster/coaches/louie-clouser/1026",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Stevenson University",
+    "level": "NCAA D-III",
+    "role": "Volunteer Assistant Coach, Running Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Volunteer Assistant Coach, Running Backs"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Zachary Rutsch",
+  "program_id": "ncaa-21852",
+  "current_title": "Volunteer Assistant Coach, Specialist Coach",
+  "bio_url": "https://gomustangsports.com/sports/football/roster/coaches/zachary-rutsch/1027",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Stevenson University",
+  "stints": [
+   {
+    "org": "Stevenson University",
+    "level": "NCAA D-III",
+    "role": "Volunteer Assistant Coach / Specialists",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Zachary Rutsch enters his first year on the Mustangs coaching staff, coming the 2026-27 year."
+   },
+   {
+    "org": "Stevenson University",
+    "level": "NCAA D-III",
+    "role": "Kicker (player)",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2023,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "four-year student-athlete and kicker from 2020-23"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

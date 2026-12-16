@@ -1,0 +1,903 @@
+[
+ {
+  "name": "Moses Harper",
+  "program_id": "ncaa-356",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://lubluetigers.com/sports/football/roster/coaches/moses-harper/839",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Central Methodist",
+  "stints": [
+   {
+    "org": "Central Methodist University",
+    "level": "NAIA",
+    "role": "player (wide receiver)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2010,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A 2010 graduate of Central Methodist, Harper played both football and basketball for the Eagles"
+   },
+   {
+    "org": "Central Methodist University",
+    "level": "NAIA",
+    "role": "player",
+    "sport": "basketball",
+    "start_year": null,
+    "end_year": 2010,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A 2010 graduate of Central Methodist, Harper played both football and basketball for the Eagles"
+   },
+   {
+    "org": "Wichita Wild",
+    "level": "pro/semi-pro",
+    "role": "player (wide receiver)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Harper also played professionally as a wide receiver with the Wichita Wild"
+   },
+   {
+    "org": "Highland Community College",
+    "level": "NJCAA/JUCO",
+    "role": "passing game coordinator and wide receivers coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Harper’s first coaching position was at Highland Community College"
+   },
+   {
+    "org": "Fort Scott Community College",
+    "level": "NJCAA/JUCO",
+    "role": "recruiting/passing game coordinator; later offensive coordinator and assistant head coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he spent four seasons coaching at Fort Scott Community College"
+   },
+   {
+    "org": "Coahoma Community College",
+    "level": "NJCAA/JUCO",
+    "role": "associate head coach, offensive coordinator, quarterbacks and running backs coach, Director of Football Operations",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2016-18 Harper was the associate head coach, offensive coordinator, quarterbacks and running backs coach"
+   },
+   {
+    "org": "William Jewell College",
+    "level": "NCAA D-II",
+    "role": "offensive line coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as the offensive line coach at William Jewell from 2019-21"
+   },
+   {
+    "org": "Missouri Western State University",
+    "level": "NCAA D-II",
+    "role": "tight ends coach; Director of Football Operations",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the tight ends coach at Missouri Western in 2022"
+   },
+   {
+    "org": "University of Nebraska at Kearney",
+    "level": "NCAA D-II",
+    "role": "passing game coordinator and wide receivers coach; Director of Football Operations",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "wide receivers coach at Nebraska Kearney in 2023"
+   },
+   {
+    "org": "Lincoln University (Missouri)",
+    "level": "NCAA D-II",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was named as the head coach of the Lincoln football team in 2024"
+   }
+  ],
+  "notes": "Program header lists Lincoln (MO) as NCAA Division III, but bio says it is a full GLVC member (NCAA D-II); Lincoln stints coded D-II. Fort Scott years derived as the four seasons before 2016. Also holds associate's degree from North Central Missouri."
+ },
+ {
+  "name": "Steven Miller",
+  "program_id": "ncaa-356",
+  "current_title": "Assistant Head Coach/Defensive Line",
+  "bio_url": "https://lubluetigers.com/sports/football/roster/coaches/steven-miller/840",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Northwestern State",
+  "stints": [
+   {
+    "org": "Northwestern State University",
+    "level": "NCAA D-I FCS",
+    "role": "student assistant coach",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1995,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as a student assistant coach at NCAA Division I Northwestern State from 1994-95"
+   },
+   {
+    "org": "Arkansas Tech University",
+    "level": "NCAA D-II",
+    "role": "graduate assistant coach",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 1998,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "worked as a graduate assistant coach at Division II Arkansas Tech from 1997-98"
+   },
+   {
+    "org": "Olive Branch High School",
+    "level": "high school",
+    "role": "assistant head coach",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 1999-2006, Miller was the assistant head coach at Olive Branch High School"
+   },
+   {
+    "org": "Itawamba High School",
+    "level": "high school",
+    "role": "defensive coordinator and assistant head coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "defensive coordinator and assistant head coach at Itawamba High School"
+   },
+   {
+    "org": "Northwest Mississippi Community College",
+    "level": "NJCAA/JUCO",
+    "role": "special teams coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "special teams coordinator at Northwest Mississippi Community College"
+   },
+   {
+    "org": "Tabor College",
+    "level": "NAIA",
+    "role": "defensive coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Tabor College, where he was the defensive coordinator"
+   },
+   {
+    "org": "William Penn University",
+    "level": "NAIA",
+    "role": "defensive line coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "William Penn University, where he was the defensive line coach"
+   },
+   {
+    "org": "Coahoma Community College",
+    "level": "NJCAA/JUCO",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2016-20, Miller was the head coach at Coahoma Community College"
+   },
+   {
+    "org": "Mississippi Valley State University",
+    "level": "NCAA D-I FCS",
+    "role": "defensive line coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "as the defensive line coach from 2020-21"
+   },
+   {
+    "org": "Pella Knights",
+    "level": "pro/semi-pro",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "briefly was the head coach of the Pella Knights, a semi-pro program"
+   },
+   {
+    "org": "Mississippi Delta Community College",
+    "level": "NJCAA/JUCO",
+    "role": "defensive coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "serving as the defensive coordinator at Mississippi Delta Community College the past two years"
+   },
+   {
+    "org": "Lincoln University (Missouri)",
+    "level": "NCAA D-II",
+    "role": "defensive coordinator (current title Assistant Head Coach/Defensive Line)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was named the defensive coordinator for the Lincoln football team in the spring of 2024"
+   }
+  ],
+  "notes": "Program header lists Lincoln (MO) as NCAA Division III, but bio says it is a full GLVC member (NCAA D-II); Lincoln stints coded D-II. Tabor and William Penn: eight years combined before Coahoma, split not given. Mississippi Delta years derived from 'past two years' before 2024."
+ },
+ {
+  "name": "Tony Gilbert",
+  "program_id": "ncaa-356",
+  "current_title": "Defensive Coordinator",
+  "bio_url": "https://lubluetigers.com/sports/football/roster/coaches/tony-gilbert/847",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Missouri State",
+  "stints": [
+   {
+    "org": "Missouri State University",
+    "level": "NCAA D-I FCS",
+    "role": "player (running back)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "A four-year letter winner at running back for Missouri State"
+   },
+   {
+    "org": "New York Giants",
+    "level": "pro/semi-pro",
+    "role": "player (free agent)",
+    "sport": "football",
+    "start_year": 1991,
+    "end_year": 1991,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "signed a free agent contract with the New York Giants in the summer of 1991"
+   },
+   {
+    "org": "Missouri State University",
+    "level": "NCAA D-I FCS",
+    "role": "graduate assistant (running backs)",
+    "sport": "football",
+    "start_year": 1990,
+    "end_year": 1991,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "first coaching stint at Missouri State as a graduate assistant in 1990-1991"
+   },
+   {
+    "org": "Southeast Missouri State University",
+    "level": "NCAA D-I FCS",
+    "role": "running backs coach",
+    "sport": "football",
+    "start_year": 1992,
+    "end_year": 1996,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 1992-96, Gilbert worked at Southeast Missouri, coaching the RedHawks' running backs"
+   },
+   {
+    "org": "Southern Arkansas University",
+    "level": "NCAA D-II",
+    "role": "defensive backs coach; later defensive coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "coaching the defensive backs when SAU won the 1997 Gulf South Championship"
+   },
+   {
+    "org": "University of Central Arkansas",
+    "level": "NCAA D-II",
+    "role": "assistant head coach/wide receivers",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Gilbert spent two seasons (2001-02) at Central Arkansas"
+   },
+   {
+    "org": "Arkansas State University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive backs coach and recruiting coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Gilbert spent nine seasons as the defensive backs coach and recruiting coordinator at Arkansas State University"
+   },
+   {
+    "org": "University of Louisiana at Monroe",
+    "level": "NCAA D-I FBS",
+    "role": "defensive backs coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "defensive backs coach at Louisiana-Monroe for two years (2011-12)"
+   },
+   {
+    "org": "Southern Arkansas University",
+    "level": "NCAA D-II",
+    "role": "defensive backs coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "defensive backs coach in his second stint at Southern Arkansas (2013)"
+   },
+   {
+    "org": "Eastern Illinois University",
+    "level": "NCAA D-I FCS",
+    "role": "cornerbacks coach and special teams coordinator",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "cornerbacks coach and special teams coordinator at Eastern Illinois (2014-16)"
+   },
+   {
+    "org": "Stephen F. Austin State University",
+    "level": "NCAA D-I FCS",
+    "role": "cornerbacks coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "two-year stint as the cornerbacks coach at Stephen F. Austin"
+   },
+   {
+    "org": "Mississippi College",
+    "level": "NCAA D-II",
+    "role": "defensive coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Gilbert spent five seasons as the defensive coordinator at Mississippi College"
+   },
+   {
+    "org": "Chowan University",
+    "level": "NCAA D-II",
+    "role": "defensive coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Prior to joining the Blue Tigers, Gilbert coached at Chowan"
+   },
+   {
+    "org": "Lincoln University (Missouri)",
+    "level": "NCAA D-II",
+    "role": "defensive coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Tony Gilbert enters his first season as the defensive coordinator"
+   }
+  ],
+  "notes": "Program header lists Lincoln (MO) as NCAA Division III, but bio says it is a full GLVC member (NCAA D-II); Lincoln stints coded D-II. Missouri State playing years not given (bachelor's 1989). First SAU stint included 1997; SFA two years and Mississippi College five seasons (incl. 2019) not dated precisely. Chowan years from 2024 and 2025 season references."
+ },
+ {
+  "name": "Calvin Powell",
+  "program_id": "ncaa-356",
+  "current_title": "Co-Offensive Coordinator/Offensive Line",
+  "bio_url": "https://lubluetigers.com/sports/football/roster/coaches/calvin-powell/844",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Southwestern College",
+  "stints": [
+   {
+    "org": "Temple University",
+    "level": "NCAA D-I FBS",
+    "role": "graduate offensive assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Powell worked as a graduate offensive assistant at Temple University"
+   },
+   {
+    "org": "Green Hill High School",
+    "level": "high school",
+    "role": "coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "at two high schools: Green Hill and St. Michael's Catholic"
+   },
+   {
+    "org": "St. Michael's Catholic High School",
+    "level": "high school",
+    "role": "coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "at two high schools: Green Hill and St. Michael's Catholic"
+   },
+   {
+    "org": "Texas Wesleyan University",
+    "level": "NAIA",
+    "role": "helped start football program",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He additionally helped start the football program at Texas Wesleyan"
+   },
+   {
+    "org": "SUNY Maritime College",
+    "level": "NCAA D-III",
+    "role": "coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "had stints working at SUNY Maritime"
+   },
+   {
+    "org": "Northeastern Oklahoma University",
+    "level": "unknown",
+    "role": "coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Northeastern Oklahoma University"
+   },
+   {
+    "org": "Lyon College",
+    "level": "NAIA",
+    "role": "offensive line coach and academic coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Powell was the offensive line coach and academic coordinator at Lyon College"
+   },
+   {
+    "org": "Langston University",
+    "level": "NAIA",
+    "role": "assistant coach",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In his first stint at Langston from 2010-12"
+   },
+   {
+    "org": "Langston University",
+    "level": "NAIA",
+    "role": "assistant head coach (offensive line)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "During Powell's second stint, he was the assistant head coach"
+   },
+   {
+    "org": "Maine Maritime Academy",
+    "level": "NCAA D-III",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "most recently serving as the head coach at NCAA Division III Maine Maritime Academy"
+   },
+   {
+    "org": "Lincoln University (Missouri)",
+    "level": "NCAA D-II",
+    "role": "tight ends coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Calvin Powell joined the Lincoln football team in 2025"
+   },
+   {
+    "org": "Lincoln University (Missouri)",
+    "level": "NCAA D-II",
+    "role": "co-offensive coordinator and offensive line coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He is in his second season on the Blue Tiger staff and his first in the roles of co-offensive coordinator and offensive line coach"
+   }
+  ],
+  "notes": "Program header lists Lincoln (MO) as NCAA Division III, but bio says it is a full GLVC member (NCAA D-II); Lincoln stints coded D-II. Most earlier stints undated; order in bio not strictly chronological. 'Northeastern Oklahoma University' as written; level unknown."
+ },
+ {
+  "name": "Kory Vaught",
+  "program_id": "ncaa-356",
+  "current_title": "Special Teams Coordinator/Linebackers Coach",
+  "bio_url": "https://lubluetigers.com/sports/football/roster/coaches/kory-vaught/842",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Friends University",
+  "stints": [
+   {
+    "org": "Friends University",
+    "level": "NAIA",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "a student assistant at Friends University, where he also played for two seasons"
+   },
+   {
+    "org": "Friends University",
+    "level": "NAIA",
+    "role": "student assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Vaught broke into the coaching ranks as a student assistant at Friends University"
+   },
+   {
+    "org": "Fort Scott Community College",
+    "level": "NJCAA/JUCO",
+    "role": "running backs coach and special teams coordinator",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2013-16, Vaught served as the running backs coach and special teams coordinator at Fort Scott Community College"
+   },
+   {
+    "org": "Arizona Rattlers",
+    "level": "pro/semi-pro",
+    "role": "assistant coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "worked as an assistant coach for the Arizona Rattlers, an Indoor Football League program, in 2017"
+   },
+   {
+    "org": "Highland Community College",
+    "level": "NJCAA/JUCO",
+    "role": "running backs and linebacker coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2017-19, Vaught was the running backs and linebacker coach at Highland Community College"
+   },
+   {
+    "org": "Ellsworth Community College",
+    "level": "NJCAA/JUCO",
+    "role": "defensive coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He started as the program's defensive coordinator before being elevated to head coach in 2022"
+   },
+   {
+    "org": "Ellsworth Community College",
+    "level": "NJCAA/JUCO",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "elevated to head coach in 2022"
+   },
+   {
+    "org": "Lincoln University (Missouri)",
+    "level": "NCAA D-II",
+    "role": "linebackers coach; special teams coordinator from 2025",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Kory Vaught is in his third season with the Lincoln football team"
+   }
+  ],
+  "notes": "Program header lists Lincoln (MO) as NCAA Division III, but bio says it is a full GLVC member (NCAA D-II); Lincoln stints coded D-II. Ellsworth four seasons derived as 2020-23; Lincoln start derived from 'third season' (2026). Associate's degree from Rock Valley Community College."
+ },
+ {
+  "name": "Kevin Bergsmith",
+  "program_id": "ncaa-356",
+  "current_title": "Recruiting Coordinator/Wide Receivers Coach",
+  "bio_url": "https://lubluetigers.com/sports/football/roster/coaches/kevin-bergsmith/843",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Tennessee",
+  "stints": [
+   {
+    "org": "Arizona Rattlers",
+    "level": "pro/semi-pro",
+    "role": "player personnel intern",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2011, Bergsmith broke into the coaching ranks as a player personnel intern for the Arizona Rattlers"
+   },
+   {
+    "org": "Florida State University",
+    "level": "NCAA D-I FBS",
+    "role": "staff (recruiting support)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He later worked at Florida State, helping the program achieve back-to-back top-five recruiting classes"
+   },
+   {
+    "org": "Northwestern State University",
+    "level": "NCAA D-I FCS",
+    "role": "wide receivers and special teams coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Northwestern State as a wide receivers and special teams coach"
+   },
+   {
+    "org": "Collegiate Sports Data",
+    "level": "other",
+    "role": "scout",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "collecting data on potential recruits as a scout for Collegiate Sports Data"
+   },
+   {
+    "org": "Sports Info Solutions",
+    "level": "other",
+    "role": "video scout",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent two years working as a video scout for Sports Info Solutions"
+   },
+   {
+    "org": "Reel Analytics",
+    "level": "other",
+    "role": "analyst",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Bergsmith came to Lincoln after working a Reel Analytics"
+   },
+   {
+    "org": "Lincoln University (Missouri)",
+    "level": "NCAA D-II",
+    "role": "wide receivers coach and recruiting coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Kevin Bergsmith joined the Lincoln football team as an assistant coach in 2025"
+   }
+  ],
+  "notes": "Program header lists Lincoln (MO) as NCAA Division III, but bio says it is a full GLVC member (NCAA D-II); Lincoln stints coded D-II. Bio says joined in 2025 and 'third season' (inconsistent); used 2025. Scouting/analytics firm jobs coded 'other'."
+ },
+ {
+  "name": "Bra'char Gill",
+  "program_id": "ncaa-356",
+  "current_title": "Running Backs/Camp Coordinator",
+  "bio_url": "https://lubluetigers.com/sports/football/roster/coaches/bra-char-gill/848",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Lincoln University (Missouri)",
+    "level": "NCAA D-II",
+    "role": "Running Backs/Camp Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Running Backs/Camp Coordinator"
+   }
+  ],
+  "notes": "Program header lists Lincoln (MO) as NCAA Division III, but bio says it is a full GLVC member (NCAA D-II); Lincoln stints coded D-II. No bio text on page."
+ },
+ {
+  "name": "Curtis Horton, Jr.",
+  "program_id": "ncaa-356",
+  "current_title": "Offensive Graduate Assistant/Tight Ends/Video Coordinator",
+  "bio_url": "https://lubluetigers.com/sports/football/roster/coaches/curtis-horton-jr-/849",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Nebraska at Kearney",
+  "stints": [
+   {
+    "org": "Kansas State University",
+    "level": "NCAA D-I FBS",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Horton began his collegiate playing career at Kansas State University"
+   },
+   {
+    "org": "Iowa Western Community College",
+    "level": "NJCAA/JUCO",
+    "role": "player (tight end)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "helped lead the Reivers to the 2022 NJCAA National Championship"
+   },
+   {
+    "org": "Eastern Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "player (tight end)",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "played tight end for the Eagles during the 2023 season"
+   },
+   {
+    "org": "University of Nebraska at Kearney",
+    "level": "NCAA D-II",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He concluded his collegiate career at the University of Nebraska at Kearney"
+   },
+   {
+    "org": "Lincoln University (Missouri)",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant Coach and Video Coordinator (tight ends/fullbacks)",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Lincoln football coaching staff in the spring of 2026 as a Graduate Assistant Coach"
+   }
+  ],
+  "notes": "Program header lists Lincoln (MO) as NCAA Division III, but bio says it is a full GLVC member (NCAA D-II); Lincoln stints coded D-II. Goes by CJ Horton. Iowa Western tenure included 2022 season."
+ },
+ {
+  "name": "DeMarcus Griffin",
+  "program_id": "ncaa-356",
+  "current_title": "Defensive Graduate Assistant/Cornerbacks",
+  "bio_url": "https://lubluetigers.com/sports/football/roster/coaches/demarcus-griffin/854",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Lincoln University (Missouri)",
+    "level": "NCAA D-II",
+    "role": "Defensive Graduate Assistant/Cornerbacks",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive Graduate Assistant/Cornerbacks"
+   }
+  ],
+  "notes": "Program header lists Lincoln (MO) as NCAA Division III, but bio says it is a full GLVC member (NCAA D-II); Lincoln stints coded D-II. No bio text on page."
+ },
+ {
+  "name": "Devin Harris",
+  "program_id": "ncaa-356",
+  "current_title": "Student Assistant/Defensive Backs",
+  "bio_url": "https://lubluetigers.com/sports/football/roster/coaches/devin-harris/859",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Lincoln University (Missouri)",
+    "level": "NCAA D-II",
+    "role": "Student Assistant/Defensive Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Student Assistant/Defensive Backs"
+   }
+  ],
+  "notes": "Program header lists Lincoln (MO) as NCAA Division III, but bio says it is a full GLVC member (NCAA D-II); Lincoln stints coded D-II. No bio text on page. Student assistant coach with a position assignment; kept as staff (not a manager/worker)."
+ }
+]

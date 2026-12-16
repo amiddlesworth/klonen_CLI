@@ -1,0 +1,510 @@
+[
+ {
+  "name": "Matt Moore",
+  "program_id": "ncaa-30031",
+  "current_title": "Head Coach",
+  "bio_url": "https://unweagles.com/sports/football/roster/coaches/matt-moore/1781",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Northwestern-St. Paul",
+  "stints": [
+   {
+    "org": "University of Northwestern-St. Paul",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Matt Moore is entering his 10th season as the Head Coach of the University of Northwestern Football Team in 2026."
+   },
+   {
+    "org": "University of Northwestern-St. Paul",
+    "level": "NCAA D-III",
+    "role": "Player (Defensive End)",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1998,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "he was an All-Conference Defensive End for the Eagles when he attended school from 1995-98"
+   },
+   {
+    "org": "University of Northwestern-St. Paul",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2016, Moore\u2019s last season as defensive coordinator"
+   },
+   {
+    "org": "Greenville University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Moore has coached collegiately at Greenville University, East Texas Baptist University, and Bethel University"
+   },
+   {
+    "org": "East Texas Baptist University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Greenville University, East Texas Baptist University, and Bethel University"
+   },
+   {
+    "org": "Bethel University",
+    "level": "NAIA",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "East Texas Baptist University, and Bethel University"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ken Ingram",
+  "program_id": "ncaa-30031",
+  "current_title": "Offensive Coordinator",
+  "bio_url": "https://unweagles.com/sports/football/roster/coaches/ken-ingram/1787",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Linfield College",
+  "stints": [
+   {
+    "org": "University of Northwestern-St. Paul",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ingram came to UNW in 2025 from George Fox University in Newberg, Oregon"
+   },
+   {
+    "org": "George Fox University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Offensive Line / Strength and Conditioning",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as Offensive Coordinator, Offensive Line Coach and Strength and Conditioning Coach since the program\u2019s revival in 2013"
+   },
+   {
+    "org": "Hillsboro High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ingram was the Head Coach at Hillsboro (OR) High School for four seasons beginning in 2009"
+   },
+   {
+    "org": "Aloha High School",
+    "level": "high school",
+    "role": "Offensive Coordinator / Offensive Line",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "For five seasons prior to becoming the head man at Hillsboro, Coach Ingram was the Offensive Coordinator/Offensive Line Coach"
+   },
+   {
+    "org": "Texas Lutheran University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Strength and Conditioning",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served in a variety of assistant coach and strength and conditioning roles from 1998-2002"
+   },
+   {
+    "org": "Millsaps College",
+    "level": "NCAA D-III",
+    "role": "Head Strength and Conditioning / Offensive Line",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He got his professional start in 1996 as the Head Strength and Conditioning/Offensive Line Coach at Millsaps College"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Luke Sommerlot",
+  "program_id": "ncaa-30031",
+  "current_title": "Defensive Coordinator",
+  "bio_url": "https://unweagles.com/sports/football/roster/coaches/luke-sommerlot/1782",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "University of Northwestern-St. Paul",
+  "stints": [
+   {
+    "org": "University of Northwestern-St. Paul",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Luke Sommerlot enters year four as the Defensive Coordinator on the University of Northwestern Football staff in 2026."
+   },
+   {
+    "org": "University of Northwestern-St. Paul",
+    "level": "NCAA D-III",
+    "role": "Position Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Sommerlot immediately joined the Eagle coaching staff as a position coach for the Eagles during the 2016 and 2017 seasons"
+   },
+   {
+    "org": "University of Northwestern-St. Paul",
+    "level": "NCAA D-III",
+    "role": "Player (Linebacker)",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2015,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Coach Sommerlot was a key piece to an Eagle team that went on an impressive four-year run from 2012-2015."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Cody Duffy",
+  "program_id": "ncaa-30031",
+  "current_title": "Running Backs Coach",
+  "bio_url": "https://unweagles.com/sports/football/roster/coaches/cody-duffy/1810",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Northwestern-St. Paul",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Running Backs Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jayden Goodwin",
+  "program_id": "ncaa-30031",
+  "current_title": "Linebackers Coach",
+  "bio_url": "https://unweagles.com/sports/football/roster/coaches/jayden-goodwin/1796",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Northwestern-St. Paul",
+    "level": "NCAA D-III",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Jayden Goodwin is entering his first year as an assistant coach for UNW's Football team."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Wade Grabow",
+  "program_id": "ncaa-30031",
+  "current_title": "Defensive Line Coach",
+  "bio_url": "https://unweagles.com/sports/football/roster/coaches/wade-grabow/1797",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Northwestern-St. Paul",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Wade Grabow is entering his first year as assistant coach for UNW's football team."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Scott Hvistendahl",
+  "program_id": "ncaa-30031",
+  "current_title": "Wide Receivers Coach",
+  "bio_url": "https://unweagles.com/sports/football/roster/coaches/scott-hvistendahl/1783",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Augsburg University",
+  "stints": [
+   {
+    "org": "University of Northwestern-St. Paul",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Wide Receivers",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Scott Hvistendahl is entering his 23rd season as an Assistant Coach/Wide Receivers coach in 2026"
+   },
+   {
+    "org": "Augsburg University",
+    "level": "NCAA D-III",
+    "role": "Player (Wide Receiver)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 1998,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He was a decorated three-time NCAA All-American wide receiver at Augsburg University"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Taylor Lindahl",
+  "program_id": "ncaa-30031",
+  "current_title": "Defensive Backs Coach",
+  "bio_url": "https://unweagles.com/sports/football/roster/coaches/taylor-lindahl/1788",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "University of Northwestern-St. Paul",
+  "stints": [
+   {
+    "org": "University of Northwestern-St. Paul",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Taylor Lindahl is entering his second year as an assistant coach for UNW Football in 2026."
+   },
+   {
+    "org": "University of Northwestern-St. Paul",
+    "level": "NCAA D-III",
+    "role": "Player (Quarterback)",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2018,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Lindahl played quarterback for the Eagles from 2015-18"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Trevor Lundberg",
+  "program_id": "ncaa-30031",
+  "current_title": "Tight Ends Coach",
+  "bio_url": "https://unweagles.com/sports/football/roster/coaches/trevor-lundberg/1784",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "University of Northwestern-St. Paul",
+  "stints": [
+   {
+    "org": "University of Northwestern-St. Paul",
+    "level": "NCAA D-III",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "his 4th as the Tight Ends Coach in 2026"
+   },
+   {
+    "org": "University of Northwestern-St. Paul",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Trevor Lundberg enters his 7th season as an Assistant Coach for the University of Northwestern Football program"
+   },
+   {
+    "org": "University of Northwestern-St. Paul",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2019,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "While at Northwestern, he played Football for four years and also competed for the Men's Track and Field team."
+   },
+   {
+    "org": "University of Northwestern-St. Paul",
+    "level": "NCAA D-III",
+    "role": "Athlete",
+    "sport": "track and field",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "also competed for the Men's Track and Field team"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "George Obitz",
+  "program_id": "ncaa-30031",
+  "current_title": "Defensive Line Coach",
+  "bio_url": "https://unweagles.com/sports/football/roster/coaches/george-obitz/1785",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Northwestern-St. Paul",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "George Obitz enters his 4th season as the Defensive Line Coach for the University of Northwestern Football program in 2026."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "George Palke",
+  "program_id": "ncaa-30031",
+  "current_title": "Kickers & Punters Coach",
+  "bio_url": "https://unweagles.com/sports/football/roster/coaches/george-palke/1786",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Bethel University",
+  "stints": [
+   {
+    "org": "University of Northwestern-St. Paul",
+    "level": "NCAA D-III",
+    "role": "Kickers and Punters Coach",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "George Palke is entering his 29th year of coaching for the University of Northwestern Football program in 2026."
+   },
+   {
+    "org": "Bethel University",
+    "level": "NAIA",
+    "role": "Head Men's Basketball Coach / Athletic Director",
+    "sport": "basketball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Coach Palke is a former Head Men's Basketball Coach and Athletic Director at Bethel University."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Joe Persuitti",
+  "program_id": "ncaa-30031",
+  "current_title": "Quarterbacks Coach",
+  "bio_url": "https://unweagles.com/sports/football/roster/coaches/joe-persuitti/1789",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Northwestern-St. Paul",
+    "level": "NCAA D-III",
+    "role": "Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Joe Persuitti is entering his 2nd year as UNW Football's quarterback coach in 2026."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jeff Thomas",
+  "program_id": "ncaa-30031",
+  "current_title": "Assistant Offensive Line Coach",
+  "bio_url": "https://unweagles.com/sports/football/roster/coaches/jeff-thomas/1795",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "University of Northwestern-St. Paul",
+  "stints": [
+   {
+    "org": "University of Northwestern-St. Paul",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Assistant Offensive Line)",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Jeff Thomas enters his 4th season as an Assistant Coach for the University of Northwestern Football program in 2026."
+   },
+   {
+    "org": "University of Northwestern-St. Paul",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A Northwestern Football alum"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

@@ -853,6 +853,30 @@ class OrgIndex:
             for n in (norm_org(re.sub(r"\s*\(.*?\)", "", name)), norm_org(re.sub(r"\s*\(.*?\)", "", short))):
                 if distinctive(n):
                     self.by_tokens[distinctive(n)].add(oid)
+        # NAIA and junior-college programs are not NCAA members: they come only from the registry
+        used_slugs = {o["slug"] for o in self.orgs.values()}
+        for p in registry:
+            if p.get("ncaa_org_id") or p["id"] in self.orgs:
+                continue
+            name = re.sub(r"\s+", " ", p["name"]).strip()
+            slug = p.get("slug") or slugify(name)
+            if slug in used_slugs:
+                slug = slugify(name)
+            if slug in used_slugs:
+                slug = f"{slug}-{(p.get('state') or p['division']).lower()}"
+            used_slugs.add(slug)
+            state = p.get("state")
+            self.orgs[p["id"]] = {
+                "id": p["id"], "slug": slug, "name": name, "shortName": p.get("short_name") or name,
+                "nickname": p.get("nickname"), "kind": "college", "level": p["division"],
+                "conference": p.get("conference"), "conferenceAbbr": clean_conference_abbr(p.get("conference_abbr")),
+                "state": state, "athleticsUrl": p.get("athletics_url"), "ncaaOrgId": None, "inRegistry": True,
+            }
+            for alias, kind in self._aliases(name, p.get("short_name") or name, state or "").items():
+                self._add(alias, p["id"], kind)
+            n = norm_org(re.sub(r"\s*\(.*?\)", "", name))
+            if distinctive(n):
+                self.by_tokens[distinctive(n)].add(p["id"])
         for alias, official in MANUAL_ALIASES.items():
             for o in list(self.orgs.values()):
                 if o["name"] == official:

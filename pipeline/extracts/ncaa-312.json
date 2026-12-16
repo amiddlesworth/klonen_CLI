@@ -1,0 +1,4416 @@
+[
+ {
+  "name": "Kirk Ferentz",
+  "program_id": "ncaa-312",
+  "current_title": "Moon Family Head Football Coach",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/kirk-ferentz",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Moon Family Head Football Coach",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "is in his 28th year as the head football coach at the University of Iowa"
+   }
+  ],
+  "notes": "Bio truncated. States 30 years as a college head coach and 36 seasons on Iowa staff overall, but earlier jobs are not named in the scraped text. Header title field repeats the name; title taken from bio page. Program header lists NCAA Division III, but Iowa is a Big Ten FBS program; level set to FBS."
+ },
+ {
+  "name": "Seth Wallace",
+  "program_id": "ncaa-312",
+  "current_title": "Asst. Head Coach/Asst. Defensive Coordinator/Linebackers",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/seth-wallace-2",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Head Coach/Assistant Defensive Coordinator/Linebackers",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Seth Wallace was elevated to assistant head football coach at the University of Iowa in January 2024"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Linebackers/Assistant Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He has coached Hawkeye linebackers since 2016"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Recruiting Coordinator/Cornerbacks/Nickelbacks",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "while also coaching cornerbacks and nickelbacks in 2015"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Recruiting Coordinator/Defensive Line",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He worked with the defensive line in 2014."
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "graduate assistant coach on the Iowa staff for three seasons (2006-08)"
+   }
+  ],
+  "notes": "Bio truncated; no info on 2009-2013 in scraped text."
+ },
+ {
+  "name": "Tim Lester",
+  "program_id": "ncaa-312",
+  "current_title": "Offensive Coordinator",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/tim-lester",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Western Michigan University",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Iowa - Offensive Coordinator, 2026"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Coordinator/Quarterbacks",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Iowa - Offensive Coordinator/Quarterbacks, 2024-25"
+   },
+   {
+    "org": "Green Bay Packers",
+    "level": "pro/semi-pro",
+    "role": "Senior Analyst",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Green Bay Packers – Senior Analyst, 2023"
+   },
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Western Michigan – Head Coach, 2017-22"
+   },
+   {
+    "org": "Purdue University",
+    "level": "NCAA D-I FBS",
+    "role": "Quarterbacks",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Purdue – Quarterbacks, 2016"
+   },
+   {
+    "org": "Syracuse University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Coordinator/Quarterbacks",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Syracuse – Offensive Coordinator/Quarterbacks, 2014-15"
+   },
+   {
+    "org": "Syracuse University",
+    "level": "NCAA D-I FBS",
+    "role": "Quarterbacks/Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Syracuse – Quarterbacks/Recruiting Coordinator, 2013-14"
+   },
+   {
+    "org": "Elmhurst College",
+    "level": "NCAA D-III",
+    "role": "Head Coach/Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Elmhurst – Head Coach/Offensive Coordinator, 2008-12"
+   },
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Assistant Head Coach/Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "North Central – Assistant Head Coach/Defensive Coordinator, 2007"
+   },
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Quarterbacks",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Western Michigan – Quarterbacks, 2005-06"
+   },
+   {
+    "org": "Saint Joseph's College (IN)",
+    "level": "NCAA D-II",
+    "role": "Head Coach/Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Saint Joseph’s (IN) – Head Coach/Offensive Coordinator, 2004"
+   },
+   {
+    "org": "Elmhurst College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Elmhurst – Offensive Coordinator, 2002-03"
+   },
+   {
+    "org": "Saint Benedict at Auburndale High School",
+    "level": "high school",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2001,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Saint Benedict at Auburndale HS – Offensive Coordinator, 2001"
+   },
+   {
+    "org": "Wheaton Warrenville South High School",
+    "level": "high school",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Wheaton Warrenville South HS – Offensive Coordinator, 2000"
+   },
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 1999,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Lester was a four-year starting quarterback at WMU from 1996-99"
+   }
+  ],
+  "notes": "Header title field repeats name; title from bio page."
+ },
+ {
+  "name": "Phil Parker",
+  "program_id": "ncaa-312",
+  "current_title": "Defensive Coordinator/Secondary",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/phil-parker",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator/Secondary",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "is in his 15th season as defensive coordinator"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Backs",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "served as defensive backs coach at the University of Iowa for 13 seasons"
+   }
+  ],
+  "notes": "Bio truncated; years derived from '15th season as defensive coordinator' and '13 seasons' as DB coach. Returned to coaching secondary in 2013."
+ },
+ {
+  "name": "Chris Polizzi",
+  "program_id": "ncaa-312",
+  "current_title": "Special Teams Coordinator",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/chris-polizzi",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Lake Forest College",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Iowa – Special Teams Coordinator, 2026-present"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Analyst",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Iowa – Defensive Analyst, 2025"
+   },
+   {
+    "org": "University of Tulsa",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator/Safeties",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Tulsa – Defensive Coordinator/Safeties, 2023-24"
+   },
+   {
+    "org": "University of Tennessee at Martin",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "UT-Martin – Defensive Coordinator, 2020-22"
+   },
+   {
+    "org": "University of Tennessee at Martin",
+    "level": "NCAA D-I FCS",
+    "role": "Linebackers/Recruiting Coordinator/Co-Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "UT-Martin – Linebackers/Recruiting Coordinator/Co-Special Teams Coordinator, 2018-19"
+   },
+   {
+    "org": "Tennessee Tech University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Backs/Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive Backs/Recruiting Coord., 2016-17"
+   },
+   {
+    "org": "Western Carolina University",
+    "level": "NCAA D-I FCS",
+    "role": "Cornerbacks",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Western Carolina – Cornerbacks, 2015"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Iowa – Graduate Assistant, 2012-14"
+   },
+   {
+    "org": "University of Utah",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Utah – Graduate Assistant, 2011"
+   },
+   {
+    "org": "UCLA",
+    "level": "NCAA D-I FBS",
+    "role": "Quality Control",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "UCLA – Quality Control, 2009-10"
+   },
+   {
+    "org": "Central Methodist University",
+    "level": "NAIA",
+    "role": "Secondary",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Central Methodist – Secondary, 2007-08"
+   },
+   {
+    "org": "Central Methodist University",
+    "level": "NAIA",
+    "role": "Wide Receivers/Tight Ends",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Central Methodist – Wide Receivers/Tight Ends, 2005-06"
+   },
+   {
+    "org": "Lake Forest College",
+    "level": "NCAA D-III",
+    "role": "Cornerback",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2004,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "four-year letterwinner as a cornerback at Lake Forest (Ill.) College from 2001-04"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "George Barnett",
+  "program_id": "ncaa-312",
+  "current_title": "Offensive Line",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/george-barnett",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "is in his sixth year as offensive line coach at the University of Iowa"
+   },
+   {
+    "org": "Tulane University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "after being named offensive line coach at Tulane University in December 2020"
+   },
+   {
+    "org": "Miami University (OH)",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Head Coach/Co-Offensive Coordinator/Offensive Line",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was later elevated to assistant head coach/co-offensive coordinator/offensive line coach in 2016."
+   },
+   {
+    "org": "Miami University (OH)",
+    "level": "NCAA D-I FBS",
+    "role": "Co-Offensive Coordinator/Offensive Line",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Barnett joined the Miami program as co-offensive coordinator and offensive line coach (2014-15)."
+   },
+   {
+    "org": "Illinois State University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Line/Running Game Coordinator",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "the offensive line coach and running game coordinator at Illinois State for four seasons"
+   },
+   {
+    "org": "Illinois State University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was named offensive coordinator prior to the 2013 season."
+   },
+   {
+    "org": "Grand Valley State University",
+    "level": "NCAA D-II",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "two-year stint as the offensive line coach at Division II powerhouse Grand Valley State"
+   }
+  ],
+  "notes": "Bio truncated: earlier three-year stint as offensive line coach at 'Indian...' (name cut off) not recorded. Tulane hire in Dec 2020 preceded move to Iowa in March 2021."
+ },
+ {
+  "name": "Kelvin Bell",
+  "program_id": "ncaa-312",
+  "current_title": "Defensive Line",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/kelvin-bell",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "is in his eighth season as Iowa’s defensive line coach"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Recruiting Coordinator/Defensive Assistant Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Bell was named recruiting coordinator and defensive assistant coach in February 2016."
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Director of On-Campus Recruiting",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "director of on-campus recruiting for two years (2014-15)"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant (Special Teams)",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He served as a graduate assistant coach for two years (2012-13), assisting with special teams."
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "a former member of the University of Iowa football team"
+   }
+  ],
+  "notes": "Bio truncated. Playing years not given."
+ },
+ {
+  "name": "Abdul Hodge",
+  "program_id": "ncaa-312",
+  "current_title": "Tight Ends/Fullbacks",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/abdul-hodge",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Iowa",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Tight Ends/Fullbacks",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Iowa – Tight Ends, 2022-present"
+   },
+   {
+    "org": "University of South Dakota",
+    "level": "NCAA D-I FCS",
+    "role": "Outside Linebackers/NFL Liaison",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "South Dakota – Linebackers, NFL liaison, 2019-21"
+   },
+   {
+    "org": "Tennessee Titans",
+    "level": "pro/semi-pro",
+    "role": "Coaching Intern",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Tennessee Titans – Intern, 2018"
+   },
+   {
+    "org": "GAIN Sports",
+    "level": "other",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "GAIN Sports – head coach, 2013-16"
+   },
+   {
+    "org": "Boyd Anderson High School",
+    "level": "high school",
+    "role": "Assistant Head Coach/Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Boyd Anderson HS – Ast. HC, DC, 2014-15"
+   },
+   {
+    "org": "Northeast High School",
+    "level": "high school",
+    "role": "Linebackers/Special Teams",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Northeast HS – LB, ST, 2013-14"
+   },
+   {
+    "org": "NFL (Green Bay Packers, Cincinnati Bengals, Carolina Panthers)",
+    "level": "pro/semi-pro",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2010,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Hodge played for Green Bay, Cincinnati and Carolina during his NFL career that concluded with the 2010 season"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2005,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "lettered for the Hawkeyes from 2002-05"
+   }
+  ],
+  "notes": "Founded Professional Interactive Solutions (non-sports business). Text also says he assisted at several Sarasota, Florida high schools 2013-16, which differs from the career table (Fort Lauderdale-area schools)."
+ },
+ {
+  "name": "Jon Budmayr",
+  "program_id": "ncaa-312",
+  "current_title": "Wide Receivers",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/jon-budmayr-2",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Wisconsin",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Iowa – WR, 2024-present"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Senior Special Assistant to the Head Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Iowa – SA, 2023"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Analyst",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Iowa – OA, 2022"
+   },
+   {
+    "org": "Colorado State University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Coordinator/Quarterbacks",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Colorado State – OC/QB, 2021"
+   },
+   {
+    "org": "University of Wisconsin",
+    "level": "NCAA D-I FBS",
+    "role": "Quarterbacks",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Wisconsin – QB, 2017-20"
+   },
+   {
+    "org": "University of Wisconsin",
+    "level": "NCAA D-I FBS",
+    "role": "Quality Control",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Wisconsin – QC, 2016-17"
+   },
+   {
+    "org": "University of Wisconsin",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Wisconsin – GA, 2015"
+   },
+   {
+    "org": "University of Pittsburgh",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Pittsburgh – GA, 2014"
+   },
+   {
+    "org": "University of Wisconsin",
+    "level": "NCAA D-I FBS",
+    "role": "Student Assistant Coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serve as a student assistant coach for the Badgers in 2012 and 2013"
+   },
+   {
+    "org": "University of Wisconsin",
+    "level": "NCAA D-I FBS",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2010,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Injuries derailed his playing career after the 2010 season"
+   }
+  ],
+  "notes": "Text says promoted to Wisconsin QB coach before 2018 season; career table says QB 2017-20."
+ },
+ {
+  "name": "Jay Norvell",
+  "program_id": "ncaa-312",
+  "current_title": "Running Backs",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/jay-norvell",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Iowa",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Iowa – RB, 2026-present"
+   },
+   {
+    "org": "Colorado State University",
+    "level": "NCAA D-I FBS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Colorado State – HC, 2022-25"
+   },
+   {
+    "org": "University of Nevada",
+    "level": "NCAA D-I FBS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Nevada – HC, 2017-21"
+   },
+   {
+    "org": "Arizona State University",
+    "level": "NCAA D-I FBS",
+    "role": "Wide Receivers/Passing Game Coordinator",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Arizona State – WR/PGC, 2016"
+   },
+   {
+    "org": "University of Texas",
+    "level": "NCAA D-I FBS",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Texas – WR, 2015"
+   },
+   {
+    "org": "University of Oklahoma",
+    "level": "NCAA D-I FBS",
+    "role": "Co-Offensive Coordinator/Wide Receivers",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Oklahoma – Co-OC/WR, 2011-14"
+   },
+   {
+    "org": "University of Oklahoma",
+    "level": "NCAA D-I FBS",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Oklahoma – WR, 2008-10"
+   },
+   {
+    "org": "UCLA",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Coordinator/Quarterbacks",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "UCLA – OC/QB, 2007"
+   },
+   {
+    "org": "University of Nebraska",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Coordinator/Quarterbacks",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Nebraska – OC/QB, 2004-06"
+   },
+   {
+    "org": "Oakland Raiders",
+    "level": "pro/semi-pro",
+    "role": "Tight Ends",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Oakland Raiders – TE, 2002-03"
+   },
+   {
+    "org": "Indianapolis Colts",
+    "level": "pro/semi-pro",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 2001,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "wide receivers coach for the Indianapolis Colts (1998-2001)"
+   },
+   {
+    "org": "Iowa State University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Head Coach/Quarterbacks/Wide Receivers",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Iowa State – AHC/QB/WR, 1995-97"
+   },
+   {
+    "org": "University of Wisconsin",
+    "level": "NCAA D-I FBS",
+    "role": "Wide Receivers/Special Teams",
+    "sport": "football",
+    "start_year": 1989,
+    "end_year": 1994,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Wisconsin – WR/ST, 1989-94"
+   },
+   {
+    "org": "University of Northern Iowa",
+    "level": "NCAA D-I FCS",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 1988,
+    "end_year": 1988,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Northern Iowa – WR, 1988"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 1986,
+    "end_year": 1987,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Iowa – GA, 1986-87"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Back",
+    "sport": "football",
+    "start_year": 1982,
+    "end_year": 1985,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "winning 35 games and advancing to four bowl games during his four-year career (1982-85)"
+   }
+  ],
+  "notes": "Career table lists Colts as 1988-2001 (typo); narrative says 1998-2001, used here."
+ },
+ {
+  "name": "Jay Niemann",
+  "program_id": "ncaa-312",
+  "current_title": "Assistant Defensive Line",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/jay-niemann",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Defensive Line/Defensive Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jay Niemann was named assistant defensive line coach and defensive recruiting coordinator in May 2019."
+   },
+   {
+    "org": "Rutgers University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator/Linebackers",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "defensive coordinator and linebackers coach at Rutgers University for three seasons (2016-18)"
+   },
+   {
+    "org": "Northern Illinois University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator/Safeties",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Niemann was the defensive coordinator at Northern Illinois from 2011-15"
+   },
+   {
+    "org": "Hardin-Simmons University",
+    "level": "NCAA D-III",
+    "role": "Co-Defensive Coordinator/Secondary",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "co-defensive coordinator and secondary coach at Hardin-Simmons from 2008-10"
+   }
+  ],
+  "notes": "Bio truncated."
+ },
+ {
+  "name": "Billy VandeMerkt",
+  "program_id": "ncaa-312",
+  "current_title": "Quarterbacks Coach",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/billy-vandemerkt",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Saint Joseph's College (Indiana)",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Quarterbacks",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Iowa – QB, 2026-Present"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Analyst",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Iowa – Analyst, 2025"
+   },
+   {
+    "org": "New York Jets",
+    "level": "pro/semi-pro",
+    "role": "Offensive Assistant Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "New York Jets – OAC, 2021-24"
+   },
+   {
+    "org": "Lenoir-Rhyne University",
+    "level": "NCAA D-II",
+    "role": "Quarterbacks",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He coached quarterbacks at Lenoir-Rhyne in 2020"
+   },
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Western Michigan – GA, 2018-19"
+   },
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Special Teams Quality Control",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Western Michigan – STQC, 2017"
+   },
+   {
+    "org": "University of West Florida",
+    "level": "NCAA D-II",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as running backs coach at the University of West Florida from 2015-16"
+   },
+   {
+    "org": "Southwest Minnesota State University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant (Running Backs)",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "SW Minnesota State – RB, 2014"
+   },
+   {
+    "org": "Saint Joseph's College (Indiana)",
+    "level": "NCAA D-II",
+    "role": "Student Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "serving as a student assistant at Saint Joseph’s College (Indiana)"
+   },
+   {
+    "org": "Saint Joseph's College (Indiana)",
+    "level": "NCAA D-II",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2013,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "A four-year starting quarterback (2010-13)"
+   }
+  ],
+  "notes": "Career table lists West Florida 2015-17; narrative says 2015-16 (used). Senior Bowl 2022 TE coach for National Team while with Jets."
+ },
+ {
+  "name": "Tom Moore",
+  "program_id": "ncaa-312",
+  "current_title": "Senior Consultant to the Head Coach/Offensive Advisor",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/tom-moore",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Iowa",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Senior Consultant to the Head Coach/Offensive Advisor",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "is in his first season with the University of Iowa football program as senior consultant"
+   },
+   {
+    "org": "Tampa Bay Buccaneers",
+    "level": "pro/semi-pro",
+    "role": "Offensive Consultant",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Moore was with Tampa Bay the last seven seasons as an offensive consultant (2019-25)"
+   },
+   {
+    "org": "Arizona Cardinals",
+    "level": "pro/semi-pro",
+    "role": "Assistant Head Coach/Offensive Consultant",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was assistant head coach and offensive consultant with Arizona from 2013-17."
+   },
+   {
+    "org": "Tennessee Titans",
+    "level": "pro/semi-pro",
+    "role": "Offensive Consultant",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "New York Jets in 2011 and Tennessee in 2012"
+   },
+   {
+    "org": "New York Jets",
+    "level": "pro/semi-pro",
+    "role": "Offensive Consultant",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Moore was offensive consultant with the New York Jets in 2011"
+   },
+   {
+    "org": "Indianapolis Colts",
+    "level": "pro/semi-pro",
+    "role": "Senior Offensive Assistant/Offensive Consultant",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was senior offensive assistant and offensive consultant in 2010"
+   },
+   {
+    "org": "Indianapolis Colts",
+    "level": "pro/semi-pro",
+    "role": "Senior Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He served as the Colts’ senior offensive coordinator in 2009"
+   },
+   {
+    "org": "Indianapolis Colts",
+    "level": "pro/semi-pro",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Indianapolis (offensive coordinator, 1998-2008)"
+   },
+   {
+    "org": "New Orleans Saints",
+    "level": "pro/semi-pro",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "New Orleans (running backs, 1997)"
+   },
+   {
+    "org": "Detroit Lions",
+    "level": "pro/semi-pro",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1996,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Detroit (offensive coordinator, 1994-96)"
+   },
+   {
+    "org": "Minnesota Vikings",
+    "level": "pro/semi-pro",
+    "role": "Assistant Head Coach",
+    "sport": "football",
+    "start_year": 1990,
+    "end_year": 1993,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Minnesota (assistant head coach, 1990-93)"
+   },
+   {
+    "org": "Pittsburgh Steelers",
+    "level": "pro/semi-pro",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 1983,
+    "end_year": 1989,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "offensive coordinator (1983-89)"
+   },
+   {
+    "org": "Pittsburgh Steelers",
+    "level": "pro/semi-pro",
+    "role": "Receivers",
+    "sport": "football",
+    "start_year": 1977,
+    "end_year": 1982,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Pittsburgh Steelers, serving as receivers coach (1977-82)"
+   },
+   {
+    "org": "University of Minnesota",
+    "level": "NCAA D-I FBS",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": 1975,
+    "end_year": 1976,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Minnesota (1972-73, 1975-76)"
+   },
+   {
+    "org": "University of Minnesota",
+    "level": "NCAA D-I FBS",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": 1972,
+    "end_year": 1973,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Minnesota (1972-73, 1975-76)"
+   },
+   {
+    "org": "Georgia Tech",
+    "level": "NCAA D-I FBS",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": 1970,
+    "end_year": 1971,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Georgia Tech (1970-71)"
+   },
+   {
+    "org": "Wake Forest University",
+    "level": "NCAA D-I FBS",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": 1969,
+    "end_year": 1969,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Wake Forest (1969)"
+   },
+   {
+    "org": "University of Dayton",
+    "level": "unknown",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": 1965,
+    "end_year": 1968,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Dayton (1965-68)"
+   },
+   {
+    "org": "United States Army",
+    "level": "other",
+    "role": "Football Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "two years in the United States Army, where he also coached football"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 1961,
+    "end_year": 1962,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Moore served as a graduate assistant coach at Iowa in 1961 and 1962"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Quarterback/Placekicker",
+    "sport": "football",
+    "start_year": 1959,
+    "end_year": 1960,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He lettered for the Hawkeyes in 1959 and 1960 as a quarterback and placekicker"
+   }
+  ],
+  "notes": "College roles at Dayton, Wake Forest, Georgia Tech, Minnesota not specified. Army service (two years after 1962) included football coaching."
+ },
+ {
+  "name": "Jason Manson",
+  "program_id": "ncaa-312",
+  "current_title": "Senior Analyst/Assistant Quarterbacks",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/jason-manson",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Iowa",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Senior Analyst/Assistant Offensive Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "elevated to senior analyst/assistant offensive coach in July 2025"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Klein Family Director of Player Development",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Klein Family Director of Player Development for the Iowa football program the previous four years"
+   },
+   {
+    "org": "St. Thomas More School",
+    "level": "high school",
+    "role": "Head Football Coach/Assistant Dean of Students",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "assistant Dean of Students and head football coach at St. Thomas More School for two years (2019-21)"
+   },
+   {
+    "org": "Capital Preparatory Magnet School",
+    "level": "high school",
+    "role": "Head Football Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "head football coach at Capital Preparatory Magnet School from 2014-18"
+   },
+   {
+    "org": "Central Connecticut State University",
+    "level": "NCAA D-I FCS",
+    "role": "Position Coach",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was a position coach at Central Connecticut State University from 2010-14"
+   },
+   {
+    "org": "Milford Academy",
+    "level": "high school",
+    "role": "Instructor/Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "instructor and offensive coordinator at Milford Academy in 2008-09"
+   },
+   {
+    "org": "Becker College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "wide receivers coach at Becker College and Western Connecticut State in 2007"
+   },
+   {
+    "org": "Western Connecticut State University",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "wide receivers coach at Becker College and Western Connecticut State in 2007"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Quarterback/Wide Receiver",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2006,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Manson joined the Iowa program in 2002"
+   }
+  ],
+  "notes": "Lettered 2005-06 at Iowa. Non-coaching school roles: director of college and career readiness at Capital Prep; student management assistant at Greater Hartford Academy of the Arts (2018-19)."
+ },
+ {
+  "name": "Shane Viilo",
+  "program_id": "ncaa-312",
+  "current_title": "Senior Analyst/Assistant Linebackers",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/shane-viilo",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Iowa",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Senior Analyst/Assistant Linebackers",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Viilo was elevated to senior analyst/assistant linebackers in 2026."
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Analyst",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "is in his 12th year with the Iowa football program and his sixth as an analyst"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "graduate assistant coach for three seasons (2018-20)"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Student Assistant",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "after serving as a student assistant from 2015-17"
+   }
+  ],
+  "notes": "Attended Central Michigan 2012-15 (no football role stated)."
+ },
+ {
+  "name": "Tyler Parker",
+  "program_id": "ncaa-312",
+  "current_title": "Senior Analyst/Assistant Secondary",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/tyler-parker",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Iowa",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Senior Analyst/Assistant Secondary",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "before being elevated to senior analyst/assistant secondary in 2026"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Football Analyst",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "is in his 11th year as a football analyst with the University of Iowa football program"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Student Assistant",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "defensive student assistant in 2015"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Recruiting Student Assistant",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "a recruiting student assistant in 2014"
+   }
+  ],
+  "notes": "Analyst start year derived from '11th year'; overlaps with student roles ambiguous."
+ },
+ {
+  "name": "Brock Sherman",
+  "program_id": "ncaa-312",
+  "current_title": "Senior Analyst/Asst. Special Teams Coordinator",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/brock-sherman",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Northwest Missouri State University",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Senior Analyst/Assistant Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "is in his first year as a senior analyst/assistant special teams coordinator"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Special Teams Analyst",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Sherman served as a special teams analyst from 2023-25"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Special Teams Assistant",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "as a special teams assistant from 2020-22"
+   },
+   {
+    "org": "New Mexico State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Graduate Assistant (Linebackers)",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "defensive graduate assistant coach at New Mexico State for two seasons (2018-19)"
+   },
+   {
+    "org": "Northwest Missouri State University",
+    "level": "NCAA D-II",
+    "role": "Defensive Graduate Assistant",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Sherman served as a defensive graduate assistant at Northwest Missouri State in 2016 and 2017"
+   },
+   {
+    "org": "Northwest Missouri State University",
+    "level": "NCAA D-II",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2015,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Sherman played linebacker for Northwest Missouri State from 2011-15"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "Kevin Spencer",
+  "program_id": "ncaa-312",
+  "current_title": "Senior Consultant to the Special Teams Coordinator",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/kevin-spencer",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Springfield College",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Senior Consultant to the Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "is in his first season as senior consultant to the special teams coordinator"
+   },
+   {
+    "org": "St. Ignatius High School",
+    "level": "high school",
+    "role": "Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In 2023-24, Spencer served as special teams coordinator for St. Ignatius High School in Cleveland"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Game Film Review/Game Planning Assistant",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "two previous stints with the Hawkeyes (2017-18 and 2020-21)"
+   },
+   {
+    "org": "New England Patriots",
+    "level": "pro/semi-pro",
+    "role": "Special Teams Assistant",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "special teams assistant with the New England Patriots in 2019"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Special Teams Quality Control Assistant",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "hired by Head Coach Kirk Ferentz and the Hawkeyes in 2017 as a special teams quality control assistant"
+   },
+   {
+    "org": "San Diego Chargers",
+    "level": "pro/semi-pro",
+    "role": "Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "San Diego Chargers (2013-15)"
+   },
+   {
+    "org": "Arizona Cardinals",
+    "level": "pro/semi-pro",
+    "role": "Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Arizona Cardinals (2006-12)"
+   },
+   {
+    "org": "Pittsburgh Steelers",
+    "level": "pro/semi-pro",
+    "role": "Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Pittsburgh Steelers (2002-06)"
+   },
+   {
+    "org": "Indianapolis Colts",
+    "level": "pro/semi-pro",
+    "role": "Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Indianapolis Colts (1997-2002)"
+   },
+   {
+    "org": "Oakland Raiders",
+    "level": "pro/semi-pro",
+    "role": "Special Teams Coordinator/Defensive Quality Control/Linebackers",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "linebackers coach with the Oakland Raiders (1994-97)"
+   },
+   {
+    "org": "Cleveland Browns",
+    "level": "pro/semi-pro",
+    "role": "Offensive, Defensive and Special Teams Quality Control",
+    "sport": "football",
+    "start_year": 1991,
+    "end_year": 1994,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "special teams quality control with the Cleveland Browns (1991-94)"
+   },
+   {
+    "org": "Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 1987,
+    "end_year": 1991,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Spencer led the Wesleyan University program for five seasons (1987-91)"
+   },
+   {
+    "org": "Ithaca College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 1982,
+    "end_year": 1987,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "an assistant coaching tenure at Ithaca College (1982-87)"
+   },
+   {
+    "org": "Sumer Sports",
+    "level": "other",
+    "role": "Part-time Film Evaluator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he worked as a part-time film evaluator for Sumer Sports"
+   },
+   {
+    "org": "St. Augustine High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "St. Augustine High School in San Diego"
+   },
+   {
+    "org": "Gilman School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "the Gilman School in Baltimore"
+   },
+   {
+    "org": "Cornell University",
+    "level": "NCAA D-I FCS",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Cornell University"
+   },
+   {
+    "org": "Detroit Country Day School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Detroit Country Day School"
+   }
+  ],
+  "notes": "Earlier stops (St. Augustine HS, Gilman, Cornell, Detroit Country Day) have no years or roles."
+ },
+ {
+  "name": "Mike Grant",
+  "program_id": "ncaa-312",
+  "current_title": "Senior Analyst/Assistant Tight Ends",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/mike-grant",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Nebraska",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Senior Analyst/Assistant Tight Ends",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "is in his first season as a senior football analyst/assistant tight ends coach"
+   },
+   {
+    "org": "Illinois State University",
+    "level": "NCAA D-I FCS",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "running backs coach for FCS national runner-up Illinois State in 2025"
+   },
+   {
+    "org": "University of Wyoming",
+    "level": "NCAA D-I FBS",
+    "role": "Associate Head Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "including three as associate head coach (2022-24)"
+   },
+   {
+    "org": "University of Wyoming",
+    "level": "NCAA D-I FBS",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "nine seasons at Wyoming (2016-24)"
+   },
+   {
+    "org": "University of North Texas",
+    "level": "NCAA D-I FBS",
+    "role": "Wide Receivers/Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Grant then transitioned to wide receivers coach from 2013-15"
+   },
+   {
+    "org": "University of North Texas",
+    "level": "NCAA D-I FBS",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as running backs coach for two seasons (2011-12)"
+   },
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "three seasons at Western Michigan (2008-10)"
+   },
+   {
+    "org": "University of Southern Mississippi",
+    "level": "NCAA D-I FBS",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "one season at Southern Miss (2007)"
+   },
+   {
+    "org": "Iowa State University",
+    "level": "NCAA D-I FBS",
+    "role": "Coach (Receivers/Running Backs)",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "nine seasons at Iowa State (1998-2006)"
+   },
+   {
+    "org": "James Madison University",
+    "level": "NCAA D-I FCS",
+    "role": "Wide Receivers/Tight Ends",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "in 1997, coaching wide receivers and tight ends at James Madison"
+   },
+   {
+    "org": "Buffalo Bills",
+    "level": "pro/semi-pro",
+    "role": "Bill Walsh NFL Minority Internship",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "completing an internship with the Buffalo Bills in 2013"
+   },
+   {
+    "org": "University of Nebraska",
+    "level": "NCAA D-I FBS",
+    "role": "Recruiting Assistant/Graduate Assistant",
+    "sport": "football",
+    "start_year": 1993,
+    "end_year": 1996,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "his four seasons (1993-96) as a recruiting assistant and graduate assistant at Nebraska"
+   },
+   {
+    "org": "University of Nebraska",
+    "level": "NCAA D-I FBS",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": 1988,
+    "end_year": 1992,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "A quarterback at Nebraska from 1988-92"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "Tanner Krueger",
+  "program_id": "ncaa-312",
+  "current_title": "Analyst Director/Tight Ends",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/tanner-krueger",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Simpson College",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Analyst Director/Tight Ends",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2026, Krueger was elevated to analyst director/tight ends."
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Analyst (Wide Receivers)",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "an analyst working with the Hawkeye receivers in 2025"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Graduate Assistant",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He served as an offensive graduate assistant coach in 2024"
+   },
+   {
+    "org": "Wayne State College",
+    "level": "NCAA D-II",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He coached the wide receivers in 2023"
+   },
+   {
+    "org": "Wayne State College",
+    "level": "NCAA D-II",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Krueger worked with WSC’s running backs in 2022"
+   },
+   {
+    "org": "Wayne State College",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant (Tight Ends)",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "guided the tight ends during his first two years as a graduate assistant"
+   },
+   {
+    "org": "Simpson College",
+    "level": "NCAA D-III",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Krueger played quarterback at Simpson College in Indianola, Iowa."
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "Mac McLeran",
+  "program_id": "ncaa-312",
+  "current_title": "Analyst/Linebackers",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/mac-mcleran",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of South Dakota",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Analyst/Linebackers",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "is in his first year with the University of Iowa football program"
+   },
+   {
+    "org": "Southern Illinois University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Run Game Coordinator/Linebackers",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "defensive run game coordinator and linebackers coach at Southern Illinois University for four seasons (2022-25)"
+   },
+   {
+    "org": "University of Northern Iowa",
+    "level": "NCAA D-I FCS",
+    "role": "Tight Ends",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "tight ends coach (2021)"
+   },
+   {
+    "org": "University of Northern Iowa",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Linebackers/Defensive Analyst",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "assistant linebackers coach/defensive analyst (2020) at UNI"
+   },
+   {
+    "org": "University of South Dakota",
+    "level": "NCAA D-I FCS",
+    "role": "Graduate Assistant (Linebackers/Defensive Line)",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "graduate assistant with the linebackers and defensive line in 2019"
+   },
+   {
+    "org": "University of South Dakota",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2015,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "played three seasons (2013-15) at the University South Dakota"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "Brian Smith",
+  "program_id": "ncaa-312",
+  "current_title": "Analyst/Secondary",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/brian-smith",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Central Missouri",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Analyst/Secondary",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "will serve as an analyst/secondary in 2026"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Analyst/Linebackers",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "analyst/linebackers in 2025"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Graduate Assistant",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Smith was a defensive graduate assistant coach in 2024"
+   },
+   {
+    "org": "University of Central Missouri",
+    "level": "NCAA D-II",
+    "role": "Defensive Backs/Co-Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as the defensive backs coach and co-recruiting coordinator in 2023"
+   },
+   {
+    "org": "Kansas City Chiefs",
+    "level": "pro/semi-pro",
+    "role": "Analyst/Player Personnel Assistant",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent the summer of 2022 as an analyst and player personnel assistant with the Kansas City Chiefs"
+   },
+   {
+    "org": "Wayne State College",
+    "level": "NCAA D-II",
+    "role": "Defensive Backs/Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "defensive backs coach and special teams coordinator in 2021"
+   },
+   {
+    "org": "University of Central Missouri",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he was hired at his alma mater (UCM) as a graduate assistant working with the secondary"
+   },
+   {
+    "org": "East Central University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Smith began his coaching journey as a graduate assistant at East Central University in 2019."
+   },
+   {
+    "org": "University of Central Missouri",
+    "level": "NCAA D-II",
+    "role": "Defensive Back",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Smith played one season at defensive back for UCM in 2015"
+   },
+   {
+    "org": "Lincoln",
+    "level": "unknown",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "after transferring from Lincoln"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "Jack Plumb",
+  "program_id": "ncaa-312",
+  "current_title": "Analyst/Offensive Line",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/jack-plumb",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Iowa",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Analyst/Offensive Line",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "is in his second year as an analyst working with the offensive line"
+   },
+   {
+    "org": "North Dakota State University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Quality Control",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "offensive quality control coach for the North Dakota State University football program in 2024"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "During his five-year playing career as a Hawkeye offensive lineman"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "Kyle Hazell",
+  "program_id": "ncaa-312",
+  "current_title": "Analyst/Wide Receivers",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/kyle-hazell",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Dayton",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Analyst/Wide Receivers",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "is in his first year with the University of Iowa football program"
+   },
+   {
+    "org": "University of Toledo",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Graduate Assistant/Assistant Quarterbacks",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "assistant quarterbacks coach at the University of Toledo for one season (2025-26)"
+   },
+   {
+    "org": "Youngstown State University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Graduate Assistant/Assistant Quarterbacks",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "assistant quarterbacks coach at Youngstown State (2024-25)"
+   },
+   {
+    "org": "University of Dayton",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Graduate Assistant/Tight Ends",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "tight ends coach at the University of Dayton (2023-24)"
+   },
+   {
+    "org": "University of Dayton",
+    "level": "NCAA D-I FCS",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He played in 20 games during the 2021 and 2022 seasons"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "Stetson McIlravy",
+  "program_id": "ncaa-312",
+  "current_title": "Analyst/Special Teams",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/stetson-mcilravy",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Iowa",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Analyst/Special Teams",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he takes on the role of analyst/special teams in 2026"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Special Teams Assistant",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "a special teams assistant in 2025"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Student Assistant Coach (Special Teams)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "a student assistant coach with the special teams unit in 2024"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Student Manager",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "After serving as a student manager in 2023"
+   },
+   {
+    "org": "Southwestern Community College",
+    "level": "NJCAA/JUCO",
+    "role": "Golfer (Team Captain)",
+    "sport": "golf",
+    "start_year": 2021,
+    "end_year": 2023,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "served as the men’s golf team captain at Southwestern Community College (SCC) from 2021-23"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "Tevyn Montgomery",
+  "program_id": "ncaa-312",
+  "current_title": "Student Assistant/Running Backs",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/tevyn-montgomery",
+  "exclude": true,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Student Assistant/Running Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Student Assistant/Running Backs"
+   }
+  ],
+  "notes": "Bio page scraped only navigation; title shown is Student Assistant/Running Backs (student worker)."
+ },
+ {
+  "name": "Raimond Braithwaite",
+  "program_id": "ncaa-312",
+  "current_title": "Director, Football Sports Performance",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/raimond-braithwaite",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of West Florida",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Football Sports Performance",
+    "sport": "football (strength and conditioning)",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was named director of football sports performance in March 2021"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Interim Director of Strength and Conditioning",
+    "sport": "football (strength and conditioning)",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "after being named interim director in June 2020"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Strength and Conditioning Staff",
+    "sport": "football (strength and conditioning)",
+    "start_year": 2008,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "rejoined the Hawkeyes after serving as the head strength and conditioning coach at Delaware State"
+   },
+   {
+    "org": "Delaware State University",
+    "level": "NCAA D-I FCS",
+    "role": "Head Strength and Conditioning Coach",
+    "sport": "football (strength and conditioning)",
+    "start_year": 2005,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "head strength and conditioning coach at Delaware State (2005-07)"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Strength and Conditioning Staff",
+    "sport": "football (strength and conditioning)",
+    "start_year": 2002,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Braithwaite was a member of the Iowa staff from 2002-04"
+   },
+   {
+    "org": "Florida State University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant Strength and Conditioning Coach",
+    "sport": "football (strength and conditioning)",
+    "start_year": 2002,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "graduate assistant strength and conditioning coach at Florida State University during the 2002 spring"
+   },
+   {
+    "org": "Florida State University",
+    "level": "NCAA D-I FBS",
+    "role": "Strength and Conditioning Intern",
+    "sport": "multiple (strength and conditioning)",
+    "start_year": 2001,
+    "end_year": 2001,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Braithwaite served as an intern at Florida State during the fall of 2001"
+   }
+  ],
+  "notes": "Strength and conditioning staff. Iowa 2008-2019 span derived from return after Delaware State."
+ },
+ {
+  "name": "Cody Myers",
+  "program_id": "ncaa-312",
+  "current_title": "Associate Director, Football Sports Performance",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/cody-myers",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Coe College",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Associate Director of Football Sports Performance",
+    "sport": "football (strength and conditioning)",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was elevated to associate director of football sports performance in 2026"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant, Football Sports Performance",
+    "sport": "football (strength and conditioning)",
+    "start_year": 2014,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "after serving in an assistant role the previous 12 years"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Strength and Conditioning Intern",
+    "sport": "football (strength and conditioning)",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was an intern with the Iowa football strength and conditioning program in 2014."
+   },
+   {
+    "org": "Coe College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coordinator of Strength and Conditioning",
+    "sport": "multiple (strength and conditioning)",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Myers previously served as assistant coordinator of strength and conditioning at Coe College."
+   }
+  ],
+  "notes": "U.S. Marine Corps veteran (2003-10), non-sports."
+ },
+ {
+  "name": "Drew Heitland",
+  "program_id": "ncaa-312",
+  "current_title": "Assistant Director, Football Sports Performance",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/drew-heitland",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Coe College",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Football Sports Performance",
+    "sport": "football (strength and conditioning)",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He serves as assistant director of football sports performance"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Manager of Nutrition and Performance Analytics",
+    "sport": "football (strength and conditioning)",
+    "start_year": 2020,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Drew Heitland is in his seventh year with the University of Iowa football program."
+   },
+   {
+    "org": "University of Missouri",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Athletic Performance Coach",
+    "sport": "strength and conditioning",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "where he was an assistant athletic performance coach in 2019"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Strength and Conditioning Intern",
+    "sport": "football (strength and conditioning)",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Heitland served as an intern with the Iowa strength and conditioning program from May-August 2018."
+   },
+   {
+    "org": "Coe College",
+    "level": "NCAA D-III",
+    "role": "Strength and Conditioning Intern",
+    "sport": "strength and conditioning",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "strength and conditioning intern at Coe College during the 2017-18 academic year"
+   }
+  ],
+  "notes": "Return to Iowa (2020) derived from 'seventh year'; split between manager role and current role not dated."
+ },
+ {
+  "name": "Kohle Helle",
+  "program_id": "ncaa-312",
+  "current_title": "Assistant Director, Football Sports Performance",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/kohle-helle",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Central College",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Football Sports Performance",
+    "sport": "football (strength and conditioning)",
+    "start_year": 2020,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "including his seventh as assistant director of football sports performance"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Manager of Nutrition and Performance Analytics",
+    "sport": "football (strength and conditioning)",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He served as the manager of nutrition and performance analytics for Iowa football in 2019"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Refueling and Analytics Staff",
+    "sport": "football (strength and conditioning)",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joining Iowa’s football sports performance refueling and analytics staff in August 2018"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Strength and Conditioning Intern",
+    "sport": "football (strength and conditioning)",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "strength and conditioning intern with Iowa football from January to May in 2018"
+   },
+   {
+    "org": "University of North Carolina at Charlotte",
+    "level": "NCAA D-I FBS",
+    "role": "Strength and Conditioning Intern",
+    "sport": "strength and conditioning",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was an intern at Charlotte during the summer, 2016"
+   },
+   {
+    "org": "Central College",
+    "level": "NCAA D-III",
+    "role": "Strength and Conditioning Intern",
+    "sport": "strength and conditioning",
+    "start_year": 2015,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Helle was a strength and conditioning intern at Central College (2015-17)"
+   },
+   {
+    "org": "Central College",
+    "level": "NCAA D-III",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Helle was a four-year letterwinner in football at Central College"
+   }
+  ],
+  "notes": "Iowa intern Jan-May 2018 mapped to 2017 season year."
+ },
+ {
+  "name": "Allan Reyes",
+  "program_id": "ncaa-312",
+  "current_title": "Assistant Director, Football Sports Performance",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/allan-reyes",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Westmont College",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Football Sports Performance",
+    "sport": "football (strength and conditioning)",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Allan Reyes is in his fourth year on the University of Iowa football sports performance staff."
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant, Football Sports Performance",
+    "sport": "football (strength and conditioning)",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Reyes served as an assistant in 2025"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Specialist, Football Sports Performance",
+    "sport": "football (strength and conditioning)",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "after working as a specialist in 2023 and 2024"
+   },
+   {
+    "org": "Princeton University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Strength and Conditioning Coach",
+    "sport": "track and field/cross country (strength and conditioning)",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "assistant strength and conditioning coach at Princeton University in 2022-23"
+   },
+   {
+    "org": "Texas A&M University",
+    "level": "NCAA D-I FBS",
+    "role": "Strength and Conditioning Staff",
+    "sport": "track and field (strength and conditioning)",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Reyes also spent time at Texas A&M in 2021-22"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Intern",
+    "sport": "football (strength and conditioning)",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "intern with the Hawkeye football program during the summer of 2021"
+   },
+   {
+    "org": "UC Santa Barbara",
+    "level": "unknown",
+    "role": "Assistant Sports Performance Coach",
+    "sport": "strength and conditioning",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "assistant Sports Performance Coach at UC Santa Barbara from November 2020 until March 2021"
+   },
+   {
+    "org": "UC Santa Barbara",
+    "level": "unknown",
+    "role": "Sports Performance Intern",
+    "sport": "strength and conditioning",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was a sports performance intern from January-April, 2020"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "Cedric Nah",
+  "program_id": "ncaa-312",
+  "current_title": "Football Sports Performance Data Specialist",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/cedric-nah",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Coe College",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Football Sports Performance Data Specialist",
+    "sport": "football (strength and conditioning)",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "is in his second year as a football sports performance data specialist"
+   },
+   {
+    "org": "Illinois State University",
+    "level": "NCAA D-I FCS",
+    "role": "Athletic Performance Graduate Assistant",
+    "sport": "strength and conditioning",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "athletic performance graduate assistant at Illinois State University in 2024"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Manager of Refueling and Analytics",
+    "sport": "football (strength and conditioning)",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Nah served as the manager of refueling and analytics with the Hawkeye football program"
+   },
+   {
+    "org": "Coe College",
+    "level": "NCAA D-III",
+    "role": "Student Strength and Conditioning Intern",
+    "sport": "strength and conditioning",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "was a student strength and conditioning intern at Coe College"
+   },
+   {
+    "org": "Coe College",
+    "level": "NCAA D-III",
+    "role": "Defensive Lineman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "three-year starter on the defensive line and two-time captain on Coe College’s football team"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "Tyler Barnes",
+  "program_id": "ncaa-312",
+  "current_title": "Chief of Staff/General Manager",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/tyler-barnes",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Iowa",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Chief of Staff/General Manager",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "is in his third season as the University of Iowa’s chief of staff and general manager"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Recruiting/NFL Liaison",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He was named director of recruiting in April 2016 and also serves as the NFL liaison"
+   },
+   {
+    "org": "Vanderbilt University",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Player Personnel",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He held the position of director of player personnel for two years after serving as co-recruiting coordinator in 2013."
+   },
+   {
+    "org": "Vanderbilt University",
+    "level": "NCAA D-I FBS",
+    "role": "Co-Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "after serving as co-recruiting coordinator in 2013"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Administrative Assistant",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "administrative assistant (2012)"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "graduate assistant (2011)"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Student Assistant",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "student assistant (2009-10)"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "Scott Southmayd",
+  "program_id": "ncaa-312",
+  "current_title": "Director, Player Personnel",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/scott-southmayd",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Central College",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Player Personnel",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He is in his 13th year as director of player personnel."
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Quality Control Director",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "quality control director for eight years (2006-13)"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Administrative Assistant",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "administrative assistant for four years (2002-05)"
+   },
+   {
+    "org": "University of Northern Iowa",
+    "level": "NCAA D-I FCS",
+    "role": "Intern",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2001,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In the summer of 2001, Southmayd served as an intern with the University of Northern Iowa football program."
+   },
+   {
+    "org": "Central College",
+    "level": "NCAA D-III",
+    "role": "Student Coach (Receivers)",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 2001,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Southmayd was a student coach at Central College in Pella, Iowa, from 1998 to 2001"
+   },
+   {
+    "org": "Wapsie Valley High School",
+    "level": "high school",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "played on a state championship football team coached by his father"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "Matt Spaulding",
+  "program_id": "ncaa-312",
+  "current_title": "Director, Football Recruiting",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/matt-spaulding",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Iowa",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Recruiting",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "including his second as director of recruiting"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Recruiting Specialist/Analyst",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Spaulding spent five years as a recruiting specialist and analyst"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Undergraduate Assistant",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "after joining the Hawkeye program as an undergraduate assistant in 2017"
+   },
+   {
+    "org": "Augustana College (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Spaulding played offensive line at Augustana College (Ill.) from 2014-15"
+   }
+  ],
+  "notes": "End of undergraduate assistant period derived from timeline."
+ },
+ {
+  "name": "Rhett Smeins",
+  "program_id": "ncaa-312",
+  "current_title": "Director, Recruiting Research & Strategy",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/rhett-smeins",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Iowa State University",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Football Recruiting Research and Strategy",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "his first as director of football recruiting research and strategy"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Recruiting",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Smeins was the assistant director of recruiting from 2024 to 25."
+   },
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Football Recruiting Analyst",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Smeins previously worked as a football recruiting analyst at Northwestern University."
+   },
+   {
+    "org": "Iowa State University",
+    "level": "NCAA D-I FBS",
+    "role": "Student Recruiting Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "A student recruiting assistant at Iowa State University"
+   },
+   {
+    "org": "Pro Football Focus",
+    "level": "other",
+    "role": "Base Data Analyst",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Smeins also worked for Pro Football Focus (PFF) as a base data analyst for nearly two years"
+   }
+  ],
+  "notes": "Northwestern year inferred from 2023 season reference."
+ },
+ {
+  "name": "Delayna Kadel",
+  "program_id": "ncaa-312",
+  "current_title": "Director, Football Recruiting Operations",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/delayna-kadel",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Iowa",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Football Recruiting Operations",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "is in her second year as director of football recruiting operations"
+   },
+   {
+    "org": "University of Wisconsin",
+    "level": "NCAA D-I FBS",
+    "role": "Academic Advisor (Football)",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In March 2023, Delayna transitioned to serving as an academic advisor for football."
+   },
+   {
+    "org": "University of Wisconsin",
+    "level": "NCAA D-I FBS",
+    "role": "Academic Advisor (Women's Basketball, Swimming & Diving)",
+    "sport": "multiple",
+    "start_year": null,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "academic advisor for women’s basketball and men’s and women’s swimming & diving teams"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant, Student-Athlete Academic Services",
+    "sport": "multiple",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "graduate assistant for the University of Iowa’s Student-Athlete Academic Services team"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "Todd McShane",
+  "program_id": "ncaa-312",
+  "current_title": "Director, Football Scouting",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/todd-mcshane",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Oregon State University",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Football Scouting",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Todd McShane is in his first season as director of football scouting."
+   },
+   {
+    "org": "Oregon State University",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Player Personnel",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "From 2023 to 2026, McShane served as the director of player personnel at his alma mater, Oregon State."
+   },
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Recruiting/Offense",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "McShane was on Northwestern’s staff for six seasons"
+   },
+   {
+    "org": "University of Nebraska",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant/Associate Director of Player Personnel",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "McShane, a native of Corvallis, Oregon, worked from 2015-18 at Nebraska."
+   },
+   {
+    "org": "Oregon State University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Player Personnel",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "McShane served as assistant director of player personnel at Oregon State"
+   },
+   {
+    "org": "Oregon State University",
+    "level": "NCAA D-I FBS",
+    "role": "Student Equipment Manager/Administrative Intern",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "advancing from student equipment manager to an administrative intern role in 2011"
+   }
+  ],
+  "notes": "Timeline overlaps: Northwestern six seasons conflicts with Nebraska 2015-18 and Oregon State 2023; Northwestern years left null."
+ },
+ {
+  "name": "Ben Hansen",
+  "program_id": "ncaa-312",
+  "current_title": "Assistant Athletics Director, Director of Football Operations",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/ben-hansen",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Iowa",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Athletics Director for Football Operations",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ben Hansen was elevated to assistant athletics director for football operations in July 2025."
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Football Administration and Engagement",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "director of football administration and engagement in 2023 and 2024"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Football Operations",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "assistant director of football operations for 10 years"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Student Assistant (Defensive Line)",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hansen previously worked with Iowa’s defensive line as a student assistant (2009-11)."
+   },
+   {
+    "org": "Stanford University",
+    "level": "NCAA D-I FBS",
+    "role": "Event Management, Facilities and Operations Intern",
+    "sport": "multiple",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "event management, facilities, and operations intern at Stanford University"
+   },
+   {
+    "org": "Mercer Aquatic Center",
+    "level": "other",
+    "role": "Youth Basketball and Football Coach",
+    "sport": "football/basketball (youth)",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "youth basketball and football coach through the Mercer Aquatic Center in Iowa City"
+   }
+  ],
+  "notes": "Graduate teaching assistant at Tennessee and Partners In Sports board member (non-coaching)."
+ },
+ {
+  "name": "Ireland Hostetler",
+  "program_id": "ncaa-312",
+  "current_title": "Director, Football Administration",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/ireland-hostetler",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Iowa",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Football Administration",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "her second as director of football administration"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Internal Football Operations",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "before being elevated to director of internal football operations prior to the 2024 season"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Recruiting Operations and Special Events Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "recruiting operations and special events coordinator from 2022 to 2024"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Student Assistant (Operations and Recruiting)",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "student assistant for operations and recruiting from 2017 to 2021"
+   },
+   {
+    "org": "Sugar Bowl",
+    "level": "other",
+    "role": "Operations and Events Intern",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "operations and events intern with the Sugar Bowl from August 2021 through February 2022"
+   },
+   {
+    "org": "New Orleans Saints",
+    "level": "pro/semi-pro",
+    "role": "Gameday Media Assistant",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "gameday media assistant for the New Orleans Saints and Pelicans"
+   },
+   {
+    "org": "New Orleans Pelicans",
+    "level": "pro/semi-pro",
+    "role": "Gameday Media Assistant",
+    "sport": "basketball",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "gameday media assistant for the New Orleans Saints and Pelicans"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "Austin Showalter",
+  "program_id": "ncaa-312",
+  "current_title": "Associate Director, Football Operations/Executive Assistant",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/austin-showalter",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Iowa",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Associate Director of Football Operations/Executive Assistant",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "elevated to associate director of football operations and executive assistant prior to the 2025 season"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Football Analytics",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "after working 10 seasons with football analytics"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant (Offensive Line)",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "a graduate assistant coach from 2012 to 2014"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Office Assistant",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he was an office assistant with the Hawkeye football program in 2011"
+   },
+   {
+    "org": "Xavier High School (Cedar Rapids)",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "assistant football coach at Xavier High School in Cedar Rapids from 2006-10"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "Sam Brincks",
+  "program_id": "ncaa-312",
+  "current_title": "Klein Family Director of Player Development",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/sam-brincks-2",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Iowa",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Klein Family Director of Player Development",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Sam Brincks was named the Klein Family Director of Player Development for the Iowa football program in July 2025."
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Player Development",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He served as assistant director of player development for four years prior"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Interim Director of Player Development",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "following an appointment as interim director prior to the 2020 season"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Recruiting Staff Assistant",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Brincks also assisted Iowa’s recruiting staff in 2019."
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Tackle",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2018,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Brincks was a four-year letterwinner for the Hawkeyes during his playing career (2015-18)."
+   },
+   {
+    "org": "Kuemper Catholic High School",
+    "level": "high school",
+    "role": "Offensive/Defensive Lineman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "seeing action as both an offensive and defensive lineman"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "Noah Shannon",
+  "program_id": "ncaa-312",
+  "current_title": "Assistant Director, Player Development",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/noah-shannon-2",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Player Development",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "is in his second year as assistant director of player development"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Student Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He most recently worked as a defensive student assistant with the Hawkeyes."
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Tackle",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Shannon redshirted his first year in 2018"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "Justin Elsner",
+  "program_id": "ncaa-312",
+  "current_title": "Director, Football Branding & Creative Media",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/justin-elsner",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Iowa",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Football Branding and Creative Media",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "is in his fourth year as director of football branding and creative media"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Football Branding and Creative Media",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Elsner served as the assistant director for one year"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Graphic Designer",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "joining the staff as a temporary graphic designer in January 2021"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Student Graphic Design Intern",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "student graphic design intern within the Hawkeye football program from August 2018 through December 2020"
+   },
+   {
+    "org": "University of Iowa (HawkVision)",
+    "level": "NCAA D-I FBS",
+    "role": "Student Video Intern",
+    "sport": "multiple",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "student video intern with UI’s HawkVision from August 2017 through May 2018"
+   }
+  ],
+  "notes": "Media consultant for Iowa City School District (non-sports). Year assignments for asst director/graphic designer derived from tenure counts."
+ },
+ {
+  "name": "Drew Kocken",
+  "program_id": "ncaa-312",
+  "current_title": "Assistant Director, Football Branding & Creative Media",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/drew-kocken",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Wisconsin",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Football Branding and Creative Media",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "is in his third year as assistant director of football branding and creative media"
+   },
+   {
+    "org": "Learfield/Wisconsin Athletics",
+    "level": "other",
+    "role": "Social Content Specialist",
+    "sport": "multiple",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "social content specialist with Learfield and Wisconsin Athletics"
+   },
+   {
+    "org": "FOX Sports",
+    "level": "other",
+    "role": "Digital Design Intern",
+    "sport": "multiple",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "digital design intern with FOX Sports"
+   },
+   {
+    "org": "University of Wisconsin",
+    "level": "NCAA D-I FBS",
+    "role": "Brand Communications Student Assistant",
+    "sport": "multiple",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Brand Communications student assistant with Wisconsin Athletics"
+   }
+  ],
+  "notes": "Co-founder/head of content for Uncut Madison (media, not athletics staff)."
+ },
+ {
+  "name": "Bob Rahfeldt",
+  "program_id": "ncaa-312",
+  "current_title": "Director, Football Video Operations",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/bob-rahfeldt",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Iowa",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Football Video Operations",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Rahfeldt assumed the role of director of football video operations in 2013"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Video Coordinator",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "being hired as the assistant video coordinator in 1999"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Student Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He started as a student assistant"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "Owen Cooper",
+  "program_id": "ncaa-312",
+  "current_title": "Associate Director, Football Video Operations",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/owen-cooper-2",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Iowa",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Associate Director of Football Video Operations",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "is in his third year as the associate director of football video operations"
+   },
+   {
+    "org": "Northwestern University",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Football Video Operations",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2023, he held the position of director of football video operations at Northwestern University."
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Football Video Operations",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Cooper previously served as Iowa’s assistant director of football video operations from 2022 to 2023"
+   },
+   {
+    "org": "University of Missouri",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Football Video",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "assistant director of football video for the Missouri football program from 2021 to 2022"
+   },
+   {
+    "org": "St. Louis Battlehawks (XFL)",
+    "level": "pro/semi-pro",
+    "role": "Assistant Video Analyst",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "an assistant video analyst for the St. Louis Battlehawks of the XFL in 2020"
+   },
+   {
+    "org": "Northern Illinois University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant, Video/Football Operations",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "graduate assistant for video/football operations at Northern Illinois University in 2017"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Administrative Assistant (Tight Ends)",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "offensive administrative assistant for tight ends from 2015 to 2016"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Student Video Assistant",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was a student video assistant from 2013 to 2015"
+   }
+  ],
+  "notes": "Overlapping years as stated in bio (Missouri 2021-22, Iowa 2022-23, Northwestern 2023)."
+ },
+ {
+  "name": "Connor Hermiston",
+  "program_id": "ncaa-312",
+  "current_title": "Assistant Director, Football Video Operations",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/connor-hermiston",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director, Football Video Operations",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Director, Football Video Operations"
+   }
+  ],
+  "notes": "No bio text; only the title on the page."
+ },
+ {
+  "name": "Kammy Powell",
+  "program_id": "ncaa-312",
+  "current_title": "Head Athletic Trainer, Football",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/kammy-powell-1",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Head Athletic Trainer, Football",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Head Athletic Trainer, Football"
+   }
+  ],
+  "notes": "No bio text; only the title on the page."
+ },
+ {
+  "name": "Jason Vorwerk",
+  "program_id": "ncaa-312",
+  "current_title": "Assistant Athletic Trainer",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/jason-vorwerk",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Athletic Trainer",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Athletic Trainer"
+   }
+  ],
+  "notes": "No bio text; only the title on the page."
+ },
+ {
+  "name": "Nick Eller",
+  "program_id": "ncaa-312",
+  "current_title": "Assistant Athletic Trainer",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/nick-eller",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Athletic Trainer",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Athletic Trainer"
+   }
+  ],
+  "notes": "No bio text; only the title on the page."
+ },
+ {
+  "name": "Emma Burley",
+  "program_id": "ncaa-312",
+  "current_title": "Assistant Athletic Trainer",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/emma-burley",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Athletic Trainer",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Athletic Trainer"
+   }
+  ],
+  "notes": "No bio text; only the title on the page."
+ },
+ {
+  "name": "Carmen Priebe-Tebbe",
+  "program_id": "ncaa-312",
+  "current_title": "Sports Psychologist Consultant",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/carmen-priebe-tebbe",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Sports Psychologist Consultant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Sports Psychologist Consultant"
+   }
+  ],
+  "notes": "No bio text; only the title on the page."
+ },
+ {
+  "name": "Dharia Everett",
+  "program_id": "ncaa-312",
+  "current_title": "Sport Therapist",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/dharia-everett",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Sport Therapist (Sr. Behavioral Health Clinician)",
+    "sport": "multiple",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Dharia Everett joined Iowa Athletics on October 28, 2024, as a Sport Therapist"
+   }
+  ],
+  "notes": "Previously psychotherapist at Chane Reaction Counseling Services (non-sports). Degrees: MSW Wayne State, BS Rochester University."
+ },
+ {
+  "name": "Kevin Foor",
+  "program_id": "ncaa-312",
+  "current_title": "Director, Equipment Operations",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/kevin-foor",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Director, Equipment Operations",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Director, Equipment Operations"
+   }
+  ],
+  "notes": "No bio text; only the title on the page."
+ },
+ {
+  "name": "Dan Hubbard",
+  "program_id": "ncaa-312",
+  "current_title": "Assistant Equipment Manager – Football/Jacobsen Building",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/dan-hubbard",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Equipment Manager – Football/Jacobsen Building",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Equipment Manager – Football/Jacobsen Building"
+   }
+  ],
+  "notes": "No bio text; only the title on the page."
+ },
+ {
+  "name": "Kira Blum",
+  "program_id": "ncaa-312",
+  "current_title": "Director, Sports Nutrition",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/kira-blum",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Sports Nutrition",
+    "sport": "multiple",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Kira has been the Director of Sports Nutrition for the University of Iowa Athletics Department since October 2022."
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Sports Nutrition",
+    "sport": "multiple",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "she served as the Assistant Director for three years"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Staff Sports Dietitian",
+    "sport": "multiple",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was a staff sports dietitian from 2018-2019"
+   }
+  ],
+  "notes": "Part-time clinical RD at Mercy Medical Center (non-sports)."
+ },
+ {
+  "name": "Peyton Arnold",
+  "program_id": "ncaa-312",
+  "current_title": "Sports Dietician",
+  "bio_url": "https://hawkeyesports.com/sports/football/roster/season/2026-27/staff/peyton-arnold",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "University of Iowa",
+  "stints": [
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Sports Dietician",
+    "sport": "multiple",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Peyton Arnold joined Iowa Athletics on October 28, 2024, as a Sports Dietician"
+   },
+   {
+    "org": "Pittsburgh Pirates",
+    "level": "pro/semi-pro",
+    "role": "Sports Nutrition Assistant",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Sports Nutrition Assistant with the Pittsburgh Pirates"
+   },
+   {
+    "org": "University of Iowa",
+    "level": "NCAA D-I FBS",
+    "role": "Sports Nutrition Intern",
+    "sport": "multiple",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Sports Nutrition intern at the University of Iowa"
+   }
+  ],
+  "notes": ""
+ }
+]

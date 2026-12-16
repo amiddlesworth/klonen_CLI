@@ -1,0 +1,617 @@
+[
+ {
+  "name": "David Blake",
+  "program_id": "ncaa-59",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://bethanybison.com/sports/football/roster/coaches/david-blake/239",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "West Liberty University",
+  "stints": [
+   {
+    "org": "Bethany College (West Virginia)",
+    "level": "NCAA D-III",
+    "role": "Head Football Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "On December 23, 2025, David Blake was named the twelfth head football coach"
+   },
+   {
+    "org": "Kent State University",
+    "level": "NCAA D-I FBS",
+    "role": "Special Teams Analyst",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Blake most recently served as a special teams analyst at Kent State University in 2025"
+   },
+   {
+    "org": "Concord University",
+    "level": "NCAA D-II",
+    "role": "Defensive Coordinator / Associate Head Coach / Interim Head Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2024, Blake served as the defensive coordinator and associate head coach at Concord University"
+   },
+   {
+    "org": "Westminster College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Associate Head Coach / Co-Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "where he spent the season at Westminster College as the program's associate head coach and co-offensive coordinator"
+   },
+   {
+    "org": "Bluefield State University",
+    "level": "NCAA D-II",
+    "role": "Associate Head Coach / Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "help build the football program at Bluefield State University ahead of its inaugural season in 2021"
+   },
+   {
+    "org": "Auburn University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Assistant",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Blake also made a stop at Auburn University in 2020 as a defensive assistant for Gus Malzahn."
+   },
+   {
+    "org": "Rhodes College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Blake landed his first Division III coaching experience at Rhodes College in 2019"
+   },
+   {
+    "org": "University of Memphis",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Quality Control",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "began his coaching career at the Division I level at the University of Memphis from 2016-18"
+   },
+   {
+    "org": "West Liberty University",
+    "level": "NCAA D-II",
+    "role": "Defensive Back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "was a four-year defensive back for the Hilltoppers"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Chris Kiedaisch",
+  "program_id": "ncaa-59",
+  "current_title": "Offensive Coordinator",
+  "bio_url": "https://bethanybison.com/sports/football/roster/coaches/chris-kiedaisch/252",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "West Liberty University",
+  "stints": [
+   {
+    "org": "Bethany College (West Virginia)",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Chris Kiedaisch enters his first season as the Offensive Coordinator and Quarterbacks Coach at Bethany College in 2026."
+   },
+   {
+    "org": "Buckeye Local High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "comes to Bethany after two seasons as the head coach at Buckeye Local High School"
+   },
+   {
+    "org": "The Linsly School",
+    "level": "high school",
+    "role": "Offensive Coordinator / Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he was the offensive coordinator and an assistant coach at his alma mater, The Linsly School"
+   },
+   {
+    "org": "West Liberty University",
+    "level": "NCAA D-II",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Kiedaisch played quarterback at West Liberty University where he appeared in 12 games over four seasons."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Josh Perry",
+  "program_id": "ncaa-59",
+  "current_title": "Defensive Coordinator / Defensive Backs Coach",
+  "bio_url": "https://bethanybison.com/sports/football/roster/coaches/josh-perry/247",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Memphis",
+  "stints": [
+   {
+    "org": "Bethany College (West Virginia)",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Defensive Backs",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Josh Perry enters his first season as the Defensive Coordinator and Defensive Backs Coach at Bethany College in 2026."
+   },
+   {
+    "org": "University of Tennessee at Martin",
+    "level": "NCAA D-I FCS",
+    "role": "Outside Linebackers Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Perry most recently served as the outside linebackers coach at the University of Tennessee at Martin in 2025"
+   },
+   {
+    "org": "McComb High School",
+    "level": "high school",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He also led the defense at McComb High School as the team's defensive coordinator"
+   },
+   {
+    "org": "University of Memphis",
+    "level": "NCAA D-I FBS",
+    "role": "Player (defense)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Perry also played five seasons of FBS football at the University of Memphis and the University of Southern Mississippi"
+   },
+   {
+    "org": "The University of Southern Mississippi",
+    "level": "NCAA D-I FBS",
+    "role": "Player (defense)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Perry also played five seasons of FBS football at the University of Memphis and the University of Southern Mississippi"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Brady Nix",
+  "program_id": "ncaa-59",
+  "current_title": "Director of Player Development and Strength & Conditioning",
+  "bio_url": "https://bethanybison.com/sports/football/roster/coaches/brady-nix/267",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Oklahoma State University",
+  "stints": [
+   {
+    "org": "Bethany College (West Virginia)",
+    "level": "NCAA D-III",
+    "role": "Director of Player Development and Strength & Conditioning",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "enters his first season as the Director of Player Development and Strength & Conditioning at Bethany College in 2026"
+   },
+   {
+    "org": "Concord University",
+    "level": "NCAA D-II",
+    "role": "Defensive Line / Strength and Conditioning Coordinator / Team Chaplain",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "after coaching Coach Blake\u2019s Defensive Line at Concord University in 2024"
+   },
+   {
+    "org": "Oklahoma State University",
+    "level": "NCAA D-I FBS",
+    "role": "Long Snapper",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "As a player, Nix was a long snapper at NCAA Division I Oklahoma State University."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Chartavius Scott",
+  "program_id": "ncaa-59",
+  "current_title": "Defensive Line Coach",
+  "bio_url": "https://bethanybison.com/sports/football/roster/coaches/chartavius-scott/285",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Wayland Baptist University",
+  "stints": [
+   {
+    "org": "Bethany College (West Virginia)",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Chartavius Scott enters his first season as the Defensive Line Coach at Bethany College in 2026."
+   },
+   {
+    "org": "The Odyssey Institute for Advancement and International Studies",
+    "level": "high school",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Scott most recently held the defensive coordinator position at The Odyssey Institute for Advancement and International Studies"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "James Coleman",
+  "program_id": "ncaa-59",
+  "current_title": "Offensive Line Coach",
+  "bio_url": "https://bethanybison.com/sports/football/roster/coaches/james-coleman/268",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Duquesne University",
+  "stints": [
+   {
+    "org": "Bethany College (West Virginia)",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he will continue serving on the Bethany football coaching staff"
+   },
+   {
+    "org": "Bethany College (West Virginia)",
+    "level": "NCAA D-III",
+    "role": "Head Swimming & Diving Coach",
+    "sport": "swimming and diving",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "James Coleman enters his first season as the Head Swimming & Diving Coach at Bethany College in 2026."
+   },
+   {
+    "org": "Seton Hill University",
+    "level": "NCAA D-II",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Coleman joins Bethany after serving as tight ends coach at Seton Hill University for the past two seasons."
+   },
+   {
+    "org": "Duquesne University",
+    "level": "NCAA D-I FCS",
+    "role": "Student Assistant",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He began his collegiate coaching career in 2019 as a student assistant at his alma mater, Duquesne University."
+   },
+   {
+    "org": "Northgate High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Coleman spent four years coaching at the high school level with Northgate High School and Peters Township High School"
+   },
+   {
+    "org": "Peters Township High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Coleman spent four years coaching at the high school level with Northgate High School and Peters Township High School"
+   },
+   {
+    "org": "Duquesne University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive / Defensive Lineman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Coleman played on both the offensive and defensive lines, appearing in seven games"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Matt Bordfeld",
+  "program_id": "ncaa-59",
+  "current_title": "On-Campus Recruiting and Football Operations Coordinator",
+  "bio_url": "https://bethanybison.com/sports/football/roster/coaches/matt-bordfeld/244",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Bethany College (West Virginia)",
+    "level": "NCAA D-III",
+    "role": "On-Campus Recruiting and Football Operations Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "On-Campus Recruiting and Football Operations Coordinator"
+   },
+   {
+    "org": "Bethany College (West Virginia)",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Matt Bordfeld enters his second season as a graduate assistant coach for the Bethany College football team in 2025."
+   },
+   {
+    "org": "Hampden-Sydney College",
+    "level": "NCAA D-III",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He totaled 10 tackles and a fumble recovery across the 2021 and 2022 seasons."
+   },
+   {
+    "org": "Tabor College",
+    "level": "NAIA",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He then spent a season at Tabor College, adding 14 tackles across six games"
+   },
+   {
+    "org": "Nassau Community College",
+    "level": "NJCAA/JUCO",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "At Nassau, he recorded solid defensive numbers with 13 tackles, four tackles for loss"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tyson Meiguez",
+  "program_id": "ncaa-59",
+  "current_title": "Linebackers Coach",
+  "bio_url": "https://bethanybison.com/sports/football/roster/coaches/tyson-meiguez/254",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Georgia Institute of Technology",
+  "stints": [
+   {
+    "org": "Bethany College (West Virginia)",
+    "level": "NCAA D-III",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Tyson Meiguez enters his first season as the Linebackers Coach at Bethany College in 2026."
+   },
+   {
+    "org": "Duquesne University",
+    "level": "NCAA D-I FCS",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "fresh off a Division I playing career at Duquesne University where he totaled 34 tackles"
+   },
+   {
+    "org": "Murray State University",
+    "level": "NCAA D-I FCS",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "he played one season at Murray State University, where he tallied 55 tackles"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "and three seasons at Georgia Institute of Technology"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ty Eilam",
+  "program_id": "ncaa-59",
+  "current_title": "Wide Receivers Coach",
+  "bio_url": "https://bethanybison.com/sports/football/roster/coaches/ty-eilam/287",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Bethany College (West Virginia)",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ty Eilam enters his first season as the Wide Receivers Coach at Bethany College in 2026."
+   },
+   {
+    "org": "Slippery Rock University of Pennsylvania",
+    "level": "NCAA D-II",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He then played the 2025 season at Slippery Rock University where he appeared in four games."
+   },
+   {
+    "org": "Westminster College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "after playing four seasons at Westminster College including the 2022 season under Coach Blake"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Bray Price",
+  "program_id": "ncaa-59",
+  "current_title": "Cornerbacks Coach",
+  "bio_url": "https://bethanybison.com/sports/football/roster/coaches/bray-price/288",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Illinois State University",
+  "stints": [
+   {
+    "org": "Bethany College (West Virginia)",
+    "level": "NCAA D-III",
+    "role": "Cornerbacks Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Bray Price enters his first season as the Cornerbacks Coach at Bethany College in 2026."
+   },
+   {
+    "org": "University of Rhode Island",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Back (graduate transfer)",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Price was then a graduate transfer at the University of Rhode Island from 2023-25."
+   },
+   {
+    "org": "Illinois State University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Back",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "played collegiately at Illinois State University for four years where he played in 20 games"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

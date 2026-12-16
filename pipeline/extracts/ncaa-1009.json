@@ -1,0 +1,19 @@
+[
+ {"name":"Dave Martin","program_id":"ncaa-1009","current_title":"Head Football Coach","bio_url":"https://bronchosports.com/sports/football/roster/coaches/dave-martin/1343","exclude":false,"bio_quality":"full","alma_mater":"East Central University",
+  "stints":[
+   {"org":"University of Central Oklahoma","level":"NCAA D-III","role":"Head Football Coach","sport":"football","start_year":2026,"end_year":null,"as_player":false,"years_explicit":true,"evidence":"Dave Martin was named head football coach at the University of Central Oklahoma Dec. 1, 2026."},
+   {"org":"Texas Tech University","level":"NCAA D-I FBS","role":"assistant safeties coach and director of player development","sport":"football","start_year":2022,"end_year":2026,"as_player":false,"years_explicit":false,"evidence":"Martin spent five seasons on Joey McGuire's charter staff at Texas Tech"},
+   {"org":"Jones High School (OK)","level":"high school","role":"Head Coach","sport":"football","start_year":2008,"end_year":2021,"as_player":false,"years_explicit":false,"evidence":"He returned to Jones as an assistant coach in 2007 before becoming head coach in 2008."},
+   {"org":"Jones High School (OK)","level":"high school","role":"Athletic Director","sport":"athletics","start_year":null,"end_year":null,"as_player":false,"years_explicit":false,"evidence":"As athletic director, he also oversaw state-championship programs in baseball and women's basketball."},
+   {"org":"Jones High School (OK)","level":"high school","role":"Assistant Coach","sport":"football","start_year":2007,"end_year":2007,"as_player":false,"years_explicit":true,"evidence":"He returned to Jones as an assistant coach in 2007 before becoming head coach in 2008."},
+   {"org":"Harrah High School (OK)","level":"high school","role":"Defensive Coordinator","sport":"football","start_year":2004,"end_year":2006,"as_player":false,"years_explicit":false,"evidence":"Martin served as defensive coordinator at Harrah High School in Oklahoma starting in 2004."},
+   {"org":"Cedar Hill High School (TX)","level":"high school","role":"Defensive Backs Coach","sport":"football","start_year":2003,"end_year":2003,"as_player":false,"years_explicit":false,"evidence":"He moved to defensive backs when McGuire took over as head coach in 2003"},
+   {"org":"Cedar Hill High School (TX)","level":"high school","role":"Outside Linebackers Coach","sport":"football","start_year":1999,"end_year":2002,"as_player":false,"years_explicit":false,"evidence":"Martin began his coaching career in 1999 at Cedar Hill High School in Texas, coaching outside linebackers"}
+  ],
+  "notes":"Level for UCO taken from the bundle header (NCAA Division III); UCO is commonly an NCAA D-II (MIAA) member, so verify. Texas Tech years derived from 'five seasons' ending with the 2026 season. Jones HS head coach end year derived from 14 seasons starting 2008. Harrah/Cedar Hill end years inferred from next job start. AD tenure at Jones undated (District AD of the Year 2018, 2019). Also high school relations liaison and lead Oklahoma recruiter at Texas Tech."},
+ {"name":"Ryan Conry","program_id":"ncaa-1009","current_title":"Assistant Football Coach/Defensive Coordinator","bio_url":"https://bronchosports.com/sports/football/roster/coaches/ryan-conry/1344","exclude":false,"bio_quality":"none","alma_mater":null,
+  "stints":[
+   {"org":"University of Central Oklahoma","level":"NCAA D-III","role":"Assistant Football Coach/Defensive Coordinator","sport":"football","start_year":null,"end_year":null,"as_player":false,"years_explicit":false,"evidence":"Assistant Football Coach/Defensive Coordinator"}
+  ],
+  "notes":"No bio text on page; only current job recorded."}
+]

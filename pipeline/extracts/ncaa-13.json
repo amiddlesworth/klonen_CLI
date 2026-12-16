@@ -1,0 +1,805 @@
+[
+ {
+  "name": "David Bowser",
+  "program_id": "ncaa-13",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://asugoldenrams.com/sports/football/roster/coaches/david-bowser/492",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "North Carolina State University",
+  "stints": [
+   {
+    "org": "North Carolina State University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive back",
+    "sport": "football",
+    "start_year": 1988,
+    "end_year": 1992,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Bowser played as a defensive back for North Carolina State from 1988 to 1992"
+   },
+   {
+    "org": "Hampden-Sydney College",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hampden-Sydney College during the 1999 season, where he served as a defensive backs coach"
+   },
+   {
+    "org": "Fayetteville State University",
+    "level": "NCAA D-II",
+    "role": "Assistant Head Football Coach and Linebackers Coach",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Head Football Coach and Linebackers Coach from January 2000 to November 2019"
+   },
+   {
+    "org": "Saint Augustine's University",
+    "level": "NCAA D-II",
+    "role": "Head Football Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Head Football Coach at Saint Augustine’s University from November 2019 until July 2023"
+   },
+   {
+    "org": "Saint Augustine's University",
+    "level": "NCAA D-II",
+    "role": "Athletic Director",
+    "sport": "athletics administration",
+    "start_year": 2020,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Athletic Director at Saint Augustine’s University from July 2020 to January 2023"
+   },
+   {
+    "org": "Johnson C. Smith University",
+    "level": "NCAA D-II",
+    "role": "Special Assistant to the Head Football Coach, Director of Player Personnel, and Linebackers Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Linebackers Coach at Johnson C. Smith University since July 2023"
+   },
+   {
+    "org": "Albany State University",
+    "level": "NCAA D-II",
+    "role": "Head Football Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "named head football coach of Albany State University on December 24, 2025"
+   }
+  ],
+  "notes": "Co-Founder/COO of A'Tishe Management Group, LLC since April 2022 (consulting, non-coaching). JCSU end year inferred from Albany State hire. Master's from Grand Canyon University. Bundle header says D-III; Albany State described in bios as Division II program."
+ },
+ {
+  "name": "Christopher Holmes",
+  "program_id": "ncaa-13",
+  "current_title": "Associate Head Coach/Offensive Line/Run Game Coordinator",
+  "bio_url": "https://asugoldenrams.com/sports/football/roster/coaches/christopher-holmes/493",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Jackson State University",
+  "stints": [
+   {
+    "org": "Jackson State University",
+    "level": "NCAA D-I FCS",
+    "role": "letterman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "A two-year letterman at Jackson State University"
+   },
+   {
+    "org": "Jackson State University",
+    "level": "NCAA D-I FCS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "worked as a graduate assistant in 2011"
+   },
+   {
+    "org": "Jackson State University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "later as an assistant coach from 2012–13"
+   },
+   {
+    "org": "Mississippi Valley State University",
+    "level": "NCAA D-I FCS",
+    "role": "Running Backs/Tight Ends Coach, assistant offensive line, Video Coordinator",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Mississippi Valley State from 2014–15, coaching running backs, tight ends"
+   },
+   {
+    "org": "Elizabeth City State University",
+    "level": "NCAA D-II",
+    "role": "Co-Offensive Coordinator and Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Co-Offensive Coordinator and Offensive Line Coach at Elizabeth City State University in 2016"
+   },
+   {
+    "org": "Fayetteville State University",
+    "level": "NCAA D-II",
+    "role": "offensive line coach (implied)",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Fayetteville State University’s rise to conference prominence from 2017–2021"
+   },
+   {
+    "org": "Winston-Salem State University",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach (offensive line/run game), Co-Recruiting Coordinator and Pro Liaison",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach working with the offensive line and run game"
+   },
+   {
+    "org": "Albany State University",
+    "level": "NCAA D-II",
+    "role": "Associate Head Coach/Offensive Line/Run Game Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Associate Head Coach, Offensive Line Coach, and Run Game Coordinator for Albany State University"
+   }
+  ],
+  "notes": "Associate's degree from Grand Rapids Community College. WSSU years inferred (units 'dating back to 2022', 2025 season). Albany State effective January 26 (year not stated; assumed 2026). Bundle header says D-III; Albany State described in bios as Division II program."
+ },
+ {
+  "name": "Graham Hobbs",
+  "program_id": "ncaa-13",
+  "current_title": "Offensive Coordinator",
+  "bio_url": "https://asugoldenrams.com/sports/football/roster/coaches/graham-hobbs/495",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Florida International University",
+  "stints": [
+   {
+    "org": "Gates County High School",
+    "level": "high school",
+    "role": "athlete (football, basketball, baseball)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "an all-conference and all-area athlete in football, basketball, and baseball at Gates County High School"
+   },
+   {
+    "org": "Florida International University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Quality Control (QB/WR)",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Florida International University (2014–2015) as an Offensive Quality Control coach"
+   },
+   {
+    "org": "Marshall University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Graduate Assistant",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2016 to 2017, Hobbs was an Offensive GA at Marshall University"
+   },
+   {
+    "org": "North Carolina Central University",
+    "level": "NCAA D-I FCS",
+    "role": "Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hobbs coached quarterbacks at North Carolina Central University in 2018"
+   },
+   {
+    "org": "East Carolina University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Graduate Assistant",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Offensive Graduate Assistant at East Carolina University in 2019"
+   },
+   {
+    "org": "Western Carolina University",
+    "level": "NCAA D-I FCS",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Running Backs Coach at Western Carolina University (2020–2021)"
+   },
+   {
+    "org": "Saint Augustine's University",
+    "level": "NCAA D-II",
+    "role": "Associate Head Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2021 to 2022, Hobbs was the Associate Head Coach at Saint Augustine’s University"
+   },
+   {
+    "org": "University of the South (Sewanee)",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Offensive Coordinator at the University of the South – Sewanee from 2023 to 2024"
+   },
+   {
+    "org": "Virginia Union University",
+    "level": "NCAA D-II",
+    "role": "Pass Game Coordinator and Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Pass Game Coordinator and Quarterbacks Coach at Virginia Union University"
+   },
+   {
+    "org": "Albany State University",
+    "level": "NCAA D-II",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Offensive Coordinator for Albany State University, effective Monday, February 23"
+   }
+  ],
+  "notes": "High school playing included football, basketball and baseball. VUU 'lone season' inferred as 2025. Master's degrees from NC State and Marshall. Bundle header says D-III; Albany State described in bios as Division II program."
+ },
+ {
+  "name": "Marcus Hilliard",
+  "program_id": "ncaa-13",
+  "current_title": "Defensive Coordinator",
+  "bio_url": "https://asugoldenrams.com/sports/football/roster/coaches/marcus-hilliard/494",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Elizabeth City State University",
+    "level": "NCAA D-II",
+    "role": "student-athlete",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "14 years to the program as a student-athlete, graduate assistant, position coach, and defensive coordinator"
+   },
+   {
+    "org": "Elizabeth City State University",
+    "level": "NCAA D-II",
+    "role": "graduate assistant, position coach, defensive coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "14 years to the program as a student-athlete, graduate assistant, position coach, and defensive coordinator"
+   },
+   {
+    "org": "Virginia Union University",
+    "level": "NCAA D-II",
+    "role": "Assistant Head Coach and Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "three seasons at Virginia Union University as the Assistant Head Coach and Defensive Line Coach"
+   },
+   {
+    "org": "Elizabeth City State University",
+    "level": "NCAA D-II",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Head Coach at Elizabeth City State University from 2022–24"
+   },
+   {
+    "org": "Barton College",
+    "level": "NCAA D-II",
+    "role": "Associate Head Coach and Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "during the 2025 season as the Associate Head Coach and Defensive Line Coach at Barton College"
+   },
+   {
+    "org": "Albany State University",
+    "level": "NCAA D-II",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Coordinator for Albany State University, effective Monday, February 2"
+   }
+  ],
+  "notes": "Virginia Union tenure was three seasons including 2018 (AFCA D-II Assistant Coach of the Year 2018); exact years not stated. Bachelor's school not explicitly named; master's from United States Sports Academy 2007. Bundle header says D-III; Albany State described in bios as Division II program."
+ },
+ {
+  "name": "Anthony Kelly",
+  "program_id": "ncaa-13",
+  "current_title": "Running Backs/ Alumni Engagement",
+  "bio_url": "https://asugoldenrams.com/sports/football/roster/coaches/anthony-kelly/496",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Albany State University",
+  "stints": [
+   {
+    "org": "Albany State University",
+    "level": "NCAA D-II",
+    "role": "football player",
+    "sport": "football",
+    "start_year": 1984,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Kelly earned an athletic scholarship in football to attend Albany State College in 1984"
+   },
+   {
+    "org": "Albany State University",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach (tight ends)",
+    "sport": "football",
+    "start_year": 1990,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "has served as an assistant coach with the Golden Rams since 1990"
+   }
+  ],
+  "notes": "Also director of alumni relations. Bio says entering 28th season (inconsistent with 1990 start). Bundle header says D-III; Albany State described in bios as Division II program."
+ },
+ {
+  "name": "Ryan Petrasek",
+  "program_id": "ncaa-13",
+  "current_title": "Wide Receivers Coach",
+  "bio_url": "https://asugoldenrams.com/sports/football/roster/coaches/ryan-petrasek/497",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Albany State University",
+    "level": "NCAA D-II",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Wide Receivers Coach"
+   }
+  ],
+  "notes": "No bio text on page."
+ },
+ {
+  "name": "Markus McElveen",
+  "program_id": "ncaa-13",
+  "current_title": "Linebackers Coach",
+  "bio_url": "https://asugoldenrams.com/sports/football/roster/coaches/markus-mcelveen/499",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Shaw University",
+  "stints": [
+   {
+    "org": "Shaw University",
+    "level": "NCAA D-II",
+    "role": "four-year starter",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "As a student-athlete, he was a four-year starter and an accomplished performer"
+   },
+   {
+    "org": "Shaw University",
+    "level": "NCAA D-II",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "prior collegiate experience from Shaw University, where he served as the defensive line coach"
+   },
+   {
+    "org": "Bunnell High School (Conn.)",
+    "level": "high school",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as a defensive coordinator at both Bunnell High School and Norwalk High School in Connecticut"
+   },
+   {
+    "org": "Norwalk High School (Conn.)",
+    "level": "high school",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as a defensive coordinator at both Bunnell High School and Norwalk High School in Connecticut"
+   },
+   {
+    "org": "Winston-Salem State University",
+    "level": "NCAA D-II",
+    "role": "Associate Head Coach and Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Associate Head Coach and Defensive Coordinator at Winston-Salem State University"
+   },
+   {
+    "org": "Albany State University",
+    "level": "NCAA D-II",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "has been named the Linebackers Coach at Albany State University, effective January 26"
+   }
+  ],
+  "notes": "Albany State start year not stated; assumed 2026. Bundle header says D-III; Albany State described in bios as Division II program."
+ },
+ {
+  "name": "Terrence Harris",
+  "program_id": "ncaa-13",
+  "current_title": "Assistant Coach/ Defensive Backs",
+  "bio_url": "https://asugoldenrams.com/sports/football/roster/coaches/terrence-harris/498",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Albany State University",
+  "stints": [
+   {
+    "org": "Albany State University",
+    "level": "NCAA D-II",
+    "role": "defensive back",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "contributed as a defensive back from 2016 to 2017"
+   },
+   {
+    "org": "Clark Atlanta University",
+    "level": "NCAA D-II",
+    "role": "safety",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Clark Atlanta University from 2018 to 2022"
+   },
+   {
+    "org": "Clark Atlanta University",
+    "level": "NCAA D-II",
+    "role": "Safeties Coach; Assistant Defensive Coordinator and Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "a mid-season promotion from safeties coach to Assistant Defensive Coordinator and Defensive Backs Coach"
+   },
+   {
+    "org": "Clark Atlanta University",
+    "level": "NCAA D-II",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2024, Harris transitioned to running backs coach"
+   },
+   {
+    "org": "Clark Atlanta University",
+    "level": "NCAA D-II",
+    "role": "Safeties Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as the team’s safeties coach during the 2025 season"
+   },
+   {
+    "org": "Albany State University",
+    "level": "NCAA D-II",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive Backs Coach effective April 20, 2026"
+   }
+  ],
+  "notes": "Bachelor of Interdisciplinary Studies from Albany State (May 2021). Bundle header says D-III; Albany State described in bios as Division II program."
+ },
+ {
+  "name": "Christopher Schultz",
+  "program_id": "ncaa-13",
+  "current_title": "Assistant Coach/ Special Teams",
+  "bio_url": "https://asugoldenrams.com/sports/football/roster/coaches/christopher-schultz/510",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of North Carolina",
+  "stints": [
+   {
+    "org": "University of North Carolina",
+    "level": "NCAA D-I FBS",
+    "role": "Student Assistant",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was a student assistant at his alma mater, North Carolina, in 2010 and 2011"
+   },
+   {
+    "org": "Bluefield College",
+    "level": "unknown",
+    "role": "Defensive Line, Outside Linebackers, Strength and Conditioning",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Bluefield (defensive line, outside linebackers, and strength and conditioning in 2012)"
+   },
+   {
+    "org": "Kentucky Christian University",
+    "level": "unknown",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Kentucky Christian (running backs coach in 2013)"
+   },
+   {
+    "org": "Catawba College",
+    "level": "NCAA D-II",
+    "role": "Outside Linebackers Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Catawba (outside linebackers coach in 2014)"
+   },
+   {
+    "org": "Florida International University",
+    "level": "NCAA D-I FBS",
+    "role": "Special Teams Quality Control",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Florida International (special teams quality control in 2015)"
+   },
+   {
+    "org": "North Carolina Central University",
+    "level": "NCAA D-I FCS",
+    "role": "Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Schultz was the special teams coordinator at North Carolina Central from 2016-19"
+   },
+   {
+    "org": "Savannah State University",
+    "level": "NCAA D-II",
+    "role": "Special Teams Coordinator and Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2022, Schultz was the special teams coordinator and defensive line coach at Savannah State"
+   },
+   {
+    "org": "Elon University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Defensive Line Coach and Special Teams assistant",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "the past two seasons at Elon University, where he served as Assistant Defensive Line Coach"
+   },
+   {
+    "org": "Albany State University",
+    "level": "NCAA D-II",
+    "role": "Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Chris Schultz joins Albany State as Special Teams Coordinator at Albany State University in 2026"
+   }
+  ],
+  "notes": "Elon years inferred from 'past two seasons' before 2026. Bundle header says D-III; Albany State described in bios as Division II program."
+ },
+ {
+  "name": "Ashley Jones",
+  "program_id": "ncaa-13",
+  "current_title": "Director of Football Operations",
+  "bio_url": "https://asugoldenrams.com/sports/football/roster/coaches/ashley-jones/502",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Albany State University",
+  "stints": [
+   {
+    "org": "Albany State University",
+    "level": "NCAA D-II",
+    "role": "Lead Video Coordinator (student)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "previously serving as the team’s lead video coordinator during her undergraduate career"
+   },
+   {
+    "org": "Albany State University",
+    "level": "NCAA D-II",
+    "role": "Athletics Administrative Intern",
+    "sport": "athletics administration",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "she served as an athletics administrative intern"
+   },
+   {
+    "org": "Albany State University",
+    "level": "NCAA D-II",
+    "role": "Women's Basketball Program Coordinator",
+    "sport": "women's basketball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as the Women’s Basketball Program Coordinator"
+   },
+   {
+    "org": "Valdosta High School",
+    "level": "high school",
+    "role": "staff (unspecified)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "She has also worked with the nationally recognized Valdosta High School football program."
+   },
+   {
+    "org": "Albany State University",
+    "level": "NCAA D-II",
+    "role": "Director of Football Operations",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ashley Jones enters her first season as Director of Football Operations at Albany State University Athletics"
+   }
+  ],
+  "notes": "Worked with ESPN as instant replay coordinator (media production, not a team job). 2025 Albany State graduate; pursuing master's at West Georgia. Bundle header says D-III; Albany State described in bios as Division II program."
+ },
+ {
+  "name": "Zaire Bacon",
+  "program_id": "ncaa-13",
+  "current_title": "Graduate Assistant Coach",
+  "bio_url": "https://asugoldenrams.com/sports/football/roster/coaches/zaire-bacon/559",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Albany State University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Graduate Assistant Coach"
+   }
+  ],
+  "notes": "No bio text on page."
+ }
+]

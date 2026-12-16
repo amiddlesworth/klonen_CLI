@@ -1,0 +1,785 @@
+[
+ {
+  "name": "Bob Rankl",
+  "program_id": "ncaa-18",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://gosaxons.com/sports/football/roster/coaches/bob-rankl/2540",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Ursinus College",
+  "stints": [
+   {
+    "org": "Alfred University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Bob Rankl was appointed 27th Head Coach of the Alfred University football team prior to the 2014 season"
+   },
+   {
+    "org": "Alfred University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach / Run Game Coordinator",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "transitioning to coaching the offensive line and coordinating the Saxons' running game from 2001-2013"
+   },
+   {
+    "org": "Alfred University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Rankl served as the defensive line coach from 1999-2000 for the Saxons"
+   },
+   {
+    "org": "Ursinus College",
+    "level": "NCAA D-III",
+    "role": "Defensive Lineman",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1998,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "a standout playing career at Division III power Ursinus, where he was a four-year starting defensive lineman"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Brady Bonacquisti",
+  "program_id": "ncaa-18",
+  "current_title": "Assistant Head Coach / Defensive Coordinator",
+  "bio_url": "https://gosaxons.com/sports/football/roster/coaches/brady-bonacquisti/2541",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Alfred University",
+  "stints": [
+   {
+    "org": "Alfred University",
+    "level": "NCAA D-III",
+    "role": "Assistant Head Coach / Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "eventually an assistant head coach position in 2019"
+   },
+   {
+    "org": "Alfred University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "has since been promoted to an assistant coach"
+   },
+   {
+    "org": "Alfred University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was a graduate assistant from 2013-15"
+   },
+   {
+    "org": "Alfred University",
+    "level": "NCAA D-III",
+    "role": "Inside Linebacker",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2011,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "he was a four-year member of the football team (2008-11), starting at inside linebacker"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Matt Simon",
+  "program_id": "ncaa-18",
+  "current_title": "Offensive Coordinator",
+  "bio_url": "https://gosaxons.com/sports/football/roster/coaches/matt-simon/2561",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Eastern New Mexico University",
+  "stints": [
+   {
+    "org": "Alfred University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Alfred University Athletics named Matt Simon as Offensive Coordinator for the Alfred University football team ahead of the 2026 season."
+   },
+   {
+    "org": "Ohio Northern University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Offensive Coordinator and Quarterbacks Coach at Ohio Northern University (2024-25)"
+   },
+   {
+    "org": "University of Delaware",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Offensive Coordinator at University of Delaware (2017-18)"
+   },
+   {
+    "org": "University at Buffalo, the State University of New York",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach / Interim Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Coach and Interim Offensive Coordinator at University at Buffalo (2011-16)"
+   },
+   {
+    "org": "Gilmour Academy",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Head Coach at Gilmour Academy (OH) (2009-10)"
+   },
+   {
+    "org": "San Diego Chargers",
+    "level": "pro/semi-pro",
+    "role": "Assistant Coach (Running Backs)",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the San Diego Chargers, where he served as an Assistant Coach from 2007\u201308"
+   },
+   {
+    "org": "Baltimore Ravens",
+    "level": "pro/semi-pro",
+    "role": "Assistant Coach (Running Backs)",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he joined the Baltimore Ravens as an assistant coach from 1999\u20132005"
+   },
+   {
+    "org": "Denver Broncos",
+    "level": "pro/semi-pro",
+    "role": "Quality Control Intern",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 1998,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Simon transitioned to the NFL in 1998 as a Quality Control Intern with the Denver Broncos."
+   },
+   {
+    "org": "University of North Texas",
+    "level": "NCAA D-I FBS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 1994\u201397, Simon served as Head Coach at the University of North Texas."
+   },
+   {
+    "org": "University of New Mexico",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Coordinator / Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 1992,
+    "end_year": 1993,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Simon was named Offensive Coordinator and Quarterbacks Coach at the University of New Mexico from 1992\u201393"
+   },
+   {
+    "org": "University of Washington",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 1982,
+    "end_year": 1991,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Simon previously served as an Assistant Coach at the University of Washington from 1982\u201391."
+   },
+   {
+    "org": "University of Texas at El Paso",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 1979,
+    "end_year": 1981,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Coach at University of Texas-El Paso (1979-81)"
+   },
+   {
+    "org": "Borger High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 1978,
+    "end_year": 1978,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Coach at Borger High School (TX) (1978)"
+   },
+   {
+    "org": "University of Maryland, College Park",
+    "level": "NCAA D-I FBS",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "including the University at Buffalo, University of Delaware, and University of Maryland"
+   },
+   {
+    "org": "Eastern New Mexico University",
+    "level": "NCAA D-II",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He was a four-year member of the football program as a linebacker during his time at Eastern New Mexico."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Hunter Miles",
+  "program_id": "ncaa-18",
+  "current_title": "Special Teams Coordinator / Junior Varsity Head Coach",
+  "bio_url": "https://gosaxons.com/sports/football/roster/coaches/hunter-miles/2553",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Baldwin Wallace University",
+  "stints": [
+   {
+    "org": "Alfred University",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Junior Varsity Head Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hunter Miles joined the Alfred University football staff prior to the 2021 season."
+   },
+   {
+    "org": "Claymont High School",
+    "level": "high school",
+    "role": "Assistant Football Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "While at Claymont, Miles additionally assisted the football staff for one season."
+   },
+   {
+    "org": "Claymont High School",
+    "level": "high school",
+    "role": "Wrestling Coach",
+    "sport": "wrestling",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Football Coach/Wrestling Coach at Claymont"
+   },
+   {
+    "org": "Berea-Midpark High School",
+    "level": "high school",
+    "role": "Wrestling Coach",
+    "sport": "wrestling",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Wrestling Coach at Berea-Midpark"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Steve Donlon",
+  "program_id": "ncaa-18",
+  "current_title": "Running Backs Coach",
+  "bio_url": "https://gosaxons.com/sports/football/roster/coaches/steve-donlon/2547",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "St. Bonaventure University",
+  "stints": [
+   {
+    "org": "Alfred University",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Steve Donlon joined the Alfred University football coaching staff as a running backs coach prior to the 2024 season."
+   },
+   {
+    "org": "Canisteo-Greenwood High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Most recently, Donlon served as the head coach of Canisteo-Greenwood, putting together a 30-9 record across four seasons."
+   },
+   {
+    "org": "Hornell High School",
+    "level": "high school",
+    "role": "Wide Receivers / Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Donlon was listed as the wide receivers/defensive backs coach of Hornell High School from 2008-19"
+   },
+   {
+    "org": "Canisteo-Greenwood High School",
+    "level": "high school",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as a linebackers coach from 2000-07"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Chris Koehler",
+  "program_id": "ncaa-18",
+  "current_title": "Defensive Line Coach",
+  "bio_url": "https://gosaxons.com/sports/football/roster/coaches/chris-koehler/2550",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "SUNY Brockport",
+  "stints": [
+   {
+    "org": "Alfred University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Coach Koehler begins his role within the Saxons\u2019 football staff"
+   },
+   {
+    "org": "Canisteo-Greenwood High School",
+    "level": "high school",
+    "role": "Varsity Assistant Coach (Offensive Coordinator, Defensive Coordinator, Defensive Line, Wide Receivers)",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Since 2018, Koehler was also a varsity football assistant coach for Canisteo-Greenwood"
+   },
+   {
+    "org": "Canisteo-Greenwood High School",
+    "level": "high school",
+    "role": "Athletic Director",
+    "sport": "athletics administration",
+    "start_year": 2018,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he was also the Athletic Director from 2018 until 2021"
+   },
+   {
+    "org": "Hornell High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "coaching basketball, baseball and football between schools such as Hornell High School, Canisteo-Greenwood and Whitesville Central School since 2011."
+   },
+   {
+    "org": "Whitesville Central School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "coaching basketball, baseball and football between schools such as Hornell High School, Canisteo-Greenwood and Whitesville Central School since 2011."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Erik Werner",
+  "program_id": "ncaa-18",
+  "current_title": "Tight Ends Coach",
+  "bio_url": "https://gosaxons.com/sports/football/roster/coaches/erik-werner/2556",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Alfred University",
+  "stints": [
+   {
+    "org": "Alfred University",
+    "level": "NCAA D-III",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "announced the addition of Erik Werner to their coaching staff as a tight ends coach prior to the 2023 season"
+   },
+   {
+    "org": "Hornell High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He served as the head coach of the program from 2012-22"
+   },
+   {
+    "org": "Hornell High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Werner additionally spent 19 years with the Hornell High School football staff."
+   },
+   {
+    "org": "Alfred University",
+    "level": "NCAA D-III",
+    "role": "Tight Ends / Long Snapper Coach",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Werner was hired as the tight ends/long snapper coach for the Saxons prior to the 2002 season."
+   },
+   {
+    "org": "Alfred University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line / Tight End",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 2001,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Werner played football with Alfred University from 1998-01 on the offensive line and as a tight end"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Justin Logan",
+  "program_id": "ncaa-18",
+  "current_title": "Wide Receivers Coach",
+  "bio_url": "https://gosaxons.com/sports/football/roster/coaches/justin-logan/2562",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Alfred University",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Wide Receivers Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Sean Andor",
+  "program_id": "ncaa-18",
+  "current_title": "Defensive Line Coach",
+  "bio_url": "https://gosaxons.com/sports/football/roster/coaches/sean-andor/2548",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Alfred University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Line Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Juan Cantu",
+  "program_id": "ncaa-18",
+  "current_title": "Offensive Line Coach",
+  "bio_url": "https://gosaxons.com/sports/football/roster/coaches/juan-cantu/2557",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Allegheny College",
+  "stints": [
+   {
+    "org": "Alfred University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He transitioned to Offensive Line Coach before the 2025 season."
+   },
+   {
+    "org": "Alfred University",
+    "level": "NCAA D-III",
+    "role": "Running Backs / Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Juan Cantu joined the Alfred University football coaching staff as a Running Backs and Tight Ends Coach in 2024."
+   },
+   {
+    "org": "Allegheny College",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Prior to AU, Cantu played football at Allegheny College."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Sal Ragolia",
+  "program_id": "ncaa-18",
+  "current_title": "Linebackers Coach",
+  "bio_url": "https://gosaxons.com/sports/football/roster/coaches/sal-ragolia/2558",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Alfred State College",
+  "stints": [
+   {
+    "org": "Alfred University",
+    "level": "NCAA D-III",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Salvatore Ragolia was hired as a Linebackers Coach prior to the 2025 season."
+   },
+   {
+    "org": "Alfred University",
+    "level": "NCAA D-III",
+    "role": "Coaching Intern",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He came to Alfred University as a coaching intern at the beginning of that year in the offseason."
+   },
+   {
+    "org": "Alfred State College",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "was a part of the Pioneers football team that made their first ever NCAA Tournament appearance during the 2023 season"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mo Perez",
+  "program_id": "ncaa-18",
+  "current_title": "Offensive Assistant",
+  "bio_url": "https://gosaxons.com/sports/football/roster/coaches/mo-perez/2560",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Alfred University",
+  "stints": [
+   {
+    "org": "Alfred University",
+    "level": "NCAA D-III",
+    "role": "Offensive Assistant / Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Perez transitioned to quarterbacks coach in 2026"
+   },
+   {
+    "org": "Alfred University",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "after serving as the team\u2019s defensive backs coach in 2025"
+   },
+   {
+    "org": "Stuart W. Cramer High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as junior varsity defensive coordinator in 2023"
+   },
+   {
+    "org": "Bessemer City High School",
+    "level": "high school",
+    "role": "Varsity Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2022, he served as varsity offensive coordinator at Bessemer City High School"
+   },
+   {
+    "org": "Stuart W. Cramer High School",
+    "level": "high school",
+    "role": "Assistant Coach (Defensive Line, Linebackers, Defensive Backs, Running Backs)",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Perez gained experience across multiple roles at Stuart W. Cramer High School (2020\u201321, 2023\u201324)"
+   },
+   {
+    "org": "Alfred University",
+    "level": "NCAA D-III",
+    "role": "Tight End / Linebacker",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2014,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Perez played for the Alfred University football team from 2013-14 as a tight end and linebacker."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Roque Santiago",
+  "program_id": "ncaa-18",
+  "current_title": "Linebackers Coach",
+  "bio_url": "https://gosaxons.com/sports/football/roster/coaches/roque-santiago/2559",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Alfred University",
+  "stints": [
+   {
+    "org": "Alfred University",
+    "level": "NCAA D-III",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "began a new role with the Alfred University football team as a Linebackers Coach in 2025"
+   },
+   {
+    "org": "Alfred University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "After a four-year playing career with the Saxons"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

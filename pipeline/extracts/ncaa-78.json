@@ -1,0 +1,485 @@
+[
+ {
+  "name": "Jason Mangone",
+  "program_id": "ncaa-78",
+  "current_title": "Head Football Coach / Quarterbacks",
+  "bio_url": "https://gobrockport.com/sports/football/roster/coaches/jason-mangone/2232",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "SUNY Brockport",
+  "stints": [
+   {
+    "org": "State University of New York at Brockport",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2013-present The College at Brockport Head Coach"
+   },
+   {
+    "org": "State University of New York at Brockport",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2004-2012 The College at Brockport Offensive Coordinator"
+   },
+   {
+    "org": "State University of New York at Brockport",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1999-2003 The College at Brockport Assistant Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Steve Potter",
+  "program_id": "ncaa-78",
+  "current_title": "Assistant Coach / Offensive Coordinator / Offensive Line / Recruiting Coordinator",
+  "bio_url": "https://gobrockport.com/sports/football/roster/coaches/steve-potter/2233",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "State University of New York at Brockport",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Recruiting Coordinator / Offensive Line",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2014-Present The College at Brockport Offensive Coordinator, Recruiting Coordinator"
+   },
+   {
+    "org": "State University of New York at Brockport",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach / Run Game Coordinator / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "after one season, was promoted to offensive coordinator"
+   },
+   {
+    "org": "State University of New York at Cortland",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach / Run Game Coordinator",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2010-2012 SUNY Cortland Offensive Line Coach, Run Game Coordinator"
+   },
+   {
+    "org": "Bethany College (West Virginia)",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach / JV Head Coach / Defensive Line Coach / Running Backs Coach",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2007-2009 Bethany College Offensive Line Coach, JV Head Coach, Defensive Line Coach, Running backs Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Matt Arita",
+  "program_id": "ncaa-78",
+  "current_title": "Assistant Coach / Defensive Coordinator / Cornerbacks",
+  "bio_url": "https://gobrockport.com/sports/football/roster/coaches/matt-arita/2237",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "SUNY Brockport",
+  "stints": [
+   {
+    "org": "State University of New York at Brockport",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Cornerbacks",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2026-Present SUNY Brockport, Defensive Coordinator"
+   },
+   {
+    "org": "State University of New York at Brockport",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Passing Game Coordinator",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2021-2025 SUNY Brockport, Special Teams Coordinator, Passing Game Coordinator"
+   },
+   {
+    "org": "State University of New York at Brockport",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Wide Receivers",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2019-2020 SUNY Brockport, Assistant Coach - Wide Receivers"
+   },
+   {
+    "org": "State University of New York at Brockport",
+    "level": "NCAA D-III",
+    "role": "Defensive back (player)",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2018,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Matt came into the program as freshman in 2014 and played through the 2018 season in the defensive secondary"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Matthew Szymanski",
+  "program_id": "ncaa-78",
+  "current_title": "Assistant Coach / Special Teams Coordinator",
+  "bio_url": "https://gobrockport.com/sports/football/roster/coaches/matthew-szymanski/2250",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "SUNY Brockport",
+  "stints": [
+   {
+    "org": "State University of New York at Brockport",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "welcomed Matt Szymanski back to the Golden Eagles football program in the winter of 2026"
+   },
+   {
+    "org": "State University of New York at Brockport",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant / Linebackers Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "began his collegiate coaching career at Brockport as a Graduate Assistant and Linebackers Coach during the 2021-22 season"
+   },
+   {
+    "org": "Randolph-Macon College",
+    "level": "NCAA D-III",
+    "role": "Co-Defensive Coordinator / Linebackers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "stint at Randolph-Macon College, where he most recently served as Co-Defensive Coordinator and Linebackers Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "David Blahowicz",
+  "program_id": "ncaa-78",
+  "current_title": "Assistant Coach / Safeties",
+  "bio_url": "https://gobrockport.com/sports/football/roster/coaches/david-blahowicz/2234",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "St. John Fisher University",
+  "stints": [
+   {
+    "org": "State University of New York at Brockport",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Defensive Backs & Safeties",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016-Present SUNY Brockport, Assistant Coach - Defensive Backs & Safeties"
+   },
+   {
+    "org": "St. John Fisher University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Defensive Backs",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2010-2015 St. John Fisher College, Assistant Coach - Defensive Backs"
+   },
+   {
+    "org": "Penfield High School",
+    "level": "high school",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2009 Penfield High School, Defensive Coordinator"
+   },
+   {
+    "org": "St. John Fisher University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Defensive Backs",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2006-2008 St. John Fisher College, Assistant Coach - Defensive Backs"
+   },
+   {
+    "org": "St. John Fisher University",
+    "level": "NCAA D-III",
+    "role": "Quarterback / Defensive Back (player)",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2003,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "a quarterback and defensive back for St. John Fisher between 2000 and 03"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Michael Salerno",
+  "program_id": "ncaa-78",
+  "current_title": "Assistant Coach / Wide Receivers",
+  "bio_url": "https://gobrockport.com/sports/football/roster/coaches/michael-salerno/2255",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Southern Methodist University",
+  "stints": [
+   {
+    "org": "State University of New York at Brockport",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Wide Receivers",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the SUNY Brockport Football staff in the spring of 2026 as an assistant coach"
+   },
+   {
+    "org": "Bethel University",
+    "level": "NAIA",
+    "role": "Quarterbacks Coach / Co-Offensive Coordinator / Wide Receivers Coach / Pass Game Coordinator / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he served at Bethel University, where he held roles as quarterbacks coach, co-offensive coordinator, wide receivers coach"
+   },
+   {
+    "org": "Illinois College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach / Pass Game Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Salerno spent two seasons at Illinois College, where he served as wide receivers coach and pass game coordinator"
+   },
+   {
+    "org": "Southern Methodist University",
+    "level": "NCAA D-I FBS",
+    "role": "Safety / Kicker (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A former student-athlete at Southern Methodist University, Salerno played safety and kicker for the Mustangs"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Scott Nugent",
+  "program_id": "ncaa-78",
+  "current_title": "Assistant Coach / Running Backs / Tight Ends",
+  "bio_url": "https://gobrockport.com/sports/football/roster/coaches/scott-nugent/2235",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "State University of New York at Brockport",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Running Backs / Tight Ends",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach / Running Backs / Tight Ends"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Andrew Woolley",
+  "program_id": "ncaa-78",
+  "current_title": "Assistant Coach / Specialists",
+  "bio_url": "https://gobrockport.com/sports/football/roster/coaches/andrew-woolley/2243",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Pennsylvania State University",
+  "stints": [
+   {
+    "org": "State University of New York at Brockport",
+    "level": "NCAA D-III",
+    "role": "Specialist Assistant Coach (kickers and punters)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In his first season at Brockport in 2024"
+   },
+   {
+    "org": "State College Area High School",
+    "level": "high school",
+    "role": "Kicking Game Coordinator",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent the 2019\u20132023 seasons as the Kicking Game Coordinator at State College High School"
+   },
+   {
+    "org": "Franklin & Marshall College",
+    "level": "NCAA D-III",
+    "role": "Head Men's Soccer Coach",
+    "sport": "soccer",
+    "start_year": 1999,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 1999 to 2002, he was the head men\u2019s soccer coach at Franklin & Marshall College"
+   },
+   {
+    "org": "Franklin & Marshall College",
+    "level": "NCAA D-III",
+    "role": "Specialists assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "first asked by head football coach Tom Gilburg to assist with the football team\u2019s specialists"
+   },
+   {
+    "org": "Pennsylvania State University",
+    "level": "NCAA D-I FBS",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "competed in the late 1980s on both the men\u2019s soccer team and the football team at Penn State University"
+   },
+   {
+    "org": "Pennsylvania State University",
+    "level": "NCAA D-I FBS",
+    "role": "Player",
+    "sport": "soccer",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "competed in the late 1980s on both the men\u2019s soccer team and the football team at Penn State University"
+   },
+   {
+    "org": "Unnamed professional team",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "soccer",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "played professional indoor and outdoor soccer for seven years after graduation"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Alex Testa",
+  "program_id": "ncaa-78",
+  "current_title": "Assistant Coach / Defensive Line",
+  "bio_url": "https://gobrockport.com/sports/football/roster/coaches/alex-testa/2260",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "State University of New York at Brockport",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Defensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach / Defensive Line"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Michael Cucchiara",
+  "program_id": "ncaa-78",
+  "current_title": "Director of Football Operations & On-Campus Recruiting",
+  "bio_url": "https://gobrockport.com/sports/football/roster/coaches/michael-cucchiara/2241",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "State University of New York at Brockport",
+    "level": "NCAA D-III",
+    "role": "Director of Football Operations & On-Campus Recruiting",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Director of Football Operations & On-Campus Recruiting"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

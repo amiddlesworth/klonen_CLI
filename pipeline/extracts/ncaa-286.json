@@ -1,0 +1,971 @@
+[
+ {
+  "name": "Peter Stuursma",
+  "program_id": "ncaa-286",
+  "current_title": "Head Coach",
+  "bio_url": "https://athletics.hope.edu/sports/football/roster/coaches/peter-stuursma/1173",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Hope College",
+  "stints": [
+   {
+    "org": "Hope College",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Over nine playing seasons, head coach Peter Stuursma '93 has guided the Hope College football team"
+   },
+   {
+    "org": "East Grand Rapids High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "before becoming a teacher and head football coach at East Grand Rapids"
+   },
+   {
+    "org": "Hope College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Stuursma served as the Flying Dutchmen's defensive coordinator during the 1999 season"
+   },
+   {
+    "org": "Hope College",
+    "level": "NCAA D-III",
+    "role": "Assistant Track Coach",
+    "sport": "track and field",
+    "start_year": 1999,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "as well as an assistant track coach for the 1999-2000 year"
+   },
+   {
+    "org": "University of Northern Colorado",
+    "level": "NCAA D-I FCS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 1997, Stuursma worked as a graduate assistant on the NCAA Division II National Champion Northern Colorado football team."
+   },
+   {
+    "org": "Forest Hills Central High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1996,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He was head coach of the Rangers hockey team and assistant coach for the football team."
+   },
+   {
+    "org": "Forest Hills Central High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "ice hockey",
+    "start_year": 1994,
+    "end_year": 1996,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He was head coach of the Rangers hockey team"
+   },
+   {
+    "org": "Hope College",
+    "level": "NCAA D-III",
+    "role": "Running Back / Special Teams (co-captain senior year)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 1992,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He was a running back and special teams player."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Andrew Hawken",
+  "program_id": "ncaa-286",
+  "current_title": "Offensive Coordinator and Quarterbacks Coach",
+  "bio_url": "https://athletics.hope.edu/sports/football/roster/coaches/andrew-hawken/1174",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Michigan State University",
+  "stints": [
+   {
+    "org": "Hope College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Andrew Hawken has served as the offensive coordinator for the Hope College football team since the 2017 season."
+   },
+   {
+    "org": "Michigan State University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant (Running Backs / Fullbacks)",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Hawken had spent the two years as a graduate assistant with the Michigan State football program"
+   },
+   {
+    "org": "Wartburg College",
+    "level": "NCAA D-III",
+    "role": "Linebackers / Strength & Conditioning",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Hawken served as linebackers coach and strength & conditioning coach at Wartburg, Iowa for two seasons as well."
+   },
+   {
+    "org": "Augustana College (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Linebackers",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2012, Hawken was linebackers coach at Augustana College (Illinois)"
+   },
+   {
+    "org": "Grandville High School",
+    "level": "high school",
+    "role": "Varsity Running Backs",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "varsity running backs at Grandville High School in 2011"
+   },
+   {
+    "org": "Jenison High School",
+    "level": "high school",
+    "role": "Freshman Linebackers",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "freshman linebackers at Jenison in 2010"
+   },
+   {
+    "org": "Michigan State University",
+    "level": "NCAA D-I FBS",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2009,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Hawken appeared in the 2010 Alamo Bowl, 2009 Capital One Bowl and 2007 Champs Sports Bowl with the Spartans"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Alex Smith",
+  "program_id": "ncaa-286",
+  "current_title": "Defensive Coordinator and Linebackers Coach",
+  "bio_url": "https://athletics.hope.edu/sports/football/roster/coaches/alex-smith/1197",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Central Michigan University",
+  "stints": [
+   {
+    "org": "Hope College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Alex Smith was introduced as Hope College's defensive coordinator on Feb. 12, 2026."
+   },
+   {
+    "org": "East Kentwood High School",
+    "level": "high school",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Most recently, Smith served as defensive coordinator at East Kentwood High School for two seasons."
+   },
+   {
+    "org": "Reeths-Puffer High School",
+    "level": "high school",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2022-23, Smith coached at Muskegon Reeths-Puffer as defensive coordinator."
+   },
+   {
+    "org": "Holton High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2021, Smith guided Holton High School to the state playoffs"
+   },
+   {
+    "org": "Grand Rapids Christian High School",
+    "level": "high school",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Smith also served as the defensive coordinator at Grand Rapids Christian (2020), Spring Lake (2018-19), and Shepherd (2015-18)."
+   },
+   {
+    "org": "Spring Lake High School",
+    "level": "high school",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Smith also served as the defensive coordinator at Grand Rapids Christian (2020), Spring Lake (2018-19), and Shepherd (2015-18)."
+   },
+   {
+    "org": "Shepherd High School",
+    "level": "high school",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Smith also served as the defensive coordinator at Grand Rapids Christian (2020), Spring Lake (2018-19), and Shepherd (2015-18)."
+   },
+   {
+    "org": "Austin Peay State University",
+    "level": "NCAA D-I FCS",
+    "role": "Graduate Assistant (Defensive Ends)",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2014, Smith coached as a graduate assistant at Austin Peay State University in Tennessee, working with defensive ends."
+   },
+   {
+    "org": "Central Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive End / Linebacker",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2013,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "played defensive end and linebacker at Central Michigan University between the 2009 and 2013 seasons"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Hunter Thompson",
+  "program_id": "ncaa-286",
+  "current_title": "Offensive Line Coach and Recruiting Coordinator",
+  "bio_url": "https://athletics.hope.edu/sports/football/roster/coaches/hunter-thompson/1176",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Ferris State University",
+  "stints": [
+   {
+    "org": "Hope College",
+    "level": "NCAA D-III",
+    "role": "Offensive Line / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hunter Thompson joined Hope College Football as the offensive line coach prior to the 2021 fall season."
+   },
+   {
+    "org": "Jenison High School",
+    "level": "high school",
+    "role": "Offensive Line / Co-Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spending three seasons as the offensive line coach and co-offensive coordinator at Jenison High School"
+   },
+   {
+    "org": "Ferris State University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant (Offensive Line)",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Thompson spent the 2017 season as a graduate assistant coach at Ferris State University, his alma mater."
+   },
+   {
+    "org": "Ferris State University",
+    "level": "NCAA D-II",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2016,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Thompson played on the offensive line for Ferris State for five seasons from 2012-2016."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jinks Arnold",
+  "program_id": "ncaa-286",
+  "current_title": "Cornerbacks Coach and Special Teams Coordinator",
+  "bio_url": "https://athletics.hope.edu/sports/football/roster/coaches/jinks-arnold/1177",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Hope College",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jinks Arnold joined the Hope College football coaching staff for the 2023 season."
+   },
+   {
+    "org": "Comstock Park High School",
+    "level": "high school",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Arnold spent the past two seasons at Comstock Park High School, near Grand Rapids."
+   },
+   {
+    "org": "Comstock Park High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Arnold spent the past two seasons at Comstock Park High School, near Grand Rapids."
+   },
+   {
+    "org": "Benton Harbor High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Arnold was the head football coach at Benton Harbor High School"
+   },
+   {
+    "org": "Ferris State University",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "coached at Ferris State University under head coach Tony Annese"
+   },
+   {
+    "org": "South Elgin High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Arnold coached at South Elgin High School in Illinois before coaching at Ferris State."
+   },
+   {
+    "org": "Grand Rapids Community College",
+    "level": "NJCAA/JUCO",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Arnold began his college playing career at Grand Rapids Community College under Tony Annese"
+   },
+   {
+    "org": "Southwest Baptist University",
+    "level": "NCAA D-II",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He later played at Division II Southwest Baptist"
+   },
+   {
+    "org": "Rockford University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "completing his college career at Division III Rockford University (Ill.)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Matt Bird",
+  "program_id": "ncaa-286",
+  "current_title": "Wide Receivers Coach",
+  "bio_url": "https://athletics.hope.edu/sports/football/roster/coaches/matt-bird/1179",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Central Michigan University",
+  "stints": [
+   {
+    "org": "Hope College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Matt Bird joined the Hope College Football coaching staff prior to the 2022 season as wide receivers coach."
+   },
+   {
+    "org": "Reeths-Puffer High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He spent the past three seasons at Muskegon Reeths-Puffer."
+   },
+   {
+    "org": "Grand Ledge High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Bird coached at Grand Ledge for 13 seasons"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jim Caserta",
+  "program_id": "ncaa-286",
+  "current_title": "Running Backs Coach",
+  "bio_url": "https://athletics.hope.edu/sports/football/roster/coaches/jim-caserta/1178",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Bowling Green State University",
+  "stints": [
+   {
+    "org": "Hope College",
+    "level": "NCAA D-III",
+    "role": "Running Backs (also Quarterbacks)",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jim Caserta joined the Hope College Football coaching staff for the 2017 season."
+   },
+   {
+    "org": "Holland Christian High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He was head football coach at Holland Christian High School for five seasons"
+   },
+   {
+    "org": "West Ottawa High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "West Ottawa High School for 15"
+   },
+   {
+    "org": "Findlay High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Findlay High School in Ohio for six"
+   },
+   {
+    "org": "Paulding High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Paulding High School in Ohio for five"
+   },
+   {
+    "org": "Paulding High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He also was an assistant football coach for four years at Paulding."
+   },
+   {
+    "org": "Holland Christian High School",
+    "level": "high school",
+    "role": "Varsity Head Coach",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Caserta coached varsity baseball at Holland Christian and West Ottawa as well."
+   },
+   {
+    "org": "West Ottawa High School",
+    "level": "high school",
+    "role": "Varsity Head Coach",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Caserta coached varsity baseball at Holland Christian and West Ottawa as well."
+   },
+   {
+    "org": "Bowling Green State University",
+    "level": "NCAA D-I FBS",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He played football and baseball at Bowling Green."
+   },
+   {
+    "org": "Bowling Green State University",
+    "level": "NCAA D-I FBS",
+    "role": "Player",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He played football and baseball at Bowling Green."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Curt Copeland",
+  "program_id": "ncaa-286",
+  "current_title": "Tight Ends / H Coach",
+  "bio_url": "https://athletics.hope.edu/sports/football/roster/coaches/curt-copeland/1202",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Hope College",
+  "stints": [
+   {
+    "org": "Hope College",
+    "level": "NCAA D-III",
+    "role": "Tight Ends / H-Backs",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "returned to the Hope College Football coaching staff a tight ends/H-backs coach before the 2026 season."
+   },
+   {
+    "org": "South Christian High School",
+    "level": "high school",
+    "role": "Offensive Coordinator / Pass Game Coordinator",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He had served as offensive coordinator and pass game coordinator at Grand Rapids South Christian High School from 2016-25."
+   },
+   {
+    "org": "Hope College",
+    "level": "NCAA D-III",
+    "role": "Running Backs / Quarterbacks",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Copeland coached running backs and quarterback for two seasons apiece as a member of Dean Kreps' staff (2006-10)."
+   },
+   {
+    "org": "South Christian High School",
+    "level": "high school",
+    "role": "Athletic Director",
+    "sport": "athletics administration",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "athletic director at South Christian for seven years and Fowlerville for 1 1/2 years"
+   },
+   {
+    "org": "Fowlerville High School",
+    "level": "high school",
+    "role": "Athletic Director",
+    "sport": "athletics administration",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "athletic director at South Christian for seven years and Fowlerville for 1 1/2 years"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "KJ Landis",
+  "program_id": "ncaa-286",
+  "current_title": "Safeties Coach",
+  "bio_url": "https://athletics.hope.edu/sports/football/roster/coaches/kj-landis/1180",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Hope College",
+    "level": "NCAA D-III",
+    "role": "Safeties",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "KJ Landis joined the Hope College football coaching staff prior to the 2024 season as a safeties coach."
+   },
+   {
+    "org": "Grandville High School",
+    "level": "high school",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Landis previously served as defensive coordinator at Grandville High School the past four seasons."
+   },
+   {
+    "org": "Grand Rapids West Catholic High School",
+    "level": "high school",
+    "role": "Co-Defensive Coordinator / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Landis served co-defensive coordinator and special teams coordinator at Grand Rapids West Catholic for the 2017 and 2018 seasons."
+   },
+   {
+    "org": "Wyoming High School",
+    "level": "high school",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was defensive coordinator in 2016"
+   },
+   {
+    "org": "Wyoming High School",
+    "level": "high school",
+    "role": "Junior Varsity / Freshmen Coordinator",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the junior varsity/freshmen coordinator from 2013 through 2015"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Isaiah Hicks",
+  "program_id": "ncaa-286",
+  "current_title": "Defensive Line Coach",
+  "bio_url": "https://athletics.hope.edu/sports/football/roster/coaches/isaiah-hicks/1185",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Hope College",
+  "stints": [
+   {
+    "org": "Hope College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was named the defensive line coach before the 2025 season"
+   },
+   {
+    "org": "Hope College",
+    "level": "NCAA D-III",
+    "role": "Student Assistant Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Hope College Football staff before the 2024 season as a student assistant coach"
+   },
+   {
+    "org": "Hope College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Hicks played on the defensive line for the Flying Dutchmen for three years."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jari Brown",
+  "program_id": "ncaa-286",
+  "current_title": "Defensive Line Coach",
+  "bio_url": "https://athletics.hope.edu/sports/football/roster/coaches/jari-brown/1200",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Eastern Michigan University",
+  "stints": [
+   {
+    "org": "Hope College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jari Brown joined the Hope College Football coaching staff before the 2026 season as a defensive line coach."
+   },
+   {
+    "org": "East Kentwood High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He coached the past two seasons at East Kentwood High School"
+   },
+   {
+    "org": "Wayne Memorial High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He also was head coach at Wayne Memorial  (2019-20) and Ann Arbor Pioneer (2013)."
+   },
+   {
+    "org": "Ann Arbor Pioneer High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He also was head coach at Wayne Memorial  (2019-20) and Ann Arbor Pioneer (2013)."
+   },
+   {
+    "org": "Eastern Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Brown, a 2002 team captain for the Eastern Michigan University football team"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jeremy Gasper",
+  "program_id": "ncaa-286",
+  "current_title": "Nickels and Sams",
+  "bio_url": "https://athletics.hope.edu/sports/football/roster/coaches/jeremy-gasper/1201",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Hope College",
+  "stints": [
+   {
+    "org": "Hope College",
+    "level": "NCAA D-III",
+    "role": "Outside Linebackers (Nickels and Sams)",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "join the Flying Dutchmen football coaching staff before the 2026 season as an outside linebackers coach"
+   },
+   {
+    "org": "Grand Rapids Christian High School",
+    "level": "high school",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He served as defensive coordinator at Grand Rapids Christian High School during the 2025 season"
+   },
+   {
+    "org": "East Kentwood High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He also was head coach at East Kentwood High School (2012-13) and Newaygo High School (2004-09)."
+   },
+   {
+    "org": "Newaygo High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He also was head coach at East Kentwood High School (2012-13) and Newaygo High School (2004-09)."
+   },
+   {
+    "org": "The University of Olivet",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Recruiting Assistant",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Gasper served as an assistant coach and recruiting assistant at Olivet College for four seasons (2001-04)."
+   },
+   {
+    "org": "Hope College",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Gasper, a three-time MIAA champion football student-athlete at Hope"
+   },
+   {
+    "org": "Hope College",
+    "level": "NCAA D-III",
+    "role": "Player (senior-year captain)",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Gasper was also a three-time MIAA champion with the Flying Dutchmen baseball team"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

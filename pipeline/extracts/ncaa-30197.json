@@ -1,0 +1,598 @@
+[
+ {
+  "name": "CJ Nightingale",
+  "program_id": "ncaa-30197",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://blazers.belhaven.edu/sports/football/roster/coaches/cj-nightingale/2256",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Wheaton College (IL)",
+  "stints": [
+   {
+    "org": "Belhaven University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In his first season as Belhaven Head Coach, Nightingale helped lead the Blazers to a 5-5 overall finish"
+   },
+   {
+    "org": "Wheaton College (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Defensive Backs",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spending four seasons as the Defensive Coordinator and Defensive Backs Coach at Wheaton College"
+   },
+   {
+    "org": "Indiana Wesleyan University",
+    "level": "NAIA",
+    "role": "Special Teams Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as the Special Teams Coordinator and Linebackers Coach at Indiana Wesleyan University (NAIA) from 2017-2019"
+   },
+   {
+    "org": "Greenville University",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Greenville University (DIII) where he served as Defensive Backs Coach for the 2016 season"
+   },
+   {
+    "org": "Richmond High School",
+    "level": "high school",
+    "role": "Wide Receivers / Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2014-15 Richmond (HS) Wide Receivers / Defensive Backs Coach"
+   },
+   {
+    "org": "Wheaton College (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Defensive Back / Return Specialist",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Nightingale was a four-year letter-winner at Wheaton College as a defensive back and return specialist"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Josh Sheron",
+  "program_id": "ncaa-30197",
+  "current_title": "Offensive Coordinator / Offensive Line",
+  "bio_url": "https://blazers.belhaven.edu/sports/football/roster/coaches/josh-sheron/2259",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Trine University",
+  "stints": [
+   {
+    "org": "Belhaven University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Offensive Line",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "named Co-Offensive Coordinator and Offensive Line Coach ahead of the 2024 season by Head Coach CJ Nightingale"
+   },
+   {
+    "org": "Lawrence University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach / Run Game Coordinator",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "where he served as Offensive Line Coach and Run Game Coordinator from 2021-2023"
+   },
+   {
+    "org": "Indiana Wesleyan University",
+    "level": "NAIA",
+    "role": "Tackles / Tight Ends / Director of Football Operations",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Sheron served in multiple roles on the coaching staff at Indiana Wesleyan including coaching tackles, tight ends"
+   },
+   {
+    "org": "Trine University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Sheron played at, and graduated from, Trine University."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Javon Harris",
+  "program_id": "ncaa-30197",
+  "current_title": "Special Teams Coordinator / Defensive Backs",
+  "bio_url": "https://blazers.belhaven.edu/sports/football/roster/coaches/javon-harris/2254",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Belhaven University",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Defensive Backs",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "named as the program's Defensive Backs Coach by CJ Nightingale ahead of the 2024 season"
+   },
+   {
+    "org": "Indiana Wesleyan University",
+    "level": "NAIA",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Harris spent four years playing collegiately at Indiana Wesleyan (NAIA)."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mayowa Asagunla",
+  "program_id": "ncaa-30197",
+  "current_title": "Recruiting Coordinator / Pass Game Coordinator / Wide Receivers",
+  "bio_url": "https://blazers.belhaven.edu/sports/football/roster/coaches/mayowa-asagunla/2250",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Belhaven University",
+  "stints": [
+   {
+    "org": "Belhaven University",
+    "level": "NCAA D-III",
+    "role": "Recruiting Coordinator / Pass Game Coordinator / Wide Receivers",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Coaching the receivers in 2024, Asagunla helped senior wide receiver Jacobey James-Grace"
+   },
+   {
+    "org": "Belhaven University",
+    "level": "NCAA D-III",
+    "role": "Tight Ends / Fullbacks Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent the 2023 campaign as the program's Tight Ends / Fullbacks Coach"
+   },
+   {
+    "org": "Belhaven University",
+    "level": "NCAA D-III",
+    "role": "Offensive Graduate Assistant (quarterbacks / wide receivers)",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as an Offensive Graduate Assistant in 2022 where he worked with quarterbacks and wide receivers"
+   },
+   {
+    "org": "Belhaven University",
+    "level": "NCAA D-III",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2021,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Asagunla played three seasons for Belhaven as a quarterback"
+   },
+   {
+    "org": "East Central Community College",
+    "level": "NJCAA/JUCO",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Asagunla played football at East Central Community College as a quarterback"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Brady Ackerman",
+  "program_id": "ncaa-30197",
+  "current_title": "Quarterbacks",
+  "bio_url": "https://blazers.belhaven.edu/sports/football/roster/coaches/brady-ackerman/2251",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Belhaven University",
+    "level": "NCAA D-III",
+    "role": "Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "named the team's Quarterbacks Coach by Head Coach CJ Nightingale in the spring of 2024"
+   },
+   {
+    "org": "Belleview High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Belleview High School in Belleview, Florida where he served as the program's Head Coach since December of 2020"
+   },
+   {
+    "org": "Jackson State University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Analyst / Inside Receivers Coach / Wide Receivers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Ackerman spent three years on the staff at Jackson State (DI)"
+   },
+   {
+    "org": "Jacksonville State University",
+    "level": "NCAA D-I FBS",
+    "role": "Coaching staff",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Ackerman has spent time on the coaching staff's at Jacksonville State (D1)"
+   },
+   {
+    "org": "Valdosta State University",
+    "level": "NCAA D-II",
+    "role": "Coaching staff",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Valdosta State (D2) with the latter seeing him spend time under legendary coach Mike Leach"
+   },
+   {
+    "org": "University of Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Running Back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Ackerman played at the collegiate level at the University of Florida (D1) where he was a running back"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ty Nix",
+  "program_id": "ncaa-30197",
+  "current_title": "Defensive Line",
+  "bio_url": "https://blazers.belhaven.edu/sports/football/roster/coaches/ty-nix/2258",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Middle Tennessee State University",
+  "stints": [
+   {
+    "org": "Belhaven University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "named Defensive Line Coach by Head Coach CJ Nightingale ahead of the 2024 season"
+   },
+   {
+    "org": "Millsaps College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Nix joined Belhaven from Millsaps College where he was the Defensive Line Coach for the 2023 season"
+   },
+   {
+    "org": "Coastal Carolina University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Analyst",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Nix was a Defensive Analyst at Division I Coastal Carolina for two seasons"
+   },
+   {
+    "org": "East Carolina University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Prior to Coastal Carolina, he spent time at East Carolina as a graduate assistant."
+   },
+   {
+    "org": "Middle Tennessee State University",
+    "level": "NCAA D-I FBS",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2020,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Nix is a graduate of Middle Tennessee State where was a three-year letter-winner and 2020 team captain"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Bradley Foley",
+  "program_id": "ncaa-30197",
+  "current_title": "Camp Coordinator / Running Backs",
+  "bio_url": "https://blazers.belhaven.edu/sports/football/roster/coaches/bradley-foley/2253",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Belhaven University",
+  "stints": [
+   {
+    "org": "Belhaven University",
+    "level": "NCAA D-III",
+    "role": "Running Backs / Camp Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "The 2023 season was a strong one for Foley's running backs room"
+   },
+   {
+    "org": "Belhaven University",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2022, Foley coached the Blazers' receiving corp"
+   },
+   {
+    "org": "Belhaven University",
+    "level": "NCAA D-III",
+    "role": "Running Back",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2021,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Foley played five seasons for the Blazers where he established himself as one of the most prolific running backs"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Zayvioun Stephens",
+  "program_id": "ncaa-30197",
+  "current_title": "Film Coordinator / Assistant Defensive Line",
+  "bio_url": "https://blazers.belhaven.edu/sports/football/roster/coaches/zayvioun-stephens/2260",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Belhaven University",
+    "level": "NCAA D-III",
+    "role": "Film Coordinator / Assistant Defensive Line (joined as Graduate Assistant - Offensive Line)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joining ahead of the 2024 campaign as a Graduate Assistant Coach with the Offensive Line"
+   },
+   {
+    "org": "Belhaven University",
+    "level": "NCAA D-III",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2023,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Stephens spent five seasons with the Blazers where he played as part of a deep offensive line group"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jay'Den Jones",
+  "program_id": "ncaa-30197",
+  "current_title": "Graduate Assistant - Linebackers",
+  "bio_url": "https://blazers.belhaven.edu/sports/football/roster/coaches/jay-den-jones/2255",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Belhaven University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant - Linebackers",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Jay'Den Jones is heading into his second season as a part of the Belhaven Football staff"
+   },
+   {
+    "org": "Belhaven University",
+    "level": "NCAA D-III",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Jones was a four-year player for the Blazers where he made an impact on defense as a linebacker"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Phazion Locke",
+  "program_id": "ncaa-30197",
+  "current_title": "Graduate Assistant - Cornerbacks",
+  "bio_url": "https://blazers.belhaven.edu/sports/football/roster/coaches/phazion-locke/2257",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Belhaven University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant - Cornerbacks",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "enters his second season with the Belhaven Football staff as a Graduate Assistant focusing on cornerbacks"
+   },
+   {
+    "org": "Belhaven University",
+    "level": "NCAA D-III",
+    "role": "Cornerback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Locke played for five seasons for the Blazers where he was a shutdown corner playing in 45 games"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jaheim Burkett",
+  "program_id": "ncaa-30197",
+  "current_title": "Graduate Assistant - Defensive Line",
+  "bio_url": "https://blazers.belhaven.edu/sports/football/roster/coaches/jaheim-burkett/2274",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Belhaven University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant - Defensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Graduate Assistant - Defensive Line"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Riley Richards",
+  "program_id": "ncaa-30197",
+  "current_title": "Graduate Assistant - Tight Ends / Strength & Conditioning",
+  "bio_url": "https://blazers.belhaven.edu/sports/football/roster/coaches/riley-richards/2275",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Belhaven University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant - Tight Ends / Strength & Conditioning",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Graduate Assistant - Tight Ends / Strength & Conditioning"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Brock Morris",
+  "program_id": "ncaa-30197",
+  "current_title": "Offensive Analyst",
+  "bio_url": "https://blazers.belhaven.edu/sports/football/roster/coaches/brock-morris/2276",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Belhaven University",
+    "level": "NCAA D-III",
+    "role": "Offensive Analyst",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Offensive Analyst"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

@@ -1,0 +1,393 @@
+[
+ {
+  "name": "Luke Bakanowsky",
+  "program_id": "ncaa-30219",
+  "current_title": "Head Coach",
+  "bio_url": "https://deanbulldogs.com/sports/football/roster/coaches/luke-bakanowsky/555",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Merrimack College",
+  "stints": [
+   {
+    "org": "Dean College",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "enters his first season as Head Coach of Dean's football program."
+   },
+   {
+    "org": "New England College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "New England College, where he served as the team\u2019s Offensive Coordinator in 2024"
+   },
+   {
+    "org": "Endicott College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent one season as offensive coordinator with the Endicott football program in 2022-23"
+   },
+   {
+    "org": "Merrimack College",
+    "level": "NCAA D-I FCS",
+    "role": "Quarterbacks Coach / Passing Game Coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "before being promoted to quarterback coach/passing game coordinator in March of 2020"
+   },
+   {
+    "org": "Merrimack College",
+    "level": "NCAA D-I FCS",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Merrimack College (NCAA Division I FCS) where he served as its Wide Receivers Coach from July 2018"
+   },
+   {
+    "org": "Merrimack College",
+    "level": "NCAA D-I FCS",
+    "role": "Quarterback (four-year scholarship player)",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2014,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "from Merrimack in May of 2015, where he was a four-year scholarship QB for the Warriors"
+   },
+   {
+    "org": "Nichols College",
+    "level": "NCAA D-III",
+    "role": "Quarterbacks Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "served as the quarterbacks coach at Nichols College for a little over a year"
+   },
+   {
+    "org": "Nichols College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks Coach / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "promotion to Offensive Coordinator/Quarterbacks Coach/Recruiting Coordinator for his final two years with the program"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Dan McKenna",
+  "program_id": "ncaa-30219",
+  "current_title": "Special Teams Coordinator / Wide Receivers / Director of Football Operations",
+  "bio_url": "https://deanbulldogs.com/sports/football/roster/coaches/dan-mckenna/556",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Anna Maria College",
+  "stints": [
+   {
+    "org": "Dean College",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Wide Receivers / Director of Football Operations",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "enters his first season as Special Teams Coordinator with Dean Football. He was hired in the spring of 2024."
+   },
+   {
+    "org": "Assumption University",
+    "level": "NCAA D-II",
+    "role": "Safeties Coach / Kickers & Punters Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as the Safeties Coach and Kickers/Punters Coach at Assumption University in the 2022 season"
+   },
+   {
+    "org": "Hiram College",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Defensive Backs Coach / Academic Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "served as the Special Teams Coordinator, Defensive Backs Coach, and Academic Coordinator at Hiram College"
+   },
+   {
+    "org": "Methodist University",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Director of Football Operations",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "served as the Special Teams Coordinator at Methodist University, while taking on the role of the Director of Football Operations"
+   },
+   {
+    "org": "Anna Maria College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he spent four years coaching at his alma mater, Anna Maria College"
+   },
+   {
+    "org": "Anna Maria College",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Prior to coaching, McKenna played for Anna Maria"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Antonio Young",
+  "program_id": "ncaa-30219",
+  "current_title": "Defensive Coordinator / Head Women's Flag Football Coach",
+  "bio_url": "https://deanbulldogs.com/sports/football/roster/coaches/antonio-young/562",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Becker College",
+  "stints": [
+   {
+    "org": "Dean College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "entering his first season as Defensive Coordinator for the Football program. He was hired in the summer of 2026."
+   },
+   {
+    "org": "Dean College",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "women's flag football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "enters his first season as Head Coach of the Women's Flag Football program."
+   },
+   {
+    "org": "Amherst College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Wide Receivers / Returners",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2025, he coached the Mammoths' wide receivers and returners"
+   },
+   {
+    "org": "Amherst College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Defensive Backs",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Young worked with Amherst's defensive backs in 2024"
+   },
+   {
+    "org": "Unnamed organization",
+    "level": "unknown",
+    "role": "Recruiting Analyst / Defensive Line Assistant",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent the spring and summer of 2024 as a Recruiting Analyst and Defensive Line assistant at a Virginia HBCU"
+   },
+   {
+    "org": "Nichols College",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs / Defensive Pass Game Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Young coached defensive backs and served as Defensive Pass Game Coordinator at Nichols College during the 2023 season."
+   },
+   {
+    "org": "Abby Kelley Foster Charter Public School",
+    "level": "high school",
+    "role": "Recruiting Coordinator / Interim Defensive Coordinator / Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Young served as Recruiting Coordinator, Interim Defensive Coordinator, and Defensive Coordinator at Abby Kelley Foster Charter Public School"
+   },
+   {
+    "org": "Becker College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "before becoming Defensive Line Coach in 2016"
+   },
+   {
+    "org": "Becker College",
+    "level": "NCAA D-III",
+    "role": "Volunteer Quality Control Assistant",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "his alma mater, Becker College, where he served as a volunteer quality control assistant in 2015"
+   },
+   {
+    "org": "Becker College",
+    "level": "NCAA D-III",
+    "role": "Player (team captain)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "As a player, Young was a four-year contributor and team captain at Becker"
+   },
+   {
+    "org": "New England Bobcats",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "continuing his professional career with the New England Bobcats and New England Calvary"
+   },
+   {
+    "org": "New England Calvary",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "later named Co-Defensive MVP of the New England Arena League while helping the Calvary win a league championship"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Christian Donalson",
+  "program_id": "ncaa-30219",
+  "current_title": "Assistant Coach / Defensive Line",
+  "bio_url": "https://deanbulldogs.com/sports/football/roster/coaches/christian-donalson/578",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Dean College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Defensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach | Defensive Line"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Fontabian Donalson Jr.",
+  "program_id": "ncaa-30219",
+  "current_title": "Assistant Coach / Defensive Backs",
+  "bio_url": "https://deanbulldogs.com/sports/football/roster/coaches/fontabian-donalson-jr-/579",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Dean College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Defensive Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach | Defensive Backs"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Brett Angel",
+  "program_id": "ncaa-30219",
+  "current_title": "Assistant Coach / Offensive Line",
+  "bio_url": "https://deanbulldogs.com/sports/football/roster/coaches/brett-angel/580",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Dean College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Offensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach | Offensive Line"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

@@ -1,0 +1,648 @@
+[
+ {
+  "name": "Edwyn Edwards",
+  "program_id": "ncaa-787",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://www.wpupioneers.com/sports/football/roster/coaches/edwyn-edwards/1414",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "King's College (Pa.)",
+  "stints": [
+   {
+    "org": "William Paterson University of New Jersey",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Edwyn Edwards has been tabbed to assume leadership of the William Paterson football program as its new head coach."
+   },
+   {
+    "org": "The College of New Jersey",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Defensive Line, Defensive Backs, Linebackers, Co-Academic Coordinator",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "During six seasons at TCNJ (2019, 2021-25), Edwards coached 29 all-NJAC selections"
+   },
+   {
+    "org": "King's College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Recruiting Coordinator / Secondary",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Edwards was the recruiting coordinator and secondary coach at his alma mater, King\u2019s (Pa.) College (2017-19)"
+   },
+   {
+    "org": "Salve Regina University",
+    "level": "NCAA D-III",
+    "role": "Running Backs / Tight Ends",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "as the running backs and tight ends coach at Salve Regina (2016-17)"
+   },
+   {
+    "org": "Anna Maria College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Secondary",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He started his coaching career as the defensive coordinator and secondary coach at Anna Maria (2012-14)."
+   },
+   {
+    "org": "College of the Holy Cross",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "after stints at King\u2019s College, Salve Regina University, Anna Maria College, and The College of the Holy Cross"
+   },
+   {
+    "org": "King's College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Safety (two-year starter, team captain)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Edwards was a two-year starting safety and a team captain at King\u2019s"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jeff Braxton",
+  "program_id": "ncaa-787",
+  "current_title": "Assistant Football Coach",
+  "bio_url": "https://www.wpupioneers.com/sports/football/roster/coaches/jeff-braxton/1415",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Salisbury State College",
+  "stints": [
+   {
+    "org": "William Paterson University of New Jersey",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jeff Braxton joined the William Paterson staff as an assistant coach in June of 2026."
+   },
+   {
+    "org": "First State Military Academy",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "First State Military Academy in Clayton, Del., where he was the head football coach from 2024-25"
+   },
+   {
+    "org": "Delaware State University",
+    "level": "NCAA D-I FCS",
+    "role": "Running Backs / Tight Ends, then Offensive Line / recruiting and professional football outreach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Braxton spent five seasons (2018-22) at Delaware State University."
+   },
+   {
+    "org": "Wesley College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (offensive line)",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "from 2015-17, serving as an assistant coach at former Division III powerhouse, Wesley College"
+   },
+   {
+    "org": "Delaware State University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Line / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as the defensive line coach and recruiting coordinator from 2011-14"
+   },
+   {
+    "org": "Cheyney University of Pennsylvania",
+    "level": "NCAA D-II",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2008-10, Braxton gained head coaching experience as he sat at the helm of the Cheyney University"
+   },
+   {
+    "org": "Delaware State University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Line / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "after spending the 2006 and 2007 campaigns as the offensive line coach and recruiting coordinator at Delaware State"
+   },
+   {
+    "org": "Tennessee State University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He spent the 2005 season at Tennessee State University as the offensive coordinator and quarterbacks coach"
+   },
+   {
+    "org": "Towson University",
+    "level": "NCAA D-I FCS",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "following a one-year stint as the wide receivers coach at Towson University"
+   },
+   {
+    "org": "Delaware State University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Coordinator / Offensive Line",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "made his second stop at Delaware State from 2000-02, this time as the offensive coordinator and offensive line coach"
+   },
+   {
+    "org": "Delaware State University",
+    "level": "NCAA D-I FCS",
+    "role": "Linebackers / Offensive Line",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1996,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He served as the linebackers and offensive line coach at Delaware State from 1995-96."
+   },
+   {
+    "org": "Morehouse College",
+    "level": "NCAA D-II",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1994,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "coached the offensive line for one season at Cheyney (1992) and Morehouse College (1994)"
+   },
+   {
+    "org": "Wesley College",
+    "level": "NCAA D-III",
+    "role": "Linebackers",
+    "sport": "football",
+    "start_year": 1993,
+    "end_year": 1993,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He additionally oversaw the linebackers at Wesley during the 1993 campaign"
+   },
+   {
+    "org": "Cheyney University of Pennsylvania",
+    "level": "NCAA D-II",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 1992,
+    "end_year": 1992,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "coached the offensive line for one season at Cheyney (1992) and Morehouse College (1994)"
+   },
+   {
+    "org": "Fordham University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant (various roles)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Braxton also spent one season at Fordham, one at Towson, and one at Hofstra University in various coaching roles."
+   },
+   {
+    "org": "Towson University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant (various roles)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Braxton also spent one season at Fordham, one at Towson, and one at Hofstra University in various coaching roles."
+   },
+   {
+    "org": "Hofstra University",
+    "level": "NCAA D-I",
+    "role": "Assistant (various roles)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Braxton also spent one season at Fordham, one at Towson, and one at Hofstra University in various coaching roles."
+   },
+   {
+    "org": "Salisbury State College",
+    "level": "NCAA D-III",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 1986,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Braxton lettered as an offensive lineman at Salisbury State College."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jeff Koutsantanou",
+  "program_id": "ncaa-787",
+  "current_title": "Assistant Football Coach",
+  "bio_url": "https://www.wpupioneers.com/sports/football/roster/coaches/jeff-koutsantanou/1416",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "St. John's University",
+  "stints": [
+   {
+    "org": "William Paterson University of New Jersey",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the William Paterson football staff as an assistant coach in June of 2026."
+   },
+   {
+    "org": "Bay Shore High School",
+    "level": "high school",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "most recently serving as the defensive coordinator at Bay Shore High School in New York for the past three years"
+   },
+   {
+    "org": "Nassau Community College",
+    "level": "NJCAA/JUCO",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he was the defensive coordinator at Nassau Community College from 2019-22"
+   },
+   {
+    "org": "U.S. Merchant Marine Academy",
+    "level": "NCAA D-III",
+    "role": "Linebackers",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Koutsantanou spent six years as the linebackers coach at the U.S. Merchant Marine Academy."
+   },
+   {
+    "org": "Port Jefferson High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "before being elevated to head coach for the 2011 and 2012 seasons."
+   },
+   {
+    "org": "Port Jefferson High School",
+    "level": "high school",
+    "role": "Defensive Coordinator / Offensive Line",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as the defensive coordinator and offensive line coach from 2003-10"
+   },
+   {
+    "org": "Stony Brook University",
+    "level": "NCAA D-I FCS",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spending the 2001 and 2002 campaigns overseeing the running backs at Stony Brook University"
+   },
+   {
+    "org": "Long Island University",
+    "level": "NCAA D-I FCS",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the 1997 season as the wide receivers coach at LIU Post."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Amari Folk",
+  "program_id": "ncaa-787",
+  "current_title": "Assistant Football Coach",
+  "bio_url": "https://www.wpupioneers.com/sports/football/roster/coaches/amari-folk/1417",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Michigan State University",
+  "stints": [
+   {
+    "org": "William Paterson University of New Jersey",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Director of Operations",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Amari Folk joined the William Paterson football staff as an assistant coach while also serving as the director of operations"
+   },
+   {
+    "org": "East Lansing High School",
+    "level": "high school",
+    "role": "Game scouting / game plans",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he spent time with East Lansing High School, providing game scouting and game plans for the football program."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Steve Brown",
+  "program_id": "ncaa-787",
+  "current_title": "Assistant Football Coach",
+  "bio_url": "https://www.wpupioneers.com/sports/football/roster/coaches/steve-brown/1426",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "William Paterson University",
+  "stints": [
+   {
+    "org": "William Paterson University of New Jersey",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "rejoined the William Paterson football staff in 2026 as an assistant coach."
+   },
+   {
+    "org": "William Paterson University of New Jersey",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Previously an assistant coach for the 1988-2004, 2006 and 2015-18 teams"
+   },
+   {
+    "org": "William Paterson University of New Jersey",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Previously an assistant coach for the 1988-2004, 2006 and 2015-18 teams"
+   },
+   {
+    "org": "William Paterson University of New Jersey",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 1988,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Previously an assistant coach for the 1988-2004, 2006 and 2015-18 teams"
+   },
+   {
+    "org": "New York Giants",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 1977,
+    "end_year": 1979,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "as well as the NFL\u2019s New York Giants (1977-79)"
+   },
+   {
+    "org": "New York franchise, World Football League",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 1974,
+    "end_year": 1977,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Brown competed for the New York franchise of the World Football League (1974-77)"
+   },
+   {
+    "org": "William Paterson University of New Jersey",
+    "level": "NCAA D-III",
+    "role": "Defensive player (school sack records)",
+    "sport": "football",
+    "start_year": 1972,
+    "end_year": 1973,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Brown recorded 57 career sacks (1972-73) at WP, including 30 during the 1972 season"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ryan Gill",
+  "program_id": "ncaa-787",
+  "current_title": "Assistant Football Coach",
+  "bio_url": "https://www.wpupioneers.com/sports/football/roster/coaches/ryan-gill/1419",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "The College of New Jersey",
+  "stints": [
+   {
+    "org": "William Paterson University of New Jersey",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ryan Gill joined the William Paterson football staff as an assistant coach in August of 2026."
+   },
+   {
+    "org": "The College of New Jersey",
+    "level": "NCAA D-III",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2025,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He comes to WP after a four-year playing career (2022-25) at The College of New Jersey"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Keshaun Henry",
+  "program_id": "ncaa-787",
+  "current_title": "Assistant Football Coach",
+  "bio_url": "https://www.wpupioneers.com/sports/football/roster/coaches/keshaun-henry/1418",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Wesley College",
+  "stints": [
+   {
+    "org": "William Paterson University of New Jersey",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Former Pioneer Keshaun Henry returned to William Paterson in 2023, joining the football staff as an assistant coach."
+   },
+   {
+    "org": "William Paterson University of New Jersey",
+    "level": "NCAA D-III",
+    "role": "Player (defense)",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Henry played one season for the Pioneers in 2021, compiling 22 tackles (18 solo)"
+   },
+   {
+    "org": "Wesley College",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2020,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "At Wesley, he was a member of the All-New Jersey Athletic Conference (NJAC) Team in 2020"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Lance Marquez",
+  "program_id": "ncaa-787",
+  "current_title": "Assistant Football Coach",
+  "bio_url": "https://www.wpupioneers.com/sports/football/roster/coaches/lance-marquez/1420",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "American Public University",
+  "stints": [
+   {
+    "org": "William Paterson University of New Jersey",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Lance Marquez joined the William Paterson football staff as an assistant coach in August of 2024."
+   },
+   {
+    "org": "Lincoln High School",
+    "level": "high school",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he was the offensive coordinator at Lincoln High School in Jersey City, N.J., from 2014-23."
+   },
+   {
+    "org": "Sussex County Community College",
+    "level": "NJCAA/JUCO",
+    "role": "Pass Game Coordinator / Running Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "serving as the pass game coordinator and running backs coach at Sussex County Community College"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

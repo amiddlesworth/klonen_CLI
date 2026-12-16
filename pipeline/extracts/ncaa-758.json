@@ -1,0 +1,405 @@
+[
+ {
+  "name": "Tanner Jacobson",
+  "program_id": "ncaa-758",
+  "current_title": "Associate Head Coach / Special Teams Coordinator / Linebackers",
+  "bio_url": "https://weberstatesports.com:443/sports/football/roster/coaches/tanner-jacobson/1210",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Brigham Young University",
+  "stints": [
+   {
+    "org": "Texas Tech University",
+    "level": "NCAA D-I FBS",
+    "role": "player",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "began his college playing career at Texas Tech in 2013"
+   },
+   {
+    "org": "Brigham Young University",
+    "level": "NCAA D-I FBS",
+    "role": "player (defensive back)",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2018,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He then played three seasons at BYU from 2016 to 2018"
+   },
+   {
+    "org": "Brigham Young University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He also spent two years as a defensive assistant at BYU."
+   },
+   {
+    "org": "Snow College",
+    "level": "NJCAA/JUCO",
+    "role": "Special Teams Coordinator / defensive backs",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Jacobson served as an assistant coach at Snow College for two seasons"
+   },
+   {
+    "org": "Tyler Junior College",
+    "level": "NJCAA/JUCO",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spending the last four seasons as the head coach at Tyler Junior College"
+   },
+   {
+    "org": "Weber State University",
+    "level": "NCAA D-I FCS",
+    "role": "Associate Head Coach / Special Teams Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "named the Associate Head Coach for Weber State football in January 2026"
+   }
+  ],
+  "notes": "Tyler years derived from 'last four seasons' ending 2025; Snow years derived assuming immediately preceding Tyler. BYU defensive assistant years not given. Program header says D-III but Weber State is FCS."
+ },
+ {
+  "name": "Gavin Fowler",
+  "program_id": "ncaa-758",
+  "current_title": "Defensive Coordinator / Safeties",
+  "bio_url": "https://weberstatesports.com:443/sports/football/roster/coaches/gavin-fowler/1212",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Brigham Young University",
+  "stints": [
+   {
+    "org": "Davis High School",
+    "level": "high school",
+    "role": "starting quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2009,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He led the Darts to the state championship game in 2009"
+   },
+   {
+    "org": "Brigham Young University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive back",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2018,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Fowler played defensive back at BYU from 2011-18"
+   },
+   {
+    "org": "Brigham Young University",
+    "level": "NCAA D-I FBS",
+    "role": "graduate assistant",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was a graduate assistant from 2019-21"
+   },
+   {
+    "org": "Brigham Young University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive analyst and safeties coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Fowler was also a defensive analyst and safeties coach with the Cougars from 2022-24"
+   },
+   {
+    "org": "Brigham Young University",
+    "level": "NCAA D-I FBS",
+    "role": "assistant safeties coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2025, he was the assistant safeties coach at BYU"
+   },
+   {
+    "org": "Weber State University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Coordinator / Safeties",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Fowler was hired by new head coach Eric Kjar in January 2026"
+   }
+  ],
+  "notes": "Played QB at Davis HS for three seasons; only 2009 given."
+ },
+ {
+  "name": "BJ Cavender",
+  "program_id": "ncaa-758",
+  "current_title": "Assistant Coach / Tight Ends",
+  "bio_url": "https://weberstatesports.com:443/sports/football/roster/coaches/bj-cavender/1232",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Weber State University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach / Tight Ends",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Coach / Tight Ends"
+   }
+  ],
+  "notes": "Bio says 'No information available.'"
+ },
+ {
+  "name": "Kam Garrett",
+  "program_id": "ncaa-758",
+  "current_title": "Assistant Coach / Cornerbacks",
+  "bio_url": "https://weberstatesports.com:443/sports/football/roster/coaches/kam-garrett/1218",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Brigham Young University",
+  "stints": [
+   {
+    "org": "Weber State University",
+    "level": "NCAA D-I FCS",
+    "role": "player",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He played four seasons at Weber State from 2019-22"
+   },
+   {
+    "org": "Brigham Young University",
+    "level": "NCAA D-I FBS",
+    "role": "player",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He transferred to BYU for his senior season in 2023"
+   },
+   {
+    "org": "Idaho State University",
+    "level": "NCAA D-I FCS",
+    "role": "graduate assistant coach and assistant cornerback coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spending the 2025 season as a graduate assistant coach and assistant cornerback coach at Idaho State"
+   },
+   {
+    "org": "Weber State University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach / Cornerbacks",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Garrett joined the WSU staff and coach Eric Kjar in January 2026"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "Zach Larson",
+  "program_id": "ncaa-758",
+  "current_title": "Assistant Coach / Quarterbacks / Pass Game Coordinator",
+  "bio_url": "https://weberstatesports.com:443/sports/football/roster/coaches/zach-larson/1204",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Snow College",
+    "level": "NJCAA/JUCO",
+    "role": "quarterback",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He played quarterback at Snow College in 2016"
+   },
+   {
+    "org": "Utah State University",
+    "level": "NCAA D-I FBS",
+    "role": "walk-on player",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "was a walk-on at Utah State in 2017"
+   },
+   {
+    "org": "Utah State University",
+    "level": "NCAA D-I FBS",
+    "role": "student assistant coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He began his coaching career at Utah State in 2018 where he served as a student assistant coach"
+   },
+   {
+    "org": "Weber State University",
+    "level": "NCAA D-I FCS",
+    "role": "volunteer assistant coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He began his career at Weber State in 2020 as a volunteer assistant coach"
+   },
+   {
+    "org": "Weber State University",
+    "level": "NCAA D-I FCS",
+    "role": "graduate assistant coach (offense)",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Larson has spent three seasons (2020-22) as a graduate assistant coach"
+   },
+   {
+    "org": "Weber State University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach / Quarterbacks / Pass Game Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Larson was named an assistant coach and the WSU quarterbacks coach in February 2023"
+   }
+  ],
+  "notes": "Bio is internally inconsistent: GA 2020-22 vs volunteer in 2020 and GA from 2021. Pursued M.Ed. at WSU; no degree institution stated. Father's coaching career excluded."
+ },
+ {
+  "name": "Tana Vea",
+  "program_id": "ncaa-758",
+  "current_title": "Assistant Coach / Running Backs / Recruiting Coordinator",
+  "bio_url": "https://weberstatesports.com:443/sports/football/roster/coaches/tana-vea/1213",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Weber State University",
+  "stints": [
+   {
+    "org": "Juan Diego High School",
+    "level": "high school",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Vea played high school football at Juan Diego High School in Salt Lake City"
+   },
+   {
+    "org": "Juan Diego High School",
+    "level": "high school",
+    "role": "assistant coach (offensive coordinator, running backs coach)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "where he spent six years as an assistant coach, including roles as offensive coordinator"
+   },
+   {
+    "org": "Weber State University",
+    "level": "NCAA D-I FCS",
+    "role": "student assistant and Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "student assistant and Recruiting Coordinator, from the spring 2021 season through the 2023 season"
+   },
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Vea spent the 2024 and 2025 seasons as the Recruiting Coordinator at San Diego State"
+   },
+   {
+    "org": "Weber State University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach / Running Backs / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Vea was hired by Eric Kjar in January 2026"
+   }
+  ],
+  "notes": "Spring 2021 season was the COVID-delayed 2020 fall season, so start_year 2020 (years_explicit false)."
+ },
+ {
+  "name": "Peyton Beck",
+  "program_id": "ncaa-758",
+  "current_title": "Graduate Assistant / Offense",
+  "bio_url": "https://weberstatesports.com:443/sports/football/roster/coaches/peyton-beck/1231",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Weber State University",
+    "level": "NCAA D-I FCS",
+    "role": "Graduate Assistant / Offense",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Graduate Assistant / Offense"
+   }
+  ],
+  "notes": "Bio says 'No information available.'"
+ }
+]

@@ -1,0 +1,763 @@
+[
+ {
+  "name": "Matt Rahl",
+  "program_id": "ncaa-1320",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://gobluehose.com/sports/football/roster/coaches/matt-rahl/1290",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Missouri Southern State University",
+  "stints": [
+   {
+    "org": "Presbyterian College",
+    "level": "NCAA D-I FCS",
+    "role": "Head Football Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "appointed the 18 th head football coach in Presbyterian history on December 29, 2025"
+   },
+   {
+    "org": "Presbyterian College",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Line Coach / Run Game Coordinator / Offensive Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "has served as PC's offensive line coach, run game coordinator, and offensive recruiting coordinator for the past two seasons"
+   },
+   {
+    "org": "Missouri Southern State University",
+    "level": "NCAA D-II",
+    "role": "Associate Head Coach / Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Missouri Southern State (2020-23)"
+   },
+   {
+    "org": "University of Texas at El Paso",
+    "level": "NCAA D-I FBS",
+    "role": "Recruiting Coordinator / Offensive Quality Control",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "becoming the Recruiting Coordinator and later Offensive Quality Control at the University of Texas at El Paso"
+   },
+   {
+    "org": "McKendree University",
+    "level": "NCAA D-II",
+    "role": "Offensive Coordinator / Offensive Line Coach / Associate Head Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "McKendree (2014-17)"
+   },
+   {
+    "org": "University of Wyoming",
+    "level": "NCAA D-I FBS",
+    "role": "Recruiting Coordinator / Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Wyoming (2009-13)"
+   },
+   {
+    "org": "University of Missouri",
+    "level": "NCAA D-I FBS",
+    "role": "staff (role not stated; bio truncated)",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Missouri (2007-08)"
+   }
+  ],
+  "notes": "Header lists Presbyterian as NCAA Division III, but bios place it in FCS/Division I (Pioneer Football League); level set to NCAA D-I FCS. Hired as head coach Dec 29, 2025; first season taken as 2026. Missouri role truncated in bio (Howard's bio says Rahl was a GA there)."
+ },
+ {
+  "name": "Mike Babcock",
+  "program_id": "ncaa-1320",
+  "current_title": "Associate Head Coach / Offensive Coordinator / Quarterbacks Coach",
+  "bio_url": "https://gobluehose.com/sports/football/roster/coaches/mike-babcock/1291",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "UCLA",
+  "stints": [
+   {
+    "org": "Presbyterian College",
+    "level": "NCAA D-I FCS",
+    "role": "Associate Head Coach / Offensive Coordinator / Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "hired as Offensive Coordinator of the Blue Hose football team on January 14, 2026"
+   },
+   {
+    "org": "University of Texas Permian Basin",
+    "level": "NCAA D-II",
+    "role": "Assistant Head Coach / Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spending the 2025 season as the Assistant Head Coach and Offensive Line Coach at D-II UT Permian Basin"
+   },
+   {
+    "org": "UCLA",
+    "level": "NCAA D-I FBS",
+    "role": "Special Assistant to the Head Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as the Special Assistant to Head Coach DeShaun Foster at UCLA in 2024"
+   },
+   {
+    "org": "McKendree University",
+    "level": "NCAA D-II",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "McKendree (2013-23)"
+   },
+   {
+    "org": "Colorado State University Pueblo",
+    "level": "NCAA D-II",
+    "role": "Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "CSU Pueblo (2008-12)"
+   },
+   {
+    "org": "University of San Diego",
+    "level": "NCAA D-I FCS",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent the 2007 campaign in the Pioneer Football League as the Tight Ends Coach at the University of San Diego"
+   },
+   {
+    "org": "University of Colorado",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line / Tight Ends / Special Teams Coach",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "directed the offensive line, tight ends, and special teams units at the University of Colorado for two years"
+   },
+   {
+    "org": "UCLA",
+    "level": "NCAA D-I FBS",
+    "role": "Linebacker (player)",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Having played linebacker for UCLA in the late 90's"
+   },
+   {
+    "org": "UCLA",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant / Linebackers Coach / Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was a Graduate Assistant in 2000, transitioning to coach the linebackers in 2001 and 2002"
+   }
+  ],
+  "notes": "Header lists Presbyterian as NCAA Division III, but bios place it in FCS/Division I (Pioneer Football League); level set to NCAA D-I FCS. Bio text truncated in UCLA section; UCLA 1997-04 combined player/coach range from section header; player years approximate."
+ },
+ {
+  "name": "Michael Bruno",
+  "program_id": "ncaa-1320",
+  "current_title": "Defensive Coordinator",
+  "bio_url": "https://gobluehose.com/sports/football/roster/coaches/michael-bruno/1292",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Presbyterian College",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Head coach Matt Rahl announced the hire on January 14, 2026"
+   },
+   {
+    "org": "University of California, Berkeley",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Analyst / Inside Linebackers Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Return to Cal (2024-25)"
+   },
+   {
+    "org": "Minot State University",
+    "level": "NCAA D-II",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "becoming the Defensive Coordinator for a single season at Division II Minot State in North Dakota"
+   },
+   {
+    "org": "University of Nevada, Las Vegas",
+    "level": "NCAA D-I FBS",
+    "role": "Inside Linebackers Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "to direct the Inside Linebackers at UNLV in the 2022 campaign"
+   },
+   {
+    "org": "University of California, Berkeley",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Quality Control Assistant",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "First Stint at Cal (2018-21)"
+   },
+   {
+    "org": "University of Louisville",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Quality Control Assistant",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "at Louisville in the 2017 season as a Defensive Quality Control assistant"
+   },
+   {
+    "org": "Mississippi State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Graduate Assistant",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He served as a defensive Graduate Assistant under Head Coach Dan Mullen"
+   },
+   {
+    "org": "Dartmouth College",
+    "level": "NCAA D-I FCS",
+    "role": "Nickelbacks / Special Teams / Secondary Coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Dartmouth (2011-15)"
+   }
+  ],
+  "notes": "Header lists Presbyterian as NCAA Division III, but bios place it in FCS/Division I (Pioneer Football League); level set to NCAA D-I FCS. Bio truncated at end."
+ },
+ {
+  "name": "Marcus Price",
+  "program_id": "ncaa-1320",
+  "current_title": "Running Backs Coach",
+  "bio_url": "https://gobluehose.com/sports/football/roster/coaches/marcus-price/1301",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Presbyterian College",
+    "level": "NCAA D-I FCS",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Running Backs Coach"
+   }
+  ],
+  "notes": "Header lists Presbyterian as NCAA Division III, but bios place it in FCS/Division I (Pioneer Football League); level set to NCAA D-I FCS. No bio text; only current job from header."
+ },
+ {
+  "name": "Airese Currie",
+  "program_id": "ncaa-1320",
+  "current_title": "Wide Receivers Coach",
+  "bio_url": "https://gobluehose.com/sports/football/roster/coaches/airese-currie/1293",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Presbyterian College",
+    "level": "NCAA D-I FCS",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Wide Receivers Coach"
+   }
+  ],
+  "notes": "Header lists Presbyterian as NCAA Division III, but bios place it in FCS/Division I (Pioneer Football League); level set to NCAA D-I FCS. No bio text; only current job from header."
+ },
+ {
+  "name": "Cooper Eckardt",
+  "program_id": "ncaa-1320",
+  "current_title": "Tight Ends Coach / Recruiting Coordinator",
+  "bio_url": "https://gobluehose.com/sports/football/roster/coaches/cooper-eckardt/1294",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Presbyterian College",
+    "level": "NCAA D-I FCS",
+    "role": "Tight Ends Coach / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Tight Ends Coach / Recruiting Coordinator"
+   }
+  ],
+  "notes": "Header lists Presbyterian as NCAA Division III, but bios place it in FCS/Division I (Pioneer Football League); level set to NCAA D-I FCS. No bio text; only current job from header."
+ },
+ {
+  "name": "Zack Heeman",
+  "program_id": "ncaa-1320",
+  "current_title": "Offensive Line Coach",
+  "bio_url": "https://gobluehose.com/sports/football/roster/coaches/zack-heeman/1295",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Rutgers University",
+  "stints": [
+   {
+    "org": "Presbyterian College",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "hired as the Offensive Line Coach at Presbyterian on January 27, 2026"
+   },
+   {
+    "org": "University of Wisconsin",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Wisconsin (2024-25)"
+   },
+   {
+    "org": "Mount Olive High School (NJ)",
+    "level": "high school",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "the first four of which came at Mount Olive High School in Flanders, New Jersey"
+   },
+   {
+    "org": "West Windsor Plainsboro High School (NJ)",
+    "level": "high school",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "offensive line coach at West Windsor Plainsboro High School for the 2019 campaign"
+   },
+   {
+    "org": "Rutgers University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Lineman (player)",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2018,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Player at Rutgers (2014-18)"
+   }
+  ],
+  "notes": "Header lists Presbyterian as NCAA Division III, but bios place it in FCS/Division I (Pioneer Football League); level set to NCAA D-I FCS. Mount Olive years derived from five HS years 2019-23 with 2019 at West Windsor Plainsboro."
+ },
+ {
+  "name": "Juwan Moye",
+  "program_id": "ncaa-1320",
+  "current_title": "Defensive Line Coach",
+  "bio_url": "https://gobluehose.com/sports/football/roster/coaches/juwan-moye/1296",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Newberry College",
+  "stints": [
+   {
+    "org": "Presbyterian College",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "hired as the Blue Hose Defensive Line Coach on January 29, 2026"
+   },
+   {
+    "org": "Newberry College",
+    "level": "NCAA D-II",
+    "role": "Defensive Line / Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Coach at Newberry (2023-25)"
+   },
+   {
+    "org": "Newberry College",
+    "level": "NCAA D-II",
+    "role": "Defensive Lineman (player)",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Player at Newberry (2020-22)"
+   },
+   {
+    "org": "University of Virginia",
+    "level": "NCAA D-I FBS",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "In two years at UVA under Head Coach Bronco Mendenhall, he charted 21 tackles in 22 games"
+   },
+   {
+    "org": "James Madison University",
+    "level": "NCAA D-I FCS",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "spent time with James Madison as well"
+   }
+  ],
+  "notes": "Header lists Presbyterian as NCAA Division III, but bios place it in FCS/Division I (Pioneer Football League); level set to NCAA D-I FCS. UVA playing included 2017 season; exact years not given."
+ },
+ {
+  "name": "Chad Veccharella",
+  "program_id": "ncaa-1320",
+  "current_title": "Inside Linebackers Coach / Director of Football Operations",
+  "bio_url": "https://gobluehose.com/sports/football/roster/coaches/chad-veccharella/1297",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Presbyterian College",
+    "level": "NCAA D-I FCS",
+    "role": "Inside Linebackers Coach / Director of Football Operations",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Veccharella comes to PC after spending the past five seasons"
+   },
+   {
+    "org": "Keiser University",
+    "level": "NAIA",
+    "role": "Outside Linebackers Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2017 he started as the school's outside linebackers' coach"
+   },
+   {
+    "org": "Keiser University",
+    "level": "NAIA",
+    "role": "Cornerbacks / Special Teams Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He spent the 2018 season working with the corners and special teams"
+   },
+   {
+    "org": "Keiser University",
+    "level": "NAIA",
+    "role": "Linebackers / Special Teams Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Veccharella in 2019 began working with the linebackers while continuing to work with special teams"
+   },
+   {
+    "org": "Saint Joseph's College",
+    "level": "unknown",
+    "role": "Linebacker (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "he played in all 43 games as a linebacker at Saint Joseph's College"
+   }
+  ],
+  "notes": "Header lists Presbyterian as NCAA Division III, but bios place it in FCS/Division I (Pioneer Football League); level set to NCAA D-I FCS. PC start year not stated. Keiser end year 2021 from 'past five seasons' starting 2017."
+ },
+ {
+  "name": "Tucker Queen",
+  "program_id": "ncaa-1320",
+  "current_title": "Outside Linebackers Coach",
+  "bio_url": "https://gobluehose.com/sports/football/roster/coaches/tucker-queen/1298",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Presbyterian College",
+    "level": "NCAA D-I FCS",
+    "role": "Outside Linebackers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Outside Linebackers Coach"
+   }
+  ],
+  "notes": "Header lists Presbyterian as NCAA Division III, but bios place it in FCS/Division I (Pioneer Football League); level set to NCAA D-I FCS. No bio text; only current job from header."
+ },
+ {
+  "name": "Del Howard",
+  "program_id": "ncaa-1320",
+  "current_title": "Defensive Backs / Special Teams Coach",
+  "bio_url": "https://gobluehose.com/sports/football/roster/coaches/del-howard/1299",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Missouri",
+  "stints": [
+   {
+    "org": "Presbyterian College",
+    "level": "NCAA D-I FCS",
+    "role": "Safeties / Special Teams Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "announced as the Safeties / Special Teams coach for the Blue Hose on January 16, 2026"
+   },
+   {
+    "org": "Angelo State University",
+    "level": "NCAA D-II",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Angelo State (2024-25)"
+   },
+   {
+    "org": "Coffeyville Community College",
+    "level": "NJCAA/JUCO",
+    "role": "Defensive Backs Coach / Co-Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he charted five seasons at Coffeyville Community College in Kansas"
+   },
+   {
+    "org": "Abilene Christian University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "in 2018 as the assistant defensive backs coach at Abilene Christian"
+   },
+   {
+    "org": "Lyon College",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach / Associate Head Coach / Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "promoted to Associate Head Coach and Defensive Coordinator for the 2016 and 2017 seasons"
+   },
+   {
+    "org": "OD Prep (Oklahoma City)",
+    "level": "other",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent the 2014 season as the Defensive Coordinator at OD Prep in Oklahoma City"
+   },
+   {
+    "org": "University of Wisconsin-Stout",
+    "level": "NCAA D-III",
+    "role": "Cornerbacks Coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "coached cornerbacks at another D-III institution, the University of Wisconsin-Stout, in 2013"
+   },
+   {
+    "org": "University of Memphis",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Line Assistant",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "a member of Justin Fuente's inaugural staff at the University of Memphis in 2012"
+   },
+   {
+    "org": "University of Missouri",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Graduate Assistant",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as a defensive Graduate Assistant under notable head coach Gary Pinkel in 2010 and 2011"
+   },
+   {
+    "org": "University of Missouri",
+    "level": "NCAA D-I FBS",
+    "role": "player (defensive back)",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2009,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "both picks came during his freshman season in 2006"
+   }
+  ],
+  "notes": "Header lists Presbyterian as NCAA Division III, but bios place it in FCS/Division I (Pioneer Football League); level set to NCAA D-I FCS. Coffeyville years derived from section header 2018-23 minus ACU 2018; Lyon start derived (OD Prep 2014). Missouri playing end year derived."
+ },
+ {
+  "name": "Warner Bush",
+  "program_id": "ncaa-1320",
+  "current_title": "Offensive Analyst",
+  "bio_url": "https://gobluehose.com/sports/football/roster/coaches/warner-bush/1300",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Presbyterian College",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Analyst",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Offensive Analyst"
+   }
+  ],
+  "notes": "Header lists Presbyterian as NCAA Division III, but bios place it in FCS/Division I (Pioneer Football League); level set to NCAA D-I FCS. No bio text; only current job from header."
+ },
+ {
+  "name": "Zach Switzer",
+  "program_id": "ncaa-1320",
+  "current_title": "Defensive Analyst",
+  "bio_url": "https://gobluehose.com/sports/football/roster/coaches/zach-switzer/1310",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Presbyterian College",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Analyst",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Analyst"
+   }
+  ],
+  "notes": "Header lists Presbyterian as NCAA Division III, but bios place it in FCS/Division I (Pioneer Football League); level set to NCAA D-I FCS. No bio text; only current job from header."
+ }
+]

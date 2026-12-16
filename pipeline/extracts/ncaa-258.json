@@ -1,0 +1,683 @@
+[
+ {
+  "name": "Michael Green",
+  "program_id": "ncaa-258",
+  "current_title": "Head Coach",
+  "bio_url": "https://gettysburgsports.com/sports/football/roster/coaches/michael-green/3159",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Hobart College",
+  "stints": [
+   {
+    "org": "Gettysburg College",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Named head coach on Jan. 12, 2026 (1st season)"
+   },
+   {
+    "org": "Hobart and William Smith Colleges",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive Coordinator for Statesmen from 2021-25"
+   },
+   {
+    "org": "Hobart and William Smith Colleges",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Green was promoted to full time in March of 2015, spending the next six seasons as Hobart\u2019s offensive line coach"
+   },
+   {
+    "org": "Hobart and William Smith Colleges",
+    "level": "NCAA D-III",
+    "role": "Part-time Assistant Coach (offensive line)",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In his first season on the sideline in 2014, Green helped coach two All-Americans on the offensive line"
+   },
+   {
+    "org": "Hobart and William Smith Colleges",
+    "level": "NCAA D-III",
+    "role": "Center / Offensive Lineman",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2013,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "His Hobart teams went 34-8 in his four years as a player"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Trey Kavanaugh",
+  "program_id": "ncaa-258",
+  "current_title": "Offensive Coordinator / Quarterbacks",
+  "bio_url": "https://gettysburgsports.com/sports/football/roster/coaches/trey-kavanaugh/3160",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Appalachian State University",
+  "stints": [
+   {
+    "org": "Gettysburg College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Kavanaugh joins the Bullets staff for the 2026 season and will not only serve as offensive coordinator"
+   },
+   {
+    "org": "Wingate University",
+    "level": "NCAA D-II",
+    "role": "Quarterbacks Coach / Video Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spending the last two years at Division II Wingate, where he was quarterback coach and video coordinator"
+   },
+   {
+    "org": "Appalachian State University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Kavanaugh coached two seasons as assistant quarterback coach at his alma mater, Appalachian State"
+   },
+   {
+    "org": "Cuthbertson High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Kavanaugh was the head football coach at Cuthbertson High School from 2019-21"
+   },
+   {
+    "org": "Appalachian State University",
+    "level": "NCAA D-I FBS",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Kavanaugh played his first two collegiate seasons for his grandfather and graduated from Appalachian State in 2025"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Zach Mallard",
+  "program_id": "ncaa-258",
+  "current_title": "Defensive Coordinator / Defensive Backs",
+  "bio_url": "https://gettysburgsports.com/sports/football/roster/coaches/zach-mallard/3161",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Gettysburg College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Defensive Backs",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Mallard joins the Bullets staff in February 2026 as defensive coordinator."
+   },
+   {
+    "org": "St. Lawrence University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He comes to Gettysburg after spending the last two seasons in the same role at St. Lawrence."
+   },
+   {
+    "org": "Los Angeles Chargers",
+    "level": "pro/semi-pro",
+    "role": "Bill Walsh NFL Diversity Fellow (defensive backs, training camp)",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In August 2022, Mallard was selected as the Bill Walsh NFL Diversity Fellow for the Los Angeles Chargers"
+   },
+   {
+    "org": "Huntingdon College",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach / Defensive Pass Game Coordinator (also academic coordinator, strength and conditioning intern)",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He served as defensive backs coach and defensive pass game coordinator there from 2019-23"
+   },
+   {
+    "org": "Greensboro College",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach (also academic coordinator)",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He started his coaching career at Greensboro, coaching the defensive backs from 2017-18."
+   },
+   {
+    "org": "Auburn University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Defensive Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Mallard was the assistant defensive backs coach at Division I Auburn after four seasons at Huntingdon College"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Shawn Magginson",
+  "program_id": "ncaa-258",
+  "current_title": "Special Teams Coordinator / Defensive Line",
+  "bio_url": "https://gettysburgsports.com/sports/football/roster/coaches/shawn-magginson/3162",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Frostburg State University",
+  "stints": [
+   {
+    "org": "Gettysburg College",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Defensive Line",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Magginson joins the Gettysburg staff as special teams coordinator and defensive line coach in Feb. 2026."
+   },
+   {
+    "org": "Southern Utah University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Ends Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Magginson has spent the last four seasons as defensive ends coach at Division I Southern Utah"
+   },
+   {
+    "org": "Frostburg State University",
+    "level": "NCAA D-II",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Magginson spent four years on the staff of his alma mater, Frostburg State, working with the defensive line"
+   },
+   {
+    "org": "Frostburg State University",
+    "level": "NCAA D-II",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2017,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A four-year player for the Bobcats, he appeared in all 13 games with two starts as a senior in 2017"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jacob DiRenzo",
+  "program_id": "ncaa-258",
+  "current_title": "Linebackers",
+  "bio_url": "https://gettysburgsports.com/sports/football/roster/coaches/jacob-direnzo/3163",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Gettysburg College",
+    "level": "NCAA D-III",
+    "role": "Linebackers",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "DiRenzo joins the Bullets staff in 2026 as linebackers coach."
+   },
+   {
+    "org": "Springfield College",
+    "level": "NCAA D-III",
+    "role": "Outside Linebackers (also travel liaison, food coordinator, scout offense)",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2025, he moved to the defensive side and coached outside linebackers."
+   },
+   {
+    "org": "Springfield College",
+    "level": "NCAA D-III",
+    "role": "Fullbacks",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2024, he coached fullbacks, including the NEWMAC Offensive Player of the Year."
+   },
+   {
+    "org": "University at Albany",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "DiRenzo was an assistant offensive line coach at Division I Albany for the 2023 season"
+   },
+   {
+    "org": "Springfield College",
+    "level": "NCAA D-III",
+    "role": "Student Assistant (defensive line)",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as a student assistant in the spring of 2022 and 2023, assisting with the defensive line"
+   },
+   {
+    "org": "Springfield College",
+    "level": "NCAA D-III",
+    "role": "Fullback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He played fullback for the Pride"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Bill Lang",
+  "program_id": "ncaa-258",
+  "current_title": "Tight Ends",
+  "bio_url": "https://gettysburgsports.com/sports/football/roster/coaches/bill-lang/3166",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Gettysburg College",
+    "level": "NCAA D-III",
+    "role": "Tight Ends",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Lang comes to Gettysburg as an experienced tight ends coach, joinging the staff for 2026."
+   },
+   {
+    "org": "Clarke University",
+    "level": "NAIA",
+    "role": "Offensive Coordinator / Offensive Line / Tight Ends (also academic coordinator)",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He spent the last three seasons as offensive coordinator at Clarke University in Dubuque, Iowa."
+   },
+   {
+    "org": "Towson University",
+    "level": "NCAA D-I FCS",
+    "role": "Tight Ends / Fullbacks Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "including serving as tight ends and fullbacks coach in Towson from 2019-22"
+   },
+   {
+    "org": "University of Missouri, Columbia",
+    "level": "NCAA D-I FBS",
+    "role": "Tight Ends Graduate Assistant / Recruiter",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Lang spent 2018 with the Missouri as a tight end graduate assistant and recruiter"
+   },
+   {
+    "org": "Florida International University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line Graduate Assistant",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He spent a season as the offensive line graduate assistant at Florida International between stints."
+   },
+   {
+    "org": "University of Missouri, Columbia",
+    "level": "NCAA D-I FBS",
+    "role": "Staff",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was also in Columbia from July 2016 to June 2017."
+   },
+   {
+    "org": "Towson University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Quality Control Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He also served as the offensive quality control coach at Towson from 2014-16"
+   },
+   {
+    "org": "College of the Holy Cross",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Lineman (guard / tackle)",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2013,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Lang was an offensive lineman at guard and tackle at the College of the Holy Cross from 2009-13"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Gabe Marks",
+  "program_id": "ncaa-258",
+  "current_title": "Wide Receivers",
+  "bio_url": "https://gettysburgsports.com/sports/football/roster/coaches/gabe-marks/3164",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Gettysburg College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Marks joins the Bullets staff in 2026 as wide receivers coach."
+   },
+   {
+    "org": "Heidelberg University",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Marks joins the Bullets staff after two years as running backs coach at Heidelberg."
+   },
+   {
+    "org": "Muskingum University",
+    "level": "NCAA D-III",
+    "role": "Student Assistant (wide receivers)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "His final spring, he served as a student assistant assisting with individual drills for the wide receivers"
+   },
+   {
+    "org": "Muskingum University",
+    "level": "NCAA D-III",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Marks was a four-year wide receiver at Muskingum."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Brady McClintock",
+  "program_id": "ncaa-258",
+  "current_title": "Running Backs",
+  "bio_url": "https://gettysburgsports.com/sports/football/roster/coaches/brady-mcclintock/3167",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Lycoming College",
+  "stints": [
+   {
+    "org": "Gettysburg College",
+    "level": "NCAA D-III",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "McClintock joins the Bullets staff as running backs coach in 2026."
+   },
+   {
+    "org": "Littlestown High School",
+    "level": "high school",
+    "role": "Wide Receivers Coach / Defensive Backs Assistant",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He has served the last three seasons as wide receivers coach and defensive backs assistant."
+   },
+   {
+    "org": "Lycoming College",
+    "level": "NCAA D-III",
+    "role": "Wide Receiver / Tight End",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "McClintock played his collegiate ball at Lycoming as a wide receiver and tight end from 2019-22."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Connor Mundis",
+  "program_id": "ncaa-258",
+  "current_title": "Offensive Line",
+  "bio_url": "https://gettysburgsports.com/sports/football/roster/coaches/connor-mundis/3165",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Gettysburg College",
+    "level": "NCAA D-III",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Mundis joins the Bullets staff as offensive line coach for the 2026 season."
+   },
+   {
+    "org": "Westminster College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spending last season as the offensive line coach and recruiting coordinator at Westminster (Pa.)"
+   },
+   {
+    "org": "Westminster College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant (tight ends)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was a graduate assistant working with the tight ends in 2024."
+   },
+   {
+    "org": "Juniata College",
+    "level": "NCAA D-III",
+    "role": "Student Intern / Strength and Conditioning Intern",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Mundis served as a student intern and a strength and conditioning intern at Juniata in 2023."
+   },
+   {
+    "org": "Cumberland Valley Youth Football",
+    "level": "unknown",
+    "role": "Offensive and Defensive Lines Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2018-20, he served as the offensive and defensive lines coach for Cumberland Valley Youth Football."
+   },
+   {
+    "org": "Juniata College",
+    "level": "NCAA D-III",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He was a four-year letterwinner as an offensive lineman at Juniata."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "TJ Quaker",
+  "program_id": "ncaa-258",
+  "current_title": "Assistant Defensive Backs",
+  "bio_url": "https://gettysburgsports.com/sports/football/roster/coaches/tj-quaker/3168",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Gettysburg College",
+    "level": "NCAA D-III",
+    "role": "Assistant Defensive Backs",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Quaker joins the Bullets staff in 2026"
+   },
+   {
+    "org": "Mansfield University",
+    "level": "unknown",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "after serving as offensive coordinator for Mansfield\u2019s sprint football for the last two seasons"
+   },
+   {
+    "org": "West Perry High School",
+    "level": "high school",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he was promoted to offensive coordinator in 2008 and spent his final 10 seasons as assistant head coach"
+   },
+   {
+    "org": "West Perry High School",
+    "level": "high school",
+    "role": "Wide Receivers / Defensive Backs Coach / Passing Game Coordinator",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he served as a varsity football coach at West Perry High School since 1997"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

@@ -1,0 +1,473 @@
+[
+ {
+  "name": "Ralph Isernia",
+  "program_id": "ncaa-570",
+  "current_title": "Head Coach",
+  "bio_url": "https://rpiathletics.com/sports/football/roster/coaches/ralph-isernia/3244",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Davidson College",
+  "stints": [
+   {
+    "org": "Rensselaer Polytechnic Institute",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ralph Isernia was named head coach at Rensselaer in March of 2013."
+   },
+   {
+    "org": "Ferrum College",
+    "level": "NCAA D-II",
+    "role": "Assistant Head Coach / Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Isernia came to Rensselaer from Ferrum College, where he was the assistant head coach and offensive coordinator"
+   },
+   {
+    "org": "University of Charleston (West Virginia)",
+    "level": "NCAA D-II",
+    "role": "Assistant Head Coach / Offensive Coordinator / Interim Head Coach",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Isernia spent the six years prior at the University of Charleston"
+   },
+   {
+    "org": "Bucknell University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He has also coached at Bucknell (2004-05)"
+   },
+   {
+    "org": "Mansfield University of Pennsylvania",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Mansfield (2001-04)"
+   },
+   {
+    "org": "Defiance College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defiance (2000-01)"
+   },
+   {
+    "org": "Methodist University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Methodist (1994-00)"
+   },
+   {
+    "org": "Western Connecticut State University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 1991,
+    "end_year": 1993,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Western Connecticut State (1991-94)"
+   },
+   {
+    "org": "Davidson College",
+    "level": "NCAA D-I FCS",
+    "role": "Player (running back, captain)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He was a four-year starter as a running back and led the team in numerous categories"
+   },
+   {
+    "org": "Davidson College",
+    "level": "NCAA D-I FCS",
+    "role": "Player (captain)",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "In baseball, he earned All-Big South in 1991."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Pete Palczewski",
+  "program_id": "ncaa-570",
+  "current_title": "Offensive Coordinator & Recruiting Coordinator",
+  "bio_url": "https://rpiathletics.com/sports/football/roster/coaches/pete-palczewski/3255",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Ithaca College",
+  "stints": [
+   {
+    "org": "Rensselaer Polytechnic Institute",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator & Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Pete Palczewski joined the RPI sidelines in the spring of 2024."
+   },
+   {
+    "org": "Westminster College",
+    "level": "NCAA D-III",
+    "role": "Co-Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Palczewski most recently served as the Co-Offensive Coordinator at Westminster College before coming to RPI."
+   },
+   {
+    "org": "University of Pennsylvania",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Quality Control Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "breaking into the coaching ranks as the Offensive Quality Control Coach at the University of Pennsylvania in 2022"
+   },
+   {
+    "org": "Ithaca College",
+    "level": "NCAA D-III",
+    "role": "Player (quarterback)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Palczewski played quarterback at Ithaca"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Rob Barbieri",
+  "program_id": "ncaa-570",
+  "current_title": "Defensive Coordinator",
+  "bio_url": "https://rpiathletics.com/sports/football/roster/coaches/rob-barbieri/3246",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Ithaca College",
+  "stints": [
+   {
+    "org": "Rensselaer Polytechnic Institute",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "promoted to Defensive Coordinator for the Rensselaer Polytechnic Institute (RPI) football program in February 2024"
+   },
+   {
+    "org": "Rensselaer Polytechnic Institute",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Barbieri previously held the role of Special Teams Coordinator (2022\u20132024)"
+   },
+   {
+    "org": "Rensselaer Polytechnic Institute",
+    "level": "NCAA D-III",
+    "role": "Director of Football Operations",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He also served as Director of Football Operations from 2020 to 2022"
+   },
+   {
+    "org": "Rensselaer Polytechnic Institute",
+    "level": "NCAA D-III",
+    "role": "Linebackers",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "continuing a successful tenure that began in 2019"
+   },
+   {
+    "org": "Assumption University",
+    "level": "NCAA D-II",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Barbieri coached the defensive line at Assumption College (2018\u20132019)"
+   },
+   {
+    "org": "Middle Tennessee State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Quality Control (safeties / special teams)",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He also held a defensive quality control role at Middle Tennessee State (2017\u20132018)"
+   },
+   {
+    "org": "Ithaca College",
+    "level": "NCAA D-III",
+    "role": "Student Coach (Inside Linebackers)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Barbieri spent the spring semester of his senior year at coaching the inside linebackers"
+   },
+   {
+    "org": "Marist University",
+    "level": "NCAA D-I FCS",
+    "role": "Summer Intern",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He began his coaching career as a summer intern at Marist football"
+   },
+   {
+    "org": "Ithaca College",
+    "level": "NCAA D-III",
+    "role": "Player (defensive line, captain)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A four-year letterwinner and three-year starter as a defensive lineman at Ithaca College"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "PJ Arcuri",
+  "program_id": "ncaa-570",
+  "current_title": "Special Teams Coordinator",
+  "bio_url": "https://rpiathletics.com/sports/football/roster/coaches/pj-arcuri/3254",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Rensselaer Polytechnic Institute",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Special Teams Coordinator"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Kevin Billington",
+  "program_id": "ncaa-570",
+  "current_title": "Assistant Coach - Safeties",
+  "bio_url": "https://rpiathletics.com/sports/football/roster/coaches/kevin-billington/3247",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "SUNY Cortland",
+  "stints": [
+   {
+    "org": "Rensselaer Polytechnic Institute",
+    "level": "NCAA D-III",
+    "role": "Safeties",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Kevin Billington joined the Engineer sidelines in the spring of 2024."
+   },
+   {
+    "org": "Union College (New York)",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (secondary)",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He spent the last nine years on staff at Union"
+   },
+   {
+    "org": "Cobleskill-Richmondville High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Prior to Union, Billington served as the Head Coach at Cobleskill-Richmondville for 10 seasons."
+   },
+   {
+    "org": "St. Lawrence University",
+    "level": "NCAA D-III",
+    "role": "Player (running back)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Billington was a collegiate running back, playing two seasons at St. Lawrence University and two at SUNY Cortland"
+   },
+   {
+    "org": "State University of New York at Cortland",
+    "level": "NCAA D-III",
+    "role": "Player (running back)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Billington was a collegiate running back, playing two seasons at St. Lawrence University and two at SUNY Cortland"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "James Randol",
+  "program_id": "ncaa-570",
+  "current_title": "Assistant Coach",
+  "bio_url": "https://rpiathletics.com/sports/football/roster/coaches/james-randol/3251",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Rensselaer Polytechnic Institute",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Connor Lugo",
+  "program_id": "ncaa-570",
+  "current_title": "Assistant Coach",
+  "bio_url": "https://rpiathletics.com/sports/football/roster/coaches/connor-lugo/3252",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Rensselaer Polytechnic Institute",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Colin Norton",
+  "program_id": "ncaa-570",
+  "current_title": "Assistant Coach",
+  "bio_url": "https://rpiathletics.com/sports/football/roster/coaches/colin-norton/3253",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Rensselaer Polytechnic Institute",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jeff Matthews",
+  "program_id": "ncaa-570",
+  "current_title": "Assistant Coach",
+  "bio_url": "https://rpiathletics.com/sports/football/roster/coaches/jeff-matthews/3249",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Rensselaer Polytechnic Institute",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

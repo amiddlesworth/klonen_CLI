@@ -1,0 +1,579 @@
+[
+ {
+  "name": "Gabe Giardina",
+  "program_id": "ncaa-48",
+  "current_title": "Head Coach",
+  "bio_url": "https://csusports.com/sports/football/roster/coaches/gabe-giardina/802",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Charleston Southern University",
+    "level": "NCAA D-I FCS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023-Present: Charleston Southern University - Head Coach"
+   },
+   {
+    "org": "Albany State University",
+    "level": "NCAA D-II",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017-2022: Albany State University - Head Coach"
+   },
+   {
+    "org": "Charleston Southern University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2013-2016: Charleston Southern University - Offensive Coordinator"
+   },
+   {
+    "org": "Delta State University",
+    "level": "NCAA D-II",
+    "role": "Offensive Coordinator/Wide Receivers",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2012: Delta State University - Offensive Coordinator/Wide Receivers"
+   },
+   {
+    "org": "Charleston Southern University",
+    "level": "NCAA D-I FCS",
+    "role": "Running Backs/Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2008-2011: Charleston Southern University - Running Backs/Special Teams Coordinator"
+   },
+   {
+    "org": "University of Alabama",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2005-2007: University of Alabama - Graduate Assistant"
+   },
+   {
+    "org": "University of Alabama",
+    "level": "NCAA D-I FBS",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "after a three-year playing career for the Crimson Tide"
+   }
+  ],
+  "notes": "Hired November 2022; first season 2023. Played three years at Alabama (years not stated); degree school not stated, so alma_mater left null."
+ },
+ {
+  "name": "Seth Strickland",
+  "program_id": "ncaa-48",
+  "current_title": "Offensive Coordinator/Quarterbacks",
+  "bio_url": "https://csusports.com/sports/football/roster/coaches/seth-strickland/805",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of South Carolina",
+  "stints": [
+   {
+    "org": "Charleston Southern University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2025-Present: Charleston Southern - Offensive Coordinator / Quarterbacks"
+   },
+   {
+    "org": "Anderson University",
+    "level": "NCAA D-II",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022-2024: Anderson - Offensive Coordinator"
+   },
+   {
+    "org": "Albany State University",
+    "level": "NCAA D-II",
+    "role": "Passing Game Coordinator (Quarterbacks) / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2020-2021: Albany State - Passing Game Coordinator (Quarterbacks) / Recruiting Coordinator"
+   },
+   {
+    "org": "IMG Academy",
+    "level": "high school",
+    "role": "Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Fall 2019: IMG Academy - Quarterbacks Coach"
+   },
+   {
+    "org": "Orlando Apollos",
+    "level": "pro/semi-pro",
+    "role": "Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Spring 2019: Orlando Apollos (AAF) - Quarterbacks Coach"
+   },
+   {
+    "org": "University of South Carolina",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Tight Ends / Offensive Analyst",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016-2018: South Carolina - Assistant Tight Ends / Offensive Analyst"
+   },
+   {
+    "org": "University of South Carolina",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant (Offense & Video)",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2013-2015: South Carolina - Graduate Assistant (Offense & Video)"
+   },
+   {
+    "org": "University of South Carolina",
+    "level": "NCAA D-I FBS",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He was a three-year football letterman"
+   }
+  ],
+  "notes": "Anderson assumed to be Anderson University (SC), level D-II. Spring 2019 AAF season recorded as 2019."
+ },
+ {
+  "name": "Randall McCray",
+  "program_id": "ncaa-48",
+  "current_title": "Defensive Coordinator/Linebackers",
+  "bio_url": "https://csusports.com/sports/football/roster/coaches/randall-mccray/809",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Appalachian State University",
+  "stints": [
+   {
+    "org": "Charleston Southern University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Coordinator/Linebackers",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "tabbed as the Defensive Coordinator for the Buccaneers in March 2026"
+   },
+   {
+    "org": "East Tennessee State University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Backs Coach and Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spending the 2025 season at East Tennessee State University as the Defensive Backs Coach and Special Teams Coordinator"
+   },
+   {
+    "org": "Plainfield South High School",
+    "level": "high school",
+    "role": "Coach (role not stated)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024: Planfield South HS"
+   },
+   {
+    "org": "University of Northern Iowa",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he worked at Northern Iowa in 2022 as the Defensive Coordinator"
+   },
+   {
+    "org": "Florida International University",
+    "level": "NCAA D-I FBS",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2021: Florida International University"
+   },
+   {
+    "org": "Arizona Cardinals",
+    "level": "pro/semi-pro",
+    "role": "Special Teams Assistant",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018-2019: Arizona Cardinals"
+   },
+   {
+    "org": "Texas State University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Head Coach and Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016-2017: Texas State"
+   },
+   {
+    "org": "Gardner-Webb University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Coordinator and Secondary Coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2013-2015: Gardner-Webb University"
+   },
+   {
+    "org": "University of Pittsburgh",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant coach (role not stated)",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2011: Pittsburgh"
+   },
+   {
+    "org": "Middle Tennessee State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2010, McCray served as the defensive coordinator for Middle Tennessee"
+   },
+   {
+    "org": "University of Wisconsin",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant coach (role not stated)",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2006-2009: Wisconsin"
+   },
+   {
+    "org": "University of Toledo",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant coach (role not stated)",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "McCray also has coached at Toledo (2003-05)"
+   },
+   {
+    "org": "Illinois State University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant coach (role not stated)",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Illinois State (2000-02)"
+   },
+   {
+    "org": "Murray State University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant coach (role not stated)",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Murray State (1997-99)"
+   },
+   {
+    "org": "Bethune-Cookman University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant coach (role not stated)",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 1996,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Bethune-Cookman (1996)"
+   },
+   {
+    "org": "Clemson University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant coach (role not stated)",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1995,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Clemson (1995)"
+   },
+   {
+    "org": "University of Tennessee at Chattanooga",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant coach (role not stated)",
+    "sport": "football",
+    "start_year": 1993,
+    "end_year": 1994,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "UT Chattanooga (1993-94)"
+   },
+   {
+    "org": "University of South Carolina",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 1991,
+    "end_year": 1992,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "began his coaching career as a graduate assistant at South Carolina from 1991-92"
+   },
+   {
+    "org": "Appalachian State University",
+    "level": "NCAA D-I FCS",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "McCray played linebacker at Appalachian State"
+   }
+  ],
+  "notes": "Arizona Cardinals role: coaching special teams. Bio mentions a stint in Iowa after UNI not otherwise detailed; 2023 not listed."
+ },
+ {
+  "name": "Vince Giardina",
+  "program_id": "ncaa-48",
+  "current_title": "Wide Receivers/Recruiting Coordinator",
+  "bio_url": "https://csusports.com/sports/football/roster/coaches/vince-giardina/801",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "West Virginia University",
+  "stints": [
+   {
+    "org": "Charleston Southern University",
+    "level": "NCAA D-I FCS",
+    "role": "Wide Receivers Coach / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023-Current: Charleston Southern University - Assistant Coach (WRs)"
+   },
+   {
+    "org": "Louisiana Christian University",
+    "level": "NAIA",
+    "role": "Associate Head Coach / Offensive Coordinator / QB Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2020-2022: Louisiana Christian University - Assoc HC/OC/QB Coach"
+   },
+   {
+    "org": "Louisiana Christian University",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017-2020: Louisiana Christian University - WR Coach/Recruiting Coordinator"
+   },
+   {
+    "org": "Fairmont State University",
+    "level": "NCAA D-II",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016-2017: Fairmont State University - RB Coach"
+   },
+   {
+    "org": "Northeastern Oklahoma A&M College",
+    "level": "NJCAA/JUCO",
+    "role": "Running Backs/Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2014-2016: Northeastern Oklahoma A&M - RB/TE Coach"
+   },
+   {
+    "org": "Highland Community College",
+    "level": "NJCAA/JUCO",
+    "role": "Offensive Line Assistant",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2013: Highland CC - OL Assistant"
+   },
+   {
+    "org": "West Virginia University",
+    "level": "NCAA D-I FBS",
+    "role": "Student Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Giardina served as a student assistant on the WVU football team"
+   }
+  ],
+  "notes": "LCU was NCAA D-III (American Southwest Conference) before moving to NAIA in 2020. Fairmont State listed as 2016-2017 (one season). Recruiting coordinator at CSU since January 2024."
+ },
+ {
+  "name": "Mike Edwards",
+  "program_id": "ncaa-48",
+  "current_title": "Corners",
+  "bio_url": "https://csusports.com/sports/football/roster/coaches/mike-edwards/807",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "South Carolina State University",
+  "stints": [
+   {
+    "org": "Charleston Southern University",
+    "level": "NCAA D-I FCS",
+    "role": "Corners Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Charleston Southern Football staff in the spring of 2025 as an assistant coach working with the corners"
+   },
+   {
+    "org": "Wofford College",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Quality Control",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he was with the Wofford Terriers as the defensive quality control"
+   },
+   {
+    "org": "University of West Georgia",
+    "level": "NCAA D-II",
+    "role": "Defensive Graduate Assistant (cornerbacks)",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He served as a defensive graduate assistant in 2021 and 2022 at the University of West Georgia"
+   },
+   {
+    "org": "Denmark-Olar High School",
+    "level": "high school",
+    "role": "Offensive Coordinator and Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2019 he was the offensive coordinator and quarterbacks coach at Denmark Olar High School"
+   },
+   {
+    "org": "South Carolina State University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Video Coordinator / Defensive Quality Control",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "While an undergraduate at South Carolina State, he was the assistant video coordinator before moving to defensive quality control"
+   },
+   {
+    "org": "Hunter-Kinard-Tyler High School",
+    "level": "high school",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He also was the offensive coordinator at Hunter Kinard Tyler High School"
+   }
+  ],
+  "notes": "Master's from University of West Georgia (2022)."
+ }
+]

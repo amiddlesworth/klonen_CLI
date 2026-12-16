@@ -1,0 +1,851 @@
+[
+ {
+  "name": "Andrew Rice",
+  "program_id": "ncaa-8744",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://swosuathletics.com/sports/football/roster/coaches/andrew-rice/742",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Northeastern State University",
+  "stints": [
+   {
+    "org": "Southwestern Oklahoma State University",
+    "level": "NCAA D-II",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023-pres.: SWOSU: (Head Coach)"
+   },
+   {
+    "org": "Southern Arkansas University",
+    "level": "NCAA D-II",
+    "role": "offensive coordinator / quarterbacks",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022-23: Southern Arkansas (Offensive Coordinator / QBs)"
+   },
+   {
+    "org": "University of Central Oklahoma",
+    "level": "NCAA D-II",
+    "role": "passing game coordinator / wide receivers",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2020-21: Central Oklahoma (Passing Game Coordinator / Wide Receivers)"
+   },
+   {
+    "org": "Northeastern Oklahoma A&M College",
+    "level": "NJCAA/JUCO",
+    "role": "offensive, recruiting, academic coordinator",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018-20: Northeastern A&M College (Offensive, Recruiting, Academic Coordinator)"
+   },
+   {
+    "org": "Miami High School (Okla.)",
+    "level": "high school",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017-18: Miami HS (Head Coach)"
+   },
+   {
+    "org": "Bartlesville High School (Okla.)",
+    "level": "high school",
+    "role": "offensive coordinator",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2015-17: Bartlesville HS (Offensive Coordinator)"
+   },
+   {
+    "org": "Charles Page High School (Okla.)",
+    "level": "high school",
+    "role": "offensive coordinator",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2013-15: Charles Page HS (Offensive Coordinator)"
+   },
+   {
+    "org": "Bixby High School (Okla.)",
+    "level": "high school",
+    "role": "offensive assistant",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2012: Bixby HS (Offensive Assistant)"
+   },
+   {
+    "org": "Northeastern State University",
+    "level": "NCAA D-II",
+    "role": "player",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2011,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Northeastern State 2008-11"
+   }
+  ],
+  "notes": "Named head coach Dec. 13, 2023; first season 2024. Ranges kept as listed (some appear to be school years). Bundle header lists NCAA Division III but bio text describes SWOSU as GAC / NCAA Division II; coded NCAA D-II."
+ },
+ {
+  "name": "Mike Lucas",
+  "program_id": "ncaa-8744",
+  "current_title": "Assistant Football Coach / Defensive Coordinator, Linebackers",
+  "bio_url": "https://swosuathletics.com/sports/football/roster/coaches/mike-lucas/743",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Liberty University",
+  "stints": [
+   {
+    "org": "Southwestern Oklahoma State University",
+    "level": "NCAA D-II",
+    "role": "defensive coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024-present: SWOSU (Defensive Coordinator)"
+   },
+   {
+    "org": "Northeastern State University",
+    "level": "NCAA D-II",
+    "role": "defensive coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022-23: Northeastern State (Defensive Coordinator)"
+   },
+   {
+    "org": "Northwestern State University (La.)",
+    "level": "NCAA D-I FCS",
+    "role": "defensive coordinator",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018-21: Northwestern State [La.] (Defensive Coordinator)"
+   },
+   {
+    "org": "University of Louisiana at Lafayette",
+    "level": "NCAA D-I FBS",
+    "role": "defensive coordinator",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2015-17: UL Lafayette (Defensive Coordinator)"
+   },
+   {
+    "org": "Northwestern State University (La.)",
+    "level": "NCAA D-I FCS",
+    "role": "defensive coordinator",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2014: Northwestern State [La.] (Defensive Coordinator)"
+   },
+   {
+    "org": "Indiana State University",
+    "level": "NCAA D-I FCS",
+    "role": "defensive line",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2013: Indiana State (Defensive Line)"
+   },
+   {
+    "org": "Southeastern Louisiana University",
+    "level": "NCAA D-I FCS",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2006-11: Southeastern [La.] (Head Coach)"
+   },
+   {
+    "org": "Southeastern Louisiana University",
+    "level": "NCAA D-I FCS",
+    "role": "defensive coordinator",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2005: Southeastern [La.] (Defensive Coordinator)"
+   },
+   {
+    "org": "Sam Houston State University",
+    "level": "NCAA D-I FCS",
+    "role": "assistant head coach, defensive coordinator",
+    "sport": "football",
+    "start_year": 1987,
+    "end_year": 2001,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1987-2001: Sam Houston State (Assistant Head Coach, Defensive Coordinator)"
+   },
+   {
+    "org": "Eastern New Mexico University",
+    "level": "NCAA D-II",
+    "role": "defensive coordinator",
+    "sport": "football",
+    "start_year": 1985,
+    "end_year": 1986,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1985-86: Eastern New Mexico (Defensive Coordinator)"
+   },
+   {
+    "org": "University of Texas at El Paso",
+    "level": "NCAA D-I FBS",
+    "role": "graduate assistant (wide receivers)",
+    "sport": "football",
+    "start_year": 1984,
+    "end_year": 1984,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1984: UTEP (Graduate Assistant)"
+   },
+   {
+    "org": "Liberty University",
+    "level": "unknown",
+    "role": "defensive ends",
+    "sport": "football",
+    "start_year": 1982,
+    "end_year": 1983,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1982-83: Liberty (Defensive Ends)"
+   },
+   {
+    "org": "Liberty University",
+    "level": "unknown",
+    "role": "student assistant",
+    "sport": "football",
+    "start_year": 1980,
+    "end_year": 1981,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1980-81: Liberty (Student Assistant)"
+   },
+   {
+    "org": "College of William & Mary",
+    "level": "NCAA D-I FCS",
+    "role": "defensive student assistant",
+    "sport": "football",
+    "start_year": 1979,
+    "end_year": 1979,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1979: William & Mary (Student Assistant)"
+   },
+   {
+    "org": "College of William & Mary",
+    "level": "NCAA D-I FCS",
+    "role": "player",
+    "sport": "football",
+    "start_year": 1977,
+    "end_year": 1979,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "William & Mary, 1977-79"
+   },
+   {
+    "org": "Pemberton Township High School (N.J.)",
+    "level": "high school",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "three-year letterman in football at Pemberton (N.J.) High School"
+   }
+  ],
+  "notes": "Narrative says head coach 2007-12 (interim last 3 games of 2006); file lists 2006-11. Also lettered in baseball and wrestling at Pemberton HS (not recorded). Liberty level in early 1980s left unknown. Bundle header lists NCAA Division III but bio text describes SWOSU as GAC / NCAA Division II; coded NCAA D-II."
+ },
+ {
+  "name": "Zach Allen",
+  "program_id": "ncaa-8744",
+  "current_title": "Assistant Football Coach / General Manager, Recruiting Coordinator, Offensive Line",
+  "bio_url": "https://swosuathletics.com/sports/football/roster/coaches/zach-allen/754",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Oklahoma State University",
+  "stints": [
+   {
+    "org": "Southwestern Oklahoma State University",
+    "level": "NCAA D-II",
+    "role": "general manager, recruiting coordinator, offensive line",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2026-present: SWOSU (General Manager, Recruiting Coordinator, Offensive Line)"
+   },
+   {
+    "org": "Oklahoma State University",
+    "level": "NCAA D-I FBS",
+    "role": "offensive line analyst",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022-25: Oklahoma State (Offensive Line Analyst)"
+   },
+   {
+    "org": "Northeastern State University",
+    "level": "NCAA D-II",
+    "role": "recruiting coordinator / defensive run game coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2020-21: Northeastern State (Recruiting Coordinator / Defensive Run Game Coordinator)"
+   },
+   {
+    "org": "Northeastern Oklahoma A&M College",
+    "level": "NJCAA/JUCO",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018-20: Northeastern Oklahoma A&M (Head Coach)"
+   },
+   {
+    "org": "Northeastern Oklahoma A&M College",
+    "level": "NJCAA/JUCO",
+    "role": "defensive coordinator / recruiting coordinator",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2014-17: Northeastern Oklahoma A&M (Defensive Coordinator / Recruiting Coordinator)"
+   },
+   {
+    "org": "Northeastern Oklahoma A&M College",
+    "level": "NJCAA/JUCO",
+    "role": "defensive line / special teams / recruiting coordinator",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2010-13: Northeastern Oklahoma A&M (Defensive Line / Special Teams / Recruiting Coordinator)"
+   },
+   {
+    "org": "Oklahoma State University",
+    "level": "NCAA D-I FBS",
+    "role": "offensive lineman (starter)",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2008,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2005-08: Oklahoma State"
+   }
+  ],
+  "notes": "Master's from Pittsburg State 2011. Bundle header lists NCAA Division III but bio text describes SWOSU as GAC / NCAA Division II; coded NCAA D-II."
+ },
+ {
+  "name": "River Walker",
+  "program_id": "ncaa-8744",
+  "current_title": "Assistant Football Coach / Assistant Head Coach, Run Game Coordinator, Running Backs & Tight Ends",
+  "bio_url": "https://swosuathletics.com/sports/football/roster/coaches/river-walker/755",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Midland University",
+  "stints": [
+   {
+    "org": "Southwestern Oklahoma State University",
+    "level": "NCAA D-II",
+    "role": "assistant head coach, run game coordinator, running backs & tight ends",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2026-present: SWOSU (Assistant Head Coach, Run Game Coordinator, Runnings Backs & Tight Ends)"
+   },
+   {
+    "org": "Arkansas State University",
+    "level": "NCAA D-I FBS",
+    "role": "assistant tight ends",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2025: Arkansas State (Assistant Tight Ends)"
+   },
+   {
+    "org": "Northwestern Oklahoma State University",
+    "level": "NCAA D-II",
+    "role": "quarterbacks / recruiting coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023-24: Northwestern Okla. (Quarterbacks / Recruiting)"
+   },
+   {
+    "org": "Concord University",
+    "level": "NCAA D-II",
+    "role": "wide receivers / tight ends / recruiting coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022: Concord (Wide Receivers / Tight Ends / Recruiting)"
+   },
+   {
+    "org": "DeBartolo Sports Academy",
+    "level": "other",
+    "role": "quarterback coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "coaching experience at DeBartolo Sports Academy in 2017"
+   },
+   {
+    "org": "Midland University",
+    "level": "NAIA",
+    "role": "quarterback",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Midland University (2020-22)"
+   },
+   {
+    "org": "Reedley College",
+    "level": "NJCAA/JUCO",
+    "role": "quarterback",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Reedley College (2018-19)"
+   },
+   {
+    "org": "Delaware State University",
+    "level": "NCAA D-I FCS",
+    "role": "quarterback (redshirt)",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Delaware State (2017)"
+   }
+  ],
+  "notes": "Reedley is a California community college (CCCAA), coded NJCAA/JUCO. Bundle header lists NCAA Division III but bio text describes SWOSU as GAC / NCAA Division II; coded NCAA D-II."
+ },
+ {
+  "name": "Marquise Cunningham",
+  "program_id": "ncaa-8744",
+  "current_title": "Assistant Football Coach / Defensive Line",
+  "bio_url": "https://swosuathletics.com/sports/football/roster/coaches/marquise-cunningham/745",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Southwestern Oklahoma State University",
+  "stints": [
+   {
+    "org": "Southwestern Oklahoma State University",
+    "level": "NCAA D-II",
+    "role": "defensive line",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2025-present: SWOSU (Defensive Line)"
+   },
+   {
+    "org": "Southwestern Oklahoma State University",
+    "level": "NCAA D-II",
+    "role": "graduate assistant (assistant defensive line)",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023-24: SWOSU (Assistant D-Line)"
+   },
+   {
+    "org": "Southwestern Oklahoma State University",
+    "level": "NCAA D-II",
+    "role": "player",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2020-22: SWOSU"
+   },
+   {
+    "org": "Los Medanos College",
+    "level": "NJCAA/JUCO",
+    "role": "defensive player",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2020,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2018-20: Los Medanos JC"
+   }
+  ],
+  "notes": "Bundle header lists NCAA Division III but bio text describes SWOSU as GAC / NCAA Division II; coded NCAA D-II."
+ },
+ {
+  "name": "Aaron Matthews",
+  "program_id": "ncaa-8744",
+  "current_title": "Assistant Football Coach / Secondary",
+  "bio_url": "https://swosuathletics.com/sports/football/roster/coaches/aaron-matthews/746",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Texas State University",
+  "stints": [
+   {
+    "org": "Southwestern Oklahoma State University",
+    "level": "NCAA D-II",
+    "role": "assistant coach / secondary",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2025-present: SWOSU (Assistant Coach / Secondary)"
+   },
+   {
+    "org": "Beaumont United High School (Texas)",
+    "level": "high school",
+    "role": "defensive coordinator / safeties",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2025: Beaumont United HS (Defensive Coordinator / Safeties)"
+   },
+   {
+    "org": "Del Valle High School (Texas)",
+    "level": "high school",
+    "role": "inside linebackers / special teams coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024: Del Valle HS (Inside Linebackers / Special Teams Coordinator)"
+   },
+   {
+    "org": "Del Valle High School (Texas)",
+    "level": "high school",
+    "role": "cornerbacks",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023: Del Valle HS (Cornerbacks)"
+   },
+   {
+    "org": "Southern Arkansas University",
+    "level": "NCAA D-II",
+    "role": "cornerbacks",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022–2023: Southern Arkansas (Cornerbacks)"
+   },
+   {
+    "org": "Travis High School (Texas)",
+    "level": "high school",
+    "role": "defensive backs",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018–2019: Travis HS (Defensive Backs)"
+   },
+   {
+    "org": "Texas State University",
+    "level": "unknown",
+    "role": "defensive back",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2014,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Texas State University (Defensive Back) — 2011–2014"
+   },
+   {
+    "org": "San Joaquin Delta College",
+    "level": "NJCAA/JUCO",
+    "role": "defensive back",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2011,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "San Joaquin Delta College (Defensive Back) — 2009–2011"
+   }
+  ],
+  "notes": "Texas State moved FCS to FBS during 2011-14; level unknown. Master's from Concordia University Texas 2021. Bundle header lists NCAA Division III but bio text describes SWOSU as GAC / NCAA Division II; coded NCAA D-II."
+ },
+ {
+  "name": "Collin Leyden",
+  "program_id": "ncaa-8744",
+  "current_title": "Assistant Football Coach / Special Teams Coordinator",
+  "bio_url": "https://swosuathletics.com/sports/football/roster/coaches/collin-leyden/747",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Bluefield State University",
+  "stints": [
+   {
+    "org": "Southwestern Oklahoma State University",
+    "level": "NCAA D-II",
+    "role": "special teams coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2025-present: SWOSU (Special Teams Coordinator)"
+   },
+   {
+    "org": "Southwestern Oklahoma State University",
+    "level": "NCAA D-II",
+    "role": "graduate assistant / safeties",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024: SWOSU (Graduate Assistant / Safeties)"
+   },
+   {
+    "org": "Southwestern Oklahoma State University",
+    "level": "NCAA D-II",
+    "role": "graduate assistant / cornerbacks",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023: SWOSU (Graduate Assistant / Cornerbacks)"
+   },
+   {
+    "org": "Bluefield State University",
+    "level": "unknown",
+    "role": "defensive back",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2023,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Bluefield State University (Defensive Back) — 2021-2023"
+   },
+   {
+    "org": "Erie Community College",
+    "level": "NJCAA/JUCO",
+    "role": "defensive back",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2020,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Erie Community College (Defensive Back) — 2018-2020"
+   }
+  ],
+  "notes": "Master's from SWOSU 2025. Bundle header lists NCAA Division III but bio text describes SWOSU as GAC / NCAA Division II; coded NCAA D-II."
+ },
+ {
+  "name": "Tate Robards",
+  "program_id": "ncaa-8744",
+  "current_title": "Assistant Football Coach / Passing Game Coordinator, Wide Receivers",
+  "bio_url": "https://swosuathletics.com/sports/football/roster/coaches/tate-robards/751",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Southwestern Oklahoma State University",
+    "level": "NCAA D-II",
+    "role": "Assistant Football Coach / Passing Game Coordinator, Wide Receivers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach / Passing Game Coordinator, Wide Receivers"
+   }
+  ],
+  "notes": "No bio text on page; only current job recorded. Bundle header lists NCAA Division III but bio text describes SWOSU as GAC / NCAA Division II; coded NCAA D-II."
+ },
+ {
+  "name": "Mason Hartley",
+  "program_id": "ncaa-8744",
+  "current_title": "Assistant Football Coach / Assistant Secondary",
+  "bio_url": "https://swosuathletics.com/sports/football/roster/coaches/mason-hartley/752",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Southwestern Oklahoma State University",
+    "level": "NCAA D-II",
+    "role": "Assistant Football Coach / Assistant Secondary",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach / Assistant Secondary"
+   }
+  ],
+  "notes": "No bio text on page; only current job recorded. Bundle header lists NCAA Division III but bio text describes SWOSU as GAC / NCAA Division II; coded NCAA D-II."
+ },
+ {
+  "name": "Logan Horst",
+  "program_id": "ncaa-8744",
+  "current_title": "Assistant Football Coach / Assistant Tight Ends",
+  "bio_url": "https://swosuathletics.com/sports/football/roster/coaches/logan-horst/779",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Southwestern Oklahoma State University",
+    "level": "NCAA D-II",
+    "role": "Assistant Football Coach / Assistant Tight Ends",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach / Assistant Tight Ends"
+   }
+  ],
+  "notes": "No bio text on page; only current job recorded. Bundle header lists NCAA Division III but bio text describes SWOSU as GAC / NCAA Division II; coded NCAA D-II."
+ },
+ {
+  "name": "Dakari Fantroy",
+  "program_id": "ncaa-8744",
+  "current_title": "Assistant Football Coach / Assistant Offensive Line",
+  "bio_url": "https://swosuathletics.com/sports/football/roster/coaches/dakari-fantroy/780",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Southwestern Oklahoma State University",
+    "level": "NCAA D-II",
+    "role": "Assistant Football Coach / Assistant Offensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach / Assistant Offensive Line"
+   }
+  ],
+  "notes": "No bio text on page; only current job recorded. Bundle header lists NCAA Division III but bio text describes SWOSU as GAC / NCAA Division II; coded NCAA D-II."
+ },
+ {
+  "name": "Zak Yassine",
+  "program_id": "ncaa-8744",
+  "current_title": "Assistant Football Coach / Assistant Defensive Line",
+  "bio_url": "https://swosuathletics.com/sports/football/roster/coaches/zak-yassine/781",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Southwestern Oklahoma State University",
+    "level": "NCAA D-II",
+    "role": "Assistant Football Coach / Assistant Defensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach / Assistant Defensive Line"
+   }
+  ],
+  "notes": "No bio text on page; only current job recorded. Bundle header lists NCAA Division III but bio text describes SWOSU as GAC / NCAA Division II; coded NCAA D-II."
+ },
+ {
+  "name": "Ryland Daggett",
+  "program_id": "ncaa-8744",
+  "current_title": "Assistant Football Coach / Assistant Wide Receivers",
+  "bio_url": "https://swosuathletics.com/sports/football/roster/coaches/ryland-daggett/782",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Southwestern Oklahoma State University",
+    "level": "NCAA D-II",
+    "role": "Assistant Football Coach / Assistant Wide Receivers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach / Assistant Wide Receivers"
+   }
+  ],
+  "notes": "No bio text on page; only current job recorded. Bundle header lists NCAA Division III but bio text describes SWOSU as GAC / NCAA Division II; coded NCAA D-II."
+ }
+]

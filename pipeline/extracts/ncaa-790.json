@@ -1,0 +1,661 @@
+[
+ {
+  "name": "Brian Curtin",
+  "program_id": "ncaa-790",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://winonastatewarriors.com/sports/football/roster/coaches/brian-curtin/1602",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Winona State University",
+  "stints": [
+   {
+    "org": "Winona State University",
+    "level": "NCAA D-II",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Brian Curtin has been appointed the Head Coach for the Football team ahead of the 2025 season"
+   },
+   {
+    "org": "Winona State University",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach (various roles, mostly defensive coordinator; wide receivers, special teams coordinator)",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Curtin joined the Winona Staff football staff in 1997 and has served in a variety of roles"
+   },
+   {
+    "org": "Winona State University",
+    "level": "NAIA",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Curtin played football at Winona State and was a member of the 1993 NSIC Championship team"
+   }
+  ],
+  "notes": "Assistant end year derived from head coach appointment for 2025. Player level NAIA per 1993 NAIA playoff bid. Program header says D-III; bio references NCAA Division II playoffs, D-II used."
+ },
+ {
+  "name": "Nick Miller",
+  "program_id": "ncaa-790",
+  "current_title": "Asst. Football Coach | Offensive Coordinator/Quarterbacks",
+  "bio_url": "https://winonastatewarriors.com/sports/football/roster/coaches/nick-miller/1605",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Winona State University",
+    "level": "NCAA D-II",
+    "role": "Quarterbacks Coach / Offensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Hired as the Winona State Football QB’s Coach in July"
+   },
+   {
+    "org": "McKendree University",
+    "level": "NCAA D-II",
+    "role": "Associate Head Coach, Offensive Coordinator, QB Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "McKendree University (2021-2024) – Associate Head Coach, Offensive Coordinator, QB Coach"
+   },
+   {
+    "org": "Eastern Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant – Wide Receivers",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Eastern Michigan University (2019-2021) – Graduate Assistant – Wide Receivers"
+   },
+   {
+    "org": "University of Wisconsin-Whitewater",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant – Wide Receivers",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "University of Wisconsin – Whitewater (2018-2019) – Graduate Assistant – Wide Receivers"
+   },
+   {
+    "org": "University of Wisconsin-La Crosse",
+    "level": "NCAA D-III",
+    "role": "Student Assistant (DB / WR / RB)",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "University of Wisconsin – La Crosse (2015-2018) – Student Assistant – (DB / WR / RB)"
+   },
+   {
+    "org": "University of Wisconsin-La Crosse",
+    "level": "NCAA D-III",
+    "role": "Player (safety)",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2015,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Played Safety at UW – La Crosse from 2013 - 2015"
+   }
+  ],
+  "notes": "Winona State hire year not stated (July of unstated year; likely 2025 after McKendree 2021-2024). Year ranges kept as stated (appear to be academic-year spans)."
+ },
+ {
+  "name": "Kendrick Van Ackeren",
+  "program_id": "ncaa-790",
+  "current_title": "Asst. Football Coach | Defensive Coordinator",
+  "bio_url": "https://winonastatewarriors.com/sports/football/roster/coaches/kendrick-van-ackeren/1609",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Winona State University",
+    "level": "NCAA D-II",
+    "role": "Defensive Coordinator / Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Joined the Winona State staff as the Defensive Coordinator and Defensive Backs coach in March 2026."
+   },
+   {
+    "org": "Northwestern State University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2026,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Northwestern State University Defensive Backs Coach (2025 – 2026)"
+   },
+   {
+    "org": "Arkansas Tech University",
+    "level": "NCAA D-II",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Arkansas Tech University Defensive Coordinator (2023-2025)"
+   },
+   {
+    "org": "Colorado State University Pueblo",
+    "level": "NCAA D-II",
+    "role": "Defensive Back Coach, Co-Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Colorado State University – Defensive Back Coach, Co-Special Teams Coordinator (2022)"
+   },
+   {
+    "org": "Oregon State University",
+    "level": "NCAA D-I FBS",
+    "role": "not stated",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Oregon State University (2018 – 2022)"
+   },
+   {
+    "org": "Montana State University",
+    "level": "NCAA D-I FCS",
+    "role": "not stated",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Montana State University (2017- 2018)"
+   },
+   {
+    "org": "University of Hawaii",
+    "level": "NCAA D-I FBS",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2012,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Played at University of Hawaii from 2011-2012"
+   },
+   {
+    "org": "University of Montana",
+    "level": "NCAA D-I FCS",
+    "role": "Player (linebacker)",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2015,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Played at University of Montana from 2013-2015"
+   }
+  ],
+  "notes": "Bio lists 'Colorado State University' but body text refers to CSUP and RMAC, so CSU Pueblo assumed. Roles at Oregon State and Montana State not stated."
+ },
+ {
+  "name": "Ryan Tuley",
+  "program_id": "ncaa-790",
+  "current_title": "Asst. Football Coach | Run Game Coordinator/Defensive Line",
+  "bio_url": "https://winonastatewarriors.com/sports/football/roster/coaches/ryan-tuley/1601",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Winona State University",
+    "level": "NCAA D-II",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive Line Coach (2024-present)"
+   },
+   {
+    "org": "Colorado State University Pueblo",
+    "level": "NCAA D-II",
+    "role": "Defensive Ends Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Colorado State University – Pueblo – Defensive Ends Coach (2022-2023)"
+   },
+   {
+    "org": "Calloway County High School (KY)",
+    "level": "high school",
+    "role": "Linebackers",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Calloway County High School (KY) - Linebackers (2021)"
+   },
+   {
+    "org": "Mullen High School",
+    "level": "high school",
+    "role": "Linebackers",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Mullen High School - Linebackers (2020)"
+   },
+   {
+    "org": "D'Evelyn High School",
+    "level": "high school",
+    "role": "Linebackers",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "D’evelyn High School - Linebackers (2015-2019)"
+   },
+   {
+    "org": "University of Northern Colorado",
+    "level": "NCAA D-I FCS",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2011,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Played at University of Northern Colorado from 2009-2011"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "Nick Holeton",
+  "program_id": "ncaa-790",
+  "current_title": "Asst. Football Coach | Offensive Line",
+  "bio_url": "https://winonastatewarriors.com/sports/football/roster/coaches/nick-holeton/1607",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Winona State University",
+    "level": "NCAA D-II",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Joined the Winona State staff as the Offensive Line coach in March 2026."
+   },
+   {
+    "org": "McKendree University",
+    "level": "NCAA D-II",
+    "role": "Offensive Coordinator / Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Offensive Coordinator / Offensive Line Coach Fall of 2025"
+   },
+   {
+    "org": "McKendree University",
+    "level": "NCAA D-II",
+    "role": "Run Game Coordinator / Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Run Game Coordinator / Offensive Line Coach 2022 – 2024 season"
+   },
+   {
+    "org": "Berry College",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Berry College (June 2021 – May 2022) Offensive Line Coach"
+   },
+   {
+    "org": "Eastern Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line Graduate Assistant",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Eastern Michigan (March 2019 – May 2021) Offensive Line Graduate Assistant"
+   },
+   {
+    "org": "Lawrence Technological University",
+    "level": "NAIA",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Lawrence Tech University (July 2017 – February 2019) Offensive Line Coach"
+   },
+   {
+    "org": "Loras College",
+    "level": "NCAA D-III",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Tight Ends Coach July 2016 – July 2017"
+   },
+   {
+    "org": "Loras College",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Running Backs Coach (January 2014 – July 2016)"
+   },
+   {
+    "org": "Loras College",
+    "level": "NCAA D-III",
+    "role": "Player (offensive line)",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2012,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Played at Loras College 2009 – 2012"
+   }
+  ],
+  "notes": "Month-dated ranges converted to fall seasons covered. Played four years at Loras; graduation not stated."
+ },
+ {
+  "name": "Matt Linehan",
+  "program_id": "ncaa-790",
+  "current_title": "Asst. Football Coach | Wide Receivers",
+  "bio_url": "https://winonastatewarriors.com/sports/football/roster/coaches/matt-linehan/1608",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Winona State University",
+    "level": "NCAA D-II",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Joined the Winona State staff as the Wide Receivers coach in March 2026."
+   },
+   {
+    "org": "University of Idaho",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Offensive Coordinator / Quarterbacks 2025"
+   },
+   {
+    "org": "University of Idaho",
+    "level": "NCAA D-I FCS",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Wide Receivers 2022 – 2024"
+   },
+   {
+    "org": "University of Missouri",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant – Quarterbacks / Wide Receivers",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Missouri (2021) Graduate Assistant – Quarterbacks / Wide Receivers"
+   },
+   {
+    "org": "San Diego State University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant Quarterbacks",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "San Diego State (2020) Graduate Assistant Quarterbacks"
+   },
+   {
+    "org": "University of Idaho",
+    "level": "NCAA D-I FBS",
+    "role": "Player (quarterback)",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2017,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Played at Idaho from 2014-2017"
+   },
+   {
+    "org": "Salt Lake Stallions",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Played professionally with the Salt Lake Stallions in 2019."
+   }
+  ],
+  "notes": "Idaho was FBS (Sun Belt) during playing career, FCS during coaching stints."
+ },
+ {
+  "name": "Deven Dettloff",
+  "program_id": "ncaa-790",
+  "current_title": "Asst. Football Coach | Running Backs",
+  "bio_url": "https://winonastatewarriors.com/sports/football/roster/coaches/deven-dettloff/1603",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Augustana College (Illinois)",
+  "stints": [
+   {
+    "org": "Winona State University",
+    "level": "NCAA D-II",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Joined the Winona State football staff as the Running Back’s Coach in March, 2025"
+   },
+   {
+    "org": "University of Dubuque",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant and Film Coordinator (DL, then RB)",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "University of Dubuque Graduate Assistant and Film Coordinator (2023-2025)"
+   },
+   {
+    "org": "Augustana College (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Player (tight end)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Played TE at Augustana College (Rock Island, IL)"
+   }
+  ],
+  "notes": "Dubuque listed 2023-2025; two seasons (2023, 2024) per text. Bachelor's 2019 Augustana; master's 2025 Dubuque."
+ },
+ {
+  "name": "Nixon Heggie",
+  "program_id": "ncaa-790",
+  "current_title": "Asst. Football Coach | Special Teams Coordinator/Linebackers",
+  "bio_url": "https://winonastatewarriors.com/sports/football/roster/coaches/nixon-heggie/1604",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Winona State University",
+    "level": "NCAA D-II",
+    "role": "Outside Linebackers Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Joined the Winona State football staff as the Outside Linebackers Coach in March, 2025."
+   },
+   {
+    "org": "Eastern New Mexico University",
+    "level": "NCAA D-II",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Eastern New Mexico University (NM) – Defensive Line Coach (2025)"
+   },
+   {
+    "org": "Logan High School (UT)",
+    "level": "high school",
+    "role": "Linebackers / Special Teams Coordinator / Interim Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Logan High School (UT) – Linebackers / Special Teams Coordinator / Interim Defensive Coordinator (2024)"
+   },
+   {
+    "org": "Utah State University",
+    "level": "NCAA D-I FBS",
+    "role": "Student Assistant",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Utah State University (UT) – Student Assistant (2021-2024)"
+   },
+   {
+    "org": "Raymond High School (Alberta)",
+    "level": "high school",
+    "role": "Player (DL/OL)",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2018,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "3 year varsity starter at Raymond High School (2015-2018)"
+   }
+  ],
+  "notes": "Winona State start (March 2025) and ENMU (2025) dates conflict as stated in bio."
+ },
+ {
+  "name": "Gunnar Bagstad",
+  "program_id": "ncaa-790",
+  "current_title": "Asst. Football Coach",
+  "bio_url": "https://winonastatewarriors.com/sports/football/roster/coaches/gunnar-bagstad/1610",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Winona State University",
+    "level": "NCAA D-II",
+    "role": "Asst. Football Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Asst. Football Coach"
+   }
+  ],
+  "notes": "No bio text on page."
+ },
+ {
+  "name": "Hamilcar Rashed Jr.",
+  "program_id": "ncaa-790",
+  "current_title": "Asst. Football Coach",
+  "bio_url": "https://winonastatewarriors.com/sports/football/roster/coaches/hamilcar-rashed-jr-/1611",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Winona State University",
+    "level": "NCAA D-II",
+    "role": "Asst. Football Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Asst. Football Coach"
+   }
+  ],
+  "notes": "No bio text on page."
+ }
+]

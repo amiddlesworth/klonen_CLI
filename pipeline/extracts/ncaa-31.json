@@ -1,0 +1,3560 @@
+[
+ {
+  "name": "Ryan Silverfield",
+  "program_id": "ncaa-31",
+  "current_title": "Head Coach",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/ryan-silverfield",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Hampden-Sydney College",
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "has been named the 35th head coach of the Arkansas Razorbacks"
+   },
+   {
+    "org": "University of Memphis",
+    "level": "NCAA D-I FBS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "since taking over the Memphis program in December 2019, going 50-25"
+   },
+   {
+    "org": "University of Memphis",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line Coach / Run Game Coordinator / Assistant Head Coach / Deputy Head Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "joined the Memphis staff in 2016 as the team's offensive line coach"
+   },
+   {
+    "org": "Arizona State University",
+    "level": "NCAA D-I FBS",
+    "role": "Senior Offensive Analyst",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "split the 2015 season at Arizona State as a senior offensive analyst"
+   },
+   {
+    "org": "Detroit Lions",
+    "level": "pro/semi-pro",
+    "role": "Assistant Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "with the NFL's Detroit Lions as an assistant offensive line coach"
+   },
+   {
+    "org": "University of Toledo",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Consultant",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2014, as an offensive consultant, he helped Toledo to a 9-4 mark"
+   },
+   {
+    "org": "Minnesota Vikings",
+    "level": "pro/semi-pro",
+    "role": "Offensive and Defensive Lines",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent six seasons with the Minnesota Vikings (2008-13) working with both the offensive and defensive lines"
+   }
+  ],
+  "notes": "Bio truncated mid-sentence; mentions 18+ years of high school, college and NFL coaching without listing earlier stops. Memphis assistant roles: run game coordinator 2017, assistant head coach and deputy head coach 2018. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Cory Sanders",
+  "program_id": "ncaa-31",
+  "current_title": "Defensive Coordinator",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/cory-sanders",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Saint Joseph's College (Ind.)",
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Cory Sanders joins the Arkansas staff as the Razorbacks' defensive coordinator"
+   },
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2007 North Central - Defensive Backs"
+   },
+   {
+    "org": "Elmhurst College",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2008-09 Elmhurst - Defensive Backs"
+   },
+   {
+    "org": "Saint Joseph's College (Ind.)",
+    "level": "NCAA D-II",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2010 Saint Joseph's (Ind.) - Defensive Coordinator"
+   },
+   {
+    "org": "Saint Joseph's College (Ind.)",
+    "level": "NCAA D-II",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2011-14 Saint Joseph's (Ind.) - Head Coach"
+   },
+   {
+    "org": "University of West Florida",
+    "level": "NCAA D-II",
+    "role": "Defensive Coordinator, Defensive Backs",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2015-16 West Florida - Defensive Coordinator, Defensive Backs"
+   },
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Backs",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017 Western Michigan - Defensive Backs"
+   },
+   {
+    "org": "University of Pittsburgh",
+    "level": "NCAA D-I FBS",
+    "role": "Secondary/Safeties",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018-23 Pitt - Secondary/Safeties"
+   },
+   {
+    "org": "University of Pittsburgh",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Head Coach, Secondary/Safeties",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024-25 Pitt - Assistant Head Coach, Secondary/Safeties"
+   },
+   {
+    "org": "University of Pittsburgh",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": 2026,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2026 Pitt - Defensive Coordinator"
+   },
+   {
+    "org": "Saint Joseph's College (Ind.)",
+    "level": "NCAA D-II",
+    "role": "Defensive Back",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2006,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "PLAYING CAREER 2003-06 Saint Joseph's (Ind.)"
+   }
+  ],
+  "notes": "Named Arkansas defensive coordinator December 10, 2026; first Arkansas season not stated, so start_year left null. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Jake Spavital",
+  "program_id": "ncaa-31",
+  "current_title": "Offensive Coordinator",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/jake-spavital",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Missouri State",
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jake Spavital arrives in Fayetteville after spending the previous three seasons as the offensive coordinator"
+   },
+   {
+    "org": "Baylor University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2026,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "previous three seasons as the offensive coordinator and quarterbacks coach at Baylor"
+   },
+   {
+    "org": "University of California, Berkeley",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "At Cal as the offensive coordinator in 2023"
+   },
+   {
+    "org": "Texas State University",
+    "level": "NCAA D-I FBS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as the head coach at Texas State for four seasons (2019-22)"
+   },
+   {
+    "org": "West Virginia University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent the 2017 and 2018 seasons as the offensive coordinator at West Virginia"
+   }
+  ],
+  "notes": "Bio truncated at 2016 stop ('first stop in the Golden S...'). Bio says WVU 2017-18 was his second stint there and lists QBs worked with at Houston, Texas A&M, Oklahoma State, West Virginia and Cal, but those earlier stints have no roles/years so are not extracted. Baylor years derived from 2026 stats and 'previous three seasons'. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Chad Lunsford",
+  "program_id": "ncaa-31",
+  "current_title": "Special Teams Coordinator",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/chad-lunsford",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Georgia College",
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Chad Lunsford joins the Arkansas staff after most recently serving as the special teams coordinator for Auburn in 2025"
+   },
+   {
+    "org": "Georgia Military College",
+    "level": "NJCAA/JUCO",
+    "role": "Student Assistant",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 1996,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1996 Georgia Military – Student Assistant"
+   },
+   {
+    "org": "Georgia Military College",
+    "level": "NJCAA/JUCO",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1997-99 Georgia Military – Running Backs"
+   },
+   {
+    "org": "Georgia Military College",
+    "level": "NJCAA/JUCO",
+    "role": "Running Backs/Linebackers",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2000 Georgia Military – Running Backs/Linebackers"
+   },
+   {
+    "org": "Appalachian State University",
+    "level": "NCAA D-I FCS",
+    "role": "Tight Ends",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2001-02 Appalachian State – Tight Ends"
+   },
+   {
+    "org": "Georgia Southern University",
+    "level": "NCAA D-I FCS",
+    "role": "Slotbacks",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2003-05 Georgia Southern – Slotbacks"
+   },
+   {
+    "org": "Griffin High School (Ga.)",
+    "level": "high school",
+    "role": "Linebackers",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2006 Griffin HS (Ga.) – Linebackers"
+   },
+   {
+    "org": "Georgia Military College",
+    "level": "NJCAA/JUCO",
+    "role": "Special Teams/Linebackers",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2007-08 Georgia Military – Special Teams/Linebackers"
+   },
+   {
+    "org": "Auburn University",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Scouting and Player Personnel",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2009-12 Auburn – Director of Scouting and Player Personnel"
+   },
+   {
+    "org": "Georgia Southern University",
+    "level": "NCAA D-I FCS",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2013 Georgia Southern – Wide Receivers"
+   },
+   {
+    "org": "Georgia Southern University",
+    "level": "NCAA D-I FBS",
+    "role": "Tight Ends",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2014-15 Georgia Southern – Tight Ends"
+   },
+   {
+    "org": "Georgia Southern University",
+    "level": "NCAA D-I FBS",
+    "role": "Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016 Georgia Southern – Special Teams Coordinator"
+   },
+   {
+    "org": "Georgia Southern University",
+    "level": "NCAA D-I FBS",
+    "role": "Interim Head Coach/Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017 Georgia Southern – Interim Head Coach/Special Teams Coordinator"
+   },
+   {
+    "org": "Georgia Southern University",
+    "level": "NCAA D-I FBS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018-21 Georgia Southern – Head Coach"
+   },
+   {
+    "org": "Florida Atlantic University",
+    "level": "NCAA D-I FBS",
+    "role": "Special Teams Coordinator/Tight Ends",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022 Florida Atlantic – Special Teams Coordinator/Tight Ends"
+   },
+   {
+    "org": "Florida Atlantic University",
+    "level": "NCAA D-I FBS",
+    "role": "Associate Head Coach/Special Teams Coordinator/Tight Ends",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023-24 Florida Atlantic – Associate Head Coach/Special Teams Coordinator/Tight Ends"
+   },
+   {
+    "org": "Florida Atlantic University",
+    "level": "NCAA D-I FBS",
+    "role": "Interim Head Coach/Special Teams Coordinator/Tight Ends",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024 Florida Atlantic – Interim Head Coach/Special Teams Coordinator/Tight Ends"
+   },
+   {
+    "org": "Auburn University",
+    "level": "NCAA D-I FBS",
+    "role": "Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2025 Auburn – Special Teams Coordinator"
+   }
+  ],
+  "notes": "Georgia Southern 2013 level set FCS (program moved to FBS in 2014; not stated in bio). Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Deron Wilson",
+  "program_id": "ncaa-31",
+  "current_title": "co-Defensive Coordinator/Secondary",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/deron-wilson",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Southern Miss",
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "co-Defensive Coordinator/Secondary",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Deron Wilson returning as the team's co-Defensive Coordinator/Secondary coach"
+   },
+   {
+    "org": "UTSA",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant/Defense",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016-17 UTSA – Graduate Assistant/Defense"
+   },
+   {
+    "org": "UTSA",
+    "level": "NCAA D-I FBS",
+    "role": "Cornerbacks",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018-19 UTSA – Cornerbacks"
+   },
+   {
+    "org": "McNeese State University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2020-21 McNeese – Defensive Coordinator"
+   },
+   {
+    "org": "University of Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Quality Control/CBs",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022 Florida – Quality Control/CBs"
+   },
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Secondary",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023-24 Arkansas – Secondary"
+   },
+   {
+    "org": "University of Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Backs",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2025 Florida – Defensive Backs"
+   },
+   {
+    "org": "University of Southern Mississippi",
+    "level": "NCAA D-I FBS",
+    "role": "Cornerback",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2012,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Wilson was a standout cornerback at Southern Miss from 2010-12"
+   }
+  ],
+  "notes": "Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Kynjee' Cotton",
+  "program_id": "ncaa-31",
+  "current_title": "Defensive Run Game Coordinator/DL",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/kynjee-cotton",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Alabama State",
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Run Game Coordinator/DL",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Kynjee' Cotton set to serve as the Defensive Run Game Coordinator/Defensive Line coach"
+   },
+   {
+    "org": "Alabama State University",
+    "level": "NCAA D-I FCS",
+    "role": "Student Assistant",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2012 Alabama State – Student Assistant"
+   },
+   {
+    "org": "University of Alabama",
+    "level": "NCAA D-I FBS",
+    "role": "Strength & Conditioning",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2013 Alabama – Strength & Conditioning"
+   },
+   {
+    "org": "UAB",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2014 UAB – Graduate Assistant"
+   },
+   {
+    "org": "Birmingham-Southern College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2015 Birmingham Southern – Defensive Line"
+   },
+   {
+    "org": "University of North Carolina",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Quality Control",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016-17 North Carolina – Defensive Quality Control"
+   },
+   {
+    "org": "University of West Georgia",
+    "level": "NCAA D-II",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018 West Georgia – Defensive Line"
+   },
+   {
+    "org": "Samford University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Ends",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2019-21 Samford – Defensive Ends"
+   },
+   {
+    "org": "Kennesaw State University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Ends",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022 Kennesaw State – Defensive Ends"
+   },
+   {
+    "org": "LSU",
+    "level": "NCAA D-I FBS",
+    "role": "Senior Defensive Analyst",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023 LSU – Senior Defensive Analyst"
+   },
+   {
+    "org": "Miami Dolphins",
+    "level": "pro/semi-pro",
+    "role": "Assistant Defensive Line",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024-25 Miami Dolphins – Assistant Defensive Line"
+   },
+   {
+    "org": "Alabama State University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Lineman",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2011,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Playing Experience 2008-11 Alabama State"
+   }
+  ],
+  "notes": "Alabama 2013 role was strength and conditioning intern working with football, baseball and rowing. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Eddie Hicks",
+  "program_id": "ncaa-31",
+  "current_title": "Cornerbacks",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/eddie-hicks",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Southern Miss",
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Cornerbacks",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Eddie Hicks named the cornerbacks coach"
+   },
+   {
+    "org": "Alcorn State University",
+    "level": "NCAA D-I FCS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2012 Alcorn State – Graduate Assistant"
+   },
+   {
+    "org": "University of Cincinnati",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2013 Cincinnati – Graduate Assistant"
+   },
+   {
+    "org": "University of California, Berkeley",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Quality Control",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2014 Cal – Defensive Quality Control"
+   },
+   {
+    "org": "Murray State University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Backs",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2015 Murray State – Defensive Backs"
+   },
+   {
+    "org": "Austin Peay State University",
+    "level": "NCAA D-I FCS",
+    "role": "Cornerbacks",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016-17 Austin Peay – Cornerbacks"
+   },
+   {
+    "org": "University of Southern Mississippi",
+    "level": "NCAA D-I FBS",
+    "role": "Cornerbacks",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018 Southern Miss – Cornerbacks"
+   },
+   {
+    "org": "University of North Carolina at Charlotte",
+    "level": "NCAA D-I FBS",
+    "role": "Cornerbacks",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2019-21 Charlotte – Cornerbacks"
+   },
+   {
+    "org": "Jacksonville State University",
+    "level": "NCAA D-I FCS",
+    "role": "Cornerbacks",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2022 Jacksonville State – Cornerbacks"
+   },
+   {
+    "org": "LSU",
+    "level": "NCAA D-I FBS",
+    "role": "Lead Defensive Analyst",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023-24 LSU – Lead Defensive Analyst"
+   },
+   {
+    "org": "University of Cincinnati",
+    "level": "NCAA D-I FBS",
+    "role": "Cornerbacks",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2025 Cincinnati – Cornerbacks"
+   },
+   {
+    "org": "University of Southern Mississippi",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Back",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2009,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Playing Experience 2006-09 Southern Miss"
+   }
+  ],
+  "notes": "Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "David Johnson",
+  "program_id": "ncaa-31",
+  "current_title": "Assistant Head Coach/Running Backs",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/david-johnson",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Nicholls State",
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Head Coach/Running Backs",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "David Johnson joins the Arkansas staff from Florida State"
+   },
+   {
+    "org": "Florida State University",
+    "level": "NCAA D-I FBS",
+    "role": "Running Backs / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "coached the Seminoles running backs and served as the program's recruiting coordinator since 2020"
+   },
+   {
+    "org": "University of Tennessee",
+    "level": "NCAA D-I FBS",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "leading the Volunteers' wide receivers in 2018"
+   },
+   {
+    "org": "University of Tennessee",
+    "level": "NCAA D-I FBS",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "before taking of the team's running backs in 2019"
+   },
+   {
+    "org": "University of Memphis",
+    "level": "NCAA D-I FBS",
+    "role": "Wide Receivers / Passing Game Coordinator",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "at Memphis during the 2016-17 seasons as the Tigers' wide receivers coach and passing game coordinator"
+   },
+   {
+    "org": "Tulane University",
+    "level": "NCAA D-I FBS",
+    "role": "Running Backs / Tight Ends",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Johnson spent four seasons at Tulane coaching running backs and tight ends"
+   },
+   {
+    "org": "John F. Kennedy High School (La.)",
+    "level": "high school",
+    "role": "Wide Receivers / Tight Ends / Offensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "at his alma mater, John F. Kennedy HS in Louisiana, as the team's wide receivers and tight ends coach"
+   },
+   {
+    "org": "O. Perry Walker High School (La.)",
+    "level": "high school",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "becoming the offensive coordinator at O. Perry Walker HS"
+   }
+  ],
+  "notes": "Bio truncated. Tulane four seasons (included 2013) with no exact years. FSU end year derived from hire at Arkansas. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Marcus Johnson",
+  "program_id": "ncaa-31",
+  "current_title": "Offensive Line",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/marcus-johnson",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Ole Miss",
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Marcus Johnson coaching the offensive line"
+   },
+   {
+    "org": "Duke University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Strength & Conditioning",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2011-12 Duke – Assistant Strength & Conditioning"
+   },
+   {
+    "org": "Duke University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Quality Control",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2013-15 Duke – Offensive Quality Control"
+   },
+   {
+    "org": "Duke University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016-17 Duke – Offensive Line"
+   },
+   {
+    "org": "Mississippi State University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018-19 Mississippi State – Offensive Line"
+   },
+   {
+    "org": "University of Missouri",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2020 Missouri – Offensive Line"
+   },
+   {
+    "org": "University of Missouri",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Head Coach/Run Game Coordinator/OL",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2021-22 Missouri – Assistant Head Coach/Run Game Coordinator/OL"
+   },
+   {
+    "org": "Purdue University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023-24 Purdue – Offensive Line"
+   },
+   {
+    "org": "Ohio State University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Offensive Line",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2025 Ohio State – Assistant Offensive Line"
+   },
+   {
+    "org": "University of Mississippi",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2004,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Playing Experience 2001-04 Ole Miss"
+   },
+   {
+    "org": "Minnesota Vikings",
+    "level": "pro/semi-pro",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2008,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2005-08 Minnesota Vikings"
+   },
+   {
+    "org": "Tampa Bay Buccaneers",
+    "level": "pro/semi-pro",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2009,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "2009 Tampa Bay Buccaneers"
+   }
+  ],
+  "notes": "Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Jeff Myers",
+  "program_id": "ncaa-31",
+  "current_title": "Run Game Coordinator/Offensive Line",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/jeff-myers",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Toledo",
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Run Game Coordinator/Offensive Line",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Jeff Myers was named Arkansas' run game coordinator and offensive line coach"
+   },
+   {
+    "org": "University of Toledo",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2015 Toledo – Graduate Assistant"
+   },
+   {
+    "org": "Iowa State University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016-17 Iowa State – Graduate Assistant"
+   },
+   {
+    "org": "Iowa State University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Quality Control",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018 Iowa State – Offensive Quality Control"
+   },
+   {
+    "org": "Iowa State University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018-22 Iowa State – Offensive Line"
+   },
+   {
+    "org": "University of Memphis",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023 Memphis – Offensive Line"
+   },
+   {
+    "org": "University of Memphis",
+    "level": "NCAA D-I FBS",
+    "role": "Running Game Coordinator/Offensive Line",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024-25 Memphis – Running Game Coordinator/Offensive Line"
+   },
+   {
+    "org": "University of Toledo",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2014,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Playing Experience 2010-14 Toledo"
+   }
+  ],
+  "notes": "Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Larry Smith",
+  "program_id": "ncaa-31",
+  "current_title": "Wide Receivers",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/larry-smith",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Vanderbilt",
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Larry Smith has been tabbed to lead the Arkansas wide receivers"
+   },
+   {
+    "org": "Jacksonville State University",
+    "level": "NCAA D-I FCS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2013 Jacksonville State – Graduate Assistant"
+   },
+   {
+    "org": "Jacksonville State University",
+    "level": "NCAA D-I FCS",
+    "role": "Quarterbacks",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2014-15 Jacksonville State – Quarterbacks"
+   },
+   {
+    "org": "UAB",
+    "level": "NCAA D-I FBS",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016-22 UAB – Wide Receivers"
+   },
+   {
+    "org": "University of Memphis",
+    "level": "NCAA D-I FBS",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2023-25 Memphis – Wide Receivers"
+   },
+   {
+    "org": "Vanderbilt University",
+    "level": "NCAA D-I FBS",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2011,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Playing Experience 2007-11 Vanderbilt"
+   }
+  ],
+  "notes": "Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Landius Wilkerson",
+  "program_id": "ncaa-31",
+  "current_title": "Defensive Line",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/landius-wilkerson",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Alabama State",
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "former Tulane defensive line coach Landius Wilkerson to tutor the Hogs' defensive line"
+   },
+   {
+    "org": "McMinn Central High School (Tenn.)",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2005-09 McMinn Central HS (Tenn.)"
+   },
+   {
+    "org": "Huntingdon College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2010-17 Huntingdon College – Defensive Line"
+   },
+   {
+    "org": "Jacksonville State University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Ends",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018-19 Jacksonville State – Defensive Ends"
+   },
+   {
+    "org": "University of Tennessee at Chattanooga",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Line/Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2020 Chattanooga – Defensive Line/Recruiting Coordinator"
+   },
+   {
+    "org": "University of South Alabama",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2021-23 South Alabama – Defensive Line"
+   },
+   {
+    "org": "Tulane University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024-25 Tulane – Defensive Line"
+   },
+   {
+    "org": "Alabama State University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2004,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Playing Experience 2000-04 Alabama State"
+   }
+  ],
+  "notes": "Also participated in track at Alabama State (no years). Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Noah Franklin",
+  "program_id": "ncaa-31",
+  "current_title": "Head Strength & Conditioning Coach",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/noah-franklin",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Oklahoma State",
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Head Strength & Conditioning Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Noah Franklin named the Head Strength and Conditioning coach"
+   },
+   {
+    "org": "University of Louisiana Monroe",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "beginning his coaching career as a graduate assistant at ULM"
+   },
+   {
+    "org": "University of Memphis",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant (Offensive Line) / Assistant Strength and Conditioning Coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "originally joined the Tigers' staff in 2012 as a graduate assistant working with the team's offensive line"
+   },
+   {
+    "org": "Oakland Raiders",
+    "level": "pro/semi-pro",
+    "role": "Strength and Conditioning Staff",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He joined the Oakland Raiders' staff in 2014"
+   },
+   {
+    "org": "University of Memphis",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Athletic Performance",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "eight seasons with the Tigers, including the last six as the Director of Athletic Performance"
+   },
+   {
+    "org": "Oklahoma State University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Franklin was an offensive lineman at Oklahoma State"
+   },
+   {
+    "org": "Carolina Panthers",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "spent time in the NFL with the Carolina Panthers and Detroit Lions"
+   },
+   {
+    "org": "Detroit Lions",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "spent time in the NFL with the Carolina Panthers and Detroit Lions"
+   }
+  ],
+  "notes": "First Memphis stint and Raiders end years not stated. Director of Athletic Performance years derived from 'last six' seasons ending 2025. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Andrew Tokarz",
+  "program_id": "ncaa-31",
+  "current_title": "Sr. Associate Director of Strength & Conditioning",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/andrew-tokarz",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Worcester State",
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Sr. Associate Director of Strength & Conditioning",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Andrew Tokarz enters his first season at Arkansas in 2026"
+   },
+   {
+    "org": "University of Memphis",
+    "level": "NCAA D-I FBS",
+    "role": "Strength and Conditioning Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "previous seven years at Memphis (2019-pres.)"
+   },
+   {
+    "org": "Rutgers University",
+    "level": "NCAA D-I FBS",
+    "role": "Strength and Conditioning Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Rutgers (2016-18)"
+   },
+   {
+    "org": "University of Nevada",
+    "level": "NCAA D-I FBS",
+    "role": "Strength and Conditioning Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Nevada (2014-16)"
+   },
+   {
+    "org": "Mercer University",
+    "level": "NCAA D-I FCS",
+    "role": "Strength and Conditioning Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Mercer (2014)"
+   },
+   {
+    "org": "University of Massachusetts",
+    "level": "NCAA D-I FBS",
+    "role": "Strength and Conditioning Coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "UMass (2013-14)"
+   },
+   {
+    "org": "Portland State University",
+    "level": "NCAA D-I FCS",
+    "role": "Strength and Conditioning Coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Portland State (2012-13)"
+   },
+   {
+    "org": "Worcester State University",
+    "level": "NCAA D-III",
+    "role": "Strength and Conditioning Coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Worcester State (2012)"
+   }
+  ],
+  "notes": "Roles at prior stops not specified beyond strength and conditioning coach. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "David Young",
+  "program_id": "ncaa-31",
+  "current_title": "Associate Director of Strength & Conditioning",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/david-young",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Central College",
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Associate Director of Strength & Conditioning",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "David Young enters his first season at Arkansas in 2026"
+   },
+   {
+    "org": "University of Tennessee",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Football Performance",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "assistant director of football performance at Tennessee (2022-25)"
+   },
+   {
+    "org": "UCF",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Sports Performance",
+    "sport": "unspecified",
+    "start_year": 2017,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as assistant director of sports performance since 2017"
+   },
+   {
+    "org": "Vassar College",
+    "level": "NCAA D-III",
+    "role": "Head Strength and Conditioning Coach",
+    "sport": "multiple sports",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "head strength and conditioning coach at Vassar College"
+   },
+   {
+    "org": "San Francisco 49ers",
+    "level": "pro/semi-pro",
+    "role": "Strength and Conditioning Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "previously worked with the San Francisco 49ers"
+   },
+   {
+    "org": "University of Memphis",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Strength and Conditioning Coach / Graduate Assistant / Intern",
+    "sport": "unspecified",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "worked as an assistant strength and conditioning coach, graduate assistant and intern during his tenure at Memphis"
+   },
+   {
+    "org": "Central College",
+    "level": "NCAA D-III",
+    "role": "Student Strength and Conditioning Coach",
+    "sport": "unspecified",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "where he was a student strength and conditioning coach"
+   }
+  ],
+  "notes": "Also 'gained experience at Iowa' (role unspecified, not extracted). UCF end year not stated (presumably 2021). Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Keith Blank",
+  "program_id": "ncaa-31",
+  "current_title": "Assistant Strength & Conditioning",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/keith-blank",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "West Texas A&M",
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Strength & Conditioning",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Keith Blank enters his first season at Arkansas in 2026"
+   },
+   {
+    "org": "Oregon State University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Strength and Conditioning Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "assistant strength and conditioning coach at Oregon State (2024-25)"
+   },
+   {
+    "org": "University of Memphis",
+    "level": "NCAA D-I FBS",
+    "role": "Intern / Assistant Strength and Conditioning Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent three seasons Memphis (2021-23)"
+   },
+   {
+    "org": "West Texas A&M University",
+    "level": "NCAA D-II",
+    "role": "Cornerback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "football playing career at West Texas A&M, where he started 24 games over two years at cornerback"
+   }
+  ],
+  "notes": "Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Rashad Jefferson",
+  "program_id": "ncaa-31",
+  "current_title": "Assistant Strength & Conditioning",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/rashad-jefferson",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Valdosta State",
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Strength & Conditioning",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Rashad Jefferson enters his first season at Arkansas in 2026"
+   },
+   {
+    "org": "Mercer University",
+    "level": "NCAA D-I FCS",
+    "role": "Strength and Conditioning (football and softball)",
+    "sport": "football, softball",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "working with the football and softball programs at Mercer (2025-26)"
+   },
+   {
+    "org": "University of Georgia",
+    "level": "NCAA D-I FBS",
+    "role": "Strength and Conditioning Intern",
+    "sport": "unspecified",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as a strength and conditioning intern at Georgia (2024-25)"
+   },
+   {
+    "org": "Valdosta State University",
+    "level": "NCAA D-II",
+    "role": "Strength and Conditioning Intern",
+    "sport": "football, softball, tennis",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "strength and conditioning intern at his alma mater, Valdosta State, from 2018-19"
+   }
+  ],
+  "notes": "Also worked as a personal trainer 2016-20 (non-team job, not extracted). Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Reid Peters",
+  "program_id": "ncaa-31",
+  "current_title": "Return to Play Specialist",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/reid-peters",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Winona State",
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Return to Play Specialist",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Reid Peters enters his first season at Arkansas in 2026"
+   },
+   {
+    "org": "College of William & Mary",
+    "level": "NCAA D-I FCS",
+    "role": "Strength & Conditioning Assistant (Football)",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Peters joined the W&M Sports Performance Department in 2022"
+   },
+   {
+    "org": "College of William & Mary",
+    "level": "NCAA D-I FCS",
+    "role": "Director of Football Performance",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "promoted to the Director of Football Performance in 2025"
+   },
+   {
+    "org": "Warner University",
+    "level": "NAIA",
+    "role": "Director of Strength & Conditioning",
+    "sport": "multiple sports",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "director of strength & conditioning at Warner University in 2021-22"
+   },
+   {
+    "org": "Winona State University",
+    "level": "NCAA D-II",
+    "role": "Strength & Conditioning Intern",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Winona State, in 2018 as the strength & conditioning intern for the university's football program"
+   },
+   {
+    "org": "UCF",
+    "level": "NCAA D-I FBS",
+    "role": "Strength & Conditioning Intern",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "strength & conditioning intern for the UCF football program in 2019"
+   },
+   {
+    "org": "University of New Hampshire",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Strength & Conditioning Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2019-20 year at New Hampshire as the assistant strength & conditioning coach"
+   },
+   {
+    "org": "Winona State University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant Strength & Conditioning Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "returned to Winona State in 2020-21, serving as the graduate assistant strength & conditioning coach"
+   },
+   {
+    "org": "Winona State University",
+    "level": "NCAA D-II",
+    "role": "Wide Receiver / Defensive Back",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2016,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Peters played wide receiver and defensive back under coach Tom Sawyer at Winona State from 2014-16"
+   }
+  ],
+  "notes": "Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Cole Forney",
+  "program_id": "ncaa-31",
+  "current_title": "Director of Sport Science",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/cole-forney",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Northwest Missouri State",
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Sport Science",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "strength and conditioning coaches Cole Forney and Zach Reed"
+   },
+   {
+    "org": "Florida A&M University",
+    "level": "NCAA D-I FCS",
+    "role": "Director of Sports Performance",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "five seasons at Florida A&M (2020-24) as the Rattlers' Director of Sports Performance"
+   },
+   {
+    "org": "University of Georgia",
+    "level": "NCAA D-I FBS",
+    "role": "Strength and Conditioning Staff",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he was a member of the strength and conditioning staff at Georgia"
+   },
+   {
+    "org": "Northwest Missouri State University",
+    "level": "NCAA D-II",
+    "role": "Outside Linebacker",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2017,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Forney played at Northwest Missouri State (2012-17)"
+   }
+  ],
+  "notes": "Arkansas start year from Feb 2025 support-staff announcement. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Dakota Tillman",
+  "program_id": "ncaa-31",
+  "current_title": "Assistant Special Teams Coordinator",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/dakota-tillman",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Special Teams Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Special Teams Coordinator"
+   }
+  ],
+  "notes": "Empty bio (or only news links); current job from header only. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Andy Rinehart",
+  "program_id": "ncaa-31",
+  "current_title": "Special Teams Quality Control",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/andy-rinehart",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Special Teams Quality Control",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Special Teams Quality Control"
+   }
+  ],
+  "notes": "Empty bio (or only news links); current job from header only. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Che Hendrix",
+  "program_id": "ncaa-31",
+  "current_title": "Senior Defensive Analyst",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/301357",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Senior Defensive Analyst",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Senior Defensive Analyst"
+   },
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Director of High School Relations",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Director of High School Relations Che Hendrix"
+   }
+  ],
+  "notes": "Bio is only news links; Feb 2025 announcement names him Director of High School Relations. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Simeon Blair",
+  "program_id": "ncaa-31",
+  "current_title": "Defensive Quality Control / Defensive Backs",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/simeon-blair",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Quality Control / Defensive Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive Quality Control / Defensive Backs"
+   }
+  ],
+  "notes": "Empty bio (or only news links); current job from header only. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Nick Mathews",
+  "program_id": "ncaa-31",
+  "current_title": "Offensive Quality Control / Research",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/nick-mathews-2",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Quality Control / Research",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Offensive Quality Control / Research"
+   }
+  ],
+  "notes": "Empty bio (or only news links); current job from header only. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Aaron Odom",
+  "program_id": "ncaa-31",
+  "current_title": "Offensive Quality Control / Wide Receivers",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/aaron-odom",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Quality Control / Wide Receivers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Offensive Quality Control / Wide Receivers"
+   }
+  ],
+  "notes": "Empty bio (or only news links); current job from header only. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Maurquice Shakir",
+  "program_id": "ncaa-31",
+  "current_title": "Offensive Quality Control / Offensive Line",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/maurquice-shakir",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Quality Control / Offensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Offensive Quality Control / Offensive Line"
+   }
+  ],
+  "notes": "Empty bio (or only news links); current job from header only. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Gaizka Crowley",
+  "program_id": "ncaa-31",
+  "current_title": "Executive Director of Player Acquisition",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/gaizka-crowley",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Florida State",
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Executive Director of Player Acquisition",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Gaizka Crowley serves as the Executive Director of Player Acquisition"
+   },
+   {
+    "org": "University of Arizona",
+    "level": "NCAA D-I FBS",
+    "role": "General Manager",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "two successful seasons at Arizona, where he was the General Manager"
+   },
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "General Manager",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Crowley spent one season at Western Michigan as the general manager"
+   },
+   {
+    "org": "UNLV",
+    "level": "NCAA D-I FBS",
+    "role": "Personnel (role unspecified)",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He helped UNLV grow the Rebels' roster from 2020-22"
+   },
+   {
+    "org": "Southern Illinois University",
+    "level": "NCAA D-I FCS",
+    "role": "Personnel Department",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was hired at Southern Illinois to run the Salukis' personnel department"
+   },
+   {
+    "org": "Lincoln High School (Tallahassee, Fla.)",
+    "level": "high school",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "began his career as an offensive line coach at Lincoln HS in Tallahassee"
+   }
+  ],
+  "notes": "Also worked at XOS Digital (Catapult), a sports technology company (not extracted). Arizona years derived from 2025 season. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Patrick Doherty",
+  "program_id": "ncaa-31",
+  "current_title": "Football Chief of Staff",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/patrick-doherty-2",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "St. John Fisher College",
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Football Chief of Staff",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Patrick Doherty serves as the Razorbacks' Football Chief of Staff"
+   },
+   {
+    "org": "Eastridge High School (N.Y.)",
+    "level": "high school",
+    "role": "Assistant / Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "began his career at Eastridge (N.Y.) High School (2004-2007), serving as offensive coordinator"
+   },
+   {
+    "org": "St. John Fisher College",
+    "level": "NCAA D-III",
+    "role": "Defensive Assistant",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "St. John Fisher College, where he served as a defensive assistant from 2008-2009"
+   },
+   {
+    "org": "Emporia State University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He spent the 2010 and 2011 seasons as a graduate assistant"
+   },
+   {
+    "org": "Emporia State University",
+    "level": "NCAA D-II",
+    "role": "Tight Ends",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "As tight ends coach in 2012"
+   },
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Quality Control Assistant",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "quality control assistant (2013)"
+   },
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "a graduate assistant (2014-15)"
+   },
+   {
+    "org": "University of Georgia",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Quality Control Assistant",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "With the Bulldogs he served as an offensive quality control assistant"
+   }
+  ],
+  "notes": "Emporia State three seasons working with defensive line and tight ends. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Amanda Gilpin",
+  "program_id": "ncaa-31",
+  "current_title": "Director of Football Operations",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/amanda-gilpin",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Football Operations",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Director of Football Operations"
+   },
+   {
+    "org": "UTSA",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Football Operations",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "four seasons at UTSA as the Director of Football Operations"
+   },
+   {
+    "org": "University of Tennessee",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Staff Assistant / Assistant to Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "she spent seven years working with the Volunteers' football program"
+   },
+   {
+    "org": "University of Mississippi",
+    "level": "NCAA D-I FBS",
+    "role": "Student Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "started in college athletics as a student assistant for Ole Miss"
+   },
+   {
+    "org": "University of Mississippi",
+    "level": "NCAA D-I FBS",
+    "role": "Recruiting Assistant",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "full-time recruiting assistant in 2005 under Ed Orgeron"
+   }
+  ],
+  "notes": "Bowl list mentions Arkansas seasons but dates unclear. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Izzy Dunn",
+  "program_id": "ncaa-31",
+  "current_title": "Administrative Assistant / Head Coach",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/izzy-dunn",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Administrative Assistant / Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Administrative Assistant / Head Coach"
+   }
+  ],
+  "notes": "Empty bio (or only news links); current job from header only. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "William Henges",
+  "program_id": "ncaa-31",
+  "current_title": "Administrative Assistant / Assistant Coaches",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/william-henges",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Administrative Assistant / Assistant Coaches",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Administrative Assistant / Assistant Coaches"
+   }
+  ],
+  "notes": "Empty bio (or only news links); current job from header only. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Scott Gasper",
+  "program_id": "ncaa-31",
+  "current_title": "Senior Director of Recruiting & Player Personnel",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/scott-gasper",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "West Virginia Wesleyan",
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Senior Director of Recruiting & Player Personnel",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Scott Gasper is the Senior Director of Recruiting & Player Personnel"
+   },
+   {
+    "org": "University of Memphis",
+    "level": "NCAA D-I FBS",
+    "role": "General Manager",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Tigers' General Manager since February 2025"
+   },
+   {
+    "org": "East Carolina University",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Player Personnel and Recruiting",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "director of player personnel and recruiting for three seasons at East Carolina"
+   },
+   {
+    "org": "West Virginia University",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Recruiting",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He spent one year (2021) at West Virginia as the director of recruiting"
+   },
+   {
+    "org": "West Virginia University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "three years as the Mountaineers' offensive recruiting coordinator (2018-20)"
+   },
+   {
+    "org": "Indiana University",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Player Personnel",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Gasper was the director of player personnel at Indiana from 2015-18"
+   },
+   {
+    "org": "East Mississippi Community College",
+    "level": "NJCAA/JUCO",
+    "role": "Quarterbacks",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "East Mississippi Community College (EMCC) from 2012-14 as the Lions' quarterbacks coach"
+   },
+   {
+    "org": "Laurel High School (Md.)",
+    "level": "high school",
+    "role": "Offensive Coordinator/QB/WR",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "one season at Laurel HS (Md.) as the team's offensive coordinator/QB/WR coach in 2011"
+   },
+   {
+    "org": "Knoxville Catholic High School (Tenn.)",
+    "level": "high school",
+    "role": "Offensive Coordinator/QB/WR",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "three seasons at Knoxville Catholic HS (Tenn.) as the offensive coordinator/QB/WR coach from 2008-10"
+   },
+   {
+    "org": "Seton Hill University",
+    "level": "NCAA D-II",
+    "role": "Passing Game Coordinator/QB / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "five seasons Seton Hill (Pa.) as the passing game coordinator/QB coach"
+   },
+   {
+    "org": "Bethany College (W.Va.)",
+    "level": "NCAA D-III",
+    "role": "Punters / Passing Game Coordinator",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "coaching punters and serving as the passing game coordinator at Bethany College in 2003"
+   },
+   {
+    "org": "Gatesburg High School (Ill.)",
+    "level": "high school",
+    "role": "Special Teams",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "one year at Gatesburg HS (Ill.) in 2002 as the special teams coach"
+   },
+   {
+    "org": "Saint Joseph's College (Ind.)",
+    "level": "NCAA D-II",
+    "role": "Quarterbacks",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2001,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he coached the quarterbacks at St. Joseph's College (Ind.) in 2001"
+   },
+   {
+    "org": "West Virginia Wesleyan College",
+    "level": "NCAA D-II",
+    "role": "Quarterbacks/Wide Receivers",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "West Virginia Wesleyan from 1999-2000 as the quarterbacks and wide receivers coach"
+   },
+   {
+    "org": "Swedish National Team",
+    "level": "other",
+    "role": "Wide Receivers/Punters",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 1998,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "led the wide receivers and punters for the Swedish National team in 1998"
+   },
+   {
+    "org": "West Virginia Wesleyan College",
+    "level": "NCAA D-II",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1998,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "four-year starting quarterback at West Virginia Wesleyan from 1995-98"
+   },
+   {
+    "org": "Norfolk Nighthawks",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "arena football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Arena Football League for the Norfolk Nighthawks and Rochester Brigade"
+   },
+   {
+    "org": "Rochester Brigade",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "arena football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Arena Football League for the Norfolk Nighthawks and Rochester Brigade"
+   },
+   {
+    "org": "Orebro Black Knights",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "one year for the Orebro Black Knights in Sweden"
+   }
+  ],
+  "notes": "ECU years derived (three seasons between WVU 2021 and Memphis 2025). Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Fletcher Kelly",
+  "program_id": "ncaa-31",
+  "current_title": "Director of Scouting",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/fletcher-kelly",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Scouting",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Director of Scouting"
+   }
+  ],
+  "notes": "Empty bio (or only news links); current job from header only. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Blake Moore",
+  "program_id": "ncaa-31",
+  "current_title": "Assistant Director of Player Personnel",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/blake-moore",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Player Personnel",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Director of Player Personnel"
+   }
+  ],
+  "notes": "Empty bio (or only news links); current job from header only. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Ian Schmidt",
+  "program_id": "ncaa-31",
+  "current_title": "Assistant Director of Player Personnel",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/ian-schmidt",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Player Personnel",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Director of Player Personnel"
+   }
+  ],
+  "notes": "Empty bio (or only news links); current job from header only. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Cole Wright",
+  "program_id": "ncaa-31",
+  "current_title": "Assistant Director of Player Personnel",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/cole-wright",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Player Personnel",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Director of Player Personnel"
+   }
+  ],
+  "notes": "Empty bio (or only news links); current job from header only. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Darcy Daugherty",
+  "program_id": "ncaa-31",
+  "current_title": "Director of On-Campus Recruiting",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/darcy-daugherty",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Director of On-Campus Recruiting",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Director of On-Campus Recruiting"
+   }
+  ],
+  "notes": "Empty bio (or only news links); current job from header only. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Donavan Ellison",
+  "program_id": "ncaa-31",
+  "current_title": "Assistant Director of Recruiting",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/donavan-ellison",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Recruiting",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Director of Recruiting"
+   }
+  ],
+  "notes": "Empty bio (or only news links); current job from header only. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Alexis Bolding",
+  "program_id": "ncaa-31",
+  "current_title": "Graduate Assistant - On-Campus Recruiting",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/alexis-bolding",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant - On-Campus Recruiting",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Graduate Assistant - On-Campus Recruiting"
+   }
+  ],
+  "notes": "Empty bio (or only news links); current job from header only. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Danny Wheeler",
+  "program_id": "ncaa-31",
+  "current_title": "Director of Player Development",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/danny-wheeler",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Player Development",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Director of Player Development"
+   }
+  ],
+  "notes": "Empty bio (or only news links); current job from header only. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Neil Harrell",
+  "program_id": "ncaa-31",
+  "current_title": "Assistant Director of Player Development",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/neil-harrell",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Player Development",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Director of Player Development"
+   }
+  ],
+  "notes": "Empty bio (or only news links); current job from header only. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Jaylan Brown",
+  "program_id": "ncaa-31",
+  "current_title": "Graduate Assistant - Player Development",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/jaylan-brown",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant - Player Development",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Graduate Assistant - Player Development"
+   }
+  ],
+  "notes": "Empty bio (or only news links); current job from header only. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Hanna Axene-Sorensen",
+  "program_id": "ncaa-31",
+  "current_title": "Director of Football Relations",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/hanna-axene-sorensen",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Southern Methodist University",
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Football Relations",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Razorbacks as the Director of Football relations in the spring of 2023"
+   },
+   {
+    "org": "Southern Methodist University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director/Eligibility Coordinator, ADSA",
+    "sport": "multiple sports",
+    "start_year": 2020,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Director/Eligibility Coordinator for the Academic Development for Student-Athletes (ADSA) from 2020-23"
+   },
+   {
+    "org": "Southern Methodist University",
+    "level": "NCAA D-I FBS",
+    "role": "Academic Counselor for Men's Basketball",
+    "sport": "basketball",
+    "start_year": 2017,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the ADSA in the spring of 2017 as the Academic Counselor for Men's Basketball"
+   },
+   {
+    "org": "University of South Alabama",
+    "level": "NCAA D-I FBS",
+    "role": "Athletic Academic Advisor (Football)",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2016, Axene-Sorensen served as the Athletic Academic Advisor for the football program"
+   },
+   {
+    "org": "Southern Methodist University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant, Student Services",
+    "sport": "multiple sports",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Graduate Assistant from 2015-16 in the Student Services department"
+   },
+   {
+    "org": "Southern Methodist University",
+    "level": "NCAA D-I FBS",
+    "role": "Rower",
+    "sport": "rowing",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "competed for the rowing program for four years"
+   }
+  ],
+  "notes": "Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Brey Cook",
+  "program_id": "ncaa-31",
+  "current_title": "Manager of Alumni and High School Relations",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/brey-cook-2",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Manager of Alumni and High School Relations",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Manager of Alumni and High School Relations"
+   }
+  ],
+  "notes": "Empty bio (or only news links); current job from header only. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Jacob Tepp",
+  "program_id": "ncaa-31",
+  "current_title": "Director of Football Video",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/jacob-tepp",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Football Video",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Director of Football Video"
+   }
+  ],
+  "notes": "Empty bio (or only news links); current job from header only. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Ian Brewer",
+  "program_id": "ncaa-31",
+  "current_title": "Assistant Director of Football Video",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/ian-brewer",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Football Video",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Director of Football Video"
+   }
+  ],
+  "notes": "Empty bio (or only news links); current job from header only. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Marcus Clevenger",
+  "program_id": "ncaa-31",
+  "current_title": "Graduate Assistant - Football Video",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/marcus-clevenger",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant - Football Video",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Graduate Assistant - Football Video"
+   }
+  ],
+  "notes": "Empty bio (or only news links); current job from header only. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Dalton Withrow",
+  "program_id": "ncaa-31",
+  "current_title": "Director of Football Equipment Operations",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/dalton-withrow",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Central Arkansas",
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Football Equipment Operations",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Director of Football Equipment Operations – February 2022"
+   },
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Football Equipment",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "University of Arkansas - Assistant Director of Football Equipment (2021)"
+   },
+   {
+    "org": "University of Central Arkansas",
+    "level": "NCAA D-I FCS",
+    "role": "Director of Equipment Operations",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "University of Central Arkansas - Director of Equipment Operations (2017-2021)"
+   },
+   {
+    "org": "University of Central Arkansas",
+    "level": "NCAA D-I FCS",
+    "role": "Student Manager",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Served as a student Manager from 2013-17 at the University of Central Arkansas"
+   }
+  ],
+  "notes": "Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Dawson Barnthouse",
+  "program_id": "ncaa-31",
+  "current_title": "Assistant Director of Football Equipment Operations",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/dawson-barnthouse",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Football Equipment Operations",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Director of Football Equipment Operations"
+   }
+  ],
+  "notes": "Empty bio (or only news links); current job from header only. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "CJ Clower",
+  "program_id": "ncaa-31",
+  "current_title": "Graduate Assistant - Equipment",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/cj-clower",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant - Equipment",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Graduate Assistant - Equipment"
+   }
+  ],
+  "notes": "Empty bio (or only news links); current job from header only. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Natalie Grill",
+  "program_id": "ncaa-31",
+  "current_title": "Director of Football Nutrition",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/natalie-grill",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Football Nutrition",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Director of Football Nutrition"
+   }
+  ],
+  "notes": "Empty bio (or only news links); current job from header only. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Elly Speece",
+  "program_id": "ncaa-31",
+  "current_title": "Football Nutrition Assistant",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/elly-speece",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Football Nutrition Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Football Nutrition Assistant"
+   }
+  ],
+  "notes": "Empty bio (or only news links); current job from header only. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Vince Blankenship",
+  "program_id": "ncaa-31",
+  "current_title": "Assistant AD / Associate Director of Sports Medicine",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/vince-blankenship",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Georgia",
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant AD / Associate Director of Sports Medicine",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "adding head athletic trainer Vince Blankenship"
+   },
+   {
+    "org": "West Virginia University",
+    "level": "NCAA D-I FBS",
+    "role": "Athletic Training Staff",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "member of the West Virginia athletic training staff since 2014"
+   },
+   {
+    "org": "West Virginia University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Athletics Director/Head Athletic Trainer for Football",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Athletics Director/Head Athletic Trainer for Football since 2019"
+   },
+   {
+    "org": "Jacksonville Jaguars",
+    "level": "pro/semi-pro",
+    "role": "Athletic Training",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "worked with the Jacksonville Jaguars and the Detroit Lions in the NFL"
+   },
+   {
+    "org": "Detroit Lions",
+    "level": "pro/semi-pro",
+    "role": "Athletic Training",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "worked with the Jacksonville Jaguars and the Detroit Lions in the NFL"
+   },
+   {
+    "org": "University of Georgia",
+    "level": "NCAA D-I FBS",
+    "role": "Athletic Training (Football)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "and worked with the football program"
+   },
+   {
+    "org": "Augusta University",
+    "level": "other",
+    "role": "Part-time Athletic Trainer",
+    "sport": "multiple sports",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "part-time athletic trainer for University Hospital and Augusta University"
+   }
+  ],
+  "notes": "Arkansas start from Feb 2025 announcement; WVU end year derived. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "James Beasley",
+  "program_id": "ncaa-31",
+  "current_title": "Senior Assistant Athletic Trainer",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/james-beasley",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Senior Assistant Athletic Trainer",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Senior Assistant Athletic Trainer"
+   }
+  ],
+  "notes": "Empty bio (or only news links); current job from header only. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Paulina Piech",
+  "program_id": "ncaa-31",
+  "current_title": "Assistant Athletic Trainer",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/paulina-piech",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Northern Colorado",
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Athletic Trainer (Football)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Athletic Trainer (Football) - August 2024"
+   },
+   {
+    "org": "San Jose State University",
+    "level": "NCAA D-I FBS",
+    "role": "Associate Athletic Trainer",
+    "sport": "unspecified",
+    "start_year": 2021,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "San Jose State University – Associate Athletic Trainer (2021-2024)"
+   },
+   {
+    "org": "San Jose State University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant Athletic Trainer",
+    "sport": "unspecified",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "San Jose State University – Graduate Assistant Athletic Trainer (2019-2021)"
+   },
+   {
+    "org": "Lincoln High School",
+    "level": "high school",
+    "role": "Outreach Athletic Trainer",
+    "sport": "unspecified",
+    "start_year": 2019,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Lincoln High School – Outreach Athletic Trainer (2019-2020)"
+   }
+  ],
+  "notes": "Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Allie Charleson",
+  "program_id": "ncaa-31",
+  "current_title": "Assistant Athletic Trainer",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/allie-charleson",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Athletic Trainer",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Athletic Trainer"
+   }
+  ],
+  "notes": "Empty bio (or only news links); current job from header only. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Giovan Reyes",
+  "program_id": "ncaa-31",
+  "current_title": "Assistant Athletic Trainer",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/giovan-reyes",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Athletic Trainer",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Athletic Trainer"
+   }
+  ],
+  "notes": "Empty bio (or only news links); current job from header only. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Eliza Vandewalle",
+  "program_id": "ncaa-31",
+  "current_title": "Director of Creative Media",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/eliza-vandewalle",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Ball State University",
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Creative Media",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Razorbacks as the Director of Creative Media in the summer of 2025"
+   },
+   {
+    "org": "University of Wyoming",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Creative Video",
+    "sport": "multiple sports",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Director of Creative Video for the Wyoming Cowboys from the fall of 2023 to the summer of 2025"
+   },
+   {
+    "org": "Ball State University",
+    "level": "NCAA D-I FBS",
+    "role": "Coaches Film Student Videographer / Creative Videographer",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "coaches film student videographer and creative videographer for the Ball State Football team"
+   }
+  ],
+  "notes": "Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Landon Persinger",
+  "program_id": "ncaa-31",
+  "current_title": "Director of Graphic Design",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/landon-persinger",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Graphic Design",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Landon Persinger is the Director of Graphic Design for Arkansas Football"
+   },
+   {
+    "org": "University of Memphis",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Creative Media",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "as the Director of Creative Media at Memphis"
+   },
+   {
+    "org": "University of Connecticut",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Graphic Design",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as the Director of Graphic Design for UConn Football"
+   },
+   {
+    "org": "University of Akron",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Creative Media (student intern)",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "During the 2021 season, Persinger worked as the Director of Creative Media for Akron Football as a student intern"
+   },
+   {
+    "org": "Miami University (Ohio)",
+    "level": "NCAA D-I FBS",
+    "role": "Remote Graphics Intern",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "remotely interned with Miami (Ohio) Football and Akron Football"
+   }
+  ],
+  "notes": "Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ },
+ {
+  "name": "Jesus Wences",
+  "program_id": "ncaa-31",
+  "current_title": "Creative Content Producer",
+  "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/season/2026-27/staff/jesus-wences",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Creative Content Producer",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Creative Content Producer"
+   }
+  ],
+  "notes": "Empty bio (or only news links); current job from header only. Bundle header labels Arkansas NCAA Division III, but it is an SEC FBS program per the bios."
+ }
+]

@@ -1,0 +1,628 @@
+[
+ {
+  "name": "Wes Dodson",
+  "program_id": "ncaa-1162",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://lagrangepanthers.com/sports/football/roster/coaches/wes-dodson/293",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Western Michigan University",
+  "stints": [
+   {
+    "org": "LaGrange College",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "named the head coach of the LaGrange College football program in February 2023"
+   },
+   {
+    "org": "Hampden-Sydney College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator (began as Defensive Backs Coach / Special Teams Coordinator)",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Dodson spent 16 seasons (2007-2023) at Hampden-Sydney College in Farmville, Virginia"
+   },
+   {
+    "org": "William & Mary",
+    "level": "NCAA D-I FCS",
+    "role": "Safeties / Special Teams",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2005-2007, Dodson coached safeties and special teams at the College of William & Mary"
+   },
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant (Offensive Line / Defensive Secondary)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He began his coaching career as a graduate assistant at Western Michigan University, his alma mater"
+   },
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Safety (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "becoming a four-year letter winner for the Broncos at safety"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tony Talbert",
+  "program_id": "ncaa-1162",
+  "current_title": "Associate Head Football Coach - Defensive Coordinator",
+  "bio_url": "https://lagrangepanthers.com/sports/football/roster/coaches/tony-talbert/294",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Hampden-Sydney College",
+  "stints": [
+   {
+    "org": "LaGrange College",
+    "level": "NCAA D-III",
+    "role": "Associate Head Coach / Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Talbert joined Head Coach Wes Dodson's inaugural LaGrange College staff in February 2023"
+   },
+   {
+    "org": "Hampden-Sydney College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line / Special Teams Coordinator / Safeties / Recruiter",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served on the coaching staff at Hampden-Sydney College from 2021-2023, coaching the defensive line, coordinating special teams"
+   },
+   {
+    "org": "Hampden-Sydney College",
+    "level": "NCAA D-III",
+    "role": "Linebacker / Safety (player)",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2020,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Talbert played linebacker and safety for the Tigers from 2016-2020"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Michael McCarty",
+  "program_id": "ncaa-1162",
+  "current_title": "Assistant Football Coach - Offensive Coordinator",
+  "bio_url": "https://lagrangepanthers.com/sports/football/roster/coaches/michael-mccarty/295",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of West Alabama",
+  "stints": [
+   {
+    "org": "LaGrange College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Heading into the 2026 season, McCarty enters his fourth year as the Panthers' Offensive Coordinator"
+   },
+   {
+    "org": "Point University",
+    "level": "NAIA",
+    "role": "Head Football Coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In his first season with the Skyhawks in 2015, McCarty was named Sun Conference Coach of the Year"
+   },
+   {
+    "org": "Troy University",
+    "level": "NCAA D-I FBS",
+    "role": "Wide Receiver (player)",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2004,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "McCarty played at Troy University from 2001-2004 before transferring to the University of West Alabama"
+   },
+   {
+    "org": "Sumiton Christian High School",
+    "level": "high school",
+    "role": "Head Football Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "McCarty served as the Head Football Coach at his alma mater, Sumiton Christian High School"
+   },
+   {
+    "org": "University of West Alabama",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach (position group / special teams / recruiting / operations)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "McCarty spent seven seasons coaching at the University of West Alabama, an NCAA Division II program"
+   },
+   {
+    "org": "University of West Alabama",
+    "level": "NCAA D-II",
+    "role": "Wide Receiver (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He completed his playing career with the Tigers while earning a Bachelor's degree in Sports Management"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Chuck Ehret",
+  "program_id": "ncaa-1162",
+  "current_title": "Assistant Football Coach - Run Game Coordinator / Offensive Line Coach",
+  "bio_url": "https://lagrangepanthers.com/sports/football/roster/coaches/chuck-ehret/296",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Malone University",
+  "stints": [
+   {
+    "org": "LaGrange College",
+    "level": "NCAA D-III",
+    "role": "Run Game Coordinator / Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Since arriving at LaGrange in 2023"
+   },
+   {
+    "org": "Manchester University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as Special Teams Coordinator before being promoted to Offensive Coordinator in 2021"
+   },
+   {
+    "org": "Manchester University",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Ehret joined the Panthers after spending six seasons at Manchester University"
+   },
+   {
+    "org": "Earlham College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Before Manchester, Ehret coached at Earlham College, Adrian College, and Defiance College."
+   },
+   {
+    "org": "Adrian College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Before Manchester, Ehret coached at Earlham College, Adrian College, and Defiance College."
+   },
+   {
+    "org": "Defiance College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Before Manchester, Ehret coached at Earlham College, Adrian College, and Defiance College."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "De'Queze Fryer",
+  "program_id": "ncaa-1162",
+  "current_title": "Assistant Football Coach - Tight Ends",
+  "bio_url": "https://lagrangepanthers.com/sports/football/roster/coaches/de-queze-fryer/299",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "LaGrange College",
+  "stints": [
+   {
+    "org": "LaGrange College",
+    "level": "NCAA D-III",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the LaGrange College football coaching staff in the August of 2025"
+   },
+   {
+    "org": "LaGrange College",
+    "level": "NCAA D-III",
+    "role": "Tight End (player)",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "During his playing career from 2019-22"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tommy Mikell",
+  "program_id": "ncaa-1162",
+  "current_title": "Assistant Football Coach - Running Backs",
+  "bio_url": "https://lagrangepanthers.com/sports/football/roster/coaches/tommy-mikell/301",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "LaGrange College",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach - Running Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach - Running Backs"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Clayton Swint",
+  "program_id": "ncaa-1162",
+  "current_title": "Assistant Football Coach - Defensive Line Coach",
+  "bio_url": "https://lagrangepanthers.com/sports/football/roster/coaches/clayton-swint/302",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "LaGrange College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the LaGrange College football coaching staff in July of 2026 as the Panthers' Defensive Line Coach"
+   },
+   {
+    "org": "Unnamed high school",
+    "level": "high school",
+    "role": "Defensive Coordinator / Strength and Conditioning Coach / Defensive Line Coach / Pass Game Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "served in a variety of roles, including Defensive Coordinator, Strength and Conditioning Coach, Defensive Line Coach, Pass Game Coordinator"
+   },
+   {
+    "org": "Unnamed high school",
+    "level": "high school",
+    "role": "Assistant Track Coach",
+    "sport": "track and field",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Track Coach, and Assistant Wrestling Coach"
+   },
+   {
+    "org": "Unnamed high school",
+    "level": "high school",
+    "role": "Assistant Wrestling Coach",
+    "sport": "wrestling",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Track Coach, and Assistant Wrestling Coach"
+   },
+   {
+    "org": "University of West Georgia",
+    "level": "NCAA D-I FCS",
+    "role": "Nickels Coach (outside linebackers) / Equipment Manager",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Swint worked at the University of West Georgia as the Nickels Coach and Equipment Manager"
+   },
+   {
+    "org": "Ithaca College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He also gained collegiate coaching experience at Ithaca College and Berry College."
+   },
+   {
+    "org": "Berry College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He also gained collegiate coaching experience at Ithaca College and Berry College."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jordan Adderley",
+  "program_id": "ncaa-1162",
+  "current_title": "Assistant Football Coach - Defensive Backs Coach",
+  "bio_url": "https://lagrangepanthers.com/sports/football/roster/coaches/jordan-adderley/303",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Lehigh University",
+  "stints": [
+   {
+    "org": "LaGrange College",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jordan Adderley joined the LaGrange College football coaching staff in July of 2026."
+   },
+   {
+    "org": "Lehigh University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Back (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Adderley was a standout defensive back at both Lehigh and Villanova"
+   },
+   {
+    "org": "Villanova University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Back (player, team captain)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Adderley was a standout defensive back at both Lehigh and Villanova"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Noland Asberry",
+  "program_id": "ncaa-1162",
+  "current_title": "Assistant Football Coach - Linebackers Coach",
+  "bio_url": "https://lagrangepanthers.com/sports/football/roster/coaches/noland-asberry/304",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Arkansas State University",
+  "stints": [
+   {
+    "org": "LaGrange College",
+    "level": "NCAA D-III",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Noland Asberry joined the LaGrange College football coaching staff in July of 2026."
+   },
+   {
+    "org": "Arkansas State University",
+    "level": "NCAA D-I FBS",
+    "role": "Special teams (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2025,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Asberry appeared in 11 games for the Red Wolves as a member of the special teams unit"
+   },
+   {
+    "org": "University of Alabama",
+    "level": "NCAA D-I FBS",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "after beginning his academic and athletic career at the University of Alabama"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Dominic Bornman",
+  "program_id": "ncaa-1162",
+  "current_title": "Assistant Football Coach - Special Teams Coordinator / Wide Receivers Coach",
+  "bio_url": "https://lagrangepanthers.com/sports/football/roster/coaches/dominic-bornman/305",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Juniata College",
+  "stints": [
+   {
+    "org": "LaGrange College",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Dominic Bornman joined the LaGrange College football coaching staff in July of 2026."
+   },
+   {
+    "org": "Waynesburg University",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Most recently at Waynesburg University, Bornman coordinated one of Division III's top special teams units"
+   },
+   {
+    "org": "Crown College (Minnesota)",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he served on the coaching staffs at Waynesburg University, Crown College, Norwich University"
+   },
+   {
+    "org": "Norwich University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he served on the coaching staffs at Waynesburg University, Crown College, Norwich University"
+   },
+   {
+    "org": "West Virginia Wesleyan College",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Norwich University, West Virginia Wesleyan University, Illinois College, Dickinson College, Stanford University, and Lycoming College"
+   },
+   {
+    "org": "Illinois College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Norwich University, West Virginia Wesleyan University, Illinois College, Dickinson College, Stanford University, and Lycoming College"
+   },
+   {
+    "org": "Dickinson College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Norwich University, West Virginia Wesleyan University, Illinois College, Dickinson College, Stanford University, and Lycoming College"
+   },
+   {
+    "org": "Stanford University",
+    "level": "NCAA D-I FBS",
+    "role": "Staff",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Norwich University, West Virginia Wesleyan University, Illinois College, Dickinson College, Stanford University, and Lycoming College"
+   },
+   {
+    "org": "Lycoming College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Norwich University, West Virginia Wesleyan University, Illinois College, Dickinson College, Stanford University, and Lycoming College"
+   },
+   {
+    "org": "Juniata College",
+    "level": "NCAA D-III",
+    "role": "Wide Receiver (player)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "where he was a standout wide receiver and one of the conference's leading receivers during his senior season"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

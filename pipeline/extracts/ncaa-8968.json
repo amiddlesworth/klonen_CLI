@@ -1,0 +1,707 @@
+[
+ {
+  "name": "Billy Crocker",
+  "program_id": "ncaa-8968",
+  "current_title": "Head Coach",
+  "bio_url": "https://goeasterneagles.com/sports/football/roster/coaches/billy-crocker/2215",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Villanova University",
+  "stints": [
+   {
+    "org": "Eastern University",
+    "level": "NCAA D-III",
+    "role": "Head Coach (founding)",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hired in December 2021 to launch Eastern football from scratch"
+   },
+   {
+    "org": "Elon University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He spent three seasons as defensive coordinator at Elon University"
+   },
+   {
+    "org": "University of Connecticut",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Crocker served two seasons as defensive coordinator at UConn under Randy Edsall"
+   },
+   {
+    "org": "Villanova University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "At Villanova, Crocker spent 12 seasons on staff, including five as defensive coordinator."
+   },
+   {
+    "org": "Villanova University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Line / Linebackers / Special Teams",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He coached the defensive line, linebackers, and special teams before taking over the defense in 2012."
+   },
+   {
+    "org": "U.S. Coast Guard Academy",
+    "level": "NCAA D-III",
+    "role": "Student-athlete",
+    "sport": "unspecified",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A former Division III student-athlete at the United States Coast Guard Academy"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Nate Hinkle",
+  "program_id": "ncaa-8968",
+  "current_title": "Associate Head Coach / Offensive Coordinator / QB's",
+  "bio_url": "https://goeasterneagles.com/sports/football/roster/coaches/nate-hinkle/2216",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Millersville University of Pennsylvania",
+  "stints": [
+   {
+    "org": "Eastern University",
+    "level": "NCAA D-III",
+    "role": "Associate Head Coach / Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hinkle joined the Eastern University football staff as its first offensive coordinator in 2022"
+   },
+   {
+    "org": "Widener University",
+    "level": "NCAA D-III",
+    "role": "Co-Offensive Coordinator / Offensive Line",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "a two-year stint as the co-offensive coordinator and offensive line coach at Widener University"
+   },
+   {
+    "org": "King's College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Offensive Line / Run Game Coordinator",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He later served as the offensive line coach and run game coordinator at King's College in 2018"
+   },
+   {
+    "org": "Millersville University of Pennsylvania",
+    "level": "NCAA D-II",
+    "role": "Running Backs / Tight Ends / Head of Football Operations",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "serving in a variety of roles including running backs coach, tight ends coach, and Head of Football Operations"
+   },
+   {
+    "org": "Millersville University of Pennsylvania",
+    "level": "NCAA D-II",
+    "role": "Defensive Tackle",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "played collegiately at Millersville University of Pennsylvania, where he started 22 consecutive games at defensive tackle"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Colin Scott",
+  "program_id": "ncaa-8968",
+  "current_title": "Co-Offensive Coordinator / Recruiting Coordinator / Offensive Line",
+  "bio_url": "https://goeasterneagles.com/sports/football/roster/coaches/colin-scott/2217",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "St. Lawrence University",
+  "stints": [
+   {
+    "org": "Eastern University",
+    "level": "NCAA D-III",
+    "role": "Co-Offensive Coordinator / Recruiting Coordinator / Offensive Line (Run Game Coordinator)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Colin Scott joined the Eastern University Football Coaching Staff to lead the Offensive Line"
+   },
+   {
+    "org": "Fairleigh Dickinson University, Florham",
+    "level": "NCAA D-III",
+    "role": "Recruiting Coordinator / Safeties / Special Teams / Strength and Conditioning Coordinator / Offensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He arrived at Eastern after serving in a variety of roles at FDU-Florham."
+   },
+   {
+    "org": "State University of New York Maritime College",
+    "level": "NCAA D-III",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Scott had stints coaching offensive line at Methodist University in North Carolina and Maritime College in New York"
+   },
+   {
+    "org": "Methodist University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Scott had stints coaching offensive line at Methodist University in North Carolina and Maritime College in New York"
+   },
+   {
+    "org": "King's College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "H-Back Coach / Offensive Line Coach / Run Game Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He began as an H-Back coach and then became the Offensive Line Coach and Run Game Coordinator."
+   },
+   {
+    "org": "Susquehanna University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he began his coaching career in Pennsylvania with a short stint at Susquehanna"
+   },
+   {
+    "org": "St. Lawrence University",
+    "level": "NCAA D-III",
+    "role": "Player (three-year starter)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Originally from New York, Scott was a three-year starter at St. Lawrence University."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Matt Sutjak",
+  "program_id": "ncaa-8968",
+  "current_title": "Defensive Coordinator / Defensive Backs",
+  "bio_url": "https://goeasterneagles.com/sports/football/roster/coaches/matt-sutjak/2225",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Eastern University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Defensive Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Coordinator / Defensive Backs"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tommy Gilmore",
+  "program_id": "ncaa-8968",
+  "current_title": "Special Teams Coordinator / Linebackers",
+  "bio_url": "https://goeasterneagles.com/sports/football/roster/coaches/tommy-gilmore/2226",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "King's College (PA)",
+  "stints": [
+   {
+    "org": "Eastern University",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He joins Coach Crocker's staff to lead a special teams until that played a significant role"
+   },
+   {
+    "org": "King's College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Defensive Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as Special Teams Coordinator and Defensive Backs coach for the 2024 MAC Champion Monarchs"
+   },
+   {
+    "org": "King's College (Pennsylvania)",
+    "level": "NCAA D-III",
+    "role": "Safety (team captain)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Gilmore  played as a safety and served as a team captain at King's."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Steele Hess",
+  "program_id": "ncaa-8968",
+  "current_title": "Defensive Line",
+  "bio_url": "https://goeasterneagles.com/sports/football/roster/coaches/steele-hess/2227",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Wilkes University",
+  "stints": [
+   {
+    "org": "Eastern University",
+    "level": "NCAA D-III",
+    "role": "Defensive Assistant / Defensive Line",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Steele Hess joins the Eastern University Football Staff as a defensive assistant working specifically with the defensive line."
+   },
+   {
+    "org": "Wilkes University",
+    "level": "NCAA D-III",
+    "role": "Defensive Tackle",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Hess comes to Eastern after a successful playing career as a defensive tackle at Wilkes University."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Amanda Ruller",
+  "program_id": "ncaa-8968",
+  "current_title": "Head Coach Flag Football / Tight Ends",
+  "bio_url": "https://goeasterneagles.com/sports/football/roster/coaches/amanda-ruller/2228",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Regina",
+  "stints": [
+   {
+    "org": "Eastern University",
+    "level": "NCAA D-III",
+    "role": "Tight Ends",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ruller will take on the responsibility for tight ends in 2025"
+   },
+   {
+    "org": "Eastern University",
+    "level": "NCAA D-III",
+    "role": "Head Coach, Women's Flag Football",
+    "sport": "women's flag football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2024-25 Amanda Ruller led Eastern University Flag Football to a 14-4 mark"
+   },
+   {
+    "org": "Eastern University",
+    "level": "NCAA D-III",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "After working with Eastern Football's running backs in 2024"
+   },
+   {
+    "org": "Central Washington University",
+    "level": "NCAA D-II",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ruller served as the Running Backs Coach at Central Washington University (2023-2024)."
+   },
+   {
+    "org": "Canada Women's National Football Team",
+    "level": "unknown",
+    "role": "Running Back",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "she played running back for team Canada in 2017"
+   },
+   {
+    "org": "McMaster University",
+    "level": "unknown",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Ruller had experience working at both McMaster University and the University of Regina in Canada"
+   },
+   {
+    "org": "McMaster University",
+    "level": "unknown",
+    "role": "Coach, Women's Flag Football",
+    "sport": "women's flag football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "While at McMaster, she also coached Women's Flag Football."
+   },
+   {
+    "org": "University of Regina",
+    "level": "unknown",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Ruller had experience working at both McMaster University and the University of Regina in Canada"
+   },
+   {
+    "org": "Team Ontario Women's U18 Football",
+    "level": "unknown",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "She also coached the running backs for Team Ontario Women's U18 Football."
+   },
+   {
+    "org": "Seattle Seahawks",
+    "level": "pro/semi-pro",
+    "role": "Bill Walsh Fellowship",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Ruller pursued Bill Walsh Fellowship opportunities with in the NFL with the Seattle Seahawks and Cincinnati Bengals"
+   },
+   {
+    "org": "Cincinnati Bengals",
+    "level": "pro/semi-pro",
+    "role": "Bill Walsh Fellowship",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Ruller pursued Bill Walsh Fellowship opportunities with in the NFL with the Seattle Seahawks and Cincinnati Bengals"
+   },
+   {
+    "org": "Saskatchewan Roughriders",
+    "level": "pro/semi-pro",
+    "role": "Coaching Fellowship",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "and in the the CFL with the Saskatchewan Roughriders"
+   },
+   {
+    "org": "Canadian Bobsled and Skeleton Team",
+    "level": "unknown",
+    "role": "Athlete",
+    "sport": "bobsled/skeleton",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "was part of the Canadian bobsled and skeleton team"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Keita Crespina",
+  "program_id": "ncaa-8968",
+  "current_title": "Cornerbacks",
+  "bio_url": "https://goeasterneagles.com/sports/football/roster/coaches/keita-crespina/2229",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Eastern University",
+    "level": "NCAA D-III",
+    "role": "Cornerbacks",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Cornerbacks"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jordan Bingham",
+  "program_id": "ncaa-8968",
+  "current_title": "Wide Receivers",
+  "bio_url": "https://goeasterneagles.com/sports/football/roster/coaches/jordan-bingham/2230",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Moravian University",
+  "stints": [
+   {
+    "org": "Eastern University",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Wide Receivers"
+   },
+   {
+    "org": "Moravian University",
+    "level": "NCAA D-III",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "During his time at Moravian University, he set the school\u2019s single-season receptions record with 69 catches"
+   },
+   {
+    "org": "Indianapolis Colts",
+    "level": "pro/semi-pro",
+    "role": "Wide Receiver (mini camp participant)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "His playing career also included participation in the Indianapolis Colts Mini Camp"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Donell Mackey-Woodson",
+  "program_id": "ncaa-8968",
+  "current_title": "Running Backs",
+  "bio_url": "https://goeasterneagles.com/sports/football/roster/coaches/donell-mackey-woodson/2232",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Wilkes University",
+  "stints": [
+   {
+    "org": "Eastern University",
+    "level": "NCAA D-III",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Running Backs"
+   },
+   {
+    "org": "Wilkes University",
+    "level": "NCAA D-III",
+    "role": "Cornerback",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2025,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "was a four-year cornerback at Wilkes University, where he earned All-American honors"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ryan Barrick",
+  "program_id": "ncaa-8968",
+  "current_title": "Specialists / Defensive Assistant",
+  "bio_url": "https://goeasterneagles.com/sports/football/roster/coaches/ryan-barrick/2231",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Millersville University of Pennsylvania",
+  "stints": [
+   {
+    "org": "Eastern University",
+    "level": "NCAA D-III",
+    "role": "Specialists / Defensive Assistant",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Ryan Barrick enters his 3rd season at Eastern as an assistant coach working with the defense and specialists."
+   },
+   {
+    "org": "Eastern University",
+    "level": "NCAA D-III",
+    "role": "Offensive Assistant / Specialists",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In his first 2 years, he worked with the offense and helped 3 different specialists earn All-Conference honors"
+   },
+   {
+    "org": "Eastern University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator, Women's Flag Football",
+    "sport": "women's flag football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He also served as the Defensive Coordinator of the Women's Flag football team at Eastern for their first 2 seasons"
+   },
+   {
+    "org": "Millersville University of Pennsylvania",
+    "level": "NCAA D-II",
+    "role": "Tight Ends / Wide Receivers",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2 separate stints at Millersville University (2019-2020 and 2022-2024)"
+   },
+   {
+    "org": "Bohemia Manor High School",
+    "level": "high school",
+    "role": "Special Teams Coordinator / Linebackers / Running Backs",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2021, he served as the Special Teams Coordinator, Linebackers coach, and Running Backs at Bohemia Manor High School"
+   },
+   {
+    "org": "Millersville University of Pennsylvania",
+    "level": "NCAA D-II",
+    "role": "Tight Ends / Wide Receivers",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2 separate stints at Millersville University (2019-2020 and 2022-2024)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Nassik Smith",
+  "program_id": "ncaa-8968",
+  "current_title": "Offensive Assistant",
+  "bio_url": "https://goeasterneagles.com/sports/football/roster/coaches/nassik-smith/2233",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Eastern University",
+  "stints": [
+   {
+    "org": "Eastern University",
+    "level": "NCAA D-III",
+    "role": "Offensive Assistant",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Nassik Smith is entering his first season as an assistant coach both at Eastern, and in his professional career."
+   },
+   {
+    "org": "Eastern University",
+    "level": "NCAA D-III",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "After transferring from Wilkes University following his freshman year, he started for three seasons, totaling 31 games."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

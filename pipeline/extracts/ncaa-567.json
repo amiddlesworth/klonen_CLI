@@ -1,0 +1,883 @@
+[
+ {
+  "name": "Jim Good",
+  "program_id": "ncaa-567",
+  "current_title": "Head Coach",
+  "bio_url": "https://goredlands.com/sports/football/roster/coaches/jim-good/870",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Linfield University",
+  "stints": [
+   {
+    "org": "University of Redlands",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jim Good was named the head coach in July 2021"
+   },
+   {
+    "org": "University of Redlands",
+    "level": "NCAA D-III",
+    "role": "Associate Head Coach / Offensive Coordinator / Quarterbacks / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He had served as the Associate Head Coach since 2012 while maintaining his responsibilities of Offensive Coordinator"
+   },
+   {
+    "org": "Hamline University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Good arrived at Redlands after a four-year stint as the head coach at Hamline University"
+   },
+   {
+    "org": "Texas Lutheran University",
+    "level": "NCAA D-III",
+    "role": "Associate Head Coach / Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "While at Texas Lutheran, he served as the associate head coach with responsibilities as the offensive coordinator and quarterbacks coach"
+   },
+   {
+    "org": "Illinois College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (offense)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He garnered similar success at Illinois College, helping players reset the school's single-season passing and rushing records."
+   },
+   {
+    "org": "Linfield University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "brings significant coaching experience from his time at Texas Lutheran University, Illinois College, and Linfield University (OR)"
+   },
+   {
+    "org": "Linfield University",
+    "level": "NCAA D-III",
+    "role": "Running Back (four-year letter-winner)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "this four-year letter-winner garnered all-conference honors as a senior running back"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Joey Mariani",
+  "program_id": "ncaa-567",
+  "current_title": "Assoc. Head Coach / Defensive Coordinator / Linebackers / Director of Football Operations",
+  "bio_url": "https://goredlands.com/sports/football/roster/coaches/joey-mariani/871",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "California State University, San Bernardino",
+  "stints": [
+   {
+    "org": "University of Redlands",
+    "level": "NCAA D-III",
+    "role": "Associate Head Coach / Defensive Coordinator / Linebackers / Director of Football Operations",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "On staff since 2007, Joey Mariani became the Bulldogs' Associate Head Coach in July 2021"
+   },
+   {
+    "org": "Fontana High School",
+    "level": "high school",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 1987,
+    "end_year": 1987,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Mariani helped guide the Steelers of Fontana High School to the 1987 National Football Championship."
+   },
+   {
+    "org": "Garey High School",
+    "level": "high school",
+    "role": "Head Coach / Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Garey High School in Pomona as the head football coach for six years and defensive coordinator for three years"
+   },
+   {
+    "org": "Fontana High School",
+    "level": "high school",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "More recently, he served as the defensive coordinator at his alma mater of Fontana High School."
+   },
+   {
+    "org": "Fontana High School",
+    "level": "high school",
+    "role": "Defensive Line / Linebackers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Mariani coached the defensive line and linebackers for the legendary Dick Bruich at FHS."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Eric Acciani",
+  "program_id": "ncaa-567",
+  "current_title": "Offensive Coordinator / Quarterbacks",
+  "bio_url": "https://goredlands.com/sports/football/roster/coaches/eric-acciani/877",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "California State University, Fullerton",
+  "stints": [
+   {
+    "org": "University of Redlands",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "announced Eric Acciani as the Bulldogs' new offensive coordinator (OC) in February 2024"
+   },
+   {
+    "org": "Tennessee Tech University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spending the 2024 season with NCAA Division I Football Championship Series (FCS) Tennessee Tech University"
+   },
+   {
+    "org": "Virginia Union University",
+    "level": "NCAA D-II",
+    "role": "Quarterbacks Coach / Pass Game Coordinator",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He final job prior to his time at Mercyhurst was at Virgina Union University (VUU) from 2021-22."
+   },
+   {
+    "org": "Allg\u00e4u Comets",
+    "level": "pro/semi-pro",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Following a stop in Germany as the OC for the Allg\u00e4u Comets in 2015"
+   },
+   {
+    "org": "Mercyhurst University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Prior to that he was the OC and quarterbacks coach for Division II Mercyhurst University."
+   },
+   {
+    "org": "Old Dominion University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant (offensive line / tight ends) / Offensive Quality Control Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he was a graduate assistant at Old Dominion University"
+   },
+   {
+    "org": "Diamond Bar High School",
+    "level": "high school",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "While there he spent time as the OC for Diamond Bar High School and El Toro High School."
+   },
+   {
+    "org": "El Toro High School",
+    "level": "high school",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "While there he spent time as the OC for Diamond Bar High School and El Toro High School."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "David Lord",
+  "program_id": "ncaa-567",
+  "current_title": "Defensive Run Game Coordinator / Special Teams Coordinator / Defensive Line / Recruiting Coordinator",
+  "bio_url": "https://goredlands.com/sports/football/roster/coaches/david-lord/872",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Northern Arizona University",
+  "stints": [
+   {
+    "org": "University of Redlands",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Defensive Line",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Special Teams Coordinator and Defensive Line Coach, which he began in 2016"
+   },
+   {
+    "org": "University of Redlands",
+    "level": "NCAA D-III",
+    "role": "Recruiting Coordinator / Defensive Run Game Coordinator",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2026,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Special Teams Coordinator and Defensive Line Coach, which he began in 2016"
+   },
+   {
+    "org": "Millsaps College",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Lord served as the Offensive Line Coach at Millsaps College, which is an NCAA Division III school"
+   },
+   {
+    "org": "University of Redlands",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He previously coached with the Bulldogs from 2009 to 2011, working directly with the offensive line"
+   },
+   {
+    "org": "Northern Arizona University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "completing his Bachelor of Science in Sociology at Northern Arizona University while playing offensive lineman for the Lumberjacks"
+   },
+   {
+    "org": "Jurupa Valley High School",
+    "level": "high school",
+    "role": "Assistant Football Coach",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2005 to 2007, Lord was an Assistant Football Coach at Jurupa Valley High School in California."
+   },
+   {
+    "org": "Riverside City College",
+    "level": "NJCAA/JUCO",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2006,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "transferred to play for Coach Bill Brown at Riverside Community College in 2005"
+   },
+   {
+    "org": "San Jose State University",
+    "level": "NCAA D-I FBS",
+    "role": "Redshirt Freshman (offensive line)",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2004,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Lord started out his collegiate football career as a redshirt freshman at San Jose State University"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jamar Johnson",
+  "program_id": "ncaa-567",
+  "current_title": "Assistant Coach - Wide Receivers",
+  "bio_url": "https://goredlands.com/sports/football/roster/coaches/jamar-johnson/881",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of La Verne",
+  "stints": [
+   {
+    "org": "University of Redlands",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Wide Receivers",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "The University of Redlands football program is pleased to announce the addition of Jamar Johnson as Assistant Football Coach."
+   },
+   {
+    "org": "Truman State University",
+    "level": "NCAA D-II",
+    "role": "Wide Receivers Coach / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Wide Receivers Coach and Recruiting Coordinator at Truman State University (March 2025\u2013Present)"
+   },
+   {
+    "org": "Los Angeles Rams",
+    "level": "pro/semi-pro",
+    "role": "Bill Walsh Minority Coaching Fellow",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In the summer of 2022, he was selected as a Bill Walsh Minority Coaching Fellow with the Los Angeles Rams"
+   },
+   {
+    "org": "University of Central Arkansas",
+    "level": "NCAA D-I FCS",
+    "role": "Wide Receivers Coach / Transfer Portal Coordinator",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "July 2021\u2013March 2025) as Wide Receivers Coach and Transfer Portal Coordinator at the University of Central Arkansas"
+   },
+   {
+    "org": "Iowa Western Community College",
+    "level": "NJCAA/JUCO",
+    "role": "Wide Receivers Coach / JV Head Coach / National Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "JV Head Coach, and National Recruiting Coordinator at Iowa Western Community College (Dec. 2018\u2013July 2021)"
+   },
+   {
+    "org": "Dodge City Community College",
+    "level": "NJCAA/JUCO",
+    "role": "Wide Receivers Coach / Recruiting Coordinator / Interim Head Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He also served as Wide Receivers Coach and Recruiting Coordinator at Dodge City Community College"
+   },
+   {
+    "org": "San Jose State University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant Offensive Skill Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "San Jose State University (Feb. 2016\u2013Jan. 2018) as a Graduate Assistant Offensive Skill Coach"
+   },
+   {
+    "org": "Armed & Dangerous Football",
+    "level": "unknown",
+    "role": "Wide Receivers Development Coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Wide Receivers Development Coach with \"Armed & Dangerous Football\""
+   },
+   {
+    "org": "University of La Verne",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "recognized as the 2015 SCIAC Wide Receivers Coach of the Year"
+   },
+   {
+    "org": "University of La Verne",
+    "level": "NCAA D-III",
+    "role": "Wide Receiver (four-year starter)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "where he was a four-year starter at wide receiver"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Colin Fry",
+  "program_id": "ncaa-567",
+  "current_title": "Assistant Coach - Defensive Backs",
+  "bio_url": "https://goredlands.com/sports/football/roster/coaches/colin-fry/882",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Redlands",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Defensive Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach - Defensive Backs"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ric Lucore Jr.",
+  "program_id": "ncaa-567",
+  "current_title": "Offensive Line / Assistant Director of Operations",
+  "bio_url": "https://goredlands.com/sports/football/roster/coaches/ric-lucore-jr-/880",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Whittier College",
+  "stints": [
+   {
+    "org": "University of Redlands",
+    "level": "NCAA D-III",
+    "role": "Offensive Line / Assistant Director of Football Operations",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ric Lucore Jr. joined the University of Redlands football staff as an assistant coach in the spring of 2009."
+   },
+   {
+    "org": "San Bernardino Valley College",
+    "level": "NJCAA/JUCO",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "in 2006 when he took a position at San Bernardino Valley College as a running backs coach"
+   },
+   {
+    "org": "San Bernardino Valley College",
+    "level": "NJCAA/JUCO",
+    "role": "Offensive Line / Run Coordinator",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "in 2006 when he took a position at San Bernardino Valley College as a running backs coach"
+   },
+   {
+    "org": "San Bernardino Valley College",
+    "level": "NJCAA/JUCO",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "in 2006 when he took a position at San Bernardino Valley College as a running backs coach"
+   },
+   {
+    "org": "San Bernardino High School",
+    "level": "high school",
+    "role": "Offensive Line / Defensive Line Coach",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 2001,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 1998-2001, Lucore worked with both the offensive and defensive line at San Bernardino High School"
+   },
+   {
+    "org": "Lynwood High School",
+    "level": "high school",
+    "role": "Offensive Line / Defensive Line Coach",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 1997, he moved over to Lynwood High School and worked in the same capacity for the Knights."
+   },
+   {
+    "org": "Pioneer High School",
+    "level": "high school",
+    "role": "Offensive Line / Defensive Line Coach",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 1996,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "taking a job with Pioneer High School as the offensive line and defensive line coach"
+   },
+   {
+    "org": "Whittier College",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "baseball",
+    "start_year": 1996,
+    "end_year": 1996,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "played one year of baseball for the Poets in 1996"
+   },
+   {
+    "org": "Whittier College",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 1992,
+    "end_year": 1994,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "he competed on the Whittier College football team from 1992-94"
+   },
+   {
+    "org": "Arroyo Valley High School",
+    "level": "high school",
+    "role": "Offensive Coordinator / Defensive Coordinator / offensive line, quarterbacks, running backs, linebackers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "before taking a job at Arroyo Valley High School where he gained a variety of experience"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tyler Tuiasosopo",
+  "program_id": "ncaa-567",
+  "current_title": "Assistant Coach - Running Backs",
+  "bio_url": "https://goredlands.com/sports/football/roster/coaches/tyler-tuiasosopo/883",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Redlands",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Running Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach - Running Backs"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Terrell Davis",
+  "program_id": "ncaa-567",
+  "current_title": "Assistant Coach - Corners",
+  "bio_url": "https://goredlands.com/sports/football/roster/coaches/terrell-davis/873",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Redlands",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Corners",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Terrell Davis as an assistant coach, specifically working with the corners, in the summer of 2021"
+   },
+   {
+    "org": "Los Osos High School",
+    "level": "high school",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "His most recent venture put him at Los Osos High School, where he guided the defensive backs"
+   },
+   {
+    "org": "Los Osos High School",
+    "level": "high school",
+    "role": "Head Track & Field Coach",
+    "sport": "track and field",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "worked as the head track & field coach"
+   },
+   {
+    "org": "Montclair High School",
+    "level": "high school",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "taking on the responsibilities of the defensive backs coach at Montclair High School"
+   },
+   {
+    "org": "Rancho Cucamonga High School",
+    "level": "high school",
+    "role": "Head Freshman Football Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He served as the head freshmen football coach at Rancho Cucamonga High School for one season"
+   },
+   {
+    "org": "University of Cincinnati",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Davis competed for the University of Cincinnati and the University of La Verne as a defensive back"
+   },
+   {
+    "org": "University of La Verne",
+    "level": "NCAA D-III",
+    "role": "Defensive Back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Davis competed for the University of Cincinnati and the University of La Verne as a defensive back"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tamoi Hicks",
+  "program_id": "ncaa-567",
+  "current_title": "Assistant Coach - Safeties",
+  "bio_url": "https://goredlands.com/sports/football/roster/coaches/tamoi-hicks/876",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Redlands",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Safeties",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach - Safeties"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mike McFarland",
+  "program_id": "ncaa-567",
+  "current_title": "Assistant Coach - Tight Ends",
+  "bio_url": "https://goredlands.com/sports/football/roster/coaches/mike-mcfarland/875",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "California Lutheran University",
+  "stints": [
+   {
+    "org": "University of Redlands",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Tight Ends",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joins the Bulldogs football coaching staff as an assistant coach who will coach the tight ends for the 2022 season"
+   },
+   {
+    "org": "Redlands High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he was at Redlands High School (2018-21) where McFarland was the head coach and taught social science"
+   },
+   {
+    "org": "Missouri University of Science and Technology",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Missouri S&T (2014-18)"
+   },
+   {
+    "org": "Temple City High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Other head coaching stops include Pasadena High School (2009) and Temple City High School (2010-14)."
+   },
+   {
+    "org": "Pasadena High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Other head coaching stops include Pasadena High School (2009) and Temple City High School (2010-14)."
+   },
+   {
+    "org": "Missouri Western State University",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Missouri Western (2007-09)"
+   },
+   {
+    "org": "Minnesota State University Moorhead",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he spent time as an assistant coach at Minnesota State Moorhead (2006-07)"
+   },
+   {
+    "org": "Occidental College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "dates to 2002 when he began his coaching career as an assistant at Occidental"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Nathan Martinez",
+  "program_id": "ncaa-567",
+  "current_title": "Assistant Coach - Assistant Wide Receivers",
+  "bio_url": "https://goredlands.com/sports/football/roster/coaches/nathan-martinez/874",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Redlands",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Assistant Wide Receivers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach - Assistant Wide Receivers"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

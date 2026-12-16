@@ -1,0 +1,439 @@
+[
+ {
+  "name": "Brandon Maguire",
+  "program_id": "ncaa-313",
+  "current_title": "Head Coach (Offensive Coordinator)",
+  "bio_url": "https://athletics.ithaca.edu/sports/football/roster/coaches/brandon-maguire/4371",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Montana",
+  "stints": [
+   {
+    "org": "Ithaca College",
+    "level": "NCAA D-III",
+    "role": "Head Coach (Offensive Coordinator)",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In the winter of 2026, Maguire was named the 11th head coach in program history."
+   },
+   {
+    "org": "Ithaca College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "welcomed Brandon Maguire to South Hill as its new offensive coordinator and quarterbacks coach heading into the 2024 season"
+   },
+   {
+    "org": "University of Chicago",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Maguire served as the offensive coordinator and quarterbacks coach at the University of Chicago during the 2023 season."
+   },
+   {
+    "org": "Philadelphia Stars",
+    "level": "pro/semi-pro",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Maguire also spent the 2022 season as a defensive line coach in the USFL with the Philadelphia Stars."
+   },
+   {
+    "org": "College of the Holy Cross",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Quality Control / Assistant Wide Receivers / Assistant Offensive Line",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "at the College of the Holy Cross where he was an offensive quality control coach"
+   },
+   {
+    "org": "University of Northern Colorado",
+    "level": "NCAA D-I FCS",
+    "role": "Various roles",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Maguire coached for five seasons (2015-20) at the University of Northern Colorado in various roles."
+   },
+   {
+    "org": "Montana Tech",
+    "level": "NAIA",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "coached one year at Montana Tech in 2014."
+   },
+   {
+    "org": "Langston University",
+    "level": "NAIA",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He then was a graduate assistant at Langston University in 2013"
+   },
+   {
+    "org": "University of Montana",
+    "level": "NCAA D-I FCS",
+    "role": "Student Assistant Coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Maguire got his start in coaching as a student at the University of Montana after an injury"
+   },
+   {
+    "org": "University of Montana",
+    "level": "NCAA D-I FCS",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Maguire played wide receiver at Montana"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Will Margraff",
+  "program_id": "ncaa-313",
+  "current_title": "Defensive Coordinator",
+  "bio_url": "https://athletics.ithaca.edu/sports/football/roster/coaches/will-margraff/4373",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Ithaca College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Coordinator"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "James Colzie III",
+  "program_id": "ncaa-313",
+  "current_title": "Assistant Coach (Defensive Backs) / Special Teams Coordinator",
+  "bio_url": "https://athletics.ithaca.edu/sports/football/roster/coaches/james-colzie-iii/4378",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Ithaca College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Defensive Backs) / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach (Defensive Backs)/Special Teams Coordinator"
+   },
+   {
+    "org": "Florida A&M University",
+    "level": "NCAA D-I FCS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Colzie was most recently the head coach at Florida A&M University in 2024 and 2025."
+   },
+   {
+    "org": "Florida A&M University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was on the FAMU staff since 2022 and assumed the head coaching position following a 2023 season"
+   },
+   {
+    "org": "Florida International University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He began his coaching career in 2000 at Florida International University"
+   },
+   {
+    "org": "Florida State University",
+    "level": "NCAA D-I FBS",
+    "role": "Player (two-sport athlete)",
+    "sport": "football",
+    "start_year": 1993,
+    "end_year": 1997,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Colzie was a two-sport athlete at Florida State from 1993-97"
+   },
+   {
+    "org": "Florida State University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "has had other notable stops at Florida State University, University of West Georgia and Valdosta State."
+   },
+   {
+    "org": "University of West Georgia",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "has had other notable stops at Florida State University, University of West Georgia and Valdosta State."
+   },
+   {
+    "org": "Valdosta State University",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "has had other notable stops at Florida State University, University of West Georgia and Valdosta State."
+   },
+   {
+    "org": "Unnamed organization",
+    "level": "unknown",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Colzie also spent eight seasons coaching in Canada."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Drew Miller",
+  "program_id": "ncaa-313",
+  "current_title": "Assistant Coach (Offensive Line) / Recruiting Coordinator",
+  "bio_url": "https://athletics.ithaca.edu/sports/football/roster/coaches/drew-miller/4370",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Ithaca College",
+  "stints": [
+   {
+    "org": "Ithaca College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Offensive Line) / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the addition of Drew Miller \u201921 to the staff as the offensive line coach for the upcoming 2023 season"
+   },
+   {
+    "org": "St. Lawrence University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant (Running Backs / Tight Ends)",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Miller comes back to his alma mater after one season as a graduate assistant coach at St. Lawrence University"
+   },
+   {
+    "org": "Ithaca College",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Miller was a two-time Liberty League All-Academic performer and played in six games."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Will Gladney",
+  "program_id": "ncaa-313",
+  "current_title": "Assistant Coach (Wide Receivers)",
+  "bio_url": "https://athletics.ithaca.edu/sports/football/roster/coaches/will-gladney/4372",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Ithaca College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Wide Receivers)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach (Wide Receivers)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Eddie Gonzales III",
+  "program_id": "ncaa-313",
+  "current_title": "Assistant Coach (Defensive Line)",
+  "bio_url": "https://athletics.ithaca.edu/sports/football/roster/coaches/eddie-gonzales-iii/4377",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "University of Northern Colorado",
+  "stints": [
+   {
+    "org": "Ithaca College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Defensive Line)",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Gonzales comes to Ithaca after spending the last four years on the staff"
+   },
+   {
+    "org": "University of Northern Colorado",
+    "level": "NCAA D-I FCS",
+    "role": "General Manager",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was most recently the general manager in 2025"
+   },
+   {
+    "org": "University of Northern Colorado",
+    "level": "NCAA D-I FCS",
+    "role": "Volunteer Assistant / Graduate Assistant / Director of Football Operations / Chief of Staff",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He remained with the program in 2023 as a volunteer assistant before earning a graduate assistant role"
+   },
+   {
+    "org": "University of Northern Colorado",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Gonzales joined the UNC coaching staff in 2022 as the Bears' defensive line coach."
+   },
+   {
+    "org": "University of Northern Colorado",
+    "level": "NCAA D-I FCS",
+    "role": "Player (four-time team captain)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "earned Academic All-Big Sky honors five times during his playing career"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Terry Karg",
+  "program_id": "ncaa-313",
+  "current_title": "Assistant Coach (Tight Ends)",
+  "bio_url": "https://athletics.ithaca.edu/sports/football/roster/coaches/terry-karg/4379",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Ithaca College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Tight Ends)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach (Tight Ends)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jon Ramsey",
+  "program_id": "ncaa-313",
+  "current_title": "Defensive Assistant",
+  "bio_url": "https://athletics.ithaca.edu/sports/football/roster/coaches/jon-ramsey/4380",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Ithaca College",
+    "level": "NCAA D-III",
+    "role": "Defensive Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Assistant"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

@@ -1,0 +1,408 @@
+[
+ {
+  "name": "Calvin Miller",
+  "program_id": "naia-langston",
+  "current_title": "Head Coach",
+  "bio_url": "https://langstonsports.com/sports/football/roster/coaches/calvin-miller/260",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Oklahoma State University",
+  "stints": [
+   {
+    "org": "Langston University",
+    "level": "unknown",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Calvin Miller is entering his seventh year with the Lions"
+   },
+   {
+    "org": "Langston University",
+    "level": "unknown",
+    "role": "defensive coordinator and defensive line coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "serving as the defensive coordinator and defensive line coach at Langston University"
+   },
+   {
+    "org": "University of Central Oklahoma",
+    "level": "NCAA D-II",
+    "role": "Defensive Line coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he spent five years as the Defensive Line coach at the University of Central Oklahoma"
+   },
+   {
+    "org": "Evangel College",
+    "level": "unknown",
+    "role": "coach (role not stated)",
+    "sport": "football",
+    "start_year": 1979,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Miller started his coaching career at Evangel College in 1979"
+   },
+   {
+    "org": "Langston University",
+    "level": "unknown",
+    "role": "coach (role not stated)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "then had stints at Langston and Tulsa"
+   },
+   {
+    "org": "University of Tulsa",
+    "level": "NCAA D-I FBS",
+    "role": "coach (role not stated)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "then had stints at Langston and Tulsa"
+   },
+   {
+    "org": "Oklahoma State University",
+    "level": "NCAA D-I FBS",
+    "role": "defensive ends coach",
+    "sport": "football",
+    "start_year": 1991,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "returning to Oklahoma State as defensive ends coach in 1991"
+   },
+   {
+    "org": "University of Kentucky",
+    "level": "NCAA D-I FBS",
+    "role": "coach (role not stated)",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He then coached at Kentucky from 1995-1997"
+   },
+   {
+    "org": "Oklahoma State University",
+    "level": "NCAA D-I FBS",
+    "role": "coach (role not stated)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "returning to Oklahoma State, where he coached the Cowboys until 2002"
+   },
+   {
+    "org": "Mississippi Gulf Coast Community College",
+    "level": "NJCAA/JUCO",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Miller was an All-American at Mississippi Gulf Coast Community College"
+   },
+   {
+    "org": "Oklahoma State University",
+    "level": "NCAA D-I FBS",
+    "role": "player (starter)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "where he started for two years, including the 1974 Fiesta Bowl season"
+   },
+   {
+    "org": "Atlanta Falcons",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "includes stops with Atlanta and the New York Giants"
+   },
+   {
+    "org": "New York Giants",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "includes stops with Atlanta and the New York Giants"
+   },
+   {
+    "org": "Edmonton (CFL)",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "stints with the CFL's Edmonton, Winnipeg and Saskatchewan franchises"
+   },
+   {
+    "org": "Winnipeg (CFL)",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "stints with the CFL's Edmonton, Winnipeg and Saskatchewan franchises"
+   },
+   {
+    "org": "Saskatchewan (CFL)",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "stints with the CFL's Edmonton, Winnipeg and Saskatchewan franchises"
+   },
+   {
+    "org": "Birmingham (WFL)",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "the WFL's Birmingham team"
+   }
+  ],
+  "notes": "Bio appears stale: describes him as Langston DC/DL coach entering seventh year while header title is Head Coach; no reference year given so current-stint years left null. Second Oklahoma State stint start year unstated (after Kentucky 1997, so ~1998). Played on Oklahoma State 1974 Fiesta Bowl team. Bachelor's Oklahoma State 1976; master's in athletic administration from Tulsa 1978. Program header labels Langston NCAA D-III; level left unknown."
+ },
+ {
+  "name": "Joe Dickinson",
+  "program_id": "naia-langston",
+  "current_title": "Offensive Coordinator",
+  "bio_url": "https://langstonsports.com/sports/football/roster/coaches/joe-dickinson/261",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Langston University",
+    "level": "unknown",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Offensive Coordinator"
+   }
+  ],
+  "notes": "No bio text on page; only current job from header."
+ },
+ {
+  "name": "William Jones III",
+  "program_id": "naia-langston",
+  "current_title": "Defensive Coordinator",
+  "bio_url": "https://langstonsports.com/sports/football/roster/coaches/william-jones-iii/262",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Langston University",
+    "level": "unknown",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Coordinator"
+   }
+  ],
+  "notes": "No bio text on page; only current job from header."
+ },
+ {
+  "name": "Will Christian",
+  "program_id": "naia-langston",
+  "current_title": "Director of Operations/Recruiting Coordinator",
+  "bio_url": "https://langstonsports.com/sports/football/roster/coaches/will-christian/263",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Langston University",
+    "level": "unknown",
+    "role": "Director of Operations/Recruiting Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Director of Operations/Recruiting Coordinator"
+   }
+  ],
+  "notes": "No bio text on page; only current job from header."
+ },
+ {
+  "name": "TJ Jackson",
+  "program_id": "naia-langston",
+  "current_title": "Assistant Director of Operations/Offensive Assistant",
+  "bio_url": "https://langstonsports.com/sports/football/roster/coaches/tj-jackson/277",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Langston University",
+    "level": "unknown",
+    "role": "Assistant Director of Operations/Offensive Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Director of Operations/Offensive Assistant"
+   }
+  ],
+  "notes": "No bio text on page; only current job from header."
+ },
+ {
+  "name": "Joe Miller",
+  "program_id": "naia-langston",
+  "current_title": "Quarterbacks",
+  "bio_url": "https://langstonsports.com/sports/football/roster/coaches/joe-miller/278",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Langston University",
+    "level": "unknown",
+    "role": "Quarterbacks",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Quarterbacks"
+   }
+  ],
+  "notes": "No bio text on page; only current job from header."
+ },
+ {
+  "name": "Jeremy Palmoore",
+  "program_id": "naia-langston",
+  "current_title": "Offensive Line",
+  "bio_url": "https://langstonsports.com/sports/football/roster/coaches/jeremy-palmoore/267",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Langston University",
+    "level": "unknown",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Offensive Line"
+   }
+  ],
+  "notes": "No bio text on page; only current job from header."
+ },
+ {
+  "name": "Aden Hooper",
+  "program_id": "naia-langston",
+  "current_title": "Wide Receivers",
+  "bio_url": "https://langstonsports.com/sports/football/roster/coaches/aden-hooper/269",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Langston University",
+    "level": "unknown",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Wide Receivers"
+   }
+  ],
+  "notes": "No bio text on page; only current job from header."
+ },
+ {
+  "name": "D'boer Washington",
+  "program_id": "naia-langston",
+  "current_title": "Outside Linebackers",
+  "bio_url": "https://langstonsports.com/sports/football/roster/coaches/d-boer-washington/265",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Langston University",
+    "level": "unknown",
+    "role": "Outside Linebackers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Outside Linebackers"
+   }
+  ],
+  "notes": "No bio text on page; only current job from header."
+ },
+ {
+  "name": "Jeff Reed",
+  "program_id": "naia-langston",
+  "current_title": "Secondary",
+  "bio_url": "https://langstonsports.com/sports/football/roster/coaches/jeff-reed/266",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Langston University",
+    "level": "unknown",
+    "role": "Secondary",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Secondary"
+   }
+  ],
+  "notes": "No bio text on page; only current job from header."
+ }
+]

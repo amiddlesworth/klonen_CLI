@@ -1,0 +1,484 @@
+[
+ {
+  "name": "B.J. Hammer",
+  "program_id": "ncaa-69",
+  "current_title": "Fish Family Head Coach of Football",
+  "bio_url": "https://athletics.bowdoin.edu/sports/football/roster/coaches/b-j-hammer/768",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Wabash College",
+  "stints": [
+   {
+    "org": "Bowdoin College",
+    "level": "NCAA D-III",
+    "role": "Fish Family Head Coach of Football",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2019\u2013present: Head Coach, Bowdoin College"
+   },
+   {
+    "org": "Allegheny College",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016\u201318: Head Coach, Allegheny College"
+   },
+   {
+    "org": "Wabash College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2011\u201315: Defensive Coordinator, Wabash College"
+   },
+   {
+    "org": "Whittier College",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2006\u201310: Head Coach, Whittier College"
+   },
+   {
+    "org": "Wabash College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 2000,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Four-year football letterwinner at Wabash"
+   },
+   {
+    "org": "Heidelberg University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Also served as an assistant at Heidelberg College and Wabash"
+   },
+   {
+    "org": "Wabash College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Also served as an assistant at Heidelberg College and Wabash"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Kyle McAllister",
+  "program_id": "ncaa-69",
+  "current_title": "Assistant Coach - Defensive Coordinator",
+  "bio_url": "https://athletics.bowdoin.edu/sports/football/roster/coaches/kyle-mcallister/770",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Bates College",
+  "stints": [
+   {
+    "org": "Bowdoin College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018-present: Assistant Coach at Bowdoin College"
+   },
+   {
+    "org": "St. Lawrence University",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2010-2012: Defensive Backs Coach and Recruiting Coordinator at St. Lawrence University"
+   },
+   {
+    "org": "Tufts University",
+    "level": "NCAA D-III",
+    "role": "Recruiting Coordinator / Special Teams Coordinator / Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Recruiting Coordinator, Special Teams Coordinator, and Defensive Line Coach at Tufts University"
+   },
+   {
+    "org": "University of New Hampshire",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Ends Coach / Punt Return Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Ends Coach and Punt Return Coordinator at University of New Hampshire"
+   },
+   {
+    "org": "Bates College",
+    "level": "NCAA D-III",
+    "role": "Safety",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2009,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Two-time All-NESCAC selection as a safety at Bates"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mike Deitrick",
+  "program_id": "ncaa-69",
+  "current_title": "Assistant Coach - Offensive Coordinator",
+  "bio_url": "https://athletics.bowdoin.edu/sports/football/roster/coaches/mike-deitrick/769",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Clarion University of Pennsylvania",
+  "stints": [
+   {
+    "org": "Bowdoin College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2025-present: Offensive Coordinator and Quarterbacks Coach at Bowdoin College"
+   },
+   {
+    "org": "Bowdoin College",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2021-2024: Running Backs Coach and Special Teams Coordinator at Bowdoin College"
+   },
+   {
+    "org": "Waynesburg University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach / Strength & Conditioning Coordinator",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2019-2020: Offensive Line Coach and Strength & Conditioning Coordinator at Waynesburg University"
+   },
+   {
+    "org": "Duquesne University",
+    "level": "NCAA D-I FCS",
+    "role": "Running Backs Coach / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017-2019: Running Backs Coach and Recruiting Coordinator at Duquesne University"
+   },
+   {
+    "org": "Allegany College",
+    "level": "unknown",
+    "role": "Tight Ends / Running Backs Coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2015-2017: Tight Ends and Running Backs Coach at Allegany College"
+   },
+   {
+    "org": "Pennsylvania Western University, Clarion",
+    "level": "NCAA D-II",
+    "role": "Tight End",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2013,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Four-year starter at tight end for Clarion"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Marcus Adams",
+  "program_id": "ncaa-69",
+  "current_title": "Assistant Coach - Defensive Line",
+  "bio_url": "https://athletics.bowdoin.edu/sports/football/roster/coaches/marcus-adams/773",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Bowdoin College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Defensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach - Defensive Line"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "St. Clair Ryan",
+  "program_id": "ncaa-69",
+  "current_title": "Assistant Coach - Recruiting Coordinator / Wide Receivers",
+  "bio_url": "https://athletics.bowdoin.edu/sports/football/roster/coaches/st-clair-ryan/774",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Anna Maria College",
+  "stints": [
+   {
+    "org": "Bowdoin College",
+    "level": "NCAA D-III",
+    "role": "Recruiting Coordinator / Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2025-Present : Bowdoin College"
+   },
+   {
+    "org": "Middlebury College",
+    "level": "NCAA D-III",
+    "role": "Recruiting Coordinator / Wide Receiver Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024: Recruiting Coordinator / Wide Receiver Coach - Middlebury College"
+   },
+   {
+    "org": "Middlebury College",
+    "level": "NCAA D-III",
+    "role": "Running Backs / Tight Ends",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "2022: Running Backs / Tight Ends - Middlebury College"
+   },
+   {
+    "org": "Brown University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Quality Control - Quarterbacks",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2021: Offensive Quality Control QB's - Brown University"
+   },
+   {
+    "org": "Nichols College",
+    "level": "NCAA D-III",
+    "role": "Recruiting Coordinator / Special Teams Coordinator / Wide Receiver Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2020: Recruiting Coordinator / Special Teams Coordinator / Wide Receiver Coach - Nichols College"
+   },
+   {
+    "org": "Nichols College",
+    "level": "NCAA D-III",
+    "role": "Wide Receiver Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2019: Wide Receiver Coach - Nichols College"
+   },
+   {
+    "org": "Nichols College",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant Running Back Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018: Grad Assistant Running Back Coach - Nichols College"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Brian Radakovich",
+  "program_id": "ncaa-69",
+  "current_title": "Assistant Coach - Offensive Line",
+  "bio_url": "https://athletics.bowdoin.edu/sports/football/roster/coaches/brian-radakovich/775",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Bowdoin College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Offensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach - Offensive Line"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Storm Jipson",
+  "program_id": "ncaa-69",
+  "current_title": "Assistant Coach - Running Backs / Special Teams",
+  "bio_url": "https://athletics.bowdoin.edu/sports/football/roster/coaches/storm-jipson/777",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Bowdoin College",
+    "level": "NCAA D-III",
+    "role": "Running Backs / Special Teams",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Storm Jipson, who joined the football coaching staff in the spring of 2026"
+   },
+   {
+    "org": "Springfield College",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant / Halfbacks Coach / Recruiting Coordinator / Co-Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Most recently, he spent three seasons at Springfield College, serving as Graduate Assistant, Halfbacks Coach"
+   },
+   {
+    "org": "University of Maine",
+    "level": "NCAA D-I FCS",
+    "role": "Student Assistant Intern",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Jipson began his coaching career at the University of Maine as a student assistant intern"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Nick Turchyn",
+  "program_id": "ncaa-69",
+  "current_title": "Assistant Coach - Tight Ends",
+  "bio_url": "https://athletics.bowdoin.edu/sports/football/roster/coaches/nick-turchyn/778",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Fairfield University",
+  "stints": [
+   {
+    "org": "Bowdoin College",
+    "level": "NCAA D-III",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Nick Turchyn joined the football coaching staff in the spring of 2026"
+   },
+   {
+    "org": "Gettysburg College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks Coach / Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he served as Offensive Coordinator, Quarterbacks Coach, and Tight Ends Coach at Gettysburg College"
+   },
+   {
+    "org": "Princeton University",
+    "level": "NCAA D-I FCS",
+    "role": "Senior Analyst / Offensive Quality Control",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Turchyn spent three seasons at Princeton University as a Senior Analyst and Quality Control coach on offense"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Bruce McAllister",
+  "program_id": "ncaa-69",
+  "current_title": "Volunteer Assistant Coach",
+  "bio_url": "https://athletics.bowdoin.edu/sports/football/roster/coaches/bruce-mcallister/779",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Bowdoin College",
+    "level": "NCAA D-III",
+    "role": "Volunteer Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Volunteer Assistant Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

@@ -1,0 +1,473 @@
+[
+ {
+  "name": "Tom Hinkle",
+  "program_id": "ncaa-385",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://pioneers.marietta.edu/sports/football/roster/coaches/tom-hinkle/1370",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Marietta College",
+  "stints": [
+   {
+    "org": "Marietta College",
+    "level": "NCAA D-III",
+    "role": "Head Football Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Head Football Coach"
+   },
+   {
+    "org": "Marietta College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Defensive Line)",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "begins his eighth season as assistant football coach at Marietta College in 2024"
+   },
+   {
+    "org": "Marietta College",
+    "level": "NCAA D-III",
+    "role": "Quarterback / Defensive Line / Punter",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Hinkle, a three-year varsity letterman for Marietta, joined the coaching staff after a successful playing career"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Scott Sallach",
+  "program_id": "ncaa-385",
+  "current_title": "Assistant Football Coach / Offensive Coordinator",
+  "bio_url": "https://pioneers.marietta.edu/sports/football/roster/coaches/scott-sallach/1373",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Marietta College",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach / Offensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach/Offensive Coordinator"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Austin Cordova",
+  "program_id": "ncaa-385",
+  "current_title": "Assistant Football Coach / Defensive Coordinator",
+  "bio_url": "https://pioneers.marietta.edu/sports/football/roster/coaches/austin-cordova/1374",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Baldwin Wallace University",
+  "stints": [
+   {
+    "org": "Marietta College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "begins his second year as an assistant coach at Marietta College in 2026-27"
+   },
+   {
+    "org": "Ithaca College",
+    "level": "NCAA D-III",
+    "role": "Defensive Run Game Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "serving as the defensive run game coordinator and linebackers coach at Ithaca College for one season"
+   },
+   {
+    "org": "University of Rhode Island",
+    "level": "NCAA D-I FCS",
+    "role": "Safeties / Video Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he was the safeties coach and video coordinator for a year at the University of Rhode Island"
+   },
+   {
+    "org": "Austin Peay State University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he was the assistant defensive backs coach at Austin Peay State University for a year"
+   },
+   {
+    "org": "Ohio Northern University",
+    "level": "NCAA D-III",
+    "role": "Linebackers / Safeties / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Cordova spent two seasons coaching linebackers and safeties at Ohio Northern University"
+   },
+   {
+    "org": "The College of Wooster",
+    "level": "NCAA D-III",
+    "role": "Safeties / Strength and Conditioning Coordinator",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "safeties coach and strength and conditioning coordinator at the College of Wooster"
+   },
+   {
+    "org": "Rocky River High School",
+    "level": "high school",
+    "role": "Co-Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Cordova started his coaching career as the co-defensive coordinator at Rocky River High School."
+   },
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Defensive Back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Cordova played collegiately at Baldwin Wallace University where he earned three varsity letters as a defensive back."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Chase Farris",
+  "program_id": "ncaa-385",
+  "current_title": "Assistant Football Coach / Recruiting Coordinator",
+  "bio_url": "https://pioneers.marietta.edu/sports/football/roster/coaches/chase-farris/1375",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Marietta College",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach/Recruiting Coordinator"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Andrew Puckett",
+  "program_id": "ncaa-385",
+  "current_title": "Assistant Football Coach / Strength & Conditioning Coordinator",
+  "bio_url": "https://pioneers.marietta.edu/sports/football/roster/coaches/andrew-puckett/1384",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Kalamazoo College",
+  "stints": [
+   {
+    "org": "Marietta College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line / Strength and Conditioning Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "begins his first season as assistant coach for the Marietta College football team in 2026-27"
+   },
+   {
+    "org": "Kalamazoo College",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant (Outside Linebackers)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spent the last two seasons as a graduate assistant outside linebackers coach for his alma mater"
+   },
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Strength & Conditioning Intern",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He also interned with Western Michigan University's Strength & Conditioning program for a summer"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Darnell Ishman",
+  "program_id": "ncaa-385",
+  "current_title": "Assistant Football Coach",
+  "bio_url": "https://pioneers.marietta.edu/sports/football/roster/coaches/darnell-ishman/1385",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Madonna University",
+  "stints": [
+   {
+    "org": "Marietta College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "begins his first season as assistant coach for the Marietta College football team in 2026-27"
+   },
+   {
+    "org": "University of Findlay",
+    "level": "NCAA D-II",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ishman spent the previous season as the running backs coach for Findlay University"
+   },
+   {
+    "org": "Wittenberg University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant (Running Backs)",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Ishman also gained experience as a graduate assistant at Wittenberg University for two years, where he coached running backs"
+   },
+   {
+    "org": "Madonna University",
+    "level": "NAIA",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "before transferring to Madonna in 2020 following CCU's closure. He was a highly decorated offensive lineman at Madonna."
+   },
+   {
+    "org": "Cincinnati Christian University",
+    "level": "NAIA",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2019,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "began his collegiate playing career at Cincinnati Christian University"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Glen Logan",
+  "program_id": "ncaa-385",
+  "current_title": "Assistant Football Coach",
+  "bio_url": "https://pioneers.marietta.edu/sports/football/roster/coaches/glen-logan/1386",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Louisiana State University",
+  "stints": [
+   {
+    "org": "Marietta College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "begins his first season as assistant coach for the Marietta College football team in 2026-27"
+   },
+   {
+    "org": "Eisenhower High School",
+    "level": "high school",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent the last season as the Defensive Coordinator and Head Powerlifting Coach at Eisenhower High School in Houston, Texas"
+   },
+   {
+    "org": "Eisenhower High School",
+    "level": "high school",
+    "role": "Head Powerlifting Coach",
+    "sport": "powerlifting",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent the last season as the Defensive Coordinator and Head Powerlifting Coach at Eisenhower High School in Houston, Texas"
+   },
+   {
+    "org": "Cleveland Browns",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "In 2021, Logan signed as an unrestricted free agent with the Cleveland Browns"
+   },
+   {
+    "org": "Houston Roughnecks",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "he continued his professional journey on the gridiron with the Houston Roughnecks of the UFL"
+   },
+   {
+    "org": "Louisiana State University",
+    "level": "NCAA D-I FBS",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "playing for the 2019 Louisiana State University National Championship winning team"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Brandon Braham",
+  "program_id": "ncaa-385",
+  "current_title": "Assistant Football Coach",
+  "bio_url": "https://pioneers.marietta.edu/sports/football/roster/coaches/brandon-braham/1371",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Marietta College",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Adam Eichhorn",
+  "program_id": "ncaa-385",
+  "current_title": "Assistant Football Coach",
+  "bio_url": "https://pioneers.marietta.edu/sports/football/roster/coaches/adam-eichhorn/1369",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Cornell College",
+  "stints": [
+   {
+    "org": "Marietta College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Running Backs)",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "begins his eighth year as an assistant coach at Marietta College in 2025"
+   },
+   {
+    "org": "Marietta College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He served as the Pioneers\u2019 defensive line coach in 2007 and 2008."
+   },
+   {
+    "org": "Marietta High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spending four years coaching football at Marietta High School, including two seasons as the Tigers\u2019 head coach"
+   },
+   {
+    "org": "Cornell College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Eichhorn served as the defensive coordinator at his alma mater, Cornell College in Mt. Vernon, Iowa."
+   },
+   {
+    "org": "Cornell College",
+    "level": "NCAA D-III",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A four-year starter at linebacker, Eichhorn served as a team captain at Cornell for three seasons."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

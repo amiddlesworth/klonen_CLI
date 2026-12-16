@@ -1,0 +1,450 @@
+[
+ {
+  "name": "Scott Linn",
+  "program_id": "ncaa-30170",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://alfredstateathletics.com/sports/football/roster/coaches/scott-linn/382",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Albion College",
+  "stints": [
+   {
+    "org": "Alfred State College",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Since taking the reins in 2018"
+   },
+   {
+    "org": "Alfred University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Linn spent four seasons (2014-2017) as the Offensive Coordinator at Alfred University."
+   },
+   {
+    "org": "Hartwick College",
+    "level": "NCAA D-III",
+    "role": "Assistant Head Coach / Special Teams Coordinator / Recruiting Coordinator / Defensive Backs",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Linn spent from 2009-2014 on the coaching staff at Hartwick College."
+   },
+   {
+    "org": "Hartwick College",
+    "level": "NCAA D-III",
+    "role": "Strength and Conditioning / Academic Coordinator",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Linn spent from 2009-2014 on the coaching staff at Hartwick College."
+   },
+   {
+    "org": "Hartwick College",
+    "level": "NCAA D-III",
+    "role": "Linebackers",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Linn spent from 2009-2014 on the coaching staff at Hartwick College."
+   },
+   {
+    "org": "Hartwick College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Linn spent from 2009-2014 on the coaching staff at Hartwick College."
+   },
+   {
+    "org": "Alfred University",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant (Running Backs)",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Linn spent the 2007 and 2008 seasons mentoring the Alfred University running backs."
+   },
+   {
+    "org": "Albion College",
+    "level": "NCAA D-III",
+    "role": "Tight Ends / Fullbacks",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "as a tight ends and fullbacks coach for his alma mater in 2006"
+   },
+   {
+    "org": "Albion College",
+    "level": "NCAA D-III",
+    "role": "Fullback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Linn was a fullback on a Michigan Intercollegiate Athletics Association conference champion team at Albion College."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Owen Albers",
+  "program_id": "ncaa-30170",
+  "current_title": "Defensive Coordinator",
+  "bio_url": "https://alfredstateathletics.com/sports/football/roster/coaches/owen-albers/383",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Ohio Wesleyan University",
+  "stints": [
+   {
+    "org": "Alfred State College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Owen Albers is entering his second season as the Defensive Coordinator and Linebackers Coach here at Alfred State College."
+   },
+   {
+    "org": "Ohio Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs (Safeties) / Director of Football Operations",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Coach Albers returns after a two year stint coaching the Defensive Backs at his alma mater, Ohio Wesleyan."
+   },
+   {
+    "org": "Alfred State College",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "During his first stint at Alfred State, Coach Albers coached the Defensive Backs."
+   },
+   {
+    "org": "Ohio Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Player (Defensive Back)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "As a player, Albers received post season All-Conference and All-Region honors as a senior."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ethan Williams",
+  "program_id": "ncaa-30170",
+  "current_title": "Offensive Coordinator",
+  "bio_url": "https://alfredstateathletics.com/sports/football/roster/coaches/ethan-williams/388",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Bluffton University",
+  "stints": [
+   {
+    "org": "Alfred State College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "After taking over as the Offensive Coordinator for the Pioneers in 2024"
+   },
+   {
+    "org": "Alfred State College",
+    "level": "NCAA D-III",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2022, under Williams\u2019 guidance, three members of the offensive line were named All-Conference"
+   },
+   {
+    "org": "Ohio Northern University",
+    "level": "NCAA D-III",
+    "role": "Tight Ends / Tackles",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Williams arrived at Alfred State from Ohio Northern, where served as the Tight Ends/Tackles Coach during the spring of 2022."
+   },
+   {
+    "org": "Bluffton University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line / Strength Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2021, he was the Offensive Line Coach at his alma mater Bluffton University."
+   },
+   {
+    "org": "Ohio Northern University",
+    "level": "NCAA D-III",
+    "role": "Assistant Offensive Line / Tight Ends",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Williams started his coaching career at Ohio Northern University in 2019."
+   },
+   {
+    "org": "Bluffton University",
+    "level": "NCAA D-III",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2018,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "As a player for Bluffton, he was All-Conference three times as an Offensive Lineman."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Sean Carey",
+  "program_id": "ncaa-30170",
+  "current_title": "Running Backs",
+  "bio_url": "https://alfredstateathletics.com/sports/football/roster/coaches/sean-carey/384",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Alfred State College",
+  "stints": [
+   {
+    "org": "Alfred State College",
+    "level": "NCAA D-III",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Sean Carey joined the Pioneer staff as the Running Backs Coach for the 2025 season."
+   },
+   {
+    "org": "Alfred State College",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Carey was four-year member of the football team at Alfred State from 2021-2024."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ian Gaskin",
+  "program_id": "ncaa-30170",
+  "current_title": "Defensive Line",
+  "bio_url": "https://alfredstateathletics.com/sports/football/roster/coaches/ian-gaskin/385",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Alfred State College",
+  "stints": [
+   {
+    "org": "Alfred State College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ian Gaskin joined the Pioneer staff as the Defensive Line Coach for the 2025 season."
+   },
+   {
+    "org": "Alfred State College",
+    "level": "NCAA D-III",
+    "role": "Linebacker / Fullback",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Gaskin was a four-year member of the football team at Alfred State from 2021-2024."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Joe Gibson",
+  "program_id": "ncaa-30170",
+  "current_title": "Defensive Line",
+  "bio_url": "https://alfredstateathletics.com/sports/football/roster/coaches/joe-gibson/390",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "SUNY Buffalo State",
+  "stints": [
+   {
+    "org": "Alfred State College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was announced as the new Defensive Line Coach for the Alfred State Football program during the summer of 2024."
+   },
+   {
+    "org": "Hornell High School",
+    "level": "high school",
+    "role": "Defensive Coordinator / Defensive Line",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Coach Gibson arrives in Alfred after one season as the Defensive Coordinator at Hornell High School."
+   },
+   {
+    "org": "Alfred State College",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "During his time as a Pioneer, Gibson was named ECFC Newcomer of the Year in 2017."
+   },
+   {
+    "org": "Buffalo State, State University of New York",
+    "level": "NCAA D-III",
+    "role": "Defensive End",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Gibson graduated from Buffalo State where he played Defensive End for the Bengals across two seasons."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "David Harrell",
+  "program_id": "ncaa-30170",
+  "current_title": "Defensive Backs",
+  "bio_url": "https://alfredstateathletics.com/sports/football/roster/coaches/david-harrell/386",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Alfred State College",
+  "stints": [
+   {
+    "org": "Alfred State College",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "David Harrell joined the Pioneer staff as the Defensive Backs Coach for the 2025 season."
+   },
+   {
+    "org": "Alfred State College",
+    "level": "NCAA D-III",
+    "role": "Outside Linebacker / Safety",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Harrell was a student-athlete at Alfred State and was a four-year member of the team from 2021-2024."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Barry Young",
+  "program_id": "ncaa-30170",
+  "current_title": "Wide Receivers",
+  "bio_url": "https://alfredstateathletics.com/sports/football/roster/coaches/barry-young/389",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "SUNY Brockport",
+  "stints": [
+   {
+    "org": "Alfred State College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Barry Young has been part of the Alfred State coaching staff for over fifteen years."
+   },
+   {
+    "org": "Hornell Dragons",
+    "level": "unknown",
+    "role": "Defensive Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Previously, Young has coached the defensive backs for the Hornell Dragons."
+   },
+   {
+    "org": "State University of New York at Brockport",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "basketball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Young went to SUNY Brockport and played basketball."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

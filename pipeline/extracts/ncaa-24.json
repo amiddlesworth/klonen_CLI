@@ -1,0 +1,627 @@
+[
+ {
+  "name": "E.J. Mills",
+  "program_id": "ncaa-24",
+  "current_title": "Head Coach",
+  "bio_url": "https://athletics.amherst.edu/sports/football/roster/coaches/e-j-mills/1223",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Dayton",
+  "stints": [
+   {
+    "org": "Amherst College",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1997\u2013present: Head Coach, Amherst College"
+   },
+   {
+    "org": "Amherst College",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "softball",
+    "start_year": 1995,
+    "end_year": 1996,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Mills spent the 1995 and 1996 seasons as the head coach of the Amherst softball team"
+   },
+   {
+    "org": "Amherst College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 1993,
+    "end_year": 1996,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1993\u201396: Defensive Coordinator, Amherst College"
+   },
+   {
+    "org": "Ramapo College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 1992,
+    "end_year": 1992,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1992: Defensive Coordinator, Ramapo College"
+   },
+   {
+    "org": "University at Albany",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 1991,
+    "end_year": 1991,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1991: Defensive Backs Coach, University at Albany"
+   },
+   {
+    "org": "University at Albany",
+    "level": "NCAA D-I FCS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 1990,
+    "end_year": 1990,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1990: Graduate Assistant, University at Albany"
+   },
+   {
+    "org": "Midlakes High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 1988,
+    "end_year": 1989,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "1988\u201389: Assistant Coach, Midlakes (NY) High School"
+   },
+   {
+    "org": "University of Dayton",
+    "level": "NCAA D-I FCS",
+    "role": "Player",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Mills played baseball collegiately at the University of Dayton"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Luke Bussard",
+  "program_id": "ncaa-24",
+  "current_title": "Assistant Coach \u2013 Defensive Coordinator / Linebackers",
+  "bio_url": "https://athletics.amherst.edu/sports/football/roster/coaches/luke-bussard/1225",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Amherst College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Bussard has served as the team's defensive coordinator since 2009 and coaches the linebackers."
+   },
+   {
+    "org": "Amherst College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Amherst coaching staff in 2005"
+   },
+   {
+    "org": "Norwich University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Bussard coached for three seasons at Norwich University"
+   },
+   {
+    "org": "Norwich University",
+    "level": "NCAA D-III",
+    "role": "Assistant Baseball Coach / Associate Head Coach",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "also served as an assistant baseball coach, taking on the associate head baseball coaching role in his final season"
+   },
+   {
+    "org": "Tilton School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "at the Tilton School in Tilton, N.H., where he coached football and baseball"
+   },
+   {
+    "org": "Tilton School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "at the Tilton School in Tilton, N.H., where he coached football and baseball"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Malik Grove",
+  "program_id": "ncaa-24",
+  "current_title": "Assistant Coach \u2013 Offensive Coordinator / Quarterbacks",
+  "bio_url": "https://athletics.amherst.edu/sports/football/roster/coaches/malik-grove/1227",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Notre Dame College",
+  "stints": [
+   {
+    "org": "Amherst College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "'s fourth season as the offensive coordinator as he enters his sixth year on the Amherst sidelines"
+   },
+   {
+    "org": "Amherst College",
+    "level": "NCAA D-III",
+    "role": "Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Grove re-joined the Amherst College football coaching staff for his second stint during the spring of 2022."
+   },
+   {
+    "org": "St. Thomas University",
+    "level": "NAIA",
+    "role": "Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Grove spent the three seasons between his Amherst stints at St. Thomas University in Florida as the quarterbacks coach."
+   },
+   {
+    "org": "Amherst College",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He previously was a member of the Amherst football staff in 2018, when he coached the running backs."
+   },
+   {
+    "org": "St. Thomas University",
+    "level": "NAIA",
+    "role": "Head Coach (inaugural)",
+    "sport": "women's bowling",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Grove was also the inaugural women\u2019s bowling coach at St. Thomas."
+   },
+   {
+    "org": "Notre Dame College",
+    "level": "NCAA D-II",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Grove played collegiately at Notre Dame College in Ohio."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Eddy Augustin",
+  "program_id": "ncaa-24",
+  "current_title": "Assistant Coach \u2013 Special Teams Coordinator / Defensive Line",
+  "bio_url": "https://athletics.amherst.edu/sports/football/roster/coaches/eddy-augustin/1226",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Millersville University of Pennsylvania",
+  "stints": [
+   {
+    "org": "Amherst College",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Defensive Line",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Amherst coaching staff in 2008"
+   },
+   {
+    "org": "Las Lomas High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Augustin\u2019s coaching r\u00e9sum\u00e9 includes stints at Las Lomas High School in California"
+   },
+   {
+    "org": "Norwich University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Augustin\u2019s coaching r\u00e9sum\u00e9 includes stints at Las Lomas High School in California, Norwich University"
+   },
+   {
+    "org": "Mansfield University of Pennsylvania",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Norwich University, Mansfield University of Pennsylvania, Johns Hopkins University, and at his college alma mater"
+   },
+   {
+    "org": "Johns Hopkins University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Norwich University, Mansfield University of Pennsylvania, Johns Hopkins University, and at his college alma mater"
+   },
+   {
+    "org": "Millersville University of Pennsylvania",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Johns Hopkins University, and at his college alma mater"
+   },
+   {
+    "org": "Millersville University of Pennsylvania",
+    "level": "NCAA D-II",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "majored in psychology at Millersville University of Pennsylvania, where he was a member of the football and wrestling teams"
+   },
+   {
+    "org": "Millersville University of Pennsylvania",
+    "level": "NCAA D-II",
+    "role": "Wrestler",
+    "sport": "wrestling",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "majored in psychology at Millersville University of Pennsylvania, where he was a member of the football and wrestling teams"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Turner Geenty",
+  "program_id": "ncaa-24",
+  "current_title": "Assistant Coach \u2013 Offensive Line / Recruiting Coordinator",
+  "bio_url": "https://athletics.amherst.edu/sports/football/roster/coaches/turner-geenty/1228",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Amherst College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach \u2013 Offensive Line / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach \u2013 Offensive Line / Recruiting Coordinator"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mitchell Thompson",
+  "program_id": "ncaa-24",
+  "current_title": "Assistant Coach \u2013 Wide Receivers & Tight Ends",
+  "bio_url": "https://athletics.amherst.edu/sports/football/roster/coaches/mitchell-thompson/1230",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Washington and Lee University",
+  "stints": [
+   {
+    "org": "Amherst College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers / Tight Ends",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "returns to the Amherst College football coaching staff in 2026 as the team\u2019s wide receivers and tight ends coach"
+   },
+   {
+    "org": "Dartmouth College",
+    "level": "NCAA D-I FCS",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as the wide receivers coach at Dartmouth College during the 2025 season"
+   },
+   {
+    "org": "Bates College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Thompson spent three seasons as the offensive coordinator at Bates College from 2022\u201324."
+   },
+   {
+    "org": "Amherst College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2017 through 2021, he coached the wide receivers"
+   },
+   {
+    "org": "Amherst College",
+    "level": "NCAA D-III",
+    "role": "Outside Linebackers Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Thompson began his coaching career at Amherst, working with the outside linebackers during the Mammoths\u2019 2014 and 2015"
+   },
+   {
+    "org": "Washington and Lee University",
+    "level": "NCAA D-III",
+    "role": "Defensive Back",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2013,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "a 2014 graduate of Washington and Lee University, where he was a two-time All-Conference defensive back"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jack Hughes",
+  "program_id": "ncaa-24",
+  "current_title": "Assistant Coach \u2013 Outside Linebackers",
+  "bio_url": "https://athletics.amherst.edu/sports/football/roster/coaches/jack-hughes/1231",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "John Carroll University",
+  "stints": [
+   {
+    "org": "Amherst College",
+    "level": "NCAA D-III",
+    "role": "Outside Linebackers Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Amherst College football coaching staff in 2026"
+   },
+   {
+    "org": "University of Pennsylvania",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Quality Control / Assistant Safeties",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "where he served as the defensive quality control and assistant safeties coach during the 2025 season"
+   },
+   {
+    "org": "Davidson College",
+    "level": "NCAA D-I FCS",
+    "role": "Recruiting and Operations Assistant (summer)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "During the summer of 2024, Hughes also worked as a recruiting and operations assistant at Davidson College"
+   },
+   {
+    "org": "John Carroll University",
+    "level": "NCAA D-III",
+    "role": "Student Assistant Coach (defensive quality control / defensive line)",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spent two seasons as a student assistant coach with the Blue Streaks"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Otha Yarborough",
+  "program_id": "ncaa-24",
+  "current_title": "Assistant Coach \u2013 Running Backs",
+  "bio_url": "https://athletics.amherst.edu/sports/football/roster/coaches/otha-yarborough/1232",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Georgia State University",
+  "stints": [
+   {
+    "org": "Amherst College",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Amherst College football coaching staff in 2026"
+   },
+   {
+    "org": "William & Mary",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Quality Control",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Yarborough most recently served as the offensive quality control coach at the College of William & Mary in 2025."
+   },
+   {
+    "org": "Misericordia University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Offensive Line",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Yarborough spent the 2024 season at Misericordia University as the offensive coordinator and offensive line coach"
+   },
+   {
+    "org": "Colby College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers / Tight Ends / Video Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2022 and 2023, Yarborough coached the wide receivers and tight ends at Colby College"
+   },
+   {
+    "org": "Bates College",
+    "level": "NCAA D-III",
+    "role": "Linebackers / Defensive Line",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Yarborough previously spent the 2021 season at Bates College, coaching the linebackers and defensive line"
+   },
+   {
+    "org": "Clark Atlanta University",
+    "level": "NCAA D-II",
+    "role": "Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Yarborough coached the quarterbacks at Clark Atlanta University in 2019."
+   },
+   {
+    "org": "Georgia State University",
+    "level": "NCAA D-I FBS",
+    "role": "Student Assistant",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He began his coaching career as a student assistant at Georgia State University from 2015 to 2018"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Kemit Fisher",
+  "program_id": "ncaa-24",
+  "current_title": "Hitchcock Fellow",
+  "bio_url": "https://athletics.amherst.edu/sports/football/roster/coaches/kemit-fisher-26/1233",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": "Amherst College",
+  "stints": [
+   {
+    "org": "Amherst College",
+    "level": "NCAA D-III",
+    "role": "Hitchcock Fellow",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Hitchcock Fellow"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

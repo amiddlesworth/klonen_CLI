@@ -1,0 +1,739 @@
+[
+ {
+  "name": "Craig Knoche",
+  "program_id": "ncaa-137",
+  "current_title": "Head Football Coach (Quarterbacks)",
+  "bio_url": "https://athletics.uchicago.edu/sports/football/roster/coaches/craig-knoche/849",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Illinois Wesleyan University",
+  "stints": [
+   {
+    "org": "University of Chicago",
+    "level": "NCAA D-III",
+    "role": "Head Football Coach (Quarterbacks)",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "enters his second year as the Head Football Coach at the University of Chicago"
+   },
+   {
+    "org": "Walter Payton College Prep",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He took over the Payton program in the spring of 2020"
+   },
+   {
+    "org": "Unnamed high school",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Prior to his tenure at Payton, Knoche spent two seasons as a high school assistant coach"
+   },
+   {
+    "org": "Wabash College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He also served as offensive coordinator at Wabash College in 2016 and 2017"
+   },
+   {
+    "org": "University of Chicago",
+    "level": "NCAA D-III",
+    "role": "Running Backs / Wide Receivers / Offensive Coordinator, Quarterbacks and Tight Ends",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2009 to 2016, Knoche held multiple assistant coaching roles at the University of Chicago"
+   },
+   {
+    "org": "University of Wisconsin-Madison",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant (Offensive Line, Quarterbacks, Wide Receivers)",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "two years as a graduate assistant at the University of Wisconsin-Madison"
+   },
+   {
+    "org": "Stanford University",
+    "level": "NCAA D-I FBS",
+    "role": "Quality Control Assistant (Offensive Line)",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He also spent the 2006 season as a quality control assistant at Stanford University"
+   },
+   {
+    "org": "North Park University",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "North Park University on Chicago\u2019s Northwest Side, where he coached wide receivers in 2004 and 2005"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Daniel Gallagher",
+  "program_id": "ncaa-137",
+  "current_title": "Offensive Coordinator (Tight Ends)",
+  "bio_url": "https://athletics.uchicago.edu/sports/football/roster/coaches/daniel-gallagher/832",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Alfred University",
+  "stints": [
+   {
+    "org": "University of Chicago",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator (Tight Ends)",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "enters his second year as the Offensive Coordinator for the University of Chicago football program"
+   },
+   {
+    "org": "Colby College",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Tight Ends / Running Backs",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He joined Colby in the summer of 2024"
+   },
+   {
+    "org": "Stonehill College",
+    "level": "NCAA D-I FCS",
+    "role": "Tight Ends / Special Teams Assistant",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Gallagher spent two seasons at Stonehill College (2022\u20132023), coaching tight ends and assisting with special teams"
+   },
+   {
+    "org": "Millikin University",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers / Defensive Backs",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Gallagher also made notable contributions at Millikin University during the 2021 season, coaching both wide receivers and defensive backs"
+   },
+   {
+    "org": "Rose-Hulman Institute of Technology",
+    "level": "NCAA D-III",
+    "role": "Linebackers / Wide Receivers",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2020 and the spring of 2021, Gallagher coached at Rose-Hulman Institute of Technology"
+   },
+   {
+    "org": "Washington and Jefferson College",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs / Strength and Conditioning",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Gallagher was part of a successful campaign at Washington & Jefferson College in 2019"
+   },
+   {
+    "org": "University of Rochester",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He also had a strong showing as defensive backs coach at the University of Rochester in 2018"
+   },
+   {
+    "org": "Alfred University",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers / Special Teams",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Gallagher's coaching career began in 2017 at his alma mater, Alfred University"
+   },
+   {
+    "org": "Alfred University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2016,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Gallagher played for Alfred University during the program's 2016 run to a 12\u20131 record"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Erik Karlson",
+  "program_id": "ncaa-137",
+  "current_title": "Defensive Coordinator (Linebackers)",
+  "bio_url": "https://athletics.uchicago.edu/sports/football/roster/coaches/erik-karlson/823",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Springfield College",
+  "stints": [
+   {
+    "org": "University of Chicago",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator (Linebackers)",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "enters his first year as the Defensive Coordinator and second year as a member of the coaching staff"
+   },
+   {
+    "org": "University of Chicago",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "enters his first year as the Defensive Coordinator and second year as a member of the coaching staff"
+   },
+   {
+    "org": "Union College (New York)",
+    "level": "NCAA D-III",
+    "role": "Outside Linebackers (also special teams)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Union College in New York where he spent the 2024 season working with the outside linebackers"
+   },
+   {
+    "org": "Worcester State University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Defensive Line / Linebackers, also special teams)",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Karlson spent three seasons at Worcester State University"
+   },
+   {
+    "org": "Springfield College",
+    "level": "NCAA D-III",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2018,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "he played four years as an offensive lineman for the Pride"
+   },
+   {
+    "org": "Hudson High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "two seasons coaching in the high school ranks in 2019 and 2020 at Hudson High School and Clinton High School"
+   },
+   {
+    "org": "Clinton High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "two seasons coaching in the high school ranks in 2019 and 2020 at Hudson High School and Clinton High School"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jake Santos",
+  "program_id": "ncaa-137",
+  "current_title": "Special Teams Coordinator (Defensive Backs)",
+  "bio_url": "https://athletics.uchicago.edu/sports/football/roster/coaches/jake-santos/848",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "University of Hawaii",
+  "stints": [
+   {
+    "org": "University of Chicago",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator (Defensive Backs)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "enters his first year as the Special Teams Coordinator and third year on the football coaching staff"
+   },
+   {
+    "org": "University of Chicago",
+    "level": "NCAA D-III",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "enters his first year as the Special Teams Coordinator and third year on the football coaching staff"
+   },
+   {
+    "org": "University of Chicago",
+    "level": "NCAA D-III",
+    "role": "Quarterbacks / Passing Game Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "enters his first year as the Special Teams Coordinator and third year on the football coaching staff"
+   },
+   {
+    "org": "Winterthur Warriors",
+    "level": "pro/semi-pro",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Santos spent time playing and coaching professional football overseas with the Winterthur Warriors in Winterthur, Switzerland"
+   },
+   {
+    "org": "Winterthur Warriors",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Santos spent time playing and coaching professional football overseas with the Winterthur Warriors in Winterthur, Switzerland"
+   },
+   {
+    "org": "University of Hawaii, Manoa",
+    "level": "NCAA D-I FBS",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "University of Hawaii where he played quarterback under June Jones and Nick Rolovich"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jacob Engleton",
+  "program_id": "ncaa-137",
+  "current_title": "Assistant Football Coach (Wide Receivers)",
+  "bio_url": "https://athletics.uchicago.edu/sports/football/roster/coaches/jacob-engleton/850",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Chicago",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach (Wide Receivers)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach (Wide Receivers)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Carlos Jones",
+  "program_id": "ncaa-137",
+  "current_title": "Assistant Football Coach (Running Backs)",
+  "bio_url": "https://athletics.uchicago.edu/sports/football/roster/coaches/carlos-jones/826",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Chicago",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach (Running Backs)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Carlos Jones enters his third year as the Assistant Football Coach at the University of Chicago"
+   },
+   {
+    "org": "University of Chicago",
+    "level": "NCAA D-III",
+    "role": "Running Backs, Offensive Assistant",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Carlos Jones enters his third year as the Assistant Football Coach at the University of Chicago"
+   },
+   {
+    "org": "Von Steuben High School",
+    "level": "high school",
+    "role": "Defensive Coordinator / Head Coach and Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Jones came to the University of Chicago after four seasons at Von Steuben High School"
+   },
+   {
+    "org": "Nicholas Senn High School",
+    "level": "high school",
+    "role": "Head Coach / Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was the Head Coach and Offensive Coordinator at Nicholas Senn High School in 2019"
+   },
+   {
+    "org": "Wisconsin Dragons",
+    "level": "pro/semi-pro",
+    "role": "Head Coach / Offensive Coordinator",
+    "sport": "women's tackle football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "for the Wisconsin Dragons Women's Tackle Football team in 2018-19"
+   },
+   {
+    "org": "Lakeview High School",
+    "level": "high school",
+    "role": "Assistant Head Coach / Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jones served as the Assistant Head Coach and Defensive Coordinator for Lakeview High School"
+   },
+   {
+    "org": "Leyden Lions",
+    "level": "pro/semi-pro",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the Offensive Coordinator for the Leyden Lions Semi Pro Football Team"
+   },
+   {
+    "org": "DePaul University",
+    "level": "NCAA D-I",
+    "role": "Head Coach / Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Head Coach and Offensive Coordinator for the DePaul University Club Football team from 2013 to 2015"
+   },
+   {
+    "org": "Chicago Force",
+    "level": "pro/semi-pro",
+    "role": "Defensive Backs Coach",
+    "sport": "women's tackle football",
+    "start_year": 2012,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2012 to 2017, Jones served as the defensive backs coach for the Chicago Force Women's Tackle Football team"
+   },
+   {
+    "org": "Loyola University Chicago",
+    "level": "NCAA D-I",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the Wide Receiver Coach for the Loyola University Club Football team in 2012"
+   },
+   {
+    "org": "Chitown Blaze",
+    "level": "pro/semi-pro",
+    "role": "Owner / Head Coach",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the Owner and Head Coach for the Chitown Blaze Semi Pro Football team from 2008 to 2013"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Rich Kersten",
+  "program_id": "ncaa-137",
+  "current_title": "Assistant Football Coach (Defensive Line)",
+  "bio_url": "https://athletics.uchicago.edu/sports/football/roster/coaches/rich-kersten/825",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Chicago",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach (Defensive Line)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach (Defensive Line)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "John Lizak",
+  "program_id": "ncaa-137",
+  "current_title": "Assistant Football Coach (Offensive Line)",
+  "bio_url": "https://athletics.uchicago.edu/sports/football/roster/coaches/john-lizak/831",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "North Central College",
+  "stints": [
+   {
+    "org": "University of Chicago",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "John Lizak enters his 15th year as the Offensive Line Coach for the football program at the University of Chicago"
+   },
+   {
+    "org": "North Park University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Lizak coached the Maroons from 2010 to 2022 before leaving to coach North Park in 2023 and 2024"
+   },
+   {
+    "org": "University of Chicago",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach / Run Game Coordinator",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Lizak spent 13 seasons (2010\u20132022) at the University of Chicago as Offensive Line Coach and Run Game Coordinator"
+   },
+   {
+    "org": "Elmhurst University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Before UChicago, Lizak coached the offensive line at Elmhurst College for nine seasons"
+   },
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 1994,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A 1995 graduate of North Central College, Lizak earned All-CCIW honors as an offensive lineman in 1994"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jacob Mooney",
+  "program_id": "ncaa-137",
+  "current_title": "Assistant Football Coach (Assistant Offensive Line)",
+  "bio_url": "https://athletics.uchicago.edu/sports/football/roster/coaches/jacob-mooney/827",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Chicago",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach (Assistant Offensive Line)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach (Assistant Offensive Line)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Joe Shilts",
+  "program_id": "ncaa-137",
+  "current_title": "Assistant Football Coach (Cornerbacks)",
+  "bio_url": "https://athletics.uchicago.edu/sports/football/roster/coaches/joe-shilts/829",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "The College of Wooster",
+  "stints": [
+   {
+    "org": "University of Chicago",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach (Cornerbacks)",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Joe Shilts enters his second year as the Assistant Football Coach at the University of Chicago"
+   },
+   {
+    "org": "University of Chicago",
+    "level": "NCAA D-III",
+    "role": "Defensive Assistant",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Joe Shilts enters his second year as the Assistant Football Coach at the University of Chicago"
+   },
+   {
+    "org": "Lincoln Park High School",
+    "level": "high school",
+    "role": "Quarterbacks / Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "quarterbacks and defensive backs coach at Lincoln Park High School in Chicago in 2024"
+   },
+   {
+    "org": "Dalton High School",
+    "level": "high school",
+    "role": "Quarterbacks / Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "at Dalton High School in Dalton, Ohio in 2023"
+   },
+   {
+    "org": "The College of Wooster",
+    "level": "NCAA D-III",
+    "role": "Cornerback",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He also spent four years playing cornerback for the Fighting Scots"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Shawn Shine",
+  "program_id": "ncaa-137",
+  "current_title": "Assistant Football Coach (Outside Linebackers)",
+  "bio_url": "https://athletics.uchicago.edu/sports/football/roster/coaches/shawn-shine/830",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of Chicago",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach (Outside Linebackers)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach (Outside Linebackers)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

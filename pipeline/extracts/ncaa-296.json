@@ -1,0 +1,408 @@
+[
+ {
+  "name": "Jim Schroeder",
+  "program_id": "ncaa-296",
+  "current_title": "Head Coach",
+  "bio_url": "https://benueagles.com/sports/football/roster/coaches/jim-schroeder/1783",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Valparaiso University",
+  "stints": [
+   {
+    "org": "Benedictine University (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jim Schroeder returned to Benedictine to become the head coach in the spring of 2019"
+   },
+   {
+    "org": "Rockford University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "following four years away as the head coach at Rockford University."
+   },
+   {
+    "org": "Benedictine University (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Football Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Schroeder initially joined the Benedictine coaching staff in 2005 as Defensive Coordinator"
+   },
+   {
+    "org": "Davidson College",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Schroeder served as the defensive line coach for a season at Davidson College in North Carolina."
+   },
+   {
+    "org": "Davidson College",
+    "level": "NCAA D-I FCS",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "During the 2003 season, he mentored Davidson's running backs"
+   },
+   {
+    "org": "Columbia University-Barnard College",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Tackles Coach",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he served as Defensive Tackles coach at Columbia University of the Ivy League for a year."
+   },
+   {
+    "org": "Valparaiso University",
+    "level": "NCAA D-I FCS",
+    "role": "Graduate Assistant (Offensive Line)",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2001,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "his alma mater Valparaiso University as a graduate assistant working with the offensive line in 2001."
+   },
+   {
+    "org": "Valparaiso University",
+    "level": "NCAA D-I FCS",
+    "role": "Player (three-year starter)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "As a player, Schroeder was a three year starter who earned All-Pioneer Football League honors"
+   },
+   {
+    "org": "Dortmund Giants",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "he played professionally for the Dortmund Giants of the German Football League."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Robbie Aldinger",
+  "program_id": "ncaa-296",
+  "current_title": "QBs / Receivers Coach",
+  "bio_url": "https://benueagles.com/sports/football/roster/coaches/robbie-aldinger/1796",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Benedictine University (Illinois)",
+    "level": "NCAA D-III",
+    "role": "QBs / Receivers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "QBs/Receivers Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mike Adams",
+  "program_id": "ncaa-296",
+  "current_title": "Running Backs Coach",
+  "bio_url": "https://benueagles.com/sports/football/roster/coaches/mike-adams/1797",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Benedictine University (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Running Backs Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Hunter Perry",
+  "program_id": "ncaa-296",
+  "current_title": "Video Coordinator / Outside Linebackers Coach",
+  "bio_url": "https://benueagles.com/sports/football/roster/coaches/hunter-perry/1790",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Benedictine University (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Video Coordinator / Outside Linebackers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Video Coordinator/Outside Linebackers Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Dane McMahon",
+  "program_id": "ncaa-296",
+  "current_title": "Graduate Assistant / H-Backs / Tight Ends Coach",
+  "bio_url": "https://benueagles.com/sports/football/roster/coaches/dane-mcmahon/1791",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Benedictine University (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant / H-Backs / Tight Ends Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Graduate Assistant/H-Backs/Tight Ends Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "James Nudera",
+  "program_id": "ncaa-296",
+  "current_title": "Offensive Line Coach",
+  "bio_url": "https://benueagles.com/sports/football/roster/coaches/james-nudera/1785",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Benedictine University (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Offensive Line Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tyrone Richardson",
+  "program_id": "ncaa-296",
+  "current_title": "Defensive Line Coach",
+  "bio_url": "https://benueagles.com/sports/football/roster/coaches/tyrone-richardson/1787",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Benedictine University (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Line Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "John Clarke",
+  "program_id": "ncaa-296",
+  "current_title": "Defensive Backs Coach",
+  "bio_url": "https://benueagles.com/sports/football/roster/coaches/john-clarke/1788",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Benedictine University (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "John L. Clarke joined the Benedictine staff as their Defensive Backs coach during the 2024 season."
+   },
+   {
+    "org": "Plano High School",
+    "level": "high school",
+    "role": "Defensive Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Clarke was the Defensive Coordinator and Linebacker coach for Plano High School (Plano, IL) for 5 years"
+   },
+   {
+    "org": "Millikin University",
+    "level": "NCAA D-III",
+    "role": "Defensive Back",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 2001,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Clarke played at Millikin University as a Defensive Back from 1997-2001, winning two conference titles."
+   },
+   {
+    "org": "Aurora University",
+    "level": "NCAA D-III",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Previously, at Aurora University, Clarke contributed to a NACC Co-Championship season and coached linebackers"
+   },
+   {
+    "org": "North Park University",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "His earlier collegiate roles at North Park University and Millikin University showcased his ability to develop defensive backs"
+   },
+   {
+    "org": "Millikin University",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "His earlier collegiate roles at North Park University and Millikin University showcased his ability to develop defensive backs"
+   },
+   {
+    "org": "Loyola University Chicago",
+    "level": "NCAA D-I",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Clarke revived Loyola University Chicago's dormant club football program as Head Coach"
+   },
+   {
+    "org": "Leyden Lions",
+    "level": "pro/semi-pro",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "His semi-professional experience with the Leyden Lions and Chicago Force further demonstrates his adaptability"
+   },
+   {
+    "org": "Chicago Force",
+    "level": "pro/semi-pro",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "His semi-professional experience with the Leyden Lions and Chicago Force further demonstrates his adaptability"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Joel Nanni",
+  "program_id": "ncaa-296",
+  "current_title": "Inside Linebackers Coach",
+  "bio_url": "https://benueagles.com/sports/football/roster/coaches/joel-nanni/1792",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Benedictine University (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Inside Linebackers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Inside Linebackers Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Carl Janssens",
+  "program_id": "ncaa-296",
+  "current_title": "Director of Football Operations",
+  "bio_url": "https://benueagles.com/sports/football/roster/coaches/carl-janssens/1784",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Benedictine University (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Director of Football Operations",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Director of Football Operations"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

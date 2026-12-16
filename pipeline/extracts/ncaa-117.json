@@ -1,0 +1,753 @@
+[
+ {
+  "name": "Brian Foos",
+  "program_id": "ncaa-117",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://athletics.capital.edu/sports/football/roster/coaches/brian-foos/992",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Otterbein University",
+  "stints": [
+   {
+    "org": "Capital University",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Entering his sixth season at the helm of Capital football in 2025"
+   },
+   {
+    "org": "Madonna University",
+    "level": "NAIA",
+    "role": "Program builder (start-up program)",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spending the last two years building the football program at Madonna University (Mich.)"
+   },
+   {
+    "org": "Baldwin Wallace University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Assistant Head Coach / Offensive Line",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In just two seasons as the offensive coordinator and assistant head coach"
+   },
+   {
+    "org": "Lindsey Wilson College",
+    "level": "NAIA",
+    "role": "Offensive Coordinator / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "As the Blue Raiders' offensive coordinator and recruiting coordinator under head coach Chris Oliver"
+   },
+   {
+    "org": "Ohio Dominican University",
+    "level": "NCAA D-II",
+    "role": "Tight Ends Coach, later Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He began as the team's tight end coach in 2004 and ascended to become its offensive coordinator by 2008"
+   },
+   {
+    "org": "Ohio Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Following a stint at Ohio Wesleyan as its defensive line coach in 2003"
+   },
+   {
+    "org": "Otterbein University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Foos stayed on with Otterbein to coach the offensive line in 2002 while finishing his degree"
+   },
+   {
+    "org": "Otterbein University",
+    "level": "NCAA D-III",
+    "role": "Player (offensive line)",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 2001,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "From 1998 to 2001, the Cardinals accumulated 19 wins, including a 7-3 campaign in 1999 in which Foos blocked"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Charles Alexander",
+  "program_id": "ncaa-117",
+  "current_title": "Defensive Coordinator / Defensive Backs",
+  "bio_url": "https://athletics.capital.edu/sports/football/roster/coaches/charles-alexander/995",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Ohio State University",
+  "stints": [
+   {
+    "org": "Capital University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Defensive Backs",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Charles Alexander will begin his first season on the Comets' coaching staff in 2024."
+   },
+   {
+    "org": "Morehouse College",
+    "level": "NCAA D-II",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He most recently served as the Defensive Coordinator at Morehouse College in Atlanta, Georgia."
+   },
+   {
+    "org": "Avila University",
+    "level": "NAIA",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "a year in which he aided Avila to their second conference championship"
+   },
+   {
+    "org": "Ellsworth Community College",
+    "level": "NJCAA/JUCO",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Avila University, Ellsworth Community College, Missouri Southern State University"
+   },
+   {
+    "org": "Missouri Southern State University",
+    "level": "NCAA D-II",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Ellsworth Community College, Missouri Southern State University, East Stroudsburg University"
+   },
+   {
+    "org": "East Stroudsburg University of Pennsylvania",
+    "level": "NCAA D-II",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Missouri Southern State University, East Stroudsburg University, Lehigh University"
+   },
+   {
+    "org": "Lehigh University",
+    "level": "NCAA D-I FCS",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "East Stroudsburg University, Lehigh University, Gettysburg College"
+   },
+   {
+    "org": "Gettysburg College",
+    "level": "NCAA D-III",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Lehigh University, Gettysburg College, Villanova University"
+   },
+   {
+    "org": "Villanova University",
+    "level": "NCAA D-I FCS",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Gettysburg College, Villanova University and Clarion University"
+   },
+   {
+    "org": "Pennsylvania Western University, Clarion",
+    "level": "NCAA D-II",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Villanova University and Clarion University"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "D.L. Knock",
+  "program_id": "ncaa-117",
+  "current_title": "Assistant Football Coach - Wide Receivers",
+  "bio_url": "https://athletics.capital.edu/sports/football/roster/coaches/d-l-knock/993",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Ohio University",
+  "stints": [
+   {
+    "org": "Capital University",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach - Wide Receivers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "D.L. Knock makes the jump to Capital University"
+   },
+   {
+    "org": "Waynesburg University",
+    "level": "NCAA D-III",
+    "role": "Linebackers",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Knock spent the 2020 season coaching linebackers for Waynesburg"
+   },
+   {
+    "org": "Ohio University",
+    "level": "NCAA D-I FBS",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2019,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "prior to playing the final four years of his career at Ohio University"
+   },
+   {
+    "org": "West Virginia University",
+    "level": "NCAA D-I FBS",
+    "role": "Player (redshirt)",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Knock played his red shirt year at West Virginia University in 2015"
+   },
+   {
+    "org": "Alderson Broaddus University",
+    "level": "NCAA D-II",
+    "role": "Wide Receivers Coach / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "most recently working as the wide receivers coach and special teams coordinator at Alderson Broaddus University"
+   },
+   {
+    "org": "Waynesburg University",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach / Pass Game & Special Teams Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Knock was the wide receivers coach and pass game/special teams coordinator at Waynesburg University"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Nick Fisanick",
+  "program_id": "ncaa-117",
+  "current_title": "Assistant Football Coach - Defensive Line",
+  "bio_url": "https://athletics.capital.edu/sports/football/roster/coaches/nick-fisanick/994",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Capital University",
+  "stints": [
+   {
+    "org": "Capital University",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach - Defensive Line (full-time)",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Prior to the 2025 season, Fisanick was elevated into a full-time assistant coaching role"
+   },
+   {
+    "org": "Capital University",
+    "level": "NCAA D-III",
+    "role": "Linebackers",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "overseeing the Comets' linebacking unit for the 2024 season"
+   },
+   {
+    "org": "Capital University",
+    "level": "NCAA D-III",
+    "role": "Player (linebacker)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "As a player for the Comets, Fisanick was a two-time All-OAC selection as a linebacker."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Chance Green",
+  "program_id": "ncaa-117",
+  "current_title": "Assistant Football Coach - Quarterbacks",
+  "bio_url": "https://athletics.capital.edu/sports/football/roster/coaches/chance-green/998",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Guilford College",
+  "stints": [
+   {
+    "org": "Capital University",
+    "level": "NCAA D-III",
+    "role": "Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Green joined the Capital staff in the summer of 2025"
+   },
+   {
+    "org": "Greensboro College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "before being promoted to Offensive Coordinator in February 2023"
+   },
+   {
+    "org": "Greensboro College",
+    "level": "NCAA D-III",
+    "role": "Quarterbacks Coach / Passing Game Coordinator / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Green was hired at Greensboro as the Quarterbacks Coach, Passing Game Coordinator and Special Teams Coordinator"
+   },
+   {
+    "org": "Albright College",
+    "level": "NCAA D-III",
+    "role": "Head JV Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spent four seasons on staff at Albright College where he was the Running Backs and Slot Receivers Coach"
+   },
+   {
+    "org": "Albright College",
+    "level": "NCAA D-III",
+    "role": "Running Backs and Slot Receivers Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spent four seasons on staff at Albright College where he was the Running Backs and Slot Receivers Coach"
+   },
+   {
+    "org": "Guilford College",
+    "level": "NCAA D-III",
+    "role": "Assistant Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Green spent a season working as the Assistant Offensive Line Coach at his alma mater, Guilford College"
+   },
+   {
+    "org": "Guilford College",
+    "level": "NCAA D-III",
+    "role": "Player (tight end, converted from quarterback)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "As a student-athlete at Guilford, Green played Tight End after making a transition from Quarterback"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Kearstin Schweitzer",
+  "program_id": "ncaa-117",
+  "current_title": "Assistant Football Coach - Tight Ends",
+  "bio_url": "https://athletics.capital.edu/sports/football/roster/coaches/kearstin-schweitzer/997",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Capital University",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach - Tight Ends",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach  - Tight Ends"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Joe Kucky",
+  "program_id": "ncaa-117",
+  "current_title": "Assistant Football Coach - Linebackers",
+  "bio_url": "https://athletics.capital.edu/sports/football/roster/coaches/joe-kucky/999",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Capital University",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach - Linebackers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach - Linebackers"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ayden Langford",
+  "program_id": "ncaa-117",
+  "current_title": "Assistant Football Coach - Offensive Line",
+  "bio_url": "https://athletics.capital.edu/sports/football/roster/coaches/ayden-langford/1001",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of the South",
+  "stints": [
+   {
+    "org": "Capital University",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach - Offensive Line",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ayden Langford enters his first season as an assistant football coach at Capital in 2025."
+   },
+   {
+    "org": "University of the South",
+    "level": "NCAA D-III",
+    "role": "Student Assistant Coach (offensive line)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spent one year as a student assistant coach working with the O-Line"
+   },
+   {
+    "org": "University of the South",
+    "level": "NCAA D-III",
+    "role": "Player (offensive lineman)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "where he played four years as an offensive lineman"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Evan Nunez",
+  "program_id": "ncaa-117",
+  "current_title": "Assistant Football Coach - Cornerbacks",
+  "bio_url": "https://athletics.capital.edu/sports/football/roster/coaches/evan-nunez/1000",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Capital University",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach - Cornerbacks",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Evan Nunez enters his fourth season on staff at Capital University in 2025."
+   },
+   {
+    "org": "Capital University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He coached his first three seasons with the Purple and White from 2021 to 2023."
+   },
+   {
+    "org": "University High School",
+    "level": "high school",
+    "role": "Defensive Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Nunez was the Defensive Coordinator and Linebackers Coach at University High School in San Diego from 2015-2017."
+   },
+   {
+    "org": "Eldorado High School",
+    "level": "high school",
+    "role": "Head Coach / Defensive Coordinator / Secondary Coach / Travel Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In his return, Nunez was the team's Head Coach, Defensive Coordinator, Secondary Coach and Travel Coordinator."
+   },
+   {
+    "org": "Trinity International University",
+    "level": "NAIA",
+    "role": "Co-Defensive Coordinator / Secondary Coach / Camp Director / Equipment Manager / Academic Liaison",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Co-Defensive Coordinator, Secondary Coach, Camp Director, Equipment Manager and Academic Liaison for Trinity International University in Illinois"
+   },
+   {
+    "org": "Eldorado High School",
+    "level": "high school",
+    "role": "Associate Head Coach / Defensive Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In his first time there, he served as Associate Head Coach, Defensive Coordinator and Linebackers coach."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tyler Terrell",
+  "program_id": "ncaa-117",
+  "current_title": "Assistant Football Coach - Special Teams",
+  "bio_url": "https://athletics.capital.edu/sports/football/roster/coaches/tyler-terrell/1032",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Capital University",
+  "stints": [
+   {
+    "org": "Capital University",
+    "level": "NCAA D-III",
+    "role": "Special Teams",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Terrell began coaching the kickers and punters in 2025"
+   },
+   {
+    "org": "Capital University",
+    "level": "NCAA D-III",
+    "role": "Player (kicker / punter)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "As a player he was an All-OAC player as a Kicker/Punter."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Riley Fritts",
+  "program_id": "ncaa-117",
+  "current_title": "Assistant Football Coach - Linebackers",
+  "bio_url": "https://athletics.capital.edu/sports/football/roster/coaches/riley-fritts/1034",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Capital University",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach - Linebackers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach - Linebackers"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Charles Gibson",
+  "program_id": "ncaa-117",
+  "current_title": "Assistant Football Coach - Wide Receivers",
+  "bio_url": "https://athletics.capital.edu/sports/football/roster/coaches/charles-gibson/1033",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Capital University",
+  "stints": [
+   {
+    "org": "Capital University",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach - Wide Receivers",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Charles Gibson enters his first season as an assistant football coach at Capital in 2026."
+   },
+   {
+    "org": "Capital University",
+    "level": "NCAA D-III",
+    "role": "Player (All-Conference)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "prior to playing the final four years of his career at Capital University"
+   },
+   {
+    "org": "Kent State University",
+    "level": "NCAA D-I FBS",
+    "role": "Player (redshirt)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Gibson played his redshirt year at Kent State University"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Josh Kucker",
+  "program_id": "ncaa-117",
+  "current_title": "Assistant Football Coach",
+  "bio_url": "https://athletics.capital.edu/sports/football/roster/coaches/josh-kucker/1035",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Capital University",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Eric Zagrans",
+  "program_id": "ncaa-117",
+  "current_title": "Assistant Football Coach",
+  "bio_url": "https://athletics.capital.edu/sports/football/roster/coaches/eric-zagrans/1036",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Capital University",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Football Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

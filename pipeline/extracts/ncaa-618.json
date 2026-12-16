@@ -1,0 +1,452 @@
+[
+ {
+  "name": "Matt Bremer",
+  "program_id": "ncaa-618",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://csssaints.com/sports/football/roster/coaches/matt-bremer/4003",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Crown College",
+  "stints": [
+   {
+    "org": "The College of St. Scholastica",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Matt Bremer begins his first season as Saints Head Football Coach in 2025."
+   },
+   {
+    "org": "The College of St. Scholastica",
+    "level": "NCAA D-III",
+    "role": "Assistant Head Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2023, Bremer was promoted to Assistant Head Coach."
+   },
+   {
+    "org": "The College of St. Scholastica",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In his two stints spanning eleven years with St. Scholastica"
+   },
+   {
+    "org": "University of Minnesota Duluth",
+    "level": "NCAA D-II",
+    "role": "Assistant Coach (Outside Linebackers / Special Teams)",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent last fall as an assistant on University of Minnesota Duluth football staff where he coached outside linebackers"
+   },
+   {
+    "org": "Crown College (Minnesota)",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Bremer moved on to his alma mater Crown College where he was the team's Offensive Coordinator for three seasons."
+   },
+   {
+    "org": "The College of St. Scholastica",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs / Recruiting Coordinator / Co-Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2014-15, Bremer coached the Defensive Backs, where the Saints had seven All-UMAC honorees."
+   },
+   {
+    "org": "The College of St. Scholastica",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "coached the Wide Receivers from 2010-13"
+   },
+   {
+    "org": "Crown College",
+    "level": "unknown",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2007,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Bremer was a three-time All-UMAC selection while playing quarterback at Crown from 2004-07."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "CJ Butt",
+  "program_id": "ncaa-618",
+  "current_title": "Assistant Head Coach / Defensive Coordinator / Recruiting Coordinator",
+  "bio_url": "https://csssaints.com/sports/football/roster/coaches/cj-butt/4002",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Kent State University",
+  "stints": [
+   {
+    "org": "The College of St. Scholastica",
+    "level": "NCAA D-III",
+    "role": "Assistant Head Coach / Defensive Coordinator / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "CJ Butt enters his first season as defensive coordinator and assistant head coach for the saints in 2025."
+   },
+   {
+    "org": "Drake University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Backs Coach / Video Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "most recently worked with the Drake Bulldogs as a defensive backs coach and video coordinator"
+   },
+   {
+    "org": "Drake University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Assistant",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "and before that as a defensive assistant from 2022-2023"
+   },
+   {
+    "org": "South Dakota State University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Graduate Assistant (Linebackers)",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Butt had a two-year stint at South Dakota State as a defensive graduate assistant"
+   },
+   {
+    "org": "Sacred Heart University",
+    "level": "NCAA D-I FCS",
+    "role": "Graduate Assistant (Linebackers) / Video Coordinator",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was also a graduate assistant at Sacred Heart from 2018-2020"
+   },
+   {
+    "org": "Arizona Rattlers",
+    "level": "pro/semi-pro",
+    "role": "Defensive Backs / Video and Scouting Intern",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Butt worked with the defensive backs of the Arizona Rattlers in the spring of 2018"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Joe Gatz",
+  "program_id": "ncaa-618",
+  "current_title": "Offensive Coordinator / Offensive Line Coach",
+  "bio_url": "https://csssaints.com/sports/football/roster/coaches/joe-gatz/4008",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Wisconsin-Whitewater",
+  "stints": [
+   {
+    "org": "The College of St. Scholastica",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Offensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Joe Gatz enters his first season at The College of St. Scholastica as the program\u2019s Offensive Coordinator"
+   },
+   {
+    "org": "Northern Michigan University",
+    "level": "NCAA D-II",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Gatz joins the Saints after serving as the Offensive Line Coach at Northern Michigan University from 2024\u201325."
+   },
+   {
+    "org": "Southwest Minnesota State University",
+    "level": "NCAA D-II",
+    "role": "Tight Ends Coach / Run Game Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "before transitioning to Tight Ends Coach for the 2022 and 2023 seasons."
+   },
+   {
+    "org": "Southwest Minnesota State University",
+    "level": "NCAA D-II",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He served as the program\u2019s Offensive Line Coach in 2021"
+   },
+   {
+    "org": "St. Charles East High School",
+    "level": "high school",
+    "role": "Varsity Offensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Gatz began his coaching career at Saint Charles East High School, where he coached the varsity offensive line"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Brady Underwood",
+  "program_id": "ncaa-618",
+  "current_title": "Defensive Backs Coach / Special Teams Coordinator",
+  "bio_url": "https://csssaints.com/sports/football/roster/coaches/brady-underwood/4009",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Wisconsin-Eau Claire",
+  "stints": [
+   {
+    "org": "The College of St. Scholastica",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive Backs Coach/Special Teams Coordinator"
+   },
+   {
+    "org": "Southwest Minnesota State University",
+    "level": "NCAA D-II",
+    "role": "Cornerbacks Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he transitioned into coaching the Cornerback's at SMSU, spanning from January 2025 to April 2026"
+   },
+   {
+    "org": "Southwest Minnesota State University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant (Linebackers)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In January of 2024, Brady began his coaching career as a graduate assistant working with the Linebackers"
+   },
+   {
+    "org": "University of Wisconsin-Eau Claire",
+    "level": "NCAA D-III",
+    "role": "Defensive Back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2023,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "In 2023, he graduated and finished his college football career there in that fall."
+   },
+   {
+    "org": "St. Cloud State University",
+    "level": "NCAA D-II",
+    "role": "Defensive Back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Brady went to St. Cloud State University and played defensive back on the football team."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Luke Hietala",
+  "program_id": "ncaa-618",
+  "current_title": "Wide Receivers Coach",
+  "bio_url": "https://csssaints.com/sports/football/roster/coaches/luke-hietala/4001",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": "University of Minnesota-Twin Cities",
+  "stints": [
+   {
+    "org": "The College of St. Scholastica",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Luke Hietala enters his second season on the Saints coaching staff. During the 2024 season"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Anthony Vo",
+  "program_id": "ncaa-618",
+  "current_title": "Defensive Assistant",
+  "bio_url": "https://csssaints.com/sports/football/roster/coaches/anthony-vo/4004",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "The College of St. Scholastica",
+    "level": "NCAA D-III",
+    "role": "Defensive Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Assistant"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Devin Schelske",
+  "program_id": "ncaa-618",
+  "current_title": "Tight Ends Coach",
+  "bio_url": "https://csssaints.com/sports/football/roster/coaches/devin-schelske/4006",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "The College of St. Scholastica",
+    "level": "NCAA D-III",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Tight Ends Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Trevor Plager",
+  "program_id": "ncaa-618",
+  "current_title": "Defensive Line Coach",
+  "bio_url": "https://csssaints.com/sports/football/roster/coaches/trevor-plager/4010",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "The College of St. Scholastica",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive Line Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jacob Andrews",
+  "program_id": "ncaa-618",
+  "current_title": "Specialists Coach",
+  "bio_url": "https://csssaints.com/sports/football/roster/coaches/jacob-andrews/4011",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "The College of St. Scholastica",
+    "level": "NCAA D-III",
+    "role": "Specialists Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Specialists Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Cameron Morgan",
+  "program_id": "ncaa-618",
+  "current_title": "Running Backs Coach",
+  "bio_url": "https://csssaints.com/sports/football/roster/coaches/cameron-morgan/4012",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "The College of St. Scholastica",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Running Backs Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

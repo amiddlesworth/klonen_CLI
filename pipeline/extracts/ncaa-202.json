@@ -1,0 +1,806 @@
+[
+ {
+  "name": "Walt Wells",
+  "program_id": "ncaa-202",
+  "current_title": "Head Coach",
+  "bio_url": "https://ekusports.com/sports/football/roster/coaches/walt-wells/1919",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Eastern Kentucky University",
+    "level": "NCAA D-I FCS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "took over the Eastern Kentucky University football program on Dec. 9, 2019"
+   }
+  ],
+  "notes": "Bio text truncated; no prior career history present in scraped text. Hired Dec. 2019 (first season 2020). 2026 is his seventh season."
+ },
+ {
+  "name": "Jake Johnson",
+  "program_id": "ncaa-202",
+  "current_title": "Defensive Coordinator/Defensive Line Coach",
+  "bio_url": "https://ekusports.com/sports/football/roster/coaches/jake-johnson/1920",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Eastern Kentucky University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "returned to EKU in December 2019 as the program's defensive coordinator"
+   },
+   {
+    "org": "Eastern Kentucky University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant coach; defensive line coach (final 11 seasons)",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "previously spent 12 seasons (2004-15) on the Colonel coaching staff, including the final 11 as the defensive line coach"
+   },
+   {
+    "org": "Murray State University",
+    "level": "NCAA D-I FCS",
+    "role": "Linebackers Coach/Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "first two seasons with the Racers as the linebackers coach and special teams coordinator"
+   },
+   {
+    "org": "Murray State University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Coordinator/Linebackers Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as the defensive coordinator in 2018 and 2019 while still also coaching the linebacker"
+   }
+  ],
+  "notes": "Described as 'Former Colonel'; unclear whether he played at EKU. Bio truncated."
+ },
+ {
+  "name": "Caleb Cox",
+  "program_id": "ncaa-202",
+  "current_title": "General Manager/Wide Receivers Coach/Recruiting Coordinator",
+  "bio_url": "https://ekusports.com/sports/football/roster/coaches/caleb-cox/1921",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Kentucky Christian University",
+  "stints": [
+   {
+    "org": "Eastern Kentucky University",
+    "level": "NCAA D-I FCS",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "chosen as EKU's wide receivers coach in January 2020"
+   },
+   {
+    "org": "Eastern Kentucky University",
+    "level": "NCAA D-I FCS",
+    "role": "General Manager",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "named the program's General Manager ahead of the 2025 season"
+   },
+   {
+    "org": "University of Tennessee",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Assistant",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Cox served as an offensive assistant at the University of Tennessee from 2016-19"
+   },
+   {
+    "org": "Eastern Kentucky University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Assistant",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2015, Cox was an offensive assistant at EKU"
+   },
+   {
+    "org": "Kentucky Christian University",
+    "level": "unknown",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "wide receivers coach at Kentucky Christian University in 2013 and 2014"
+   },
+   {
+    "org": "Kentucky Christian University",
+    "level": "unknown",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "while playing wide receiver for the Knights"
+   }
+  ],
+  "notes": "2013 graduate of Kentucky Christian; master's degrees from KCU (2017) and Tennessee (2018)."
+ },
+ {
+  "name": "Derek Day",
+  "program_id": "ncaa-202",
+  "current_title": "Special Teams Coordinator/Outside Linebackers Coach",
+  "bio_url": "https://ekusports.com/sports/football/roster/coaches/derek-day/1923",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Butler University",
+  "stints": [
+   {
+    "org": "Eastern Kentucky University",
+    "level": "NCAA D-I FCS",
+    "role": "Inside Linebackers Coach/Co-Special Teams Coordinator; Outside Linebackers Coach from 2021",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "chosen as EKU's inside linebackers coach and co-special teams coordinator in January 2020"
+   },
+   {
+    "org": "Butler University",
+    "level": "NCAA D-I FCS",
+    "role": "Linebackers Coach/Co-Special Teams Coordinator/Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "For three seasons (2017-19), Day served as the linebacker coach, co-special teams coordinator and recruiting coordinator at Butler"
+   },
+   {
+    "org": "University of Tennessee",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Quality Control Assistant (linebackers)",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "defensive quality control assistant working with linebackers at Tennessee in 2015 and 2016"
+   },
+   {
+    "org": "Iowa State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Graduate Assistant (linebackers)",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2012 and 2013, Day was a defensive graduate assistant linebackers coach at Iowa State"
+   },
+   {
+    "org": "Western Kentucky University",
+    "level": "unknown",
+    "role": "Defensive Graduate Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "At Western Kentucky, Day served as a defensive graduate assistant with the defensive line and linebackers"
+   },
+   {
+    "org": "Butler University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive End",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He was a four-year starter at defensive end with the Bulldogs"
+   }
+  ],
+  "notes": "Butler B.S. 2009; Iowa State master's 2014."
+ },
+ {
+  "name": "Mike Dietzel",
+  "program_id": "ncaa-202",
+  "current_title": "Assistant Head Coach/Nickels Coach",
+  "bio_url": "https://ekusports.com/sports/football/roster/coaches/mike-dietzel/1924",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Otterbein University",
+  "stints": [
+   {
+    "org": "Eastern Kentucky University",
+    "level": "NCAA D-I FCS",
+    "role": "Safeties Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Eastern Kentucky staff as safeties coach in March of 2021"
+   },
+   {
+    "org": "Ball State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Backs/Safeties Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as the defensive backs/safeties coach at Ball State during the 2019 and 2020 seasons"
+   },
+   {
+    "org": "Central Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Linebackers/Secondary Coach/Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "bowl appearances in three of his four seasons with the Chippewas (2015-18)"
+   },
+   {
+    "org": "University at Buffalo",
+    "level": "NCAA D-I FBS",
+    "role": "Secondary/Co-Special Teams Coach/Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Over nine seasons at Buffalo (2010-14) and CMU"
+   },
+   {
+    "org": "Western Kentucky University",
+    "level": "unknown",
+    "role": "Assistant coach incl. three seasons as Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Dietzel spent seven seasons at Western Kentucky (2003-09), including three as defensive coordinator"
+   },
+   {
+    "org": "Kent State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Coordinator/Secondary Coach",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2001,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "helped the 2001 Kent State team to its first winning season in 14 years while serving as the defensive coordinator"
+   },
+   {
+    "org": "New York/New Jersey Hitmen (XFL)",
+    "level": "pro/semi-pro",
+    "role": "Secondary Coach/Defensive Passing Game Coordinator",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2001,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2001, Dietzel served as the secondary coach/defensive passing game coordinator for the New York/New Jersey Hitmen"
+   },
+   {
+    "org": "United States Military Academy (Army)",
+    "level": "NCAA D-I FBS",
+    "role": "Running Backs/Wide Receivers/Tight Ends Coach",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "As the running backs/wide receivers/tight ends coach at Army (1995-99)"
+   },
+   {
+    "org": "University of Michigan",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant (outside linebackers)",
+    "sport": "football",
+    "start_year": 1988,
+    "end_year": 1988,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "coached in the 1989 Rose Bowl as a graduate assistant outside linebackers coach with Michigan"
+   },
+   {
+    "org": "University of Pennsylvania",
+    "level": "unknown",
+    "role": "Inside Linebackers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "As the inside linebackers coach at Pennsylvania (1998) he helped the team to a share of the 1988 Ivy League championship"
+   },
+   {
+    "org": "University of Colorado",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant coach",
+    "sport": "football",
+    "start_year": 1985,
+    "end_year": 1986,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Dietzel also coached at Colorado (1985-86)"
+   },
+   {
+    "org": "Earlham College",
+    "level": "NCAA D-III",
+    "role": "Assistant coach",
+    "sport": "football",
+    "start_year": 1987,
+    "end_year": 1987,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Earlham (1987)"
+   },
+   {
+    "org": "Johns Hopkins University",
+    "level": "NCAA D-III",
+    "role": "Assistant coach",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1994,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Johns Hopkins (1994)"
+   },
+   {
+    "org": "Johns Hopkins University",
+    "level": "NCAA D-III",
+    "role": "Coach",
+    "sport": "track & field",
+    "start_year": 1994,
+    "end_year": 1994,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He also coached track & field in his one year at Johns Hopkins"
+   },
+   {
+    "org": "Otterbein University",
+    "level": "NCAA D-III",
+    "role": "Defensive Back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "honorable mention all-conference defensive back in 1983"
+   }
+  ],
+  "notes": "Penn year conflicts in text (1998 vs 1988 Ivy title); left null. Kent State year inferred from '2001 Kent State team'. WKU spanned FCS-to-FBS transition. Michigan GA year derived from 1989 Rose Bowl. Started FCA program at Earlham (non-coaching). Bachelor's Otterbein 1985, master's Colorado 1986."
+ },
+ {
+  "name": "Eric Ravellette",
+  "program_id": "ncaa-202",
+  "current_title": "Offensive Line Coach",
+  "bio_url": "https://ekusports.com/sports/football/roster/coaches/eric-ravellette/1927",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Western Kentucky University",
+  "stints": [
+   {
+    "org": "Eastern Kentucky University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "named the offensive line coach for EKU football on June 7, 2024"
+   },
+   {
+    "org": "Trine University",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach/Run Game Coordinator/Co-Offensive Coordinator/Assistant Head Coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "offensive line coach, run game coordinator, co-offensive coordinator, and assistant head coach over the last 12 seasons"
+   },
+   {
+    "org": "Ferris State University",
+    "level": "NCAA D-II",
+    "role": "Offensive Line/Strength and Conditioning Coach",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spent four seasons at Ferris State University, overseeing the Bulldogs' offensive line and strength and conditioning"
+   },
+   {
+    "org": "Southeast Missouri State University",
+    "level": "NCAA D-I FCS",
+    "role": "Tight Ends Coach/Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "two seasons as the tight ends coach and recruiting coordinator at Division I Southeast Missouri State University"
+   },
+   {
+    "org": "Western Kentucky University",
+    "level": "NCAA D-I FCS",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "coaching the tight ends in 2003 and 2005"
+   },
+   {
+    "org": "New Mexico State University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Between those stints, Ravellette served as a graduate assistant at New Mexico State"
+   },
+   {
+    "org": "Western Kentucky University",
+    "level": "NCAA D-I FCS",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "coaching the tight ends in 2003 and 2005"
+   },
+   {
+    "org": "Western Kentucky University",
+    "level": "NCAA D-I FCS",
+    "role": "Starter (2002 I-AA national champions)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2002,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "starter for the 2002 team that won the Division I-AA (now FCS) National Championship"
+   }
+  ],
+  "notes": "Trine/Ferris/SEMO years derived by counting back from 2024 hire; WKU graduate 2003."
+ },
+ {
+  "name": "Frank Buffano",
+  "program_id": "ncaa-202",
+  "current_title": "Inside Linebackers Coach",
+  "bio_url": "https://ekusports.com/sports/football/roster/coaches/frank-buffano/1931",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Arizona",
+  "stints": [
+   {
+    "org": "Eastern Kentucky University",
+    "level": "NCAA D-I FCS",
+    "role": "Inside Linebackers Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the EKU coaching staff as the inside linebackers coach on July 2, 2026"
+   },
+   {
+    "org": "University of Kentucky",
+    "level": "NCAA D-I FBS",
+    "role": "Safeties Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spending the last six seasons as the safeties coach at the University of Kentucky"
+   },
+   {
+    "org": "University of Kentucky",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Football Operations",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spent seven years as the director of football operations with the Wildcats beginning in 2013"
+   },
+   {
+    "org": "Youngstown State University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach (secondary 2010; linebackers 2011-12)",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2010-12, Buffano spent three seasons as an assistant coach at Youngstown State"
+   },
+   {
+    "org": "University of Arizona",
+    "level": "NCAA D-I FBS",
+    "role": "Staff; Defensive Graduate Assistant (final three seasons)",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "started his collegiate coaching career at Arizona, where he spent five seasons, with his final three as a defensive graduate assistant"
+   },
+   {
+    "org": "Cardinal Mooney High School",
+    "level": "high school",
+    "role": "Assistant Coach (running backs/defensive backs)",
+    "sport": "football",
+    "start_year": 1990,
+    "end_year": 1996,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "assistant coach for the legendary Don Bucci from 1990 through 1996"
+   },
+   {
+    "org": "Cardinal Mooney High School",
+    "level": "high school",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "As a player, he was part of the Mooney squad that won the Division III State Championship in 1987"
+   }
+  ],
+  "notes": "Arizona years derived (five seasons ending 2009). Bachelor's from Arizona 2006."
+ },
+ {
+  "name": "Isaac McClain",
+  "program_id": "ncaa-202",
+  "current_title": "Tight Ends Coach",
+  "bio_url": "https://ekusports.com/sports/football/roster/coaches/isaac-mcclain/1928",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "New Mexico State University",
+  "stints": [
+   {
+    "org": "Eastern Kentucky University",
+    "level": "NCAA D-I FCS",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "promoted to the role of tight ends coach on May 12, 2025"
+   },
+   {
+    "org": "Eastern Kentucky University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "named to the EKU coaching staff ahead of the 2024 season as the assistant offensive line coach"
+   },
+   {
+    "org": "Santa Barbara City College",
+    "level": "NJCAA/JUCO",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spent three seasons as the offensive line coach at Santa Barbra City College"
+   },
+   {
+    "org": "Santa Barbara City College",
+    "level": "NJCAA/JUCO",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2016,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "played college football first at SBCC from 2015-16"
+   },
+   {
+    "org": "New Mexico State University",
+    "level": "NCAA D-I FBS",
+    "role": "Lineman",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "lineman on the 2017 Arizona Bowl winning team for the Aggies"
+   }
+  ],
+  "notes": "SBCC coaching years derived (three seasons before 2024). NMSU playing end year not stated beyond 2017. Alma mater inferred as NMSU (transfer destination)."
+ },
+ {
+  "name": "Ryan Jackson",
+  "program_id": "ncaa-202",
+  "current_title": "Assistant Defensive Line Coach",
+  "bio_url": "https://ekusports.com/sports/football/roster/coaches/ryan-jackson/1929",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Eastern Kentucky University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Defensive Line Coach"
+   }
+  ],
+  "notes": "No bio text."
+ },
+ {
+  "name": "Justin White",
+  "program_id": "ncaa-202",
+  "current_title": "Assistant Wide Receivers Coach",
+  "bio_url": "https://ekusports.com/sports/football/roster/coaches/justin-white/1932",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Eastern Kentucky University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the EKU coaching staff ahead of the 2026 season as the Assistant Wide Receivers Coach"
+   },
+   {
+    "org": "Lawrence Technological University",
+    "level": "NAIA",
+    "role": "Quarterbacks Coach/Recruiting Coordinator/Pass Game Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spending the 2024 and 2025 season at Lawrence Technological University as the quarterbacks coach"
+   },
+   {
+    "org": "St. Norbert College",
+    "level": "NCAA D-III",
+    "role": "Quarterbacks Coach/Wide Receivers Coach/Pass Game Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served at St. Norbert College as the Quarterbacks Coach and Wide Receivers Coach"
+   },
+   {
+    "org": "University of Findlay",
+    "level": "NCAA D-II",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent one season as the Running Backs Coach at the University of Findlay"
+   },
+   {
+    "org": "Defiance College",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2022, White served as the Running Backs Coach at Defiance College"
+   }
+  ],
+  "notes": "St. Norbert years unclear (bio mentions 2024 Lakefront Bowl, overlapping Lawrence Tech dates); left null."
+ },
+ {
+  "name": "Gene Pryor",
+  "program_id": "ncaa-202",
+  "current_title": "Assistant Offensive Line Coach",
+  "bio_url": "https://ekusports.com/sports/football/roster/coaches/gene-pryor/1933",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Eastern Kentucky University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Offensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Offensive Line Coach"
+   }
+  ],
+  "notes": "No bio text."
+ },
+ {
+  "name": "Quentin Bivens",
+  "program_id": "ncaa-202",
+  "current_title": "Special Teams Quality Control",
+  "bio_url": "https://ekusports.com/sports/football/roster/coaches/quentin-bivens/1934",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Eastern Kentucky University",
+    "level": "NCAA D-I FCS",
+    "role": "Special Teams Quality Control",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Special Teams Quality Control"
+   }
+  ],
+  "notes": "No bio text."
+ }
+]

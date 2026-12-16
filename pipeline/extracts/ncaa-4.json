@@ -1,0 +1,1013 @@
+[
+ {
+  "name": "Joe Palka",
+  "program_id": "ncaa-4",
+  "current_title": "Head Coach",
+  "bio_url": "https://adrianbulldogs.com/sports/football/roster/coaches/joe-palka/1520",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Eastern Michigan University",
+  "stints": [
+   {
+    "org": "Adrian College",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "The 2026 season will mark his third with the Bulldogs."
+   },
+   {
+    "org": "Saline High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Saline High School where he served as head coach of the football team since 2012"
+   },
+   {
+    "org": "Whitmer High School",
+    "level": "high school",
+    "role": "Coach (59-17 record)",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Palka coached at Whitmer High School in Toledo, Ohio. From 2006-2012, he totaled a 59-17 record"
+   },
+   {
+    "org": "Eastern Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Recruiting Coordinator / Secondary Coach / Special Teams Co-coordinator",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2004-2006, Palka served as the Recruiting Coordinator at Eastern Michigan University (EMU)"
+   },
+   {
+    "org": "Saint Joseph's College",
+    "level": "NCAA D-II",
+    "role": "Head Coach / Defensive Coordinator",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1996,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "St. Joseph's College in Rensselaer, Indiana where he was the head coach and defensive coordinator from 1994-1996"
+   },
+   {
+    "org": "Eastern Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Linebacker (walk-on, three-year starter)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Palka was a three-year starting linebacker at Eastern Michigan after walking on to the team"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tyler Palka",
+  "program_id": "ncaa-4",
+  "current_title": "Offensive Coordinator / Quarterbacks Coach",
+  "bio_url": "https://adrianbulldogs.com/sports/football/roster/coaches/tyler-palka/1521",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Gannon University",
+  "stints": [
+   {
+    "org": "Adrian College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In his first season as offensive coordinator (2024)"
+   },
+   {
+    "org": "Saline High School",
+    "level": "high school",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the Offensive Coordinator from 2022 -2023 where the program won three conference championships"
+   },
+   {
+    "org": "Houston Gamblers",
+    "level": "pro/semi-pro",
+    "role": "Wide Receiver / Special Teams",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "drafted to the USFL by the Houston Gamblers where he played the 2022-23 season"
+   },
+   {
+    "org": "The Spring League",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Palka played in the Spring League for Kevin Gilbride during the 2021 season"
+   },
+   {
+    "org": "DC Defenders",
+    "level": "pro/semi-pro",
+    "role": "Wide Receiver / Special Teams",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "In 2020, Palka was drafted to the XFL by Pep Hamilton and the DC Defenders"
+   },
+   {
+    "org": "Columbus Destroyers",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "moving to the Arena Football League where he played for the Columbus Destroyers"
+   },
+   {
+    "org": "Ottawa Redblacks",
+    "level": "pro/semi-pro",
+    "role": "Player (signed contract)",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "In 2019, he signed a CFL contract with the Ottawa Redblacks"
+   },
+   {
+    "org": "Saline High School",
+    "level": "high school",
+    "role": "Passing Game Coordinator",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he went on to become the Passing Game Coordinator at Saline High School from 2018-2021"
+   },
+   {
+    "org": "Pittsburgh Steelers",
+    "level": "pro/semi-pro",
+    "role": "Rookie camp invitee",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "the Pittsburgh Steelers caught wind of Palka and invited him to rookie camp in 2018"
+   },
+   {
+    "org": "Gannon University",
+    "level": "NCAA D-II",
+    "role": "Quarterback / Wide Receiver",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "transferring to Gannon University for his final two seasons"
+   },
+   {
+    "org": "Gannon University",
+    "level": "NCAA D-II",
+    "role": "Coach (short stint)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Palka's coaching career began at Gannon University for a short stint before his professional playing career."
+   },
+   {
+    "org": "Saginaw Valley State University",
+    "level": "NCAA D-II",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Palka played college football at Saginaw Valley State University during his freshman and sophomore season"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ron Shiels",
+  "program_id": "ncaa-4",
+  "current_title": "Co-Defensive Coordinator",
+  "bio_url": "https://adrianbulldogs.com/sports/football/roster/coaches/ron-shiels-04/1522",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Adrian College",
+  "stints": [
+   {
+    "org": "Adrian College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "The 2025 season will mark his eighth with the Adrian College Bulldogs."
+   },
+   {
+    "org": "Siena Heights University",
+    "level": "NAIA",
+    "role": "Defensive Coordinator / Strength and Conditioning Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spent four seasons serving as the defensive coordinator and strength and conditioning coach with Siena Heights"
+   },
+   {
+    "org": "Saline High School",
+    "level": "high school",
+    "role": "Assistant Coach (defense)",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he went on to Saline High School from 2012-2016 where he assisted in a combined record of 41-7"
+   },
+   {
+    "org": "Siena Heights University",
+    "level": "NAIA",
+    "role": "Defensive Coordinator / Defensive Backs",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Shiels went on to coach at Siena Heights the next season as defensive coordinator"
+   },
+   {
+    "org": "Adrian College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Shiels returns to the team after serving as an assistant coach from 2004-09."
+   },
+   {
+    "org": "Adrian College",
+    "level": "NCAA D-III",
+    "role": "Defensive Back / Strong Safety",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2003,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Coach Shiels was a 2004 graduate of Adrian College where he was a four-year starter"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Phil Jacobs",
+  "program_id": "ncaa-4",
+  "current_title": "Co-Defensive Coordinator / Linebackers",
+  "bio_url": "https://adrianbulldogs.com/sports/football/roster/coaches/phil-jacobs/1564",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Adrian College",
+    "level": "NCAA D-III",
+    "role": "Co-Defensive Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Co-Defensive Coordinator/Linebackers"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jeb Palka",
+  "program_id": "ncaa-4",
+  "current_title": "Special Teams Coordinator / Wide Receivers Coach",
+  "bio_url": "https://adrianbulldogs.com/sports/football/roster/coaches/jeb-palka/1523",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Concordia University Ann Arbor",
+  "stints": [
+   {
+    "org": "Adrian College",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "The 2025 season will be Jeb's second with the AC Football squad."
+   },
+   {
+    "org": "Saline High School",
+    "level": "high school",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Jeb comes from Saline High School where he served as the Wide Receivers Coach."
+   },
+   {
+    "org": "Concordia University Ann Arbor",
+    "level": "NAIA",
+    "role": "Slot Receiver / Punt Returner",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He served as the team's starting slot receiver and punt returner."
+   },
+   {
+    "org": "Walsh University",
+    "level": "NCAA D-II",
+    "role": "Receiver / Punt Returner",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Prior to Concordia-Ann Arbor, Palka played at Walsh University where he was a starting receiver and punt returner."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Alex Knollman",
+  "program_id": "ncaa-4",
+  "current_title": "Offensive Line Coach / Recruiting Coordinator",
+  "bio_url": "https://adrianbulldogs.com/sports/football/roster/coaches/alex-knollman/1519",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Central Michigan University",
+  "stints": [
+   {
+    "org": "Adrian College",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2020-2025 Knollman has led an offensive line unit"
+   },
+   {
+    "org": "Tiffin University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant (offense)",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Knollman served as a Graduate Assistant on the offensive side of the ball for Tiffin University"
+   },
+   {
+    "org": "Adrian College",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Knollman served as the running backs coach for the Bulldogs for the 2017 and 2018 seasons"
+   },
+   {
+    "org": "Central Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "Recruiting and Operations Assistant",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Knollman was the recruiting and operations assistant from May 2016-January 2017"
+   },
+   {
+    "org": "Bedford High School",
+    "level": "high school",
+    "role": "Offensive Line / Long Snapper",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2011,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He played on the offensive line and long snapper from 2008 to 2011"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Malik Edwards",
+  "program_id": "ncaa-4",
+  "current_title": "Assistant Coach - Defensive Tackles",
+  "bio_url": "https://adrianbulldogs.com/sports/football/roster/coaches/malik-edwards/1524",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Siena Heights University",
+  "stints": [
+   {
+    "org": "Adrian College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Defensive Tackles",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Edwards enters his second season with the team in 2025."
+   },
+   {
+    "org": "Siena Heights University",
+    "level": "NAIA",
+    "role": "Assistant Football Coach (defensive line)",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "At Siena Heights, Edwards served as the Assistant Football Coach from 2018-2020, focusing on the defensive line."
+   },
+   {
+    "org": "Permian High School",
+    "level": "high school",
+    "role": "Assistant Coach (defense)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Edwards in the past also coached at Permian High School and Lansing Everett High School"
+   },
+   {
+    "org": "Lansing Everett High School",
+    "level": "high school",
+    "role": "Assistant Coach (defense)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Edwards in the past also coached at Permian High School and Lansing Everett High School"
+   },
+   {
+    "org": "Siena Heights University",
+    "level": "NAIA",
+    "role": "Player (four-year starter, team captain)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Edwards was a four-year varsity football starter for the Siena Heights University Saints"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Steve Wilwohl",
+  "program_id": "ncaa-4",
+  "current_title": "Assistant Coach - Tight Ends",
+  "bio_url": "https://adrianbulldogs.com/sports/football/roster/coaches/steve-wilwohl/1526",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Adrian College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Tight Ends",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach - Tight Ends"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Al Leslie",
+  "program_id": "ncaa-4",
+  "current_title": "Assistant Coach - Defensive Line",
+  "bio_url": "https://adrianbulldogs.com/sports/football/roster/coaches/al-leslie/1528",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Michigan State University",
+  "stints": [
+   {
+    "org": "Adrian College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Defensive Line",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "The 2025 season will be Leslie's second with he Adrian College Football team."
+   },
+   {
+    "org": "Saline High School",
+    "level": "high school",
+    "role": "Assistant Coach (defensive line) / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "has coached Football for 35 seasons, 30 of them with Saline High School."
+   },
+   {
+    "org": "Saline High School",
+    "level": "high school",
+    "role": "Head Coach / Assistant Coach",
+    "sport": "track and field",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Al also coached track and field at Saline HS for 25 seasons and was the head coach for 17"
+   },
+   {
+    "org": "Marine Corps Base Camp Pendleton",
+    "level": "unknown",
+    "role": "Player (base football)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "played base football at Camp Pendleton, California for 3 seasons"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jake Terberg",
+  "program_id": "ncaa-4",
+  "current_title": "Assistant Coach - Offensive Line",
+  "bio_url": "https://adrianbulldogs.com/sports/football/roster/coaches/jake-terberg/1529",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Albion College",
+  "stints": [
+   {
+    "org": "Adrian College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Offensive Line",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Adrian College football coaching staff in the Spring of 2024"
+   },
+   {
+    "org": "Unnamed organization",
+    "level": "unknown",
+    "role": "Throws Coach",
+    "sport": "track and field",
+    "start_year": 2018,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "has coached the throws on several teams from 2018-2023"
+   },
+   {
+    "org": "Saline High School",
+    "level": "high school",
+    "role": "Film Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Prior to working at Adrian, Coach Terberg was the Film Coordinator at Saline High School."
+   },
+   {
+    "org": "Albion College",
+    "level": "NCAA D-III",
+    "role": "Athlete (track and field)",
+    "sport": "track and field",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He was a member of the Track and Field team at Albion"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Kenny Kujawa",
+  "program_id": "ncaa-4",
+  "current_title": "Assistant Coach - Running Backs / Tight Ends",
+  "bio_url": "https://adrianbulldogs.com/sports/football/roster/coaches/kenny-kujawa-22/1531",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Adrian College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Running Backs / Tight Ends",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach - Running Backs/Tight Ends"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "James Prince",
+  "program_id": "ncaa-4",
+  "current_title": "Assistant Coach - Defensive Backs",
+  "bio_url": "https://adrianbulldogs.com/sports/football/roster/coaches/james-prince/1534",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Adrian College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Defensive Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach - Defensive Backs"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Kirk Brackelman",
+  "program_id": "ncaa-4",
+  "current_title": "Defensive Analyst",
+  "bio_url": "https://adrianbulldogs.com/sports/football/roster/coaches/kirk-brackelman-01/1532",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Adrian College",
+  "stints": [
+   {
+    "org": "Adrian College",
+    "level": "NCAA D-III",
+    "role": "Defensive Analyst",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "after joining the staff in the spring of 2024"
+   },
+   {
+    "org": "Lenawee Christian School",
+    "level": "high school",
+    "role": "Analyst",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He concluded his 31 year high school coaching career as an analyst, contributing to Lenawee Christian's impressive run"
+   },
+   {
+    "org": "Sand Creek High School",
+    "level": "high school",
+    "role": "Coach (roles across his high school career included Special Teams Coordinator, Defensive Coordinator and Head Coach)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Kirk's coaching experience spans multiple high schools, including Sand Creek, Madison, Waldron, Camden Frontier, and Adrian Public Schools."
+   },
+   {
+    "org": "Madison High School",
+    "level": "high school",
+    "role": "Coach (roles across his high school career included Special Teams Coordinator, Defensive Coordinator and Head Coach)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Kirk's coaching experience spans multiple high schools, including Sand Creek, Madison, Waldron, Camden Frontier, and Adrian Public Schools."
+   },
+   {
+    "org": "Waldron High School",
+    "level": "high school",
+    "role": "Coach (roles across his high school career included Special Teams Coordinator, Defensive Coordinator and Head Coach)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Kirk's coaching experience spans multiple high schools, including Sand Creek, Madison, Waldron, Camden Frontier, and Adrian Public Schools."
+   },
+   {
+    "org": "Camden-Frontier High School",
+    "level": "high school",
+    "role": "Coach (roles across his high school career included Special Teams Coordinator, Defensive Coordinator and Head Coach)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Kirk's coaching experience spans multiple high schools, including Sand Creek, Madison, Waldron, Camden Frontier, and Adrian Public Schools."
+   },
+   {
+    "org": "Adrian High School",
+    "level": "high school",
+    "role": "Coach (roles across his high school career included Special Teams Coordinator, Defensive Coordinator and Head Coach)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Kirk's coaching experience spans multiple high schools, including Sand Creek, Madison, Waldron, Camden Frontier, and Adrian Public Schools."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jack Neumann",
+  "program_id": "ncaa-4",
+  "current_title": "Assistant Coach - Defensive Line",
+  "bio_url": "https://adrianbulldogs.com/sports/football/roster/coaches/jack-neumann/1560",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Adrian College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Defensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach - Defensive Line"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Isaiah Simon",
+  "program_id": "ncaa-4",
+  "current_title": "Assistant Coach - Offensive Line",
+  "bio_url": "https://adrianbulldogs.com/sports/football/roster/coaches/isaiah-simon/1562",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Adrian College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Offensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach - Offensive Line"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Brandon Carter",
+  "program_id": "ncaa-4",
+  "current_title": "Senior Analyst - Quarterbacks / Running Backs",
+  "bio_url": "https://adrianbulldogs.com/sports/football/roster/coaches/brandon-carter/1561",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Adrian College",
+    "level": "NCAA D-III",
+    "role": "Senior Analyst - Quarterbacks / Running Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Senior Analyst - Quarterbacks/Running Backs"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Cole Seslar",
+  "program_id": "ncaa-4",
+  "current_title": "Assistant Coach - Wide Receivers",
+  "bio_url": "https://adrianbulldogs.com/sports/football/roster/coaches/cole-seslar/1563",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Adrian College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach - Wide Receivers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach - Wide Receivers"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Amir Stewart",
+  "program_id": "ncaa-4",
+  "current_title": "Volunteer Assistant Coach - Defensive Backs",
+  "bio_url": "https://adrianbulldogs.com/sports/football/roster/coaches/amir-stewart/1565",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Adrian College",
+    "level": "NCAA D-III",
+    "role": "Volunteer Assistant Coach - Defensive Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Volunteer Assistant Coach - Defensive Backs"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mike Farrell",
+  "program_id": "ncaa-4",
+  "current_title": "Volunteer Assistant Coach - Specialists",
+  "bio_url": "https://adrianbulldogs.com/sports/football/roster/coaches/mike-farrell/1567",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Adrian College",
+    "level": "NCAA D-III",
+    "role": "Volunteer Assistant Coach - Specialists",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Volunteer Assistant Coach - Specialists"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Kyle Griffith",
+  "program_id": "ncaa-4",
+  "current_title": "Volunteer Assistant Coach - Defensive Line",
+  "bio_url": "https://adrianbulldogs.com/sports/football/roster/coaches/kyle-griffith/1566",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Siena Heights University",
+  "stints": [
+   {
+    "org": "Adrian College",
+    "level": "NCAA D-III",
+    "role": "Volunteer Assistant Coach - Defensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Dr. Kyle Griffith joins the Adrian College football program"
+   },
+   {
+    "org": "Ave Maria University",
+    "level": "NAIA",
+    "role": "Football Recruiter",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "continued his involvement in collegiate football as a football recruiter for Ave Maria University"
+   },
+   {
+    "org": "Morenci Area High School",
+    "level": "high school",
+    "role": "Position Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "At Morenci Area Schools, he served as a position coach"
+   },
+   {
+    "org": "Unnamed college",
+    "level": "unknown",
+    "role": "Student Coach (staffs led by Michigan Hall of Fame coaches)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "While completing his undergraduate degree, he served on football coaching staffs led by Michigan Hall of Fame coaches"
+   },
+   {
+    "org": "Siena Heights University",
+    "level": "NAIA",
+    "role": "Athlete (track and field, four school records)",
+    "sport": "track and field",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A graduate of Siena Heights University, Dr. Griffith was a standout collegiate track and field athlete"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Chloe Bonneau",
+  "program_id": "ncaa-4",
+  "current_title": "Volunteer Assistant Coach - Video / Quality Control",
+  "bio_url": "https://adrianbulldogs.com/sports/football/roster/coaches/chloe-bonneau/1570",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Adrian College",
+    "level": "NCAA D-III",
+    "role": "Volunteer Assistant Coach - Video / Quality Control",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Volunteer Assistant Coach - Video/Quality Control"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

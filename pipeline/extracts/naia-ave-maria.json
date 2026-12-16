@@ -1,0 +1,875 @@
+[
+ {
+  "name": "Joe Patterson",
+  "program_id": "naia-ave-maria",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://avemariagyrenes.com/sports/football/roster/coaches/joe-patterson/1052",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Villanova University",
+  "stints": [
+   {
+    "org": "Ave Maria University",
+    "level": "NAIA",
+    "role": "Head Football Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "After a winless inaugural season in 2016, the Gyrenes earned the Sun Division Championship in 2018"
+   },
+   {
+    "org": "Ave Maria University",
+    "level": "NAIA",
+    "role": "Director of Athletics",
+    "sport": "athletics administration",
+    "start_year": 2020,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as the University’s Director of Athletics from May 2020 to April 2025"
+   },
+   {
+    "org": "St. John's College High School (Washington, D.C.)",
+    "level": "high school",
+    "role": "Head Varsity Coach",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "served the previous 12 years as the head varsity coach at St. John’s College High School"
+   }
+  ],
+  "notes": "Also VP of the University (2022-2025) and VP for Enrollment (one year) at AMU, and taught literature, journalism, history at St. John's (non-sports, omitted). Master's from Catholic University of America; undergraduate degrees from Villanova. St. John's years derived from '12 years' prior to 2016. Bundle header lists Ave Maria as NCAA Division III, but the bio references the Sun Conference (NAIA); level recorded as NAIA."
+ },
+ {
+  "name": "Keith Gilmore",
+  "program_id": "naia-ave-maria",
+  "current_title": "Defensive Coordinator/Defensive Line/Associate Head Coach",
+  "bio_url": "https://avemariagyrenes.com/sports/football/roster/coaches/keith-gilmore/1055",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Ave Maria University",
+    "level": "NAIA",
+    "role": "Defensive Coordinator/Defensive Line",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Keith Gilmore is entering his seventh season as the Gyrene defensive coordinator and defensive line coach."
+   },
+   {
+    "org": "Colorado State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Gilmore coached the defensive line at Colorado State"
+   },
+   {
+    "org": "University of Notre Dame",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he coached the defensive line at Notre Dame"
+   },
+   {
+    "org": "University of North Carolina",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Gilmore coached the defensive line at North Carolina and Illinois"
+   },
+   {
+    "org": "University of Illinois",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Gilmore coached the defensive line at North Carolina and Illinois"
+   },
+   {
+    "org": "University of Cincinnati",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Head Coach/Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as the Assistant Head Coach and Defensive Line Coach at Cincinnati"
+   },
+   {
+    "org": "Central Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "assistant coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "followed stops at Central Michigan, Howard, Norfolk State, Eastern Michigan, and Michigan State"
+   },
+   {
+    "org": "Howard University",
+    "level": "NCAA D-I FCS",
+    "role": "assistant coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "followed stops at Central Michigan, Howard, Norfolk State, Eastern Michigan, and Michigan State"
+   },
+   {
+    "org": "Norfolk State University",
+    "level": "NCAA D-I FCS",
+    "role": "assistant coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "followed stops at Central Michigan, Howard, Norfolk State, Eastern Michigan, and Michigan State"
+   },
+   {
+    "org": "Eastern Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "assistant coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "followed stops at Central Michigan, Howard, Norfolk State, Eastern Michigan, and Michigan State"
+   },
+   {
+    "org": "Michigan State University",
+    "level": "NCAA D-I FBS",
+    "role": "assistant coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "followed stops at Central Michigan, Howard, Norfolk State, Eastern Michigan, and Michigan State"
+   },
+   {
+    "org": "Wayne State University",
+    "level": "NCAA D-II",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "As a player, Gilmore was a two-time all-conference linebacker for Wayne State University."
+   }
+  ],
+  "notes": "Bio lists stops 'among others' without years; roles at CMU/Howard/Norfolk State/EMU/MSU not specified. Played at Wayne State but degree not stated, so alma_mater null. Bundle header lists Ave Maria as NCAA Division III, but the bio references the Sun Conference (NAIA); level recorded as NAIA."
+ },
+ {
+  "name": "John Klacik",
+  "program_id": "naia-ave-maria",
+  "current_title": "Offensive Coordinator/Offensive Line",
+  "bio_url": "https://avemariagyrenes.com/sports/football/roster/coaches/john-klacik/1054",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Lock Haven University",
+  "stints": [
+   {
+    "org": "Ave Maria University",
+    "level": "NAIA",
+    "role": "Offensive Line Coach; Offensive Coordinator (2026)",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Klacik brought more than 20 years of Division I coaching experience with him when he arrived at AMU in 2018."
+   },
+   {
+    "org": "Miami University (Ohio)",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Offensive Coordinator at FBS Miami University (Ohio)"
+   },
+   {
+    "org": "Lock Haven University",
+    "level": "NCAA D-II",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he served as the head coach at his alma mater, Lock Haven University, for six seasons"
+   },
+   {
+    "org": "Youngstown State University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Line Coach, Offensive Coordinator, Tight Ends, Wide Receivers, Recruiting/Passing Game Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Klacik spent 15 seasons at Youngstown State in a variety of roles"
+   },
+   {
+    "org": "Wake Forest University",
+    "level": "NCAA D-I FBS",
+    "role": "Quarterbacks Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "having served in that capacity at Wake Forest"
+   }
+  ],
+  "notes": "Youngstown State 15 seasons, Lock Haven 6 seasons, years not given. Degree in fitness management. Bundle header lists Ave Maria as NCAA Division III, but the bio references the Sun Conference (NAIA); level recorded as NAIA."
+ },
+ {
+  "name": "Dylan Ramsey",
+  "program_id": "naia-ave-maria",
+  "current_title": "Special Teams Coordinator/Linebackers",
+  "bio_url": "https://avemariagyrenes.com/sports/football/roster/coaches/dylan-ramsey/1061",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Dubuque",
+  "stints": [
+   {
+    "org": "Ave Maria University",
+    "level": "NAIA",
+    "role": "Special Teams Coordinator/Linebackers",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joining the staff in January of 2024"
+   },
+   {
+    "org": "University of Montana Western",
+    "level": "NAIA",
+    "role": "Defensive Backs Coach/Recruiting Coordinator/Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In his four seasons at Montana Western, the Bulldogs won two Frontier Conference championships"
+   },
+   {
+    "org": "University of Wisconsin-La Crosse",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach/Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Ramsey spent one season at the University of Wisconsin La Crosse"
+   },
+   {
+    "org": "Northern Illinois University",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant (special teams, wide receivers)",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "three seasons at NCAA Division I Northern Illinois University, where he served as a graduate assistant"
+   },
+   {
+    "org": "North Carolina Wesleyan College",
+    "level": "NCAA D-III",
+    "role": "Cornerbacks Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ramsey began his coaching career at North Carolina Wesleyan College"
+   },
+   {
+    "org": "University of Dubuque",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Ramsey earned his degree from the University of Dubuque, where he played football for the Spartans."
+   }
+  ],
+  "notes": "Montana Western/UWL/NIU years derived by counting back from January 2024 arrival (NIU 2018 MAC title consistent). Bundle header lists Ave Maria as NCAA Division III, but the bio references the Sun Conference (NAIA); level recorded as NAIA."
+ },
+ {
+  "name": "Jarvis McGarrah",
+  "program_id": "naia-ave-maria",
+  "current_title": "Cornerbacks",
+  "bio_url": "https://avemariagyrenes.com/sports/football/roster/coaches/jarvis-mcgarrah/1053",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Ave Maria University",
+    "level": "NAIA",
+    "role": "Secondary, Running Backs, Tight Ends, Cornerbacks",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Jarvis McGarrah is in his tenth season on the Ave Maria football staff."
+   },
+   {
+    "org": "Football clubs in Poland, Italy, and France",
+    "level": "pro/semi-pro",
+    "role": "Head Coach, Offensive Coordinator, Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "McGarrah spent seven seasons coaching football overseas, doing so in Poland, Italy, and France."
+   },
+   {
+    "org": "Jireh Prep (North Carolina)",
+    "level": "high school",
+    "role": "Position Coach (WR, DB, RB); Strength and Conditioning",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he also coached at Jireh Prep in North Carolina from 2012 through 2016"
+   },
+   {
+    "org": "University of South Florida",
+    "level": "NCAA D-I FBS",
+    "role": "Strength and Conditioning Intern",
+    "sport": "strength and conditioning",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "McGarrah served as an intern in the University of South Florida's strength and conditioning program"
+   },
+   {
+    "org": "Football in Denmark and Germany",
+    "level": "unknown",
+    "role": "coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "His other coaching stops along the way include Denmark and Germany"
+   },
+   {
+    "org": "Lakewood High School (Florida)",
+    "level": "high school",
+    "role": "coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "as well as Lakewood and Osceola High Schools in Florida"
+   },
+   {
+    "org": "Osceola High School (Florida)",
+    "level": "high school",
+    "role": "coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "as well as Lakewood and Osceola High Schools in Florida"
+   }
+  ],
+  "notes": "Overseas coaching was concurrent with Jireh Prep; exact years/clubs not given. Bundle header lists Ave Maria as NCAA Division III, but the bio references the Sun Conference (NAIA); level recorded as NAIA."
+ },
+ {
+  "name": "Matt Millhouse",
+  "program_id": "naia-ave-maria",
+  "current_title": "Secondary",
+  "bio_url": "https://avemariagyrenes.com/sports/football/roster/coaches/matt-millhouse/1057",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Ave Maria University",
+    "level": "NAIA",
+    "role": "Secondary Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Matt Millhouse is in his fourth season on the Ave Maria football staff, serving as the secondary coach."
+   },
+   {
+    "org": "University of Saint Francis (Indiana)",
+    "level": "NAIA",
+    "role": "Secondary Coach/Coverage Coordinator; Co-Defensive Coordinator (2022)",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In his eight seasons at USF, Millhouse and the Cougars went to the NAIA Semifinals on four occasions"
+   },
+   {
+    "org": "Bishop Luers High School (Fort Wayne, Indiana)",
+    "level": "high school",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "five state championships in seven seasons as the defensive coordinator at Bishop Luers High School"
+   },
+   {
+    "org": "Bishop Luers High School (Fort Wayne, Indiana)",
+    "level": "high school",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "As a player at Bishop Luers, Millhouse played in three state title games"
+   },
+   {
+    "org": "University of Saint Francis (Indiana)",
+    "level": "NAIA",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "before enrolling at St. Francis, where he won four conference titles"
+   }
+  ],
+  "notes": "Bishop Luers DC stretch included 2009-2012 titles; full span not given. USF years derived from co-DC in 2022 and eight seasons. Bundle header lists Ave Maria as NCAA Division III, but the bio references the Sun Conference (NAIA); level recorded as NAIA."
+ },
+ {
+  "name": "Tommy Streeter",
+  "program_id": "naia-ave-maria",
+  "current_title": "Wide Receivers/Speed Coach",
+  "bio_url": "https://avemariagyrenes.com/sports/football/roster/coaches/tommy-streeter/1058",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Ave Maria University",
+    "level": "NAIA",
+    "role": "Wide Receivers/Speed Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Tommy Streeter is in his fourth season at Ave Maria University."
+   },
+   {
+    "org": "University of Miami",
+    "level": "NCAA D-I FBS",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2011,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Streeter played college football at the University of Miami"
+   },
+   {
+    "org": "Baltimore Ravens",
+    "level": "pro/semi-pro",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "selected in the sixth round of the 2012 NFL Draft by the Baltimore Ravens"
+   },
+   {
+    "org": "Buffalo Bills",
+    "level": "pro/semi-pro",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "signing contracts with the Ravens, Buffalo Bills, Tampa Bay Buccaneers, Miami Dolphins, and Jacksonville Jaguars"
+   },
+   {
+    "org": "Tampa Bay Buccaneers",
+    "level": "pro/semi-pro",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "signing contracts with the Ravens, Buffalo Bills, Tampa Bay Buccaneers, Miami Dolphins, and Jacksonville Jaguars"
+   },
+   {
+    "org": "Miami Dolphins",
+    "level": "pro/semi-pro",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "signing contracts with the Ravens, Buffalo Bills, Tampa Bay Buccaneers, Miami Dolphins, and Jacksonville Jaguars"
+   },
+   {
+    "org": "Jacksonville Jaguars",
+    "level": "pro/semi-pro",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "officially made his NFL debut with Jacksonville in 2014"
+   },
+   {
+    "org": "Hamilton Tiger-Cats",
+    "level": "pro/semi-pro",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "part of 2016 in the Canadian Football League with the Hamilton Tiger-Cats and Saskatchewan Roughriders"
+   },
+   {
+    "org": "Saskatchewan Roughriders",
+    "level": "pro/semi-pro",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "part of 2016 in the Canadian Football League with the Hamilton Tiger-Cats and Saskatchewan Roughriders"
+   }
+  ],
+  "notes": "Worked in education and as a volunteer coach at camps in Florida (not listed as stints). Bundle header lists Ave Maria as NCAA Division III, but the bio references the Sun Conference (NAIA); level recorded as NAIA."
+ },
+ {
+  "name": "Kristian Marks",
+  "program_id": "naia-ave-maria",
+  "current_title": "Quarterbacks and Running Backs/Director of Football Operations",
+  "bio_url": "https://avemariagyrenes.com/sports/football/roster/coaches/kristian-marks/1062",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Ave Maria University",
+  "stints": [
+   {
+    "org": "Ave Maria University",
+    "level": "NAIA",
+    "role": "Quarterbacks Coach; Director of Football Operations (2026)",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Kristian Marks is in his second season as the AMU Quarterbacks Coach"
+   },
+   {
+    "org": "Ave Maria University",
+    "level": "NAIA",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "A five-year player for the Gyrenes from 2018-2022"
+   }
+  ],
+  "notes": "Master's in theology from Ave Maria. Also Associate Athletics Groundskeeper (facilities role, not listed). Bundle header lists Ave Maria as NCAA Division III, but the bio references the Sun Conference (NAIA); level recorded as NAIA."
+ },
+ {
+  "name": "Will Hampton",
+  "program_id": "naia-ave-maria",
+  "current_title": "Offensive Quality Control",
+  "bio_url": "https://avemariagyrenes.com/sports/football/roster/coaches/will-hampton/1056",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Ave Maria University",
+  "stints": [
+   {
+    "org": "Ave Maria University",
+    "level": "NAIA",
+    "role": "Offensive Assistant",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Will Hampton is in his seventh season on the Ave Maria football staff."
+   }
+  ],
+  "notes": "History undergraduate degree and MBA from Ave Maria. Bundle header lists Ave Maria as NCAA Division III, but the bio references the Sun Conference (NAIA); level recorded as NAIA."
+ },
+ {
+  "name": "Tommy Patterson",
+  "program_id": "naia-ave-maria",
+  "current_title": "Offensive Assistant",
+  "bio_url": "https://avemariagyrenes.com/sports/football/roster/coaches/tommy-patterson/1059",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Ave Maria University",
+    "level": "NAIA",
+    "role": "Defensive Assistant (DB/LB), Special Teams Assistant; Offensive Assistant (2026)",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Tommy Patterson is in his fourth season on the Ave Maria football staff."
+   },
+   {
+    "org": "Ave Maria University",
+    "level": "NAIA",
+    "role": "Track & Field athlete",
+    "sport": "track and field",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "he competes as a member of the AMU Track & Field Team"
+   }
+  ],
+  "notes": "Currently a student (student-athlete in track) while serving as an assistant coach; kept as staff. Bundle header lists Ave Maria as NCAA Division III, but the bio references the Sun Conference (NAIA); level recorded as NAIA."
+ },
+ {
+  "name": "Nate Rumrill",
+  "program_id": "naia-ave-maria",
+  "current_title": "Tight Ends",
+  "bio_url": "https://avemariagyrenes.com/sports/football/roster/coaches/nate-rumrill/1063",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Ave Maria University",
+    "level": "NAIA",
+    "role": "Offensive Line Coach (2025); Tight Ends Coach (2026)",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Nate Rumrill is in his second year on the AMU coaching staff"
+   },
+   {
+    "org": "Ave Maria University",
+    "level": "NAIA",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "A former offensive lineman for the Gyrenes"
+   }
+  ],
+  "notes": "Bundle header lists Ave Maria as NCAA Division III, but the bio references the Sun Conference (NAIA); level recorded as NAIA."
+ },
+ {
+  "name": "Trevor Nored",
+  "program_id": "naia-ave-maria",
+  "current_title": "Offensive Assistant",
+  "bio_url": "https://avemariagyrenes.com/sports/football/roster/coaches/trevor-nored/1096",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Barton College",
+  "stints": [
+   {
+    "org": "Ave Maria University",
+    "level": "NAIA",
+    "role": "Offensive Assistant",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Trevor Nored is in his first season as an offensive assistant for Ave Maria Football."
+   },
+   {
+    "org": "University of Rhode Island",
+    "level": "NCAA D-I FCS",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Nored initially attended the University of Rhode Island as a quarterback"
+   },
+   {
+    "org": "Barton College",
+    "level": "NCAA D-II",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "transferring to Barton College, where he won the starting job"
+   }
+  ],
+  "notes": "Bachelor's in sports management and MBA from Barton College. Bundle header lists Ave Maria as NCAA Division III, but the bio references the Sun Conference (NAIA); level recorded as NAIA."
+ },
+ {
+  "name": "Will Louie",
+  "program_id": "naia-ave-maria",
+  "current_title": "Defensive Assistant",
+  "bio_url": "https://avemariagyrenes.com/sports/football/roster/coaches/will-louie/1069",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Ave Maria University",
+    "level": "NAIA",
+    "role": "Defensive Assistant",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He is in his first season as a coach, primarily assisting with the defensive line."
+   },
+   {
+    "org": "Ave Maria University",
+    "level": "NAIA",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "After his playing career at Ave Maria"
+   }
+  ],
+  "notes": "Bundle header lists Ave Maria as NCAA Division III, but the bio references the Sun Conference (NAIA); level recorded as NAIA."
+ },
+ {
+  "name": "Aaron Gibson",
+  "program_id": "naia-ave-maria",
+  "current_title": "Defensive Assistant",
+  "bio_url": "https://avemariagyrenes.com/sports/football/roster/coaches/aaron-gibson/1070",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Ave Maria University",
+    "level": "NAIA",
+    "role": "Defensive Assistant",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In his first season as a coach, he assists primarily with the linebackers."
+   },
+   {
+    "org": "Ave Maria University",
+    "level": "NAIA",
+    "role": "Student Manager",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Aaron Gibson originally joined the Ave Maria Football Program as a student manager."
+   }
+  ],
+  "notes": "Former student manager, now on coaching staff (not excluded). Bundle header lists Ave Maria as NCAA Division III, but the bio references the Sun Conference (NAIA); level recorded as NAIA."
+ },
+ {
+  "name": "Luke De Gance",
+  "program_id": "naia-ave-maria",
+  "current_title": "Special Teams Assistant",
+  "bio_url": "https://avemariagyrenes.com/sports/football/roster/coaches/luke-de-gance/1071",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Ave Maria University",
+    "level": "NAIA",
+    "role": "Special Teams Assistant",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In his first season as a coach, he assists with the specialists and special teams."
+   },
+   {
+    "org": "Ave Maria University",
+    "level": "NAIA",
+    "role": "Kicker",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Luke De Gance was originally a kicker for AMU Football"
+   }
+  ],
+  "notes": "Bundle header lists Ave Maria as NCAA Division III, but the bio references the Sun Conference (NAIA); level recorded as NAIA."
+ }
+]

@@ -1,0 +1,738 @@
+[
+ {
+  "name": "Jeff Devanney",
+  "program_id": "ncaa-713",
+  "current_title": "Head Football Coach (Secondary)",
+  "bio_url": "https://bantamsports.com/sports/football/roster/coaches/jeff-devanney-93/1068",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Trinity College",
+  "stints": [
+   {
+    "org": "Trinity College (Connecticut)",
+    "level": "NCAA D-III",
+    "role": "Head Football Coach (Secondary)",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "begins his 21st season as head football coach at Trinity College in the fall of 2026"
+   },
+   {
+    "org": "Trinity College (Connecticut)",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Special Teams Coordinator / Secondary / Defensive Line",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Devanney served as Trinity\u2019s defensive coordinator in 2005, its special teams coordinator from 2001 to 2004"
+   },
+   {
+    "org": "Central Connecticut State University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Devanney was the defensive coordinator at Central Connecticut State University from 1998-2000"
+   },
+   {
+    "org": "Georgia Institute of Technology",
+    "level": "NCAA D-I FBS",
+    "role": "Secondary Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He also served as a secondary coach at Georgia Tech"
+   },
+   {
+    "org": "University at Albany",
+    "level": "NCAA D-I FCS",
+    "role": "Wide Receivers / Tight Ends",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "worked with the wide receivers and tight ends at Albany and Coast Guard"
+   },
+   {
+    "org": "U.S. Coast Guard Academy",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers / Tight Ends",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "worked with the wide receivers and tight ends at Albany and Coast Guard"
+   },
+   {
+    "org": "Trinity College (Connecticut)",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 1992,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Devanney was voted the NESCAC Football Defensive Player of the Year in 1992"
+   },
+   {
+    "org": "Trinity College (Connecticut)",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A star player in football and baseball for the Trinity"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Lewis Acquarulo",
+  "program_id": "ncaa-713",
+  "current_title": "Associate Head Football Coach (Defensive Coordinator / Linebackers)",
+  "bio_url": "https://bantamsports.com/sports/football/roster/coaches/lewis-acquarulo/1069",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Union College",
+  "stints": [
+   {
+    "org": "Trinity College (Connecticut)",
+    "level": "NCAA D-III",
+    "role": "Associate Head Football Coach / Defensive Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "his 22nd season as an assistant coach with the Bantams and his 21st as defensive coordinator in 2026"
+   },
+   {
+    "org": "University of Rochester",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Strength and Conditioning Coordinator",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2004,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "defensive coordinator and strength and conditioning coordinator at the University of Rochester from 2001 to 2004"
+   },
+   {
+    "org": "University of Pennsylvania",
+    "level": "NCAA D-I FCS",
+    "role": "Outside Linebackers / Special Teams",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "coached the outside linebackers and special teams at the University of Pennsylvania for three years"
+   },
+   {
+    "org": "Southern Connecticut State University",
+    "level": "NCAA D-II",
+    "role": "Linebackers / Special Teams / Strength Coach",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "linebackers and special teams at Southern Connecticut State University for two years"
+   },
+   {
+    "org": "Union College (New York)",
+    "level": "NCAA D-III",
+    "role": "Defensive Line / Linebackers / Strength Coach",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 1995,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the defensive line and linebackers at Union College"
+   },
+   {
+    "org": "Union College (New York)",
+    "level": "NCAA D-III",
+    "role": "Defensive Lineman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 1993,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "post undefeated seasons in 1991 and 1993 as a starting defensive lineman"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mark Melnitsky",
+  "program_id": "ncaa-713",
+  "current_title": "Assistant Football Coach (Offensive Coordinator / Quarterbacks)",
+  "bio_url": "https://bantamsports.com/sports/football/roster/coaches/mark-melnitsky/1070",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Hamilton College",
+  "stints": [
+   {
+    "org": "Trinity College (Connecticut)",
+    "level": "NCAA D-III",
+    "role": "Assistant Football Coach / Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "begins the 21st season as an assistant coach for the Bantams in 2026"
+   },
+   {
+    "org": "Fordham University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Melnitsky was previously the offensive line coach at Fordham University in 2004 and 2005"
+   },
+   {
+    "org": "Widener University",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "offensive coordinator and offensive line coach at Widener University in 2003"
+   },
+   {
+    "org": "Ursinus College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2001,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Widener University in 2003 and Ursinus College in 2001 and 2002"
+   },
+   {
+    "org": "University of Pennsylvania",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Melnitsky served as an offensive line coach at the University of Pennsylvania in 2000"
+   },
+   {
+    "org": "Hamilton College",
+    "level": "NCAA D-III",
+    "role": "Inside Linebacker (captain as a senior)",
+    "sport": "football",
+    "start_year": 1993,
+    "end_year": 1996,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "where he was a four-year letterwinner at inside linebacker and captain as a senior"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Denver Williams",
+  "program_id": "ncaa-713",
+  "current_title": "Assistant Football Coach (Recruiting Coordinator / Wide Receivers)",
+  "bio_url": "https://bantamsports.com/sports/football/roster/coaches/denver-williams/1071",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Youngstown State University",
+  "stints": [
+   {
+    "org": "Trinity College (Connecticut)",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers / Recruiting Coordinator (also kick and punt return units)",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "begins his 19th year on the Trinity staff as wide receivers coach in 2026"
+   },
+   {
+    "org": "Trinity College (Connecticut)",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "track and field",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "has been a track and field assistant coach for the Bantams"
+   },
+   {
+    "org": "Ashland University",
+    "level": "NCAA D-II",
+    "role": "Wide Receivers Coach / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Williams has also served as the wide receivers coach and recruiting coordinator at Ashland University"
+   },
+   {
+    "org": "Ohio Northern University",
+    "level": "NCAA D-III",
+    "role": "Receivers Coach / Offensive Coordinator / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "the receivers coach, offensive coordinator, and recruiting coordinator at Ohio Northern University"
+   },
+   {
+    "org": "Youngstown State University",
+    "level": "NCAA D-I FCS",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Williams played for Youngstown State University where his team won the NCAA Division I-AA National Championship in 1997"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Chris Simmons",
+  "program_id": "ncaa-713",
+  "current_title": "Assistant Football Coach (Offensive Line)",
+  "bio_url": "https://bantamsports.com/sports/football/roster/coaches/chris-simmons-18/1072",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Trinity College",
+  "stints": [
+   {
+    "org": "Trinity College (Connecticut)",
+    "level": "NCAA D-III",
+    "role": "Offensive Line / Recruiting Coordinator (New England and West Coast)",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "begins his sixth season as a Trinity football assistant coach in 2026"
+   },
+   {
+    "org": "Rensselaer Polytechnic Institute",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "after coaching the offensive line at Rensselaer Polytechnic Institute for two seasons"
+   },
+   {
+    "org": "Bridgton Academy",
+    "level": "high school",
+    "role": "Coach, post-graduate team",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Simmons coached the post-graduate team at Bridgton Academy in Maine"
+   },
+   {
+    "org": "Trinity College (Connecticut)",
+    "level": "NCAA D-III",
+    "role": "Offensive Lineman",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2017,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "A four-year starter on the Bantam offensive line, Simmons was the 2014 New England Small College Athletic Conference"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ricky Crayton",
+  "program_id": "ncaa-713",
+  "current_title": "Assistant Football Coach (Running Backs)",
+  "bio_url": "https://bantamsports.com/sports/football/roster/coaches/ricky-crayton/1073",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Thomas College",
+  "stints": [
+   {
+    "org": "Trinity College (Connecticut)",
+    "level": "NCAA D-III",
+    "role": "Running Backs / Recruiting Coordinator (New England and West Coast)",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "enters his fifth season as an assistant coach for the Trinity College football team in the 2026 season"
+   },
+   {
+    "org": "Norwich University",
+    "level": "NCAA D-III",
+    "role": "Running Backs / Academic Coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "before coaching most recently at Norwich University"
+   },
+   {
+    "org": "Maine Maritime Academy",
+    "level": "NCAA D-III",
+    "role": "Running Backs / Tight Ends",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Crayton served as a running backs and tight ends coach at Maine Maritime Academy in 2019"
+   },
+   {
+    "org": "Colby College",
+    "level": "NCAA D-III",
+    "role": "Defensive Assistant",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "began his coaching career at New England Small College Athletic Conference rival Colby College as a defensive assistant in 2018"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Paul Philippon",
+  "program_id": "ncaa-713",
+  "current_title": "Assistant Football Coach (Safeties)",
+  "bio_url": "https://bantamsports.com/sports/football/roster/coaches/paul-philippon/1074",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Central Connecticut State University",
+  "stints": [
+   {
+    "org": "Trinity College (Connecticut)",
+    "level": "NCAA D-III",
+    "role": "Safeties",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "begins his sixth season as an assistant coach in the 2026 season in his second stint"
+   },
+   {
+    "org": "Southington High School",
+    "level": "high school",
+    "role": "Secondary Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "most recently as secondary coach at Southington High School last fall"
+   },
+   {
+    "org": "Trinity College (Connecticut)",
+    "level": "NCAA D-III",
+    "role": "Cornerbacks",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "after previously coaching the Bantam cornerbacks in 2011"
+   },
+   {
+    "org": "Canton High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Philippon has had successful head coaching stints at Canton High School and Bristol Eastern High School"
+   },
+   {
+    "org": "Bristol Eastern High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Philippon has had successful head coaching stints at Canton High School and Bristol Eastern High School"
+   },
+   {
+    "org": "Central Connecticut State University",
+    "level": "NCAA D-I FCS",
+    "role": "Tight End (walk-on, later starter)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "walked onto the Central Connecticut State University squad, eventually earning a starting role at tight end"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tim Graham",
+  "program_id": "ncaa-713",
+  "current_title": "Assistant Football Coach (Tight Ends)",
+  "bio_url": "https://bantamsports.com/sports/football/roster/coaches/tim-graham/1075",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Juniata College",
+  "stints": [
+   {
+    "org": "Trinity College (Connecticut)",
+    "level": "NCAA D-III",
+    "role": "Tight Ends",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "enters his fourth season as assistant coach for the Trinity College football team in the 2026 season"
+   },
+   {
+    "org": "Dickinson College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers / Kickoff Return Unit",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Graham coached the receivers and managed the kickoff return unit at Dickinson College in 2021 and 2022"
+   },
+   {
+    "org": "Misericordia University",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "wide receivers coach at Misericordia University in 2020-21"
+   },
+   {
+    "org": "Juniata College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "at his alma mater, Juniata College, in 2019-20"
+   },
+   {
+    "org": "Juniata College",
+    "level": "NCAA D-III",
+    "role": "Quarterback",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2018,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "where he was a four-year quarterback for the Eagles"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Matt Russell",
+  "program_id": "ncaa-713",
+  "current_title": "Assistant Football Coach (Defensive Line)",
+  "bio_url": "https://bantamsports.com/sports/football/roster/coaches/matt-russell/1076",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Hiram College",
+  "stints": [
+   {
+    "org": "Trinity College (Connecticut)",
+    "level": "NCAA D-III",
+    "role": "Defensive Line / Recruiting Coordinator (Southeast)",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "enters his fourth season as assistant coach in 2026"
+   },
+   {
+    "org": "Bryant University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Bryant University, where he was an assistant offensive line coach in 2022"
+   },
+   {
+    "org": "American International College",
+    "level": "NCAA D-II",
+    "role": "Offensive Line / Tight Ends",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2018-2021, he was the offensive line and tight ends coach at American International College"
+   },
+   {
+    "org": "University of St. Thomas (Minnesota)",
+    "level": "NCAA D-I FCS",
+    "role": "Running Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "coming back to the States in the fall to coach the running backs at the University of St. Thomas"
+   },
+   {
+    "org": "Lazio Ducks",
+    "level": "pro/semi-pro",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "the following three spring seasons coaching the Lazio Ducks in Rome, Italy"
+   },
+   {
+    "org": "ASA College",
+    "level": "NJCAA/JUCO",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Russell began his coaching career at ASA College (N.Y.)"
+   },
+   {
+    "org": "Hiram College",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Russell played football at Hiram College in Ohio"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Matt Klier",
+  "program_id": "ncaa-713",
+  "current_title": "Assistant Football Coach (Cornerbacks)",
+  "bio_url": "https://bantamsports.com/sports/football/roster/coaches/matt-klier/1077",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "College of the Holy Cross",
+  "stints": [
+   {
+    "org": "Trinity College (Connecticut)",
+    "level": "NCAA D-III",
+    "role": "Cornerbacks",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "enters his fourth season as assistant coach for the Trinity College football team in the 2026 season"
+   },
+   {
+    "org": "Shepherd University",
+    "level": "NCAA D-II",
+    "role": "Defensive Graduate Assistant",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Klier joined Trinity from Shepherd University, where he was a defensive graduate assistant since the summer of 2021"
+   },
+   {
+    "org": "University of Minnesota, Twin Cities",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Intern",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "From 2020-21, Klier was the defensive intern at the University of Minnesota"
+   },
+   {
+    "org": "College of the Holy Cross",
+    "level": "NCAA D-I FCS",
+    "role": "Student Assistant",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Klier attended the College of the Holy Cross and was the football program's student assistant from 2017-2019"
+   },
+   {
+    "org": "Marshwood High School",
+    "level": "high school",
+    "role": "Analyst / Youth Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "initiated his coaching career as an analyst and youth assistant coach at Marshwood High School"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

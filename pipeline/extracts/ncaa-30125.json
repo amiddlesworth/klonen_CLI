@@ -1,0 +1,884 @@
+[
+ {
+  "name": "Ian Shields",
+  "program_id": "ncaa-30125",
+  "current_title": "Head Coach",
+  "bio_url": "https://msubeavers.com/sports/football/roster/coaches/ian-shields/1604",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Minot State University",
+    "level": "NCAA D-II",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Named the 22nd head coach of the Beaver football program in January of 2023"
+   },
+   {
+    "org": "University of Nevada, Las Vegas",
+    "level": "NCAA D-I FBS",
+    "role": "assistant, analyst, and top advisor to the head coach (running backs and linebackers)",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Most recently an assistant, analyst, and top advisor to the head coach at UNLV for the last three seasons"
+   },
+   {
+    "org": "Jacksonville University",
+    "level": "NCAA D-I FCS",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spent four years as the head coach at NCAA Division I FCS program Jacksonville University in Florida"
+   },
+   {
+    "org": "Lenoir-Rhyne University",
+    "level": "NCAA D-II",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "two years as the head coach at NCAA Division II Lenoir-Rhyne in North Carolina"
+   },
+   {
+    "org": "Eastern Oregon University",
+    "level": "NAIA",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "two seasons as head coach at NAIA Eastern Oregon University"
+   }
+  ],
+  "notes": "Bio text truncated. UNLV years derived from 'last three seasons' before Jan 2023 hire; Jacksonville years derived from four years ending with 2019 season (rushing seasons 2017-19 mentioned). Claims 29 years coaching; earlier stints not listed. Header lists program as D-III but bio describes NCAA Division II/NSIC."
+ },
+ {
+  "name": "Tom Simi",
+  "program_id": "ncaa-30125",
+  "current_title": "Assistant Head Coach / Offensive Line Coach / Community Service Coordinator",
+  "bio_url": "https://msubeavers.com/sports/football/roster/coaches/tom-simi/1605",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Eastern Oregon University",
+  "stints": [
+   {
+    "org": "Minot State University",
+    "level": "NCAA D-II",
+    "role": "Assistant Head Coach / Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Coach Tom Simi joined the Beaver football staff in the winter of 2023"
+   },
+   {
+    "org": "The Citadel",
+    "level": "NCAA D-I FCS",
+    "role": "assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spending the last previous seasons as an assistant for The Citadel in South Carolina"
+   },
+   {
+    "org": "Jacksonville University",
+    "level": "NCAA D-I FCS",
+    "role": "associate head coach and offensive line coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent three seasons working alongside current Minot State head coach Ian Shields at Jacksonville University"
+   },
+   {
+    "org": "Lenoir-Rhyne University",
+    "level": "NCAA D-II",
+    "role": "associate head coach and offensive line coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent two seasons as the associate head coach and offensive line coach at Lenoir-Rhyne"
+   },
+   {
+    "org": "United States Military Academy (Army)",
+    "level": "NCAA D-I FBS",
+    "role": "assistant coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent the 2013 season as an assistant coach at Army"
+   },
+   {
+    "org": "United States Military Academy Preparatory School",
+    "level": "other",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as head coach for the USMA Prep School from 2009-12"
+   },
+   {
+    "org": "Feather River College",
+    "level": "NJCAA/JUCO",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Coach Simi's collegiate head-coaching duties began in 2008 when he took over the Feather River Junior College team"
+   },
+   {
+    "org": "Feather River College",
+    "level": "NJCAA/JUCO",
+    "role": "offensive line coach",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "after four seasons as offensive line coach"
+   },
+   {
+    "org": "Eastern Oregon University",
+    "level": "NAIA",
+    "role": "coach",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 2001,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Simi's coaching career began at his alma mater, Eastern Oregon, from 1997-2001"
+   },
+   {
+    "org": "Eastern Oregon University",
+    "level": "NAIA",
+    "role": "player (four-year starter)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "A four-year starter with the Mountaineers"
+   }
+  ],
+  "notes": "Feather River OL years derived (four seasons before 2008). Bio says Army line ranked 3rd in 2014 though Army stint stated as 2013 season."
+ },
+ {
+  "name": "Darryl McBride",
+  "program_id": "ncaa-30125",
+  "current_title": "Co-Defensive Coordinator / Defensive Line Coach",
+  "bio_url": "https://msubeavers.com/sports/football/roster/coaches/darryl-mcbride/1606",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Hawaii",
+  "stints": [
+   {
+    "org": "Minot State University",
+    "level": "NCAA D-II",
+    "role": "Defensive Line Coach (promoted to Co-Defensive Coordinator winter 2026)",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Minot State football staff in the spring of 2023"
+   },
+   {
+    "org": "Etna High School",
+    "level": "high school",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent two years as the Head Coach at Etna High School"
+   },
+   {
+    "org": "Yreka High School",
+    "level": "high school",
+    "role": "defensive coordinator, defensive back, and linebacker coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "four years at Yreka High School"
+   },
+   {
+    "org": "Southern Oregon Lady Gades",
+    "level": "pro/semi-pro",
+    "role": "defensive coordinator and linebacker coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "defensive coordinator and linebacker coach for the Southern Oregon Lady Gades professional football team"
+   },
+   {
+    "org": "Edmonton Elks (CFL)",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "played professionally for the Edmonton Elks (2016) of the Canadian Football League"
+   },
+   {
+    "org": "University of Hawaii",
+    "level": "NCAA D-I FBS",
+    "role": "linebacker and defensive back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "A former linebacker and defensive back at the University of Hawaii"
+   },
+   {
+    "org": "Mendocino College",
+    "level": "NJCAA/JUCO",
+    "role": "cornerback and safety",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Coach McBride attended Mendocino College in Ukiah, Cali"
+   }
+  ],
+  "notes": "Also football facilities coordinator and video coordinator at Minot State. Mendocino team won league title in 2009. Graduated Hawaii 2012."
+ },
+ {
+  "name": "Tommy Langford",
+  "program_id": "ncaa-30125",
+  "current_title": "Co-Defensive Coordinator / Linebackers Coach",
+  "bio_url": "https://msubeavers.com/sports/football/roster/coaches/tommy-langford/1612",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Minnesota State University, Mankato",
+  "stints": [
+   {
+    "org": "Minot State University",
+    "level": "NCAA D-II",
+    "role": "assistant coach (Co-Defensive Coordinator / Linebackers)",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Beaver football program in the spring of 2025 as an assistant coach"
+   },
+   {
+    "org": "IMG Academy",
+    "level": "high school",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as the Defensive Coordinator for IMG Academy in Bradenton, Florida"
+   },
+   {
+    "org": "University of North Carolina at Charlotte",
+    "level": "NCAA D-I FBS",
+    "role": "nickels coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "as their nickles coach from 2019 until 2023"
+   },
+   {
+    "org": "Christ School",
+    "level": "high school",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "before taking over as head coach for the 2018 season"
+   },
+   {
+    "org": "Christ School",
+    "level": "high school",
+    "role": "assistant (special teams coordinator, strength and speed coordinator, linebackers and quarterbacks coach)",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Langford was hired at Christ School as an assistant in 2017"
+   },
+   {
+    "org": "IMG Academy",
+    "level": "high school",
+    "role": "interim defensive coordinator, linebackers coach, defensive backs coach, special teams assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Prior to his time at Christ School, Langford was at IMG Academy in Bradenton, Fla., for four years"
+   },
+   {
+    "org": "Minnesota State University, Mankato",
+    "level": "NCAA D-II",
+    "role": "student assistant football coach",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was a student assistant football coach there in 2010"
+   },
+   {
+    "org": "Minnesota State University, Mankato",
+    "level": "NCAA D-II",
+    "role": "volunteer strength and conditioning coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "a volunteer strength and conditioning coach in 2012"
+   }
+  ],
+  "notes": "Also coached at Under Armour All-American Underclassmen Combine (2014), Nike Regional Combines (2015-16), North Carolina All-Stars head coach at 2018 Border Bowl; NFL combine prep work."
+ },
+ {
+  "name": "Mike Famiglietti",
+  "program_id": "ncaa-30125",
+  "current_title": "Slot Backs Coach / Special Teams Coordinator / Recruiting Coordinator",
+  "bio_url": "https://msubeavers.com/sports/football/roster/coaches/mike-famiglietti/1603",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Western Illinois University",
+  "stints": [
+   {
+    "org": "Minot State University",
+    "level": "NCAA D-II",
+    "role": "running backs coach, special teams coordinator, recruiting coordinator (first season WR coach/STC)",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Minot State football staff in the summer of 2022"
+   },
+   {
+    "org": "Kansas Wesleyan University",
+    "level": "NAIA",
+    "role": "offensive coordinator, tight ends and fullbacks coach, special teams coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spent the previous two seasons as a top assistant coach at Kansas Wesleyan"
+   },
+   {
+    "org": "Kansas Wesleyan University",
+    "level": "NAIA",
+    "role": "women's flag football head coach",
+    "sport": "women's flag football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was the women\u2019s flag football head coach"
+   },
+   {
+    "org": "Northern State University",
+    "level": "NCAA D-II",
+    "role": "assistant, associate recruiting coordinator, specialists and running backs coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent two seasons in the NSIC with Northern State as an assistant"
+   },
+   {
+    "org": "Wisconsin Lutheran College",
+    "level": "NCAA D-III",
+    "role": "special teams and running backs coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent two seasons as special teams and running backs coach at Wisconsin Lutheran College"
+   },
+   {
+    "org": "University of North Dakota",
+    "level": "NCAA D-I FCS",
+    "role": "assistant (offense, recruiting assistant, video coordinator)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he was an assistant at the University of North Dakota in Grand Forks for a year"
+   },
+   {
+    "org": "Western Michigan University",
+    "level": "NCAA D-I FBS",
+    "role": "long snapper",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "starting long snapper as a true freshman at FBS Western Michigan"
+   },
+   {
+    "org": "Western Illinois University",
+    "level": "NCAA D-I FCS",
+    "role": "long snapper",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "spent three more seasons as a starter at long snapper for the Leathernecks"
+   }
+  ],
+  "notes": "Kansas Wesleyan years derived (two seasons ending fall 2021). Master's from Wisconsin Lutheran."
+ },
+ {
+  "name": "Jeremiah Johnson",
+  "program_id": "ncaa-30125",
+  "current_title": "Safeties Coach / Academic Liaison / Athletic Facilities",
+  "bio_url": "https://msubeavers.com/sports/football/roster/coaches/jeremiah-johnson/1607",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Jacksonville University",
+  "stints": [
+   {
+    "org": "Minot State University",
+    "level": "NCAA D-II",
+    "role": "cornerbacks coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Minot State football staff in the spring of 2023"
+   },
+   {
+    "org": "Jacksonville University",
+    "level": "NCAA D-I FCS",
+    "role": "defensive back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "An All-Conference at DB at Jacksonville University"
+   },
+   {
+    "org": "Milano Seamen",
+    "level": "pro/semi-pro",
+    "role": "player/coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Milano Seamen of the American Football International league as a player/coach"
+   },
+   {
+    "org": "Jacksonville Sharks",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "a member of the Jacksonville Sharks of National Arena League during the summer 2022"
+   }
+  ],
+  "notes": "Teacher in Duval County School District for three years (non-sports). Master's from Minot State 2024."
+ },
+ {
+  "name": "KJ Trujillo",
+  "program_id": "ncaa-30125",
+  "current_title": "Cornerbacks Coach",
+  "bio_url": "https://msubeavers.com/sports/football/roster/coaches/kj-trujillo/1649",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Minot State University",
+    "level": "NCAA D-II",
+    "role": "cornerbacks coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Minot State football staff in the summer of 2026"
+   },
+   {
+    "org": "Lutheran High School (Los Angeles)",
+    "level": "high school",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "A product of Los Angeles and Lutheran High School"
+   },
+   {
+    "org": "University of Colorado",
+    "level": "NCAA D-I FBS",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "playing two seasons for the Buffaloes"
+   },
+   {
+    "org": "Wake Forest University",
+    "level": "NCAA D-I FBS",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He had stops at Wake Forest and North Alabama"
+   },
+   {
+    "org": "University of North Alabama",
+    "level": "unknown",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He had stops at Wake Forest and North Alabama"
+   },
+   {
+    "org": "University of Idaho",
+    "level": "unknown",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "finishing his collegiate career at the University of Idaho"
+   },
+   {
+    "org": "San Diego Strike Force",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "San Diego Strike Force in 2025"
+   },
+   {
+    "org": "Quad City Steamwheelers",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": 2026,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "played in 5 games for the Quad City Steamwheelers in 2026"
+   }
+  ],
+  "notes": "Playing years at college stops not given."
+ },
+ {
+  "name": "John \"Cam\" Wierson",
+  "program_id": "ncaa-30125",
+  "current_title": "Defensive Assistant Coach",
+  "bio_url": "https://msubeavers.com/sports/football/roster/coaches/john-cam-wierson/1611",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Northwest Missouri State University",
+  "stints": [
+   {
+    "org": "Minot State University",
+    "level": "NCAA D-II",
+    "role": "defensive assistant / Arizona recruiting coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Beaver football staff in the fall of 2024"
+   },
+   {
+    "org": "Kingman High School",
+    "level": "high school",
+    "role": "head football coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "most recently serving as head football coach at Kingman High School in Arizona"
+   },
+   {
+    "org": "Horizon High School",
+    "level": "high school",
+    "role": "coordinator",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "a coordinator at Horizon HS for the 2021 state championship team"
+   },
+   {
+    "org": "Hamilton High School",
+    "level": "high school",
+    "role": "assistant offensive coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the assistant offensive coordinator at Hamilton HS for the 2020 Open 8 finalist team"
+   },
+   {
+    "org": "Northwest Missouri State University",
+    "level": "NCAA D-II",
+    "role": "defensive back",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "played defensive back for 2 seasons at Northwest Missouri State"
+   },
+   {
+    "org": "Pima Community College",
+    "level": "NJCAA/JUCO",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "for two years at Pima Community College"
+   },
+   {
+    "org": "University of Texas at El Paso",
+    "level": "NCAA D-I FBS",
+    "role": "graduate assistant (offensive line and special teams)",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "graduate assistant coach for the offensive line and special teams for the 2010 and 2011 seasons"
+   },
+   {
+    "org": "Angelo State University",
+    "level": "NCAA D-II",
+    "role": "graduate assistant (safeties and special teams)",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "graduate assistant coaching safeties and special teams in 2013 and 2014 at Angelo State"
+   },
+   {
+    "org": "Missouri Valley College",
+    "level": "NAIA",
+    "role": "special teams coordinator",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "worked as special teams coordinator in 2015 and served as an adjunct professor at Missouri Valley College"
+   }
+  ],
+  "notes": "NW Missouri State D-II national champion 2009. Adjunct professor at Missouri Valley College (non-sports); bio wording ambiguous whether 2015 STC role was at Missouri Valley."
+ },
+ {
+  "name": "Damon Darling",
+  "program_id": "ncaa-30125",
+  "current_title": "Offensive Graduate Assistant / B-Backs",
+  "bio_url": "https://msubeavers.com/sports/football/roster/coaches/damon-darling/1613",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Minot State University",
+    "level": "NCAA D-II",
+    "role": "graduate assistant",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Beaver football staff as a graduate assistant in the summer of 2025"
+   },
+   {
+    "org": "Minot State University",
+    "level": "NCAA D-II",
+    "role": "tight end",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "after a 3-year career as a player for the Beavers"
+   }
+  ],
+  "notes": "Playing years derived from 3-year career ending before 2025 (2024 season mentioned)."
+ },
+ {
+  "name": "Trevor Jungman",
+  "program_id": "ncaa-30125",
+  "current_title": "Offensive Graduate Assistant / Receivers",
+  "bio_url": "https://msubeavers.com/sports/football/roster/coaches/trevor-jungman/1631",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Minot State University",
+    "level": "NCAA D-II",
+    "role": "volunteer coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Minot State football staff as a volunteer coach in the spring of 2026"
+   },
+   {
+    "org": "Minot State University",
+    "level": "NCAA D-II",
+    "role": "quarterback",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "after two season as a quarterback for the Beavers"
+   }
+  ],
+  "notes": "Playing years derived from two seasons before spring 2026."
+ },
+ {
+  "name": "Braedon Volk",
+  "program_id": "ncaa-30125",
+  "current_title": "Volunteer Assistant Coach",
+  "bio_url": "https://msubeavers.com/sports/football/roster/coaches/braedon-volk/1615",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Minot State University",
+    "level": "NCAA D-II",
+    "role": "Volunteer Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Volunteer Assistant Coach"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "Logan Dean",
+  "program_id": "ncaa-30125",
+  "current_title": "Student Assistant",
+  "bio_url": "https://msubeavers.com/sports/football/roster/coaches/logan-dean/1608",
+  "exclude": true,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Minot State University",
+    "level": "NCAA D-II",
+    "role": "Student Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Student Assistant"
+   }
+  ],
+  "notes": "Student assistant."
+ },
+ {
+  "name": "Carter Zins",
+  "program_id": "ncaa-30125",
+  "current_title": "Student Assistant",
+  "bio_url": "https://msubeavers.com/sports/football/roster/coaches/carter-zins/1634",
+  "exclude": true,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Minot State University",
+    "level": "NCAA D-II",
+    "role": "Student Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Student Assistant"
+   }
+  ],
+  "notes": "Student assistant."
+ }
+]

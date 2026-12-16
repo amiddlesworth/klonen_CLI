@@ -1,0 +1,784 @@
+[
+ {
+  "name": "Ian Falconer",
+  "program_id": "ncaa-2751",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://goboxers.com/sports/football/roster/coaches/ian-falconer/1740",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Portland State University",
+  "stints": [
+   {
+    "org": "Pacific University (Oregon)",
+    "level": "NCAA D-III",
+    "role": "Head Football Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He took the reigns from former coach and now Athletic Director, Keith Buckley following the 2019 season."
+   },
+   {
+    "org": "Pacific University (Oregon)",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Offensive Line",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Joined Pacific coaching staff in 2010 when program was restarted"
+   },
+   {
+    "org": "Lewis & Clark College",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach / Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as offensive line coach and offensive coordinator at Lewis & Clark from 2006 to 2009"
+   },
+   {
+    "org": "Oberlin College",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach / Assistant Head Coach / Strength and Conditioning Coach / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Falconer spent two years at NCAA Division III Oberlin College (OH), where he worked as the offensive line coach"
+   },
+   {
+    "org": "Lewis & Clark College",
+    "level": "NCAA D-III",
+    "role": "Tight Ends Coach / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "serving as tight ends coach and recruiting coordinator during the 2003 season"
+   },
+   {
+    "org": "West Linn High School",
+    "level": "high school",
+    "role": "Assistant Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Falconer spent the 2002 season as the assistant offensive line coach at West Linn High School"
+   },
+   {
+    "org": "Portland State University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Line (Center)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 2000,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Falconer played his college football at Portland State University."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jim Craft",
+  "program_id": "ncaa-2751",
+  "current_title": "Associate Head Coach / Offensive Coordinator / Quarterbacks / Recruiting Coordinator",
+  "bio_url": "https://goboxers.com/sports/football/roster/coaches/jim-craft/1741",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Portland State University",
+  "stints": [
+   {
+    "org": "Pacific University (Oregon)",
+    "level": "NCAA D-III",
+    "role": "Associate Head Coach / Offensive Coordinator / Quarterbacks / Recruiting Coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "returned to the Pacific University football coaching staff in January 2020 to serve as the Boxers' offensive coordinator"
+   },
+   {
+    "org": "California Polytechnic State University",
+    "level": "NCAA D-I FCS",
+    "role": "Associate Head Coach / Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Craft served as the Mustangs' Associate Head Coach and Offensive Coordinator for the last two years"
+   },
+   {
+    "org": "California Polytechnic State University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he spent seven years as an assistant coach at Cal Poly"
+   },
+   {
+    "org": "Pacific University (Oregon)",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (offense, initial staff hire)",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Craft was an initial hire along with head coach Ian Falconer to join Keith Buckley"
+   },
+   {
+    "org": "Portland State University",
+    "level": "NCAA D-I FCS",
+    "role": "Tight End",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1998,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Craft played tight end at Portland State from 1995-98"
+   },
+   {
+    "org": "Portland State University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Line Coach / Wide Receivers and Tight Ends Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "after spending time as an offensive line coach, wide receivers and tight ends coach"
+   },
+   {
+    "org": "Portland State University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he ascended to the role as the Vikings' offensive coordinator while coaching the quarterbacks"
+   },
+   {
+    "org": "Lewis & Clark College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "serving as an assistant coach at Portland State and Northwest Conference member, Lewis & Clark"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "John Bates",
+  "program_id": "ncaa-2751",
+  "current_title": "Defensive Coordinator / Linebackers",
+  "bio_url": "https://goboxers.com/sports/football/roster/coaches/john-bates/1742",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Whitworth University",
+  "stints": [
+   {
+    "org": "Pacific University (Oregon)",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hired as Pacific's new Defensive Coordinator in March of 2025"
+   },
+   {
+    "org": "George Fox University",
+    "level": "NCAA D-III",
+    "role": "Lead Assistant (defense)",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "where he was the lead assistant and first coach hired by head coach Chris Casey"
+   },
+   {
+    "org": "Aloha High School",
+    "level": "high school",
+    "role": "Defensive Coordinator / Defensive Backs",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Bates worked with coach Casey at Aloha HS, coordinating the defense while coaching defensive backs for two seasons"
+   },
+   {
+    "org": "Nebraska Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Bates was the Defensive Coordinator at Nebraska Wesleyan University in Lincoln, Nebraska from 2004-2010"
+   },
+   {
+    "org": "Western Oregon University",
+    "level": "NCAA D-II",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "During 2002-03, he coached at Western Oregon University as the defensive line coach in the fall"
+   },
+   {
+    "org": "Vienna Vikings",
+    "level": "pro/semi-pro",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2002,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "worked in Europe as the defensive coordinator for the Chrysler Vienna Vikings (Austria) in the spring"
+   },
+   {
+    "org": "Whitworth University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Linebackers",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2001,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "remained at his alma mater to begin his coaching career as an assistant in 2000-01, primarily coaching linebackers"
+   },
+   {
+    "org": "Whitworth University",
+    "level": "NCAA D-III",
+    "role": "Safety",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Playing for the Pirates, Bates was a two time all conference player at safety"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Kit Taura",
+  "program_id": "ncaa-2751",
+  "current_title": "Offensive Line Coach / Strength and Conditioning Coordinator",
+  "bio_url": "https://goboxers.com/sports/football/roster/coaches/kit-taura/1743",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "Pacific University (Oregon)",
+  "stints": [
+   {
+    "org": "Pacific University (Oregon)",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach / Strength and Conditioning Coordinator",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was promoted to offensive line coach in 2021"
+   },
+   {
+    "org": "Pacific University (Oregon)",
+    "level": "NCAA D-III",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Taura coached tight ends in 2020"
+   },
+   {
+    "org": "Pacific University (Oregon)",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Assistant",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "After starting as an offensive line assistant in 2018"
+   },
+   {
+    "org": "Pacific University (Oregon)",
+    "level": "NCAA D-III",
+    "role": "Offensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "played for the Boxers on the offensive line, starting four games his junior season"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Justin Leatherman",
+  "program_id": "ncaa-2751",
+  "current_title": "Special Teams Coordinator / Defensive Backs Coach",
+  "bio_url": "https://goboxers.com/sports/football/roster/coaches/justin-leatherman/1744",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Portland State University",
+  "stints": [
+   {
+    "org": "Pacific University (Oregon)",
+    "level": "NCAA D-III",
+    "role": "Special Teams Coordinator / Safeties Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Justin Leatherman enters his third season at Pacific University as the Special Teams Coordinator and Safeties Coach."
+   },
+   {
+    "org": "Westview High School",
+    "level": "high school",
+    "role": "Defensive Coordinator / JV Head Coach",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Leatherman spent eight seasons at Westview High School (Ore.) as Defensive Coordinator and JV Head Coach (2015\u20132022)"
+   },
+   {
+    "org": "George Fox University",
+    "level": "NCAA D-III",
+    "role": "Safety / Defensive Back",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "before transferring to George Fox University in 2014"
+   },
+   {
+    "org": "College of the Siskiyous",
+    "level": "NJCAA/JUCO",
+    "role": "Defensive Back",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2013,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Leatherman began his college playing career at College of the Siskiyous, winning back-to-back conference titles (2012\u20132013)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Nic Brockhoff",
+  "program_id": "ncaa-2751",
+  "current_title": "Defensive Line",
+  "bio_url": "https://goboxers.com/sports/football/roster/coaches/nic-brockhoff/1748",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Whitworth University",
+  "stints": [
+   {
+    "org": "Pacific University (Oregon)",
+    "level": "NCAA D-III",
+    "role": "Defensive Line",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Nic Brockhoff became a member of the Boxer football coaching staff in 2025"
+   },
+   {
+    "org": "George Fox University",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach / Strength & Conditioning Coordinator",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Brockhoff spent 10 seasons at George Fox University, where he served as the Bruins\u2019 Defensive Line Coach"
+   },
+   {
+    "org": "Whitworth University",
+    "level": "NCAA D-III",
+    "role": "Inside Linebacker",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He was a four-year member of the Pirates football team and earned All-NWC honors as an inside linebacker"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ben LoPrimo",
+  "program_id": "ncaa-2751",
+  "current_title": "Running Backs and Specialists Coach",
+  "bio_url": "https://goboxers.com/sports/football/roster/coaches/ben-loprimo/1749",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Pacific University (Oregon)",
+    "level": "NCAA D-III",
+    "role": "Running Backs and Specialists Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Running Backs and Specialists Coach"
+   },
+   {
+    "org": "Unnamed organization",
+    "level": "unknown",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "His career began in the United Kingdom, where he won two national championships at the club level"
+   },
+   {
+    "org": "Rhodes College",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "At Rhodes College, he played two seasons and was part of the team\u2019s 2013 conference championship run."
+   },
+   {
+    "org": "National Football League (London office)",
+    "level": "pro/semi-pro",
+    "role": "Team Liaison (front office) for Atlanta Falcons and Jacksonville Jaguars",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "gained valuable front-office experience with the NFL\u2019s London office, serving as a team liaison for the Atlanta Falcons"
+   },
+   {
+    "org": "Unnamed high school",
+    "level": "high school",
+    "role": "Defensive Backs Coach / JV Head Coach / Special Teams Coordinator / Defensive Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He later shifted his focus to coaching in Colorado, where he rose through the high school ranks"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jay Williams",
+  "program_id": "ncaa-2751",
+  "current_title": "Wide Receiver Coach / Assistant Recruiting Coordinator",
+  "bio_url": "https://goboxers.com/sports/football/roster/coaches/jay-williams/1751",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Portland State University",
+  "stints": [
+   {
+    "org": "Pacific University (Oregon)",
+    "level": "NCAA D-III",
+    "role": "Wide Receiver Coach / Assistant Recruiting Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Wide Receiver Coach / Assistant Recruiting Coordinator"
+   },
+   {
+    "org": "David Douglas High School",
+    "level": "high school",
+    "role": "Head Football Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Williams previously was Head Football Coach for David Douglas High School in Portland, OR from 2024-2025."
+   },
+   {
+    "org": "David Douglas High School",
+    "level": "high school",
+    "role": "Running Backs Coach / JV1 Co-Head Coach / OC / Assistant Varsity OC",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "rejoined the coaching staff for the 2021 season as the Running Backs Coach, JV1 Co-Head Coach/OC"
+   },
+   {
+    "org": "Oregon City High School",
+    "level": "high school",
+    "role": "Wide Receiver Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "During the 2019 season, he was the Wide Receiver Coach at Oregon City High School."
+   },
+   {
+    "org": "David Douglas High School",
+    "level": "high school",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He also coached Wide Receivers for David Douglas High School from 2010-2013"
+   },
+   {
+    "org": "Mesa Community College",
+    "level": "NJCAA/JUCO",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Williams played Wide Receiver during his collegiate career at Portland State University and Mesa Community College."
+   },
+   {
+    "org": "Portland State University",
+    "level": "NCAA D-I FCS",
+    "role": "Wide Receiver",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Williams played Wide Receiver during his collegiate career at Portland State University and Mesa Community College."
+   },
+   {
+    "org": "Green Bay Blizzard",
+    "level": "pro/semi-pro",
+    "role": "WR / DB (Arena Football League)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Williams also played WR/DB in the Arena Football League (AFL) for the Green Bay Blizzards"
+   },
+   {
+    "org": "Wilkes-Barre/Scranton Pioneers",
+    "level": "pro/semi-pro",
+    "role": "WR / DB (Arena Football League)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Wilkes-Barre/Scranton Pioneers (Wilkes-Barre, PA)"
+   },
+   {
+    "org": "San Angelo Stampede",
+    "level": "pro/semi-pro",
+    "role": "WR / DB (Indoor Football League)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Indoor Football League (IFL) for the San Angelo Stampede"
+   },
+   {
+    "org": "Wheeling Wildcats",
+    "level": "pro/semi-pro",
+    "role": "WR / DB (Indoor Football League)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Wheeling Wildcats (Wheeling, WV)"
+   },
+   {
+    "org": "Alaska Wild",
+    "level": "pro/semi-pro",
+    "role": "WR / DB (Indoor Football League)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "the Alaska Wild (Anchorage, AK)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jesse Browning",
+  "program_id": "ncaa-2751",
+  "current_title": "Assistant Coach",
+  "bio_url": "https://goboxers.com/sports/football/roster/coaches/jesse-browning/1773",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Pacific University (Oregon)",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Rob Hutchins",
+  "program_id": "ncaa-2751",
+  "current_title": "Defensive Edge and Leadership Coach",
+  "bio_url": "https://goboxers.com/sports/football/roster/coaches/rob-hutchins/1774",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "University of Colorado Boulder",
+  "stints": [
+   {
+    "org": "Pacific University (Oregon)",
+    "level": "NCAA D-III",
+    "role": "Defensive Edge and Leadership Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Rob Hutchins is in his first season as a Defensive Edge and Leadership Coach at Pacific University."
+   },
+   {
+    "org": "University of Colorado Boulder",
+    "level": "NCAA D-I FBS",
+    "role": "Linebacker / Special Teams",
+    "sport": "football",
+    "start_year": 1986,
+    "end_year": 1990,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "College Football career- University of Colorado 1986-90, playing Linebacker and Special Teams"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Roscoe Ware",
+  "program_id": "ncaa-2751",
+  "current_title": "Assistant Coach",
+  "bio_url": "https://goboxers.com/sports/football/roster/coaches/roscoe-ware/1775",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Pacific University (Oregon)",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Rylan Ma'ae",
+  "program_id": "ncaa-2751",
+  "current_title": "Defensive Assistant Intern",
+  "bio_url": "https://goboxers.com/sports/football/roster/coaches/rylan-ma-ae/1798",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Pacific University (Oregon)",
+    "level": "NCAA D-III",
+    "role": "Defensive Assistant Intern Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Rylan Ma\u2019ae enters his first season with Pacific University as a Defensive Assistant Intern Coach."
+   },
+   {
+    "org": "Pacific University (Oregon)",
+    "level": "NCAA D-III",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Ma\u2019ae previously played linebacker for the Pacific Boxers, starting during the 2024 and 2025 seasons."
+   },
+   {
+    "org": "New Mexico Military Institute",
+    "level": "NJCAA/JUCO",
+    "role": "Linebacker",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Ma\u2019ae played linebacker at New Mexico Military Institute, where he was a member of the 2021 National Championship team"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

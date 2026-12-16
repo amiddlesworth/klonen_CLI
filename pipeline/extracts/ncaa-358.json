@@ -1,0 +1,776 @@
+[
+ {
+  "name": "Scott Cochran",
+  "program_id": "ncaa-358",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://uwaathletics.com/sports/football/roster/coaches/scott-cochran/2425",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of West Alabama",
+    "level": "NCAA D-II",
+    "role": "Head Football Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Cochran takes the helm of UWA football following a 9-2 season for the Tigers"
+   },
+   {
+    "org": "Louisiana State University",
+    "level": "NCAA D-I FBS",
+    "role": "strength and conditioning coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "a strength and conditioning coach at Louisiana State University (LSU)"
+   },
+   {
+    "org": "University of Alabama",
+    "level": "NCAA D-I FBS",
+    "role": "strength and conditioning coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "strength and conditioning coach at Louisiana State University (LSU) and the University of Alabama"
+   },
+   {
+    "org": "University of Georgia",
+    "level": "NCAA D-I FBS",
+    "role": "special teams coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "special teams coach at the University of Georgia"
+   }
+  ],
+  "notes": "Start year derived from taking over after 2024 season. Nonprofit American Addiction Recovery Association speaking work (non-coaching). Header lists D-III; UWA is Gulf South Conference/D-II."
+ },
+ {
+  "name": "Carmen Felus",
+  "program_id": "ncaa-358",
+  "current_title": "Offensive Coordinator",
+  "bio_url": "https://uwaathletics.com/sports/football/roster/coaches/carmen-felus/2420",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Western Maryland College",
+  "stints": [
+   {
+    "org": "University of West Alabama",
+    "level": "NCAA D-II",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Under Felus in 2024, UWA's offense averaged 31.27 points"
+   },
+   {
+    "org": "University of West Alabama",
+    "level": "NCAA D-II",
+    "role": "coach (first stint)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In his first stop at UWA, he coached current Kansas City Chiefs star"
+   },
+   {
+    "org": "University of Tennessee at Martin",
+    "level": "NCAA D-I FCS",
+    "role": "offensive coordinator and quarterbacks coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "offensive coordinator and quarterbacks coach at Tennessee-Martin (2011-14)"
+   },
+   {
+    "org": "Juniata College",
+    "level": "NCAA D-III",
+    "role": "head coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "head coach at Juniata College (2009-11)"
+   },
+   {
+    "org": "University of Tennessee at Chattanooga",
+    "level": "NCAA D-I FCS",
+    "role": "offensive coordinator and associate head coach",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "offensive coordinator and associate head coach at Tennessee-Chattanooga (2006-08)"
+   },
+   {
+    "org": "Indiana University of Pennsylvania",
+    "level": "NCAA D-II",
+    "role": "offensive coordinator",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "offensive coordinator at Indiana University of Pennsylvania (2000-06)"
+   },
+   {
+    "org": "Shepherd University",
+    "level": "NCAA D-II",
+    "role": "offensive coordinator",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "offensive coordinator at Shepherd University (1998-2000)"
+   },
+   {
+    "org": "Adams State University",
+    "level": "NCAA D-II",
+    "role": "pass game coordinator and receivers coach",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 1998,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "pass game coordinator and receivers coach at Adams State (1997-98)"
+   },
+   {
+    "org": "Saint Francis University",
+    "level": "unknown",
+    "role": "quarterbacks and receivers coach",
+    "sport": "football",
+    "start_year": 1995,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "quarterbacks and receivers coach at Saint Francis (1995-97)"
+   },
+   {
+    "org": "Western Maryland College",
+    "level": "NCAA D-III",
+    "role": "receiver",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "In two seasons at Western Maryland, he finished as the sixth-leading receiver in school history"
+   },
+   {
+    "org": "Lock Haven University",
+    "level": "NCAA D-II",
+    "role": "quarterback and wide receiver",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "At Lock Haven, he was a two-year letter winner as a starting quarterback and wide receiver"
+   }
+  ],
+  "notes": "Bio says he 'returns' as OC in 2025 while also crediting him with the 2024 offense; first UWA stint (Tyreek Hill era) years not given. Western Maryland is now McDaniel College."
+ },
+ {
+  "name": "Tanner Luker",
+  "program_id": "ncaa-358",
+  "current_title": "Defensive Coordinator",
+  "bio_url": "https://uwaathletics.com/sports/football/roster/coaches/tanner-luker/2438",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Alabama at Birmingham",
+  "stints": [
+   {
+    "org": "University of West Alabama",
+    "level": "NCAA D-II",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Tanner Luker was announced as West Alabama's Defensive Coordinator in January 2026"
+   },
+   {
+    "org": "University of Alabama at Birmingham",
+    "level": "NCAA D-I FBS",
+    "role": "offensive and defensive assistant",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "began his football coaching journey with the Blazers in 2018"
+   },
+   {
+    "org": "University of Tennessee",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Graduate Assistant",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "As a Defensive Graduate Assistant at Tennessee"
+   },
+   {
+    "org": "University of Alabama at Birmingham",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Analyst",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Luker returned to UAB in 2021, taking over the Defensive Analyst position"
+   },
+   {
+    "org": "Morehead State University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Line coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2023, Luker continued to the climb the coaching ranks as he was announced as Morehead State's Defensive Line coach"
+   },
+   {
+    "org": "University of Louisiana at Monroe",
+    "level": "NCAA D-I FBS",
+    "role": "Senior Defensive Analyst",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "accepted the Senior Defensive Analyst position at UL Monroe in 2024"
+   },
+   {
+    "org": "University of Louisiana at Monroe",
+    "level": "NCAA D-I FBS",
+    "role": "Safeties Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "A promotion to Safeties Coach awaited Luker in 2025"
+   }
+  ],
+  "notes": "Tennessee and UAB analyst end years derived from next stint start."
+ },
+ {
+  "name": "O.J. Howard",
+  "program_id": "ncaa-358",
+  "current_title": "Tight Ends Coach/Director of Player Development",
+  "bio_url": "https://uwaathletics.com/sports/football/roster/coaches/o-j-howard/2427",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of West Alabama",
+    "level": "NCAA D-II",
+    "role": "Tight Ends Coach / Director of Player Development",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Howard became the fourth former University of Alabama player and third former NFL player to join West Alabama's staff"
+   },
+   {
+    "org": "University of Alabama",
+    "level": "NCAA D-I FBS",
+    "role": "tight end",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2016,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "during his time with the Tide from 2013-2016"
+   },
+   {
+    "org": "Tampa Bay Buccaneers",
+    "level": "pro/semi-pro",
+    "role": "tight end",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2021,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "went on to play five seasons with the Buccaneers"
+   },
+   {
+    "org": "Buffalo Bills",
+    "level": "pro/semi-pro",
+    "role": "tight end",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "signed a deal with the Buffalo Bills in 2022"
+   },
+   {
+    "org": "Houston Texans",
+    "level": "pro/semi-pro",
+    "role": "tight end",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "played for the Bills, Texans, and Raiders over the next two years"
+   },
+   {
+    "org": "Las Vegas Raiders",
+    "level": "pro/semi-pro",
+    "role": "tight end",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "played for the Bills, Texans, and Raiders over the next two years"
+   }
+  ],
+  "notes": "Joined UWA staff some time after Cochran's February 2025 hiring; start year not stated. Tampa Bay start derived (five seasons ending 2021)."
+ },
+ {
+  "name": "Kaleb Johnson",
+  "program_id": "ncaa-358",
+  "current_title": "Offensive Line Coach/Run Game Coordinator",
+  "bio_url": "https://uwaathletics.com/sports/football/roster/coaches/kaleb-johnson/2436",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of West Alabama",
+    "level": "NCAA D-II",
+    "role": "Offensive Line Coach/Run Game Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Offensive Line Coach/Run Game Coordinator"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "C.J. Hampton",
+  "program_id": "ncaa-358",
+  "current_title": "Defensive Backs",
+  "bio_url": "https://uwaathletics.com/sports/football/roster/coaches/c-j-hampton/2418",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Mississippi",
+  "stints": [
+   {
+    "org": "University of West Alabama",
+    "level": "NCAA D-II",
+    "role": "Defensive Backs coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "C.J. Hampton joined the University of West Alabama defensive football staff in May 2022"
+   },
+   {
+    "org": "Hinds Community College",
+    "level": "NJCAA/JUCO",
+    "role": "defensive backs coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hampton comes to UWA from Hinds (Miss.) Community College after coaching defensive backs in 2021"
+   },
+   {
+    "org": "Mississippi Delta Community College",
+    "level": "NJCAA/JUCO",
+    "role": "defensive backs coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he coached defensive backs at Mississippi Delta Community College"
+   },
+   {
+    "org": "Mississippi Gulf Coast Community College",
+    "level": "NJCAA/JUCO",
+    "role": "defensive backs coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In 2019 the defensive squad at Gulf Coast CC led the nation in total defense"
+   },
+   {
+    "org": "Meridian High School",
+    "level": "high school",
+    "role": "coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In 2018, he spent a year coaching at Meridian (Miss.) High School"
+   },
+   {
+    "org": "University of Mississippi",
+    "level": "NCAA D-I FBS",
+    "role": "free safety",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "As a free safety at Ole Miss"
+   },
+   {
+    "org": "Meridian High School",
+    "level": "high school",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "coming out of Meridian High"
+   }
+  ],
+  "notes": "Gulf Coast year inferred from 2019 defensive statistic during his one season there."
+ },
+ {
+  "name": "Max Arnold Jr.",
+  "program_id": "ncaa-358",
+  "current_title": "Special Team Coordinator",
+  "bio_url": "https://uwaathletics.com/sports/football/roster/coaches/max-arnold-jr-/2435",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Tennessee",
+  "stints": [
+   {
+    "org": "University of West Alabama",
+    "level": "NCAA D-II",
+    "role": "Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2026-Present: West Alabama (Special Teams Coordinator)"
+   },
+   {
+    "org": "Middle Tennessee State University",
+    "level": "NCAA D-I FBS",
+    "role": "Co-Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2025: Middle Tennessee (Co-Special Teams Coordinator)"
+   },
+   {
+    "org": "Middle Tennessee State University",
+    "level": "NCAA D-I FBS",
+    "role": "Special Teams Quality Control",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2024: Middle Tennessee (Special Teams Quality Control)"
+   },
+   {
+    "org": "University of Louisiana at Lafayette",
+    "level": "NCAA D-I FBS",
+    "role": "Special Teams GA",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2021-23: Louisiana (Special Teams GA)"
+   },
+   {
+    "org": "University of Alabama at Birmingham",
+    "level": "NCAA D-I FBS",
+    "role": "Special Teams Analyst",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2020: UAB (Special Teams Analyst)"
+   },
+   {
+    "org": "University of Alabama at Birmingham",
+    "level": "NCAA D-I FBS",
+    "role": "Linebackers Quality Control",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2019: UAB (Linebackers Quality Control)"
+   },
+   {
+    "org": "Jacksonville State University",
+    "level": "NCAA D-I FCS",
+    "role": "Nickel Coach/Linebackers GA",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2018: Jacksonville State (Nickel Coach/Linebackers GA)"
+   },
+   {
+    "org": "University of Tennessee",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Backs Quality Control",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2017: Tennessee (Defensive Backs Quality Control)"
+   },
+   {
+    "org": "Grace Christian Academy",
+    "level": "high school",
+    "role": "QB/WR/DB/Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2016: Grace Christian Academy (QB/WR/DB/Special Teams Coordinator)"
+   },
+   {
+    "org": "University of Tennessee",
+    "level": "NCAA D-I FBS",
+    "role": "defensive back (walk-on, scholarship, 3-year letterman, captain)",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2015,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Playing Experience (DB) \u2022 Tennessee (2011-15)"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "John Hilbert",
+  "program_id": "ncaa-358",
+  "current_title": "Wide Receivers Coach",
+  "bio_url": "https://uwaathletics.com/sports/football/roster/coaches/john-hilbert/2422",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of West Alabama",
+    "level": "NCAA D-II",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Wide Receivers Coach"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "Landon Guidry",
+  "program_id": "ncaa-358",
+  "current_title": "Assistant Defensive Backs Coach",
+  "bio_url": "https://uwaathletics.com/sports/football/roster/coaches/landon-guidry/2424",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of West Alabama",
+    "level": "NCAA D-II",
+    "role": "Assistant Defensive Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Defensive Backs Coach"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "Kameron Cunningham",
+  "program_id": "ncaa-358",
+  "current_title": "Quarterbacks Coach",
+  "bio_url": "https://uwaathletics.com/sports/football/roster/coaches/kameron-cunningham/2437",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of West Alabama",
+    "level": "NCAA D-II",
+    "role": "Quarterbacks Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Quarterbacks Coach"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "John Helow",
+  "program_id": "ncaa-358",
+  "current_title": "Outside Linebackers Coach",
+  "bio_url": "https://uwaathletics.com/sports/football/roster/coaches/john-helow/2441",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of West Alabama",
+    "level": "NCAA D-II",
+    "role": "Outside Linebackers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Outside Linebackers Coach"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "Trace Luker",
+  "program_id": "ncaa-358",
+  "current_title": "Inside Linebackers Coach",
+  "bio_url": "https://uwaathletics.com/sports/football/roster/coaches/trace-luker/2439",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of West Alabama",
+    "level": "NCAA D-II",
+    "role": "Inside Linebackers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Inside Linebackers Coach"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "Joshua Bailey",
+  "program_id": "ncaa-358",
+  "current_title": "Defensive Line Coach",
+  "bio_url": "https://uwaathletics.com/sports/football/roster/coaches/joshua-bailey/2440",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of West Alabama",
+    "level": "NCAA D-II",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive Line Coach"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "name": "Trent Smith",
+  "program_id": "ncaa-358",
+  "current_title": "Defensive Student Assistant",
+  "bio_url": "https://uwaathletics.com/sports/football/roster/coaches/trent-smith/2442",
+  "exclude": true,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of West Alabama",
+    "level": "NCAA D-II",
+    "role": "Defensive Student Assistant",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive Student Assistant"
+   }
+  ],
+  "notes": "Student assistant."
+ },
+ {
+  "name": "Ryan Cram",
+  "program_id": "ncaa-358",
+  "current_title": "Hype Coach",
+  "bio_url": "https://uwaathletics.com/sports/football/roster/coaches/ryan-cram/2417",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of West Alabama",
+    "level": "NCAA D-II",
+    "role": "Hype Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Hype Coach"
+   }
+  ],
+  "notes": ""
+ }
+]

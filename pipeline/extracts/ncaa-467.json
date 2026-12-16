@@ -1,0 +1,343 @@
+[
+ {
+  "name": "Kevin Kelly",
+  "program_id": "ncaa-467",
+  "current_title": "Head Football Coach",
+  "bio_url": "https://athletics.nec.edu/sports/football/roster/coaches/kevin-kelly/693",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "New England College",
+    "level": "NCAA D-III",
+    "role": "Head Football Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Kevin Kelly was announced as the head coach of the New England College football program in August of 2023."
+   },
+   {
+    "org": "Georgetown University",
+    "level": "NCAA D-I FCS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "having served as the head coach of Georgetown University"
+   },
+   {
+    "org": "Marshall University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach (staff member)",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 1996,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "While with Marshall in 1996, the team won an FCS National Championship"
+   },
+   {
+    "org": "U.S. Naval Academy",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Coach (staff member)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "While at Navy, the program won three Commander-in-Chief trophies."
+   },
+   {
+    "org": "Dartmouth College",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach (staff member)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Kelly was part of an Ivy League championship-winning staff at Dartmouth College"
+   },
+   {
+    "org": "Salve Regina University",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Most recently, he served as defensive backs coach at Salve Regina University in Rhode Island."
+   },
+   {
+    "org": "XFL",
+    "level": "pro/semi-pro",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He has also coached in the XFL and with Bryant University and Ball State University."
+   },
+   {
+    "org": "Bryant University",
+    "level": "NCAA D-I FCS",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He has also coached in the XFL and with Bryant University and Ball State University."
+   },
+   {
+    "org": "Ball State University",
+    "level": "NCAA D-I FBS",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He has also coached in the XFL and with Bryant University and Ball State University."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Greg Pepper",
+  "program_id": "ncaa-467",
+  "current_title": "Assistant Head Coach / Offensive Line",
+  "bio_url": "https://athletics.nec.edu/sports/football/roster/coaches/greg-pepper/694",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "New England College",
+    "level": "NCAA D-III",
+    "role": "Assistant Head Coach / Offensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Head Coach / Offensive Line"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Drew Luongo",
+  "program_id": "ncaa-467",
+  "current_title": "Offensive Coordinator / Quarterbacks",
+  "bio_url": "https://athletics.nec.edu/sports/football/roster/coaches/drew-luongo/695",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "New England College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator / Quarterbacks",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Drew Luongo was hired as the Offensive Coordinator for the NEC Football team in 2025."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Matt Elsker",
+  "program_id": "ncaa-467",
+  "current_title": "Defensive Coordinator / Linebackers",
+  "bio_url": "https://athletics.nec.edu/sports/football/roster/coaches/matt-elsker/696",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "New England College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Linebackers",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Elsker was hired as the Defensive Coordinator for the NEC Football team in 2025."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "John Rafail",
+  "program_id": "ncaa-467",
+  "current_title": "Wide Receivers Coach",
+  "bio_url": "https://athletics.nec.edu/sports/football/roster/coaches/john-rafail/697",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "New England College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Wide Receivers Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Matt Creed",
+  "program_id": "ncaa-467",
+  "current_title": "Football Assistant Coach - Offensive Line",
+  "bio_url": "https://athletics.nec.edu/sports/football/roster/coaches/matt-creed/698",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "New England College",
+    "level": "NCAA D-III",
+    "role": "Football Assistant Coach - Offensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Football Assistant Coach - Offensive Line"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Noah Pearson",
+  "program_id": "ncaa-467",
+  "current_title": "Football Assistant Coach - Defensive Line",
+  "bio_url": "https://athletics.nec.edu/sports/football/roster/coaches/noah-pearson/699",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "New England College",
+    "level": "NCAA D-III",
+    "role": "Football Assistant Coach - Defensive Line",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Football Assistant Coach - Defensive Line"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Dan Shanley",
+  "program_id": "ncaa-467",
+  "current_title": "Football Assistant Coach - Running Backs",
+  "bio_url": "https://athletics.nec.edu/sports/football/roster/coaches/dan-shanley/700",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "New England College",
+    "level": "NCAA D-III",
+    "role": "Football Assistant Coach - Running Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Football Assistant Coach - Running Backs"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Kayden Baillargeon",
+  "program_id": "ncaa-467",
+  "current_title": "Football Assistant Coach - Defensive Backs",
+  "bio_url": "https://athletics.nec.edu/sports/football/roster/coaches/kayden-baillargeon/701",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "New England College",
+    "level": "NCAA D-III",
+    "role": "Football Assistant Coach - Defensive Backs",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Football Assistant Coach - Defensive Backs"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jim Hendrix",
+  "program_id": "ncaa-467",
+  "current_title": "Football Assistant Coach - Kickers",
+  "bio_url": "https://athletics.nec.edu/sports/football/roster/coaches/jim-hendrix/716",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "New England College",
+    "level": "NCAA D-III",
+    "role": "Football Assistant Coach - Kickers",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Football Assistant Coach - Kickers"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Savanna Butterfield",
+  "program_id": "ncaa-467",
+  "current_title": "Director of Football Operations",
+  "bio_url": "https://athletics.nec.edu/sports/football/roster/coaches/savanna-butterfield/717",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "New England College",
+    "level": "NCAA D-III",
+    "role": "Director of Football Operations",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Director of Football Operations"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

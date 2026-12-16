@@ -1,0 +1,1261 @@
+[
+ {
+  "name": "Jim Catanzaro",
+  "program_id": "ncaa-344",
+  "current_title": "Head Football Coach / Offensive Coordinator",
+  "bio_url": "https://goforesters.com/sports/football/roster/coaches/jim-catanzaro/1300",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Greenville University",
+  "stints": [
+   {
+    "org": "Lake Forest College",
+    "level": "NCAA D-III",
+    "role": "Head Football Coach / Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "The 2025 season was the 20th at the College, 17th as head coach, and fifth as offensive coordinator"
+   },
+   {
+    "org": "Lake Forest College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Lake Forest was especially successful on the defensive side of the ball with Catanzaro as defensive coordinator from 2006-17"
+   },
+   {
+    "org": "Wingate University",
+    "level": "NCAA D-II",
+    "role": "Defensive Line Coach / Head Strength Coach",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "from NCAA Division II Wingate University, where he was the defensive line coach for three seasons"
+   },
+   {
+    "org": "Glenville State University",
+    "level": "NCAA D-II",
+    "role": "Defensive Line Coach / Recruiting Coordinator / Head Strength Coach",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "the defensive line coach, recruiting coordinator, and head strength coach for three seasons at Glenville State College"
+   },
+   {
+    "org": "Greenville University",
+    "level": "NCAA D-III",
+    "role": "Player (two-way starter, long snapper)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Catanzaro graduated from Greenville University, where he started every game of his career"
+   },
+   {
+    "org": "Greenville University",
+    "level": "NCAA D-III",
+    "role": "Player (lettered twice)",
+    "sport": "basketball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Catanzaro also lettered twice in basketball and once in tennis."
+   },
+   {
+    "org": "Greenville University",
+    "level": "NCAA D-III",
+    "role": "Player (lettered once)",
+    "sport": "tennis",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Catanzaro also lettered twice in basketball and once in tennis."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Matt Williamson",
+  "program_id": "ncaa-344",
+  "current_title": "Defensive Coordinator / Linebackers Coach",
+  "bio_url": "https://goforesters.com/sports/football/roster/coaches/matt-williamson/1312",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Mount Union",
+  "stints": [
+   {
+    "org": "Lake Forest College",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Linebackers Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Matt Williamson joined the Forester coaching staff in 2025 as the team's defensive coordinator and linebackers coach"
+   },
+   {
+    "org": "Illinois Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Defensive Coordinator / Linebackers Coach / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "after four seasons as the defensive coordinator, linebackers coach, and special teams coordinator at Illinois Wesleyan University"
+   },
+   {
+    "org": "Gannon University",
+    "level": "NCAA D-II",
+    "role": "Linebackers Coach / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Williamson spent the previous season as the linebackers coach and special teams coordinator at Gannon University"
+   },
+   {
+    "org": "Urbana University",
+    "level": "NCAA D-II",
+    "role": "Co-Defensive Coordinator / Defensive Line Coach / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "three years as the co-defensive coordinator, defensive line coach, and special teams coordinator at Urbana University"
+   },
+   {
+    "org": "Seton Hill University",
+    "level": "NCAA D-II",
+    "role": "Special Teams Coordinator / Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2013,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "four as the special teams coordinator and defensive line coach at Seton Hill University"
+   },
+   {
+    "org": "University of Mount Union",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "the first four as a player and the last three as an assistant coach"
+   },
+   {
+    "org": "University of Mount Union",
+    "level": "NCAA D-III",
+    "role": "Player (defensive lineman)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Williamson played in 53 games and made 30 starts during his collegiate career"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jackson Joyce",
+  "program_id": "ncaa-344",
+  "current_title": "Offensive Line Coach",
+  "bio_url": "https://goforesters.com/sports/football/roster/coaches/jackson-joyce/1313",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Illinois Wesleyan University",
+  "stints": [
+   {
+    "org": "Lake Forest College",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "The 2025 season was the first at Lake Forest College and third at the collegiate level for Jackson Joyce"
+   },
+   {
+    "org": "Concordia University Chicago",
+    "level": "NCAA D-III",
+    "role": "Offensive Line / Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "where he coached the Cougars' offensive linemen and tight ends in 2024"
+   },
+   {
+    "org": "Concordia University Chicago",
+    "level": "NCAA D-III",
+    "role": "Graduate Assistant (offensive line)",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "as a graduate assistant, worked with the offensive line the previous season"
+   },
+   {
+    "org": "Illinois Wesleyan University",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "As a player Joyce was a three-time Academic All-CCIW honoree"
+   },
+   {
+    "org": "John Adams High School",
+    "level": "high school",
+    "role": "Offensive Line / Inside Linebackers Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "worked with the offensive linemen and inside linebackers at John Adams High School, his alma mater"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Kyle Wantland",
+  "program_id": "ncaa-344",
+  "current_title": "Wide Receivers Coach / Assistant Strength & Conditioning Coach",
+  "bio_url": "https://goforesters.com/sports/football/roster/coaches/kyle-wantland/1315",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Monmouth College",
+  "stints": [
+   {
+    "org": "Lake Forest College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach / Assistant Strength & Conditioning Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Kyle Wantland joined the Forester Athletic Department staff in January of 2026 as an assistant strength and conditioning coach"
+   },
+   {
+    "org": "University of Montana Western",
+    "level": "NAIA",
+    "role": "Defensive Backs Coach / Special Teams Coordinator",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "defensive backs coach (2025), and special teams coordinator (2025) during his time at Montana Western"
+   },
+   {
+    "org": "University of Montana Western",
+    "level": "NAIA",
+    "role": "Offensive Coordinator / Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "With Wantland as offensive coordinator in 2024, the Bulldogs scored the most points"
+   },
+   {
+    "org": "University of Montana Western",
+    "level": "NAIA",
+    "role": "Wide Receivers Coach / Passing Game Coordinator",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Wantland also served as wide receivers coach (2021-23), passing game coordinator (2023)"
+   },
+   {
+    "org": "North Dakota State College of Science",
+    "level": "NJCAA/JUCO",
+    "role": "Assistant Football Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "North Dakota State College of Science (2019-20)"
+   },
+   {
+    "org": "Midwestern Preparatory Academy",
+    "level": "high school",
+    "role": "Assistant Football Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Midwestern Prepratory Academy (2018)"
+   },
+   {
+    "org": "St. Ambrose University",
+    "level": "NAIA",
+    "role": "Assistant Football Coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Saint Ambrose University (2012-14)"
+   },
+   {
+    "org": "Allg\u00e4u Comets",
+    "level": "pro/semi-pro",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "three with the Allgaue Comets of the German Football League"
+   },
+   {
+    "org": "Monmouth College (Illinois)",
+    "level": "NCAA D-III",
+    "role": "Player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Wantland played four years collegiately at fellow Midwest Conference member Monmouth College"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Keith Woodson",
+  "program_id": "ncaa-344",
+  "current_title": "Defensive Backs Coach",
+  "bio_url": "https://goforesters.com/sports/football/roster/coaches/keith-woodson/1314",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Lakeland University",
+  "stints": [
+   {
+    "org": "Lake Forest College",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "The 2025 season was Keith Woodson's first at Lake Forest College and 14th as an assistant football coach"
+   },
+   {
+    "org": "Lakeland University",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Woodson spent the previous five years at the collegiate level, most recently at Lakeland University, his alma mater"
+   },
+   {
+    "org": "Elmhurst University",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach / Pass Game Coordinator",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the defensive backs coach and pass game coordinator at Elmhurst University on 2022"
+   },
+   {
+    "org": "Concordia University Chicago",
+    "level": "NCAA D-III",
+    "role": "Cornerbacks Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the cornerbacks coach at Concordia University Chicago in 2021"
+   },
+   {
+    "org": "Trinity International University",
+    "level": "NAIA",
+    "role": "Defensive Backs Coach / Pass Game Coordinator",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the defensive backs coach and pass game coordinator at Trinity International University in 2020"
+   },
+   {
+    "org": "Lakeland University",
+    "level": "NCAA D-III",
+    "role": "Coaching Intern",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "His coaching career began with an internship season at Lakeland in 2011"
+   },
+   {
+    "org": "Niles North High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Woodson spent a season each at Niles North High School and Carmel Catholic High School"
+   },
+   {
+    "org": "Carmel Catholic High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Woodson spent a season each at Niles North High School and Carmel Catholic High School"
+   },
+   {
+    "org": "Evanston Township High School",
+    "level": "high school",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "five at Evanston Township High School, his other alma mater"
+   },
+   {
+    "org": "Lakeland University",
+    "level": "NCAA D-III",
+    "role": "Player (cornerback)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "As a player Woodson was a four-year starter, three-time all-conference cornerback, and two-year team captain at Lakeland"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Stephen Bourbon",
+  "program_id": "ncaa-344",
+  "current_title": "Quarterbacks Coach / Pass Game Coordinator",
+  "bio_url": "https://goforesters.com/sports/football/roster/coaches/stephen-bourbon/1309",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Illinois",
+  "stints": [
+   {
+    "org": "Lake Forest College",
+    "level": "NCAA D-III",
+    "role": "Quarterbacks Coach / Pass Game Coordinator",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "The 2025 season was the second for Stephen Bourbon as Lake Forest's quarterbacks coach and first as pass game coordinator"
+   },
+   {
+    "org": "Roosevelt University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant / Running Backs Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "As the quarterbacks coach in 2022 and running backs coach in 2023"
+   },
+   {
+    "org": "Roosevelt University",
+    "level": "NCAA D-II",
+    "role": "Graduate Assistant / Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "As the quarterbacks coach in 2022 and running backs coach in 2023"
+   },
+   {
+    "org": "Trinity International University",
+    "level": "NAIA",
+    "role": "Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Bourbon was the quarterbacks coach at Trinity International University in 2020 and 2021"
+   },
+   {
+    "org": "St. Charles High School",
+    "level": "high school",
+    "role": "Assistant Coach (Tight Ends / H-Backs)",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "an assistant at St. Charles High School, where he directed tight ends and H-backs the previous two seasons"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Karl Crawford",
+  "program_id": "ncaa-344",
+  "current_title": "Defensive Line Coach",
+  "bio_url": "https://goforesters.com/sports/football/roster/coaches/karl-crawford/1311",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Lake Forest College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Karl Crawford rejoined the Forester staff as defensive line coach in 2025"
+   },
+   {
+    "org": "Highland High School",
+    "level": "high school",
+    "role": "Defensive Line Coach / Director of Football Operations",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "most recently as the defensive line coach and director of football operations at Highland High School in Gilbert"
+   },
+   {
+    "org": "Hamilton High School",
+    "level": "high school",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the offensive line coach at Hamilton High School in Chandler for two seasons (2022-23)"
+   },
+   {
+    "org": "Lake Forest College",
+    "level": "NCAA D-III",
+    "role": "Defensive Ends Coach (Soldiers to Sidelines intern)",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He had previously been the team's defensive ends coach for most of the 2021 season"
+   },
+   {
+    "org": "Arizona State University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Strength and Conditioning Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent the rest of the 2021-22 academic year as an assistant strength and conditioning coach at Arizona State University"
+   },
+   {
+    "org": "American Leadership Academy-Queen Creek",
+    "level": "high school",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "at American Leadership Academy-Queen Creek in 2020"
+   },
+   {
+    "org": "Arcadia High School",
+    "level": "high school",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He served as the defensive line coach at Arcadia High School in 2019"
+   },
+   {
+    "org": "Chandler High School",
+    "level": "high school",
+    "role": "Offensive and Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "directed the linemen on both sides of the ball at Chandler High School the previous five years"
+   },
+   {
+    "org": "Tempe Rams (Arizona Football League)",
+    "level": "pro/semi-pro",
+    "role": "Player (offensive lineman)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "his three years playing for the Tempe Rams of the Arizona Football League"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mike Dau",
+  "program_id": "ncaa-344",
+  "current_title": "Kickers / Punters Coach",
+  "bio_url": "https://goforesters.com/sports/football/roster/coaches/mike-dau-58/1303",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Lake Forest College",
+  "stints": [
+   {
+    "org": "Lake Forest College",
+    "level": "NCAA D-III",
+    "role": "Kickers / Punters Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In 2025 Dau worked with the team's kickers and punters for the seventh consecutive year"
+   },
+   {
+    "org": "Lake Forest College",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Dau coached the Forester running backs from 1997-2018."
+   },
+   {
+    "org": "Harper College",
+    "level": "NJCAA/JUCO",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": 1992,
+    "end_year": 1992,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Additional stops include Carmel High School (1963) and Harper College (1992)"
+   },
+   {
+    "org": "Lake Forest College",
+    "level": "NCAA D-III",
+    "role": "Head Football Coach",
+    "sport": "football",
+    "start_year": 1966,
+    "end_year": 1991,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "As the head football coach from 1966-91, he posted the second-highest career victory total in team history"
+   },
+   {
+    "org": "Lake Forest College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": 1965,
+    "end_year": 1965,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "While an assistant at Lake Forest in 1965"
+   },
+   {
+    "org": "Lake County Rifles",
+    "level": "pro/semi-pro",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 1965,
+    "end_year": 1965,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "served as the head coach of the Lake County Rifles, a semi-pro team in nearby Waukegan"
+   },
+   {
+    "org": "Carmel High School",
+    "level": "high school",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": 1963,
+    "end_year": 1963,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Additional stops include Carmel High School (1963) and Harper College (1992)"
+   },
+   {
+    "org": "U.S. Marine Corps, Camp Lejeune",
+    "level": "unknown",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": 1961,
+    "end_year": 1961,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "in 1961 at Camp Lejeune, North Carolina"
+   },
+   {
+    "org": "U.S. Marine Corps, 3rd Division (Okinawa)",
+    "level": "unknown",
+    "role": "Coach",
+    "sport": "football",
+    "start_year": 1960,
+    "end_year": 1960,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Dau's coaching career began while he was serving in the Marine Corps in 1960 with the 3rd Division on Okinawa"
+   },
+   {
+    "org": "Lake Forest College",
+    "level": "NCAA D-III",
+    "role": "Player (offensive lineman)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 1957,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Dau was voted the Most Valuable Player of the 1957 College Conference of Illinois Championship team"
+   },
+   {
+    "org": "Lake Forest College",
+    "level": "NCAA D-III",
+    "role": "Handball Coach",
+    "sport": "handball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He also coaches the handball team at Lake Forest College"
+   },
+   {
+    "org": "Lake Forest College",
+    "level": "NCAA D-III",
+    "role": "Coach",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "has coached baseball, basketball, and track at the college"
+   },
+   {
+    "org": "Lake Forest College",
+    "level": "NCAA D-III",
+    "role": "Coach",
+    "sport": "basketball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "has coached baseball, basketball, and track at the college"
+   },
+   {
+    "org": "Lake Forest College",
+    "level": "NCAA D-III",
+    "role": "Coach",
+    "sport": "track and field",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "has coached baseball, basketball, and track at the college"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Mark Dodd",
+  "program_id": "ncaa-344",
+  "current_title": "Tight Ends / H-Backs Coach",
+  "bio_url": "https://goforesters.com/sports/football/roster/coaches/mark-dodd/1304",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Lake Forest College",
+    "level": "NCAA D-III",
+    "role": "Tight Ends / H-Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "The 2025 season was Mark Dodd's 11th at Lake Forest College and 17th in coaching"
+   },
+   {
+    "org": "Lake Forest College",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Dodd was the offensive line coach during his first stint at the College (2010-11)"
+   },
+   {
+    "org": "Hargrave Military Academy",
+    "level": "high school",
+    "role": "Head Coach (high school team)",
+    "sport": "football",
+    "start_year": 1999,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "before going 14-6 the next two years as Hargrave's head high school coach"
+   },
+   {
+    "org": "Hargrave Military Academy (post-graduate team)",
+    "level": "high school",
+    "role": "Offensive Line and Strength & Conditioning Coach",
+    "sport": "football",
+    "start_year": 1998,
+    "end_year": 1998,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Dodd served in the same capacity in 1998 with the post-graduate team at Hargrave Military Academy"
+   },
+   {
+    "org": "Maury High School",
+    "level": "high school",
+    "role": "Offensive Line and Strength & Conditioning Coach",
+    "sport": "football",
+    "start_year": 1997,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "the offensive line and strength & conditioning coach at Maury High School in Norfolk, Virginia, in 1997"
+   },
+   {
+    "org": "Hampton Roads Sharks",
+    "level": "pro/semi-pro",
+    "role": "Player",
+    "sport": "football",
+    "start_year": 1996,
+    "end_year": 1996,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "began his coaching career in 1996 while playing for the Hampton Road Sharks in the Mason-Dixon League"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jaron Eanes",
+  "program_id": "ncaa-344",
+  "current_title": "Defensive Line Coach",
+  "bio_url": "https://goforesters.com/sports/football/roster/coaches/jaron-eanes-10/1302",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Lake Forest College",
+  "stints": [
+   {
+    "org": "Lake Forest College",
+    "level": "NCAA D-III",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He began working directly with the team's defensive linemen in 2024 after two seasons with the linebackers"
+   },
+   {
+    "org": "Lake Forest College",
+    "level": "NCAA D-III",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jaron Eanes returned to his alma mater as part of the coaching staff in 2022"
+   },
+   {
+    "org": "Chicago Hope Academy",
+    "level": "high school",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Eanes spent the previous three seasons as the defensive coordinator at Chicago Hope Academy"
+   },
+   {
+    "org": "Whitney Young High School",
+    "level": "high school",
+    "role": "Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Eanes was also the defensive coordinator at Whitney Young High School in Chicago in 2018"
+   },
+   {
+    "org": "Lake Forest College",
+    "level": "NCAA D-III",
+    "role": "Player (defensive lineman)",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2009,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "A defensive lineman for the Forester football team from 2006-09"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Creedyn Foulger",
+  "program_id": "ncaa-344",
+  "current_title": "Offensive Line Coach",
+  "bio_url": "https://goforesters.com/sports/football/roster/coaches/creedyn-foulger/1379",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "United States Naval Academy",
+  "stints": [
+   {
+    "org": "Lake Forest College",
+    "level": "NCAA D-III",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "The 2026 season will be the first for Forester offensive line coach Creedyn Foulger"
+   },
+   {
+    "org": "U.S. Naval Academy",
+    "level": "NCAA D-I FBS",
+    "role": "Player (offensive tackle / special teams)",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2024,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "a four-year member of the Navy football program and appeared in 16 games at offensive tackle"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Quintrell Gary",
+  "program_id": "ncaa-344",
+  "current_title": "Defensive Backs Coach",
+  "bio_url": "https://goforesters.com/sports/football/roster/coaches/quintrell-gary/1382",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Dubuque",
+  "stints": [
+   {
+    "org": "Lake Forest College",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Quintrell Gary joined the Forester staff as a defensive backs coach in 2026."
+   },
+   {
+    "org": "St. Norbert College",
+    "level": "NCAA D-III",
+    "role": "Defensive Backs / Special Teams Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Gary came to Lake Forest after a season as defensive backs and special teams coach at St. Norbert College"
+   },
+   {
+    "org": "Be Great Athletics",
+    "level": "unknown",
+    "role": "Defensive Coordinator / Skill Trainer (co-founder)",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "serving as defensive coordinator and skill trainer for Be Great Athletics, an organization he co-founded in 2022"
+   },
+   {
+    "org": "University of Dubuque",
+    "level": "NCAA D-III",
+    "role": "Player (defense)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Gary played several different position on defense during his collegiate career"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Eric Rolfs",
+  "program_id": "ncaa-344",
+  "current_title": "Kickers / Punters Coach",
+  "bio_url": "https://goforesters.com/sports/football/roster/coaches/eric-rolfs/1380",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Lake Forest College",
+    "level": "NCAA D-III",
+    "role": "Kickers / Punters Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Kickers/Punters Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Brett Saunders",
+  "program_id": "ncaa-344",
+  "current_title": "Linebackers Coach",
+  "bio_url": "https://goforesters.com/sports/football/roster/coaches/brett-saunders/1381",
+  "exclude": false,
+  "bio_quality": "thin",
+  "alma_mater": "University of Alabama",
+  "stints": [
+   {
+    "org": "Lake Forest College",
+    "level": "NCAA D-III",
+    "role": "Linebackers Coach",
+    "sport": "football",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Brett Saunders joined the Forester football coaching staff in 2026 and works directly with the linebackers."
+   },
+   {
+    "org": "Libertyville High School",
+    "level": "high school",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Saunders was previously the defensive line coach at nearby Libertyville High School."
+   },
+   {
+    "org": "Lake Forest College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (men's lacrosse)",
+    "sport": "lacrosse",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "an assistant coach for the Lake Forest College men's lacrosse team"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tim Spencer",
+  "program_id": "ncaa-344",
+  "current_title": "Running Backs Coach",
+  "bio_url": "https://goforesters.com/sports/football/roster/coaches/tim-spencer/1305",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Ohio State University",
+  "stints": [
+   {
+    "org": "Lake Forest College",
+    "level": "NCAA D-III",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Forester coaching staff to work with the wide receivers in 2021 before switching to running backs in 2025"
+   },
+   {
+    "org": "Lake Forest College",
+    "level": "NCAA D-III",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "The team's wide receivers (2021-24) and running backs (2025) have scored 101 touchdowns"
+   },
+   {
+    "org": "Chicago Bears",
+    "level": "pro/semi-pro",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 2004,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Spencer served as the running backs coach with the Chicago Bears from 2004-12"
+   },
+   {
+    "org": "The Ohio State University",
+    "level": "NCAA D-I FBS",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": 1994,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Spencer was the running backs coach at Ohio State University, his alma mater, for 10 seasons"
+   },
+   {
+    "org": "San Diego Chargers",
+    "level": "pro/semi-pro",
+    "role": "Player (running back)",
+    "sport": "football",
+    "start_year": 1985,
+    "end_year": 1990,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "six seasons with the NFL's San Diego Chargers, for whom he rushed for 1,792 yards and 19 touchdowns from 1985-90"
+   },
+   {
+    "org": "Tampa Bay Buccaneers",
+    "level": "pro/semi-pro",
+    "role": "Running Backs Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Spencer spent his last five seasons at the NFL level with the Tampa Bay Buccaneers"
+   },
+   {
+    "org": "Chicago Blitz",
+    "level": "pro/semi-pro",
+    "role": "Player (running back)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "one with the Chicago Blitz and the other with the Arizona Wranglers"
+   },
+   {
+    "org": "Arizona Wranglers",
+    "level": "pro/semi-pro",
+    "role": "Player (running back)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "one with the Chicago Blitz and the other with the Arizona Wranglers"
+   },
+   {
+    "org": "The Ohio State University",
+    "level": "NCAA D-I FBS",
+    "role": "Player (running back)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Spencer ranks fourth in program history at Ohio State with 3,553 career rushing yards"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Dean Storkan",
+  "program_id": "ncaa-344",
+  "current_title": "Defensive Assistant Coach",
+  "bio_url": "https://goforesters.com/sports/football/roster/coaches/dean-storkan/1307",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": "Santa Clara University",
+  "stints": [
+   {
+    "org": "Lake Forest College",
+    "level": "NCAA D-III",
+    "role": "Defensive Assistant Coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Defensive assistant Dean Storkan spent his 15th season on the Lake Forest College coaching staff in 2025."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

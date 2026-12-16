@@ -1,0 +1,423 @@
+[
+ {
+  "name": "Mike Lichten",
+  "program_id": "ncaa-1255",
+  "current_title": "Head Coach (Defensive Coordinator)",
+  "bio_url": "https://athletics.une.edu/sports/football/roster/coaches/mike-lichten/1481",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of New Hampshire",
+  "stints": [
+   {
+    "org": "University of New England",
+    "level": "NCAA D-III",
+    "role": "Head Coach (Defensive Coordinator)",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Mike Lichten was tabbed as the head football coach of UNE's new program early in 2016"
+   },
+   {
+    "org": "Becker College",
+    "level": "NCAA D-III",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Becker College (2011-15) /"
+   },
+   {
+    "org": "Becker College",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach / Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Before taking charge, he served as assistant coach and defensive coordinator in 2010."
+   },
+   {
+    "org": "Northeastern University",
+    "level": "NCAA D-I",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2009,
+    "end_year": 2009,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "working as the Wide Receivers Coach (2009) and the Secondary Coach (2008)."
+   },
+   {
+    "org": "Northeastern University",
+    "level": "NCAA D-I",
+    "role": "Secondary Coach",
+    "sport": "football",
+    "start_year": 2008,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "working as the Wide Receivers Coach (2009) and the Secondary Coach (2008)."
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tim Viall",
+  "program_id": "ncaa-1255",
+  "current_title": "Assistant Head Coach (Offensive Coordinator / OL)",
+  "bio_url": "https://athletics.une.edu/sports/football/roster/coaches/tim-viall-23m/1482",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Endicott College",
+  "stints": [
+   {
+    "org": "University of New England",
+    "level": "NCAA D-III",
+    "role": "Assistant Head Coach (Offensive Coordinator / OL)",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Tim Viall was elevated to the position of Offensive Coordinator of the UNE football program in 2020"
+   },
+   {
+    "org": "University of New England",
+    "level": "NCAA D-III",
+    "role": "Quarterbacks Coach (interim OC final six games)",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "following one season working primarily with the Nor'easter quarterbacks. He also filled in as the OC"
+   },
+   {
+    "org": "Bowdoin College",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator (QBs / TEs)",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "after three seasons (2016-18) at Bowdoin College [NCAA III], where he served as offensive coordinator"
+   },
+   {
+    "org": "Massachusetts Institute of Technology",
+    "level": "NCAA D-III",
+    "role": "Offensive Coordinator",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he spent five years (2011-15) in the same post at Massachusetts Institute of Technology [NCAA III]"
+   },
+   {
+    "org": "Middleboro High School",
+    "level": "high school",
+    "role": "Coach / Defensive Coordinator",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Right out of college (2010), he was a coach and defensive coordinator at Middleboro High School (Mass.)."
+   },
+   {
+    "org": "Endicott College",
+    "level": "NCAA D-III",
+    "role": "Tight End",
+    "sport": "football",
+    "start_year": 2006,
+    "end_year": 2009,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Viall played four seasons (2006-09) of football at Endicott College [NCAA III]"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Alphonso Belnavis",
+  "program_id": "ncaa-1255",
+  "current_title": "Assistant Coach (Special Teams / DB)",
+  "bio_url": "https://athletics.une.edu/sports/football/roster/coaches/alphonso-belnavis/1488",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of New England",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (Special Teams / DB)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "3rd season (2026)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Trevor Therrien",
+  "program_id": "ncaa-1255",
+  "current_title": "Assistant Coach (TE / FB)",
+  "bio_url": "https://athletics.une.edu/sports/football/roster/coaches/trevor-therrien-21/1483",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": "University of New England",
+  "stints": [
+   {
+    "org": "University of New England",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (TE / FB)",
+    "sport": "football",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "6th season (2026)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Alex Morganti",
+  "program_id": "ncaa-1255",
+  "current_title": "Assistant Coach (DL)",
+  "bio_url": "https://athletics.une.edu/sports/football/roster/coaches/alex-morganti-22/1484",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": "University of New England",
+  "stints": [
+   {
+    "org": "University of New England",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (DL)",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "5th season (2026)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Adam Robinson",
+  "program_id": "ncaa-1255",
+  "current_title": "Assistant Coach (QB)",
+  "bio_url": "https://athletics.une.edu/sports/football/roster/coaches/adam-robinson/1485",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of New England",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (QB)",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "4th season (2026)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jack Mahoney",
+  "program_id": "ncaa-1255",
+  "current_title": "Assistant Coach (RB)",
+  "bio_url": "https://athletics.une.edu/sports/football/roster/coaches/jack-mahoney-22/1487",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": "University of New England",
+  "stints": [
+   {
+    "org": "University of New England",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (RB)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "3rd season (2026)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Dave Uimonen",
+  "program_id": "ncaa-1255",
+  "current_title": "Assistant Coach (OLB)",
+  "bio_url": "https://athletics.une.edu/sports/football/roster/coaches/dave-uimonen/1486",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of New England",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (OLB)",
+    "sport": "football",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "3rd season (2026)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Jerry Azzinaro",
+  "program_id": "ncaa-1255",
+  "current_title": "Assistant Coach (ILB)",
+  "bio_url": "https://athletics.une.edu/sports/football/roster/coaches/jerry-azzinaro/1489",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of New England",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (ILB)",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "2nd season (2026)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Tom Yario",
+  "program_id": "ncaa-1255",
+  "current_title": "Assistant Coach (OL Asst.)",
+  "bio_url": "https://athletics.une.edu/sports/football/roster/coaches/tom-yario/1492",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of New England",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (OL Asst.)",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "2nd season (2026)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Ty LeBlond",
+  "program_id": "ncaa-1255",
+  "current_title": "Offensive Graduate Assistant (WR)",
+  "bio_url": "https://athletics.une.edu/sports/football/roster/coaches/ty-leblond-25/1493",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": "University of New England",
+  "stints": [
+   {
+    "org": "University of New England",
+    "level": "NCAA D-III",
+    "role": "Offensive Graduate Assistant (WR)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Offensive Graduate Assistant (WR)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Colby MacDormand",
+  "program_id": "ncaa-1255",
+  "current_title": "Assistant Coach (ILB Asst.)",
+  "bio_url": "https://athletics.une.edu/sports/football/roster/coaches/colby-macdormand/1496",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of New England",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach (ILB Asst.)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach (ILB Asst.)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Dan Baillargeon",
+  "program_id": "ncaa-1255",
+  "current_title": "Volunteer Utility Offensive Coordinator (TE / RB Asst.)",
+  "bio_url": "https://athletics.une.edu/sports/football/roster/coaches/dan-baillargeon/1495",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of New England",
+    "level": "NCAA D-III",
+    "role": "Volunteer Utility Offensive Coordinator (TE / RB Asst.)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Volunteer Utility Offensive Coordinator (TE/RB Asst.)"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ },
+ {
+  "name": "Alex Rotsko",
+  "program_id": "ncaa-1255",
+  "current_title": "Assistant Coach",
+  "bio_url": "https://athletics.une.edu/sports/football/roster/coaches/alex-rotsko/1494",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "University of New England",
+    "level": "NCAA D-III",
+    "role": "Assistant Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Assistant Coach"
+   }
+  ],
+  "rebuilt_from": "data/tenures.json"
+ }
+]

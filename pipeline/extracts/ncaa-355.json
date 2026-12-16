@@ -1,0 +1,922 @@
+[
+ {
+  "name": "Jamey Chadwell",
+  "program_id": "ncaa-355",
+  "current_title": "Head Coach",
+  "bio_url": "https://libertyflames.com:443/staff-directory/jamey-chadwell/679",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Liberty University",
+    "level": "NCAA D-I FBS",
+    "role": "Head Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Chadwell became the 10"
+   }
+  ],
+  "notes": "Bundle header lists Liberty as NCAA Division III, but the bio describes Liberty as an FBS program in Conference USA; Liberty stints coded FBS. Hired December 4, 2022; first season 2023. Bio text is truncated; earlier career not present in scraped text."
+ },
+ {
+  "name": "Tony Washington",
+  "program_id": "ncaa-355",
+  "current_title": "Pass Game Coordinator/Wide Receivers Coach",
+  "bio_url": "https://libertyflames.com:443/staff-directory/tony-washington/684",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Liberty University",
+    "level": "NCAA D-I FBS",
+    "role": "Passing Game Coordinator and Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "during his first season on the Mountain at Passing Game Coordinator and Wide Receivers Coach in 2023"
+   },
+   {
+    "org": "West Virginia University",
+    "level": "NCAA D-I FBS",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "after spending the 2022 season on the sidelines in Morgantown, W.Va. with the Mountaineers of West Virginia"
+   },
+   {
+    "org": "Coastal Carolina University",
+    "level": "NCAA D-I FBS",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Washington helped Coastal Carolina post a combined 22-3 record during the 2020 and 2021 seasons"
+   }
+  ],
+  "notes": "Bundle header lists Liberty as NCAA Division III, but the bio describes Liberty as an FBS program in Conference USA; Liberty stints coded FBS. West Virginia and Coastal Carolina roles inferred from coaching receivers; bio truncated."
+ },
+ {
+  "name": "Malcolm Dixon",
+  "program_id": "ncaa-355",
+  "current_title": "Quarterbacks Coach",
+  "bio_url": "https://libertyflames.com:443/staff-directory/malcolm-dixon/699",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Liberty University",
+    "level": "NCAA D-I FBS",
+    "role": "Quarterbacks Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Quarterbacks Coach"
+   },
+   {
+    "org": "Liberty University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Quarterbacks Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "before being elevated to Assistant Quarterbacks Coach in 2025"
+   },
+   {
+    "org": "Liberty University",
+    "level": "NCAA D-I FBS",
+    "role": "Senior Offensive Quality Control",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Dixon served the program as a Senior Offensive Quality Control staff member during the 2023-24 seasons"
+   },
+   {
+    "org": "Coastal Carolina University",
+    "level": "NCAA D-I FBS",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "working as the Chanticleers’ tight ends coach (2020-21)"
+   },
+   {
+    "org": "Coastal Carolina University",
+    "level": "NCAA D-I FBS",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "wide receivers coach (2022)"
+   },
+   {
+    "org": "North Greenville University",
+    "level": "NCAA D-II",
+    "role": "Wide Receivers Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Prior to his year-stint at North Greenville in 2019"
+   },
+   {
+    "org": "Charleston Southern University",
+    "level": "NCAA D-I FCS",
+    "role": "Graduate Assistant (offense)",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he began as a graduate assistant working with the offense"
+   },
+   {
+    "org": "Charleston Southern University",
+    "level": "NCAA D-I FCS",
+    "role": "Tight Ends and Running Backs Coach",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "After two seasons, Dixon was promoted to coaching the tight ends and running backs"
+   }
+  ],
+  "notes": "Bundle header lists Liberty as NCAA Division III, but the bio describes Liberty as an FBS program in Conference USA; Liberty stints coded FBS. Says he played for Chadwell in college but school not named; no playing stint added. Charleston Southern stint split by arithmetic from 2014-18. Current QB coach start year not stated (end of Asst QB stint not stated). Bio truncated."
+ },
+ {
+  "name": "Cody Ladutko",
+  "program_id": "ncaa-355",
+  "current_title": "Tight Ends Coach",
+  "bio_url": "https://libertyflames.com:443/staff-directory/cody-ladutko/683",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Liberty University",
+    "level": "NCAA D-I FBS",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Cody Ladutko helped Liberty to unprecedented heights during his first season on the Mountain at Tight Ends Coach in 2023"
+   },
+   {
+    "org": "Coastal Carolina University",
+    "level": "NCAA D-I FBS",
+    "role": "Tight Ends Coach",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ladutko was promoted to tight ends coach in 2022"
+   },
+   {
+    "org": "Coastal Carolina University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Analyst",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "offensive analyst (2020-21)"
+   },
+   {
+    "org": "Coastal Carolina University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Graduate Assistant",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "offensive graduate assistant (2019-20)"
+   },
+   {
+    "org": "Coastal Carolina University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Quality Control",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "offensive quality control (2018-19)"
+   }
+  ],
+  "notes": "Bundle header lists Liberty as NCAA Division III, but the bio describes Liberty as an FBS program in Conference USA; Liberty stints coded FBS."
+ },
+ {
+  "name": "Darius Buck",
+  "program_id": "ncaa-355",
+  "current_title": "Assistant Cornerbacks Coach",
+  "bio_url": "https://libertyflames.com:443/staff-directory/darius-buck/897",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Liberty University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Cornerbacks Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Cornerbacks Coach"
+   }
+  ],
+  "notes": "Empty bio. Bundle header lists Liberty as NCAA Division III, but the bio describes Liberty as an FBS program in Conference USA; Liberty stints coded FBS."
+ },
+ {
+  "name": "LaDonte Harris",
+  "program_id": "ncaa-355",
+  "current_title": "Assistant Wide Receiver Coach",
+  "bio_url": "https://libertyflames.com:443/staff-directory/ladonte-harris/775",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Liberty University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Wide Receiver Coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Wide Receiver Coach"
+   }
+  ],
+  "notes": "Empty bio. Bundle header lists Liberty as NCAA Division III, but the bio describes Liberty as an FBS program in Conference USA; Liberty stints coded FBS."
+ },
+ {
+  "name": "Adam Hollifield",
+  "program_id": "ncaa-355",
+  "current_title": "Assistant Offensive Line Coach",
+  "bio_url": "https://libertyflames.com:443/staff-directory/adam-hollifield/839",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Alabama at Birmingham",
+  "stints": [
+   {
+    "org": "Liberty University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Joined the Flames Football Staff: February 2025"
+   },
+   {
+    "org": "Charleston Southern University",
+    "level": "NCAA D-I FCS",
+    "role": "Offensive Coordinator/Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Charleston Southern University Offensive Coordinator/Offensive Line Coach (2023-24)"
+   },
+   {
+    "org": "Albany State University",
+    "level": "NCAA D-II",
+    "role": "Offensive Coordinator/Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Albany State University Offensive Coordinator/Offensive Line Coach (2019-22)"
+   },
+   {
+    "org": "Albany State University",
+    "level": "NCAA D-II",
+    "role": "Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Offensive Line Coach (2017-18)"
+   },
+   {
+    "org": "Texas State University",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Graduate Assistant, Offensive Line",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Offensive Graduate Assistant, Offensive Line (2016)"
+   },
+   {
+    "org": "Texas State University",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Graduate Assistant, Linebackers",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive Graduate Assistant, Linebackers (2015)"
+   },
+   {
+    "org": "Birmingham-Southern College",
+    "level": "NCAA D-III",
+    "role": "Recruiting Coordinator/Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Birmingham-Southern College Recruiting Coordinator/Offensive Line Coach (2012-2014)"
+   },
+   {
+    "org": "University of Alabama at Birmingham",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Graduate Assistant, Defensive Line",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive Graduate Assistant, Defensive Line (2011)"
+   },
+   {
+    "org": "University of Alabama at Birmingham",
+    "level": "NCAA D-I FBS",
+    "role": "Strength and Conditioning Graduate Assistant",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Strength and Conditioning Graduate Assistant (2010)"
+   },
+   {
+    "org": "University of Alabama at Birmingham",
+    "level": "NCAA D-I FBS",
+    "role": "Offensive Line (player)",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2009,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "University of Alabama at Birmingham, Offensive Line (2005-09)"
+   }
+  ],
+  "notes": "Bundle header lists Liberty as NCAA Division III, but the bio describes Liberty as an FBS program in Conference USA; Liberty stints coded FBS. Master's from Texas State (2017)."
+ },
+ {
+  "name": "Chad Scott",
+  "program_id": "ncaa-355",
+  "current_title": "Director of Athletic Performance for Football",
+  "bio_url": "https://libertyflames.com:443/staff-directory/chad-scott/687",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Liberty University",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Athletic Performance for Football",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Start Date: 01/01/2023"
+   },
+   {
+    "org": "Coastal Carolina University",
+    "level": "NCAA D-I FBS",
+    "role": "Strength and Conditioning (football)",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Scott came to Coastal Carolina in February 2019"
+   },
+   {
+    "org": "Charleston Southern University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant AD for Student-Athlete Development / Head Strength and Conditioning Coach",
+    "sport": "multiple sports",
+    "start_year": 2013,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "after six years at Charleston Southern as the assistant athletic director for student-athlete development and the head strength"
+   },
+   {
+    "org": "Eastern Kentucky University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Strength and Conditioning Coach",
+    "sport": "multiple sports",
+    "start_year": 2008,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Scott spent five years at Eastern Kentucky University as the assistant strength and conditioning coach"
+   },
+   {
+    "org": "Eastern Kentucky University",
+    "level": "NCAA D-I FCS",
+    "role": "Graduate Assistant (strength and conditioning)",
+    "sport": "multiple sports",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "following his time as a graduate assistant at EKU"
+   }
+  ],
+  "notes": "Bundle header lists Liberty as NCAA Division III, but the bio describes Liberty as an FBS program in Conference USA; Liberty stints coded FBS. Charleston Southern and EKU years derived by arithmetic from February 2019 arrival; Coastal end year assumed from Liberty start 2023. Bio text appears outdated (written at Coastal)."
+ },
+ {
+  "name": "Chris Terry",
+  "program_id": "ncaa-355",
+  "current_title": "Assistant Athletic Performance Coach (Football)",
+  "bio_url": "https://libertyflames.com:443/staff-directory/chris-terry/626",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Texas at Austin",
+  "stints": [
+   {
+    "org": "Liberty University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Athletic Performance Coach (Football)",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Joined the Flames Football Staff: January 1, 2022"
+   },
+   {
+    "org": "Rice University",
+    "level": "NCAA D-I FBS",
+    "role": "Strength & Conditioning Assistant Coach",
+    "sport": "football; women's swimming",
+    "start_year": 2020,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Strength & Conditioning assistant coach for Rice football and women’s swim (2020-22)"
+   },
+   {
+    "org": "University of Texas at Austin",
+    "level": "NCAA D-I FBS",
+    "role": "Strength & Conditioning Intern / Assistant Strength & Conditioning Coach",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Strength & Conditioning Intern – Texas Longhorn Football, promoted to full time Assistant Strength & Conditioning Coach (2019)"
+   },
+   {
+    "org": "Midlothian-Heritage High School",
+    "level": "high school",
+    "role": "Director of Athletic Performance",
+    "sport": "multiple sports",
+    "start_year": 2015,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Director of Athletic Performance – Midlothian-Heritage High School & Walnut Grove Middle School (2015-18)"
+   },
+   {
+    "org": "University of Texas at Austin",
+    "level": "NCAA D-I FBS",
+    "role": "Undergrad Intern – Olympic Sport Strength & Conditioning",
+    "sport": "olympic sports",
+    "start_year": 2014,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Undergrad Intern – Olympic Sport Strength & Conditioning coach at The University of Texas (2014-15)"
+   },
+   {
+    "org": "University of Texas at Austin",
+    "level": "NCAA D-I FBS",
+    "role": "Player (walk-on, special teams)",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2014,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Played four years of football for the Longhorns (2011-14)"
+   }
+  ],
+  "notes": "Bundle header lists Liberty as NCAA Division III, but the bio describes Liberty as an FBS program in Conference USA; Liberty stints coded FBS. Also Walnut Grove Middle School (2015-18). Pursuing master's at Liberty."
+ },
+ {
+  "name": "Brad Queen",
+  "program_id": "ncaa-355",
+  "current_title": "Associate AD/Chief of Staff",
+  "bio_url": "https://libertyflames.com:443/staff-directory/brad-queen/709",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Kentucky Christian University",
+  "stints": [
+   {
+    "org": "Liberty University",
+    "level": "NCAA D-I FBS",
+    "role": "Associate AD/Chief of Staff",
+    "sport": "football",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Joined the Flames Football Staff: January 2023"
+   },
+   {
+    "org": "Coastal Carolina University",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Operations and Leadership",
+    "sport": "football",
+    "start_year": 2020,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Director of Operations and Leadership (2020-22)"
+   },
+   {
+    "org": "Coastal Carolina University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Director of Football Operations",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Director of Football Operations (2019)"
+   },
+   {
+    "org": "University of North Carolina at Charlotte",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Tackles Coach",
+    "sport": "football",
+    "start_year": 2018,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive Tackles Coach (2018)"
+   },
+   {
+    "org": "University of North Carolina at Charlotte",
+    "level": "NCAA D-I FBS",
+    "role": "Defensive Analyst",
+    "sport": "football",
+    "start_year": 2017,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive Analyst (2017)"
+   },
+   {
+    "org": "University of North Carolina at Charlotte",
+    "level": "NCAA D-I FBS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Graduate Assistant (2016-17)"
+   },
+   {
+    "org": "Eastern Kentucky University",
+    "level": "NCAA D-I FCS",
+    "role": "Director of Player Development/Video Coordinator/Operations",
+    "sport": "football",
+    "start_year": 2015,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Director of Player Development/Video Coordinator/Operations (2015-16)"
+   },
+   {
+    "org": "Eastern Kentucky University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Offensive Line Coach",
+    "sport": "football",
+    "start_year": 2014,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Offensive Line Coach (2014)"
+   },
+   {
+    "org": "Eastern Kentucky University",
+    "level": "NCAA D-I FCS",
+    "role": "Graduate Assistant",
+    "sport": "football",
+    "start_year": 2012,
+    "end_year": 2013,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Graduate Assistant (2012-13)"
+   },
+   {
+    "org": "Kentucky Christian University",
+    "level": "unknown",
+    "role": "Defensive Line Coach",
+    "sport": "football",
+    "start_year": 2011,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Defensive Line Coach (2011-12)"
+   },
+   {
+    "org": "Kentucky Christian University",
+    "level": "unknown",
+    "role": "Student Assistant",
+    "sport": "football",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Student Assistant (2010)"
+   },
+   {
+    "org": "Kentucky Christian University",
+    "level": "unknown",
+    "role": "Defensive Line (player)",
+    "sport": "football",
+    "start_year": 2007,
+    "end_year": 2009,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Kentucky Christian, DL (2007-09)"
+   },
+   {
+    "org": "Morehead State University",
+    "level": "NCAA D-I FCS",
+    "role": "Defensive Line (player)",
+    "sport": "football",
+    "start_year": 2005,
+    "end_year": 2006,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Morehead State, DL (2005-06)"
+   }
+  ],
+  "notes": "Bundle header lists Liberty as NCAA Division III, but the bio describes Liberty as an FBS program in Conference USA; Liberty stints coded FBS. Master's from Eastern Kentucky (2014)."
+ },
+ {
+  "name": "Peyton Denham",
+  "program_id": "ncaa-355",
+  "current_title": "Assistant to Head Coach/Business Manager",
+  "bio_url": "https://libertyflames.com:443/staff-directory/peyton-denham/125",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Liberty University",
+  "stints": [
+   {
+    "org": "Liberty University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant to Head Coach/Business Manager",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Start Date: 07/01/2019"
+   },
+   {
+    "org": "Liberty University",
+    "level": "unknown",
+    "role": "Football Recruiting Student Assistant",
+    "sport": "football",
+    "start_year": 2016,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Liberty Football Recruiting Student Assistant – Spring 2016 - May 2019"
+   },
+   {
+    "org": "Lynchburg Hillcats",
+    "level": "pro/semi-pro",
+    "role": "Game Day Operations Intern",
+    "sport": "baseball",
+    "start_year": 2016,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Game Day Operations Intern for Lynchburg Hillcats – Summer 2016"
+   }
+  ],
+  "notes": "Bio also refers to her as Peyton Ferguson. Liberty Flames Club intern (Spring 2016) is athletics fundraising, omitted. Liberty level 2016-19 unknown (FBS transition 2018). Bundle header lists Liberty as NCAA Division III, but the bio describes Liberty as an FBS program in Conference USA; Liberty stints coded FBS."
+ },
+ {
+  "name": "Nate Hope",
+  "program_id": "ncaa-355",
+  "current_title": "Associate General Manager/ Director of Recruiting Communications & Strategy",
+  "bio_url": "https://libertyflames.com:443/staff-directory/nate-hope/729",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Liberty University",
+    "level": "NCAA D-I FBS",
+    "role": "Associate General Manager/ Director of Recruiting Communications & Strategy",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Associate General Manager/ Director of Recruiting Communications & Strategy"
+   }
+  ],
+  "notes": "Empty bio. Bundle header lists Liberty as NCAA Division III, but the bio describes Liberty as an FBS program in Conference USA; Liberty stints coded FBS."
+ },
+ {
+  "name": "Jordan Donald",
+  "program_id": "ncaa-355",
+  "current_title": "Director of Player Relations & Portal Recruiting",
+  "bio_url": "https://libertyflames.com:443/staff-directory/jordan-donald/763",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Liberty University",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Player Relations & Portal Recruiting",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Director of Player Relations & Portal Recruiting"
+   }
+  ],
+  "notes": "Empty bio. Bundle header lists Liberty as NCAA Division III, but the bio describes Liberty as an FBS program in Conference USA; Liberty stints coded FBS."
+ },
+ {
+  "name": "Jane DeGuire",
+  "program_id": "ncaa-355",
+  "current_title": "Transition Coordinator",
+  "bio_url": "https://libertyflames.com:443/staff-directory/jane-deguire/915",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Liberty University",
+    "level": "NCAA D-I FBS",
+    "role": "Transition Coordinator",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Transition Coordinator"
+   }
+  ],
+  "notes": "Empty bio. Bundle header lists Liberty as NCAA Division III, but the bio describes Liberty as an FBS program in Conference USA; Liberty stints coded FBS."
+ },
+ {
+  "name": "Kyle Robison",
+  "program_id": "ncaa-355",
+  "current_title": "Director of Football Video and Technology",
+  "bio_url": "https://libertyflames.com:443/staff-directory/kyle-robison/628",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Arkansas",
+  "stints": [
+   {
+    "org": "Liberty University",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Football Video and Technology",
+    "sport": "football",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Joined the Flames Football Staff: January 2022"
+   },
+   {
+    "org": "University of Arkansas",
+    "level": "NCAA D-I FBS",
+    "role": "Football Video Student Assistant",
+    "sport": "football",
+    "start_year": 2019,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Football Video Student Assistant – University of Arkansas (2019–22)"
+   }
+  ],
+  "notes": "Bundle header lists Liberty as NCAA Division III, but the bio describes Liberty as an FBS program in Conference USA; Liberty stints coded FBS."
+ },
+ {
+  "name": "Elias Levanway",
+  "program_id": "ncaa-355",
+  "current_title": "Senior Associate Athletic Trainer (Football)",
+  "bio_url": "https://libertyflames.com:443/staff-directory/elias-levanway/743",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Liberty University",
+    "level": "NCAA D-I FBS",
+    "role": "Senior Associate Athletic Trainer (Football)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Senior Associate Athletic Trainer (Football)"
+   }
+  ],
+  "notes": "Empty bio. Bundle header lists Liberty as NCAA Division III, but the bio describes Liberty as an FBS program in Conference USA; Liberty stints coded FBS."
+ },
+ {
+  "name": "Joe Nash",
+  "program_id": "ncaa-355",
+  "current_title": "Associate Athletic Trainer (Football)",
+  "bio_url": "https://libertyflames.com:443/staff-directory/joe-nash/772",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Liberty University",
+    "level": "NCAA D-I FBS",
+    "role": "Associate Athletic Trainer (Football)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Associate Athletic Trainer (Football)"
+   }
+  ],
+  "notes": "Empty bio. Bundle header lists Liberty as NCAA Division III, but the bio describes Liberty as an FBS program in Conference USA; Liberty stints coded FBS."
+ },
+ {
+  "name": "Salisa Hauber",
+  "program_id": "ncaa-355",
+  "current_title": "Assistant Athletic Trainer (Football)",
+  "bio_url": "https://libertyflames.com:443/staff-directory/salisa-hauber/871",
+  "exclude": false,
+  "bio_quality": "none",
+  "alma_mater": null,
+  "stints": [
+   {
+    "org": "Liberty University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Athletic Trainer (Football)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Athletic Trainer (Football)"
+   }
+  ],
+  "notes": "Empty bio. Bundle header lists Liberty as NCAA Division III, but the bio describes Liberty as an FBS program in Conference USA; Liberty stints coded FBS."
+ }
+]
