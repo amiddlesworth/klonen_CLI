@@ -12925,32 +12925,6 @@
   ]
  },
  {
-  "personId": "p-drew-watson",
-  "personName": "Drew Watson",
-  "orgId": "ncaa-1320",
-  "programId": "ncaa-1320",
-  "listedName": "Drew Watson",
-  "nameMatch": "exact",
-  "startYear": 2011,
-  "endYear": 2011,
-  "titles": [
-   "Defensive Coordinator"
-  ],
-  "basis": "dates_for_undated_stint",
-  "flag": "from_season_staff_page",
-  "sources": [
-   {
-    "type": "season_staff_page",
-    "url": "https://gobluehose.com/sports/football/coaches/2011",
-    "year": 2011,
-    "season": 2011,
-    "name": "Drew Watson",
-    "title": "Defensive Coordinator"
-   }
-  ],
-  "datingSkipped": "overlaps_stint_elsewhere"
- },
- {
   "personId": "p-dennis-the-legend-swygert",
   "personName": "Dennis \"The Legend\" Swygert",
   "orgId": "ncaa-1257",
@@ -13868,40 +13842,6 @@
    }
   ],
   "datingSkipped": "end_not_bounded"
- },
- {
-  "personId": "p-josh-lamberson",
-  "personName": "Josh Lamberson",
-  "orgId": "ncaa-1156",
-  "programId": "ncaa-1156",
-  "listedName": "Josh Lamberson",
-  "nameMatch": "exact",
-  "startYear": 2015,
-  "endYear": 2016,
-  "titles": [
-   "Head Football Coach/Offensive Coordinator",
-   "Head Football Coach/QB's"
-  ],
-  "basis": "no_bio_stint_at_employer",
-  "flag": "from_season_staff_page",
-  "sources": [
-   {
-    "type": "season_staff_page",
-    "url": "https://lopers.com/sports/football/coaches/2015-16",
-    "year": 2015,
-    "season": 2015,
-    "name": "Josh Lamberson",
-    "title": "Head Football Coach/Offensive Coordinator"
-   },
-   {
-    "type": "season_staff_page",
-    "url": "https://lopers.com/sports/football/coaches/2016-17",
-    "year": 2016,
-    "season": 2016,
-    "name": "Josh Lamberson",
-    "title": "Head Football Coach/QB's"
-   }
-  ]
  },
  {
   "personId": "p-vince-mayle",
@@ -14895,56 +14835,6 @@
   ]
  },
  {
-  "personId": "p-brad-smiley",
-  "personName": "Brad Smiley",
-  "orgId": "ncaa-508",
-  "programId": "ncaa-508",
-  "listedName": "Brad Smiley",
-  "nameMatch": "exact",
-  "startYear": 2018,
-  "endYear": 2021,
-  "titles": [
-   "Offensive Coordinator / Running Backs",
-   "Offensive Coordinator / Tight Ends"
-  ],
-  "basis": "no_bio_stint_at_employer",
-  "flag": "from_season_staff_page",
-  "sources": [
-   {
-    "type": "season_staff_page",
-    "url": "https://nsudemons.com/sports/football/coaches/2018",
-    "year": 2018,
-    "season": 2018,
-    "name": "Brad Smiley",
-    "title": "Offensive Coordinator / Running Backs"
-   },
-   {
-    "type": "season_staff_page",
-    "url": "https://nsudemons.com/sports/football/coaches/2019",
-    "year": 2019,
-    "season": 2019,
-    "name": "Brad Smiley",
-    "title": "Offensive Coordinator / Tight Ends"
-   },
-   {
-    "type": "season_staff_page",
-    "url": "https://nsudemons.com/sports/football/coaches/2020",
-    "year": 2020,
-    "season": 2020,
-    "name": "Brad Smiley",
-    "title": "Offensive Coordinator / Tight Ends"
-   },
-   {
-    "type": "season_staff_page",
-    "url": "https://nsudemons.com/sports/football/coaches/2021",
-    "year": 2021,
-    "season": 2021,
-    "name": "Brad Smiley",
-    "title": "Offensive Coordinator / Tight Ends"
-   }
-  ]
- },
- {
   "personId": "p-craig-smith",
   "personName": "Craig Smith",
   "orgId": "ncaa-305",
@@ -15359,6 +15249,63 @@
  {
   "personId": "p-todd-whitten",
   "personName": "Todd Whitten",
+  "orgId": "ncaa-1395",
+  "programId": "ncaa-1395",
+  "listedName": "Todd Whitten",
+  "nameMatch": "exact",
+  "startYear": 2010,
+  "endYear": 2014,
+  "titles": [
+   "Head Coach Todd Whitten"
+  ],
+  "basis": "extends_known_stint",
+  "flag": "from_season_staff_page",
+  "sources": [
+   {
+    "type": "season_staff_page",
+    "url": "https://tarletonsports.com/sports/football/roster/2010",
+    "year": 2010,
+    "season": 2010,
+    "name": "Todd Whitten",
+    "title": "Head Coach Todd Whitten"
+   },
+   {
+    "type": "season_staff_page",
+    "url": "https://tarletonsports.com/sports/football/roster/2011",
+    "year": 2011,
+    "season": 2011,
+    "name": "Todd Whitten",
+    "title": "Head Coach Todd Whitten"
+   },
+   {
+    "type": "season_staff_page",
+    "url": "https://tarletonsports.com/sports/football/roster/2012",
+    "year": 2012,
+    "season": 2012,
+    "name": "Todd Whitten",
+    "title": "Head Coach Todd Whitten"
+   },
+   {
+    "type": "season_staff_page",
+    "url": "https://tarletonsports.com/sports/football/roster/2013",
+    "year": 2013,
+    "season": 2013,
+    "name": "Todd Whitten",
+    "title": "Head Coach Todd Whitten"
+   },
+   {
+    "type": "season_staff_page",
+    "url": "https://tarletonsports.com/sports/football/roster/2014",
+    "year": 2014,
+    "season": 2014,
+    "name": "Todd Whitten",
+    "title": "Head Coach Todd Whitten"
+   }
+  ]
+ },
+ {
+  "personId": "p-todd-whitten",
+  "personName": "Todd Whitten",
   "orgId": "ncaa-346",
   "programId": "ncaa-346",
   "listedName": "Todd Whitten",
@@ -15388,141 +15335,6 @@
     "title": "Assistant Coach/Offensive Coordinator"
    }
   ]
- },
- {
-  "personId": "p-tyrone-nix",
-  "personName": "Tyrone Nix",
-  "orgId": "ncaa-706",
-  "programId": "ncaa-706",
-  "listedName": "Tyrone Nix",
-  "nameMatch": "exact",
-  "startYear": 2020,
-  "endYear": 2020,
-  "titles": [
-   "Defensive Coordinator/Linebackers"
-  ],
-  "basis": "no_bio_stint_at_employer",
-  "flag": "from_season_staff_page",
-  "sources": [
-   {
-    "type": "season_staff_page",
-    "url": "https://goutsa.com/sports/football/roster/season/2020",
-    "year": 2020,
-    "season": 2020,
-    "name": "Tyrone Nix",
-    "title": "Defensive Coordinator/Linebackers"
-   }
-  ]
- },
- {
-  "personId": "p-michael-walton",
-  "personName": "Michael Walton",
-  "orgId": "ncaa-206",
-  "programId": "ncaa-206",
-  "listedName": "Michael Walton",
-  "nameMatch": "exact",
-  "startYear": 2018,
-  "endYear": 2018,
-  "titles": [
-   "Assistant Head Coach / Defensive Coordinator / Defensive Backs"
-  ],
-  "basis": "no_bio_stint_at_employer",
-  "flag": "from_season_staff_page",
-  "sources": [
-   {
-    "type": "season_staff_page",
-    "url": "https://goeasternathletics.com/sports/football/coaches/2018",
-    "year": 2018,
-    "season": 2018,
-    "name": "Michael Walton",
-    "title": "Assistant Head Coach / Defensive Coordinator / Defensive Backs"
-   }
-  ]
- },
- {
-  "personId": "p-michael-walton",
-  "personName": "Michael Walton",
-  "orgId": "ncaa-9013",
-  "programId": "ncaa-9013",
-  "listedName": "Mike Walton",
-  "nameMatch": "nickname",
-  "startYear": 2017,
-  "endYear": 2017,
-  "titles": [
-   "Defensive Coordinator"
-  ],
-  "basis": "no_bio_stint_at_employer",
-  "flag": "from_season_staff_page",
-  "sources": [
-   {
-    "type": "season_staff_page",
-    "url": "https://gogriffons.com/sports/football/coaches/2017",
-    "year": 2017,
-    "season": 2017,
-    "name": "Mike Walton",
-    "title": "Defensive Coordinator"
-   }
-  ]
- },
- {
-  "personId": "p-tate-whitten",
-  "personName": "Tate Whitten",
-  "orgId": "ncaa-1395",
-  "programId": "ncaa-1395",
-  "listedName": "Tate Whitten",
-  "nameMatch": "exact",
-  "startYear": 2018,
-  "endYear": 2018,
-  "titles": [
-   "Athletic Assistant Coach"
-  ],
-  "basis": "dates_for_undated_stint",
-  "flag": "from_season_staff_page",
-  "sources": [
-   {
-    "type": "season_staff_page",
-    "url": "https://tarletonsports.com/sports/football/roster/2018",
-    "year": 2018,
-    "season": 2018,
-    "name": "Tate Whitten",
-    "title": "Athletic Assistant Coach"
-   }
-  ],
-  "datingSkipped": "more_than_one_run"
- },
- {
-  "personId": "p-tate-whitten",
-  "personName": "Tate Whitten",
-  "orgId": "ncaa-1395",
-  "programId": "ncaa-1395",
-  "listedName": "Tate Whitten",
-  "nameMatch": "exact",
-  "startYear": 2023,
-  "endYear": 2024,
-  "titles": [
-   "Assistant Football Coach"
-  ],
-  "basis": "dates_for_undated_stint",
-  "flag": "from_season_staff_page",
-  "sources": [
-   {
-    "type": "season_staff_page",
-    "url": "https://tarletonsports.com/sports/football/coaches/2023",
-    "year": 2023,
-    "season": 2023,
-    "name": "Tate Whitten",
-    "title": "Assistant Football Coach"
-   },
-   {
-    "type": "season_staff_page",
-    "url": "https://tarletonsports.com/sports/football/coaches/2024",
-    "year": 2024,
-    "season": 2024,
-    "name": "Tate Whitten",
-    "title": "Assistant Football Coach"
-   }
-  ],
-  "datingSkipped": "more_than_one_run"
  },
  {
   "personId": "p-will-fiacchi",
@@ -17916,55 +17728,6 @@
   ]
  },
  {
-  "personId": "p-erik-raeburn",
-  "personName": "Erik Raeburn",
-  "orgId": "ncaa-246",
-  "programId": "ncaa-246",
-  "listedName": "Erik Raeburn",
-  "nameMatch": "exact",
-  "startYear": 2022,
-  "endYear": 2025,
-  "titles": [
-   "Head Football Coach"
-  ],
-  "basis": "extends_known_stint",
-  "flag": "from_season_staff_page",
-  "sources": [
-   {
-    "type": "season_staff_page",
-    "url": "https://gannonsports.com/sports/football/coaches/2022",
-    "year": 2022,
-    "season": 2022,
-    "name": "Erik Raeburn",
-    "title": "Head Football Coach"
-   },
-   {
-    "type": "season_staff_page",
-    "url": "https://gannonsports.com/sports/football/coaches/2023",
-    "year": 2023,
-    "season": 2023,
-    "name": "Erik Raeburn",
-    "title": "Head Football Coach"
-   },
-   {
-    "type": "season_staff_page",
-    "url": "https://gannonsports.com/sports/football/coaches/2024",
-    "year": 2024,
-    "season": 2024,
-    "name": "Erik Raeburn",
-    "title": "Head Football Coach"
-   },
-   {
-    "type": "season_staff_page",
-    "url": "https://gannonsports.com/sports/football/coaches/2025",
-    "year": 2025,
-    "season": 2025,
-    "name": "Erik Raeburn",
-    "title": "Head Football Coach"
-   }
-  ]
- },
- {
   "personId": "p-pat-anderson",
   "personName": "Pat Anderson",
   "orgId": "ncaa-1451",
@@ -18126,7 +17889,7 @@
   "listedName": "Rashaan Jordan",
   "nameMatch": "exact",
   "startYear": 2010,
-  "endYear": 2011,
+  "endYear": 2010,
   "titles": [
    "Defensive Coordinator/ Defensive Backs/ Pro Liaison"
   ],
@@ -18138,14 +17901,6 @@
     "url": "https://wingatebulldogs.com/sports/football/coaches/2010",
     "year": 2010,
     "season": 2010,
-    "name": "Rashaan Jordan",
-    "title": "Defensive Coordinator/ Defensive Backs/ Pro Liaison"
-   },
-   {
-    "type": "season_staff_page",
-    "url": "https://wingatebulldogs.com/sports/football/coaches/2011",
-    "year": 2011,
-    "season": 2011,
     "name": "Rashaan Jordan",
     "title": "Defensive Coordinator/ Defensive Backs/ Pro Liaison"
    }
@@ -20563,31 +20318,6 @@
     "season": 2019,
     "name": "Alex Gray",
     "title": "Assistant Coach/OLB"
-   }
-  ]
- },
- {
-  "personId": "p-walt-wells",
-  "personName": "Walt Wells",
-  "orgId": "ncaa-202",
-  "programId": "ncaa-202",
-  "listedName": "Walt Wells",
-  "nameMatch": "exact",
-  "startYear": 2015,
-  "endYear": 2015,
-  "titles": [
-   "Assistant Head Coach/Offensive Line Coach"
-  ],
-  "basis": "extends_known_stint",
-  "flag": "from_season_staff_page",
-  "sources": [
-   {
-    "type": "season_staff_page",
-    "url": "https://ekusports.com/sports/football/coaches/2015",
-    "year": 2015,
-    "season": 2015,
-    "name": "Walt Wells",
-    "title": "Assistant Head Coach/Offensive Line Coach"
    }
   ]
  },
@@ -28411,145 +28141,6 @@
   "datingSkipped": "no_fitting_season"
  },
  {
-  "personId": "p-jed-stugart",
-  "personName": "Jed Stugart",
-  "orgId": "ncaa-30128",
-  "programId": "ncaa-30128",
-  "listedName": "Jed Stugart",
-  "nameMatch": "exact",
-  "startYear": 2010,
-  "endYear": 2016,
-  "titles": [
-   "Head Coach"
-  ],
-  "basis": "no_bio_stint_at_employer",
-  "flag": "from_season_staff_page",
-  "sources": [
-   {
-    "type": "season_staff_page",
-    "url": "https://usfcougars.com/sports/football/coaches/2010",
-    "year": 2010,
-    "season": 2010,
-    "name": "Jed Stugart",
-    "title": "Head Coach"
-   },
-   {
-    "type": "season_staff_page",
-    "url": "https://usfcougars.com/sports/football/coaches/2011",
-    "year": 2011,
-    "season": 2011,
-    "name": "Jed Stugart",
-    "title": "Head Coach"
-   },
-   {
-    "type": "season_staff_page",
-    "url": "https://usfcougars.com/sports/football/coaches/2012",
-    "year": 2012,
-    "season": 2012,
-    "name": "Jed Stugart",
-    "title": "Head Coach"
-   },
-   {
-    "type": "season_staff_page",
-    "url": "https://usfcougars.com/sports/football/coaches/2013",
-    "year": 2013,
-    "season": 2013,
-    "name": "Jed Stugart",
-    "title": "Head Coach"
-   },
-   {
-    "type": "season_staff_page",
-    "url": "https://usfcougars.com/sports/football/coaches/2014",
-    "year": 2014,
-    "season": 2014,
-    "name": "Jed Stugart",
-    "title": "Head Coach"
-   },
-   {
-    "type": "season_staff_page",
-    "url": "https://usfcougars.com/sports/football/coaches/2015",
-    "year": 2015,
-    "season": 2015,
-    "name": "Jed Stugart",
-    "title": "Head Coach"
-   },
-   {
-    "type": "season_staff_page",
-    "url": "https://usfcougars.com/sports/football/coaches/2016",
-    "year": 2016,
-    "season": 2016,
-    "name": "Jed Stugart",
-    "title": "Head Coach"
-   }
-  ]
- },
- {
-  "personId": "p-eric-inama",
-  "personName": "Eric Inama",
-  "orgId": "ncaa-30128",
-  "programId": "ncaa-30128",
-  "listedName": "Eric Inama",
-  "nameMatch": "exact",
-  "startYear": 2014,
-  "endYear": 2016,
-  "titles": [
-   "Defensive Backs/Special Teams Coordinator"
-  ],
-  "basis": "no_bio_stint_at_employer",
-  "flag": "from_season_staff_page",
-  "sources": [
-   {
-    "type": "season_staff_page",
-    "url": "https://usfcougars.com/sports/football/coaches/2014",
-    "year": 2014,
-    "season": 2014,
-    "name": "Eric Inama",
-    "title": "Defensive Backs/Special Teams Coordinator"
-   },
-   {
-    "type": "season_staff_page",
-    "url": "https://usfcougars.com/sports/football/coaches/2015",
-    "year": 2015,
-    "season": 2015,
-    "name": "Eric Inama",
-    "title": "Defensive Backs/Special Teams Coordinator"
-   },
-   {
-    "type": "season_staff_page",
-    "url": "https://usfcougars.com/sports/football/coaches/2016",
-    "year": 2016,
-    "season": 2016,
-    "name": "Eric Inama",
-    "title": "Defensive Backs/Special Teams Coordinator"
-   }
-  ]
- },
- {
-  "personId": "p-jarrett-grabbe",
-  "personName": "Jarrett Grabbe",
-  "orgId": "ncaa-30128",
-  "programId": "ncaa-30128",
-  "listedName": "Jarrett Grabbe",
-  "nameMatch": "exact",
-  "startYear": 2016,
-  "endYear": 2016,
-  "titles": [
-   "Defensive Line Coach"
-  ],
-  "basis": "no_bio_stint_at_employer",
-  "flag": "from_season_staff_page",
-  "sources": [
-   {
-    "type": "season_staff_page",
-    "url": "https://usfcougars.com/sports/football/coaches/2016",
-    "year": 2016,
-    "season": 2016,
-    "name": "Jarrett Grabbe",
-    "title": "Defensive Line Coach"
-   }
-  ]
- },
- {
   "personId": "p-lane-lawson",
   "personName": "Lane Lawson",
   "orgId": "ncaa-8736",
@@ -28872,82 +28463,6 @@
     "title": "Offensive Analyst"
    }
   ]
- },
- {
-  "personId": "p-charlie-flohr",
-  "personName": "Charlie Flohr",
-  "orgId": "ncaa-507",
-  "programId": "ncaa-507",
-  "listedName": "Charlie Flohr",
-  "nameMatch": "exact",
-  "startYear": 2013,
-  "endYear": 2019,
-  "titles": [
-   "Assistant Coach- Offensive Coordinator",
-   "Assistant Head Coach - Co-Offensive Coordinator",
-   "Assistant Head Coach - Co-Offensive Coord./Quarterbacks"
-  ],
-  "basis": "dates_for_undated_stint",
-  "flag": "from_season_staff_page",
-  "sources": [
-   {
-    "type": "season_staff_page",
-    "url": "https://bearcatsports.com/sports/football/coaches/2013",
-    "year": 2013,
-    "season": 2013,
-    "name": "Charlie Flohr",
-    "title": "Assistant Coach- Offensive Coordinator"
-   },
-   {
-    "type": "season_staff_page",
-    "url": "https://bearcatsports.com/sports/football/coaches/2014",
-    "year": 2014,
-    "season": 2014,
-    "name": "Charlie Flohr",
-    "title": "Assistant Coach- Offensive Coordinator"
-   },
-   {
-    "type": "season_staff_page",
-    "url": "https://bearcatsports.com/sports/football/coaches/2015",
-    "year": 2015,
-    "season": 2015,
-    "name": "Charlie Flohr",
-    "title": "Assistant Coach- Offensive Coordinator"
-   },
-   {
-    "type": "season_staff_page",
-    "url": "https://bearcatsports.com/sports/football/coaches/2016",
-    "year": 2016,
-    "season": 2016,
-    "name": "Charlie Flohr",
-    "title": "Assistant Coach- Offensive Coordinator"
-   },
-   {
-    "type": "season_staff_page",
-    "url": "https://bearcatsports.com/sports/football/coaches/2017",
-    "year": 2017,
-    "season": 2017,
-    "name": "Charlie Flohr",
-    "title": "Assistant Coach- Offensive Coordinator"
-   },
-   {
-    "type": "season_staff_page",
-    "url": "https://bearcatsports.com/sports/football/coaches/2018",
-    "year": 2018,
-    "season": 2018,
-    "name": "Charlie Flohr",
-    "title": "Assistant Head Coach - Co-Offensive Coordinator"
-   },
-   {
-    "type": "season_staff_page",
-    "url": "https://bearcatsports.com/sports/football/coaches/2019",
-    "year": 2019,
-    "season": 2019,
-    "name": "Charlie Flohr",
-    "title": "Assistant Head Coach - Co-Offensive Coord./Quarterbacks"
-   }
-  ],
-  "datingSkipped": "start_not_bounded"
  },
  {
   "personId": "p-shawn-daniel",
@@ -30667,65 +30182,6 @@
   "datingSkipped": "more_than_one_run"
  },
  {
-  "personId": "p-paul-tortorella",
-  "personName": "Paul Tortorella",
-  "orgId": "ncaa-307",
-  "programId": "ncaa-307",
-  "listedName": "Paul Tortorella",
-  "nameMatch": "exact",
-  "startYear": 2010,
-  "endYear": 2014,
-  "titles": [
-   "Assistant Coach",
-   "Associate Head Coach/Defensive Coordinator/Safeties"
-  ],
-  "basis": "dates_for_undated_stint",
-  "flag": "from_season_staff_page",
-  "sources": [
-   {
-    "type": "season_staff_page",
-    "url": "https://iupathletics.com/sports/football/coaches/2010",
-    "year": 2010,
-    "season": 2010,
-    "name": "Paul Tortorella",
-    "title": "Assistant Coach"
-   },
-   {
-    "type": "season_staff_page",
-    "url": "https://iupathletics.com/sports/football/coaches/2011",
-    "year": 2011,
-    "season": 2011,
-    "name": "Paul Tortorella",
-    "title": "Associate Head Coach/Defensive Coordinator/Safeties"
-   },
-   {
-    "type": "season_staff_page",
-    "url": "https://iupathletics.com/sports/football/coaches/2012",
-    "year": 2012,
-    "season": 2012,
-    "name": "Paul Tortorella",
-    "title": "Associate Head Coach/Defensive Coordinator/Safeties"
-   },
-   {
-    "type": "season_staff_page",
-    "url": "https://iupathletics.com/sports/football/coaches/2013",
-    "year": 2013,
-    "season": 2013,
-    "name": "Paul Tortorella",
-    "title": "Associate Head Coach/Defensive Coordinator/Safeties"
-   },
-   {
-    "type": "season_staff_page",
-    "url": "https://iupathletics.com/sports/football/coaches/2014",
-    "year": 2014,
-    "season": 2014,
-    "name": "Paul Tortorella",
-    "title": "Associate Head Coach/Defensive Coordinator/Safeties"
-   }
-  ],
-  "datingSkipped": "start_not_bounded"
- },
- {
   "personId": "p-jim-smith",
   "personName": "Jim Smith",
   "orgId": "ncaa-307",
@@ -30980,48 +30436,6 @@
     "season": 2025,
     "name": "Brian Basile",
     "title": "Defensive Assistant Coach"
-   }
-  ]
- },
- {
-  "personId": "p-jake-spavital",
-  "personName": "Jake Spavital",
-  "orgId": "ncaa-697",
-  "programId": "ncaa-697",
-  "listedName": "Jake Spavital",
-  "nameMatch": "exact",
-  "startYear": 2013,
-  "endYear": 2015,
-  "titles": [
-   "Co-Offensive Coordinator/Quarterbacks",
-   "Offensive Coordinator/Quarterbacks"
-  ],
-  "basis": "no_bio_stint_at_employer",
-  "flag": "from_season_staff_page",
-  "sources": [
-   {
-    "type": "season_staff_page",
-    "url": "https://12thman.com/sports/football/roster/season/2013",
-    "year": 2013,
-    "season": 2013,
-    "name": "Jake Spavital",
-    "title": "Co-Offensive Coordinator/Quarterbacks"
-   },
-   {
-    "type": "season_staff_page",
-    "url": "https://12thman.com/sports/football/roster/season/2014",
-    "year": 2014,
-    "season": 2014,
-    "name": "Jake Spavital",
-    "title": "Offensive Coordinator/Quarterbacks"
-   },
-   {
-    "type": "season_staff_page",
-    "url": "https://12thman.com/sports/football/roster/season/2015",
-    "year": 2015,
-    "season": 2015,
-    "name": "Jake Spavital",
-    "title": "Offensive Coordinator/Quarterbacks"
    }
   ]
  },
@@ -40656,32 +40070,6 @@
   ]
  },
  {
-  "personId": "p-e-j-barthel",
-  "personName": "E.J. Barthel",
-  "orgId": "ncaa-14",
-  "programId": "ncaa-14",
-  "listedName": "EJ Barthel",
-  "nameMatch": "exact",
-  "startYear": 2017,
-  "endYear": 2017,
-  "titles": [
-   "Running Backs Coach"
-  ],
-  "basis": "dates_for_undated_stint",
-  "flag": "from_season_staff_page",
-  "sources": [
-   {
-    "type": "season_staff_page",
-    "url": "https://ualbanysports.com/sports/football/coaches/2017",
-    "year": 2017,
-    "season": 2017,
-    "name": "EJ Barthel",
-    "title": "Running Backs Coach"
-   }
-  ],
-  "datingSkipped": "overlaps_stint_elsewhere"
- },
- {
   "personId": "p-corey-brown",
   "personName": "Corey Brown",
   "orgId": "ncaa-643",
@@ -43588,81 +42976,6 @@
   ]
  },
  {
-  "personId": "p-ja-juan-seider",
-  "personName": "Ja'Juan Seider",
-  "orgId": "ncaa-539",
-  "programId": "ncaa-539",
-  "listedName": "Ja'Juan Seider",
-  "nameMatch": "exact",
-  "startYear": 2018,
-  "endYear": 2024,
-  "titles": [
-   "Running Backs",
-   "Run Game Coordinator/Running Backs",
-   "Assistant Head Coach/Co-Offensive Coordinator/Running Backs"
-  ],
-  "basis": "no_bio_stint_at_employer",
-  "flag": "from_season_staff_page",
-  "sources": [
-   {
-    "type": "season_staff_page",
-    "url": "https://gopsusports.com/sports/football/roster/season/2018",
-    "year": 2018,
-    "season": 2018,
-    "name": "Ja'Juan Seider",
-    "title": "Running Backs"
-   },
-   {
-    "type": "season_staff_page",
-    "url": "https://gopsusports.com/sports/football/roster/season/2019",
-    "year": 2019,
-    "season": 2019,
-    "name": "Ja'Juan Seider",
-    "title": "Running Backs"
-   },
-   {
-    "type": "season_staff_page",
-    "url": "https://gopsusports.com/sports/football/roster/season/2020",
-    "year": 2020,
-    "season": 2020,
-    "name": "Ja'Juan Seider",
-    "title": "Run Game Coordinator/Running Backs"
-   },
-   {
-    "type": "season_staff_page",
-    "url": "https://gopsusports.com/sports/football/roster/season/2021",
-    "year": 2021,
-    "season": 2021,
-    "name": "Ja'Juan Seider",
-    "title": "Run Game Coordinator/Running Backs"
-   },
-   {
-    "type": "season_staff_page",
-    "url": "https://gopsusports.com/sports/football/roster/season/2022",
-    "year": 2022,
-    "season": 2022,
-    "name": "Ja'Juan Seider",
-    "title": "Assistant Head Coach/Co-Offensive Coordinator/Running Backs"
-   },
-   {
-    "type": "season_staff_page",
-    "url": "https://gopsusports.com/sports/football/roster/season/2023",
-    "year": 2023,
-    "season": 2023,
-    "name": "Ja'Juan Seider",
-    "title": "Assistant Head Coach/Co-Offensive Coordinator/Running Backs"
-   },
-   {
-    "type": "season_staff_page",
-    "url": "https://gopsusports.com/sports/football/roster/season/2024",
-    "year": 2024,
-    "season": 2024,
-    "name": "Ja'Juan Seider",
-    "title": "Assistant Head Coach/Co-Offensive Coordinator/Running Backs"
-   }
-  ]
- },
- {
   "personId": "p-zach-opsal",
   "personName": "Zach Opsal",
   "orgId": "ncaa-559",
@@ -44088,47 +43401,6 @@
     "season": 2019,
     "name": "Ricky Rahne",
     "title": "Offensive Coordinator/Quarterbacks"
-   }
-  ]
- },
- {
-  "personId": "p-ricky-rahne",
-  "personName": "Ricky Rahne",
-  "orgId": "ncaa-736",
-  "programId": "ncaa-736",
-  "listedName": "Ricky Rahne",
-  "nameMatch": "exact",
-  "startYear": 2011,
-  "endYear": 2013,
-  "titles": [
-   "Football Quarterbacks Coach"
-  ],
-  "basis": "no_bio_stint_at_employer",
-  "flag": "from_season_staff_page",
-  "sources": [
-   {
-    "type": "season_staff_page",
-    "url": "https://vucommodores.com/sports/football/roster/season/2011-12",
-    "year": 2011,
-    "season": 2011,
-    "name": "Ricky Rahne",
-    "title": "Football Quarterbacks Coach"
-   },
-   {
-    "type": "season_staff_page",
-    "url": "https://vucommodores.com/sports/football/roster/season/2012-13",
-    "year": 2012,
-    "season": 2012,
-    "name": "Ricky Rahne",
-    "title": "Football Quarterbacks Coach"
-   },
-   {
-    "type": "season_staff_page",
-    "url": "https://vucommodores.com/sports/football/roster/season/2013-14",
-    "year": 2013,
-    "season": 2013,
-    "name": "Ricky Rahne",
-    "title": "Football Quarterbacks Coach"
    }
   ]
  },
@@ -48781,32 +48053,6 @@
   ]
  },
  {
-  "personId": "p-ken-niumatalolo",
-  "personName": "Ken Niumatalolo",
-  "orgId": "ncaa-630",
-  "programId": "ncaa-630",
-  "listedName": "Ken Niumatalolo",
-  "nameMatch": "exact",
-  "startYear": 2024,
-  "endYear": 2024,
-  "titles": [
-   "Head Coach"
-  ],
-  "basis": "dates_for_undated_stint",
-  "flag": "from_season_staff_page",
-  "sources": [
-   {
-    "type": "season_staff_page",
-    "url": "https://sjsuspartans.com/sports/football/roster/season/2024",
-    "year": 2024,
-    "season": 2024,
-    "name": "Ken Niumatalolo",
-    "title": "Head Coach"
-   }
-  ],
-  "datingSkipped": "overlaps_stint_elsewhere"
- },
- {
   "personId": "p-bojay-filimoeatu",
   "personName": "Bojay Filimoeatu",
   "orgId": "ncaa-630",
@@ -49855,31 +49101,6 @@
   ]
  },
  {
-  "personId": "p-frank-scelfo",
-  "personName": "Frank Scelfo",
-  "orgId": "ncaa-706",
-  "programId": "ncaa-706",
-  "listedName": "Frank Scelfo",
-  "nameMatch": "exact",
-  "startYear": 2016,
-  "endYear": 2016,
-  "titles": [
-   "Offensive Coordinator/Quarterbacks Coach"
-  ],
-  "basis": "no_bio_stint_at_employer",
-  "flag": "from_season_staff_page",
-  "sources": [
-   {
-    "type": "season_staff_page",
-    "url": "https://goutsa.com/sports/football/roster/season/2016",
-    "year": 2016,
-    "season": 2016,
-    "name": "Frank Scelfo",
-    "title": "Offensive Coordinator/Quarterbacks Coach"
-   }
-  ]
- },
- {
   "personId": "p-david-mertens",
   "personName": "David Mertens",
   "orgId": "ncaa-8911",
@@ -50896,31 +50117,6 @@
     "season": 2023,
     "name": "Josh Runda",
     "title": "Defensive Coordinator"
-   }
-  ]
- },
- {
-  "personId": "p-gj-kinne",
-  "personName": "GJ Kinne",
-  "orgId": "ncaa-128",
-  "programId": "ncaa-128",
-  "listedName": "G.J. Kinne",
-  "nameMatch": "exact",
-  "startYear": 2021,
-  "endYear": 2021,
-  "titles": [
-   "Co-Offensive Coordinator/Quarterbacks"
-  ],
-  "basis": "no_bio_stint_at_employer",
-  "flag": "from_season_staff_page",
-  "sources": [
-   {
-    "type": "season_staff_page",
-    "url": "https://ucfknights.com/sports/football/roster/season/2021",
-    "year": 2021,
-    "season": 2021,
-    "name": "G.J. Kinne",
-    "title": "Co-Offensive Coordinator/Quarterbacks"
    }
   ]
  },
@@ -54850,29 +54046,38 @@
   ]
  },
  {
-  "personId": "p-chris-klenakis",
-  "personName": "Chris Klenakis",
-  "orgId": "ncaa-646",
-  "programId": "ncaa-646",
-  "listedName": "Chris Klenakis",
+  "personId": "p-jovan-haye",
+  "personName": "Jovan Haye",
+  "orgId": "ncaa-736",
+  "programId": "ncaa-736",
+  "listedName": "Jovan Haye",
   "nameMatch": "exact",
-  "startYear": 2021,
-  "endYear": 2021,
+  "startYear": 2023,
+  "endYear": 2024,
   "titles": [
-   "Quality Control Analyst"
+   "Assistant Coach • Defensive Tackles"
   ],
-  "basis": "no_bio_stint_at_employer",
+  "basis": "dates_for_undated_stint",
   "flag": "from_season_staff_page",
   "sources": [
    {
     "type": "season_staff_page",
-    "url": "https://usajaguars.com/sports/football/coaches/2021",
-    "year": 2021,
-    "season": 2021,
-    "name": "Chris Klenakis",
-    "title": "Quality Control Analyst"
+    "url": "https://vucommodores.com/sports/football/roster/season/2023-24",
+    "year": 2023,
+    "season": 2023,
+    "name": "Jovan Haye",
+    "title": "Assistant Coach • Defensive Tackles"
+   },
+   {
+    "type": "season_staff_page",
+    "url": "https://vucommodores.com/sports/football/roster/season/2024-25",
+    "year": 2024,
+    "season": 2024,
+    "name": "Jovan Haye",
+    "title": "Assistant Coach • Defensive Tackles"
    }
-  ]
+  ],
+  "datingSkipped": "more_than_one_run"
  },
  {
   "personId": "p-dj-steward",

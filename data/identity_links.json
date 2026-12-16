@@ -1106,6 +1106,149 @@
   }
  },
  {
+  "person_id": "p-aaron-fernandez",
+  "source": "salary",
+  "source_ref": "03037cfb716ea854",
+  "score": 3.5,
+  "evidence": {
+   "name": "exact",
+   "shared_org_seasons": [
+    [
+     "ncaa-667",
+     2017
+    ]
+   ],
+   "role": "continuous"
+  }
+ },
+ {
+  "person_id": "p-aaron-fernandez",
+  "source": "salary",
+  "source_ref": "0de546c9e0b7bfdd",
+  "score": 3.0,
+  "evidence": {
+   "name": "exact",
+   "shared_org_seasons": [
+    [
+     "ncaa-667",
+     2014
+    ]
+   ]
+  }
+ },
+ {
+  "person_id": "p-aaron-fernandez",
+  "source": "salary",
+  "source_ref": "1a6d8dc0a9bfc90f",
+  "score": 3.5,
+  "evidence": {
+   "name": "exact",
+   "shared_org_seasons": [
+    [
+     "ncaa-667",
+     2020
+    ]
+   ],
+   "role": "continuous"
+  }
+ },
+ {
+  "person_id": "p-aaron-fernandez",
+  "source": "salary",
+  "source_ref": "1c3161ef551d409c",
+  "score": 3.5,
+  "evidence": {
+   "name": "exact",
+   "shared_org_seasons": [
+    [
+     "ncaa-667",
+     2022
+    ]
+   ],
+   "role": "continuous"
+  }
+ },
+ {
+  "person_id": "p-aaron-fernandez",
+  "source": "salary",
+  "source_ref": "203337b0ccc7f4a5",
+  "score": 3.5,
+  "evidence": {
+   "name": "exact",
+   "shared_org_seasons": [
+    [
+     "ncaa-667",
+     2019
+    ]
+   ],
+   "role": "continuous"
+  }
+ },
+ {
+  "person_id": "p-aaron-fernandez",
+  "source": "salary",
+  "source_ref": "889d1c03e7996a42",
+  "score": 3.5,
+  "evidence": {
+   "name": "exact",
+   "shared_org_seasons": [
+    [
+     "ncaa-667",
+     2018
+    ]
+   ],
+   "role": "continuous"
+  }
+ },
+ {
+  "person_id": "p-aaron-fernandez",
+  "source": "salary",
+  "source_ref": "d5a8af7328f34519",
+  "score": 3.5,
+  "evidence": {
+   "name": "exact",
+   "shared_org_seasons": [
+    [
+     "ncaa-667",
+     2021
+    ]
+   ],
+   "role": "continuous"
+  }
+ },
+ {
+  "person_id": "p-aaron-fernandez",
+  "source": "salary",
+  "source_ref": "e0b3c23a31d96bbc",
+  "score": 3.5,
+  "evidence": {
+   "name": "exact",
+   "shared_org_seasons": [
+    [
+     "ncaa-667",
+     2016
+    ]
+   ],
+   "role": "continuous"
+  }
+ },
+ {
+  "person_id": "p-aaron-fernandez",
+  "source": "salary",
+  "source_ref": "fc708d8b23dd3cbb",
+  "score": 3.5,
+  "evidence": {
+   "name": "exact",
+   "shared_org_seasons": [
+    [
+     "ncaa-667",
+     2015
+    ]
+   ],
+   "role": "continuous"
+  }
+ },
+ {
   "person_id": "p-aaron-gibson",
   "source": "people",
   "source_ref": "p-aaron-gibson",
@@ -26802,16 +26945,14 @@
     ],
     [
      "...",
-     17
+     29
     ]
    ],
    "concurrent_conflict": [
-    1984,
-    1985,
-    1988,
-    1989,
-    1990,
-    1991
+    1986,
+    1987,
+    2019,
+    2020
    ],
    "role": "continuous"
   }
@@ -27864,7 +28005,7 @@
   "person_id": "p-august-nieberle",
   "source": "extract",
   "source_ref": "quhawks.com/sports/football/roster/coaches/august-nieberle/1390",
-  "score": 11.5,
+  "score": 7.5,
   "evidence": {
    "name": "exact",
    "url": "identical",
@@ -27872,25 +28013,15 @@
     [
      "ncaa-561",
      2026
-    ],
-    [
-     "org-de-smet-jesuit-high-school",
-     2022
-    ],
-    [
-     "org-de-smet-jesuit-high-school",
-     2023
-    ],
-    [
-     "org-de-smet-jesuit-high-school",
-     2024
-    ],
-    [
-     "org-de-smet-jesuit-high-school",
-     2025
     ]
    ],
    "alma": "match",
+   "concurrent_conflict": [
+    2022,
+    2023,
+    2024,
+    2025
+   ],
    "role": "continuous"
   }
  },
@@ -38510,7 +38641,7 @@
   "person_id": "p-billy-fessler",
   "source": "extract",
   "source_ref": "ohiostatebuckeyes.com/sports/football/roster/coaches/billy-fessler/2342",
-  "score": 11.5,
+  "score": 9.0,
   "evidence": {
    "name": "exact",
    "url": "identical",
@@ -38552,7 +38683,7 @@
      9
     ]
    ],
-   "alma": "match",
+   "alma": "conflict",
    "role": "continuous"
   }
  },
@@ -38739,15 +38870,11 @@
   "person_id": "p-billy-gresham",
   "source": "extract",
   "source_ref": "bamastatesports.com/sports/football/roster/coaches/billy-gresham/1503",
-  "score": 9.5,
+  "score": 9.0,
   "evidence": {
    "name": "exact",
    "url": "identical",
    "shared_org_seasons": [
-    [
-     "ncaa-7",
-     2018
-    ],
     [
      "ncaa-7",
      2022
@@ -42980,6 +43107,22 @@
     [
      "ncaa-736",
      2026
+    ]
+   ],
+   "role": "continuous"
+  }
+ },
+ {
+  "person_id": "p-bob-shoop",
+  "source": "salary",
+  "source_ref": "85a3d2c9540e68bf",
+  "score": 3.0,
+  "evidence": {
+   "name": "nickname",
+   "shared_org_seasons": [
+    [
+     "ncaa-418",
+     2020
     ]
    ],
    "role": "continuous"
@@ -47816,6 +47959,10 @@
     [
      "org-orange-beach-high-school-al",
      2021
+    ],
+    [
+     "...",
+     9
     ]
    ],
    "role": "continuous"
@@ -55611,7 +55758,7 @@
   "person_id": "p-brian-blackmon",
   "source": "extract",
   "source_ref": "etsubucs.com/sports/football/roster/coaches/brian-blackmon/1297",
-  "score": 8.5,
+  "score": 10.5,
   "evidence": {
    "name": "exact",
    "url": "identical",
@@ -55650,16 +55797,8 @@
     ],
     [
      "...",
-     10
+     31
     ]
-   ],
-   "concurrent_conflict": [
-    1996,
-    1997,
-    1998,
-    1999,
-    2000,
-    2001
    ],
    "role": "continuous"
   }
@@ -58987,7 +59126,7 @@
   "person_id": "p-brock-enderson",
   "source": "extract",
   "source_ref": "goaugie.com/sports/football/roster/coaches/brock-enderson/3088",
-  "score": 9.5,
+  "score": 11.5,
   "evidence": {
    "name": "exact",
    "url": "identical",
@@ -59015,17 +59154,21 @@
     [
      "ncaa-41",
      2026
+    ],
+    [
+     "org-hamlin-high-school",
+     2014
+    ],
+    [
+     "org-hamlin-high-school",
+     2015
+    ],
+    [
+     "...",
+     13
     ]
    ],
    "alma": "match",
-   "concurrent_conflict": [
-    2014,
-    2015,
-    2016,
-    2017,
-    2018,
-    2019
-   ],
    "role": "continuous"
   }
  },
@@ -61692,17 +61835,13 @@
   "person_id": "p-bryant-vincent",
   "source": "extract",
   "source_ref": "ulmwarhawks.com/sports/football/roster/coaches/bryant-vincent/4391",
-  "score": 8.5,
+  "score": 10.5,
   "evidence": {
    "name": "exact",
    "url": "identical",
    "shared_org_seasons": [
     [
      "ncaa-473",
-     2023
-    ],
-    [
-     "ncaa-498",
      2023
     ],
     [
@@ -61730,16 +61869,13 @@
      2013
     ],
     [
+     "ncaa-646",
+     2015
+    ],
+    [
      "...",
-     16
+     19
     ]
-   ],
-   "concurrent_conflict": [
-    2006,
-    2007,
-    2008,
-    2009,
-    2010
    ],
    "role": "continuous"
   }
@@ -72523,16 +72659,14 @@
     ],
     [
      "...",
-     25
+     30
     ]
    ],
    "concurrent_conflict": [
     2000,
     2001,
     2002,
-    2003,
-    2004,
-    2005
+    2021
    ],
    "role": "continuous"
   }
@@ -75326,10 +75460,6 @@
     ],
     [
      "ncaa-365",
-     2025
-    ],
-    [
-     "ncaa-365",
      2026
     ],
     [
@@ -75349,8 +75479,12 @@
      2025
     ],
     [
+     "ncaa-651",
+     2020
+    ],
+    [
      "...",
-     10
+     9
     ]
    ],
    "alma": "match",
@@ -82654,7 +82788,7 @@
   "person_id": "p-chris-slade",
   "source": "extract",
   "source_ref": "virginiasports.com/sports/football/roster/season/2026-27/staff/chris-slade",
-  "score": 9.5,
+  "score": 11.5,
   "evidence": {
    "name": "exact",
    "url": "identical",
@@ -82678,17 +82812,25 @@
     [
      "ncaa-746",
      2026
+    ],
+    [
+     "org-pace-academy",
+     2012
+    ],
+    [
+     "org-pace-academy",
+     2013
+    ],
+    [
+     "org-pace-academy",
+     2014
+    ],
+    [
+     "...",
+     15
     ]
    ],
    "alma": "match",
-   "concurrent_conflict": [
-    2012,
-    2013,
-    2014,
-    2015,
-    2016,
-    2017
-   ],
    "role": "continuous"
   }
  },
@@ -87281,6 +87423,38 @@
   }
  },
  {
+  "person_id": "p-clark-lea",
+  "source": "salary",
+  "source_ref": "39eb4a078487b8d7",
+  "score": 3.5,
+  "evidence": {
+   "name": "exact",
+   "shared_org_seasons": [
+    [
+     "ncaa-110",
+     2011
+    ]
+   ],
+   "role": "continuous"
+  }
+ },
+ {
+  "person_id": "p-clark-lea",
+  "source": "salary",
+  "source_ref": "c7aee3053743b265",
+  "score": 3.5,
+  "evidence": {
+   "name": "exact",
+   "shared_org_seasons": [
+    [
+     "ncaa-110",
+     2010
+    ]
+   ],
+   "role": "continuous"
+  }
+ },
+ {
   "person_id": "p-claud-allaire",
   "source": "people",
   "source_ref": "p-claud-allaire",
@@ -90125,6 +90299,66 @@
  {
   "person_id": "p-cody-hawkins",
   "source": "salary",
+  "source_ref": "0a637cc00f81cbf1",
+  "score": 3.0,
+  "evidence": {
+   "name": "exact",
+   "shared_org_seasons": [
+    [
+     "ncaa-108",
+     2019
+    ]
+   ]
+  }
+ },
+ {
+  "person_id": "p-cody-hawkins",
+  "source": "salary",
+  "source_ref": "27ace9419e6d9f8b",
+  "score": 3.0,
+  "evidence": {
+   "name": "exact",
+   "shared_org_seasons": [
+    [
+     "ncaa-108",
+     2020
+    ]
+   ]
+  }
+ },
+ {
+  "person_id": "p-cody-hawkins",
+  "source": "salary",
+  "source_ref": "45d4b1b2a51c5233",
+  "score": 3.0,
+  "evidence": {
+   "name": "exact",
+   "shared_org_seasons": [
+    [
+     "ncaa-108",
+     2022
+    ]
+   ]
+  }
+ },
+ {
+  "person_id": "p-cody-hawkins",
+  "source": "salary",
+  "source_ref": "4f4c9b911fc817da",
+  "score": 3.0,
+  "evidence": {
+   "name": "exact",
+   "shared_org_seasons": [
+    [
+     "ncaa-108",
+     2021
+    ]
+   ]
+  }
+ },
+ {
+  "person_id": "p-cody-hawkins",
+  "source": "salary",
   "source_ref": "9ab8eb9fbdcfceb3",
   "score": 3.0,
   "evidence": {
@@ -90133,6 +90367,21 @@
     [
      "ncaa-108",
      2017
+    ]
+   ]
+  }
+ },
+ {
+  "person_id": "p-cody-hawkins",
+  "source": "salary",
+  "source_ref": "c2bdd83954f984cb",
+  "score": 3.0,
+  "evidence": {
+   "name": "exact",
+   "shared_org_seasons": [
+    [
+     "ncaa-108",
+     2018
     ]
    ]
   }
@@ -99586,7 +99835,7 @@
   "person_id": "p-curome-cox",
   "source": "extract",
   "source_ref": "virginiasports.com/sports/football/roster/season/2026-27/staff/curome-cox",
-  "score": 11.5,
+  "score": 9.5,
   "evidence": {
    "name": "exact",
    "url": "identical",
@@ -99625,10 +99874,14 @@
     ],
     [
      "...",
-     16
+     14
     ]
    ],
    "alma": "match",
+   "concurrent_conflict": [
+    2020,
+    2021
+   ],
    "role": "continuous"
   }
  },
@@ -110509,36 +110762,36 @@
      2026
     ],
     [
-     "ncaa-314",
-     2005
+     "ncaa-432",
+     2014
     ],
     [
-     "ncaa-314",
-     2006
+     "ncaa-61",
+     2015
     ],
     [
-     "ncaa-314",
-     2007
+     "ncaa-61",
+     2016
     ],
     [
-     "ncaa-314",
-     2008
+     "ncaa-61",
+     2017
     ],
     [
-     "ncaa-314",
-     2009
+     "ncaa-61",
+     2018
     ],
     [
-     "ncaa-314",
-     2010
+     "ncaa-61",
+     2019
     ],
     [
-     "ncaa-314",
-     2011
+     "ncaa-61",
+     2020
     ],
     [
      "...",
-     19
+     10
     ]
    ],
    "role": "continuous"
@@ -124341,7 +124594,7 @@
     ],
     [
      "...",
-     23
+     22
     ]
    ],
    "alma": "match",
@@ -132963,7 +133216,7 @@
   "person_id": "p-drew-canan",
   "source": "extract",
   "source_ref": "uclabruins.com/sports/football/roster/season/2026/staff/drew-canan",
-  "score": 11.5,
+  "score": 9.0,
   "evidence": {
    "name": "exact",
    "url": "identical",
@@ -133005,7 +133258,7 @@
      19
     ]
    ],
-   "alma": "match",
+   "alma": "conflict",
    "role": "continuous"
   }
  },
@@ -135127,7 +135380,7 @@
     ],
     [
      "...",
-     39
+     38
     ]
    ],
    "alma": "match",
@@ -138541,15 +138794,11 @@
     ],
     [
      "...",
-     11
+     15
     ]
    ],
    "concurrent_conflict": [
     2006,
-    2007,
-    2008,
-    2009,
-    2010,
     2014
    ],
    "role": "continuous"
@@ -145672,7 +145921,7 @@
     ],
     [
      "...",
-     22
+     28
     ]
    ],
    "alma": "match",
@@ -150699,10 +150948,6 @@
    "url": "identical",
    "shared_org_seasons": [
     [
-     "ncaa-16142",
-     2018
-    ],
-    [
      "ncaa-65",
      2015
     ],
@@ -150731,8 +150976,12 @@
      2024
     ],
     [
+     "ncaa-65",
+     2025
+    ],
+    [
      "...",
-     39
+     38
     ]
    ],
    "alma": "match",
@@ -152238,25 +152487,25 @@
      2021
     ],
     [
-     "org-queen-peace-high-school-nj",
-     2003
+     "org-bergen-catholic-high-school",
+     2006
     ],
     [
-     "org-queen-peace-high-school-nj",
-     2004
+     "org-bergen-catholic-high-school",
+     2007
     ],
     [
      "...",
-     9
+     13
     ]
    ],
    "concurrent_conflict": [
-    2006,
-    2007,
-    2008,
-    2009,
     2010,
-    2011
+    2011,
+    2012,
+    2013,
+    2014,
+    2015
    ],
    "role": "continuous"
   }
@@ -154149,7 +154398,7 @@
     ],
     [
      "...",
-     19
+     18
     ]
    ],
    "role": "continuous"
@@ -158019,7 +158268,7 @@
     ],
     [
      "...",
-     30
+     29
     ]
    ],
    "alma": "match",
@@ -172026,7 +172275,7 @@
   "person_id": "p-jabbar-juluke",
   "source": "extract",
   "source_ref": "texaslonghorns.com/sports/football/roster/coaches/jabbar-juluke/3746",
-  "score": 11.5,
+  "score": 9.5,
   "evidence": {
    "name": "exact",
    "url": "identical",
@@ -172065,10 +172314,17 @@
     ],
     [
      "...",
-     22
+     17
     ]
    ],
    "alma": "match",
+   "concurrent_conflict": [
+    1996,
+    1997,
+    1998,
+    2000,
+    2001
+   ],
    "role": "continuous"
   }
  },
@@ -180552,7 +180808,7 @@
     ],
     [
      "...",
-     24
+     23
     ]
    ],
    "role": "continuous"
@@ -182259,6 +182515,21 @@
     [
      "ncaa-107",
      2023
+    ]
+   ]
+  }
+ },
+ {
+  "person_id": "p-jake-spavital",
+  "source": "salary",
+  "source_ref": "61c5611640dd2d9f",
+  "score": 3.0,
+  "evidence": {
+   "name": "exact",
+   "shared_org_seasons": [
+    [
+     "ncaa-107",
+     2016
     ]
    ]
   }
@@ -208536,6 +208807,26 @@
     ],
     [
      "ncaa-307",
+     2001
+    ],
+    [
+     "ncaa-307",
+     2002
+    ],
+    [
+     "ncaa-307",
+     2003
+    ],
+    [
+     "ncaa-307",
+     2004
+    ],
+    [
+     "ncaa-307",
+     2005
+    ],
+    [
+     "ncaa-307",
      2006
     ],
     [
@@ -208543,28 +208834,8 @@
      2007
     ],
     [
-     "ncaa-307",
-     2008
-    ],
-    [
-     "ncaa-307",
-     2009
-    ],
-    [
-     "ncaa-307",
-     2010
-    ],
-    [
-     "ncaa-307",
-     2012
-    ],
-    [
-     "ncaa-307",
-     2017
-    ],
-    [
      "...",
-     17
+     22
     ]
    ],
    "role": "continuous"
@@ -218321,7 +218592,7 @@
   "person_id": "p-john-ciurciu",
   "source": "extract",
   "source_ref": "goleopards.com/sports/football/roster/coaches/john-ciurciu/1404",
-  "score": 9.5,
+  "score": 11.5,
   "evidence": {
    "name": "exact",
    "url": "identical",
@@ -218339,36 +218610,31 @@
      2007
     ],
     [
+     "org-bergen-catholic-high-school",
+     2010
+    ],
+    [
+     "org-bergen-catholic-high-school",
+     2011
+    ],
+    [
+     "org-bergen-catholic-high-school",
+     2012
+    ],
+    [
+     "org-bergen-catholic-high-school",
+     2013
+    ],
+    [
      "org-don-bosco-prep",
      2003
     ],
     [
-     "org-don-bosco-prep",
-     2004
-    ],
-    [
-     "org-don-bosco-prep",
-     2005
-    ],
-    [
-     "org-don-bosco-prep",
-     2006
-    ],
-    [
-     "org-don-bosco-prep",
-     2007
-    ],
-    [
      "...",
-     27
+     31
     ]
    ],
    "alma": "match",
-   "concurrent_conflict": [
-    2010,
-    2011,
-    2012
-   ],
    "role": "continuous"
   }
  },
@@ -221187,7 +221453,7 @@
   "person_id": "p-john-rudzinski",
   "source": "extract",
   "source_ref": "virginiasports.com/sports/football/roster/season/2026-27/staff/john-rudzinski",
-  "score": 11.5,
+  "score": 9.5,
   "evidence": {
    "name": "exact",
    "url": "identical",
@@ -221213,23 +221479,31 @@
      2026
     ],
     [
-     "org-air-force-academy",
-     2005
+     "org-first-baptist-high-school",
+     2007
     ],
     [
-     "org-air-force-academy",
-     2006
+     "org-first-baptist-high-school",
+     2008
     ],
     [
-     "org-air-force-academy",
-     2010
+     "org-first-baptist-high-school",
+     2009
     ],
     [
      "...",
-     23
+     9
     ]
    ],
    "alma": "match",
+   "concurrent_conflict": [
+    2005,
+    2006,
+    2011,
+    2012,
+    2013,
+    2014
+   ],
    "role": "continuous"
   }
  },
@@ -222928,11 +223202,13 @@
     ],
     [
      "...",
-     29
+     26
     ]
    ],
    "alma": "match",
    "concurrent_conflict": [
+    2001,
+    2002,
     2009,
     2010,
     2011
@@ -233674,7 +233950,7 @@
     ],
     [
      "...",
-     16
+     15
     ]
    ],
    "alma": "match",
@@ -235562,23 +235838,7 @@
     ],
     [
      "ncaa-736",
-     2022
-    ],
-    [
-     "ncaa-736",
-     2023
-    ],
-    [
-     "ncaa-736",
-     2024
-    ],
-    [
-     "ncaa-736",
-     2025
-    ],
-    [
-     "...",
-     9
+     2026
     ]
    ],
    "alma": "match",
@@ -238583,30 +238843,6 @@
    "url": "identical",
    "shared_org_seasons": [
     [
-     "ncaa-139",
-     2001
-    ],
-    [
-     "ncaa-139",
-     2002
-    ],
-    [
-     "ncaa-139",
-     2003
-    ],
-    [
-     "ncaa-139",
-     2004
-    ],
-    [
-     "ncaa-201",
-     2006
-    ],
-    [
-     "ncaa-201",
-     2007
-    ],
-    [
      "ncaa-209",
      2016
     ],
@@ -238615,8 +238851,32 @@
      2011
     ],
     [
+     "ncaa-47",
+     2012
+    ],
+    [
+     "ncaa-47",
+     2013
+    ],
+    [
+     "ncaa-47",
+     2014
+    ],
+    [
+     "ncaa-47",
+     2015
+    ],
+    [
+     "ncaa-539",
+     2024
+    ],
+    [
+     "ncaa-539",
+     2025
+    ],
+    [
      "...",
-     24
+     18
     ]
    ],
    "alma": "match",
@@ -249588,7 +249848,7 @@
     ],
     [
      "...",
-     20
+     19
     ]
    ],
    "alma": "match",
@@ -252638,24 +252898,24 @@
      2013
     ],
     [
-     "ncaa-1157",
-     2015
+     "ncaa-726",
+     2019
     ],
     [
-     "ncaa-1157",
-     2016
+     "ncaa-726",
+     2020
     ],
     [
-     "ncaa-1157",
-     2017
+     "ncaa-726",
+     2021
     ],
     [
-     "ncaa-1157",
-     2018
+     "ncaa-746",
+     2022
     ],
     [
      "...",
-     20
+     15
     ]
    ],
    "alma": "match",
@@ -266828,10 +267088,6 @@
     ],
     [
      "ncaa-365",
-     2025
-    ],
-    [
-     "ncaa-365",
      2026
     ],
     [
@@ -266847,8 +267103,12 @@
      2022
     ],
     [
+     "ncaa-433",
+     2023
+    ],
+    [
      "...",
-     21
+     20
     ]
    ],
    "alma": "match",
@@ -277546,7 +277806,7 @@
     ],
     [
      "...",
-     12
+     11
     ]
    ],
    "alma": "match",
@@ -307916,6 +308176,14 @@
     ],
     [
      "ncaa-638",
+     2003
+    ],
+    [
+     "ncaa-638",
+     2004
+    ],
+    [
+     "ncaa-638",
      2005
     ],
     [
@@ -307935,16 +308203,8 @@
      2009
     ],
     [
-     "ncaa-638",
-     2010
-    ],
-    [
-     "ncaa-638",
-     2011
-    ],
-    [
      "...",
-     23
+     25
     ]
    ],
    "role": "continuous"
@@ -309040,7 +309300,7 @@
     ],
     [
      "...",
-     26
+     22
     ]
    ],
    "alma": "match",
@@ -315753,7 +316013,7 @@
     ],
     [
      "...",
-     26
+     25
     ]
    ],
    "alma": "match",
@@ -340316,6 +340576,21 @@
  {
   "person_id": "p-paul-tortorella",
   "source": "salary",
+  "source_ref": "38d7e082b8fa55c6",
+  "score": 3.0,
+  "evidence": {
+   "name": "exact",
+   "shared_org_seasons": [
+    [
+     "ncaa-307",
+     2015
+    ]
+   ]
+  }
+ },
+ {
+  "person_id": "p-paul-tortorella",
+  "source": "salary",
   "source_ref": "3d1c37a2ffa8408e",
   "score": 3.5,
   "evidence": {
@@ -340327,6 +340602,21 @@
     ]
    ],
    "role": "continuous"
+  }
+ },
+ {
+  "person_id": "p-paul-tortorella",
+  "source": "salary",
+  "source_ref": "5017b38fa23322fd",
+  "score": 3.0,
+  "evidence": {
+   "name": "exact",
+   "shared_org_seasons": [
+    [
+     "ncaa-307",
+     2012
+    ]
+   ]
   }
  },
  {
@@ -340380,6 +340670,36 @@
  {
   "person_id": "p-paul-tortorella",
   "source": "salary",
+  "source_ref": "788bec786237cf82",
+  "score": 3.0,
+  "evidence": {
+   "name": "exact",
+   "shared_org_seasons": [
+    [
+     "ncaa-307",
+     2016
+    ]
+   ]
+  }
+ },
+ {
+  "person_id": "p-paul-tortorella",
+  "source": "salary",
+  "source_ref": "8072095e2c68513f",
+  "score": 3.0,
+  "evidence": {
+   "name": "exact",
+   "shared_org_seasons": [
+    [
+     "ncaa-307",
+     2014
+    ]
+   ]
+  }
+ },
+ {
+  "person_id": "p-paul-tortorella",
+  "source": "salary",
   "source_ref": "a3c669bf09f4ad0d",
   "score": 3.5,
   "evidence": {
@@ -340391,6 +340711,21 @@
     ]
    ],
    "role": "continuous"
+  }
+ },
+ {
+  "person_id": "p-paul-tortorella",
+  "source": "salary",
+  "source_ref": "d41be456336541c8",
+  "score": 3.0,
+  "evidence": {
+   "name": "exact",
+   "shared_org_seasons": [
+    [
+     "ncaa-307",
+     2013
+    ]
+   ]
   }
  },
  {
@@ -345340,31 +345675,11 @@
   "person_id": "p-phil-snow",
   "source": "extract",
   "source_ref": "huskers.com/sports/football/roster/season/2026/staff/phil-snow",
-  "score": 11.5,
+  "score": 9.5,
   "evidence": {
    "name": "exact",
    "url": "identical",
    "shared_org_seasons": [
-    [
-     "ncaa-107",
-     1987
-    ],
-    [
-     "ncaa-107",
-     1988
-    ],
-    [
-     "ncaa-107",
-     1989
-    ],
-    [
-     "ncaa-107",
-     1990
-    ],
-    [
-     "ncaa-107",
-     1991
-    ],
     [
      "ncaa-110",
      2001
@@ -345378,11 +345693,38 @@
      2011
     ],
     [
+     "ncaa-204",
+     2012
+    ],
+    [
+     "ncaa-28",
+     1992
+    ],
+    [
+     "ncaa-28",
+     1993
+    ],
+    [
+     "ncaa-28",
+     1994
+    ],
+    [
+     "ncaa-28",
+     1995
+    ],
+    [
      "...",
-     45
+     40
     ]
    ],
    "alma": "match",
+   "concurrent_conflict": [
+    1987,
+    1988,
+    1989,
+    1990,
+    1991
+   ],
    "role": "continuous"
   }
  },
@@ -346494,7 +346836,7 @@
     ],
     [
      "...",
-     15
+     14
     ]
    ],
    "role": "continuous"
@@ -355006,7 +355348,7 @@
   "person_id": "p-richard-sanchez",
   "source": "extract",
   "source_ref": "leopardathletics.com/sports/football/roster/coaches/richard-sanchez/641",
-  "score": 11.5,
+  "score": 9.5,
   "evidence": {
    "name": "exact",
    "url": "identical",
@@ -355045,10 +355387,18 @@
     ],
     [
      "...",
-     29
+     20
     ]
    ],
    "alma": "match",
+   "concurrent_conflict": [
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014
+   ],
    "role": "continuous"
   }
  },
@@ -357841,10 +358191,6 @@
    "shared_org_seasons": [
     [
      "ncaa-735",
-     2020
-    ],
-    [
-     "ncaa-735",
      2021
     ],
     [
@@ -358980,7 +359326,7 @@
   "person_id": "p-rob-likens",
   "source": "salary",
   "source_ref": "7c2832b566c0e2f6",
-  "score": 2.5,
+  "score": 3.0,
   "evidence": {
    "name": "nickname",
    "shared_org_seasons": [
@@ -358988,14 +359334,15 @@
      "ncaa-107",
      2014
     ]
-   ]
+   ],
+   "role": "continuous"
   }
  },
  {
   "person_id": "p-rob-likens",
   "source": "salary",
   "source_ref": "c0126c35f3700d4b",
-  "score": 3.0,
+  "score": 3.5,
   "evidence": {
    "name": "exact",
    "shared_org_seasons": [
@@ -359003,7 +359350,8 @@
      "ncaa-107",
      2013
     ]
-   ]
+   ],
+   "role": "continuous"
   }
  },
  {
@@ -372133,7 +372481,7 @@
     ],
     [
      "...",
-     12
+     11
     ]
    ],
    "alma": "match",
@@ -373130,7 +373478,7 @@
   "person_id": "p-ryne-morrison",
   "source": "extract",
   "source_ref": "rowanathletics.com/sports/football/roster/coaches/ryne-morrison/2393",
-  "score": 8.5,
+  "score": 11.5,
   "evidence": {
    "name": "exact",
    "url": "identical",
@@ -373146,17 +373494,33 @@
     [
      "ncaa-259",
      2026
+    ],
+    [
+     "org-saint-josephs-preparatory-school",
+     2016
+    ],
+    [
+     "org-saint-josephs-preparatory-school",
+     2017
+    ],
+    [
+     "org-saint-josephs-preparatory-school",
+     2018
+    ],
+    [
+     "org-saint-josephs-preparatory-school",
+     2019
+    ],
+    [
+     "org-saint-josephs-preparatory-school",
+     2020
+    ],
+    [
+     "...",
+     11
     ]
    ],
    "alma": "match",
-   "concurrent_conflict": [
-    2016,
-    2017,
-    2018,
-    2019,
-    2020,
-    2021
-   ],
    "role": "continuous"
   }
  },
@@ -387220,7 +387584,7 @@
   "person_id": "p-shawn-lutz",
   "source": "salary",
   "source_ref": "ebc706aa9cc6d237",
-  "score": 3.0,
+  "score": 3.5,
   "evidence": {
    "name": "exact",
    "shared_org_seasons": [
@@ -387228,7 +387592,8 @@
      "ncaa-643",
      2015
     ]
-   ]
+   ],
+   "role": "continuous"
   }
  },
  {
@@ -394568,6 +394933,66 @@
     ]
    ],
    "role": "continuous"
+  }
+ },
+ {
+  "person_id": "p-steve-sarkisian",
+  "source": "salary",
+  "source_ref": "2c97bfb23b731745",
+  "score": 2.5,
+  "evidence": {
+   "name": "nickname",
+   "shared_org_seasons": [
+    [
+     "ncaa-756",
+     2011
+    ]
+   ]
+  }
+ },
+ {
+  "person_id": "p-steve-sarkisian",
+  "source": "salary",
+  "source_ref": "5fe22a917a35f6ff",
+  "score": 3.0,
+  "evidence": {
+   "name": "exact",
+   "shared_org_seasons": [
+    [
+     "ncaa-756",
+     2013
+    ]
+   ]
+  }
+ },
+ {
+  "person_id": "p-steve-sarkisian",
+  "source": "salary",
+  "source_ref": "be2ee6827a7535d4",
+  "score": 3.0,
+  "evidence": {
+   "name": "exact",
+   "shared_org_seasons": [
+    [
+     "ncaa-756",
+     2010
+    ]
+   ]
+  }
+ },
+ {
+  "person_id": "p-steve-sarkisian",
+  "source": "salary",
+  "source_ref": "f0b4dfd8652f07cf",
+  "score": 3.0,
+  "evidence": {
+   "name": "exact",
+   "shared_org_seasons": [
+    [
+     "ncaa-756",
+     2012
+    ]
+   ]
   }
  },
  {
@@ -411774,30 +412199,6 @@
    "shared_org_seasons": [
     [
      "ncaa-1395",
-     2010
-    ],
-    [
-     "ncaa-1395",
-     2011
-    ],
-    [
-     "ncaa-1395",
-     2012
-    ],
-    [
-     "ncaa-1395",
-     2013
-    ],
-    [
-     "ncaa-1395",
-     2014
-    ],
-    [
-     "ncaa-1395",
-     2015
-    ],
-    [
-     "ncaa-1395",
      2016
     ],
     [
@@ -411805,8 +412206,32 @@
      2017
     ],
     [
+     "ncaa-1395",
+     2018
+    ],
+    [
+     "ncaa-1395",
+     2019
+    ],
+    [
+     "ncaa-1395",
+     2020
+    ],
+    [
+     "ncaa-1395",
+     2021
+    ],
+    [
+     "ncaa-1395",
+     2022
+    ],
+    [
+     "ncaa-1395",
+     2023
+    ],
+    [
      "...",
-     17
+     11
     ]
    ],
    "role": "continuous"
@@ -425201,10 +425626,6 @@
    "shared_org_seasons": [
     [
      "naia-carroll",
-     2018
-    ],
-    [
-     "naia-carroll",
      2019
     ],
     [
@@ -425232,8 +425653,12 @@
      2025
     ],
     [
+     "naia-carroll",
+     2026
+    ],
+    [
      "...",
-     21
+     20
     ]
    ],
    "role": "continuous"
@@ -437248,10 +437673,6 @@
    "shared_org_seasons": [
     [
      "ncaa-202",
-     2019
-    ],
-    [
-     "ncaa-202",
      2020
     ],
     [
@@ -444710,7 +445131,7 @@
   "person_id": "p-zac-bruney",
   "source": "extract",
   "source_ref": "wucardinals.com/sports/football/roster/coaches/zac-bruney/1083",
-  "score": 11.5,
+  "score": 10.5,
   "evidence": {
    "name": "exact",
    "url": "identical",
@@ -444752,7 +445173,6 @@
      14
     ]
    ],
-   "alma": "match",
    "role": "continuous"
   }
  },
@@ -448602,7 +449022,7 @@
     ],
     [
      "...",
-     10
+     11
     ]
    ],
    "alma": "match",
@@ -451575,90 +451995,9 @@
   }
  },
  {
-  "person_id": "pi-aaron-j-fernandez-00c6f6",
-  "source": "salary",
-  "source_ref": "1a6d8dc0a9bfc90f",
-  "score": 0.0,
-  "evidence": {
-   "minted": true
-  }
- },
- {
-  "person_id": "pi-aaron-j-fernandez-0bd177",
-  "source": "salary",
-  "source_ref": "203337b0ccc7f4a5",
-  "score": 0.0,
-  "evidence": {
-   "minted": true
-  }
- },
- {
-  "person_id": "pi-aaron-j-fernandez-0c7990",
-  "source": "salary",
-  "source_ref": "fc708d8b23dd3cbb",
-  "score": 0.0,
-  "evidence": {
-   "minted": true
-  }
- },
- {
-  "person_id": "pi-aaron-j-fernandez-22bc63",
-  "source": "salary",
-  "source_ref": "0de546c9e0b7bfdd",
-  "score": 0.0,
-  "evidence": {
-   "minted": true
-  }
- },
- {
-  "person_id": "pi-aaron-j-fernandez-38f6d1",
-  "source": "salary",
-  "source_ref": "889d1c03e7996a42",
-  "score": 0.0,
-  "evidence": {
-   "minted": true
-  }
- },
- {
   "person_id": "pi-aaron-j-fernandez-481e35",
   "source": "salary",
   "source_ref": "5cff9a5b19145c92",
-  "score": 0.0,
-  "evidence": {
-   "minted": true
-  }
- },
- {
-  "person_id": "pi-aaron-j-fernandez-6c1a8c",
-  "source": "salary",
-  "source_ref": "e0b3c23a31d96bbc",
-  "score": 0.0,
-  "evidence": {
-   "minted": true
-  }
- },
- {
-  "person_id": "pi-aaron-j-fernandez-6e6977",
-  "source": "salary",
-  "source_ref": "1c3161ef551d409c",
-  "score": 0.0,
-  "evidence": {
-   "minted": true
-  }
- },
- {
-  "person_id": "pi-aaron-j-fernandez-b3de9e",
-  "source": "salary",
-  "source_ref": "03037cfb716ea854",
-  "score": 0.0,
-  "evidence": {
-   "minted": true
-  }
- },
- {
-  "person_id": "pi-aaron-j-fernandez-d6a517",
-  "source": "salary",
-  "source_ref": "d5a8af7328f34519",
   "score": 0.0,
   "evidence": {
    "minted": true
@@ -538848,24 +539187,6 @@
   }
  },
  {
-  "person_id": "pi-clark-d-lea-13d2c2",
-  "source": "salary",
-  "source_ref": "c7aee3053743b265",
-  "score": 0.0,
-  "evidence": {
-   "minted": true
-  }
- },
- {
-  "person_id": "pi-clark-d-lea-63767a",
-  "source": "salary",
-  "source_ref": "39eb4a078487b8d7",
-  "score": 0.0,
-  "evidence": {
-   "minted": true
-  }
- },
- {
   "person_id": "pi-clark-d-lea-affad4",
   "source": "salary",
   "source_ref": "02f8f322e1cdec12",
@@ -540566,42 +540887,6 @@
   }
  },
  {
-  "person_id": "pi-cody-hawkins-364ab5",
-  "source": "salary",
-  "source_ref": "45d4b1b2a51c5233",
-  "score": 0.0,
-  "evidence": {
-   "minted": true
-  }
- },
- {
-  "person_id": "pi-cody-hawkins-7ca246",
-  "source": "salary",
-  "source_ref": "4f4c9b911fc817da",
-  "score": 0.0,
-  "evidence": {
-   "minted": true
-  }
- },
- {
-  "person_id": "pi-cody-hawkins-cdb273",
-  "source": "salary",
-  "source_ref": "0a637cc00f81cbf1",
-  "score": 0.0,
-  "evidence": {
-   "minted": true
-  }
- },
- {
-  "person_id": "pi-cody-hawkins-f8478c",
-  "source": "salary",
-  "source_ref": "27ace9419e6d9f8b",
-  "score": 0.0,
-  "evidence": {
-   "minted": true
-  }
- },
- {
   "person_id": "pi-cody-hooten-8c213a",
   "source": "salary",
   "source_ref": "d4632a121361149e",
@@ -540884,15 +541169,6 @@
   "person_id": "pi-cody-michael-dukquits-f79424",
   "source": "salary",
   "source_ref": "270bd0a81e3a6809",
-  "score": 0.0,
-  "evidence": {
-   "minted": true
-  }
- },
- {
-  "person_id": "pi-cody-n-hawkins-85c932",
-  "source": "salary",
-  "source_ref": "c2bdd83954f984cb",
   "score": 0.0,
   "evidence": {
    "minted": true
@@ -628861,15 +629137,6 @@
   "person_id": "pi-jacob-spavital-6bc209",
   "source": "salary",
   "source_ref": "a9247490f54a2fbc",
-  "score": 0.0,
-  "evidence": {
-   "minted": true
-  }
- },
- {
-  "person_id": "pi-jacob-spavital-8b7a27",
-  "source": "salary",
-  "source_ref": "61c5611640dd2d9f",
   "score": 0.0,
   "evidence": {
    "minted": true
@@ -810535,51 +810802,6 @@
   }
  },
  {
-  "person_id": "pi-paul-tortorella-0c9358",
-  "source": "salary",
-  "source_ref": "5017b38fa23322fd",
-  "score": 0.0,
-  "evidence": {
-   "minted": true
-  }
- },
- {
-  "person_id": "pi-paul-tortorella-3c1210",
-  "source": "salary",
-  "source_ref": "788bec786237cf82",
-  "score": 0.0,
-  "evidence": {
-   "minted": true
-  }
- },
- {
-  "person_id": "pi-paul-tortorella-40540c",
-  "source": "salary",
-  "source_ref": "d41be456336541c8",
-  "score": 0.0,
-  "evidence": {
-   "minted": true
-  }
- },
- {
-  "person_id": "pi-paul-tortorella-88bac1",
-  "source": "salary",
-  "source_ref": "8072095e2c68513f",
-  "score": 0.0,
-  "evidence": {
-   "minted": true
-  }
- },
- {
-  "person_id": "pi-paul-tortorella-bbd32e",
-  "source": "salary",
-  "source_ref": "38d7e082b8fa55c6",
-  "score": 0.0,
-  "evidence": {
-   "minted": true
-  }
- },
- {
   "person_id": "pi-paul-turner-825077",
   "source": "salary",
   "source_ref": "7ef92f5e77497164",
@@ -835239,15 +835461,6 @@
   "person_id": "pi-robert-schnibble-8ffcd2",
   "source": "salary",
   "source_ref": "c47bd2a3df29bf51",
-  "score": 0.0,
-  "evidence": {
-   "minted": true
-  }
- },
- {
-  "person_id": "pi-robert-shoop-6c83f5",
-  "source": "salary",
-  "source_ref": "85a3d2c9540e68bf",
   "score": 0.0,
   "evidence": {
    "minted": true
@@ -871902,42 +872115,6 @@
   "person_id": "pi-stephen-a-holeman-39a026",
   "source": "salary",
   "source_ref": "4965fc2ae26fe161",
-  "score": 0.0,
-  "evidence": {
-   "minted": true
-  }
- },
- {
-  "person_id": "pi-stephen-a-sarkisian-004dd2",
-  "source": "salary",
-  "source_ref": "f0b4dfd8652f07cf",
-  "score": 0.0,
-  "evidence": {
-   "minted": true
-  }
- },
- {
-  "person_id": "pi-stephen-a-sarkisian-3558fd",
-  "source": "salary",
-  "source_ref": "2c97bfb23b731745",
-  "score": 0.0,
-  "evidence": {
-   "minted": true
-  }
- },
- {
-  "person_id": "pi-stephen-a-sarkisian-8e7dfc",
-  "source": "salary",
-  "source_ref": "be2ee6827a7535d4",
-  "score": 0.0,
-  "evidence": {
-   "minted": true
-  }
- },
- {
-  "person_id": "pi-stephen-a-sarkisian-c775cd",
-  "source": "salary",
-  "source_ref": "5fe22a917a35f6ff",
   "score": 0.0,
   "evidence": {
    "minted": true

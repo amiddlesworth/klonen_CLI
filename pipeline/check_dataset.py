@@ -18,7 +18,7 @@ resolve.py's internals:
   - cleaned names, roles and excerpts (no class years, year ranges, '/ coach' artifacts,
     extractor annotations such as '(bio text: ...)' or '(role not stated)')
   - placeholder roles ('Coach', 'Staff') are roleGroup 'other'; 'Fullbacks' is a position
-  - end years are stated in the source (pipeline/work/extract, when present): a superseded stint
+  - end years are stated in the source (pipeline/extracts, else pipeline/work/extract, when present): a superseded stint
     whose source gives no end keeps an unknown end, never the season before the current role
   - edge rows are exactly the contiguous runs of seasons the pair overlapped (recomputed from
     the tenures), so separate overlap periods are separate rows (audit F10)
@@ -44,7 +44,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT.parent / "data"
-EXTRACT = ROOT / "work" / "extract"
+# the resolve input (python3 -I pipeline/resolve.py pipeline/extracts); the old work dir only without it
+EXTRACT = ROOT / "extracts" if (ROOT / "extracts").is_dir() else ROOT / "work" / "extract"
 DEMO_PERSON = ("p-justin-leatherman", "justin-leatherman", "ncaa-2751")
 
 # Extractor annotations that must not survive in a role string

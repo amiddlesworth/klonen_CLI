@@ -1917,71 +1917,6 @@
   ]
  },
  {
-  "personId": "p-cody-hawkins",
-  "personName": "Cody Hawkins",
-  "orgId": "ncaa-108",
-  "programId": "ncaa-108",
-  "employer": "University of California, Davis",
-  "state": "CA",
-  "payrollName": "Cody Hawkins",
-  "nameMatch": "exact",
-  "startYear": 2019,
-  "endYear": 2023,
-  "titles": [
-   "COACH AST 3"
-  ],
-  "football": true,
-  "basis": "extends_known_stint",
-  "flag": "from_public_record",
-  "sources": [
-   {
-    "type": "public_salary_record",
-    "url": "https://ucannualwage.ucop.edu/wage/",
-    "year": 2019,
-    "season": 2019,
-    "sourceId": "ca-uc-annual-wage",
-    "title": "COACH AST 3",
-    "yearBasis": "calendar"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://ucannualwage.ucop.edu/wage/",
-    "year": 2020,
-    "season": 2020,
-    "sourceId": "ca-uc-annual-wage",
-    "title": "COACH AST 3",
-    "yearBasis": "calendar"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://ucannualwage.ucop.edu/wage/",
-    "year": 2021,
-    "season": 2021,
-    "sourceId": "ca-uc-annual-wage",
-    "title": "COACH AST 3",
-    "yearBasis": "calendar"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://ucannualwage.ucop.edu/wage/",
-    "year": 2022,
-    "season": 2022,
-    "sourceId": "ca-uc-annual-wage",
-    "title": "COACH AST 3",
-    "yearBasis": "calendar"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://ucannualwage.ucop.edu/wage/",
-    "year": 2023,
-    "season": 2023,
-    "sourceId": "ca-uc-annual-wage",
-    "title": "COACH AST 3",
-    "yearBasis": "calendar"
-   }
-  ]
- },
- {
   "personId": "p-bobby-jay",
   "personName": "Bobby Jay",
   "orgId": "ncaa-295",
@@ -2515,53 +2450,6 @@
   ]
  },
  {
-  "personId": "p-paul-tortorella",
-  "personName": "Paul Tortorella",
-  "orgId": "ncaa-307",
-  "programId": "ncaa-307",
-  "employer": "Indiana University of Pennsylvania",
-  "state": "PA",
-  "payrollName": "Paul Tortorella",
-  "nameMatch": "exact",
-  "startYear": 2012,
-  "endYear": 2014,
-  "titles": [
-   "Assistant Football Coach"
-  ],
-  "football": true,
-  "basis": "extends_known_stint",
-  "flag": "from_public_record",
-  "sources": [
-   {
-    "type": "public_salary_record",
-    "url": "https://pennwatch.pa.gov/Employees/Salaries",
-    "year": 2012,
-    "season": 2012,
-    "sourceId": "pa-pennwatch-passhe",
-    "title": "Assistant Football Coach",
-    "yearBasis": "snapshot"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://pennwatch.pa.gov/Employees/Salaries",
-    "year": 2013,
-    "season": 2013,
-    "sourceId": "pa-pennwatch-passhe",
-    "title": "Assistant Football Coach",
-    "yearBasis": "snapshot"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://pennwatch.pa.gov/Employees/Salaries",
-    "year": 2014,
-    "season": 2014,
-    "sourceId": "pa-pennwatch-passhe",
-    "title": "Assistant Football Coach",
-    "yearBasis": "snapshot"
-   }
-  ]
- },
- {
   "personId": "p-jim-smith",
   "personName": "Jim Smith",
   "orgId": "ncaa-307",
@@ -2596,44 +2484,6 @@
     "sourceId": "pa-pennwatch-passhe",
     "title": "Assistant Football Coach",
     "yearBasis": "snapshot"
-   }
-  ]
- },
- {
-  "personId": "p-jake-spavital",
-  "personName": "Jake Spavital",
-  "orgId": "ncaa-107",
-  "programId": "ncaa-107",
-  "employer": "University of California, Berkeley",
-  "state": "CA",
-  "payrollName": "Jacob Spavital",
-  "nameMatch": "nickname",
-  "startYear": 2016,
-  "endYear": 2017,
-  "titles": [
-   "ASC HEAD COACH CRD 4"
-  ],
-  "football": true,
-  "basis": "extends_known_stint",
-  "flag": "from_public_record",
-  "sources": [
-   {
-    "type": "public_salary_record",
-    "url": "https://ucannualwage.ucop.edu/wage/",
-    "year": 2016,
-    "season": 2016,
-    "sourceId": "ca-uc-annual-wage",
-    "title": "ASC HEAD COACH CRD 4",
-    "yearBasis": "calendar"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://ucannualwage.ucop.edu/wage/",
-    "year": 2017,
-    "season": 2017,
-    "sourceId": "ca-uc-annual-wage",
-    "title": "ASC HEAD COACH CRD 4",
-    "yearBasis": "calendar"
    }
   ]
  },
@@ -4129,99 +3979,6 @@
     "sourceId": "pa-pennwatch-passhe",
     "title": "Asst Football Coach",
     "yearBasis": "snapshot"
-   }
-  ]
- },
- {
-  "personId": "p-aaron-fernandez",
-  "personName": "Aaron Fernandez",
-  "orgId": "ncaa-667",
-  "programId": "ncaa-667",
-  "employer": "Southern Utah University",
-  "state": "UT",
-  "payrollName": "Aaron J. Fernandez",
-  "nameMatch": "exact",
-  "startYear": 2013,
-  "endYear": 2020,
-  "titles": [
-   "Assistant Football Coach",
-   "Assistant Coach, Football"
-  ],
-  "football": true,
-  "basis": "extends_known_stint",
-  "flag": "from_public_record",
-  "sources": [
-   {
-    "type": "public_salary_record",
-    "url": "https://transparent.utah.gov/",
-    "year": 2014,
-    "season": 2013,
-    "sourceId": "ut-transparent-utah-v2",
-    "title": "Assistant Football Coach",
-    "yearBasis": "fiscal"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://transparent.utah.gov/",
-    "year": 2015,
-    "season": 2014,
-    "sourceId": "ut-transparent-utah-v2",
-    "title": "Assistant Football Coach",
-    "yearBasis": "fiscal"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://transparent.utah.gov/",
-    "year": 2016,
-    "season": 2015,
-    "sourceId": "ut-transparent-utah-v2",
-    "title": "Assistant Football Coach",
-    "yearBasis": "fiscal"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://transparent.utah.gov/",
-    "year": 2017,
-    "season": 2016,
-    "sourceId": "ut-transparent-utah-v2",
-    "title": "Assistant Football Coach",
-    "yearBasis": "fiscal"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://transparent.utah.gov/",
-    "year": 2018,
-    "season": 2017,
-    "sourceId": "ut-transparent-utah-v2",
-    "title": "Assistant Football Coach",
-    "yearBasis": "fiscal"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://transparent.utah.gov/",
-    "year": 2019,
-    "season": 2018,
-    "sourceId": "ut-transparent-utah-v2",
-    "title": "Assistant Football Coach",
-    "yearBasis": "fiscal"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://transparent.utah.gov/",
-    "year": 2020,
-    "season": 2019,
-    "sourceId": "ut-transparent-utah-v2",
-    "title": "Assistant Coach, Football",
-    "yearBasis": "fiscal"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://transparent.utah.gov/",
-    "year": 2021,
-    "season": 2020,
-    "sourceId": "ut-transparent-utah-v2",
-    "title": "Assistant Coach, Football",
-    "yearBasis": "fiscal"
    }
   ]
  },
@@ -5878,62 +5635,6 @@
   ]
  },
  {
-  "personId": "p-steve-sarkisian",
-  "personName": "Steve Sarkisian",
-  "orgId": "ncaa-756",
-  "programId": "ncaa-756",
-  "employer": "University of Washington",
-  "state": "WA",
-  "payrollName": "Stephen A Sarkisian",
-  "nameMatch": "nickname",
-  "startYear": 2010,
-  "endYear": 2013,
-  "titles": [
-   "COACH-FOOTBALL"
-  ],
-  "football": true,
-  "basis": "no_bio_stint_at_employer",
-  "flag": "from_public_record",
-  "sources": [
-   {
-    "type": "public_salary_record",
-    "url": "https://data.wa.gov/d/y3ds-rkew",
-    "year": 2010,
-    "season": 2010,
-    "sourceId": "wa-salaries-2010",
-    "title": "COACH-FOOTBALL",
-    "yearBasis": "calendar"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://data.wa.gov/d/y3ds-rkew",
-    "year": 2011,
-    "season": 2011,
-    "sourceId": "wa-salaries-2010",
-    "title": "COACH-FOOTBALL",
-    "yearBasis": "calendar"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://data.wa.gov/d/y3ds-rkew",
-    "year": 2012,
-    "season": 2012,
-    "sourceId": "wa-salaries-2010",
-    "title": "COACH-FOOTBALL",
-    "yearBasis": "calendar"
-   },
-   {
-    "type": "public_salary_record",
-    "url": "https://data.wa.gov/d/y3ds-rkew",
-    "year": 2013,
-    "season": 2013,
-    "sourceId": "wa-salaries-2010",
-    "title": "COACH-FOOTBALL",
-    "yearBasis": "calendar"
-   }
-  ]
- },
- {
   "personId": "p-zachary-hill",
   "personName": "Zachary Hill",
   "orgId": "ncaa-207",
@@ -6106,31 +5807,68 @@
   ]
  },
  {
-  "personId": "p-bob-shoop",
-  "personName": "Bob Shoop",
-  "orgId": "ncaa-418",
-  "programId": "ncaa-418",
-  "employer": "University of Michigan",
-  "state": "MI",
-  "payrollName": "Robert Shoop",
-  "nameMatch": "nickname",
-  "startYear": 2020,
-  "endYear": 2020,
+  "personId": "p-kevin-downing",
+  "personName": "Kevin Downing",
+  "orgId": "ncaa-1157",
+  "programId": "ncaa-1157",
+  "employer": "KENNESAW STATE UNIVERSITY",
+  "state": "GA",
+  "payrollName": "Kevin Lamont Downing",
+  "nameMatch": "exact",
+  "startYear": 2014,
+  "endYear": 2018,
   "titles": [
-   "Asst Football Coach"
+   "COACH",
+   "ASSISTANT COACH"
   ],
-  "football": true,
+  "football": false,
   "basis": "dates_for_undated_stint",
   "flag": "from_public_record",
   "sources": [
    {
     "type": "public_salary_record",
-    "url": "https://obp.umich.edu/wp-content/uploads/pubdata/michiganreports/um-salary-disclosure-2020.pdf",
-    "year": 2020,
-    "season": 2020,
-    "sourceId": "mi-umich-salary-disclosure",
-    "title": "Asst Football Coach",
-    "yearBasis": "snapshot"
+    "url": "https://open.ga.gov/download.html",
+    "year": 2015,
+    "season": 2014,
+    "sourceId": "ga-open-georgia",
+    "title": "COACH",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://open.ga.gov/download.html",
+    "year": 2016,
+    "season": 2015,
+    "sourceId": "ga-open-georgia",
+    "title": "COACH",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://open.ga.gov/download.html",
+    "year": 2017,
+    "season": 2016,
+    "sourceId": "ga-open-georgia",
+    "title": "ASSISTANT COACH",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://open.ga.gov/download.html",
+    "year": 2018,
+    "season": 2017,
+    "sourceId": "ga-open-georgia",
+    "title": "ASSISTANT COACH",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://open.ga.gov/download.html",
+    "year": 2019,
+    "season": 2018,
+    "sourceId": "ga-open-georgia",
+    "title": "ASSISTANT COACH",
+    "yearBasis": "fiscal"
    }
   ]
  },
