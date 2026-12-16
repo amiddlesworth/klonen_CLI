@@ -13,8 +13,13 @@ import { LEVEL_SHORT, levelRank } from "@/lib/format";
 
 /** organizations.level as its badge text ("NCAA D-III" -> "D-III", "NCAA D-I FBS" -> "FBS"), in SQL; the same map as levelShort(). */
 export function levelLabelSql(col: SQL | typeof organizations.level = organizations.level): SQL<string> {
-  const whens = Object.entries(LEVEL_SHORT).map(([level, short]) => sql`when ${level} then ${short}`);
-  return sql<string>`(case ${col} ${sql.join(whens, sql` `)} else replace(${col}, 'NCAA ', '') end)`;
+  // Literals, not parameters: the same expression appears in SELECT and GROUP BY, and Postgres only
+  // matches the two when they are textually identical (bound parameters get new numbers each time).
+  const lit = (v: string) => `'${v.replace(/'/g, "''")}'`;
+  const whens = Object.entries(LEVEL_SHORT)
+    .map(([level, short]) => `when ${lit(level)} then ${lit(short)}`)
+    .join(" ");
+  return sql<string>`(case ${col} ${sql.raw(whens)} else replace(${col}, 'NCAA ', '') end)`;
 }
 
 export type LevelCoverage = {

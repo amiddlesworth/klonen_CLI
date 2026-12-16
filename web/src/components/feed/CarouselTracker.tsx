@@ -8,10 +8,10 @@ import { Icon } from "@/components/ui/Icon";
 import { TextLink } from "@/components/ui/TextLink";
 import { cn } from "@/lib/cn";
 import type { CarouselTracker as Tracker, TrackerRow } from "@/lib/queries/feedx";
+import { feedHref, scopeLabel, type FeedScope } from "./scope";
 
-const MOVES_HREF = "/feed?filter=moves";
-/** The Moves list narrowed to one KPI (§8.3: each KPI links to its filtered list). */
-const kindHref = (kind: "hires" | "promotions" | "other") => `${MOVES_HREF}&kind=${kind}`;
+/** The Moves list, or narrowed to one KPI (§8.3: each KPI links to its filtered list), in the tracker's scope. */
+const movesHref = (scope: FeedScope, kind: "hires" | "promotions" | "other" | null = null) => feedHref("moves", { kind, scope });
 
 function Row({ row, max, separate }: { row: TrackerRow; max: number; separate?: boolean }) {
   const pct = Math.round((row.hires / max) * 100);
@@ -34,7 +34,8 @@ function Row({ row, max, separate }: { row: TrackerRow; max: number; separate?: 
 }
 
 /**
- * Carousel tracker (§8.5): title + season chip; "Division III · N programs with staff data"; KPI
+ * Carousel tracker (§8.5): title + season chip; "{scope} · N programs with staff data" (the feed's
+ * scope: a level, a conference or every level); KPI
  * strip (Hires · Promotions · Open jobs with a Sample chip), each KPI linking to its filtered list,
  * and a caption for the role changes that count in neither; box score of the top five conferences by
  * hires plus the viewer's conference (bold, "· yours", Iris bar); footer "All moves →".
@@ -42,7 +43,7 @@ function Row({ row, max, separate }: { row: TrackerRow; max: number; separate?: 
  * On phone the rail sits below the feed, so the Moves filter also shows this card at the top of the
  * list (the "tracker view" the phone summary opens); `idPrefix` keeps the two copies' ids apart.
  */
-export function CarouselTracker({ tracker, idPrefix = "", className }: { tracker: Tracker; idPrefix?: string; className?: string }) {
+export function CarouselTracker({ tracker, scope, idPrefix = "", className }: { tracker: Tracker; scope: FeedScope; idPrefix?: string; className?: string }) {
   const empty = tracker.hires + tracker.promotions === 0;
   const titleId = `${idPrefix}tracker-title`;
   return (
@@ -54,15 +55,15 @@ export function CarouselTracker({ tracker, idPrefix = "", className }: { tracker
         <Chip className="num">{String(tracker.season)}</Chip>
       </div>
       <p className="mt-0.5 text-caption text-fg-3">
-        Division III · <span className="num">{tracker.programs}</span> programs with staff data
+        {scopeLabel(scope)} · <span className="num">{tracker.programs}</span> programs with staff data
       </p>
       <StatGroup
         variant="kpi"
         label={`${tracker.season} carousel totals`}
         className="mt-3"
         stats={[
-          { value: tracker.hires, label: "Hires", href: kindHref("hires") },
-          { value: tracker.promotions, label: "Promotions", href: kindHref("promotions") },
+          { value: tracker.hires, label: "Hires", href: movesHref(scope, "hires") },
+          { value: tracker.promotions, label: "Promotions", href: movesHref(scope, "promotions") },
           {
             value: tracker.openJobs,
             label: "Open jobs",
@@ -75,7 +76,7 @@ export function CarouselTracker({ tracker, idPrefix = "", className }: { tracker
         // Every move is in the Moves list; these count in neither KPI, so the numbers add up (§11 rule 11).
         <p className="mt-2 text-caption text-fg-3">
           Plus{" "}
-          <Link href={kindHref("other")} className="num font-medium text-link underline underline-offset-2">
+          <Link href={movesHref(scope, "other")} className="num font-medium text-link underline underline-offset-2">
             {tracker.otherMoves} other role {tracker.otherMoves === 1 ? "change" : "changes"}
           </Link>{" "}
           at the same program
@@ -111,7 +112,7 @@ export function CarouselTracker({ tracker, idPrefix = "", className }: { tracker
         </table>
       )}
       <CardFooter>
-        <TextLink href={MOVES_HREF} arrow target24 className="text-small">
+        <TextLink href={movesHref(scope)} arrow target24 className="text-small">
           All moves
         </TextLink>
       </CardFooter>
@@ -124,10 +125,10 @@ export function CarouselTracker({ tracker, idPrefix = "", className }: { tracker
  * with the full tracker on top. The jobs number is the rail's Open jobs KPI; while every one is a
  * sample it reads "sample jobs", otherwise "open jobs" with the dashed Sample chip.
  */
-export function PhoneTrackerSummary({ tracker }: { tracker: Tracker }) {
+export function PhoneTrackerSummary({ tracker, scope }: { tracker: Tracker; scope: FeedScope }) {
   const allSample = tracker.sampleJobs > 0 && tracker.sampleJobs === tracker.openJobs;
   return (
-    <Link href={MOVES_HREF} className="flex min-h-16 items-center gap-3 border-y border-border bg-surface px-4 py-3 md:hidden">
+    <Link href={movesHref(scope)} className="flex min-h-16 items-center gap-3 border-y border-border bg-surface px-4 py-3 md:hidden">
       <span className="min-w-0 flex-1">
         <span className="block text-body font-semibold">Carousel tracker · {tracker.season}</span>
         <span className="mt-0.5 flex flex-wrap gap-x-3 text-small text-fg-2">

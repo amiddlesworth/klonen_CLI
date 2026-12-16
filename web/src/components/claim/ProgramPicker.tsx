@@ -1,12 +1,12 @@
 "use client";
 import { useEffect, useId, useMemo, useRef, useState, type KeyboardEvent } from "react";
 import { CircleAlert, Search, X } from "lucide-react";
-import { ConferenceBadge } from "@/components/data/Badges";
+import { ConferenceBadge, LevelBadge } from "@/components/data/Badges";
 import { CONTROL_CLASSES } from "@/components/ui/Field";
 import { Icon } from "@/components/ui/Icon";
 import { OrgMark } from "@/components/ui/OrgMark";
 import { cn } from "@/lib/cn";
-import { conferenceShort } from "@/lib/format";
+import { conferenceShort, levelProse, levelShort } from "@/lib/format";
 import { stateName } from "@/components/profile/model";
 import type { PickerProgram } from "@/lib/queries/claim";
 
@@ -28,7 +28,7 @@ const words = (text: string | null | undefined) => (text ?? "").toLowerCase().sp
 /**
  * Relevance tier for a query (lower is better), or null when the program doesn't match:
  * 1 name or short name starts with it · 2 a word in the name or short name starts with it ·
- * 3 conference abbreviation or state (abbreviation or full name) is exactly it · 4 a word in the
+ * 3 level ("FBS", "D-III", "Division III", "NAIA", "JUCO"), conference abbreviation or state (abbreviation or full name) is exactly it · 4 a word in the
  * conference's full name starts with it. A multi-word query that matches none of these as a whole
  * still matches (tier 5) when every word matches one of them on its own.
  */
@@ -40,7 +40,16 @@ function tier(p: PickerProgram, q: string): number | null {
   const qText = words(q).join(" ");
   if (qText && nameText.includes(` ${qText}`)) return 2;
   const abbr = (conferenceShort(p.conferenceAbbr) ?? "").toLowerCase();
-  const exact = [abbr, (p.conferenceAbbr ?? "").toLowerCase(), (p.state ?? "").toLowerCase(), (stateName(p.state) ?? "").toLowerCase()];
+  const level = (levelShort(p.level) ?? "").toLowerCase();
+  const exact = [
+    abbr,
+    (p.conferenceAbbr ?? "").toLowerCase(),
+    (p.state ?? "").toLowerCase(),
+    (stateName(p.state) ?? "").toLowerCase(),
+    level,
+    level.replace("-", ""),
+    (levelProse(p.level) ?? "").toLowerCase(),
+  ].filter(Boolean);
   if (exact.includes(q)) return 3;
   if (qText && ` ${words(p.conference).join(" ")}`.includes(` ${qText}`)) return 4;
   return null;
@@ -72,6 +81,8 @@ export function ProgramPicker({ id, programs, selected, onChange, excluded, erro
   const listRef = useRef<HTMLUListElement>(null);
   const listId = useId();
   const byId = useMemo(() => new Map(programs.map((p) => [p.id, p])), [programs]);
+  // Level chips only once the list spans more than one level (today every program is Division III).
+  const mixedLevels = useMemo(() => new Set(programs.map((p) => p.level)).size > 1, [programs]);
   const chosen = selected.map((sid) => byId.get(sid)).filter((p): p is PickerProgram => !!p);
 
   // Rank every match, alphabetical within a tier, then show the first MAX_RESULTS and say so.
@@ -221,6 +232,7 @@ export function ProgramPicker({ id, programs, selected, onChange, excluded, erro
                 <span className="min-w-0 flex-1">
                   <span className="block truncate text-small font-medium">{p.name}</span>
                   <span className="flex items-center gap-1.5 text-caption text-fg-3">
+                    {mixedLevels && <LevelBadge level={p.level} />}
                     <ConferenceBadge abbr={p.conferenceAbbr} name={p.conference} />
                     {p.state}
                   </span>

@@ -9,7 +9,7 @@ import { Icon } from "@/components/ui/Icon";
 import { PAGE_TITLE } from "@/components/ui/PageHeader";
 import { saveAvailability } from "@/lib/actions/availability";
 import { BRAND } from "@/lib/brand";
-import { availabilityStatus, type AvailabilityAudience } from "@/lib/format";
+import { availabilityStatus, levelsPhrase, type AvailabilityAudience } from "@/lib/format";
 import type { AvailabilitySettings, PickerProgram } from "@/lib/queries/claim";
 import { REGIONS, ROLE_CHOICES } from "./options";
 import { ProgramPicker } from "./ProgramPicker";
@@ -22,7 +22,7 @@ type AvailabilityFormProps = {
   programs: PickerProgram[];
   /** The coach's current program, always left out of the audience. */
   currentProgram: PickerProgram | null;
-  /** Division III programs per region value. */
+  /** Registry programs per region value (every covered level). */
   regionCounts: Record<string, number>;
 };
 
@@ -61,6 +61,8 @@ const GROUP_HELP = "mb-2.5 text-caption text-fg-3";
  * Cancel, both disabled until something changes. Saves through saveAvailability.
  */
 export function AvailabilityForm({ initial, programs, currentProgram, regionCounts }: AvailabilityFormProps) {
+  // "Division III programs" today; the levels follow the program list as levels are added.
+  const programsNoun = `${levelsPhrase([...programs.map((p) => p.level), currentProgram?.level])} programs`;
   const [draft, setDraft] = useState<Draft>(initial);
   const [saved, setSaved] = useState<Draft>(initial);
   const [justSaved, setJustSaved] = useState(false);
@@ -230,7 +232,7 @@ export function AvailabilityForm({ initial, programs, currentProgram, regionCoun
 
           <fieldset className={SECTION}>
             <legend className="float-left mb-0.5 w-full text-small font-semibold">Regions</legend>
-            <p className={GROUP_HELP}>Leave them all off for anywhere. Numbers are Division III programs in each region.</p>
+            <p className={GROUP_HELP}>Leave them all off for anywhere. Numbers are {programsNoun} in each region.</p>
             <div className="flex flex-wrap gap-2">
               {REGIONS.map((r) => (
                 <FilterChip

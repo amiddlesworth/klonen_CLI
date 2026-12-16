@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { CarouselTracker } from "@/components/feed/CarouselTracker";
+import { defaultScope } from "@/components/feed/scope";
 import { MiniProfile } from "@/components/feed/MiniProfile";
 import { PeopleYouMayKnow } from "@/components/feed/PeopleYouMayKnow";
 import { MarkNotificationsSeen } from "@/components/messaging/MarkNotificationsSeen";
@@ -57,13 +58,15 @@ export default async function NotificationsPage({ searchParams }: Props) {
   }
   const filter = parseFilter((await searchParams).filter);
   const feedViewer = await getFeedViewer(session);
+  // The rail tracker shows the viewer's own level, as the feed does by default.
+  const trackerScope = defaultScope(feedViewer.org?.level);
   const [items, seenAt, shellViewer, stats, pymk, tracker] = await Promise.all([
     listNotifications(session.user.id, session.person?.id ?? null),
     readNotificationsSeenAt(),
     getViewer(session),
     getMiniProfileStats(feedViewer).catch(() => null),
     getPeopleYouMayKnow(feedViewer).catch(() => []),
-    getCarouselTracker(feedViewer).catch(() => null),
+    getCarouselTracker(feedViewer, trackerScope).catch(() => null),
   ]);
   const hasNew = items.some((n) => !n.read && (!seenAt || n.createdAt > seenAt));
   const status = shellViewer.availability ? availabilityStatus(shellViewer.availability.open, shellViewer.availability.audience, shellViewer.orgShortName) : null;
@@ -72,7 +75,7 @@ export default async function NotificationsPage({ searchParams }: Props) {
       left={<MiniProfile viewer={feedViewer} stats={stats} status={status} />}
       right={
         <>
-          {tracker && <CarouselTracker tracker={tracker} />}
+          {tracker && <CarouselTracker tracker={tracker} scope={trackerScope} />}
           <PeopleYouMayKnow rows={pymk} />
         </>
       }

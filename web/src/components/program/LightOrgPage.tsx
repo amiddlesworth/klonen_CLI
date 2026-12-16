@@ -4,6 +4,8 @@ import { TwoColumnLayout } from "@/components/shell/Layouts";
 import { Card, CardHeader } from "@/components/ui/Card";
 import { EmptyState } from "@/components/ui/EmptyState";
 import { BRAND } from "@/lib/brand";
+import { levelsPhrase } from "@/lib/format";
+import { coveredLevels } from "@/lib/queries/levels";
 import { getProgramAlumni, getProgramPlayers, type ProgramCounts, type ProgramOrg } from "@/lib/queries/program";
 import { ALUMNI_PAGE_SIZE, AlumniList } from "./AlumniList";
 import { rangeHasInferred } from "./LedgerRange";
@@ -24,7 +26,8 @@ const KIND_NOUN: Record<ProgramOrg["kind"], string> = {
  * they coach now. No tabs, Follow or jobs.
  */
 export async function LightOrgPage({ org, counts, page, url, origin }: { org: ProgramOrg; counts: ProgramCounts; page: number; url: string; origin: string }) {
-  const [alumni, players] = await Promise.all([getProgramAlumni(org.id), getProgramPlayers(org.id)]);
+  const [alumni, players, covered] = await Promise.all([getProgramAlumni(org.id), getProgramPlayers(org.id), coveredLevels().catch(() => [])]);
+  const levels = levelsPhrase(covered);
   const noun = KIND_NOUN[org.kind];
   const stats = [
     { value: counts.coached, label: "Coached here" },
@@ -42,7 +45,7 @@ export async function LightOrgPage({ org, counts, page, url, origin }: { org: Pr
           <>
             This {noun} appears in the careers of coaches on {BRAND.name}. Full program pages with staff and jobs cover{" "}
             <Link href="/search?type=programs" className="font-medium text-link underline decoration-1 underline-offset-2 hover:decoration-2">
-              NCAA Division III football programs
+              {levels} football programs
             </Link>{" "}
             for now.
           </>

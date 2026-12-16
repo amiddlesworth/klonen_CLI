@@ -144,7 +144,7 @@ export type FeedMove = {
    */
   undated: PriorStint[];
   /**
-   * Past programs: org id → whether the coach only played there, and (for Division III programs, the
+   * Past programs: org id → whether the coach only played there, and (for college programs, the
    * only ones a feed viewer works at) the latest stint there, for the "coached at your program" facts
    * line. Kept small: this list is cached for every move of the season.
    */

@@ -18,7 +18,7 @@ export default function JobNotFound() {
         <EmptyState
           icon={Briefcase}
           title="This job isn't listed anymore, or the link is wrong."
-          description="Open jobs at Division III programs are all on the Jobs page."
+          description="Open jobs at college programs are all on the Jobs page."
           action={<ButtonLink href="/jobs">Browse jobs</ButtonLink>}
           spacing="lg"
         />

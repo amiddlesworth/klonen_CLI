@@ -1,9 +1,11 @@
-import { ExternalLink, Users } from "lucide-react";
+import { ChevronDown, ExternalLink, Users } from "lucide-react";
+import type { ReactNode } from "react";
 import { ContextLine } from "@/components/data/ContextLine";
 import { InferredFootnote, InferredYear } from "@/components/data/InferredYear";
 import { ButtonLink } from "@/components/ui/Button";
 import { Card, CardHeader } from "@/components/ui/Card";
 import { EmptyState } from "@/components/ui/EmptyState";
+import { Icon } from "@/components/ui/Icon";
 import { sourceDomain } from "@/lib/format";
 import { PROGRAM_STAFF_UNIT_LABEL, getProgramStaff, getStaffStints, staffLedger, type RangeYear, type StaffLedger, type ProgramOrg } from "@/lib/queries/program";
 import { LedgerPersonRow, LedgerUndated } from "./LedgerPersonRow";
@@ -15,6 +17,47 @@ function Year({ year }: { year: RangeYear }) {
     <span className="num whitespace-nowrap">
       {year.inferred ? <InferredYear reason={evidenceReason(year.evidence)}>{year.text}</InferredYear> : year.text}
     </span>
+  );
+}
+
+/** Rows shown per unit before "Show N more" (FBS and FCS staffs list 40–90 people). */
+export const UNIT_ROW_LIMIT = 12;
+/** A staff this size gets the "Jump to" unit links above the cards. */
+const BIG_STAFF = 40;
+
+/**
+ * The first UNIT_ROW_LIMIT rows (the viewer's own row is always among them), then the rest behind a
+ * native <details> "Show N more", so the page renders small and still expands without JavaScript.
+ */
+function UnitRows({ rows }: { rows: { key: string; node: ReactNode; isViewer: boolean }[] }) {
+  let head = rows.slice(0, UNIT_ROW_LIMIT);
+  let tail = rows.slice(UNIT_ROW_LIMIT);
+  const viewer = tail.find((r) => r.isViewer);
+  if (viewer) {
+    head = [...head.slice(0, UNIT_ROW_LIMIT - 1), viewer];
+    tail = [...rows.slice(UNIT_ROW_LIMIT - 1, UNIT_ROW_LIMIT), ...tail.filter((r) => r !== viewer)];
+  }
+  const list = (items: typeof rows, cls?: string) => (
+    <ul className={cls ?? "divide-y divide-divider"}>
+      {items.map((r) => (
+        <li key={r.key} className="py-3 first:pt-0 last:pb-0">
+          {r.node}
+        </li>
+      ))}
+    </ul>
+  );
+  if (!tail.length) return list(head);
+  return (
+    <>
+      {list(head)}
+      <details className="group/more mt-3 border-t border-divider pt-3">
+        <summary className="relative inline-flex h-8 cursor-pointer list-none items-center gap-1 rounded-xs text-small font-medium text-fg-2 transition-colors hover:text-fg-1 group-open/more:hidden max-md:h-11 [&::-webkit-details-marker]:hidden">
+          Show {tail.length} more
+          <Icon icon={ChevronDown} size={14} />
+        </summary>
+        {list(tail)}
+      </details>
+    </>
   );
 }
 
@@ -60,7 +103,9 @@ function TenureLine({ ledger, shortName }: { ledger: StaffLedger; shortName: str
 
 /**
  * Staff tab (§8.6): one card per unit in order Head coach · Offense · Defense · Special teams ·
- * Assistant coaches · Support staff; units without staff are hidden. The ledger shows the current
+ * Assistant coaches · Support staff; units without staff are hidden. Big staffs (FBS and FCS list
+ * 40–90 people) show 12 rows per unit with the rest behind "Show N more", and a "Jump to" row of unit
+ * links above the cards. The ledger shows the current
  * role's range ("2020–Present · 7 seasons", or "Start year not in source"); time at the program and
  * earlier roles here go in a second line when they differ. A registry program whose staff page we could
  * not read gets an honest empty state that links to the staff on its athletics site.
@@ -93,29 +138,43 @@ export async function StaffTab({ org, viewerPersonId }: { org: ProgramOrg; viewe
 
   const ledgers = new Map(units.flatMap((u) => u.people.map((p) => [p.id, staffLedger(stints.get(p.id) ?? [])] as const)));
   const firstInferredUnit = units.find((u) => u.people.some((p) => ledgers.get(p.id)?.inferred))?.unit;
+  const total = units.reduce((n, u) => n + u.people.length, 0);
 
   return (
     <>
+      {total >= BIG_STAFF && units.length > 1 && (
+        <nav aria-label="Staff units" className="flex flex-wrap items-center gap-x-4 gap-y-1 text-small max-md:px-4">
+          <span className="text-fg-2">Jump to</span>
+          {units.map(({ unit, people }) => (
+            <a key={unit} href={`#staff-${unit}`} className="target-24 font-medium text-link underline-offset-2 hover:underline">
+              {PROGRAM_STAFF_UNIT_LABEL[unit]} <span className="num font-normal text-fg-3">{people.length}</span>
+            </a>
+          ))}
+        </nav>
+      )}
       {units.map(({ unit, people }) => (
-        <Card key={unit} padding="main" aria-labelledby={`unit-${unit}`}>
+        <Card key={unit} id={`staff-${unit}`} padding="main" aria-labelledby={`unit-${unit}`} className="scroll-mt-16 md:scroll-mt-20">
           <CardHeader id={`unit-${unit}`} title={PROGRAM_STAFF_UNIT_LABEL[unit]} meta={peopleCount(people.length)} />
-          <ul className="divide-y divide-divider">
-            {people.map((p) => {
+          <UnitRows
+            rows={people.map((p) => {
               const ledger = ledgers.get(p.id)!;
               const dated = ledger.current.some((x) => x.startYear);
-              return (
-                <li key={p.id} className="py-3 first:pt-0 last:pb-0">
+              const isViewer = !!viewerPersonId && p.id === viewerPersonId;
+              return {
+                key: p.id,
+                isViewer,
+                node: (
                   <LedgerPersonRow
                     person={p}
-                    isViewer={!!viewerPersonId && p.id === viewerPersonId}
+                    isViewer={isViewer}
                     line={displayTitle(p.currentTitle)}
                     context={<TenureLine ledger={ledger} shortName={org.shortName} />}
                     ledger={dated ? <LedgerRange stints={ledger.current} /> : <LedgerUndated />}
                   />
-                </li>
-              );
+                ),
+              };
             })}
-          </ul>
+          />
           {unit === firstInferredUnit && <InferredFootnote className="mt-3" />}
         </Card>
       ))}

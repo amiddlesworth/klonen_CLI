@@ -178,7 +178,7 @@ export type PickerProgram = {
   state: string | null;
 };
 
-/** Every program in the registry (the 244 Division III programs), alphabetical. */
+/** Every program in the registry (every covered college level), alphabetical. */
 export async function getRegistryPrograms(): Promise<PickerProgram[]> {
   return db
     .select({

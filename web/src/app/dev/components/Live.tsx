@@ -89,7 +89,7 @@ export function LivePopover() {
   return (
     <Popover trigger="Showing Division III" triggerClassName={buttonClasses({ variant: "ghost" })} label="Feed scope" width={260}>
       <p className="text-small font-semibold">Feed scope</p>
-      <p className="mt-1 text-caption text-fg-3">Only Division III programs have staff data for now.</p>
+      <p className="mt-1 text-caption text-fg-3">Levels without staff data yet are listed but can&apos;t be chosen.</p>
     </Popover>
   );
 }

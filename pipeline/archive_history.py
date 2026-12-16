@@ -359,7 +359,7 @@ def main(argv: list[str]) -> int:
         ids = [p["id"] for p in chosen] if a.cmd == "pilot" else None
         outcome = run(chosen, staff, a.budget, progress)
         print("outcome:", outcome)
-    if a.cmd != "report":
+    if a.cmd != "report" and progress:  # never write an empty file over nothing
         rows = write_output(progress)
         print(f"wrote {OUT} ({len(rows)} program-seasons)")
     rep = report(progress, ids)

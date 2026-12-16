@@ -3,6 +3,7 @@ import { Card, CardFooter } from "@/components/ui/Card";
 import { Skeleton, SkeletonAvatar, SkeletonLine, SkeletonRegion, SkeletonRows, SkeletonText } from "@/components/ui/Skeleton";
 import type { FeedFilter } from "@/lib/queries/feedx";
 import { FeedToolbar } from "./FeedToolbar";
+import type { FeedScope } from "./scope";
 
 /** Feed item skeleton (§8.5 feed states): avatar, 2 headline lines, 3 record lines, the action bar outline. */
 function ItemSkeleton({ i }: { i: number }) {
@@ -38,7 +39,7 @@ function ItemSkeleton({ i }: { i: number }) {
  * Loading state of /feed: real chrome and layout, static --hover blocks (no shimmer). The toolbar is
  * the real one with the requested filter selected, so a segment responds the moment it is pressed.
  */
-export function FeedSkeleton({ filter = "all" }: { filter?: FeedFilter }) {
+export function FeedSkeleton({ filter = "all", scope }: { filter?: FeedFilter; scope: FeedScope }) {
   const left = (
     <Card padding="rail">
       <SkeletonAvatar size={48} />
@@ -82,7 +83,7 @@ export function FeedSkeleton({ filter = "all" }: { filter?: FeedFilter }) {
   return (
     <ThreeColumnLayout left={left} right={right} rightLabel="Carousel and suggestions">
       <h1 className="sr-only">Home feed</h1>
-      <FeedToolbar filter={filter} />
+      <FeedToolbar filter={filter} scope={scope} />
       <SkeletonRegion label="Loading your feed" className="flex flex-col gap-2 md:gap-3">
         {[0, 1, 2].map((i) => (
           <ItemSkeleton key={i} i={i} />

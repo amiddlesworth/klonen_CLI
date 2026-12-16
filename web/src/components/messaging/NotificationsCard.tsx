@@ -165,7 +165,7 @@ function describe(n: NotificationItem, profileSlug: string | null, viewerOrg: Vi
           sample: null,
         };
       }
-      // No move resolves (yet): the viewer's own tree, where moves show, rather than every move in D-III.
+      // No move resolves (yet): the viewer's own tree, where moves show, rather than every move at the viewer's level.
       return {
         href: profileSlug ? `/in/${profileSlug}/tree` : "/feed?filter=moves",
         visual: <IconTile icon={Network} />,

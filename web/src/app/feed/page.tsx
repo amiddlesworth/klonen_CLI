@@ -6,6 +6,7 @@ import { CarouselTracker, PhoneTrackerSummary } from "@/components/feed/Carousel
 import type { HideKind } from "@/components/feed/feedPrefs";
 import { FeedSkeleton } from "@/components/feed/FeedSkeleton";
 import { FeedKindNote, FeedPageNote, FeedToolbar } from "@/components/feed/FeedToolbar";
+import { feedHref as scopedFeedHref, parseScope, scopeLabel, scopeProse, type FeedScope } from "@/components/feed/scope";
 import { GroupCard } from "@/components/feed/GroupCard";
 import { JobCard } from "@/components/feed/JobCard";
 import { MilestoneCard, milestoneInferred } from "@/components/feed/MilestoneCard";
@@ -38,6 +39,7 @@ import {
   type FeedFilter,
   type MoveFilterKind,
 } from "@/lib/queries/feedx";
+import { getScopeMenu } from "@/lib/queries/feedScope";
 import { getSession, type Session } from "@/lib/session";
 
 type SearchParams = Promise<Record<string, string | string[] | undefined>>;
@@ -50,18 +52,13 @@ export async function generateMetadata({ searchParams }: { searchParams: SearchP
   const page = parsePage(sp.page);
   return {
     title: page > 1 ? `${FILTER_TITLE[filter]} · Page ${page}` : FILTER_TITLE[filter],
-    description: `Hires, promotions, milestones and jobs across Division III football for the ${CURRENT_SEASON} season.`,
+    description: `Hires, promotions, milestones and jobs across college football for the ${CURRENT_SEASON} season.`,
     robots: { index: false, follow: false },
   };
 }
 
-function feedHref(filter: FeedFilter, page = 1, kind: MoveFilterKind | null = null): string {
-  const q = new URLSearchParams();
-  if (filter !== "all") q.set("filter", filter);
-  if (kind) q.set("kind", kind);
-  if (page > 1) q.set("page", String(page));
-  const s = q.toString();
-  return s ? `/feed?${s}` : "/feed";
+function feedHref(filter: FeedFilter, page: number, kind: MoveFilterKind | null, scope: FeedScope): string {
+  return scopedFeedHref(filter, { page, kind, scope });
 }
 
 function entryInferred(e: FeedEntry, viewerOrgId: string | null): boolean {
@@ -98,32 +95,35 @@ export default async function FeedPage({ searchParams }: { searchParams: SearchP
   const filter = parseFilter(sp.filter);
   const page = parsePage(sp.page);
   const kind = filter === "moves" ? parseMoveKind(sp.kind) : null;
+  // Scope: ?level= and ?conference=, else the viewer's own level (the session's program).
+  const scope = parseScope(sp, session.org?.level);
 
   if (page > 1) {
     const viewer = await getFeedViewer(session);
-    if (page > (await getFeedTotalPages(viewer, filter, kind))) notFound();
+    if (page > (await getFeedTotalPages(viewer, filter, kind, scope))) notFound();
   }
 
   return (
-    <Suspense key={feedHref(filter, page, kind)} fallback={<FeedSkeleton filter={filter} />}>
-      <FeedView session={session} filter={filter} page={page} kind={kind} />
+    <Suspense key={feedHref(filter, page, kind, scope)} fallback={<FeedSkeleton filter={filter} scope={scope} />}>
+      <FeedView session={session} filter={filter} page={page} kind={kind} scope={scope} />
     </Suspense>
   );
 }
 
-type FeedViewProps = { session: NonNullable<Session>; filter: FeedFilter; page: number; kind: MoveFilterKind | null };
+type FeedViewProps = { session: NonNullable<Session>; filter: FeedFilter; page: number; kind: MoveFilterKind | null; scope: FeedScope };
 
 /** The feed with its rails: everything here loads behind the skeleton. */
-async function FeedView({ session, filter, page, kind }: FeedViewProps) {
+async function FeedView({ session, filter, page, kind, scope }: FeedViewProps) {
   const viewer = await getFeedViewer(session);
-  const [feed, shellViewer, tracker, pymk, stats, followed, openJobs] = await Promise.all([
-    getFeedPage(viewer, filter, page, kind),
+  const [feed, shellViewer, tracker, pymk, stats, followed, openJobs, scopeMenu] = await Promise.all([
+    getFeedPage(viewer, filter, page, kind, scope),
     getViewer(session),
-    getCarouselTracker(viewer),
+    getCarouselTracker(viewer, scope),
     getPeopleYouMayKnow(viewer),
     getMiniProfileStats(viewer),
     getFollowedPrograms(session.user.id),
     getFeedJobs(viewer),
+    getScopeMenu(scope, { level: viewer.org?.level ?? null, conferenceAbbr: viewer.org?.conferenceAbbr ?? null }, filter, kind),
   ]);
 
   const status = shellViewer.availability ? availabilityStatus(shellViewer.availability.open, shellViewer.availability.audience, shellViewer.orgShortName) : null;
@@ -134,7 +134,7 @@ async function FeedView({ session, filter, page, kind }: FeedViewProps) {
     openJobs.map((j) => ({ id: j.id, title: j.title, orgShortName: j.org.shortName })),
   );
   const lite = { name: viewer.name, tintKey: viewer.tintKey };
-  const nextHref = page < feed.totalPages ? feedHref(filter, page + 1, kind) : null;
+  const nextHref = page < feed.totalPages ? feedHref(filter, page + 1, kind, scope) : null;
 
   // The dotted-year footnote goes in the first card on the page that shows an inferred year (§6.2).
   const viewerOrgId = viewer.org?.id ?? null;
@@ -180,7 +180,7 @@ async function FeedView({ session, filter, page, kind }: FeedViewProps) {
       leftLabel="Your profile"
       right={
         <>
-          <CarouselTracker tracker={tracker} className={trackerView ? "max-md:hidden" : undefined} />
+          <CarouselTracker tracker={tracker} scope={scope} className={trackerView ? "max-md:hidden" : undefined} />
           <PeopleYouMayKnow rows={pymk} />
         </>
       }
@@ -190,22 +190,22 @@ async function FeedView({ session, filter, page, kind }: FeedViewProps) {
         <MeMenuStats viewer={viewer} stats={stats} shortcuts={shortcuts} />
       </MeMenuSummary>
       <h1 className="sr-only">Home feed</h1>
-      <FeedToolbar filter={filter} />
-      {feed.kind && <FeedKindNote kind={feed.kind} />}
-      {page > 1 && <FeedPageNote page={page} totalPages={feed.totalPages} topHref={feedHref(filter, 1, kind)} />}
-      {page === 1 && filter === "all" && !empty && <PhoneTrackerSummary tracker={tracker} />}
-      {trackerView && <CarouselTracker tracker={tracker} idPrefix="top-" className="md:hidden" />}
+      <FeedToolbar filter={filter} scope={scope} scopeMenu={scopeMenu} />
+      {feed.kind && <FeedKindNote kind={feed.kind} scope={scope} />}
+      {page > 1 && <FeedPageNote page={page} totalPages={feed.totalPages} topHref={feedHref(filter, 1, kind, scope)} />}
+      {page === 1 && filter === "all" && !empty && <PhoneTrackerSummary tracker={tracker} scope={scope} />}
+      {trackerView && <CarouselTracker tracker={tracker} scope={scope} idPrefix="top-" className="md:hidden" />}
 
       {empty ? (
         <Card padding="main">
           <EmptyState
             icon={filter === "jobs" ? Briefcase : filter === "milestones" ? Flag : Repeat}
-            title={`No ${noun} in Division III for ${CURRENT_SEASON} yet.`}
+            title={`No ${noun} in ${scopeProse(scope)} for ${CURRENT_SEASON} yet.`}
             description={`New ${noun} show up here first.`}
             action={
-              filter !== "all" ? (
+              filter !== "all" || !scope.isDefault ? (
                 <ButtonLink href="/feed" phone="large">
-                  Clear filter
+                  {filter !== "all" ? "Clear filter" : "Show your level"}
                 </ButtonLink>
               ) : undefined
             }
@@ -223,7 +223,7 @@ async function FeedView({ session, filter, page, kind }: FeedViewProps) {
             if (e.type === "milestone") return <MilestoneCard key={e.key} milestone={e.milestone} reason={e.reason} viewer={lite} showInferredNote={note} firstOfKind={first} />;
             return <MoveCard key={e.key} move={e.move} reason={e.reason} viewer={lite} viewerOrgId={viewerOrgId} showInferredNote={note} firstOfKind={first} />;
           })}
-          <TransactionsDigest moves={feed.digest} moreHref={nextHref} showInferredNote={digestNote} />
+          <TransactionsDigest moves={feed.digest} moreHref={nextHref} showInferredNote={digestNote} scopeLabel={scopeLabel(scope)} />
           {nextHref && feed.digest.length === 0 && (
             <div className="max-md:px-4">
               <ButtonLink href={nextHref} fullWidth phone="large">

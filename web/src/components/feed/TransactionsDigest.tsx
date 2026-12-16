@@ -16,6 +16,8 @@ type TransactionsDigestProps = {
   /** "Show more moves" target (the next feed page), or null on the last page. */
   moreHref: string | null;
   showInferredNote?: boolean;
+  /** The feed scope as the meta names it ("Division III", "NWC", "All levels"). */
+  scopeLabel: string;
 };
 
 /** Consecutive moves at one program share a row (the page's digest slice is sorted by program). */
@@ -34,11 +36,11 @@ function byProgram(moves: FeedMove[]): { org: FeedOrg; moves: FeedMove[] }[] {
  * Rows split by dividers: program 13/600 + conference chip once, then one AP sentence 13/20 per
  * move, each with its meta "New hire · source ↗". Footer: full-width secondary "Show more moves".
  */
-export function TransactionsDigest({ moves, moreHref, showInferredNote }: TransactionsDigestProps) {
+export function TransactionsDigest({ moves, moreHref, showInferredNote, scopeLabel }: TransactionsDigestProps) {
   if (!moves.length) return null;
   return (
     <Card padding="rail" aria-labelledby="digest-title">
-      <CardHeader id="digest-title" title="More staff moves" meta={`${CURRENT_SEASON} season · Division III`} />
+      <CardHeader id="digest-title" title="More staff moves" meta={`${CURRENT_SEASON} season · ${scopeLabel}`} />
       <ul>
         {byProgram(moves).map(({ org, moves: here }) => (
           <li key={org.id} className="border-t border-divider py-3 first:border-t-0 first:pt-1">

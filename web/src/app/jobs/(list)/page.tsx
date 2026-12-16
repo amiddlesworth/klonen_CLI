@@ -22,7 +22,7 @@ export async function generateMetadata({ searchParams }: PageProps): Promise<Met
   const title = q.q ? `Jobs matching "${q.q}"` : "Jobs";
   return {
     title,
-    description: `Open coaching and staff jobs at NCAA Division III football programs on ${BRAND.name}.`,
+    description: `Open coaching and staff jobs at college football programs on ${BRAND.name}.`,
   };
 }
 
@@ -74,7 +74,7 @@ export default async function JobsPage({ searchParams }: PageProps) {
             <h1 id="jobs-title" className="text-display-sm">
               Jobs
             </h1>
-            <p className="mt-0.5 text-small text-fg-2">Openings at Division III football programs. Sample and demo listings are labeled.</p>
+            <p className="mt-0.5 text-small text-fg-2">Openings at college football programs. Sample and demo listings are labeled.</p>
           </div>
           {isEmployer && (
             <ButtonLink href="/employers/jobs/new" icon={Plus} variant="secondary" className="max-md:hidden">
@@ -97,7 +97,7 @@ export default async function JobsPage({ searchParams }: PageProps) {
           <EmptyState
             icon={filtered ? SearchX : Briefcase}
             title={filtered ? "No jobs match these filters." : "No open jobs yet."}
-            description={filtered ? "Try fewer filters or a different keyword." : "New openings at Division III programs show up here first."}
+            description={filtered ? "Try fewer filters or a different keyword." : "New openings at college programs show up here first."}
             action={
               filtered ? (
                 <ButtonLink href="/jobs" scroll={false}>

@@ -115,7 +115,7 @@ export async function generateMetadata({ params, searchParams }: PageProps): Pro
 }
 
 /**
- * Program page (DESIGN.md §8.6) for any organization slug. Registry programs (NCAA D-III football)
+ * Program page (DESIGN.md §8.6) for any organization slug. Registry programs (college football, every covered level)
  * get the header card with Follow, tabs (?tab=staff|alumni|jobs) and a rail of conference peers,
  * coaches from here and a hiring card; every other organization gets the lighter page. A signed-in
  * viewer on their own program (session org) sees "your program" copy instead of Follow.
