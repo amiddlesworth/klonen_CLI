@@ -100,6 +100,16 @@ CASES = [
     ("Staff (Graduate Assistant)", ("ga_analyst", None)),
     ("Fullbacks", ("position_coach", "offense")),
     ("Tight Ends / Fullbacks", ("position_coach", "offense")),
+    # all-levels audit: pass/run game coordinator takes the side of the position it is paired with;
+    # administrative assistants and sport science / rehab / player development titles are support
+    ("Secondary coach / pass game coordinator", ("coordinator", "defense")),
+    ("Pass Game Coordinator (Corners & Nickels)", ("coordinator", "defense")),
+    ("Inside Linebackers Coach / Run Game Coordinator", ("coordinator", "defense")),
+    ("Pass Game Coordinator / Wide Receivers", ("coordinator", "offense")),
+    ("Offensive Administrative Assistant (Tight Ends)", ("support", "staff")),
+    ("Assistant Sport Scientist", ("support", "staff")),
+    ("Director, Rehab Coordinator", ("support", "staff")),
+    ("Assistant Director, Player Development", ("support", "staff")),
     # extractor annotations do not define the role
     ("Cornerbacks Coach (bio says wide receivers)", ("position_coach", "defense")),
     ("Assistant Coach (Defensive Line; bio says Offensive Line)", ("position_coach", "defense")),
@@ -252,6 +262,11 @@ def test_years_explicit() -> list[str]:
         ({"years_explicit": True, "start_year": 2015, "evidence": "Smith coached at Brown from 2015-17"}, True),
         ({"years_explicit": True, "start_year": 2022, "evidence": "Green was hired at Greensboro as the Quarterbacks Coach"}, True),  # not from a duration
         ({"years_explicit": False, "start_year": 2019, "evidence": "in 2019"}, False),
+        # the fall-year rule moved a stated end year: '2024-26' stored as 2024-2025 is not as stated
+        ({"years_explicit": True, "start_year": 2024, "end_year": 2025, "evidence": "2024-26: Tampa Catholic"}, False),
+        ({"years_explicit": True, "start_year": 2003, "end_year": 2006, "evidence": "Boston College (2003-2007)"}, False),
+        ({"years_explicit": True, "start_year": 2019, "end_year": 2019, "evidence": "Brown (2019-20)"}, True),
+        ({"years_explicit": True, "start_year": 2016, "end_year": 2020, "evidence": "Marshall (2016-20)"}, True),
     ]
     return [f"years_explicit({s}) != {w}" for s, w in cases if years_explicit(s) != w]
 
@@ -593,6 +608,8 @@ def test_org_kinds() -> list[str]:
         ("Phillips Academy", [], "high_school"),
     ]
     errors = [f"org_kind({n!r}) = {org_kind(n, l)}, want {w}" for n, l, w in cases if org_kind(n, l) != w]
+    if clean_conference_abbr("Mississippi Association of Community & Junior Colleges") != "MACJC" or clean_conference_abbr("Independent") != "Independent":
+        errors.append("NAIA/JUCO conferences get their short name")
     if clean_conference_abbr("NACC[g]") != "NACC" or clean_conference_abbr("SAA[m]") != "SAA" or crawl.clean_conference_abbr("NJAC[r]") != "NJAC":
         errors.append("conference footnotes are removed")
     i = idx()
@@ -944,11 +961,65 @@ def test_role_artifacts() -> list[str]:
     return errors
 
 
+def test_alllevels_audit_rows() -> list[str]:
+    """All-levels data audit: '(2014-present)' is still held; a job split into back-to-back rows is one
+    row; an undated row repeating a dated job is dropped; a staff title naming a coordinator job makes
+    the person a coordinator; a sentence shared by two rows at one org stays only with the row it names;
+    one school's duplicate org records merge; a name several registry schools share never joins a state."""
+    errors = []
+    held = _row("Director of strength and conditioning", 2014, None, evidence="Director of strength and conditioning - Middlebury College (2014-present)")
+    if not R.evidence_says_held(held):
+        errors.append("'(2014-present)' is still held")
+    if R.evidence_says_held(_row("Defensive Backs", 2014, None, evidence="He coached defensive backs from 2014 to 2016")):
+        errors.append("a closed range is not held")
+    a = _row("Head Coach", 2010, 2025, evidence="Head Coach (2010-2025)")
+    b = _row("Head Coach", 2026, None, evidence="enters his 17th season in 2026")
+    u = _row("Head Coach", None, None, evidence="the Red Flash head coach")
+    oc = _row("Offensive Coordinator", 2009, 2009)
+    for r in (a, b, u, oc):
+        r["sources"] = [{"type": "bio", "url": "x"}]
+    rows = [b, oc, u, a]
+    done = R.merge_duplicate_rows(rows)
+    if len(rows) != 2 or a not in rows or a["endYear"] is not None or a["startYear"] != 2010 or done["back_to_back_rows_merged"] != 1 \
+            or done["undated_duplicates_dropped"] != 1:
+        errors.append(f"merge_duplicate_rows: {[(r['role'], r['startYear'], r['endYear']) for r in rows]} {done}")
+    ol = _row("Offensive Line Coach", 2022, None)
+    cur, _ = choose_current([ol], "prog", "Offensive Coordinator / Offensive Line", "p", None)
+    if apply_staff_title(cur, "Offensive Coordinator / Offensive Line") != ["coordinator"] or (cur["roleGroup"], cur["unit"]) != ("coordinator", "offense"):
+        errors.append(f"a coordinator staff title makes a coordinator: {cur}")
+    ol, oc2 = _row("Offensive Line Coach", 2025, None), _row("Offensive Coordinator", 2024, None)
+    cur, _ = choose_current([ol, oc2], "prog", "Offensive Coordinator / Offensive Line / Pro Liaison", "p", None)
+    if cur is not oc2 or ol["endYear"] != CURRENT_SEASON:
+        errors.append(f"the coordinator row is current, the position row concurrent: {cur['role']} {ol['endYear']}")
+    if R.names_coordinator_job("Assistant to the Defensive Coordinator") or R.names_coordinator_job("JV Offensive Coordinator"):
+        errors.append("assistant-to and JV coordinator titles are not coordinator jobs")
+    ev = "Ruley arrived at Susquehanna in 2017 as defensive coordinator and inside linebackers coach"
+    ahc, dc = _row("Associate Head Coach", 2023, 2023, evidence=ev), _row("Defensive Coordinator / Inside Linebackers", 2017, 2023, evidence=ev)
+    other = _row("Assistant Coach", None, None, org="elsewhere", evidence=ev)
+    if R.drop_borrowed_evidence([ahc, dc, other]) != 1 or ahc["evidence"] is not None or dc["evidence"] != ev or other["evidence"] != ev:
+        errors.append("a shared sentence stays only with the row it names")
+    orgs, flags = {"org-iowa-wesleyan-college": {"id": "org-iowa-wesleyan-college", "slug": "iowa-wesleyan-college", "name": "Iowa Wesleyan College",
+                                                 "state": None, "level": None, "kind": "college"}}, {"org-iowa-wesleyan-university": {"ambiguous"}}
+    tgt = R.merge_orgs("org-iowa-wesleyan-college", orgs, flags)
+    if tgt != "org-iowa-wesleyan-university" or orgs[tgt]["state"] != "IA" or tgt in flags or R.merge_orgs("ncaa-1", orgs, flags) != "ncaa-1":
+        errors.append(f"merge_orgs: {tgt} {orgs.get(tgt)}")
+    orgs["ncaa-518"] = {"id": "ncaa-518", "name": "The Ohio State University"}
+    if R.merge_orgs("org-ohio-state-university-athletics", orgs, flags) != "ncaa-518":
+        errors.append("Ohio State athletics department records are Ohio State")
+    q1, q2 = org_query("Lincoln University (Calif.)"), org_query("Lincoln University")
+    i1 = {"q": q1, "level": "NJCAA/JUCO", "hint": q1["hint"], "how": "none"}
+    i2 = {"q": q2, "level": None, "hint": None, "how": "unconfirmed"}
+    assign_unmatched("lincoln university", [i1, i2], shared=True)
+    if i1["key"] == i2["key"] or not i2.get("ambiguous"):
+        errors.append(f"an unhinted shared name stays apart and ambiguous: {i1['key']} {i2['key']} {i2.get('ambiguous')}")
+    return errors
+
+
 TESTS = [test_classify, test_sport, test_names, test_roles_and_titles, test_split, test_years_explicit, test_spans_and_edges,
          test_superseded_stints, test_f10_hendrix, test_staff_title, test_slugs,
          test_org_matching, test_unmatched_keys, test_org_kinds, test_bio_excerpt, test_crawl_politeness, test_parse_staff,
          test_salary_matching, test_head_coach_titles, test_staff_title_fallback, test_interim_beside_head_coach,
-         test_next_season_starts, test_role_artifacts]
+         test_next_season_starts, test_role_artifacts, test_alllevels_audit_rows]
 
 
 def main() -> int:

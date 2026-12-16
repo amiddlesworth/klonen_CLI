@@ -198,8 +198,9 @@ def main() -> int:
             if t["isCurrent"] or e is None or not t.get("evidence") or t["evidence"] not in src:
                 continue
             allowed = stated_end_years(src[t["evidence"]])
-            if t["orgId"] == current_org.get(t["personId"]):
-                allowed.add(season)  # a concurrent role at the current program (the staff page names it)
+            if t["orgId"] == current_org.get(t["personId"]) or re.search(
+                    rf"\b{t['startYear']}\s*(?:[-–—]|\bto\b|\bthrough\b|\buntil\b)\s*(?:present|current|now|today)\b", t["evidence"], re.I):
+                allowed.add(season)  # a concurrent role at the current program (the staff page names it), or '(2014-present)'
             if e not in allowed:
                 fail("end years are stated in the source (no invented continuous tenure)",
                      (t["personId"], t["orgId"], t["role"], t["startYear"], e))

@@ -184,11 +184,27 @@ def level_of(member: dict) -> str:
     return {2: "NCAA D-II", 3: "NCAA D-III"}[d]
 
 
+# NAIA and junior-college conferences have no abbreviation in the registry (it repeats the full name),
+# which overflows the conference chip on a phone: the short names these leagues use themselves.
+CONFERENCE_SHORT = {
+    "Appalachian Athletic Conference": "AAC", "Frontier Conference": "Frontier", "Great Plains Athletic Conference": "GPAC",
+    "Heart of America Athletic Conference": "Heart", "Kansas Collegiate Athletic Conference": "KCAC",
+    "Mid-South Conference": "Mid-South", "Mid-States Football Association": "MSFA", "Sooner Athletic Conference": "SAC",
+    "The Sun Conference": "Sun", "Bay 6 League": "Bay 6", "Central League": "Central", "Golden Coast League": "Golden Coast",
+    "Metro League": "Metro", "Norcal League": "Norcal", "Northern League": "Northern", "Pacific 7 League": "Pacific 7",
+    "Pacific League": "Pacific", "Southern League": "Southern", "Valley League": "Valley",
+    "Georgia Collegiate Athletic Association": "GCAA", "Iowa Community College Athletic Conference": "ICCAC",
+    "Kansas Jayhawk Community College Conference": "KJCCC", "Minnesota College Athletic Conference": "MCAC",
+    "Mississippi Association of Community & Junior Colleges": "MACJC", "Southwest Junior College Football Conference": "SWJCFC",
+}
+
+
 def clean_conference_abbr(abbr: str | None) -> str | None:
-    """Drop Wikipedia footnote markers: 'NACC[g]' -> 'NACC'."""
+    """Drop Wikipedia footnote markers: 'NACC[g]' -> 'NACC'; a full NAIA/JUCO conference name -> its short name."""
     if not abbr:
         return abbr
-    return re.sub(r"\s*\[[^\]]*\]", "", abbr).strip() or None
+    abbr = re.sub(r"\s*\[[^\]]*\]", "", abbr).strip() or None
+    return CONFERENCE_SHORT.get(abbr, abbr) if abbr else None
 
 
 # Names the alias rules cannot derive: extracted spelling -> NCAA official name
@@ -255,7 +271,41 @@ MANUAL_ALIASES = {
     "Southern Illinois University": "Southern Illinois University at Carbondale",
     "Southern Illinois": "Southern Illinois University at Carbondale",
     "Texas A&M University": "Texas A&M University, College Station",
+    "Miami University": "Miami University (Ohio)",  # the Ohio school's own name ('University of Miami' is Florida)
 }
+
+# One school split into two org records by its spelling (old name, an athletics-department name, a
+# level suffix): merged into one record so people there share a staff (and tree edges).
+# source org id -> target org id; ORG_FIX sets the target's fields when the target is not a registry program.
+ORG_MERGE = {
+    "org-concordia-university-mi": "org-concordia-university-ann-arbor-mi",  # 'Concordia (Mich.)'
+    "org-iowa-wesleyan-college": "org-iowa-wesleyan-university",
+    "org-iowa-wesleyan-university-naia": "org-iowa-wesleyan-university",
+    "org-iowa-wesleyan-university-ncaa-d-iii": "org-iowa-wesleyan-university",
+    "org-northwestern-university-athletics": "ncaa-509",
+    "org-ohio-state-university-athletics": "ncaa-518",
+    "org-ohio-state-university-department-athletics": "ncaa-518",
+    "org-cumberland-college-ky": "naia-the-cumberlands",  # renamed University of the Cumberlands in 2005
+}
+ORG_FIX = {
+    "org-iowa-wesleyan-university": {"name": "Iowa Wesleyan University", "shortName": "Iowa Wesleyan", "state": "IA",
+                                     "kind": "college", "level": None},  # NAIA and NCAA D-III over the years; closed 2023
+}
+
+
+def merge_orgs(oid: str, orgs: dict[str, dict], flags: dict[str, set[str]]) -> str:
+    """The org id a stint matched to `oid` belongs to (ORG_MERGE), creating a non-registry target from
+    the source record when needed."""
+    target = ORG_MERGE.get(oid)
+    if not target:
+        return oid
+    if target not in orgs:
+        orgs[target] = dict(orgs[oid], id=target, slug=target[4:] if target.startswith("org-") else target)
+    if target in ORG_FIX:
+        orgs[target].update(ORG_FIX[target])
+        flags.pop(target, None)  # one school, known: not ambiguous
+    return target
+
 
 # Schools outside the NCAA list that were renamed: old normalized name -> current name
 RENAMED = {
@@ -299,7 +349,8 @@ DEF = r"defens|linebacker|\blbs?\b|defensive back|secondary|safet|cornerback|\bc
 ST = r"special teams|kicker|punter|kicking|\bst coordinator|\bspecialists?\b|long snap|snappers"
 SUPPORT = (r"strength|conditioning|performance|operations|\bops\b|director of|equipment|video|\bfilm|athletic train|manager|"
            r"personnel|recruiting|administrative|nutrition|creative|social media|chaplain|academic|athletic director|"
-           r"athletics director|\bad\b|consultant|advis[eo]r|chief of staff|turf|facilit")
+           r"athletics director|\bad\b|consultant|advis[eo]r|chief of staff|turf|facilit|\bdirector\b|scien|rehab|player development|"
+           r"sports medicine|athletic trainer")
 HC_PHRASE = re.compile(r"\bhead (foo?t?ball )?coach\b|\bhc\b")  # 'Head Fooball Coach' (a staff-page typo) too
 # Qualifiers that make a "head coach" phrase something other than the varsity football head coach
 HC_NOT = re.compile(
@@ -337,6 +388,8 @@ COORD = re.compile(
 NON_UNIT_COORD = re.compile(r"\b(video|recruiting|academic|camp|community|social media|operations|equipment|travel|personnel|on-campus|game day|instant replay)\b")
 GA = re.compile(r"graduate assistant|\bga\b|\bg\.a\.|analyst|quality control|\bqc\b|\bintern\b|internship|student assistant|student coach|volunteer|\bfellow\b")
 MANAGER = re.compile(r"student manager|team manager|equipment manager")
+GAME_COORD = re.compile(r"\b(pass(ing)?|run(ning)?) game\b")
+ADMIN_ASSISTANT = re.compile(r"\b(administrative|admin\.?|executive|office) (assistant|asst\b)")
 
 
 def _top_level_split(s: str, seps: str = "/|;") -> list[str]:
@@ -492,7 +545,9 @@ def classify(role: str, as_player: bool = False) -> tuple[str, str | None]:
         unit = "special_teams"
     if re.search(DEF, r2):
         unit = "defense"
-    if re.search(OFF, r2) and not re.search(r"defens", r2):
+    # 'pass game' / 'run game' name a coordinator job on either side of the ball: it takes the side of
+    # the position it is paired with ('Secondary Coach / Pass Game Coordinator' is defense)
+    if re.search(OFF, r2) and not re.search(r"defens", r2) and (re.search(OFF, GAME_COORD.sub(" ", r2)) or not re.search(DEF, r2)):
         unit = "offense"
     if is_head_coach(r):
         return "head_coach", None
@@ -511,6 +566,8 @@ def classify(role: str, as_player: bool = False) -> tuple[str, str | None]:
             return "coordinator", unit
     if GA.search(r2):
         return "ga_analyst", unit
+    if ADMIN_ASSISTANT.search(r2) and not re.search(r"\bcoach", r2):
+        return "support", "staff"  # 'Offensive Administrative Assistant (Tight Ends)' assists the staff; it coaches no position
     if MANAGER.search(r2) and not re.search(r"\bcoach", r2):
         return "support", "staff"
     if re.search(SUPPORT, r2) and not unit:
@@ -782,7 +839,29 @@ def years_explicit(stint: dict) -> bool:
         return stint.get("end_year") is not None and evidence_has_year(ev, stint.get("end_year"))
     if not evidence_has_year(ev, start) and DURATION.search(ev):
         return False
+    end = stint.get("end_year")
+    if end is not None and end != start and re.search(rf"\b{start}\s*[-–—/]\s*(?:{end + 1}|{str(end + 1)[2:]})\b", ev):
+        return False  # the fall-year rule moved a stated end year ('2024-26' stored as 2024-2025): not as stated
     return True
+
+
+def drop_borrowed_evidence(rows: list[dict]) -> int:
+    """One person's rows, in place. When one source sentence is the evidence of several rows at one org (a role
+    split from a ';'-joined role, or two roles the extractor read from one sentence), a row keeps it
+    only if the sentence names the row's role or its start year: 'Associate Head Coach (2023)' does not
+    show 'Ruley arrived at Susquehanna in 2017 as defensive coordinator' as its source. Returns the count."""
+    uses = Counter((r["orgId"], r["evidence"]) for r in rows if r.get("evidence"))
+    dropped = 0
+    for r in rows:
+        ev = r.get("evidence")
+        if not ev or uses[(r["orgId"], ev)] < 2 or r["asPlayer"]:
+            continue
+        words = _title_tokens(r["role"])
+        if not words or evidence_has_year(ev, r["startYear"]) or words & _title_tokens(ev):
+            continue
+        r["evidence"] = None
+        dropped += 1
+    return dropped
 
 
 # ------------------------------------------------------------------ bio excerpt
@@ -920,7 +999,9 @@ class OrgIndex:
                 "id": oid, "slug": reg["slug"] if reg else slugify(name), "name": name,
                 "shortName": short, "nickname": reg["nickname"] if reg else None, "kind": "college",
                 "level": level_of(football.get(m["orgId"]) or m),  # football division when the school sponsors football
-                "conference": (m.get("conferenceName") or "").strip() or None,
+                # the football conference (the registry's), not the all-sports one: Notre Dame plays football as an
+                # Independent, not in the Atlantic Coast Conference; the name and the abbreviation must agree
+                "conference": ((reg.get("conference") if reg else None) or (m.get("conferenceName") or "")).strip() or None,
                 "conferenceAbbr": clean_conference_abbr(reg["conference_abbr"]) if reg else None,
                 "state": state, "athleticsUrl": reg["athletics_url"] if reg else (
                     f"https://{m['athleticWebUrl'].replace('https://', '').replace('http://', '').strip('/')}" if m.get("athleticWebUrl") else None),
@@ -1153,14 +1234,16 @@ def placeholder_kind(raw: str, level: str | None) -> str:
     return "other"
 
 
-def assign_unmatched(core: str, infos: list[dict]) -> None:
+def assign_unmatched(core: str, infos: list[dict], shared: bool = False) -> None:
     """Give every unmatched stint of one normalized name an org key (id, state).
 
     Stints with a state hint go to '<name>-<state>'. For a college name with a single
     hinted state, unhinted stints join it unless their level disagrees. Otherwise the
     unhinted stints share '<name>' (split by level when the levels conflict), and that org
     is marked ambiguous when the name is known to belong to several schools (different
-    states hinted, conflicting levels, or tied NCAA candidates): it gets no tree edges."""
+    states hinted, conflicting levels, tied NCAA candidates, or `shared`: registry programs in
+    several states carry the name, like 'Lincoln University'): it gets no tree edges, and an
+    unhinted stint never joins the one hinted state."""
     base_id = "org-" + (slugify(core)[:80] or "unnamed")
     names = Counter(i["q"]["key_name"] for i in infos)
     kind = org_kind(names.most_common(1)[0][0], [i["level"] for i in infos])
@@ -1171,7 +1254,7 @@ def assign_unmatched(core: str, infos: list[dict]) -> None:
     nostate = [i for i in infos if not i["hint"]]
     if not nostate:
         return
-    tied = any(i["how"] == "ambiguous" for i in nostate)
+    tied = shared or any(i["how"] == "ambiguous" for i in nostate)
     if kind == "college" and len(states) == 1 and not tied:
         st = states[0]
         bucket = {i["level"] for i in infos if i["hint"] == st and i["level"] in COLLEGE_LEVELS}
@@ -1353,6 +1436,60 @@ def assign_slugs(people: list[tuple[str, str, str, str]]) -> list[str]:
     return out  # type: ignore[return-value]
 
 
+# ------------------------------------------------------------------ duplicate rows and held roles
+HELD_NOW = r"(?:present|current|now|today)"
+
+
+def evidence_says_held(t: dict) -> bool:
+    """The evidence states the open stint is still held: '(2014-present)', '2022 to present'."""
+    s, ev = t.get("startYear"), t.get("evidence") or ""
+    if s is None or t.get("endYear") is not None or t.get("asPlayer"):
+        return False
+    short = str(s)[2:]
+    return bool(re.search(rf"(?:\b{s}|[‘’']{short})\s*(?:[-–—]|\bto\b|\bthrough\b|\buntil\b)\s*{HELD_NOW}\b", ev, re.I))
+
+
+def _same_job(a: dict, b: dict) -> bool:
+    return (a["orgId"], _norm_text(a["role"]), a["asPlayer"], a["sport"]) == (b["orgId"], _norm_text(b["role"]), b["asPlayer"], b["sport"])
+
+
+def merge_duplicate_rows(rows: list[dict]) -> Counter:
+    """One person's rows, in place: a job split into back-to-back rows ('Head Coach 2010-2025' and
+    'Head Coach 2026-') becomes one row, and an undated row that repeats a dated row's job (same org
+    and role) is dropped. Returns what was done."""
+    done: Counter = Counter()
+    rows.sort(key=lambda r: (r["startYear"] is None, r["startYear"] or 0))
+    i = 0
+    while i < len(rows):
+        a = rows[i]
+        j = i + 1
+        while j < len(rows):
+            b = rows[j]
+            if (_same_job(a, b) and a["startYear"] is not None and b["startYear"] is not None and a["endYear"] is not None
+                    and a["startYear"] <= b["startYear"] <= a["endYear"] + 1):
+                if b["endYear"] is None or b["endYear"] > a["endYear"]:
+                    a["evidence"] = b["evidence"] or a["evidence"]  # the sentence that states the (later) end
+                a["endYear"] = None if b["endYear"] is None else max(a["endYear"], b["endYear"])
+                a["yearsExplicit"] = a["yearsExplicit"] and b["yearsExplicit"]
+                for src in b.get("sources") or []:
+                    if src not in a["sources"]:
+                        a["sources"].append(src)
+                del rows[j]
+                done["back_to_back_rows_merged"] += 1
+                continue
+            j += 1
+        i += 1
+    dated = [r for r in rows if r["startYear"] is not None]
+    keep = []
+    for r in rows:
+        if r["startYear"] is None and r["endYear"] is None and not r["asPlayer"] and any(_same_job(r, d) for d in dated):
+            done["undated_duplicates_dropped"] += 1
+            continue
+        keep.append(r)
+    rows[:] = keep
+    return done
+
+
 # ------------------------------------------------------------------ current stint
 def choose_current(rows: list[dict], prog_id: str, title: str, pid: str, url: str | None) -> tuple[dict, bool]:
     """Pick (and mark) the current stint among a person's tenure rows; returns (current, staff_page_only).
@@ -1381,8 +1518,10 @@ def choose_current(rows: list[dict], prog_id: str, title: str, pid: str, url: st
         return current, True
     title_is_hc = is_head_coach(title)
     judge = bool(title) and (title_is_hc or title_names_job(title))
+    title_coord = names_coordinator_job(title)
     current = max(open_rows, key=lambda r: (
         (r["roleGroup"] == "head_coach") == title_is_hc if judge else True,  # agrees with the staff page on head coach
+        r["roleGroup"] == "coordinator" if title_coord else True,  # the staff page names a coordinator job
         _title_overlap(r["role"], title) >= 0.5,  # names the current title
         r["startYear"] is not None, r["startYear"] or 0, _title_overlap(r["role"], title),
         len(_title_tokens(r["role"]) & _title_tokens(title))))
@@ -1403,6 +1542,17 @@ def choose_current(rows: list[dict], prog_id: str, title: str, pid: str, url: st
     return current, False
 
 
+UNIT_COORD_TITLE = re.compile(r"\b(co-?)?(offensive|defensive|special teams)\s+coordinator\b|\b(co-?)?(oc|dc|stc)\b", re.I)
+
+
+def names_coordinator_job(title: str | None) -> bool:
+    """The staff-page title names an offensive, defensive or special teams coordinator job (not a
+    junior varsity one, not an assistant to one)."""
+    if not title or not UNIT_COORD_TITLE.search(title) or is_head_coach(title):
+        return False
+    return classify(title, False)[0] == "coordinator" and not re.search(r"\b(assistant|asst\.?) to\b", title, re.I)
+
+
 def apply_staff_title(current: dict, title: str) -> list[str]:
     """The staff page is the current source. The current stint takes the staff-page title (role,
     roleGroup and unit) when the bio's role for it disagrees on head coach ('head_coach'), when the
@@ -1421,10 +1571,14 @@ def apply_staff_title(current: dict, title: str) -> list[str]:
             reasons.append("noted")
     hc_conflict = is_head_coach(title) != (current["roleGroup"] == "head_coach") and (is_head_coach(title) or title_names_job(title))
     placeholder = current["roleGroup"] == "other" and classify(title, False)[0] != "other"
-    if hc_conflict or placeholder:
+    # the staff page names a coordinator job the bio's current role does not ('Offensive Coordinator /
+    # Offensive Line' over a bio role 'Offensive Line'): the person is a coordinator now
+    coordinator = (not hc_conflict and not placeholder and current["roleGroup"] in ("position_coach", "ga_analyst", "support", "other")
+                   and names_coordinator_job(title))
+    if hc_conflict or placeholder or coordinator:
         current["role"] = title
         current["roleGroup"], current["unit"] = classify(title, False)
-        reasons.append("head_coach" if hc_conflict else "placeholder")
+        reasons.append("head_coach" if hc_conflict else "placeholder" if placeholder else "coordinator")
     return reasons
 
 
@@ -2014,7 +2168,9 @@ def main(extract_dir: Path, out_dir: Path | None = None, salary_file: Path | Non
             continue
         groups_u[info["q"]["n_key"] or norm_org(info["q"]["raw"])].append(info)
     for core, infos in groups_u.items():
-        assign_unmatched(core, infos)
+        toks = distinctive(core)
+        shared = len({idx.orgs[o]["state"] for o in idx.by_tokens.get(toks, ())}) > 1 if toks else False
+        assign_unmatched(core, infos, shared)
     unmatched: dict[str, dict] = {}
     for _, s, info in pending:
         if "key" not in info:
@@ -2055,6 +2211,11 @@ def main(extract_dir: Path, out_dir: Path | None = None, salary_file: Path | Non
             idx.flags[oid].add("placeholder")
             info["oid"] = oid
             idx.stats["placeholder"] += 1
+
+    for _, s, info in pending:
+        info["oid"] = merge_orgs(info["oid"], idx.orgs, idx.flags)
+        if info["oid"] in ORG_FIX:
+            idx.flags.pop(info["oid"], None)
 
     # ------------------------------------------------------------ people and tenures
     stints_by_person: dict[int, list[tuple[dict, dict]]] = defaultdict(list)
@@ -2099,7 +2260,13 @@ def main(extract_dir: Path, out_dir: Path | None = None, salary_file: Path | Non
                 "_fromBio": True, "_splitFrom": s.get("split_from"), "_titleNote": current_title_note(s.get("role") or ""),
                 "sources": [{"type": "bio", "url": s.get("_src") or url}],
             })
+        stats_extra["borrowed_evidence_dropped"] += drop_borrowed_evidence(rows)
+        stats_extra.update(merge_duplicate_rows(rows))
         current, staff_only = choose_current(rows, prog["id"], title, pid, url)
+        for r in rows:
+            if r is not current and evidence_says_held(r):
+                r["endYear"] = CURRENT_SEASON  # '(2014-present)': the source says it is still held
+                stats_extra["open_rows_held_per_evidence"] += 1
         staff_src = {"type": "staff_page", "url": staff_page_url.get(prog["id"]) or url, "year": CURRENT_SEASON}
         if staff_only:
             stats_extra["current_from_staff_page_only"] += 1
