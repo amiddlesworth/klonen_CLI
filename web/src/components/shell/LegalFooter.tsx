@@ -8,6 +8,7 @@ export const LEGAL_LINKS = [
   { href: "/about#accessibility", label: "Accessibility" },
   { href: "/about#privacy", label: "Privacy" },
   { href: "/about#terms", label: "Terms" },
+  { href: "/credits", label: "Credits" },
 ];
 
 /** Legal footer (§8.2): 12px --fg-3, 24px line height (each link a 24px tall target), then "{BRAND} © year". */

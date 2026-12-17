@@ -14,6 +14,22 @@ import {
   uniqueIndex,
 } from "drizzle-orm/pg-core";
 
+/** Licence and attribution of a logo taken from Wikimedia Commons (data/logos.json). */
+export type LogoCredit = {
+  commonsFile: string;
+  filePage: string;
+  license: "public_domain" | "cc0" | "cc-by" | "cc-by-sa";
+  licenseShort: string;
+  licenseUrl: string | null;
+  pdKind: string | null;
+  artist: string | null;
+  credit: string | null;
+  attribution: string;
+  attributionRequired: boolean;
+  wikidataItem: string;
+  wikidataKind: "athletic_program" | "football_team" | "institution";
+};
+
 export const orgKind = pgEnum("org_kind", ["college", "high_school", "pro", "other"]);
 export const roleGroup = pgEnum("role_group", [
   "head_coach",
@@ -48,10 +64,16 @@ export const organizations = pgTable(
     city: text("city"),
     state: text("state"),
     athleticsUrl: text("athletics_url"),
-    // The school's own logo, from its official athletics site (data/logos.json, pipeline/logos.py):
-    // "/logos/<id>.svg|webp" in web/public, and "dark" when it is a white mark that needs a dark tile.
+    // The program's logo (data/logos.json): "/logos/<id>.svg|webp" in web/public, from the school's own
+    // athletics site (pipeline/logos.py) or, filling the gaps, a freely licensed file on Wikimedia Commons
+    // (pipeline/logos_commons.py); "dark" when it is a white mark that needs a dark tile. A logo uploaded
+    // by the program's own account (program_logos, not demo-scoped) replaces it: "/api/program-logo/<id>".
     logoUrl: text("logo_url"),
     logoTile: text("logo_tile"),
+    /** Where logo_url comes from: "school_site" | "wikimedia_commons" | "user_upload". */
+    logoSource: text("logo_source"),
+    /** Licence and attribution for a Wikimedia Commons logo (shown on /credits). */
+    logoCredit: jsonb("logo_credit").$type<LogoCredit>(),
     ncaaOrgId: integer("ncaa_org_id"),
     inRegistry: boolean("in_registry").notNull().default(false), // has a full program page
     createdAt: timestamp("created_at").notNull().defaultNow(),
@@ -375,4 +397,40 @@ export const coachStints = pgTable(
     updatedAt: timestamp("updated_at").notNull().defaultNow(),
   },
   (t) => [index("coach_stints_person_scope_idx").on(t.personId, t.demoScope)],
+);
+
+/*
+ * A logo uploaded for a program by its own account (the program page's "Logo" dialog): PNG, SVG or WebP up
+ * to 1 MB, stored processed (sanitised SVG, or WebP at most 256 px) and served by /api/program-logo/[id].
+ * source is always "user_upload"; uploaded_by_user_id records who uploaded it. It overrides the school-site
+ * and Wikimedia Commons logos.
+ *
+ * demo_scope: an upload from a shared demo account (the demo athletic director's real program) belongs to
+ * the browser that made it (lib/demo-scope.ts) and is shown only there; the program's public logo is not
+ * changed. Null = the program's own (non-demo) account: it becomes organizations.logo_url for everyone, and
+ * the logo it replaced is kept here to restore on removal.
+ */
+export const programLogos = pgTable(
+  "program_logos",
+  {
+    id: serial("id").primaryKey(),
+    orgId: text("org_id").notNull().references(() => organizations.id, { onDelete: "cascade" }),
+    demoScope: text("demo_scope"),
+    source: text("source").notNull().default("user_upload"),
+    uploadedByUserId: text("uploaded_by_user_id").notNull().references(() => users.id, { onDelete: "cascade" }),
+    /** "svg" | "webp" */
+    kind: text("kind").notNull(),
+    contentType: text("content_type").notNull(),
+    /** The processed file, base64. */
+    data: text("data").notNull(),
+    bytes: integer("bytes").notNull(),
+    tile: text("tile").notNull().default("light"),
+    /** The uploader's original file name (display only). */
+    fileName: text("file_name"),
+    previousLogoUrl: text("previous_logo_url"),
+    previousLogoTile: text("previous_logo_tile"),
+    previousLogoSource: text("previous_logo_source"),
+    createdAt: timestamp("created_at").notNull().defaultNow(),
+  },
+  (t) => [uniqueIndex("program_logos_org_scope_idx").on(t.orgId, t.demoScope)],
 );

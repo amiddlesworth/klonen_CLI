@@ -16,7 +16,7 @@ const PAD: Record<OrgMarkSize, string> = {
 export type LogoTile = "light" | "dark";
 
 export type SchoolLogoProps = OrgMarkProps & {
-  /** /logos/<org-id>.svg|webp from the organizations table; null or missing shows the initials. */
+  /** /logos/<org-id>.svg|webp or /api/program-logo/<id> from the organizations table; null or missing shows the initials. */
   logo?: string | null;
   /** "dark" for white logos drawn for a dark header (data/logos.json `tile`). */
   tile?: string | null;
@@ -25,7 +25,8 @@ export type SchoolLogoProps = OrgMarkProps & {
 };
 
 /**
- * A school's own logo (taken from its official athletics site, pipeline/logos.py) on a fixed
+ * A program's logo (from its official athletics site, pipeline/logos.py; a freely licensed Wikimedia
+ * Commons file, pipeline/logos_commons.py, credited on /credits; or the program account's own upload) on a fixed
  * square neutral tile, object-fit contain; the OrgMark initials when there is no logo or the
  * image fails to load. The box is the same size as the OrgMark, so swapping never shifts layout.
  */

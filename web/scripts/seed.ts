@@ -10,6 +10,7 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { sql } from "drizzle-orm";
 import { db, pool, schema } from "../src/db";
+import type { LogoCredit } from "../src/db/schema";
 import { CURRENT_SEASON } from "../src/lib/brand";
 import { toAggregatedJobs, type AggregatedPosting } from "./aggregated-jobs";
 
@@ -89,8 +90,52 @@ function loadAggregatedJobs(orgs: Org[]) {
   return toAggregatedJobs(load<AggregatedPosting>("jobs_public"), orgs);
 }
 
-/** School logos (data/logos.json, pipeline/logos.py): one display copy per school from its own athletics site. */
-type LogoRow = { org_id: string; file: string; tile?: string };
+/**
+ * School logos (data/logos.json): one display copy per school, from its own athletics site
+ * (pipeline/logos.py, source "school_site") or, filling the gaps, a freely licensed file on Wikimedia
+ * Commons (pipeline/logos_commons.py, source "wikimedia_commons", with its licence and attribution).
+ */
+type LogoRow = {
+  org_id: string;
+  file: string;
+  tile?: string;
+  source?: string;
+  commons_file?: string;
+  file_page?: string;
+  license?: LogoCredit["license"];
+  license_short?: string;
+  license_url?: string | null;
+  pd_kind?: string | null;
+  artist?: string | null;
+  credit?: string | null;
+  attribution?: string;
+  attribution_required?: boolean;
+  wikidata_item?: string;
+  wikidata_kind?: LogoCredit["wikidataKind"];
+};
+function logoFields(l: LogoRow): Pick<Org, "logoUrl" | "logoTile" | "logoSource" | "logoCredit"> {
+  const source = l.source ?? "school_site";
+  const credit: LogoCredit | null =
+    source === "wikimedia_commons" && l.commons_file && l.file_page && l.license && l.attribution && l.wikidata_item && l.wikidata_kind
+      ? {
+          commonsFile: l.commons_file,
+          filePage: l.file_page,
+          license: l.license,
+          licenseShort: l.license_short ?? l.license,
+          licenseUrl: l.license_url ?? null,
+          pdKind: l.pd_kind ?? null,
+          artist: l.artist ?? null,
+          credit: l.credit ?? null,
+          attribution: l.attribution,
+          attributionRequired: !!l.attribution_required,
+          wikidataItem: l.wikidata_item,
+          wikidataKind: l.wikidata_kind,
+        }
+      : null;
+  // A Commons logo without its licence record is not used.
+  if (source === "wikimedia_commons" && !credit) return { logoUrl: null, logoTile: null, logoSource: null, logoCredit: null };
+  return { logoUrl: l.file, logoTile: l.tile === "dark" ? "dark" : "light", logoSource: source, logoCredit: credit };
+}
 function withLogos(orgs: Org[]): Org[] {
   let logos: LogoRow[] = [];
   try {
@@ -101,7 +146,7 @@ function withLogos(orgs: Org[]): Org[] {
   const byId = new Map(logos.map((l) => [l.org_id, l]));
   return orgs.map((o) => {
     const l = byId.get(o.id);
-    return l ? { ...o, logoUrl: l.file, logoTile: l.tile === "dark" ? "dark" : "light" } : o;
+    return l ? { ...o, ...logoFields(l) } : o;
   });
 }
 
