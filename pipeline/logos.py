@@ -32,7 +32,9 @@ wide/tall, not a sponsor / conference / NCAA / platform logo by name) and stored
   web/public/logos/<org-id>.svg  sanitised SVG (no scripts, foreignObject, event
                                  handlers, external references), or
   web/public/logos/<org-id>.webp raster resized to at most 256 px.
-Manifest data/logos.json: [{org_id, file, source_url, image_url, fetched_at, kind, tile}]
+Manifest data/logos.json: [{org_id, file, source: "school_site", source_url, image_url, fetched_at, kind, tile}]
+(rows with source "wikimedia_commons" come from pipeline/logos_commons.py and are left alone, unless the
+school's own site now gives a logo, which replaces them)
 where tile is "light" (show on a light tile) or "dark" (a white/light logo that needs a
 dark tile to be visible).
 
@@ -585,7 +587,7 @@ def build(allow_fetch: bool, only: set[str] | None) -> None:
             oid = org["id"]
             if log.get("result") == "skipped-blocked" or log.get("blocked"):
                 log["result"] = "skipped-blocked"
-                manifest.pop(oid, None)
+                drop_own(manifest, oid)
                 if oid not in blocked and allow_fetch:
                     newly_blocked[oid] = log["blocked"]
             elif picked:
@@ -599,12 +601,13 @@ def build(allow_fetch: bool, only: set[str] | None) -> None:
                 prev = old.get(oid)
                 fetched_at = prev["fetched_at"] if prev and prev.get("image_url") == url else \
                     dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
-                manifest[oid] = {"org_id": oid, "file": f"/logos/{fname}", "source_url": page,
+                # The school's own logo replaces a Wikimedia Commons one (pipeline/logos_commons.py).
+                manifest[oid] = {"org_id": oid, "file": f"/logos/{fname}", "source": "school_site", "source_url": page,
                                  "image_url": url, "fetched_at": fetched_at, "kind": kind, "tile": tile}
                 log.update(result="ok", rule=rule, kind=kind, tile=tile, info=info, bytes=len(blob))
             else:
                 log["result"] = "no-logo"
-                manifest.pop(oid, None)
+                drop_own(manifest, oid)
             state[oid] = log
             if n % 25 == 0:
                 print(f"{n}/{len(targets)} {oid} {log['result']}", flush=True)
@@ -623,6 +626,12 @@ def build(allow_fetch: bool, only: set[str] | None) -> None:
         if p.name not in keep:
             p.unlink()
     summary(state)
+
+
+def drop_own(manifest: dict, oid: str) -> None:
+    """Remove this script's (school-site) row only; a Wikimedia Commons row for the org stays."""
+    if manifest.get(oid, {}).get("source", "school_site") == "school_site":
+        manifest.pop(oid, None)
 
 
 def _same_site(url: str, page: str) -> bool:

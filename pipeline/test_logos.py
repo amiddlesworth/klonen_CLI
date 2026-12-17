@@ -129,6 +129,13 @@ def test_robots_path_moves_on_but_403_stops():
         L.pages_for, L.fetch_bytes = orig_pages, orig_fetch
 
 
+def test_drop_own_keeps_commons_rows():
+    m = {"a": {"org_id": "a"}, "b": {"org_id": "b", "source": "wikimedia_commons"}, "c": {"org_id": "c", "source": "school_site"}}
+    for k in ("a", "b", "c"):
+        L.drop_own(m, k)
+    assert list(m) == ["b"]
+
+
 if __name__ == "__main__":
     failed = 0
     tests = [(k, v) for k, v in list(globals().items()) if k.startswith("test_")]
