@@ -1,0 +1,401 @@
+/*
+ * Recommended openings: how well each open job fits one coach's record. Pure (no database), so every
+ * rule is unit tested (lib/__tests__/recommend.test.ts). lib/queries/recommend.ts feeds it real rows.
+ *
+ * A score is 0..100 from five parts, each 0..1:
+ *   fit      40%  side of the ball and position group (the job reads like work the coach has done)
+ *   level    25%  same level or one or two steps up scores highest; a step down scores low unless the
+ *                 title steps up
+ *   title    20%  one step up the title ladder scores highest, then the same rung
+ *   pay       5%  posted pay or public payroll for a similar role there, compared with the coach's own
+ *                 public payroll figure when there is one; no data is neutral and gives no reason
+ *   network  10%  people the coach has shared a staff with on the current staff (real tree links only)
+ * Every reason shown is built from those same facts; nothing is guessed.
+ */
+import { CURRENT_SEASON } from "@/lib/brand";
+import { isCollegeLevel, levelRank, levelShort } from "@/lib/format";
+import {
+  FIELD_GROUPS,
+  FIELD_SIDES,
+  GROUP_LABEL,
+  SIDE_LABEL,
+  TIER_LABEL,
+  adjacent,
+  classifyTitle,
+  primarySide,
+  type Group,
+  type Side,
+  type Tier,
+  type TitleClass,
+} from "./classify";
+
+export type FieldSide = (typeof FIELD_SIDES)[number];
+
+/* ------------------------------------------------------------------ the coach */
+
+export type StintInput = {
+  title: string;
+  unit?: string | null;
+  /** The program's stored level ("NCAA D-III"); null or a non-college level for high school, pro, other. */
+  level: string | null;
+  orgId: string;
+  startYear: number | null;
+  endYear: number | null;
+  isCurrent: boolean;
+  asPlayer?: boolean;
+  sport?: string;
+};
+
+export type CoachProfile = {
+  /** Recency-weighted share of on-field coaching per side (sums to 1 when there is any). */
+  sideShare: Record<FieldSide, number>;
+  /** Recency-weighted share per position group or staff kind (field groups sum to 1 among themselves). */
+  groupShare: Partial<Record<Group, number>>;
+  /** Share of all weight in staff roles (operations, strength, recruiting staff). */
+  staffShare: number;
+  primarySide: FieldSide | null;
+  /** Position groups with a real share (at least 20%), largest first. */
+  topGroups: Group[];
+  /** Title rung of the current role (the most senior current college role; else the latest role). */
+  tier: Tier | null;
+  /** Current college level, null when the current job is not at a college program. */
+  level: string | null;
+  orgId: string | null;
+  headCoach: boolean;
+};
+
+/** How much a stint counts: the current one fully, then half every four seasons; undated stints a little. */
+export function recencyWeight(s: Pick<StintInput, "startYear" | "endYear" | "isCurrent">, season = CURRENT_SEASON): number {
+  if (s.isCurrent) return 1;
+  const last = s.endYear ?? s.startYear;
+  if (last == null) return 0.25;
+  const age = Math.max(0, season - last);
+  return Math.pow(0.5, age / 4);
+}
+
+/** The coach's record read for matching: coaching stints only (no playing career, no other sports). */
+export function coachProfile(stints: StintInput[], current: { orgId: string | null; level: string | null }, season = CURRENT_SEASON): CoachProfile {
+  const coaching = stints.filter((s) => !s.asPlayer && (s.sport ?? "football") === "football");
+  const side: Record<FieldSide, number> = { offense: 0, defense: 0, special_teams: 0 };
+  const group: Partial<Record<Group, number>> = {};
+  let staff = 0;
+  let total = 0;
+  const classes = coaching.map((s) => ({ s, c: classifyTitle(s.title, s.unit), w: recencyWeight(s, season) }));
+  for (const { c, w } of classes) {
+    total += w;
+    const field = c.sides.filter((x): x is FieldSide => x !== "staff");
+    // A title naming two sides ("Special Teams Coordinator / Safeties") splits its weight between them.
+    for (const f of field) side[f] += w / field.length;
+    if (!field.length && c.sides.includes("staff")) staff += w;
+    const fg = c.groups.filter((g) => FIELD_GROUPS.includes(g));
+    for (const g of fg) group[g] = (group[g] ?? 0) + w / fg.length;
+    for (const g of c.groups.filter((g) => !FIELD_GROUPS.includes(g))) group[g] = (group[g] ?? 0) + w;
+  }
+  const sideTotal = side.offense + side.defense + side.special_teams;
+  const sideShare: Record<FieldSide, number> = sideTotal
+    ? { offense: side.offense / sideTotal, defense: side.defense / sideTotal, special_teams: side.special_teams / sideTotal }
+    : { offense: 0, defense: 0, special_teams: 0 };
+  const fieldGroupTotal = FIELD_GROUPS.reduce((n, g) => n + (group[g] ?? 0), 0);
+  const groupShare: Partial<Record<Group, number>> = {};
+  for (const [g, v] of Object.entries(group) as [Group, number][]) {
+    groupShare[g] = FIELD_GROUPS.includes(g) ? (fieldGroupTotal ? v / fieldGroupTotal : 0) : total ? v / total : 0;
+  }
+  const primary = sideTotal ? (Object.entries(sideShare) as [FieldSide, number][]).sort((a, b) => b[1] - a[1])[0][0] : null;
+  const topGroups = FIELD_GROUPS.filter((g) => (groupShare[g] ?? 0) >= 0.2).sort((a, b) => (groupShare[b] ?? 0) - (groupShare[a] ?? 0));
+
+  // The current rung: the most senior current role at a college program, else any current role, else the latest.
+  const cur = classes.filter((x) => x.s.isCurrent);
+  const college = cur.filter((x) => isCollegeLevel(x.s.level));
+  const pool = college.length ? college : cur.length ? cur : [...classes].sort((a, b) => (b.s.endYear ?? b.s.startYear ?? 0) - (a.s.endYear ?? a.s.startYear ?? 0)).slice(0, 1);
+  const tiers = pool.map((x) => x.c.tier).filter((t): t is Tier => t !== null);
+  const tier = tiers.length ? (Math.max(...tiers) as Tier) : null;
+
+  return {
+    sideShare,
+    groupShare,
+    staffShare: total ? staff / total : 0,
+    primarySide: primary,
+    topGroups,
+    tier,
+    level: isCollegeLevel(current.level) ? current.level : null,
+    orgId: current.orgId,
+    headCoach: tier === 5,
+  };
+}
+
+/* ------------------------------------------------------------------ the job */
+
+export type JobInput = {
+  id: number | string;
+  title: string;
+  unit?: string | null;
+  level: string | null;
+  orgId: string;
+  salaryMin: number | null;
+  salaryMax: number | null;
+  /** "year" | "month" | "hour"; null with figures means yearly. */
+  salaryUnit: string | null;
+};
+
+/** Public payroll for a role like this one at the job's program, latest year on file. */
+export type PayrollComparable = { year: number; n: number; min: number; max: number; median: number; tier: Tier | null };
+/** The coach's own latest public payroll figure. */
+export type OwnPay = { year: number; pay: number };
+/** Who the coach knows on the program's current staff, from real tree links (lib/queries/connections.ts getWayIn). */
+export type NetworkFacts = { firstDegree: number; reached: number; tie: "played" | "coached" | null };
+
+/**
+ * Whose record the reasons talk about: the signed-in coach ("you"), or, on the clearly labelled demo
+ * preview, a named coach in the third person (no pronouns: the name is repeated).
+ */
+export type Voice = { kind: "you" } | { kind: "named"; name: string };
+
+export type ScoreContext = {
+  payroll?: PayrollComparable | null;
+  own?: OwnPay | null;
+  network?: NetworkFacts | null;
+  voice?: Voice;
+};
+
+type Words = { your: string; yourRecord: string; youVerb: (you: string, they: string) => string; subject: string };
+
+function words(v: Voice = { kind: "you" }): Words {
+  if (v.kind === "you") return { your: "your", yourRecord: "your record", youVerb: (you) => `you ${you}`, subject: "You" };
+  const poss = v.name.endsWith("s") ? `${v.name}'` : `${v.name}'s`;
+  return { your: poss, yourRecord: `${poss} record`, youVerb: (_you, they) => `${v.name} ${they}`, subject: v.name };
+}
+
+export type ReasonKind = "fit" | "level" | "title" | "pay" | "network";
+export type Reason = { kind: ReasonKind; text: string; tone: "plus" | "neutral" | "minus" };
+
+export type Recommendation = {
+  jobId: number | string;
+  score: number;
+  parts: Record<ReasonKind, number>;
+  reasons: Reason[];
+  /** For the filters. */
+  sameSide: boolean;
+  stepUp: boolean;
+  hasPay: boolean;
+  /** Above the line to show at all, and above the "good fit" line. */
+  shown: boolean;
+  good: boolean;
+  /** Level steps up (positive) or down; null when either level is unknown. */
+  levelStep: number | null;
+  tierStep: number | null;
+};
+
+export const WEIGHTS: Record<ReasonKind, number> = { fit: 0.4, level: 0.25, title: 0.2, pay: 0.05, network: 0.1 };
+/** Shown: the job reads like the coach's kind of work at all, and the whole adds up. */
+export const SHOW_MIN = { fit: 0.3, score: 45 };
+/** A good fit: the coach's side and group (or a head coaching job), a strong score, at most one level down. */
+export const GOOD_MIN = { fit: 0.6, score: 65 };
+
+const NEUTRAL_PAY = 0.4;
+
+function fmtK(n: number): string {
+  return `$${Math.round(n / 1000)}K`;
+}
+
+/** "$57K", "$37K–$105K", "$4K a month", "$25 an hour". */
+export function payText(min: number | null, max: number | null, unit: string | null): string | null {
+  const lo = min ?? max;
+  const hi = max ?? min;
+  if (lo == null || hi == null) return null;
+  if (unit === "hour") return lo === hi ? `$${lo} an hour` : `$${lo}–$${hi} an hour`;
+  const range = lo === hi ? fmtK(lo) : `${fmtK(lo)}–${fmtK(hi)}`;
+  return unit === "month" ? `${range} a month` : range;
+}
+
+/** Yearly figure for a comparison, or null (hourly pay is not compared). */
+function yearly(min: number | null, max: number | null, unit: string | null): number | null {
+  const v = max ?? min;
+  if (v == null) return null;
+  if (unit === "month") return v * 12;
+  if (unit === "hour") return null;
+  return v;
+}
+
+/* ------------------------------------------------------------------ parts */
+
+function levelPart(coachLevel: string | null, jobLevel: string | null, tierStep: number | null): { score: number; step: number | null; reason: Reason | null } {
+  if (!coachLevel || !isCollegeLevel(jobLevel)) return { score: 0.5, step: null, reason: null };
+  // COLLEGE_LEVELS runs FBS first, junior college last: a lower rank is a higher level.
+  const step = levelRank(coachLevel) - levelRank(jobLevel);
+  const from = levelShort(coachLevel);
+  const to = levelShort(jobLevel);
+  if (step === 0) return { score: 0.8, step, reason: { kind: "level", text: `Same level (${to})`, tone: "neutral" } };
+  if (step > 0) {
+    const score = [0.8, 1, 0.95, 0.7, 0.55, 0.45][Math.min(step, 5)];
+    return { score, step, reason: { kind: "level", text: `${step >= 3 ? "Big jump" : "Step up"}: ${from} → ${to}`, tone: "plus" } };
+  }
+  // A step down: low, unless the title steps up (a D-I position coach to a D-II coordinator).
+  const titleUp = (tierStep ?? 0) > 0;
+  const score = titleUp ? (step === -1 ? 0.65 : step === -2 ? 0.5 : 0.3) : step === -1 ? 0.35 : step === -2 ? 0.2 : 0.1;
+  return { score, step, reason: { kind: "level", text: `${titleUp ? "Level" : "Step down"}: ${from} → ${to}`, tone: titleUp ? "neutral" : "minus" } };
+}
+
+function titlePart(coach: CoachProfile, job: TitleClass): { score: number; step: number | null; reason: Reason | null } {
+  const ct = coach.tier;
+  const jt = job.tier;
+  if (ct === null || jt === null) return { score: 0.5, step: null, reason: null };
+  const step = jt - ct;
+  const from = TIER_LABEL[ct];
+  const to = TIER_LABEL[jt];
+  // A generic "Assistant Coach" posting names no rung above position coach; say so rather than guess.
+  if (step === 0) return { score: 0.75, step, reason: { kind: "title", text: `Same title level (${to})`, tone: "neutral" } };
+  if (step > 0) {
+    const score = step === 1 ? 1 : step === 2 ? 0.75 : 0.45;
+    return { score, step, reason: { kind: "title", text: `${step >= 3 ? "Big title jump" : "Title step up"}: ${from} → ${to}`, tone: "plus" } };
+  }
+  // Head coaches fit coordinator jobs (often a level up); other steps down score low.
+  const score = ct === 5 && jt === 4 ? 0.55 : step === -1 ? 0.35 : 0.1;
+  return { score, step, reason: { kind: "title", text: `Title: ${from} → ${to}`, tone: score >= 0.5 ? "neutral" : "minus" } };
+}
+
+function fitPart(coach: CoachProfile, job: TitleClass, w: Words): { score: number; sameSide: boolean; reason: Reason } {
+  const jSide = primarySide(job);
+  // Head coaching jobs (both sides): head coaches and coordinators first; a co-coordinator or position
+  // coach is a long way from it.
+  if (job.tier === 5) {
+    const t = coach.tier ?? 0;
+    const score = t === 5 ? 1 : t === 4 ? 0.8 : t === 3 ? 0.5 : t === 2 ? 0.3 : 0.1;
+    return { score, sameSide: t >= 3, reason: { kind: "fit", text: coach.headCoach ? `Head coach opening · ${w.your} current role` : "Head coach opening", tone: score >= 0.6 ? "plus" : "neutral" } };
+  }
+  // Staff roles (strength, operations, equipment, recruiting staff) fit only people who have done them.
+  if (jSide === "staff" || (job.sides.includes("staff") && !job.sides.some((s) => s !== "staff"))) {
+    const kinds = job.groups.filter((g) => !FIELD_GROUPS.includes(g) && g !== "ga" && g !== "analyst");
+    const best = kinds.reduce((m, g) => Math.max(m, coach.groupShare[g] ?? 0), 0);
+    const label = kinds.length ? GROUP_LABEL[kinds[0]] : "staff";
+    if (best >= 0.2) return { score: 1, sameSide: true, reason: { kind: "fit", text: `Staff role · ${label}, as in ${w.yourRecord}`, tone: "plus" } };
+    return { score: 0.05, sameSide: false, reason: { kind: "fit", text: `Staff role (${label}), not in ${w.yourRecord}`, tone: "minus" } };
+  }
+  // A coaching job that names no side or position ("Assistant Football Coach").
+  if (!jSide) {
+    const onField = coach.primarySide !== null || (coach.tier !== null && coach.tier <= 4);
+    const score = coach.headCoach ? 0.3 : onField ? 0.5 : 0.2;
+    return { score, sameSide: false, reason: { kind: "fit", text: "Assistant coach · position not listed in the posting", tone: "neutral" } };
+  }
+  const side = jSide;
+  const share = coach.sideShare[side] ?? 0;
+  const sideWord = SIDE_LABEL[side];
+  const jobGroups = job.groups.filter((g) => FIELD_GROUPS.includes(g));
+  const sameSide = coach.primarySide === side;
+  if (jobGroups.length) {
+    const same = jobGroups.find((g) => coach.topGroups.includes(g));
+    if (same) return { score: 1, sameSide, reason: { kind: "fit", text: `${sideWord} · same position group (${GROUP_LABEL[same]})`, tone: "plus" } };
+    for (const g of jobGroups) {
+      const near = coach.topGroups.find((cg) => adjacent(cg, g));
+      if (near) return { score: 0.75, sameSide, reason: { kind: "fit", text: `${sideWord} · related position group (${GROUP_LABEL[near]} → ${GROUP_LABEL[g]})`, tone: "plus" } };
+    }
+  }
+  let score = share >= 0.5 ? (jobGroups.length ? 0.55 : 0.6 + 0.4 * share) : share * 0.6;
+  // Head coaches fit coordinator jobs on a side they have coached (or when the record names no side).
+  if (coach.headCoach && job.tier === 4 && (share >= 0.2 || coach.primarySide === null)) score = Math.max(score, 0.6);
+  const text = share >= 0.5 ? `${sideWord} · ${w.your} side of the ball` : share >= 0.2 ? `${sideWord} · part of ${w.yourRecord}` : `${sideWord} · not ${w.your} usual side of the ball`;
+  return { score, sameSide, reason: { kind: "fit", text, tone: share >= 0.5 ? "plus" : share >= 0.2 ? "neutral" : "minus" } };
+}
+
+function payPart(job: JobInput, ctx: ScoreContext, w: Words): { score: number; has: boolean; reasons: Reason[] } {
+  const posted = payText(job.salaryMin, job.salaryMax, job.salaryUnit);
+  const reasons: Reason[] = [];
+  let figure: number | null = null;
+  if (posted) {
+    reasons.push({ kind: "pay", text: `Listed pay ${posted}`, tone: "neutral" });
+    figure = yearly(job.salaryMin, job.salaryMax, job.salaryUnit);
+  } else if (ctx.payroll && ctx.payroll.n > 0) {
+    const p = ctx.payroll;
+    const amount = p.n === 1 || p.min === p.max ? fmtK(p.median) : `${fmtK(p.min)}–${fmtK(p.max)}`;
+    reasons.push({ kind: "pay", text: `Public payroll: similar ${p.n === 1 ? "role" : "roles"} here paid ${amount} in ${p.year}`, tone: "neutral" });
+    figure = p.median;
+  }
+  if (!reasons.length) return { score: NEUTRAL_PAY, has: false, reasons };
+  let score = 0.5;
+  if (ctx.own && figure) {
+    const ratio = figure / ctx.own.pay;
+    if (ratio >= 1.1) {
+      score = 1;
+      reasons.push({ kind: "pay", text: `Above ${w.your} ${ctx.own.year} payroll figure (${fmtK(ctx.own.pay)})`, tone: "plus" });
+    } else if (ratio <= 0.9) {
+      score = 0.2;
+      reasons.push({ kind: "pay", text: `Below ${w.your} ${ctx.own.year} payroll figure (${fmtK(ctx.own.pay)})`, tone: "minus" });
+    } else {
+      score = 0.6;
+      reasons.push({ kind: "pay", text: `Close to ${w.your} ${ctx.own.year} payroll figure (${fmtK(ctx.own.pay)})`, tone: "neutral" });
+    }
+  }
+  return { score, has: true, reasons };
+}
+
+function networkPart(n: NetworkFacts | null | undefined, w: Words): { score: number; reason: Reason | null } {
+  if (!n) return { score: 0, reason: null };
+  if (n.firstDegree > 0) {
+    const worked = w.youVerb("'ve worked with", "has worked with").replace(" '", "'");
+    const text = n.firstDegree === 1 ? `1 coach ${worked} is on this staff` : `${n.firstDegree} coaches ${worked} are on this staff`;
+    return { score: n.firstDegree >= 2 ? 1 : 0.8, reason: { kind: "network", text, tone: "plus" } };
+  }
+  if (n.tie) return { score: 0.7, reason: { kind: "network", text: `${w.subject} ${n.tie === "played" ? "played here" : "coached here before"}`, tone: "plus" } };
+  if (n.reached > 0) return { score: 0.4, reason: { kind: "network", text: `${w.subject} can reach ${n.reached} on this staff within three steps`, tone: "neutral" } };
+  return { score: 0, reason: null };
+}
+
+/* ------------------------------------------------------------------ score */
+
+/** One open job scored for one coach. Jobs at the coach's own program are not recommended (null). */
+export function scoreOpening(coach: CoachProfile, job: JobInput, ctx: ScoreContext = {}): Recommendation | null {
+  if (coach.orgId && job.orgId === coach.orgId) return null;
+  const jc = classifyTitle(job.title, job.unit);
+  const title = titlePart(coach, jc);
+  const level = levelPart(coach.level, job.level, title.step);
+  const w = words(ctx.voice);
+  const fit = fitPart(coach, jc, w);
+  const pay = payPart(job, ctx, w);
+  const net = networkPart(ctx.network, w);
+  const parts: Record<ReasonKind, number> = { fit: fit.score, level: level.score, title: title.score, pay: pay.score, network: net.score };
+  // Levels and rungs climbed together: three or more at once (D-III coordinator to FCS head coach) is a long
+  // reach, so it still shows but below a one- or two-step move.
+  const climb = Math.max(0, level.step ?? 0) + Math.max(0, title.step ?? 0);
+  const stretch = climb >= 4 ? 0.65 : climb === 3 ? 0.8 : 1;
+  const score = Math.round(100 * stretch * (Object.keys(WEIGHTS) as ReasonKind[]).reduce((s, k) => s + WEIGHTS[k] * parts[k], 0));
+  const reasons = [fit.reason, level.reason, title.reason, ...pay.reasons, net.reason].filter((r): r is Reason => !!r);
+  const shown = fit.score >= SHOW_MIN.fit && score >= SHOW_MIN.score;
+  return {
+    jobId: job.id,
+    score,
+    parts,
+    reasons,
+    sameSide: fit.sameSide,
+    stepUp: (level.step ?? 0) > 0 || (title.step ?? 0) > 0,
+    hasPay: pay.has,
+    shown,
+    // A good fit is never more than one level down, even with a title step up.
+    good: shown && fit.score >= GOOD_MIN.fit && score >= GOOD_MIN.score && (level.step === null || level.step >= -1),
+    levelStep: level.step,
+    tierStep: title.step,
+  };
+}
+
+/** Best first: score, then the stronger fit, then the job id for a stable order. */
+export function rankRecommendations<T extends Recommendation>(recs: T[]): T[] {
+  return [...recs].sort((a, b) => b.score - a.score || b.parts.fit - a.parts.fit || String(a.jobId).localeCompare(String(b.jobId)));
+}
+
+export type RecFilters = { sameSide?: boolean; stepUp?: boolean; hasPay?: boolean };
+
+export function applyFilters<T extends Recommendation>(recs: T[], f: RecFilters): T[] {
+  return recs.filter((r) => (!f.sameSide || r.sameSide) && (!f.stepUp || r.stepUp) && (!f.hasPay || r.hasPay));
+}
+
+/** Plain words for what the coach's record reads as, for the empty state: "defense, D-III, coordinator". */
+export function profileSummary(c: CoachProfile): string {
+  const parts: string[] = [];
+  if (c.headCoach) parts.push("head coach");
+  else {
+    if (c.primarySide) parts.push(SIDE_LABEL[c.primarySide as Side].toLowerCase());
+    if (c.topGroups[0]) parts.push(GROUP_LABEL[c.topGroups[0]]);
+    if (c.tier) parts.push(TIER_LABEL[c.tier]);
+  }
+  if (c.level) parts.push(levelShort(c.level)!);
+  return parts.join(", ");
+}
+

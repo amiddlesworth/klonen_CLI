@@ -434,3 +434,31 @@ export const programLogos = pgTable(
   },
   (t) => [uniqueIndex("program_logos_org_scope_idx").on(t.orgId, t.demoScope)],
 );
+
+/*
+ * Public payroll rows for football staff (data/salary_observations.json, pipeline/salaries.py): state payroll
+ * datasets, one row per person, title and year as published. Names are not stored; person_id is set only
+ * where resolve.py tied the row to a coach's stint (tenures.sources public_salary_record) and the payroll
+ * name agrees. Read for recommended openings only: what a similar role paid at a program, and a coach's own
+ * latest figure, shown to that coach alone.
+ */
+export const payrollRows = pgTable(
+  "payroll_rows",
+  {
+    id: serial("id").primaryKey(),
+    /** The program (organizations.id space; not every payroll employer has an organizations row). */
+    orgId: text("org_id").notNull(),
+    title: text("title").notNull(),
+    /** Payroll year as published (calendar, fiscal or snapshot; see year_basis). */
+    year: integer("year").notNull(),
+    yearBasis: text("year_basis"),
+    /** Whole dollars. */
+    pay: integer("pay").notNull(),
+    /** As the dataset labels it: "gross_paid", "budgeted_salary", "annual_salary"... */
+    payType: text("pay_type"),
+    sourceId: text("source_id").notNull(),
+    sourceUrl: text("source_url"),
+    personId: text("person_id").references(() => people.id, { onDelete: "set null" }),
+  },
+  (t) => [index("payroll_rows_org_idx").on(t.orgId, t.year), index("payroll_rows_person_idx").on(t.personId)],
+);

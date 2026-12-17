@@ -13,6 +13,7 @@ import { db, pool, schema } from "../src/db";
 import type { LogoCredit } from "../src/db/schema";
 import { CURRENT_SEASON } from "../src/lib/brand";
 import { toAggregatedJobs, type AggregatedPosting } from "./aggregated-jobs";
+import { toPayrollRows, type SalaryObservation, type TenureWithSources } from "./payroll-rows";
 
 const DATA = join(__dirname, "..", "..", "data");
 const load = <T>(name: string): T[] => JSON.parse(readFileSync(join(DATA, `${name}.json`), "utf8"));
@@ -157,7 +158,7 @@ async function main() {
   const edges = load<Edge>("tree_edges");
 
   console.log("truncating…");
-  await db.execute(sql`TRUNCATE profile_views, notifications, messages, shortlist_entries, shortlists, claims, availability,
+  await db.execute(sql`TRUNCATE payroll_rows, profile_views, notifications, messages, shortlist_entries, shortlists, claims, availability,
     connections, jobs, users, tree_edges, tenures, people, organizations RESTART IDENTITY CASCADE`);
 
   console.log(`inserting ${orgs.length} orgs, ${people.length} people, ${tenures.length} tenures, ${edges.length} edges`);
@@ -165,6 +166,11 @@ async function main() {
   await insertChunks(schema.people, people);
   await insertChunks(schema.tenures, tenures);
   await insertChunks(schema.treeEdges, edges);
+
+  // Public payroll for football staff (recommended openings: pay for a similar role, a coach's own figure).
+  const payroll = toPayrollRows(load<SalaryObservation>("salary_observations"), tenures as TenureWithSources[], people.map((p) => ({ id: p.id!, lastName: p.lastName, fullName: p.fullName })));
+  await insertChunks(schema.payrollRows, payroll.rows);
+  console.log(`payroll rows: ${payroll.rows.length} football rows (${payroll.linked} tied to a coach's stint)`);
 
   // ------------------------------------------------------------ demo records
   const registry = orgs.filter((o) => o.inRegistry);
