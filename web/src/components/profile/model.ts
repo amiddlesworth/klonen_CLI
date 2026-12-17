@@ -61,9 +61,10 @@ const GENERIC_COACH = /^([A-Za-z.' -]*?)\s*\bcoach$/i;
  * bare coaching title gains the sport ("Assistant Coach" in basketball → "Assistant basketball coach"),
  * anything else gets it after ("Head Coach / Offensive Coordinator · Women's tackle football").
  */
-export function roleTitle(r: Pick<SportRow, "role" | "sport">): string {
+export function roleTitle(r: Pick<SportRow, "role" | "sport"> & { roleGroup?: string | null }): string {
   const title = (r.role ?? "").trim();
-  if (isFootball(r)) return title;
+  // An athletics administration job (an athletic director's career) is a department job, not a sport's: as published.
+  if (isFootball(r) || r.roleGroup === "administration") return title;
   const sport = namedSport(r.sport);
   if (!sport) return title;
   const words = sport.split(/[^a-z']+/).filter((w) => w.length > 2 && !SPORT_STOP.has(w));
@@ -160,12 +161,15 @@ export function coachingStops(rows: SportRow[]): number {
 
 /** Roles in other sports: listed in Experience, left out of every coaching number (the card says so). */
 export function otherSportRoleCount(rows: SportRow[]): number {
-  return rows.filter((r) => !r.asPlayer && r.roleGroup !== "player" && !isFootball(r)).length;
+  return rows.filter((r) => !r.asPlayer && r.roleGroup !== "player" && r.roleGroup !== "administration" && !isFootball(r)).length;
 }
 
-/** Unclassified football staff roles with no coaching title: listed, left out of the coaching numbers. */
+/**
+ * Non-coaching roles: unclassified football staff roles with no coaching title, and athletics administration jobs
+ * (an athletic director's career). Listed, left out of the coaching numbers.
+ */
 export function staffOnlyRoleCount(rows: SportRow[]): number {
-  return rows.filter(isFootballStaffOnly).length;
+  return rows.filter((r) => isFootballStaffOnly(r) || r.roleGroup === "administration").length;
 }
 
 /**
@@ -198,9 +202,11 @@ function otherSportLevel(role: string): string | null {
 /**
  * The level line under a role title: "Coordinator · Special teams". A role in another sport (whose title
  * names the sport, roleTitle) says it isn't counted ("Head coach · Not counted in football seasons"); a
- * football role the source doesn't classify says so instead of a bare "Other".
+ * football role the source doesn't classify says so instead of a bare "Other". An athletics administration job
+ * (an athletic director's career) says what it is ("Athletics administration · Not counted in football seasons").
  */
 export function levelLine(r: Pick<SportRow, "roleGroup" | "unit" | "role" | "sport">): string {
+  if (r.roleGroup === "administration") return "Athletics administration · Not counted in football seasons";
   if (!isFootball(r)) {
     // The title already names the sport (roleTitle); this line says why the role isn't counted.
     const level = otherSportLevel(r.role ?? "");

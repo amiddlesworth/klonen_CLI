@@ -86,6 +86,16 @@ describe("football coaching only", () => {
     expect(playingLine(baseballPlayer)).toBe("Baseball · Player (catcher)");
   });
 
+  it("labels an athletic director's administration jobs as athletics administration, title as published", () => {
+    const admin = row({ role: "Compliance Officer", roleGroup: "administration", sport: "athletics" });
+    expect(levelLine(admin)).toBe("Athletics administration · Not counted in football seasons");
+    expect(roleTitle(admin)).toBe("Compliance Officer");
+    expect(coachingStops([admin])).toBe(0);
+    // counted in the note as a non-coaching role, not as a role in another sport
+    expect(otherSportRoleCount([admin, basketball])).toBe(1);
+    expect(staffOnlyRoleCount([admin, basketball])).toBe(1);
+  });
+
   it("names the sport on the role line of a stint in another sport", () => {
     const ledger = buildLedger([...football, basketball]);
     const titles = ledger[0].items.flatMap((i) => (i.kind === "role" ? [i.title] : []));
