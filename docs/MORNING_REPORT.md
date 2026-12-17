@@ -122,12 +122,19 @@ Fixes from the audit have shipped, along with the long-bio re-extraction.
 
 **Caveat:** logos are school trademarks. A public-domain or CC licence covers copyright only, so this still needs licensing review before any public launch.
 
+## Recommended openings (new)
+
+- **What:** each signed-in coach sees open jobs that fit their record on /jobs (and the top one or two on their home feed), with plain reasons: side of ball and position group, level step (e.g. "Step up: D-III → FCS"), title step, listed pay or public payroll for a similar role there, and people they have worked with on that staff. Only the coach sees it; nothing appears on profiles. Demo preview for Pat Ruley's public record: /demo/openings (labelled Demo, with made-up Sample postings in their own section).
+- **How it scores:** fit 40%, level 25%, title 20%, pay 5%, network 10%; details in docs/STATUS.md.
+- **What's thin:** only 9 real postings, 4 of them generic "Assistant Football Coach", none a defensive position job. Most good fits come from one D-II offensive coordinator posting and one FCS head coach posting. More postings fix this: the Workday retry (up to 36 schools) and more public job boards.
+
 ## How to run things
 
 ```sh
 # App (Postgres 16; defaults to postgres://coach:coach@localhost:5432/coachnet)
 cd web && npm install && npm run db:reset && npm run dev        # http://localhost:3000
 npm run build:prod && npm run start:prod -- -p 3300             # production build in .next-prod
+npx tsx scripts/recommend-report.ts pat-ruley                   # recommended openings: coverage numbers and one coach's top matches
 
 # Data pipeline (run from the repo root)
 python3 -I pipeline/resolve.py pipeline/extracts                # rebuild data/*.json
