@@ -40,6 +40,11 @@ const ROUTES = [
   { name: 'search-programs', path: '/search?type=programs&division=d3' },
   { name: 'jobs', path: '/jobs' },
   { name: 'job', path: '/jobs/1' },
+  // Athletic directors: an AD profile, a head coach job with its hiring manager, the AD search facet
+  { name: 'ad-profile', path: '/in/shawn-tucker' },
+  { name: 'ad-hired-by', path: '/in/phil-kleckler' },
+  { name: 'job-head-coach', path: '/jobs/9' },
+  { name: 'search-ads', path: '/search?type=people&role=athletic_director' },
   { name: 'network', path: '/network', roles: ['coach', 'employer'] },
   { name: 'claim', path: '/claim/justin-leatherman' },
   { name: 'availability', path: '/settings/availability', roles: ['coach'] },

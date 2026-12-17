@@ -1,9 +1,9 @@
 import "server-only";
 import { createHash } from "node:crypto";
 import { cache } from "react";
-import { and, eq, inArray, isNull, max, count, ne, or } from "drizzle-orm";
+import { and, eq, inArray, isNull, max, count, ne, or, sql } from "drizzle-orm";
 import { db } from "@/db";
-import { coachStints, organizations, people, tenures, treeEdges } from "@/db/schema";
+import { adminEdges, coachStints, organizations, people, programAdmins, tenures, treeEdges } from "@/db/schema";
 import { CURRENT_SEASON } from "@/lib/brand";
 import { currentDemoScope } from "@/lib/demo-scope";
 import { coverage, edgeEligible, type YearStint } from "@/components/profile/linkYears";
@@ -74,11 +74,21 @@ const globalStore = globalThis as unknown as { __coachConnections?: Store };
 const store: Store = (globalStore.__coachConnections ??= { graphs: new Map(), reaches: new Map() });
 
 async function edgeVersion(): Promise<string> {
-  const [[row], [ten]] = await Promise.all([
+  const [[row], [ten], [adm]] = await Promise.all([
     db.select({ n: count(), top: max(treeEdges.id) }).from(treeEdges),
     db.select({ n: count(), top: max(tenures.id) }).from(tenures),
+    db.select({ n: count(), top: max(adminEdges.id) }).from(adminEdges).catch(() => [{ n: 0, top: 0 }]),
   ]);
-  return `${row?.n ?? 0}:${row?.top ?? 0}:${ten?.n ?? 0}:${ten?.top ?? 0}`;
+  return `${row?.n ?? 0}:${row?.top ?? 0}:${ten?.n ?? 0}:${ten?.top ?? 0}:${adm?.n ?? 0}:${adm?.top ?? 0}`;
+}
+
+/** Administrator-coach links (admin_edges) as graph runs: the administrator is the mentor. */
+async function adminRuns(): Promise<RawEdge[]> {
+  const rows = await db
+    .select({ kind: adminEdges.kind, mentorId: adminEdges.adminId, menteeId: adminEdges.coachId, orgId: adminEdges.orgId, startYear: adminEdges.startYear, endYear: adminEdges.endYear })
+    .from(adminEdges)
+    .catch(() => []);
+  return rows.map((r) => ({ ...r, kind: r.kind === "hired_by" ? ("hired_by" as const) : ("admin_alongside" as const) }));
 }
 
 const STINT_COLS = {
@@ -145,7 +155,7 @@ async function playedForEdges(skip: Set<string>): Promise<RawEdge[]> {
 }
 
 async function loadBase(): Promise<Base> {
-  const [version, rows, demo] = await Promise.all([
+  const [version, rows, demo, admin] = await Promise.all([
     edgeVersion(),
     db
       .select({
@@ -158,11 +168,13 @@ async function loadBase(): Promise<Base> {
       })
       .from(treeEdges),
     db.select({ id: people.id }).from(people).where(eq(people.isDemo, true)),
+    adminRuns(),
   ]);
   // A fictional demo candidate is in no real coach's network.
   const fictional = new Set(demo.map((d) => d.id));
   const played = await playedForEdges(fictional);
-  const edges = [...rows.filter((r) => !fictional.has(r.mentorId) && !fictional.has(r.menteeId)), ...played];
+  const real = (r: RawEdge) => !fictional.has(r.mentorId) && !fictional.has(r.menteeId);
+  const edges = [...rows.filter(real), ...played, ...admin.filter(real)];
   const now = Date.now();
   return { edges, version, at: now, checkedAt: now };
 }
@@ -328,7 +340,9 @@ export async function fetchPersonViews(ids: string[]): Promise<Map<string, Perso
       orgInRegistry: organizations.inRegistry,
     })
     .from(people)
-    .leftJoin(organizations, eq(organizations.id, people.currentOrgId))
+    // An athletic director is on no football staff (current_org_id null): the school comes from program_admins.
+    .leftJoin(programAdmins, and(isNull(people.currentOrgId), eq(programAdmins.personId, people.id)))
+    .leftJoin(organizations, eq(organizations.id, sql`coalesce(${people.currentOrgId}, ${programAdmins.orgId})`))
     .where(inArray(people.id, [...new Set(ids)]));
   return new Map(
     rows.map((r) => [
@@ -424,6 +438,7 @@ export async function hopViews(hops: HopRef[], names: Map<string, string>): Prom
     return {
       org,
       kind: run.kind,
+      // worked_under / played_for: the head coach; admin_alongside / hired_by: the athletics administrator.
       headId: run.kind === "worked_alongside" ? null : run.mentorId,
       years: yearsView(y, [...new Set(y.inferredFrom.map((f) => inferredReason(f.evidence, names.get(f.personId))))]),
       moreRuns: h.link.edges.length - 1,
@@ -789,7 +804,8 @@ export async function getNetworkExplorer(centerId: string, viewerId: string | nu
         more: hv.moreRuns,
       };
       // Worked under or played for the centre: below; the centre worked under or played for them: above.
-      if (t.degree === 1) side = hv.kind === "worked_alongside" ? "side" : hv.headId === centerId ? "down" : "up";
+      // Administrator links sit beside the centre (an athletics department, not a coaching line).
+      if (t.degree === 1) side = hv.kind === "worked_alongside" || hv.kind === "admin_alongside" || hv.kind === "hired_by" ? "side" : hv.headId === centerId ? "down" : "up";
     }
     nodes.push({
       id,

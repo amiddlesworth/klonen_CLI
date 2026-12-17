@@ -291,6 +291,39 @@ describe("scoring order", () => {
     for (const r of named.reasons) expect(r.text).not.toMatch(/\b(he|him|his|she|her|hers)\b/i);
   });
 
+  it("weighs a link to the hiring manager above other connections", () => {
+    const p = dbCoachD3();
+    const staffOnly = scoreOpening(p, job(1, "Head Football Coach", D2), { network: { firstDegree: 2, reached: 5, tie: null } })!;
+    const adFirst = scoreOpening(p, job(1, "Head Football Coach", D2), {
+      network: { firstDegree: 0, reached: 1, tie: null, hiringManager: { role: "athletic_director", degree: 1 } },
+    })!;
+    const adSecond = scoreOpening(p, job(1, "Head Football Coach", D2), {
+      network: { firstDegree: 0, reached: 3, tie: null, hiringManager: { role: "athletic_director", degree: 2 } },
+    })!;
+    expect(adFirst.parts.network).toBeGreaterThan(staffOnly.parts.network);
+    expect(adSecond.parts.network).toBeGreaterThan(staffOnly.parts.network);
+    expect(adFirst.reasons.map((r) => r.text)).toContain("You've worked with the AD");
+    expect(adSecond.reasons.map((r) => r.text)).toContain("2nd degree to the hiring manager (the AD)");
+    const named = scoreOpening(p, job(1, "Head Football Coach", D2), {
+      network: { firstDegree: 0, reached: 1, tie: null, hiringManager: { role: "athletic_director", degree: 1 } },
+      voice: { kind: "named", name: "Pat Ruley" },
+    })!;
+    expect(named.reasons.map((r) => r.text)).toContain("Pat Ruley has worked with the AD");
+  });
+
+  it("counts the approving AD on an assistant job, and says nothing without a real link", () => {
+    const p = dbCoachD3();
+    const withAd = scoreOpening(p, job(1, "Safeties Coach", FCS), {
+      network: { firstDegree: 0, reached: 0, tie: null, hiringManager: { role: "head_coach", degree: null }, approver: { role: "athletic_director", degree: 1 } },
+    })!;
+    expect(withAd.parts.network).toBe(0.8);
+    const none = scoreOpening(p, job(1, "Safeties Coach", FCS), {
+      network: { firstDegree: 0, reached: 0, tie: null, hiringManager: { role: "head_coach", degree: null } },
+    })!;
+    expect(none.parts.network).toBe(0);
+    expect(none.reasons.filter((r) => r.kind === "network")).toEqual([]);
+  });
+
   it("filters: same side, step up only, has pay", () => {
     const p = dbCoachD3();
     const recs = [

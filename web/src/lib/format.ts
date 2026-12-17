@@ -1,6 +1,6 @@
 import { CURRENT_SEASON } from "./brand";
 
-export type RoleGroup = "head_coach" | "coordinator" | "position_coach" | "ga_analyst" | "support" | "player" | "other";
+export type RoleGroup = "head_coach" | "coordinator" | "position_coach" | "ga_analyst" | "support" | "player" | "other" | "administration";
 
 export const ROLE_GROUP_LABEL: Record<RoleGroup, string> = {
   head_coach: "Head coach",
@@ -10,6 +10,7 @@ export const ROLE_GROUP_LABEL: Record<RoleGroup, string> = {
   support: "Support staff",
   player: "Player",
   other: "Other",
+  administration: "Athletics administration",
 };
 
 /** Number of seasons in a span; null when the start is unknown. */

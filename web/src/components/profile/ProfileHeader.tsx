@@ -45,6 +45,8 @@ type ProfileHeaderProps = {
    * Experience). In the demo they are this browser's only; the strip and banner say so.
    */
   edited?: boolean;
+  /** "Athletic director" / "Football sport administrator": the person's athletics administration role now. */
+  adminLabel?: string | null;
 };
 
 function Missing() {
@@ -61,7 +63,7 @@ function Missing() {
  * profiles, the source banner. Owner view (coach demo on their own profile) opens with a strip
  * labelled Demo that says only they see the edit controls.
  */
-export function ProfileHeader({ person, currentOrg, viewer, accounts, connection, stats, bio, edited = false }: ProfileHeaderProps) {
+export function ProfileHeader({ person, currentOrg, viewer, accounts, connection, stats, bio, edited = false, adminLabel = null }: ProfileHeaderProps) {
   const first = person.firstName;
   const programHref = currentOrg?.inRegistry ? `/programs/${currentOrg.slug}` : null;
   const place = stateName(currentOrg?.state);
@@ -121,6 +123,7 @@ export function ProfileHeader({ person, currentOrg, viewer, accounts, connection
               </Chip>
             )}
             {person.isDemo && <DemoLabel />}
+            {adminLabel && <Chip title="From the school's athletics staff directory">{adminLabel}</Chip>}
           </h1>
           {(person.headline || currentOrg) && (
             <p className="balance mt-0.5 text-body max-md:text-body md:text-subtitle">

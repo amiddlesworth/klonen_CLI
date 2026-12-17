@@ -67,6 +67,10 @@ export function ForEmployers({ example, depth, levels, demoAccount }: ForEmploye
               `Post an opening and search sourced staff records for ${levels} coaches and staff by role, conference and coaching tree.`
             )}
           </p>
+          <p className="mt-2 max-w-prose text-small text-fg-2">
+            Employer accounts are for the athletic director&rsquo;s office: the AD hires the head coach and approves assistant hires,
+            so the AD or a member of the AD&rsquo;s staff holds the program&rsquo;s account.
+          </p>
           <div className="mt-4 flex flex-wrap gap-2 max-md:grid max-md:grid-cols-1">
             <ButtonLink href="/employers/jobs/new" phone="large">
               Post a job

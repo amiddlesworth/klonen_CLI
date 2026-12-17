@@ -15,6 +15,7 @@ import { proofFor } from "@/components/jobs/ProgramPeople";
 import { isJobOwner, viewerContext } from "@/components/jobs/viewer";
 import { BRAND } from "@/lib/brand";
 import { getJobDetail, getJobFacets, getListingPipelineId, getNetworkProofs, getProgramNetwork, searchJobs, type JobsFilter } from "@/lib/queries/jobsx";
+import { getHiringTeams } from "@/lib/queries/hiring";
 import { getRecommendedOpenings } from "@/lib/queries/recommend";
 import { getSession } from "@/lib/session";
 
@@ -52,11 +53,16 @@ export default async function JobsPage({ searchParams }: PageProps) {
   const selectedOwner = !!selected && isJobOwner(session, selected);
   // Network proof for the coach viewer: one query for this page's programs (rows and the pane).
   // Recommended openings: the signed-in coach's own, never anyone else's (a recommendation implies looking).
-  const [network, proofs, pipelineListId, recs] = await Promise.all([
+  const [network, proofs, pipelineListId, recs, hiring] = await Promise.all([
     selected ? getProgramNetwork(selected.org.id, { viewerPersonId }) : Promise.resolve(null),
     viewerPersonId ? getNetworkProofs(viewerPersonId, result.jobs.map((j) => j.org.id)) : Promise.resolve(null),
     selected && selectedOwner && session ? getListingPipelineId(session.user.id, selected) : Promise.resolve(null),
     viewerPersonId ? getRecommendedOpenings(viewerPersonId).catch(() => null) : Promise.resolve(null),
+    // Who hires for each listed job (and the selected one), with the coach viewer's way in to them.
+    getHiringTeams(
+      [...result.jobs, ...(selected ? [selected] : [])].map((j) => ({ key: String(j.id), orgId: j.org.id, roleGroup: j.roleGroup })),
+      viewerPersonId,
+    ).catch(() => null),
   ]);
   const proofOf = (org: { id: string; shortName: string }) => proofFor(proofs?.get(org.id) ?? null, org.shortName, { ownProgram: !!viewerPersonId && viewerOrgId === org.id });
 
@@ -136,6 +142,7 @@ export default async function JobsPage({ searchParams }: PageProps) {
                     selected={selected?.id === j.id}
                     owner={isJobOwner(session, j)}
                     proof={proofOf(j.org)}
+                    hiring={hiring?.get(String(j.id)) ?? null}
                     headingLevel="h3"
                   />
                 </li>
@@ -161,6 +168,7 @@ export default async function JobsPage({ searchParams }: PageProps) {
               employer={isEmployer}
               pipelineListId={pipelineListId}
               proof={proofOf(selected.org)}
+              hiring={hiring?.get(String(selected.id)) ? { team: hiring.get(String(selected.id))!, viewerId: viewerPersonId } : null}
             />
           )}
         </div>

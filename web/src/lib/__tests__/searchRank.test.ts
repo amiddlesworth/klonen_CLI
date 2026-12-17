@@ -27,6 +27,8 @@ describe("queryRoleGroup", () => {
     expect(queryRoleGroup("analyst")).toBe("ga_analyst");
     expect(queryRoleGroup("linebackers")).toBe("position_coach");
     expect(queryRoleGroup("offensive line")).toBe("position_coach");
+    expect(queryRoleGroup("athletic director")).toBe("athletic_director");
+    expect(queryRoleGroup("Director of Athletics")).toBe("athletic_director");
   });
   it("keeps staff roles and assistant head coaches out of the wrong group", () => {
     expect(queryRoleGroup("recruiting coordinator")).toBe("support");

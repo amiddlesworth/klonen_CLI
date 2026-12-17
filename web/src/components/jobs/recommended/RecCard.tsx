@@ -12,6 +12,7 @@ import { conferenceShort } from "@/lib/format";
 import type { RecommendedOpening, WayLine } from "@/lib/queries/recommend";
 import type { Reason } from "@/lib/recommend/score";
 import { closesLabel, jobPlace, postedTitle, programName } from "../labels";
+import { HiringLine } from "../HiringManager";
 import { PlaceLine } from "../PlaceLine";
 
 /** "Defense · same position group (DBs)": one fact per chip; chips wrap inside long text on phones. */
@@ -137,6 +138,7 @@ export function RecCard({ item, headingLevel = "h3", compact, className }: RecCa
             )}
           </div>
           <ReasonChips reasons={rec.reasons} max={compact ? 3 : undefined} className="mt-2.5" />
+          {!sample && <HiringLine team={item.hiring} />}
           {!compact && !sample && <WayInLine way={item.way} jobId={item.job.id} className="mt-2.5" />}
           <div className="mt-2.5 flex flex-wrap items-center gap-x-4 gap-y-1 text-small">
             {item.sample ? (

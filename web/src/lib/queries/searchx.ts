@@ -36,6 +36,14 @@ const DIV = levelLabelSql();
 /** Head coaches first, then coordinators, position coaches, everyone else. */
 const ROLE_ORDER = sql`case ${people.roleGroup} when 'head_coach' then 0 when 'coordinator' then 1 when 'position_coach' then 2 when 'ga_analyst' then 3 when 'support' then 4 else 5 end`;
 
+/**
+ * Athletic directors have no coaching program (people.current_org_id is null for an administrator the seed
+ * added from a staff directory): their school comes from program_admins, so search places them there.
+ */
+const PERSON_ORG = sql`coalesce(${people.currentOrgId}, (select pa.org_id from program_admins pa where pa.person_id = ${people.id} order by (pa.kind = 'athletic_director') desc, pa.org_id limit 1))`;
+/** The role facet value: "athletic_director" for anyone a directory lists as AD (a former coach included), else the role group. */
+const ROLE_FACET_VALUE = sql`case when exists (select 1 from program_admins pa where pa.person_id = ${people.id} and pa.kind = 'athletic_director') then 'athletic_director' else ${people.roleGroup}::text end`;
+
 export type PeopleCriteria = {
   q?: string;
   role?: string[];
@@ -72,7 +80,7 @@ function facetWhere(c: ProgramCriteria & { role?: string[] }, omit?: Facet): SQL
   if (omit !== "division" && c.division?.length) w.push(inArray(DIV, c.division));
   if (omit !== "conference" && c.conference?.length) w.push(inArray(CONF, c.conference));
   if (omit !== "state" && c.state?.length) w.push(inArray(organizations.state, c.state));
-  if (omit !== "role" && c.role?.length) w.push(inArray(sql`${people.roleGroup}::text`, c.role));
+  if (omit !== "role" && c.role?.length) w.push(inArray(ROLE_FACET_VALUE, c.role));
   return w;
 }
 
@@ -175,6 +183,7 @@ function firstNameOf(first: string | null, full: string): string {
  * analyst words, head coach (not "assistant head coach"), coordinator, and position words.
  */
 const ROLE_WORDS: [group: string, pattern: RegExp][] = [
+  ["athletic_director", /\b(athletics? directors?|directors? of athletics|ads)\b/],
   ["support", /\b(strength|conditioning|operations|ops|equipment|trainers?|recruiting|personnel|scouting|video|film|chaplain|directors?)\b/],
   ["ga_analyst", /\b(graduate assistants?|grad assistants?|g\.?a\.?s?|analysts?|quality control|qc|volunteers?|interns?)(?=\W|$)/],
   ["head_coach", /(?<!\b(assistant|associate|asst\.?|assoc\.?) )\bhead (football )?coach(es)?\b/],
@@ -211,7 +220,7 @@ export async function searchPeopleX(c: PeopleCriteria, page = 1): Promise<{ resu
   // A query that isn't a name ranks by the title (audit C01): the role group the query names, then titles
   // that start with it, titles that have it before the first " / " or "(", titles that have it anywhere.
   const group = q ? queryRoleGroup(q) : null;
-  const groupRank = group ? sql`case when ${people.roleGroup}::text = ${group} then 0 else 1 end` : null;
+  const groupRank = group ? sql`case when ${ROLE_FACET_VALUE} = ${group} then 0 else 1 end` : null;
   const titleRank = q
     ? sql`case
         when ${people.currentTitle} ilike ${`${e}%`} then 0
@@ -238,7 +247,7 @@ export async function searchPeopleX(c: PeopleCriteria, page = 1): Promise<{ resu
         roleGroup: people.roleGroup,
         claimed: people.claimed,
         isDemo: people.isDemo,
-        orgId: people.currentOrgId,
+        orgId: sql<string | null>`${PERSON_ORG}`,
         orgSlug: organizations.slug,
         orgShortName: organizations.shortName,
         orgName: organizations.name,
@@ -247,12 +256,12 @@ export async function searchPeopleX(c: PeopleCriteria, page = 1): Promise<{ resu
         orgInRegistry: organizations.inRegistry,
       })
       .from(people)
-      .leftJoin(organizations, eq(organizations.id, people.currentOrgId))
+      .leftJoin(organizations, eq(organizations.id, PERSON_ORG))
       .where(where)
       .orderBy(...order)
       .limit(SEARCH_PAGE_SIZE)
       .offset((Math.max(1, page) - 1) * SEARCH_PAGE_SIZE),
-    db.select({ total: sql<number>`count(*)::int` }).from(people).leftJoin(organizations, eq(organizations.id, people.currentOrgId)).where(where),
+    db.select({ total: sql<number>`count(*)::int` }).from(people).leftJoin(organizations, eq(organizations.id, PERSON_ORG)).where(where),
   ]);
   return {
     total,
@@ -277,7 +286,7 @@ export async function countPeople(c: PeopleCriteria): Promise<number> {
   const [{ n }] = await db
     .select({ n: sql<number>`count(*)::int` })
     .from(people)
-    .leftJoin(organizations, eq(organizations.id, people.currentOrgId))
+    .leftJoin(organizations, eq(organizations.id, PERSON_ORG))
     .where(and(...peopleWhere(c)));
   return n;
 }
@@ -288,7 +297,7 @@ export type FacetCounts = Record<Facet, FacetCount[]>;
 async function grouped(expr: SQL, base: "people" | "programs", where: SQL[]): Promise<FacetCount[]> {
   const q =
     base === "people"
-      ? db.select({ value: sql<string>`${expr}`, count: sql<number>`count(*)::int` }).from(people).leftJoin(organizations, eq(organizations.id, people.currentOrgId))
+      ? db.select({ value: sql<string>`${expr}`, count: sql<number>`count(*)::int` }).from(people).leftJoin(organizations, eq(organizations.id, PERSON_ORG))
       : db.select({ value: sql<string>`${expr}`, count: sql<number>`count(*)::int` }).from(organizations);
   const rows = await q.where(and(sql`${expr} is not null`, sql`${expr} <> ''`, ...where)).groupBy(expr);
   return rows.map((r) => ({ value: r.value, count: r.count })).sort((a, b) => b.count - a.count || a.value.localeCompare(b.value));
@@ -316,7 +325,7 @@ export async function programFacetCounts(c: ProgramCriteria): Promise<FacetCount
 
 async function peopleFacetCountsQuery(c: PeopleCriteria): Promise<FacetCounts> {
   const [role, division, conference, state] = await Promise.all([
-    grouped(sql`${people.roleGroup}::text`, "people", peopleWhere(c, "role")),
+    grouped(ROLE_FACET_VALUE, "people", peopleWhere(c, "role")),
     grouped(DIV, "people", peopleWhere(c, "division")),
     grouped(CONF, "people", peopleWhere(c, "conference")),
     grouped(sql`${organizations.state}`, "people", peopleWhere(c, "state")),

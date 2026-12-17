@@ -7,6 +7,8 @@ import type { JobDetail, ProgramNetwork } from "@/lib/queries/jobsx";
 import { closeApplySections, jobSections, type DescriptionSection } from "./description";
 import type { JobProof } from "./JobCard";
 import { DescriptionBlocks } from "./JobDescription";
+import type { HiringTeam } from "@/lib/queries/hiring";
+import { HiringManagerCard } from "./HiringManager";
 import { JobHeader } from "./JobHeader";
 import { JobNotes } from "./JobNotes";
 import { isAggregatedJob, isOpenJob } from "./labels";
@@ -28,6 +30,8 @@ type JobDetailBodyProps = {
    *   dividers, scrolling on its own while the list scrolls.
    */
   frame: "page" | "pane";
+  /** Who hires for this opening and the viewer's way in to them (lib/queries/hiring.ts). */
+  hiring?: { team: HiringTeam; viewerId: string | null } | null;
 };
 
 /** One description section's heading and blocks; a section with no blocks never reaches here. */
@@ -57,7 +61,7 @@ function NoDescription({ shortName }: { shortName: string }) {
  * read from a school's careers site has no description here, only the facts in the header and the
  * link to the official posting (JobNotes), so it skips the description sections.
  */
-export function JobDetailBody({ job, network, proof, owner, employer, pipelineListId, frame }: JobDetailBodyProps) {
+export function JobDetailBody({ job, network, proof, owner, employer, pipelineListId, frame, hiring }: JobDetailBodyProps) {
   const pane = frame === "pane";
   const factsOnly = isAggregatedJob(job);
   const parsed = jobSections(job.description);
@@ -93,6 +97,7 @@ export function JobDetailBody({ job, network, proof, owner, employer, pipelineLi
         tabIndex={0}
       >
         {header}
+        {hiring && <HiringManagerCard frame="pane" team={hiring.team} roleGroup={job.roleGroup} orgShortName={job.org.shortName} viewerId={hiring.viewerId} />}
         {factsOnly ? null : sections.length === 0 ? (
           <section aria-labelledby={`${prefix}-section-empty`} className="border-t border-divider px-6 py-5">
             <h3 id={`${prefix}-section-empty`} className="mb-3 text-title">
@@ -124,6 +129,7 @@ export function JobDetailBody({ job, network, proof, owner, employer, pipelineLi
       <Card padding="none" aria-labelledby={titleId} className="overflow-hidden">
         {header}
       </Card>
+      {hiring && <HiringManagerCard team={hiring.team} roleGroup={job.roleGroup} orgShortName={job.org.shortName} viewerId={hiring.viewerId} />}
       {factsOnly ? null : sections.length === 0 ? (
         <Card padding="main" aria-labelledby={`${prefix}-section-empty`}>
           <CardHeader id={`${prefix}-section-empty`} title="About the role" />

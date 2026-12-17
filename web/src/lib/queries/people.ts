@@ -1,7 +1,7 @@
 import "server-only";
 import { aliasedTable, and, asc, desc, eq, inArray, isNotNull, or, sql } from "drizzle-orm";
 import { db } from "@/db";
-import { organizations, people, tenures, treeEdges, users } from "@/db/schema";
+import { organizations, people, programAdmins, tenures, treeEdges, users } from "@/db/schema";
 import { seasonSpans, seasonsCovered } from "@/lib/format";
 import { CURRENT_SEASON } from "@/lib/brand";
 
@@ -183,6 +183,11 @@ export type Profile = {
    */
   stats: { stops: number; seasonsCoached: number | null; treeSize: number; firstSeason: number | null };
   sources: string[];
+  /**
+   * Athletics administration roles the person holds now (program_admins): "Athletic director" at a school, or the
+   * football sport administrator. An administrator on no football staff takes currentOrg from here.
+   */
+  admin: { kind: "athletic_director" | "football_administrator"; title: string; orgId: string }[];
 };
 
 export async function getProfile(slug: string): Promise<Profile | null> {
@@ -214,8 +219,16 @@ export async function getProfile(slug: string): Promise<Profile | null> {
   const rows = raw.map((r) =>
     !r.isCurrent && !r.asPlayer && r.endYear === CURRENT_SEASON && r.org.id === person.currentOrgId ? { ...r, isCurrent: true, endYear: null } : r,
   );
-  const currentOrg = person.currentOrgId
-    ? ((await db.select(orgCols).from(organizations).where(eq(organizations.id, person.currentOrgId)).limit(1))[0] ?? null)
+  const admin = await db
+    .select({ kind: programAdmins.kind, title: programAdmins.title, orgId: programAdmins.orgId })
+    .from(programAdmins)
+    .where(eq(programAdmins.personId, person.id))
+    .catch(() => []);
+  admin.sort((a, b) => (a.kind === b.kind ? 0 : a.kind === "athletic_director" ? -1 : 1));
+  // An athletic director on no football staff: the school they run athletics at.
+  const currentOrgId = person.currentOrgId ?? admin[0]?.orgId ?? null;
+  const currentOrg = currentOrgId
+    ? ((await db.select(orgCols).from(organizations).where(eq(organizations.id, currentOrgId)).limit(1))[0] ?? null)
     : null;
   const experience = groupExperience(rows as TenureRow[]);
   const playing = (rows as TenureRow[]).filter((r) => r.asPlayer);
@@ -238,6 +251,7 @@ export async function getProfile(slug: string): Promise<Profile | null> {
       firstSeason: Number.isFinite(firstSeason) ? firstSeason : null,
     },
     sources: [...new Set(rows.map((r) => r.sourceUrl).filter((u): u is string => !!u))],
+    admin,
   };
 }
 

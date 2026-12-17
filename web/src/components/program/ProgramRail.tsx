@@ -140,6 +140,7 @@ export function HiringCard() {
     <Card padding="rail" aria-labelledby="hiring-title">
       <CardHeader id="hiring-title" size="rail" title="Hiring?" />
       <p className="text-small text-fg-2">Post an opening on {BRAND.name} and find candidates through the coaching tree.</p>
+      <p className="mt-1 text-caption text-fg-3">Employer accounts are for an athletic director or the AD&rsquo;s staff, who make the hire.</p>
       <ButtonLink href="/employers/jobs/new" icon={Briefcase} size="sm" phone="large" fullWidth className="mt-3">
         Post a job
       </ButtonLink>

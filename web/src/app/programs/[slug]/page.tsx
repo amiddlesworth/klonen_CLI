@@ -6,6 +6,7 @@ import { ALUMNI_PAGE_SIZE } from "@/components/program/AlumniList";
 import { AlumniTab } from "@/components/program/AlumniTab";
 import { FollowButton } from "@/components/program/FollowButton";
 import { JobsTab } from "@/components/program/JobsTab";
+import { AthleticsAdminCard } from "@/components/program/AthleticsAdminCard";
 import { LogoUploadButton } from "@/components/program/LogoUploadButton";
 import { LightOrgPage } from "@/components/program/LightOrgPage";
 import { ProgramHeader } from "@/components/program/ProgramHeader";
@@ -196,6 +197,9 @@ export default async function ProgramPage({ params, searchParams }: PageProps) {
   const rail = (
     <>
       <WayInCard org={org} session={session} />
+      <Suspense fallback={null}>
+        <AthleticsAdminCard orgId={org.id} shortName={org.shortName} viewerId={session?.user.kind === "coach" ? (session.person?.id ?? null) : null} />
+      </Suspense>
       {isOwnEmployer && (
         <YourHiringCard jobs={counts.jobs} sampleJobs={counts.sampleJobs} jobsHref={tabHref(org.slug, "jobs")} />
       )}

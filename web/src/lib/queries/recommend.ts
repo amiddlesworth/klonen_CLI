@@ -20,6 +20,7 @@ import {
 } from "@/lib/recommend/score";
 import { throughWords } from "@/components/connections/copy";
 import { getWayIn } from "./connections";
+import { getHiringTeams, type HiringTeam } from "./hiring";
 import { getOpenJobs, type OpenJob } from "./jobsx";
 
 /*
@@ -41,7 +42,7 @@ export type WayLine = {
 };
 
 export type RecommendedOpening =
-  | { sample: false; job: OpenJob; rec: Recommendation; way: WayLine | null }
+  | { sample: false; job: OpenJob; rec: Recommendation; way: WayLine | null; hiring: HiringTeam | null }
   | { sample: true; job: SampleOpening; rec: Recommendation; way: null };
 
 export type Recommendations = {
@@ -112,8 +113,16 @@ async function wayLine(personId: string, orgId: string): Promise<WayLine> {
   };
 }
 
-function networkFacts(w: WayLine | null): NetworkFacts | null {
-  return w ? { firstDegree: w.directCount, reached: w.reached, tie: w.tie } : null;
+function networkFacts(w: WayLine | null, h: HiringTeam | null): NetworkFacts | null {
+  if (!w && !h) return null;
+  const ad = h?.also.find((p) => p.role === "athletic_director") ?? null;
+  return {
+    firstDegree: w?.directCount ?? 0,
+    reached: w?.reached ?? 0,
+    tie: w?.tie ?? null,
+    hiringManager: h?.manager ? { role: h.manager.role, degree: h.manager.degree } : null,
+    approver: ad ? { role: ad.role, degree: ad.degree } : null,
+  };
 }
 
 /**
@@ -161,16 +170,24 @@ export const getRecommendedOpenings = cache(async function getRecommendedOpening
     .filter((r) => r.parts.fit >= SHOW_MIN.fit)
     .slice(0, WAY_IN_LIMIT);
   const ways = new Map<string, WayLine>();
+  // Who hires for each candidate job and how near this coach is to them (the voice decides nothing here:
+  // routes are from the coach's own record either way).
+  const hiringP = getHiringTeams(
+    candidates.map((c) => ({ key: String(c.j.id), orgId: c.j.org.id, roleGroup: c.j.roleGroup })),
+    personId,
+  ).catch(() => new Map<string, HiringTeam>());
   await Promise.all(
     [...new Set(candidates.map((c) => c.j.org.id))].map(async (orgId) => {
       ways.set(orgId, await wayLine(personId, orgId).catch(() => ({ staffCount: 0, reached: 0, direct: [], directCount: 0, lead: null, tie: null })));
     }),
   );
 
+  const hiring = await hiringP;
   const items: RecommendedOpening[] = first.map(({ j }) => {
     const way = ways.get(j.org.id) ?? null;
-    const rec = scoreOpening(profile, toInput(j), { payroll: comparable(j), own, voice, network: networkFacts(way) })!;
-    return { sample: false as const, job: j, rec, way };
+    const team = hiring.get(String(j.id)) ?? null;
+    const rec = scoreOpening(profile, toInput(j), { payroll: comparable(j), own, voice, network: networkFacts(way, team) })!;
+    return { sample: false as const, job: j, rec, way, hiring: team };
   });
   if (opts.samples) {
     for (const s of SAMPLE_OPENINGS) {

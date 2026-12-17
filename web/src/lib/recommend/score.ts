@@ -9,7 +9,10 @@
  *   title    20%  one step up the title ladder scores highest, then the same rung
  *   pay       5%  posted pay or public payroll for a similar role there, compared with the coach's own
  *                 public payroll figure when there is one; no data is neutral and gives no reason
- *   network  10%  people the coach has shared a staff with on the current staff (real tree links only)
+ *   network  10%  the hiring manager first (the athletic director for a head coach job, else the head coach,
+ *                 lib/hiring.ts): a 1st- or 2nd-degree link to them outweighs everyone else; then people the
+ *                 coach has shared a staff with on the current staff, played or coached there, reach (real
+ *                 links only: tree edges and administrator-coach links)
  * Every reason shown is built from those same facts; nothing is guessed.
  *
  * "Good fit" also needs the experience the job asks for (goodCap): a coordinator opening, for anyone below
@@ -233,8 +236,17 @@ export type JobInput = {
 export type PayrollComparable = { year: number; n: number; min: number; max: number; median: number; tier: Tier | null };
 /** The coach's own latest public payroll figure. */
 export type OwnPay = { year: number; pay: number };
+/** Who hires for the job (lib/hiring.ts) and how near the coach is to them on real links. */
+export type HiringFacts = { role: "athletic_director" | "football_administrator" | "head_coach"; degree: 1 | 2 | 3 | null };
 /** Who the coach knows on the program's current staff, from real tree links (lib/queries/connections.ts getWayIn). */
-export type NetworkFacts = { firstDegree: number; reached: number; tie: "played" | "coached" | null };
+export type NetworkFacts = {
+  firstDegree: number;
+  reached: number;
+  tie: "played" | "coached" | null;
+  /** The hiring manager (and, for an assistant job, the AD who approves), when the school's records name them. */
+  hiringManager?: HiringFacts | null;
+  approver?: HiringFacts | null;
+};
 
 /**
  * Whose record the reasons talk about: the signed-in coach ("you"), or, on the clearly labelled demo
@@ -429,16 +441,46 @@ function payPart(job: JobInput, ctx: ScoreContext, w: Words): { score: number; h
   return { score, has: true, reasons };
 }
 
-function networkPart(n: NetworkFacts | null | undefined, w: Words): { score: number; reason: Reason | null } {
-  if (!n) return { score: 0, reason: null };
+const WHO: Record<HiringFacts["role"], string> = { athletic_director: "the AD", football_administrator: "the football administrator", head_coach: "the head coach" };
+
+/**
+ * The network part (0..1) and its reasons. A link to the hiring manager outweighs every other connection:
+ * 1st degree 1.0, 2nd degree 0.9, against at most 0.75 for coaches the coach has worked with on the staff.
+ * For an assistant job, a 1st-degree link to the approving AD counts 0.8. Every reason names a real link.
+ */
+function networkPart(n: NetworkFacts | null | undefined, w: Words): { score: number; reasons: Reason[] } {
+  if (!n) return { score: 0, reasons: [] };
+  const reasons: Reason[] = [];
+  let score = 0;
+  const hm = n.hiringManager;
+  if (hm?.degree === 1) {
+    score = 1;
+    reasons.push({ kind: "network", text: `${w.youVerb("'ve worked with", "has worked with").replace(" '", "'").replace(/^./, (c) => c.toUpperCase())} ${WHO[hm.role]}`, tone: "plus" });
+  } else if (hm?.degree === 2) {
+    score = 0.9;
+    reasons.push({ kind: "network", text: `2nd degree to the hiring manager (${WHO[hm.role]})`, tone: "plus" });
+  }
+  const ap = n.approver;
+  if (ap?.degree === 1 && score < 0.8) {
+    score = 0.8;
+    reasons.push({ kind: "network", text: `${w.youVerb("'ve worked with", "has worked with").replace(" '", "'").replace(/^./, (c) => c.toUpperCase())} ${WHO[ap.role]}`, tone: "plus" });
+  }
   if (n.firstDegree > 0) {
     const worked = w.youVerb("'ve worked with", "has worked with").replace(" '", "'");
     const text = n.firstDegree === 1 ? `1 coach ${worked} is on this staff` : `${n.firstDegree} coaches ${worked} are on this staff`;
-    return { score: n.firstDegree >= 2 ? 1 : 0.8, reason: { kind: "network", text, tone: "plus" } };
+    score = Math.max(score, n.firstDegree >= 2 ? 0.75 : 0.7);
+    if (!(hm?.degree === 1 && hm.role === "head_coach" && n.firstDegree === 1)) reasons.push({ kind: "network", text, tone: "plus" });
+  } else if (n.tie) {
+    score = Math.max(score, 0.6);
+    reasons.push({ kind: "network", text: `${w.subject} ${n.tie === "played" ? "played here" : "coached here before"}`, tone: "plus" });
+  } else if (hm?.degree === 3) {
+    score = Math.max(score, 0.45);
+    reasons.push({ kind: "network", text: `3rd degree to the hiring manager (${WHO[hm.role]})`, tone: "neutral" });
+  } else if (n.reached > 0) {
+    score = Math.max(score, 0.35);
+    reasons.push({ kind: "network", text: `${w.subject} can reach ${n.reached} on this staff within three steps`, tone: "neutral" });
   }
-  if (n.tie) return { score: 0.7, reason: { kind: "network", text: `${w.subject} ${n.tie === "played" ? "played here" : "coached here before"}`, tone: "plus" } };
-  if (n.reached > 0) return { score: 0.4, reason: { kind: "network", text: `${w.subject} can reach ${n.reached} on this staff within three steps`, tone: "neutral" } };
-  return { score: 0, reason: null };
+  return { score, reasons: reasons.slice(0, 2) };
 }
 
 /**
@@ -484,7 +526,7 @@ export function scoreOpening(coach: CoachProfile, job: JobInput, ctx: ScoreConte
   const climb = Math.max(0, level.step ?? 0) + Math.max(0, title.step ?? 0);
   const stretch = climb >= 4 ? 0.65 : climb === 3 ? 0.8 : 1;
   const score = Math.round(100 * stretch * (Object.keys(WEIGHTS) as ReasonKind[]).reduce((s, k) => s + WEIGHTS[k] * parts[k], 0));
-  const reasons = [fit.reason, level.reason, title.reason, ...pay.reasons, net.reason].filter((r): r is Reason => !!r);
+  const reasons = [fit.reason, level.reason, title.reason, ...pay.reasons, ...net.reasons].filter((r): r is Reason => !!r);
   // Three rungs down (a head coach to a position coach), or two without a level step up, is not a recommendation.
   const tooFarDown = title.step !== null && (title.step <= -3 || (title.step <= -2 && (level.step ?? 0) <= 0));
   const shown = fit.score >= SHOW_MIN.fit && score >= SHOW_MIN.score && !tooFarDown && !fit.hide;

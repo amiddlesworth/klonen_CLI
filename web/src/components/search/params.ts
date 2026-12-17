@@ -28,7 +28,7 @@ export type SearchState = {
 export type RawParams = Record<string, string | string[] | undefined>;
 
 /** Role groups offered as a facet (DESIGN.md §8.7), in display order. */
-export const ROLE_FACET = ["head_coach", "coordinator", "position_coach", "ga_analyst", "support"] as const;
+export const ROLE_FACET = ["head_coach", "coordinator", "position_coach", "ga_analyst", "support", "athletic_director"] as const;
 
 export const ROLE_FACET_LABEL: Record<string, string> = {
   head_coach: "Head coach",
@@ -36,6 +36,9 @@ export const ROLE_FACET_LABEL: Record<string, string> = {
   position_coach: "Position coach",
   ga_analyst: "GA / analyst",
   support: "Support staff", // as lib/format.ts ROLE_GROUP_LABEL, on every screen (audit X18)
+  // Not a role group: a person a program's athletics staff directory lists as athletic director (program_admins).
+  // They hire head coaches and approve assistant hires, so search treats them as one facet value.
+  athletic_director: "Athletic director",
 };
 
 /** Plural nouns for headings and popular searches ("Head coaches in the NWC"). */
@@ -45,6 +48,7 @@ export const ROLE_PLURAL: Record<string, string> = {
   position_coach: "Position coaches",
   ga_analyst: "GAs and analysts",
   support: "Support staff",
+  athletic_director: "Athletic directors",
 };
 
 const MAX_VALUES = 12;
@@ -149,6 +153,7 @@ const ROLE_NOUN: Record<string, [string, string]> = {
   position_coach: ["position coach", "position coaches"],
   ga_analyst: ["GA or analyst", "GAs and analysts"],
   support: ["support staff member", "support staff"],
+  athletic_director: ["athletic director", "athletic directors"],
 };
 
 /**

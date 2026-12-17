@@ -12,7 +12,7 @@ export const DEGREE_TITLE: Record<Degree, string> = {
 
 /** The honest footnote under every connections card. */
 export const CONNECTIONS_NOTE =
-  "Links come from overlapping seasons on the same staff, or seasons a coach played for a head coach. They show where and when people worked together, not how well they know each other.";
+  "Links come from overlapping seasons on the same staff or in the same athletics department, or seasons a coach played for a head coach. \"AD when hired\" is inferred from dates, not stated by a source. They show where and when people worked together, not how well they know each other.";
 
 /** How the two were on that staff: "Ian was head coach", "same staff", "Justin played for Ian". */
 export function hopRelation(hop: HopView, a: PersonView, b: PersonView, viewerId: string | null): string {
@@ -24,6 +24,17 @@ export function hopRelation(hop: HopView, a: PersonView, b: PersonView, viewerId
       if (head.id === viewerId) return `${player.firstName} played for you`;
       return `${player.firstName} played for ${head.firstName}`;
     }
+  }
+  if (hop.kind === "hired_by" || hop.kind === "admin_alongside") {
+    // The administrator is the run's mentor (hop.headId); "AD when hired" is inferred from overlapping dates.
+    const ad = hop.headId === a.id ? a : hop.headId === b.id ? b : null;
+    const coach = ad ? (ad.id === a.id ? b : a) : null;
+    if (ad && coach && hop.kind === "hired_by") {
+      const who = ad.id === viewerId ? "you were" : `${ad.firstName} was`;
+      return `${who} AD when ${coach.id === viewerId ? "you were" : `${coach.firstName} was`} hired`;
+    }
+    if (ad) return ad.id === viewerId ? "you were in athletics administration" : `${ad.firstName} was in athletics administration`;
+    return "same athletics department";
   }
   if (hop.kind === "worked_under" && hop.headId) {
     const head = hop.headId === a.id ? a : hop.headId === b.id ? b : null;

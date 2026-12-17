@@ -14,6 +14,7 @@ import { LISTING_LABEL, listingKind } from "@/components/jobs/labels";
 import { isJobOwner, viewerContext } from "@/components/jobs/viewer";
 import { BRAND } from "@/lib/brand";
 import { getJobDetail, getListingPipelineId, getNetworkProof, getProgramCounts, getProgramNetwork, getSimilarJobs } from "@/lib/queries/jobsx";
+import { getHiringTeam } from "@/lib/queries/hiring";
 import { getSession } from "@/lib/session";
 
 type PageProps = { params: Promise<{ id: string }> };
@@ -50,12 +51,13 @@ export default async function JobPage({ params }: PageProps) {
   const { viewerPersonId, viewerOrgId } = viewerContext(session);
   const ownProgram = !!viewerPersonId && viewerOrgId === job.org.id;
   const owner = isJobOwner(session, job);
-  const [network, counts, similar, proof, pipelineListId] = await Promise.all([
+  const [network, counts, similar, proof, pipelineListId, team] = await Promise.all([
     getProgramNetwork(job.org.id, { viewerPersonId }),
     getProgramCounts(job.org.id),
     getSimilarJobs(job, 3),
     viewerPersonId ? getNetworkProof(viewerPersonId, job.org.id) : Promise.resolve(null),
     owner && session ? getListingPipelineId(session.user.id, job) : Promise.resolve(null),
+    getHiringTeam(job.org.id, job.roleGroup, viewerPersonId),
   ]);
   return (
     <TwoColumnLayout
@@ -94,6 +96,7 @@ export default async function JobPage({ params }: PageProps) {
         owner={owner}
         employer={session?.user.kind === "employer"}
         pipelineListId={pipelineListId}
+        hiring={{ team, viewerId: viewerPersonId }}
       />
     </TwoColumnLayout>
   );

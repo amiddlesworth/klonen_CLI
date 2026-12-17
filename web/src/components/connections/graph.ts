@@ -15,8 +15,13 @@
 /**
  * "worked_under" and "worked_alongside" are stored tree edges; "played_for" is derived from playing stints
  * (lib/queries/connections.ts): one played at a program while the other was its head coach.
+ * "admin_alongside" and "hired_by" are administrator-coach links (admin_edges; the mentor is the athletic
+ * administrator): at one school in the same seasons, and, inferred from dates, "AD when the head coach was hired".
  */
-export type EdgeKind = "worked_under" | "worked_alongside" | "played_for";
+export type EdgeKind = "worked_under" | "worked_alongside" | "played_for" | "admin_alongside" | "hired_by";
+
+/** An administrator-coach link (not a coaching-staff overlap). */
+export const isAdminKind = (k: EdgeKind) => k === "admin_alongside" || k === "hired_by";
 
 /** One overlap: for "worked_under" and "played_for" the mentor is the head coach (the mentee played, for "played_for"). */
 export type RawEdge = {
@@ -54,7 +59,7 @@ export function hopStrength(e: RawEdge, current: number): number {
   const age = hi !== null ? Math.max(0, current - hi) : 20;
   const lenScore = Math.min(len, 6) / 6;
   const recScore = Math.max(0, 1 - age / 20);
-  return 0.35 + 0.25 * lenScore + 0.2 * recScore + (e.kind === "worked_under" ? 0.2 : e.kind === "played_for" ? 0.15 : 0);
+  return 0.35 + 0.25 * lenScore + 0.2 * recScore + (e.kind === "worked_under" ? 0.2 : e.kind === "played_for" ? 0.15 : e.kind === "hired_by" ? 0.1 : 0);
 }
 
 /** A pair that shares several runs is a little stronger than its strongest run alone (capped at 1). */

@@ -96,6 +96,18 @@ export function staffSide(personId: string, stints: YearStint[]): Side {
   return { personId, stints: staff, covers: (y) => staff.some((t) => covers(t, y)) && !head.some((t) => covers(t, y)) };
 }
 
+/** An athletics administration side (athletic director, deputy AD, football sport administrator stints). */
+export function adminSide(personId: string, stints: YearStint[]): Side {
+  const admin = stints.filter((t) => t.personId === personId && t.roleGroup === "administration" && !t.asPlayer);
+  return { personId, stints: admin, covers: (y) => admin.some((t) => covers(t, y)) };
+}
+
+/** Every football coaching stint of a person (head coach included): the coach side of an administrator link. */
+export function coachSide(personId: string, stints: YearStint[]): Side {
+  const mine = stints.filter((t) => t.personId === personId && edgeEligible(t));
+  return { personId, stints: mine, covers: (y) => mine.some((t) => covers(t, y)) };
+}
+
 /** A playing side (asPlayer football stints). */
 export function playerSide(personId: string, stints: YearStint[]): Side {
   const played = stints.filter((t) => t.personId === personId && t.asPlayer && t.sport === "football");

@@ -151,21 +151,46 @@ function withLogos(orgs: Org[]): Org[] {
   });
 }
 
+/** A tree_edges.json row; administrator-coach rows (pipeline/ad_merge.py) carry context "administration". */
+type EdgeRow = Edge & { kind: string; context?: string; basis?: string | null; evidence?: string | null; sourceUrl?: string | null };
+type AdminRow = { orgId: string; personId: string; kind: "athletic_director" | "football_administrator"; title: string; directoryUrl: string | null; bioUrl: string | null; statedBy: string | null; evidence: string | null };
+type PersonRow = Person & { addedBy?: string };
+
+/** data/program_admins.json, or nothing when the athletic directors step has not run. */
+function loadAdmins(): AdminRow[] {
+  try {
+    return load<AdminRow>("program_admins");
+  } catch {
+    console.warn("data/program_admins.json not found: no athletic directors");
+    return [];
+  }
+}
+
 async function main() {
   const orgs = withLogos(load<Org>("organizations"));
-  const people = load<Person>("people");
+  // An athletics administrator added by pipeline/ad_merge.py is not on a football staff: current_org_id stays
+  // null (schema.ts people) and the school comes from program_admins.
+  const people = load<PersonRow>("people").map(({ addedBy, ...p }) => (addedBy === "athletic_directors" ? { ...p, currentOrgId: null } : p));
   const tenures = load<Tenure>("tenures");
-  const edges = load<Edge>("tree_edges");
+  const allEdges = load<EdgeRow>("tree_edges");
+  const edges = allEdges.filter((e) => e.context !== "administration") as Edge[];
+  const adminEdges = allEdges
+    .filter((e) => e.context === "administration")
+    .map((e) => ({ kind: e.kind as "worked_alongside" | "hired_by", adminId: e.mentorId, coachId: e.menteeId, orgId: e.orgId, startYear: e.startYear ?? null, endYear: e.endYear ?? null, basis: e.basis ?? null, evidence: e.evidence ?? null, sourceUrl: e.sourceUrl ?? null }));
+  const admins = loadAdmins();
 
   console.log("truncating…");
   await db.execute(sql`TRUNCATE payroll_rows, profile_views, notifications, messages, shortlist_entries, shortlists, claims, availability,
-    connections, jobs, users, tree_edges, tenures, people, organizations RESTART IDENTITY CASCADE`);
+    connections, jobs, users, admin_edges, program_admins, tree_edges, tenures, people, organizations RESTART IDENTITY CASCADE`);
 
   console.log(`inserting ${orgs.length} orgs, ${people.length} people, ${tenures.length} tenures, ${edges.length} edges`);
   await insertChunks(schema.organizations, orgs);
   await insertChunks(schema.people, people);
   await insertChunks(schema.tenures, tenures);
   await insertChunks(schema.treeEdges, edges);
+  await insertChunks(schema.programAdmins, admins);
+  await insertChunks(schema.adminEdges, adminEdges);
+  console.log(`athletic directors: ${admins.filter((a) => a.kind === "athletic_director").length} at programs, ${admins.filter((a) => a.kind === "football_administrator").length} football administrators, ${adminEdges.length} administrator-coach links`);
 
   // Public payroll for football staff (recommended openings: pay for a similar role, a coach's own figure).
   const payroll = toPayrollRows(load<SalaryObservation>("salary_observations"), tenures as TenureWithSources[], people.map((p) => ({ id: p.id!, lastName: p.lastName, fullName: p.fullName })));

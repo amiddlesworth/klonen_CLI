@@ -10,6 +10,8 @@ import { SchoolLogo } from "@/components/ui/SchoolLogo";
 import { cn } from "@/lib/cn";
 import { conferenceShort } from "@/lib/format";
 import { careersSiteLabel, closesLabel, hasRealPostedAt, isAggregatedJob, jobPlace, jobSalary, postedLabel, postedTitle, roleGroupLabel } from "./labels";
+import type { HiringTeam } from "@/lib/queries/hiring";
+import { HiringLine } from "./HiringManager";
 import { ListingChip } from "./ListingChip";
 import { PlaceLine } from "./PlaceLine";
 import { SaveJobButton } from "./SaveJobButton";
@@ -72,6 +74,8 @@ type JobCardProps = {
   /** Feed meta after "Job" ("Matches your position group"). */
   meta?: ReactNode;
   proof?: JobProof | null;
+  /** Who hires for this job (the AD for a head coach job, else the head coach) and the viewer's degree to them. */
+  hiring?: HiringTeam | null;
   /** Non-interactive copy for the post-job preview. */
   preview?: boolean;
   /** The signed-in athletic director's own listing: no Save (as on its page), "Your listing" in the list line. */
@@ -145,7 +149,7 @@ function Proof({ proof }: { proof: JobProof }) {
  * chips with View job flexing to fill (44px on phone) and Save 44×44. In the /jobs split at lg, View job gives way to the detail pane and Save
  * stays top-right. Apply lives on the job page only.
  */
-export function JobCard({ job, layout = "list", href, selectHref, selected, meta, proof, preview, owner, headingLevel = "h2", headingId, className }: JobCardProps) {
+export function JobCard({ job, layout = "list", href, selectHref, selected, meta, proof, hiring, preview, owner, headingLevel = "h2", headingId, className }: JobCardProps) {
   const H = headingLevel;
   const Root = layout === "feed" || preview ? "div" : "article";
   const split = layout === "list" && !!selectHref && !preview;
@@ -238,6 +242,7 @@ export function JobCard({ job, layout = "list", href, selectHref, selected, meta
             <LevelBadge level={job.org.level} />
           </div>
           {(layout === "list" || aggregated) && <DatesLine job={job} salary={salary} owner={owner} />}
+          {!preview && <HiringLine team={hiring} />}
           {proof && proof.people.length > 0 && <Proof proof={proof} />}
         </div>
         <div

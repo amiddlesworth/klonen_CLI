@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { AboutCard } from "@/components/profile/AboutCard";
+import { AdminLinksCard } from "@/components/profile/AdminLinksCard";
 import { EducationCard, PlayingCard, playingDottedYear } from "@/components/profile/CareerEntries";
 import { editedRows, profileDirectoryTitle } from "@/components/profile/edits";
 import { ExperienceCard, ledgerDottedYear } from "@/components/profile/ExperienceCard";
@@ -134,6 +135,7 @@ export default async function ProfilePage({ params }: Props) {
       ? { url: sources[0], label: `${sourceDomain(sources[0])} staff bio` }
       : null;
 
+  const adminOnly = !person.isDemo && profile.admin.length > 0 && treeModel.unique === 0 && seasons.length === 0;
   const profilePerson = { id: person.id, slug: person.slug, fullName: person.fullName, firstName, claimed: person.claimed };
   // Structured data only for real coaches: a fictional demo candidate must not tell search engines it works at a real college.
   const jsonLd = person.isDemo
@@ -176,6 +178,13 @@ export default async function ProfilePage({ params }: Props) {
         stats={{ seasons: seasons.length || null, seasonsPlus: undatedRoles > 0, stops: coachingStops(rows), treeSize: treeModel.unique, first }}
         bio={bio}
         edited={!!edits && (!!edits.about || !!edits.headline || edits.experienceEdited)}
+        adminLabel={
+          profile.admin.some((a) => a.kind === "athletic_director")
+            ? "Athletic director"
+            : profile.admin.some((a) => a.kind === "football_administrator")
+              ? "Football sport administrator"
+              : null
+        }
       />
       <HowConnectedCard person={{ id: person.id, slug: person.slug, fullName: person.fullName, firstName, isDemo: person.isDemo }} session={session} />
       {/* A demo candidate's About only repeats the Demo banner in the header, so it has none. */}
@@ -205,7 +214,15 @@ export default async function ProfilePage({ params }: Props) {
         editedBy={coachRows ? firstName : null}
       />
       <PlayingCard rows={playing} explainInferred={playingExplains} />
-      <TreeCard model={treeModel} slug={slug} firstName={firstName} personName={person.fullName} explainInferred={treeExplains} isDemo={person.isDemo} />
+      {/* An athletic director with no coaching record: the athletics department links take the coaching tree's place. */}
+      {adminOnly ? (
+        <AdminLinksCard personId={person.id} firstName={firstName} />
+      ) : (
+        <>
+          <TreeCard model={treeModel} slug={slug} firstName={firstName} personName={person.fullName} explainInferred={treeExplains} isDemo={person.isDemo} />
+          {!person.isDemo && <AdminLinksCard personId={person.id} firstName={firstName} />}
+        </>
+      )}
       <EducationCard almaMater={person.almaMater} org={almaOrg} />
     </TwoColumnLayout>
   );

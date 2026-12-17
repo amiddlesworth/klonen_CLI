@@ -39,6 +39,8 @@ export const roleGroup = pgEnum("role_group", [
   "support",
   "player",
   "other",
+  // athletics administration (athletic director, deputy AD, football sport administrator): pipeline/ad_merge.py
+  "administration",
 ]);
 export const unit = pgEnum("unit", ["offense", "defense", "special_teams", "staff"]);
 export const bioQuality = pgEnum("bio_quality", ["none", "thin", "full"]);
@@ -81,6 +83,11 @@ export const organizations = pgTable(
   (t) => [uniqueIndex("organizations_slug_idx").on(t.slug), index("organizations_registry_idx").on(t.inRegistry)],
 );
 
+/**
+ * People: coaches and athletics administrators. current_org_id is the program whose football staff lists the
+ * person now. An athletic director who is not on a football staff has it null; the school is in program_admins,
+ * so coach-centred lists (staff pages, feed, candidates) never mix administrators in by accident.
+ */
 export const people = pgTable(
   "people",
   {
@@ -136,7 +143,7 @@ export const tenures = pgTable(
     sources: jsonb("sources")
       .$type<
         {
-          type: "bio" | "staff_page" | "other_bio" | "public_salary_record" | "season_staff_page";
+          type: "bio" | "staff_page" | "other_bio" | "public_salary_record" | "season_staff_page" | "staff_directory";
           url: string | null;
           year?: number; // payroll year as published (see yearBasis) or the staff page's season
           season?: number; // payroll rows: the football season the pay year covers
@@ -461,4 +468,53 @@ export const payrollRows = pgTable(
     personId: text("person_id").references(() => people.id, { onDelete: "set null" }),
   },
   (t) => [index("payroll_rows_org_idx").on(t.orgId, t.year), index("payroll_rows_person_idx").on(t.personId)],
+);
+
+/*
+ * Who runs athletics at a program (data/program_admins.json, pipeline/athletic_directors.py + ad_merge.py): the
+ * athletic director (hires head coaches, approves assistant hires) and, only when a page says so, the football
+ * sport administrator. title is exactly as the school's staff directory publishes it; stated_by says how we know
+ * the football administrator ("directory_title" or "bio", with the words in evidence).
+ */
+export const programAdmins = pgTable(
+  "program_admins",
+  {
+    id: serial("id").primaryKey(),
+    orgId: text("org_id").notNull().references(() => organizations.id),
+    personId: text("person_id").notNull().references(() => people.id, { onDelete: "cascade" }),
+    /** "athletic_director" | "football_administrator" */
+    kind: text("kind").$type<"athletic_director" | "football_administrator">().notNull(),
+    title: text("title").notNull(),
+    directoryUrl: text("directory_url"),
+    bioUrl: text("bio_url"),
+    statedBy: text("stated_by"),
+    evidence: text("evidence"),
+  },
+  (t) => [index("program_admins_org_idx").on(t.orgId), index("program_admins_person_idx").on(t.personId)],
+);
+
+/*
+ * Administrator-coach links (tree_edges.json rows with context "administration"), kept out of the coaching tree:
+ * - worked_alongside: an administration stint and a football coaching stint at one school overlap.
+ * - hired_by: the AD was already AD in the season the head coach's stint there started. Inferred from
+ *   overlapping dates (basis "inferred_from_dates"), never a stated fact; shown as "AD when hired".
+ * They join the connection graph (Your way in, hiring manager routes), not tree pages or tree counts.
+ */
+export const adminEdges = pgTable(
+  "admin_edges",
+  {
+    id: serial("id").primaryKey(),
+    kind: text("kind").$type<"worked_alongside" | "hired_by">().notNull(),
+    adminId: text("admin_id").notNull().references(() => people.id, { onDelete: "cascade" }),
+    coachId: text("coach_id").notNull().references(() => people.id, { onDelete: "cascade" }),
+    orgId: text("org_id").notNull().references(() => organizations.id),
+    startYear: integer("start_year"),
+    endYear: integer("end_year"),
+    /** "inferred_from_dates" (the AD's stint started before the head coach's first season) or "stated_in_bio". */
+    basis: text("basis"),
+    /** For a hire stated in the AD's bio: the sentence (at most 20 words) and the bio's URL. */
+    evidence: text("evidence"),
+    sourceUrl: text("source_url"),
+  },
+  (t) => [index("admin_edges_admin_idx").on(t.adminId), index("admin_edges_coach_idx").on(t.coachId)],
 );
