@@ -126,6 +126,7 @@ Fixes from the audit have shipped, along with the long-bio re-extraction.
 
 - **What:** each signed-in coach sees open jobs that fit their record on /jobs (and the top one or two on their home feed), with plain reasons: side of ball and position group, level step (e.g. "Step up: D-III → FCS"), title step, listed pay or public payroll for a similar role there, and people they have worked with on that staff. Only the coach sees it; nothing appears on profiles. Demo preview for Pat Ruley's public record: /demo/openings (labelled Demo, with made-up Sample postings in their own section).
 - **How it scores:** fit 40%, level 25%, title 20%, pay 5%, network 10%; details in docs/STATUS.md.
+- **"Good fit" is now stricter:** a coordinator job is a good fit for a position coach only with coordinator history on that side (pass/run game and recruiting coordinator count) or 5+ seasons on that side and no level step up; a head coach job needs a 2+ season coordinator stint; staff jobs match the exact kind (equipment, S&C, video, recruiting, operations) done in the last 4 seasons, and on-field coaches never see them. Good fits fell from 3,585 to 1,882 coaches (Midwestern State OC 2,007 -> 1,125, Memphis equipment 716 -> 93).
 - **What's thin:** only 9 real postings, 4 of them generic "Assistant Football Coach", none a defensive position job. Most good fits come from one D-II offensive coordinator posting and one FCS head coach posting. More postings fix this: the Workday retry (up to 36 schools) and more public job boards.
 
 ## How to run things

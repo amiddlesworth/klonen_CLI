@@ -1,10 +1,11 @@
 import { describe, expect, it } from "vitest";
-import { adjacent, classifyTitle, primarySide, type Group, type Side, type Tier } from "@/lib/recommend/classify";
+import { adjacent, classifyTitle, primarySide, staffKindOf, type Group, type Side, type Tier } from "@/lib/recommend/classify";
 import { MIN_PAY, ownPay, payrollComparable } from "@/lib/recommend/pay";
 import { SAMPLE_OPENINGS } from "@/lib/recommend/samples";
 import {
   applyFilters,
   coachProfile,
+  coordinatorSides,
   payText,
   profileSummary,
   rankRecommendations,
@@ -300,6 +301,123 @@ describe("scoring order", () => {
     expect(applyFilters(recs, { sameSide: true }).map((r) => r.jobId)).toEqual([1, 2]);
     expect(applyFilters(recs, { stepUp: true }).map((r) => r.jobId)).toEqual([1, 3]);
     expect(applyFilters(recs, { hasPay: true }).map((r) => r.jobId)).toEqual([1]);
+  });
+});
+
+/* ------------------------------------------------------------------ good-fit gates */
+
+describe("coordinator history", () => {
+  const sides = (t: string) => coordinatorSides(t, classifyTitle(t));
+  it("reads coordinator phrases on real titles, each with its own side", () => {
+    expect(sides("Co-Offensive Coordinator / Quarterbacks")).toEqual(["offense"]);
+    expect(sides("Offensive Line Coach - Run Game Coordinator / Strength & Conditioning")).toEqual(["offense"]);
+    expect(sides("Defensive Pass Game Coordinator / Safeties")).toEqual(["defense"]);
+    expect(sides("Pass Game Coordinator / Cornerbacks")).toEqual(["defense"]);
+    expect(sides("Passing Game Coordinator / Wide Receivers")).toEqual(["offense"]);
+    expect(sides("Recruiting Coordinator / Linebackers")).toEqual(["defense"]);
+    expect(sides("Special Teams Coordinator / Running Backs")).toEqual(["special_teams"]);
+    expect(sides("Defensive Coordinator / Special Teams")).toEqual(["defense"]);
+  });
+  it("does not count staff coordinators or JV roles", () => {
+    for (const t of ["Video Coordinator", "Academic Coordinator / Wide Receivers", "Strength and Conditioning Coordinator", "Camp Coordinator", "Equipment Coordinator", "Scout Team Coordinator / Defensive Line", "JV Offensive Coordinator", "Offensive Quality Control Coordinator"])
+      expect(sides(t), t).toEqual([]);
+  });
+  it("counts dated seasons once, and the longest coordinator run at one program", () => {
+    const p = coachProfile(
+      [
+        stint("Offensive Coordinator", D2, 2024, 2024, false, { orgId: "x" }),
+        stint("Offensive Coordinator / Quarterbacks", D2, 2025, null, true, { orgId: "x" }),
+        stint("Wide Receivers Coach", D2, 2018, 2023, false, { orgId: "y" }),
+        stint("Receivers Coach / Recruiting Coordinator", D2, 2020, 2021, false, { orgId: "y" }),
+      ],
+      { orgId: "x", level: D2 },
+      2026,
+    );
+    expect(p.coordRun).toBe(3);
+    expect(p.positionSeasons.offense).toBe(6);
+    expect(p.coordSides).toEqual(["offense"]);
+  });
+});
+
+describe("good fit for a coordinator opening, below coordinator", () => {
+  const dbCoach = (start: number, level: string, extra: StintInput[] = []) =>
+    coachProfile([stint("Defensive Backs Coach", level, start, null, true), ...extra], { orgId: "here", level }, 2026);
+  it("needs coordinator history on that side for a step up", () => {
+    const fresh = scoreOpening(dbCoach(2019, D3), job(1, "Defensive Coordinator", D2))!;
+    expect(fresh.shown).toBe(true);
+    expect(fresh.good).toBe(false);
+    expect(fresh.reasons.map((r) => r.text)).toContain("No coordinator role on defense in your record yet");
+    const withRc = scoreOpening(dbCoach(2025, D3, [stint("Recruiting Coordinator / Safeties", D3, 2022, 2024)]), job(1, "Defensive Coordinator", D2))!;
+    expect(withRc.good).toBe(true);
+    expect(withRc.reasons.map((r) => r.text).join(" ")).not.toMatch(/No coordinator role/);
+  });
+  it("does not count coordinator history from the other side", () => {
+    const p = dbCoach(2025, D3, [stint("Passing Game Coordinator / Wide Receivers", D3, 2020, 2024)]);
+    expect(scoreOpening(p, job(1, "Defensive Coordinator", D2))!.good).toBe(false);
+    expect(p.coordSides).toEqual(["offense"]);
+  });
+  it("allows five seasons as a position coach on that side for a move across or down a level", () => {
+    expect(scoreOpening(dbCoach(2022, FCS), job(1, "Defensive Coordinator", D2))!.good).toBe(true);
+    expect(scoreOpening(dbCoach(2023, FCS), job(1, "Defensive Coordinator", D2))!.good).toBe(false);
+    // Position-coach seasons alone never make a step up a good fit, however many.
+    expect(scoreOpening(dbCoach(2015, D3), job(1, "Defensive Coordinator", D2))!.good).toBe(false);
+  });
+  it("leaves current coordinators alone", () => {
+    const dc = coachProfile([stint("Defensive Coordinator", D3, 2026, null, true)], { orgId: "here", level: D3 }, 2026);
+    expect(scoreOpening(dc, job(1, "Defensive Coordinator", D2))!.good).toBe(true);
+  });
+});
+
+describe("good fit for a head coaching opening, for a coordinator", () => {
+  const oc = (stints: StintInput[]) => coachProfile(stints, { orgId: "here", level: D2 }, 2026);
+  it("needs one coordinator stint of at least two seasons", () => {
+    const one = scoreOpening(oc([stint("Offensive Coordinator", D2, 2026, null, true)]), job(1, "Head Football Coach", FCS))!;
+    expect(one.shown).toBe(true);
+    expect(one.good).toBe(false);
+    expect(one.reasons.map((r) => r.text)).toContain("Your record shows under 2 seasons in one coordinator role");
+    const two = scoreOpening(oc([stint("Offensive Coordinator", D2, 2025, null, true)]), job(1, "Head Football Coach", FCS))!;
+    expect(two.good).toBe(true);
+  });
+  it("joins season-by-season rows at one program, but not stints at different programs", () => {
+    const split = [stint("Offensive Coordinator", D2, 2025, 2025, false, { orgId: "here" }), stint("Offensive Coordinator", D2, 2026, null, true, { orgId: "here" })];
+    expect(scoreOpening(oc(split), job(1, "Head Football Coach", FCS))!.good).toBe(true);
+    const apart = [stint("Offensive Coordinator", D3, 2025, 2025, false, { orgId: "there" }), stint("Offensive Coordinator", D2, 2026, null, true, { orgId: "here" })];
+    expect(scoreOpening(oc(apart), job(1, "Head Football Coach", FCS))!.good).toBe(false);
+  });
+  it("names the coach in the preview voice", () => {
+    const r = scoreOpening(oc([stint("Offensive Coordinator", D2, 2026, null, true)]), job(1, "Head Football Coach", FCS), { voice: { kind: "named", name: "Pat Ruley" } })!;
+    expect(r.reasons.map((x) => x.text)).toContain("Pat Ruley's record shows under 2 seasons in one coordinator role");
+  });
+});
+
+describe("staff openings", () => {
+  const staffJobs = [
+    job(1, "Assistant Director, Athletics Equipment Operations Football", FBS),
+    job(2, "Associate Director of Football Athletic Performance", FCS),
+    job(3, "Director of Football Operations", FCS),
+    job(4, "Director of Recruiting", FCS),
+    job(5, "Assistant Director of Football Video", FCS),
+  ];
+  it("reads the exact staff kind", () => {
+    expect(staffJobs.map((j) => staffKindOf(j.title))).toEqual(["equipment", "strength", "operations", "recruiting", "video"]);
+    expect(staffKindOf("Head Strength and Conditioning Coach")).toBe("strength");
+    expect(staffKindOf("Linebackers Coach")).toBeNull();
+  });
+  it("never shows staff openings to a coach whose record is all on the field", () => {
+    for (const j of staffJobs) expect(scoreOpening(dbCoachD3(), j)!.shown, j.title).toBe(false);
+  });
+  it("matches only the same kind, done now or within four seasons", () => {
+    const eq = coachProfile([stint("Head Equipment Manager", D2, 2024, null, true)], { orgId: "here", level: D2 }, 2026);
+    const [equip, strength, ops, recruiting, video] = staffJobs.map((j) => scoreOpening(eq, j)!);
+    expect(equip.good).toBe(true);
+    expect(equip.reasons[0].text).toBe("Staff role · equipment, as in your record (current role)");
+    for (const r of [strength, ops, recruiting, video]) expect(r.shown).toBe(false);
+    const past = coachProfile([stint("Linebackers Coach", D2, 2023, null, true), stint("Strength and Conditioning Coach", D2, 2016, 2019)], { orgId: "here", level: D2 }, 2026);
+    const old = scoreOpening(past, staffJobs[1])!;
+    expect(old.good).toBe(false);
+    expect(old.reasons[0].text).toBe("Staff role · strength and conditioning, last in your record in 2019");
+    const recent = coachProfile([stint("Linebackers Coach", D2, 2025, null, true), stint("Strength and Conditioning Coach", D2, 2020, 2022)], { orgId: "here", level: D2 }, 2026);
+    expect(scoreOpening(recent, staffJobs[1])!.reasons[0].text).toBe("Staff role · strength and conditioning, as in your record (through 2022)");
   });
 });
 

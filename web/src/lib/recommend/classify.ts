@@ -226,6 +226,34 @@ export function classifyTitle(raw: string | null | undefined, unit?: string | nu
   return { sides, groups, tier, generic };
 }
 
+/**
+ * The exact kind of a staff title, for matching staff openings: equipment, strength and conditioning,
+ * video, recruiting, or operations (everything else off the field: ops, creative, academics, admin).
+ * Null when the title names none of them. Checked in that order, so "Equipment Operations" is equipment.
+ */
+export type StaffKind = "equipment" | "strength" | "video" | "recruiting" | "operations";
+export const STAFF_KIND_LABEL: Record<StaffKind, string> = {
+  equipment: "equipment",
+  strength: "strength and conditioning",
+  video: "video",
+  recruiting: "recruiting",
+  operations: "football operations",
+};
+const STAFF_KINDS: [RegExp, StaffKind][] = [
+  [/equipment/, "equipment"],
+  [/\bvideo|\bfilm\b/, "video"],
+  [/strength|conditioning|athletic performance|sports performance|\bspeed\b|performance coach|\bS&C\b/i, "strength"],
+  [/recruit|personnel|scouting|player acquisition/, "recruiting"],
+  [/operations|creative|social media|chief of staff|academic|nutrition|athletic trainer|\bmanager\b|administrat|director of football|executive assistant|\bscheduling\b/, "operations"],
+];
+
+export function staffKindOf(raw: string | null | undefined): StaffKind | null {
+  const title = cleanTitle(raw ?? "");
+  const lower = title.toLowerCase();
+  for (const [re, k] of STAFF_KINDS) if (re.test(lower) || re.test(title)) return k;
+  return null;
+}
+
 /** The side a title is mainly about: its first named side, "staff" for staff roles, null when none. */
 export function primarySide(c: TitleClass): Side | null {
   const field = c.sides.filter((s) => s !== "staff");

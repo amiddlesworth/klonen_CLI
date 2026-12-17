@@ -11,6 +11,11 @@
  *                 public payroll figure when there is one; no data is neutral and gives no reason
  *   network  10%  people the coach has shared a staff with on the current staff (real tree links only)
  * Every reason shown is built from those same facts; nothing is guessed.
+ *
+ * "Good fit" also needs the experience the job asks for (goodCap): a coordinator opening, for anyone below
+ * coordinator, needs coordinator history on that side, or five seasons as a position coach there and a
+ * move across or down a level; a head coaching opening, for a coordinator, needs one coordinator stint of
+ * two seasons. Staff openings match only the same kind of staff work, current or within four seasons.
  */
 import { CURRENT_SEASON } from "@/lib/brand";
 import { isCollegeLevel, levelRank, levelShort } from "@/lib/format";
@@ -19,12 +24,15 @@ import {
   FIELD_SIDES,
   GROUP_LABEL,
   SIDE_LABEL,
+  STAFF_KIND_LABEL,
   TIER_LABEL,
   adjacent,
   classifyTitle,
   primarySide,
+  staffKindOf,
   type Group,
   type Side,
+  type StaffKind,
   type Tier,
   type TitleClass,
 } from "./classify";
@@ -62,7 +70,55 @@ export type CoachProfile = {
   level: string | null;
   orgId: string | null;
   headCoach: boolean;
+  /**
+   * Sides with coordinator history: a coordinator or co-coordinator title on that side (pass game, run
+   * game, special teams and recruiting coordinator titles count), or a head coaching job (both sides).
+   */
+  coordSides: FieldSide[];
+  /** Distinct dated seasons as a position coach (or co-coordinator) on each side. */
+  positionSeasons: Record<FieldSide, number>;
+  /** Longest run of consecutive dated seasons as a coordinator or head coach at one program. */
+  coordRun: number;
+  /** Latest season in each kind of staff role (the current season for a current role); null when undated. */
+  staffLast: Partial<Record<StaffKind, number | null>>;
 };
+
+/** How recent staff history must be for a staff opening to be a match: current, or within four seasons. */
+export const STAFF_RECENT = 4;
+/** Seasons as a position coach on a side that make a coordinator opening a good fit without coordinator history. */
+export const POSITION_SEASONS_FOR_COORD = 5;
+/** Seasons in one coordinator stint that make a head coaching opening a good fit for a coordinator. */
+export const COORD_SEASONS_FOR_HEAD = 2;
+
+/** The seasons a stint covers, when it is dated. A current stint runs to this season. */
+function stintSeasons(s: Pick<StintInput, "startYear" | "endYear" | "isCurrent">, season: number): number[] {
+  const end = s.isCurrent ? season : (s.endYear ?? s.startYear);
+  const start = s.startYear ?? (s.isCurrent ? season : s.endYear);
+  if (start == null || end == null || end < start || end - start > 60) return [];
+  const out: number[] = [];
+  for (let y = start; y <= end; y++) out.push(y);
+  return out;
+}
+
+/**
+ * The sides a title shows coordinator experience on. Only coordinator phrases count, each with its own side:
+ * offensive or defensive coordinator (co- and assistant included, and OC/DC), pass or run game coordinator
+ * (offense unless the phrase or the title's positions say defense), special teams coordinator, and recruiting
+ * coordinator (the sides the title coaches). Video, academic, strength, camp, equipment, scout team and
+ * quality control coordinators are staff work, not coordinator history. JV roles never count.
+ */
+export function coordinatorSides(title: string, c: TitleClass): FieldSide[] {
+  if (/\b(jv|junior varsity|freshman)\b/i.test(title)) return [];
+  const out = new Set<FieldSide>();
+  const lower = title.toLowerCase();
+  if (/\boffensive coordinator\b|\bco-?\s*offensive coordinator\b/.test(lower) || /\b(co-?)?OC\b/.test(title)) out.add("offense");
+  if (/\bdefensive coordinator\b|\bco-?\s*defensive coordinator\b/.test(lower) || /\b(co-?)?DC\b/.test(title)) out.add("defense");
+  const defensivePositions = c.groups.some((g) => g === "dl" || g === "lb" || g === "db") && !c.groups.some((g) => ["qb", "rb", "wr", "te", "ol"].includes(g));
+  for (const m of lower.matchAll(/(defensive\s+)?(pass(ing)?|run(ning)?)[- ]game coordinator/g)) out.add(m[1] || defensivePositions ? "defense" : "offense");
+  if (/special teams coordinator|\bSTC\b/i.test(title)) out.add("special_teams");
+  if (/recruiting coordinator/.test(lower)) for (const f of c.sides) if (f !== "staff") out.add(f);
+  return FIELD_SIDES.filter((f) => out.has(f));
+}
 
 /** How much a stint counts: the current one fully, then half every four seasons; undated stints a little. */
 export function recencyWeight(s: Pick<StintInput, "startYear" | "endYear" | "isCurrent">, season = CURRENT_SEASON): number {
@@ -110,6 +166,39 @@ export function coachProfile(stints: StintInput[], current: { orgId: string | nu
   const tiers = pool.map((x) => x.c.tier).filter((t): t is Tier => t !== null);
   const tier = tiers.length ? (Math.max(...tiers) as Tier) : null;
 
+  // Coordinator history, position-coach seasons and staff history, read from the same stints.
+  const coordSides = new Set<FieldSide>();
+  const posYears: Record<FieldSide, Set<number>> = { offense: new Set(), defense: new Set(), special_teams: new Set() };
+  const coordYears = new Map<string, Set<number>>();
+  const staffLast: Partial<Record<StaffKind, number | null>> = {};
+  for (const { s, c } of classes) {
+    const field = c.sides.filter((x): x is FieldSide => x !== "staff");
+    const years = stintSeasons(s, season);
+    if (c.tier === 5) for (const f of FIELD_SIDES) coordSides.add(f);
+    else if (c.tier !== null && c.tier >= 2) for (const f of coordinatorSides(s.title, c)) coordSides.add(f);
+    if (c.tier === 2 || c.tier === 3) for (const f of field) for (const y of years) posYears[f].add(y);
+    if (c.tier !== null && c.tier >= 4) {
+      const set = coordYears.get(s.orgId) ?? new Set<number>();
+      for (const y of years) set.add(y);
+      coordYears.set(s.orgId, set);
+    }
+    const kind = staffKindOf(s.title);
+    if (kind) {
+      const last = years.length ? years[years.length - 1] : null;
+      const prev = staffLast[kind];
+      staffLast[kind] = prev == null ? last : last == null ? prev : Math.max(prev, last);
+    }
+  }
+  let coordRun = 0;
+  for (const set of coordYears.values()) {
+    const ys = [...set].sort((a, b) => a - b);
+    let run = 0;
+    for (let i = 0; i < ys.length; i++) {
+      run = i > 0 && ys[i] === ys[i - 1] + 1 ? run + 1 : 1;
+      coordRun = Math.max(coordRun, run);
+    }
+  }
+
   return {
     sideShare,
     groupShare,
@@ -120,6 +209,10 @@ export function coachProfile(stints: StintInput[], current: { orgId: string | nu
     level: isCollegeLevel(current.level) ? current.level : null,
     orgId: current.orgId,
     headCoach: tier === 5,
+    coordSides: FIELD_SIDES.filter((f) => coordSides.has(f)),
+    positionSeasons: { offense: posYears.offense.size, defense: posYears.defense.size, special_teams: posYears.special_teams.size },
+    coordRun,
+    staffLast,
   };
 }
 
@@ -155,6 +248,8 @@ export type ScoreContext = {
   own?: OwnPay | null;
   network?: NetworkFacts | null;
   voice?: Voice;
+  /** The season "recent" is measured from; defaults to the current one. */
+  season?: number;
 };
 
 type Words = { your: string; yourRecord: string; youVerb: (you: string, they: string) => string; subject: string };
@@ -253,7 +348,7 @@ function titlePart(coach: CoachProfile, job: TitleClass): { score: number; step:
   return { score, step, reason: { kind: "title", text: `Title: ${from} → ${to}`, tone: score >= 0.5 ? "neutral" : "minus" } };
 }
 
-function fitPart(coach: CoachProfile, job: TitleClass, w: Words): { score: number; sameSide: boolean; reason: Reason } {
+function fitPart(coach: CoachProfile, job: TitleClass, jobTitle: string, w: Words, season: number): { score: number; sameSide: boolean; hide?: boolean; reason: Reason } {
   const jSide = primarySide(job);
   // Head coaching jobs (both sides): head coaches and coordinators first; a co-coordinator or position
   // coach is a long way from it.
@@ -262,13 +357,21 @@ function fitPart(coach: CoachProfile, job: TitleClass, w: Words): { score: numbe
     const score = t === 5 ? 1 : t === 4 ? 0.8 : t === 3 ? 0.5 : t === 2 ? 0.3 : 0.1;
     return { score, sameSide: t >= 3, reason: { kind: "fit", text: coach.headCoach ? `Head coach opening · ${w.your} current role` : "Head coach opening", tone: score >= 0.6 ? "plus" : "neutral" } };
   }
-  // Staff roles (strength, operations, equipment, recruiting staff) fit only people who have done them.
+  // Staff roles match only the same kind of staff work (equipment, strength and conditioning, video,
+  // recruiting, operations), done now or within four seasons. Coaches with no such history get none.
   if (jSide === "staff" || (job.sides.includes("staff") && !job.sides.some((s) => s !== "staff"))) {
-    const kinds = job.groups.filter((g) => !FIELD_GROUPS.includes(g) && g !== "ga" && g !== "analyst");
-    const best = kinds.reduce((m, g) => Math.max(m, coach.groupShare[g] ?? 0), 0);
-    const label = kinds.length ? GROUP_LABEL[kinds[0]] : "staff";
-    if (best >= 0.2) return { score: 1, sameSide: true, reason: { kind: "fit", text: `Staff role · ${label}, as in ${w.yourRecord}`, tone: "plus" } };
-    return { score: 0.05, sameSide: false, reason: { kind: "fit", text: `Staff role (${label}), not in ${w.yourRecord}`, tone: "minus" } };
+    const kind = staffKindOf(jobTitle) ?? "operations";
+    const label = STAFF_KIND_LABEL[kind];
+    const last = coach.staffLast[kind];
+    if (last != null && last >= season - STAFF_RECENT) {
+      const when = last >= season ? "current role" : `through ${last}`;
+      return { score: 1, sameSide: true, hide: false, reason: { kind: "fit", text: `Staff role · ${label}, as in ${w.yourRecord} (${when})`, tone: "plus" } };
+    }
+    if (kind in coach.staffLast) {
+      const text = last == null ? `Staff role · ${label}, undated in ${w.yourRecord}` : `Staff role · ${label}, last in ${w.yourRecord} in ${last}`;
+      return { score: 0.3, sameSide: false, hide: false, reason: { kind: "fit", text, tone: "neutral" } };
+    }
+    return { score: 0.05, sameSide: false, hide: true, reason: { kind: "fit", text: `Staff role (${label}), not in ${w.yourRecord}`, tone: "minus" } };
   }
   // A coaching job that names no side or position ("Assistant Football Coach").
   if (!jSide) {
@@ -339,6 +442,30 @@ function networkPart(n: NetworkFacts | null | undefined, w: Words): { score: num
   return { score: 0, reason: null };
 }
 
+/**
+ * Experience a "good fit" needs on top of the score, as the reason it is held at "worth a look" (null
+ * when nothing is missing):
+ *   - a coordinator opening, for anyone below coordinator: coordinator history on that side, or a move
+ *     across or down a level with at least five seasons as a position coach on that side;
+ *   - a head coaching opening, for a coordinator: one coordinator stint of at least two seasons.
+ */
+function goodCap(coach: CoachProfile, job: TitleClass, levelStep: number | null, w: Words): Reason | null {
+  const ct = coach.tier ?? 0;
+  if (job.tier === 4 && ct < 4) {
+    const side = primarySide(job);
+    if (!side || side === "staff") return null;
+    if (coach.coordSides.includes(side)) return null;
+    const seasons = coach.positionSeasons[side];
+    if (levelStep !== null && levelStep <= 0 && seasons >= POSITION_SEASONS_FOR_COORD) return null;
+    const sideWord = SIDE_LABEL[side].toLowerCase();
+    return { kind: "title", text: `No coordinator role on ${sideWord} in ${w.yourRecord} yet`, tone: "neutral" };
+  }
+  if (job.tier === 5 && (ct === 4 || ct === 3) && coach.coordRun < COORD_SEASONS_FOR_HEAD) {
+    return { kind: "title", text: `${w.subject === "You" ? "Your" : w.your.charAt(0).toUpperCase() + w.your.slice(1)} record shows under ${COORD_SEASONS_FOR_HEAD} seasons in one coordinator role`, tone: "neutral" };
+  }
+  return null;
+}
+
 /* ------------------------------------------------------------------ score */
 
 /** One open job scored for one coach. Jobs at the coach's own program are not recommended (null). */
@@ -348,7 +475,8 @@ export function scoreOpening(coach: CoachProfile, job: JobInput, ctx: ScoreConte
   const title = titlePart(coach, jc);
   const level = levelPart(coach.level, job.level, title.step);
   const w = words(ctx.voice);
-  const fit = fitPart(coach, jc, w);
+  const season = ctx.season ?? CURRENT_SEASON;
+  const fit = fitPart(coach, jc, job.title, w, season);
   const pay = payPart(job, ctx, w);
   const net = networkPart(ctx.network, w);
   const parts: Record<ReasonKind, number> = { fit: fit.score, level: level.score, title: title.score, pay: pay.score, network: net.score };
@@ -360,7 +488,9 @@ export function scoreOpening(coach: CoachProfile, job: JobInput, ctx: ScoreConte
   const reasons = [fit.reason, level.reason, title.reason, ...pay.reasons, net.reason].filter((r): r is Reason => !!r);
   // Three rungs down (a head coach to a position coach), or two without a level step up, is not a recommendation.
   const tooFarDown = title.step !== null && (title.step <= -3 || (title.step <= -2 && (level.step ?? 0) <= 0));
-  const shown = fit.score >= SHOW_MIN.fit && score >= SHOW_MIN.score && !tooFarDown;
+  const shown = fit.score >= SHOW_MIN.fit && score >= SHOW_MIN.score && !tooFarDown && !fit.hide;
+  const cap = goodCap(coach, jc, level.step, w);
+  if (shown && cap) reasons.push(cap);
   return {
     jobId: job.id,
     score,
@@ -371,7 +501,7 @@ export function scoreOpening(coach: CoachProfile, job: JobInput, ctx: ScoreConte
     hasPay: pay.has,
     shown,
     // A good fit is never more than one level down, even with a title step up.
-    good: shown && fit.score >= GOOD_MIN.fit && score >= GOOD_MIN.score && (level.step === null || level.step >= -1),
+    good: shown && !cap && fit.score >= GOOD_MIN.fit && score >= GOOD_MIN.score && (level.step === null || level.step >= -1),
     levelStep: level.step,
     tierStep: title.step,
   };
