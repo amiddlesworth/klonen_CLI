@@ -31,15 +31,16 @@ export type SchoolLogoProps = OrgMarkProps & {
  * image fails to load. The box is the same size as the OrgMark, so swapping never shifts layout.
  */
 export function SchoolLogo({ logo, tile, eager, ...mark }: SchoolLogoProps) {
-  const [failed, setFailed] = useState(false);
+  // The logo that failed to load (not a flag: a new logo, e.g. after an upload, gets its own try).
+  const [failed, setFailed] = useState<string | null>(null);
   const img = useRef<HTMLImageElement>(null);
   // An image that failed before hydration never fires onError on the client.
   useEffect(() => {
     const el = img.current;
-    if (el && el.complete && el.naturalWidth === 0) setFailed(true);
+    if (el && logo && el.complete && el.naturalWidth === 0 && el.getAttribute("src") === logo) setFailed(logo);
   }, [logo]);
 
-  if (!logo || failed) return <OrgMark {...mark} />;
+  if (!logo || failed === logo) return <OrgMark {...mark} />;
   const size = mark.size ?? 40;
   const label = `${mark.name ?? mark.shortName} logo`;
   return (
@@ -62,7 +63,7 @@ export function SchoolLogo({ logo, tile, eager, ...mark }: SchoolLogoProps) {
         loading={eager ? "eager" : "lazy"}
         decoding="async"
         draggable={false}
-        onError={() => setFailed(true)}
+        onError={() => setFailed(logo)}
         className="size-full object-contain"
       />
     </span>

@@ -81,8 +81,8 @@ describe("cookies and headers", () => {
   it("sends the security headers on every route and hides X-Powered-By", async () => {
     expect(nextConfig.poweredByHeader).toBe(false);
     const rules = await nextConfig.headers!();
-    expect(rules).toHaveLength(1);
-    expect(rules[0].source).toBe("/:path*");
+    // Every route, then one stricter override: uploaded program logos (logoUpload.test.ts).
+    expect(rules.map((r) => r.source)).toEqual(["/:path*", "/api/program-logo/:id"]);
     const byKey = Object.fromEntries(rules[0].headers.map((h) => [h.key, h.value]));
     expect(byKey["X-Frame-Options"]).toBe("DENY");
     expect(byKey["X-Content-Type-Options"]).toBe("nosniff");

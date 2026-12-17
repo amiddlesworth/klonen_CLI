@@ -1,6 +1,7 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { currentDemoScope } from "@/lib/demo-scope";
 import { readProgramLogoForViewer } from "@/lib/queries/programLogo";
+import { UPLOAD_CSP } from "@/lib/upload-csp";
 
 export const dynamic = "force-dynamic";
 
@@ -21,7 +22,7 @@ export async function GET(_req: NextRequest, { params }: { params: Promise<{ id:
     headers: {
       "Content-Type": row.contentType,
       "Content-Length": String(body.length),
-      "Content-Security-Policy": "default-src 'none'; style-src 'unsafe-inline'; sandbox",
+      "Content-Security-Policy": UPLOAD_CSP,
       "X-Content-Type-Options": "nosniff",
       "Content-Disposition": "inline",
       // The id changes on every upload: a public file never changes; a demo one is private to its browser.

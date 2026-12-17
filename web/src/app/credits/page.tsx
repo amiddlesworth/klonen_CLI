@@ -31,6 +31,10 @@ function licence(c: LogoCredit): string {
   return c.licenseShort || LICENCE_LABEL[c.license];
 }
 
+function programs(n: number) {
+  return `${n.toLocaleString("en-US")} ${n === 1 ? "program" : "programs"}`;
+}
+
 function fileName(c: LogoCredit) {
   return c.commonsFile.replace(/^File:/, "");
 }
@@ -93,9 +97,8 @@ export default async function CreditsPage() {
             School logos
           </h2>
           <p className="mt-2 max-w-prose text-prose text-fg-1">
-            {schoolSite.toLocaleString("en-US")} programs show a logo taken from the school&apos;s own athletics website. Where the school&apos;s site gave us none,
-            {" "}
-            {rows.length.toLocaleString("en-US")} programs show a logo from{" "}
+            {programs(schoolSite)} show a logo taken from the school&apos;s own athletics website. Where the school&apos;s site gave us none, {programs(rows.length)}{" "}
+            {rows.length === 1 ? "shows" : "show"} a logo from{" "}
             <TextLink href="https://commons.wikimedia.org/" external>
               Wikimedia Commons
             </TextLink>

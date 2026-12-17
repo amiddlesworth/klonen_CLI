@@ -43,16 +43,20 @@ export function LogoUploadButton({ orgId, shortName, name, logoUrl, logoTile, ha
   const inputId = useId();
   const helpId = useId();
 
-  function reset() {
+  function clearChoice() {
     if (preview) URL.revokeObjectURL(preview);
     setFile(null);
     setPreview(null);
     setError(null);
+  }
+
+  function reset() {
+    clearChoice();
     if (input.current) input.current.value = "";
   }
 
   function choose(f: File | null) {
-    reset();
+    clearChoice();
     if (!f) return;
     if (f.size > MAX_BYTES) {
       setError("That file is over 1 MB. Use a smaller PNG, SVG or WebP.");

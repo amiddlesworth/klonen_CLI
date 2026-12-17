@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { UPLOAD_CSP } from "./src/lib/upload-csp";
 
 const isDev = process.env.NODE_ENV !== "production";
 
@@ -47,7 +48,12 @@ const nextConfig: NextConfig = {
   experimental: { serverActions: { bodySizeLimit: "2mb" } },
   poweredByHeader: false,
   async headers() {
-    return [{ source: "/:path*", headers: securityHeaders }];
+    return [
+      { source: "/:path*", headers: securityHeaders },
+      // Uploaded program logos (app/api/program-logo): an SVG opened on its own may run and load nothing.
+      // A later rule overrides the same header key of an earlier one.
+      { source: "/api/program-logo/:id", headers: [{ key: "Content-Security-Policy", value: UPLOAD_CSP }] },
+    ];
   },
 };
 

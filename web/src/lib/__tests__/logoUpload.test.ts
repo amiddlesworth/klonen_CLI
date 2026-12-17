@@ -6,6 +6,8 @@ import { organizations, programLogos, users } from "@/db/schema";
 import { LOGO_MAX_BYTES, processLogoUpload, sanitizeSvg, sniffLogo } from "@/lib/logo-upload";
 import { canManageProgramLogo, readProgramLogoForViewer } from "@/lib/queries/programLogo";
 import { deleteProgramLogo, storeProgramLogo } from "@/lib/programLogoStore";
+import { UPLOAD_CSP } from "@/lib/upload-csp";
+import nextConfig from "../../../next.config";
 
 /*
  * Program logo uploads: file checks and SVG sanitising (pure), then who may upload, where an upload is
@@ -116,6 +118,17 @@ describe("processLogoUpload", () => {
     expect("error" in r2 ? r2.error : r2.tile).toBe("light");
     const svg = await processLogoUpload(enc(`<svg viewBox="0 0 10 10"><circle cx="5" cy="5" r="3" fill="#fff"/></svg>`));
     expect("error" in svg ? svg.error : svg.tile).toBe("dark");
+  });
+});
+
+describe("serving uploads", () => {
+  it("sends uploaded logos with a CSP that runs and loads nothing (overriding the site CSP)", async () => {
+    const rules = await nextConfig.headers!();
+    const last = [...rules].reverse().find((r) => r.source === "/api/program-logo/:id");
+    expect(last?.headers).toContainEqual({ key: "Content-Security-Policy", value: UPLOAD_CSP });
+    expect(rules.indexOf(last!)).toBeGreaterThan(rules.findIndex((r) => r.source === "/:path*"));
+    expect(UPLOAD_CSP).toContain("default-src 'none'");
+    expect(UPLOAD_CSP).toContain("sandbox");
   });
 });
 
