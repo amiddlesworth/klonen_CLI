@@ -332,8 +332,35 @@ def test_loaders():
     return errors
 
 
+def test_incremental_matches_full_rescoring():
+    """run() keeps each unresolved mention's candidates current and skips mentions whose candidates did not change;
+    on a crowded name block (many Smiths across programs, seasons, sources, nicknames and initials) the links,
+    ambiguous mentions and minted ids are exactly those of re-scoring every candidate every time."""
+    rng = random.Random(7)
+    firsts = ["Mike", "Michael", "Matt", "Matthew", "M.", "John", "Jon", "J.", "Chris", "Bill", "William", "Tom"]
+    orgs = [HOBART, UNION, FCS_X, FBS_Y, AVERETT, CNU]
+    ms = [person(f"p-smith-{k}", f"{rng.choice(firsts)} Smith", {rng.choice(orgs): range(2018 + k % 5, 2027)}) for k in range(8)]
+    seen = set()
+    for _ in range(400):
+        m = staff(rng.choice(orgs), rng.randint(2016, 2026), f"{rng.choice(firsts)} {rng.choice(['Smith', 'Smith-Jones', 'Smyth'])}",
+                  rng.choice([None, None, "https://h.edu/c/smith/1", "https://u.edu/c/smith/2"]),
+                  role=rng.choice(["position_coach", "head_coach", "ga_analyst"]), source=rng.choice(["staff", "archive", "salary"]))
+        if m.key not in seen:
+            seen.add(m.key)
+            ms.append(m)
+    fast, slow = Matcher(), Matcher(incremental=False)
+    fast.run(ms)
+    slow.run(ms)
+    if (fast.links(), fast.ambiguous, fast.dup_people) != (slow.links(), slow.ambiguous, slow.dup_people):
+        return ["incremental matching differs from full re-scoring"]
+    if len({r["person_id"] for r in fast.links()}) < 5:
+        return ["fixture too easy: expected several people"]
+    return []
+
+
 TESTS = [test_names, test_two_mike_smiths, test_fcs_to_fbs_mover, test_nickname_and_initials, test_father_and_son,
-         test_concurrent_careers, test_never_name_alone, test_ambiguous, test_ids_deterministic, test_loaders]
+         test_concurrent_careers, test_never_name_alone, test_ambiguous, test_ids_deterministic, test_loaders,
+         test_incremental_matches_full_rescoring]
 
 
 def main() -> int:

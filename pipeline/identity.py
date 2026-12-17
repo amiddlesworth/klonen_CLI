@@ -45,6 +45,7 @@ Usage: python3 -I pipeline/identity.py [--out data/identity_links.json] [--no-pr
 from __future__ import annotations
 
 import hashlib
+import heapq
 import json
 import re
 import sys
@@ -583,13 +584,21 @@ def mint_id(m: Mention) -> str:
 
 
 class Matcher:
-    def __init__(self, accept: float = ACCEPT, margin: float = MARGIN):
-        self.accept, self.margin = accept, margin
+    def __init__(self, accept: float = ACCEPT, margin: float = MARGIN, incremental: bool = True):
+        self.accept, self.margin, self.incremental = accept, margin, incremental
         self.people: list[Person] = []
         self.block: dict[str, set[int]] = defaultdict(set)
         self.link: dict[tuple, tuple[int, float, dict]] = {}
         self.ambiguous: list[dict] = []
         self.dup_people: list[dict] = []
+        # during run(): each evaluated unresolved mention's passing candidates {person index: (score, evidence)},
+        # kept current as people change (_changed), and the mentions whose candidates changed since they were
+        # last evaluated. A mention whose candidates did not change would decide exactly as before, so run()
+        # skips it instead of re-scoring every person in its blocks (that made the run cubic in a block's size).
+        self._cache: dict[tuple, dict[int, tuple[float, dict]]] | None = None
+        self._affected: set[tuple] = set()
+        self._unresolved: dict[tuple, Mention] = {}
+        self._by_block: dict[str, set] = {}
 
     def _index(self, i: int) -> None:
         for b in self.people[i].blocks:
@@ -604,15 +613,44 @@ class Matcher:
         self.link[m.key] = (i, sc, ev)
         return i
 
+    def _passing(self, m: Mention, i: int) -> tuple[float, dict] | None:
+        r = score(m, self.people[i])
+        return (r[0], r[1]) if r and r[2] and r[0] >= self.accept else None
+
     def candidates(self, m: Mention) -> list[tuple[float, int, dict]]:
-        ids = sorted({i for b in m.name.blocks for i in self.block.get(b, ())})
-        out = []
-        for i in ids:
-            r = score(m, self.people[i])
-            if r and r[2] and r[0] >= self.accept:
-                out.append((r[0], i, r[1]))
+        d = self._cache.get(m.key) if self._cache is not None else None
+        if d is None:
+            d = {}
+            for i in {i for b in m.name.blocks for i in self.block.get(b, ())}:
+                got = self._passing(m, i)
+                if got:
+                    d[i] = got
+            if self._cache is not None and m.key in self._unresolved:
+                self._cache[m.key] = d
+        out = [(sc, i, ev) for i, (sc, ev) in d.items()]
         out.sort(key=lambda x: (-x[0], x[1]))
         return out
+
+    def _changed(self, i: int) -> None:
+        """Person i was created or gained a mention: re-score it for the evaluated unresolved mentions in its blocks."""
+        if self._cache is None:
+            return
+        seen = set()
+        for b in self.people[i].blocks:
+            for k in self._by_block.get(b, ()):
+                if k in seen or k not in self._unresolved:
+                    continue
+                seen.add(k)
+                d = self._cache.get(k)
+                if d is None:
+                    continue
+                new = self._passing(self._unresolved[k], i)
+                if new != d.get(i):
+                    if new:
+                        d[i] = new
+                    else:
+                        del d[i]
+                    self._affected.add(k)
 
     def try_attach(self, m: Mention) -> str:
         """'attached' | 'ambiguous' | 'none'"""
@@ -647,32 +685,51 @@ class Matcher:
             for b in m.name.blocks:
                 by_block[b].add(m.key)
         state: dict[tuple, str] = {}
+        # incremental=False re-scores every candidate on every evaluation (the reference the tests compare against)
+        self._cache = {} if self.incremental else None
+        self._affected, self._unresolved, self._by_block = set(), unresolved, by_block
+        # the unresolved mentions in processing order, for "mint the first leftover": a heap of order numbers,
+        # popped lazily past mentions that attached meanwhile (a min() over every unresolved mention for each
+        # minted one made the run quadratic: over an hour on ~150k mentions)
+        leftover = list(range(len(rest)))
         todo = list(rest)  # first pass: everything, in order
         while True:
             dirty: set[str] = set()
             for m in todo:
                 if m.key not in unresolved:
                     continue
+                if self._cache is not None and m.key in self._cache and m.key not in self._affected:
+                    continue  # its candidates are as they were when it was last evaluated: same decision
+                self._affected.discard(m.key)
                 st = self.try_attach(m)
                 state[m.key] = st
                 if st == "attached":
                     del unresolved[m.key]
-                    dirty |= self.people[self.link[m.key][0]].blocks
+                    if self._cache is not None:
+                        self._cache.pop(m.key, None)
+                    i = self.link[m.key][0]
+                    dirty |= self.people[i].blocks
+                    self._changed(i)
             if dirty:  # a person changed: retry only the mentions that share its blocks
                 keys = {k for b in dirty for k in by_block.get(b, ()) if k in unresolved}
                 todo = [unresolved[k] for k in sorted(keys, key=order.get)]
                 continue
             if not unresolved:
                 break
-            m = unresolved.pop(min(unresolved, key=order.get))  # mint the first leftover
+            while rest[leftover[0]].key not in unresolved or order[rest[leftover[0]].key] != leftover[0]:
+                heapq.heappop(leftover)
+            m = unresolved.pop(rest[heapq.heappop(leftover)].key)  # mint the first leftover
             ev = {"minted": True}
             if state.get(m.key) == "ambiguous":
                 amb = [self.people[i].pid or f"#{i}" for _, i, _ in self.candidates(m)[:4]]
                 ev["ambiguous_with"] = amb
                 self.ambiguous.append({"source": m.source, "ref": m.ref, "name": m.name.raw, "candidates": amb})
-            self._new(m, None, 0.0, ev)
+            if self._cache is not None:
+                self._cache.pop(m.key, None)
+            self._changed(self._new(m, None, 0.0, ev))
             keys = {k for b in m.name.blocks for k in by_block.get(b, ()) if k in unresolved}
             todo = [unresolved[k] for k in sorted(keys, key=order.get)]
+        self._cache = None
         self._assign_ids(prior)
 
     def _assign_ids(self, prior: dict) -> None:
