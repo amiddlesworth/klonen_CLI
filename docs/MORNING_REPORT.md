@@ -89,8 +89,38 @@ Fixes from the audit have shipped, along with the long-bio re-extraction.
 4. **USAJOBS:** skipped, per your decision. No key was requested.
 5. **Demo coach routes:** the demo coach (Justin Leatherman, Pacific (OR)) has no route into Rowan within three steps. The way-in card lists staffs the demo coach can reach instead. Should we switch to a demo account with real 1st- or 2nd-degree routes into Rowan?
 6. **Identity matching** was rerun on the final data: 140,057 links across bios, staff pages, season lists and payroll, 0 ambiguous, 4 possible duplicate people flagged. The app does not use it yet; fold it into the next resolve.
-7. **School logos:** 44 schools now show their own logo (mostly FBS, from sites on the WMT platform); everyone else keeps the initials. Logos come only from each school's own athletics site. Most SIDEARM sites disallow /images/ for crawlers, and that is where their logo lives, so those schools (Rowan among them) have no logo. Logos are school trademarks: fine for the private demo, but get licensing/legal review (the schools or their licensing agent) before any public launch. A licence would also cover the SIDEARM schools.
-8. **Unchanged from night 1:** product name, legal review before any public launch (publicity rights, site terms, takedown flow), and hosting secrets.
+7. **School logos:** 44 schools show their own logo (mostly FBS, from sites on the WMT platform); everyone else keeps the initials. Logos come only from each school's own athletics site. Most SIDEARM sites disallow /images/ for crawlers, and that is where their logo lives, so those schools (Rowan among them) have no logo. Logos are school trademarks: fine for the private demo, but get licensing/legal review (the schools or their licensing agent) before any public launch. A licence would also cover the SIDEARM schools.
+8. **Logos from Wikimedia Commons (new, blocked at the download step):** the matching and licence check are done, but upload.wikimedia.org refuses our file downloads (details below). Decision for you: can the logo fetcher's User-Agent carry a generic project contact (a role mailbox or a project URL, nothing personal)? Wikimedia's robot policy requires one.
+9. **Unchanged from night 1:** product name, legal review before any public launch (publicity rights, site terms, takedown flow), and hosting secrets.
+
+## School logos: Wikimedia Commons and uploads
+
+**Coverage by level** (registry programs with staff / all registry programs). The Commons step added one logo: California (FBS, no staff listed).
+
+| Level | Before | After |
+| --- | --- | --- |
+| FBS | 26/60 (29/138) | 26/60 (30/138) |
+| FCS | 1/78 (1/128) | 1/78 (1/128) |
+| D-II | 0/153 (1/161) | 0/153 (1/161) |
+| D-III | 2/206 (7/244) | 2/206 (7/244) |
+| NAIA | 0/61 (0/96) | 0/61 (0/96) |
+| JUCO | 0/10 (3/116) | 0/10 (3/116) |
+
+**What is ready once downloads work:**
+
+- Matching through Wikidata found an item with a logo for 715 registry programs, plus 73 other colleges. A match needs the website, or the name plus the state or conference. A name alone never counts.
+- Licence check on all 795 candidate files: 738 programs have a file we may use (726 public domain, 7 CC BY-SA, 4 CC BY, 1 CC0). Two files were rejected for their licence, and nine for their file name.
+- That would cover, before the visual check: FBS 59/60 (135/138), FCS 76/78 (126/128), D-II 134/153 (142/161), D-III 194/206 (230/244), NAIA 40/61 (57/96), JUCO 2/10 (20/116).
+- Rowan, Muhlenberg and Susquehanna all have an eligible public-domain file.
+
+**Why it stopped:** upload.wikimedia.org answers `429 ... Your request does not comply with our robot policy, https://w.wiki/4wJS` for any file it hasn't already cached. The policy asks for contact details in the User-Agent, and we were told not to include names or emails. We did not work around this. The Commons and Wikidata APIs also rate-limit this shared IP; waiting for their Retry-After got everything through. Per-org status is in `data/logos_commons_status.json`.
+
+**App changes:**
+
+- `/credits` (linked from the footer) lists each Commons logo with its file page, author and licence.
+- A program's own account (the demo athletic director at Pacific (OR)) can upload a logo from the program page: PNG, SVG or WebP up to 1 MB, sanitised and resized. In the demo the upload is shown only in that browser.
+
+**Caveat:** logos are school trademarks. A public-domain or CC licence covers copyright only, so this still needs licensing review before any public launch.
 
 ## How to run things
 
@@ -107,6 +137,9 @@ python3 -I pipeline/salaries.py --cache-only                     # payroll match
 python3 -I pipeline/season_staffs.py report                      # past season staffs
 python3 -I pipeline/staff_changes.py refresh --write-staff       # weekly re-crawl (see docs/RECRAWL.md)
 python3 -I pipeline/logos.py build                               # school logos -> data/logos.json, web/public/logos
+python3 -I pipeline/logos_commons.py match                       # Wikidata matching (4 SPARQL queries)
+python3 -I pipeline/logos_commons.py build                       # Commons licences + files, fills gaps only (resumable)
+python3 -I pipeline/logos_commons.py sheet design/logos-commons/contact-sheet.html   # then render with tools/screenshot.mjs
 
 # Demo snapshot (with the app running)
 node tools/snapshot.mjs http://localhost:3300 <outDir> <pages.json>
