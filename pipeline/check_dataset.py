@@ -51,6 +51,7 @@ ROOT = Path(__file__).resolve().parent
 DATA = ROOT.parent / "data"
 # the resolve input (python3 -I pipeline/resolve.py pipeline/extracts); the old work dir only without it
 EXTRACT = ROOT / "extracts" if (ROOT / "extracts").is_dir() else ROOT / "work" / "extract"
+EXTRACT_AD = ROOT / "extracts_ad"  # athletic directors' career extracts (ad_merge.py): their end years are checked too
 DEMO_PERSON = ("p-justin-leatherman", "justin-leatherman", "ncaa-2751")
 
 # Extractor annotations that must not survive in a role string
@@ -86,7 +87,7 @@ def source_stints() -> dict[str, list[dict]] | None:
     if not EXTRACT.is_dir():
         return None
     by_ev: dict[str, list[dict]] = defaultdict(list)
-    for f in sorted(EXTRACT.glob("*.json")):
+    for f in sorted(EXTRACT.glob("*.json")) + (sorted(EXTRACT_AD.glob("*.json")) if EXTRACT_AD.is_dir() else []):
         for c in json.loads(f.read_text()):
             for s in c.get("stints") or []:
                 if s.get("evidence"):

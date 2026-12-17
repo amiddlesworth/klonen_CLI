@@ -23,7 +23,7 @@ Edges (tree_edges.json; every row added here carries "context": "administration"
 built from AD bios, "addedBy": "athletic_directors"):
   - worked_alongside: an administration stint and a football coaching stint at the same org overlap
     (seasons by resolve.span; an undated stint never forms an edge); one row per contiguous run of shared seasons.
-  - hired_by: the AD (an AD-titled stint with a known start year, from an extract or a sentence in the AD's own
+  - hired_by: the AD (an AD-titled stint, ad_titled(), with a known start year, from an extract or a sentence in the AD's own
     bio) started before the season a head coach's stint there started and was still AD then. Inferred from overlapping dates, never a stated fact ("basis": "inferred_from_dates");
     the app labels it "AD when hired". It replaces worked_alongside for that pair and org. A hire the AD's own
     bio states ("He hired Jay Hill as Cincinnati's head football coach") is hired_by with "basis": "stated_in_bio",
@@ -43,6 +43,7 @@ DATA = ROOT.parent / "data"
 sys.path.insert(0, str(ROOT))
 
 import athletic_directors as A  # noqa: E402
+import check_dataset as CD  # noqa: E402
 import identity as I  # noqa: E402
 import resolve as R  # noqa: E402
 
@@ -53,7 +54,8 @@ STRONG_NAME = {"exact", "nickname"}
 _ADMIN_ROLE = re.compile(
     r"\b(?:athletics?\s+director|director\s+of\s+(?:intercollegiate\s+)?athletics|\bA\.?D\.?\b|athletic\s+administration|"
     r"compliance|sport\s+administrator|senior\s+woman|swa\b|business\s+manager|chief\s+(?:operating|financial|of\s+staff)|"
-    r"vice\s+president|vice\s+chancellor|dean\b|commissioner|development|fundraising|advancement|external\s+(?:relations|affairs)|"
+    r"vice\s+president|vice\s+chancellor|dean\b|commissioner|(?:athletics?|donor|annual|external)\s+development|"
+    r"development\s+(?:director|officer|office|staff)|director\s+of\s+(?:athletics?\s+)?development|fundraising|advancement|external\s+(?:relations|affairs)|"
     r"internal\s+operations|marketing|ticket|facilit|event|communications|sports\s+information|media\s+relations|"
     r"academic\s+(?:advis|support|coordinator)|student-athlete\s+(?:services|development|welfare)|life\s+skills|"
     r"intramural|recreation|administrator|administration)\b", re.I)
@@ -176,6 +178,75 @@ def stated_hires(text: str, person: str) -> list[tuple[str, str]]:
                 words = sent[:m.end()].split()
                 out.append((name, " ".join(words[-20:])))
     return out
+
+
+def ad_titled(role: str | None) -> bool:
+    """An AD-titled stint, for the hired_by gate: athletic_directors.is_ad_title (the head of athletics) and the
+    same coarse title test check_dataset.py applies to every inferred hired_by edge, so the merge never draws an
+    edge the invariant rejects ("VP for Athletics" passes is_ad_title but not the check's spelled-out "vice
+    president": such an AD keeps worked_alongside)."""
+    return bool(role) and A.is_ad_title(role) and bool(CD.AD_TITLE.search(role))
+
+
+def same_admin_job(role: str, title: str) -> bool:
+    """An extracted administration role is the job the directory lists now: the same rank (athletic director,
+    deputy, senior associate, associate, assistant AD), or for other titles most of the role's words.
+    "Athletic director" is the directory's "VP for Athletics and Recreation"; the bio's earlier "equipment
+    room" job at the same school is not (its 1993 start is not the AD's start)."""
+    ra, rt = A.admin_rank(role), A.admin_rank(title)
+    if ra or rt:
+        return ra == rt
+    return R._title_overlap(role, title) >= 0.5
+
+
+def duplicates(h: dict, t: dict) -> bool:
+    """A history row from an AD's bio repeats a stint already on record (a linked coach's own bio, which is the
+    record for that coach): same org, playing flag and sport, and either is undated or their seasons overlap.
+    The role group is not compared: the AD bio's "Coach" or "Staff (under Charlie Weis)" for a season the coach's
+    own bio calls "Special Teams Coordinator" is the same job told less exactly."""
+    if (h["orgId"], h["asPlayer"], h["sport"]) != (t["orgId"], t["asPlayer"], t.get("sport", "football")):
+        return False
+    if h["startYear"] is None or t["startYear"] is None:
+        return True
+    a, b = R.span(h), R.span(t)
+    return bool(a and b and max(a[0], b[0]) <= min(a[1], b[1]))
+
+
+def admin_title_names_row(r: dict, title: str) -> bool:
+    """resolve.title_names_row, except that an administration role has to match one part of the title at the same
+    rank: "Assistant Athletics Director" is not named by "Director of Athletics" (resolve's title words ignore
+    "assistant"), "Assistant Vice President for Athletics" is named by "Assistant Vice President for Athletics |
+    Director of Athletics"."""
+    if r["roleGroup"] != "administration":
+        return R.title_names_row(r, title)
+    rank = A.admin_rank(r["role"])
+    return any(A.admin_rank(part) == rank and R._title_overlap(r["role"], part) >= 0.6
+               for part in re.split(r"\s*(?:/|\||;|&|,)\s*", title or "") if part)
+
+
+def current_rules(rows: list[dict], pid: str, new_tenures: list[dict], current_of: dict[str, dict],
+                  person_by_id: dict[str, dict]) -> Counter:
+    """resolve's current-stint rules for one person's history rows: one current stint per person. For an
+    administrator added from the directory it is the directory job (the AD job is primary); for a coach the
+    directory also lists it stays the coaching record's current stint. Another open role at that school is a
+    concurrent role (runs to the current season, not isCurrent) when the current title still names it ('Director
+    of Athletics/Head Baseball Coach'), or when its evidence says it is still held ('2014-present'); otherwise it is
+    no longer held and keeps the end year its source gives (unknown stays unknown)."""
+    p = person_by_id[pid]
+    if p.get("addedBy") == TAG:
+        current = next(t for t in new_tenures if t["personId"] == pid and t["isCurrent"])
+        title = current["role"]
+    else:
+        current = current_of.get(pid)
+        title = p.get("currentTitle") or (current or {}).get("role") or ""
+    done = Counter()
+    if current is None:
+        for r in rows:
+            r["isCurrent"] = False
+        return done
+    done.update(R.concurrent_or_ended(rows, current, title, names=admin_title_names_row))
+    done["open_rows_held_per_evidence"] += R.mark_held_per_evidence(rows, current)
+    return done
 
 
 def _load(path: Path, default):
@@ -337,7 +408,7 @@ def build_admin_edges(tenures: list[dict], admin_person_ids: set[str]) -> list[d
             sa = R.span(a)
             if not sa:
                 continue
-            is_ad = A.is_ad_title(a["role"])
+            is_ad = ad_titled(a["role"])
             for c in coaches:
                 if c["personId"] == a["personId"]:
                     continue
@@ -461,11 +532,15 @@ def merge(data_dir: Path = DATA, ad_file: Path | None = None, extract_dir: Path 
                 # program_admins, and a former coach's coaching history stays as it was
 
     # ---------------------------------------------------------------- AD career history (extracts)
+    # Each extracted stint goes through resolve's own steps (stint_parts: unstated future starts, player roles,
+    # ';'-joined roles split; tenure_row: role cleaning and role groups, 'other' for any sport but football), so
+    # an AD's coaching history reads like any coach's. Administration jobs are then roleGroup 'administration',
+    # sport 'athletics'. The current stint is the directory job (see current_rules).
     by_person_bio: dict[str, str] = {}
     for t in new_tenures:
         if t.get("_bio"):
             by_person_bio.setdefault(t["_bio"], t["personId"])
-    history: list[dict] = []
+    history_by: dict[str, list[dict]] = defaultdict(list)
     for url, c in extracts.items():
         pid = by_person_bio.get(url)
         if not pid:
@@ -473,34 +548,46 @@ def merge(data_dir: Path = DATA, ad_file: Path | None = None, extract_dir: Path 
             continue
         stats["people_with_extract"] += 1
         for s in c.get("stints") or []:
+            if not s.get("org"):
+                continue
             org_id = resolve_org(s.get("org"), s.get("level"), s.get("evidence"))
             if not org_id:
                 stats["history_stint_org_unresolved"] += 1
                 continue
-            role = R.strip_annotations(s.get("role") or "") or (s.get("role") or "")
-            admin = not s.get("as_player") and is_admin_role(role, s.get("sport"))
-            # an open-ended job counts as current only at the school where the directory lists the person now
-            current = s.get("end_year") is None and not s.get("as_player") and org_id == person_by_id[pid].get("currentOrgId")
-            # the current directory job: the extract's dated version of it supplies the start year
-            mine = next((t for t in new_tenures if t["personId"] == pid and t["orgId"] == org_id and t.get("addedBy") == TAG
-                         and t["isCurrent"] and t["roleGroup"] == "administration"), None)
-            if admin and mine and s.get("end_year") is None:
-                if s.get("start_year") and (mine["startYear"] is None or s["start_year"] < mine["startYear"]):
-                    mine["startYear"], mine["yearsExplicit"] = s["start_year"], bool(s.get("years_explicit"))
-                R.add_source(mine, {"type": "bio", "url": url})
-                mine["verified"] = True
-                continue
-            if admin:
-                g, u, sport = "administration", None, "athletics"
-            else:
-                g, u = R.classify(role, bool(s.get("as_player")))
-                sport = R.normalize_sport(s.get("sport"))
-            history.append({"personId": pid, "orgId": org_id, "role": role or s.get("role") or "", "roleGroup": g, "unit": u,
-                            "sport": sport, "startYear": s.get("start_year"), "endYear": s.get("end_year"),
-                            "isCurrent": current, "asPlayer": bool(s.get("as_player")), "yearsExplicit": bool(s.get("years_explicit")),
-                            "evidence": s.get("evidence"), "sourceUrl": url, "verified": False, "sortOrder": 0,
-                            "sources": [{"type": "bio", "url": url}], "addedBy": TAG})
-            stats["history_stints_admin" if admin else "history_stints_coaching"] += 1
+            for part in R.stint_parts(s, stats):
+                row = R.tenure_row(part, pid, org_id, url, stats)
+                role = R.strip_annotations(part.get("role") or "") or (part.get("role") or "")
+                admin = not row["asPlayer"] and is_admin_role(role, part.get("sport"))
+                # the current directory job: the extract's dated version of the same job supplies the start year
+                mine = next((t for t in new_tenures if t["personId"] == pid and t["orgId"] == org_id and t["isCurrent"]), None)
+                if admin and mine and row["endYear"] in (None, CURRENT_SEASON) and same_admin_job(role, mine["role"]):
+                    if row["startYear"] and (mine["startYear"] is None or row["startYear"] < mine["startYear"]):
+                        mine["startYear"], mine["yearsExplicit"] = row["startYear"], row["yearsExplicit"]
+                    R.add_source(mine, {"type": "bio", "url": url})
+                    mine["verified"] = True
+                    continue
+                if admin:
+                    row.update(role=R.clean_role(role) or role, roleGroup="administration", unit=None, sport="athletics")
+                row.update(sortOrder=0, addedBy=TAG)
+                history_by[pid].append(row)
+                stats["history_stints_admin" if admin else "history_stints_coaching"] += 1
+    history: list[dict] = []
+    current_of = {t["personId"]: t for t in tenures if t["isCurrent"] and t["roleGroup"] != "administration"}
+    existing_by: dict[str, list[dict]] = defaultdict(list)
+    for t in tenures:
+        existing_by[t["personId"]].append(t)
+    for pid, rows in history_by.items():
+        stats["borrowed_evidence_dropped"] += R.drop_borrowed_evidence(rows)
+        stats.update(R.merge_duplicate_rows(rows))
+        # a linked coach already has these coaching stints (the coach's own bio): keep only rows that add a job
+        before = len(rows)
+        rows[:] = [h for h in rows if not any(duplicates(h, t) for t in existing_by.get(pid, ()))]
+        stats["history_rows_already_on_record"] += before - len(rows)
+        stats.update(current_rules(rows, pid, new_tenures, current_of, person_by_id))
+        for r in rows:
+            for k in [k for k in r if k.startswith("_")]:
+                del r[k]
+        history += rows
     # no extract: the AD's own bio may still say when the job started ("was named Director of Athletics ... in 2019")
     for t in new_tenures:
         if t["startYear"] is not None or not t.get("_bio") or not A.is_ad_title(t["role"]):
@@ -517,9 +604,6 @@ def merge(data_dir: Path = DATA, ad_file: Path | None = None, extract_dir: Path 
             R.add_source(t, {"type": "bio", "url": t["_bio"]})
             t["verified"] = True
             stats["ad_start_year_from_bio_sentence"] += 1
-    # a linked coach already has their coaching stints: keep only history rows that add something
-    have = {(t["personId"], t["orgId"], t["roleGroup"], t.get("startYear")) for t in tenures}
-    history = [h for h in history if (h["personId"], h["orgId"], h["roleGroup"], h["startYear"]) not in have]
     added = new_tenures + history
     for t in added:
         t["corroboration"] = R.corroboration_level(t["sources"])
@@ -574,7 +658,10 @@ def merge(data_dir: Path = DATA, ad_file: Path | None = None, extract_dir: Path 
     admin_edges = [e for i, e in enumerate(admin_edges) if i not in drop]
     # coaching runs from AD bios (a former coach's assistant years): the coaching tree rule, AD people only
     coach_orgs = {t["orgId"] for t in history if t["roleGroup"] not in ("administration",) and t["sport"] == "football"}
-    known_orgs = {o["id"] for o in orgs if o.get("inRegistry") or o.get("kind") == "college"}
+    # colleges, and any org where resolve already drew coaching edges (a pro team such as the Oakland Raiders):
+    # resolve's placeholder, ambiguous and non-football orgs have none, so they stay without edges here too
+    known_orgs = ({o["id"] for o in orgs if o.get("inRegistry") or o.get("kind") == "college"}
+                  | {e["orgId"] for e in edges if e.get("context") != "administration"})
     coach_edges = []
     if coach_orgs:
         subset = [t for t in tenures if t["orgId"] in coach_orgs & known_orgs]
@@ -611,7 +698,19 @@ def _write(data_dir: Path, people, tenures, edges, orgs, admins) -> None:
         (data_dir / f"{name}.json").write_text(json.dumps(rows, indent=1, ensure_ascii=False))
 
 
+def merge_and_record(data_dir: Path = DATA) -> dict:
+    """merge(), then the counts under "athletic_directors" in stats.json (as resolve.py records them), so a merge
+    run on its own leaves the same stats as a full resolve."""
+    out = merge(data_dir)
+    sp = data_dir / "stats.json"
+    if sp.exists():
+        stats = json.loads(sp.read_text())
+        stats["athletic_directors"] = out
+        sp.write_text(json.dumps(stats, indent=1))
+    return out
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
     d = Path(a[a.index("--data") + 1]) if "--data" in a else DATA
-    print(json.dumps(merge(d), indent=1))
+    print(json.dumps(merge_and_record(d), indent=1))

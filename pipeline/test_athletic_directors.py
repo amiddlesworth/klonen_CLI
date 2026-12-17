@@ -6,7 +6,10 @@ Covers: which titles name the head of athletics (and the support jobs that only 
 administrator titles (stated, sport lists, service jobs that list the sports they serve), SIDEARM directory tables
 (including the broken "Staff Photo" header), payroll corroboration by name, the linker (same bio URL, same program's
 current staff, never a same-name person at another school), the hired_by / worked_alongside edges and their
-date rule, extract stints for administrators, and that a merge can be rerun on its own output.
+date rule, extract stints for administrators, and that a merge can be rerun on its own output. AD career history goes
+through resolve's normalisation (role cleaning, 'other' for non-football sports, one current stint: the directory job,
+with a concurrent role the title names running to the current season), a linked coach's bio repeats are dropped, and
+the hired_by gate uses check_dataset's AD-title test.
 """
 import json
 import sys
@@ -144,7 +147,8 @@ def org(oid, name):
             "ncaaOrgId": None, "inRegistry": True}
 
 
-def fixture(tmp: Path, extracts: list[dict] | None = None) -> tuple[Path, Path, Path]:
+def fixture(tmp: Path, extracts: list[dict] | None = None, ad_title: str = "Director of Athletics",
+            ad_name: str = "Pat Doe", ad_url: str = "https://r.edu/staff-directory/pat-doe/1") -> tuple[Path, Path, Path]:
     data = tmp / "data"
     data.mkdir()
     people = [
@@ -161,7 +165,7 @@ def fixture(tmp: Path, extracts: list[dict] | None = None) -> tuple[Path, Path, 
     (data / "organizations.json").write_text(json.dumps([org("ncaa-1", "Rowan"), org("ncaa-2", "Hobart")]))
     ad = [{"programId": "ncaa-1", "program": "Rowan", "level": "NCAA D-III", "status": "ok",
            "directoryUrl": "https://r.edu/staff-directory", "tried": [],
-           "athleticDirectors": [{"name": "Pat Doe", "title": "Director of Athletics", "url": "https://r.edu/staff-directory/pat-doe/1",
+           "athleticDirectors": [{"name": ad_name, "title": ad_title, "url": ad_url,
                                   "source": "staff_directory", "basis": "ad_title"}],
            "footballAdministrators": [{"name": "Jo Park", "title": "Senior Associate AD (Football)",
                                        "url": "https://r.edu/staff-directory/jo-park/9", "statedBy": "directory_title",
@@ -255,7 +259,9 @@ def test_merge_edges_and_rerun():
 def test_is_admin_role():
     yes = [("Deputy Athletic Director", None), ("Senior Associate AD for Compliance", None), ("Director of Athletics", None),
            ("Director of Compliance", "athletics administration")]
-    no = [("Head Football Coach", "football"), ("Defensive Coordinator", "football"), ("Assistant Coach", "athletics administration")]
+    yes += [("Director of Athletic Development", None), ("Development Officer", None)]
+    no = [("Head Football Coach", "football"), ("Defensive Coordinator", "football"), ("Assistant Coach", "athletics administration"),
+          ("Pro staff skill development trainer", "basketball"), ("Player Development Coach", "football")]
     errors = [f"admin: {r}" for r, s in yes if not M.is_admin_role(r, s)]
     errors += [f"not admin: {r}" for r, s in no if M.is_admin_role(r, s)]
     return errors
@@ -288,8 +294,144 @@ def test_stated_hires():
     return [] if got == ["Chris Hale", "Sam Roe"] else [f"stated hires: {got}"]
 
 
+def stint(org, role, start, end=None, sport="football", player=False, evidence=None):
+    return {"org": org, "level": "NCAA D-III", "role": role, "sport": sport, "start_year": start, "end_year": end,
+            "as_player": player, "years_explicit": start is not None, "evidence": evidence or f"{role} {start or ''}".strip()}
+
+
+def ad_extract(stints, name="Pat Doe", url="https://r.edu/staff-directory/pat-doe/1", title="Director of Athletics"):
+    return [{"name": name, "program_id": "ncaa-1", "current_title": title, "bio_url": url, "bio_quality": "full",
+             "alma_mater": None, "stints": stints}]
+
+
+def invariant_errors(data: Path) -> list[str]:
+    """The check_dataset invariants this merge used to break, on the merged fixture."""
+    import re
+    errors = []
+    people, ten = load(data, "people"), load(data, "tenures")
+    for p in people:
+        cs = [t for t in ten if t["personId"] == p["id"] and t["isCurrent"]
+              and (p["roleGroup"] == "administration" or t["roleGroup"] != "administration")]
+        if len(cs) != 1:
+            errors.append(f"one current stint: {p['id']} has {[(t['role'], t['orgId']) for t in cs]}")
+    for t in ten:
+        if t.get("sport", "football") != "football" and t["roleGroup"] not in ("other", "player", "administration"):
+            errors.append(f"non-football stint with a football role group: {t['role']} ({t['sport']}) {t['roleGroup']}")
+        if t["roleGroup"] == "administration":
+            continue
+        if re.search(r"\b(19|20)\d{2}\b", t["role"]) or ";" in t["role"] or re.search(r"[/|]\s*coach\.?\s*$", t["role"], re.I):
+            errors.append(f"role not cleaned: {t['role']!r}")
+    return errors
+
+
+def test_history_normalised_like_coach_extracts():
+    errors = []
+    ex = ad_extract([
+        stint("Rowan", "Director of Athletics", 2017, sport="athletics administration"),
+        stint("Rowan", "equipment room", 2005, sport="athletics administration", evidence="Doe started in 2005 in the equipment room."),
+        stint("Rowan", "Head Men's Basketball Coach", 2018, sport="basketball"),
+        stint("Hobart", "assistant football coach; offensive coordinator", 2008, 2010),
+        stint("Hobart", "player, men's basketball (team captain 2005-2006)", 2003, 2006, sport="basketball", player=True),
+        stint("Hobart", "player/coach", 2007, 2007, player=True),
+    ])
+    with tempfile.TemporaryDirectory() as d:
+        data, ad_file, exd = fixture(Path(d), ex)
+        M.merge(data, ad_file, exd)
+        errors += invariant_errors(data)
+        ten = [t for t in load(data, "tenures") if t.get("addedBy") == M.TAG]
+        ad = next(t for t in ten if t["role"] == "Director of Athletics")
+        if ad["startYear"] != 2017 or not ad["isCurrent"]:
+            errors.append(f"the AD job starts 2017, not with the 2005 equipment-room job: {ad}")
+        eq = next((t for t in ten if t["role"].lower() == "equipment room"), None)
+        if not eq or eq["isCurrent"] or eq["endYear"] is not None or eq["roleGroup"] != "administration":
+            errors.append(f"an earlier job at the school is not current and its end stays unknown: {eq}")
+        bb = next((t for t in ten if "Basketball Coach" in t["role"] and not t["asPlayer"]), None)
+        if not bb or bb["roleGroup"] != "other" or bb["isCurrent"] or bb["endYear"] is not None:
+            errors.append(f"basketball coaching: roleGroup other, not current, not named by the title: {bb}")
+        oc = next((t for t in ten if t["orgId"] == "ncaa-2" and not t["asPlayer"]), None)
+        if not oc or oc["role"] != "Assistant football coach / offensive coordinator" or oc["roleGroup"] != "coordinator":
+            errors.append(f"';'-joined role cleaned and classified as resolve does: {oc}")
+        if any(k.startswith("_") for t in ten for k in t):
+            errors.append("resolve's private keys are not written")
+        # no coaching edge from an old open-ended coaching stint (it is not the AD's current job)
+        if any(e.get("addedBy") == M.TAG for e in load(data, "tree_edges")):
+            errors.append("no coaching edge for an AD's no-longer-held coaching stint")
+    return errors
+
+
+def test_concurrent_role_named_by_title():
+    errors = []
+    ex = ad_extract([
+        stint("Rowan", "Director of Athletics", 2016, sport="athletics administration"),
+        stint("Rowan", "head coach", 2010, sport="baseball"),
+        stint("Rowan", "Assistant Athletics Director", 2012, sport="athletics administration"),
+        stint("Rowan", "head coach", 2014, sport="softball"),
+    ], title="Director of Athletics/Head Baseball Coach")
+    with tempfile.TemporaryDirectory() as d:
+        data, ad_file, exd = fixture(Path(d), ex, ad_title="Director of Athletics/Head Baseball Coach")
+        M.merge(data, ad_file, exd)
+        errors += invariant_errors(data)
+        ten = [t for t in load(data, "tenures") if t.get("addedBy") == M.TAG]
+        cur = [t for t in ten if t["isCurrent"] and t["personId"] != "p-jo-park"]
+        if [t["role"] for t in cur] != ["Director of Athletics/Head Baseball Coach"]:
+            errors.append(f"the AD job is the one current stint: {[t['role'] for t in cur]}")
+        base = next(t for t in ten if t["sport"] == "baseball")
+        if base["endYear"] != M.CURRENT_SEASON or base["isCurrent"]:
+            errors.append(f"the baseball job the title names is a concurrent role to {M.CURRENT_SEASON}: {base}")
+        soft = next(t for t in ten if t["sport"] == "softball")
+        if soft["endYear"] is not None:
+            errors.append(f"softball is not named by the title: end unknown: {soft}")
+        asst = next(t for t in ten if t["role"] == "Assistant Athletics Director")
+        if asst["endYear"] is not None:
+            errors.append(f"'Assistant Athletics Director' is not named by 'Director of Athletics': {asst}")
+    return errors
+
+
+def test_linked_coach_keeps_one_current_stint():
+    errors = []
+    # the Rowan head coach is also listed as AD; the AD bio repeats the head coaching job, undated
+    ex = ad_extract([stint("Rowan", "Head Football Coach", None), stint("Rowan", "Director of Athletics", 2023, sport="athletics administration"),
+                     stint("Hobart", "Defensive Coordinator", 2015, 2018)],
+                    name="Chris Hale", url="https://r.edu/staff-directory/chris-hale/2", title="Director of Athletics/Head Football Coach")
+    with tempfile.TemporaryDirectory() as d:
+        data, ad_file, exd = fixture(Path(d), ex, ad_title="Director of Athletics/Head Football Coach", ad_name="Chris Hale",
+                                     ad_url="https://r.edu/staff-directory/chris-hale/2")
+        M.merge(data, ad_file, exd)
+        errors += invariant_errors(data)
+        mine = [t for t in load(data, "tenures") if t["personId"] == "p-chris-hale"]
+        if sum(t["roleGroup"] == "head_coach" and t["orgId"] == "ncaa-1" for t in mine) != 1:
+            errors.append(f"the AD bio's head coaching job is already on record: {[(t['role'], t['startYear']) for t in mine]}")
+        if not any(t["orgId"] == "ncaa-2" and t["roleGroup"] == "coordinator" and not t["isCurrent"] for t in mine):
+            errors.append("a job the coach's record lacks is added from the AD bio")
+    return errors
+
+
+def test_hired_by_gate_uses_check_title_test():
+    import check_dataset as CD
+    errors = []
+    for t in ("Director of Athletics", "Vice President and Director of Athletics", "Athletic Director/Head Baseball Coach"):
+        if not M.ad_titled(t):
+            errors.append(f"AD-titled: {t}")
+    for t in ("Associate Athletic Director", "VP for Athletics and Recreation", "Executive Director of Facilities"):
+        if M.ad_titled(t):
+            errors.append(f"not AD-titled for the gate: {t}")
+    if any(M.ad_titled(t) and not CD.AD_TITLE.search(t) for t in AD_TITLES + NOT_AD_TITLES):
+        errors.append("the gate never accepts a title the invariant rejects")
+    # an AD titled 'VP for Athletics' (is_ad_title, but not the check's test) since 2017, head coach since 2019
+    ex = ad_extract([stint("Rowan", "Athletic director", 2017, sport="athletics administration")], title="VP for Athletics")
+    with tempfile.TemporaryDirectory() as d:
+        data, ad_file, exd = fixture(Path(d), ex, ad_title="VP for Athletics")
+        M.merge(data, ad_file, exd)
+        edges = [e for e in load(data, "tree_edges") if e.get("context") == "administration" and e["menteeId"] == "p-chris-hale"
+                 and e["mentorId"] != "p-jo-park"]
+        if [e["kind"] for e in edges] != ["worked_alongside"]:
+            errors.append(f"no inferred hired_by without an AD title the check accepts: {edges}")
+    return errors
+
+
 TESTS = [test_stated_hires, test_stated_ad_start, test_ad_titles, test_football_admin_titles, test_bio_states_football_admin, test_parse_directory, test_payroll,
-         test_merge_linking, test_merge_edges_and_rerun, test_is_admin_role]
+         test_merge_linking, test_merge_edges_and_rerun, test_is_admin_role, test_history_normalised_like_coach_extracts,
+         test_concurrent_role_named_by_title, test_linked_coach_keeps_one_current_stint, test_hired_by_gate_uses_check_title_test]
 
 
 def test_all():

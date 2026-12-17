@@ -622,8 +622,8 @@ if __name__ == "__main__":
         print(f"bios: {sum(1 for b in idx if b['status'] == 200)}/{len(idx)} fetched; by role {dict(Counter(b['role'] for b in idx if b['status'] == 200))}")
         print_report(_load(OUT, []))
     elif cmd == "merge":
-        from ad_merge import merge
+        from ad_merge import merge_and_record
         d = Path(args[args.index("--data") + 1]) if "--data" in args else DATA
-        print(json.dumps(merge(d), indent=1))
+        print(json.dumps(merge_and_record(d), indent=1))
     else:
         print_report(_load(OUT, []))

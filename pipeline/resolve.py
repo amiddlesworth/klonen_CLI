@@ -68,7 +68,7 @@ Rules this file enforces (see pipeline/audits/audit1_pipeline_findings.json):
     the run of seasons is bounded (yearsExplicit stays false), and send uncovered seasons to
     data/season_candidate_stints.json (match_season_staffs). They never add a stint or an edge.
 
-Usage: python3 -I pipeline/resolve.py [extract_dir] [--out DIR]
+Usage: python3 -I pipeline/resolve.py [extract_dir (default pipeline/extracts)] [--out DIR]
 """
 import json
 import re
@@ -2333,6 +2333,93 @@ def placeholder_role(raw: str | None, g: str, u: str | None) -> tuple[str, str, 
     return "Coach", "other", None
 
 
+def stint_parts(s: dict, stats: Counter | None = None) -> list[dict]:
+    """One extracted stint as the stints resolve keeps: an unstated future start dropped
+    (drop_unstated_future_start), a player role ('Quarterback (player)') marked as playing, and a
+    ';'-joined role split into its dated parts (split_stint). Every extract (coach or athletic
+    director, ad_merge.py) goes through this."""
+    stats = stats if stats is not None else Counter()
+    s2 = drop_unstated_future_start(s)
+    if s2 is not s:
+        stats["future_start_year_not_in_evidence"] += 1
+        s = s2
+    if not s.get("as_player") and PLAYER_ROLE.match(s.get("role") or ""):
+        s = dict(s, as_player=True)
+    parts = split_stint(s)
+    for part in parts:
+        if part is not s and part.get("split_from"):
+            stats["stints_split_from_semicolon_roles"] += 1
+    return parts
+
+
+def tenure_row(s: dict, pid: str, oid: str, url: str | None, stats: Counter | None = None) -> dict:
+    """The tenure row for one stint part (stint_parts): the role cleaned (clean_role), the role group
+    from classify() for football, 'player' when playing, and 'other' for any other sport (kept, but never
+    a football role, edge or head coach). Keys starting with '_' are for resolve's later steps only."""
+    stats = stats if stats is not None else Counter()
+    as_player = bool(s.get("as_player"))
+    sport = normalize_sport(s.get("sport"))
+    role_raw = s.get("role_raw") or s.get("role") or ""
+    role = clean_role(s.get("role") or "") or ("Player" if as_player else "Coach")
+    if as_player:
+        g, u = "player", None
+    elif sport != "football":
+        g, u = "other", None  # kept, but never a football role, edge or head coach
+    else:
+        g, u = classify(role_raw, False)
+        if not clean_role(s.get("role") or ""):
+            role, g, u = placeholder_role(role_raw, g, u)
+    ye = years_explicit(s)
+    if bool(s.get("years_explicit")) and not ye:
+        stats["years_explicit_downgraded"] += 1
+    return {
+        "personId": pid, "orgId": oid, "role": role, "roleGroup": g, "unit": u, "sport": sport,
+        "startYear": s.get("start_year"), "endYear": s.get("end_year"), "isCurrent": False, "asPlayer": as_player,
+        "yearsExplicit": ye, "evidence": s.get("evidence"), "sourceUrl": url, "verified": False,
+        "_fromBio": True, "_splitFrom": s.get("split_from"), "_titleNote": current_title_note(s.get("role") or ""),
+        "sources": [{"type": "bio", "url": s.get("_src") or url}],
+    }
+
+
+def mark_held_per_evidence(rows: list[dict], current: dict | None) -> int:
+    """Open rows other than the current one whose evidence says they are still held ('(2014-present)')
+    run to the current season (a concurrent role). Returns the count."""
+    n = 0
+    for r in rows:
+        if r is not current and evidence_says_held(r):
+            r["endYear"] = CURRENT_SEASON  # '(2014-present)': the source says it is still held
+            n += 1
+    return n
+
+
+def title_names_row(r: dict, title: str) -> bool:
+    """The current title names this (other) role, its sport included: most of the role's words are in the title."""
+    sport = _title_tokens(r["sport"]) if r["sport"] != "football" else set()
+    return _title_overlap(f"{r['role']} {' '.join(sorted(sport))}", title or "") >= 0.6 and sport <= _title_tokens(title or "")
+
+
+def concurrent_or_ended(rows: list[dict], current: dict, title: str, names=title_names_row) -> Counter:
+    """The open rows at the current stint's org, other than the current stint, after it has been chosen
+    (the rule in choose_current): a dated role the current title still names, its sport included ('Director of
+    Athletics / Head Baseball Coach' names 'Head coach', baseball; 'Head Women's Basketball Coach' does not name
+    men's basketball) is a concurrent role and runs to the current season;
+    any other is no longer held and keeps the end year the source gives (None: unknown, never invented).
+    Only the current stint is isCurrent. `names(row, title)` is the "title names it" test (title_names_row)."""
+    done: Counter = Counter()
+    for r in rows:
+        if r is current:
+            continue
+        r["isCurrent"] = False
+        if r["orgId"] != current["orgId"] or r["asPlayer"] or r["endYear"] not in (None, CURRENT_SEASON):
+            continue
+        if r["startYear"] is not None and names(r, title):
+            r["endYear"] = CURRENT_SEASON
+            done["concurrent_role_named_by_title"] += 1
+        elif r["endYear"] is None:
+            done["open_role_no_longer_held"] += 1
+    return done
+
+
 def resolve_interim_head_coaches(people: list[dict], tenures: list[dict]) -> list[dict]:
     """When a staff page lists a head coach and an interim head coach, the head coach (the permanent
     title) is the program's current head coach. The interim coach's current stint keeps the job the
@@ -2483,16 +2570,7 @@ def main(extract_dir: Path, out_dir: Path | None = None, salary_file: Path | Non
         for s in c.get("stints", []):
             if not s.get("org"):
                 continue
-            s2 = drop_unstated_future_start(s)
-            if s2 is not s:
-                stats_extra["future_start_year_not_in_evidence"] += 1
-                s = s2
-            if not s.get("as_player") and PLAYER_ROLE.match(s.get("role") or ""):
-                s = dict(s, as_player=True)
-            for part in split_stint(s):
-                if part is not s and part.get("split_from"):
-                    stats_extra["stints_split_from_semicolon_roles"] += 1
-                stints.append(part)
+            stints += stint_parts(s, stats_extra)
         people_src.append(c)
         for s in stints:
             raw, level = s["org"], s.get("level")
@@ -2580,38 +2658,11 @@ def main(extract_dir: Path, out_dir: Path | None = None, salary_file: Path | Non
         url = c.get("bio_url")
         slug = slugs[pi]
         pid = "p-" + slug
-        rows = []
-        for s, info in stints_by_person[pi]:
-            oid = info["oid"]
-            as_player = bool(s.get("as_player"))
-            sport = normalize_sport(s.get("sport"))
-            role_raw = s.get("role_raw") or s.get("role") or ""
-            role = clean_role(s.get("role") or "") or ("Player" if as_player else "Coach")
-            if as_player:
-                g, u = "player", None
-            elif sport != "football":
-                g, u = "other", None  # kept, but never a football role, edge or head coach
-            else:
-                g, u = classify(role_raw, False)
-                if not clean_role(s.get("role") or ""):
-                    role, g, u = placeholder_role(role_raw, g, u)
-            ye = years_explicit(s)
-            if bool(s.get("years_explicit")) and not ye:
-                stats_extra["years_explicit_downgraded"] += 1
-            rows.append({
-                "personId": pid, "orgId": oid, "role": role, "roleGroup": g, "unit": u, "sport": sport,
-                "startYear": s.get("start_year"), "endYear": s.get("end_year"), "isCurrent": False, "asPlayer": as_player,
-                "yearsExplicit": ye, "evidence": s.get("evidence"), "sourceUrl": url, "verified": False,
-                "_fromBio": True, "_splitFrom": s.get("split_from"), "_titleNote": current_title_note(s.get("role") or ""),
-                "sources": [{"type": "bio", "url": s.get("_src") or url}],
-            })
+        rows = [tenure_row(s, pid, info["oid"], url, stats_extra) for s, info in stints_by_person[pi]]
         stats_extra["borrowed_evidence_dropped"] += drop_borrowed_evidence(rows)
         stats_extra.update(merge_duplicate_rows(rows))
         current, staff_only = choose_current(rows, prog["id"], title, pid, url)
-        for r in rows:
-            if r is not current and evidence_says_held(r):
-                r["endYear"] = CURRENT_SEASON  # '(2014-present)': the source says it is still held
-                stats_extra["open_rows_held_per_evidence"] += 1
+        stats_extra["open_rows_held_per_evidence"] += mark_held_per_evidence(rows, current)
         staff_src = {"type": "staff_page", "url": staff_page_url.get(prog["id"]) or url, "year": CURRENT_SEASON}
         if staff_only:
             stats_extra["current_from_staff_page_only"] += 1
@@ -2837,4 +2888,6 @@ if __name__ == "__main__":
         i = args.index("--out")
         out = Path(args[i + 1])
         del args[i:i + 2]
-    main(Path(args[0]) if args else WORK / "extract", out)
+    # the tracked extracts (pipeline/extracts: the merged long-bio re-extractions included) are the input;
+    # work/extract is the extraction workflow's scratch output and is stale once merge_reextract.py has run
+    main(Path(args[0]) if args else (ROOT / "extracts" if (ROOT / "extracts").is_dir() else WORK / "extract"), out)
