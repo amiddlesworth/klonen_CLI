@@ -40,11 +40,14 @@ Etiquette: one request at a time, at least REQUEST_GAP seconds apart over all ho
 SPARQL on query.wikidata.org, the Action API on commons.wikimedia.org (maxlag=5, 50 titles
 per request), files from upload.wikimedia.org (thumbnails or the SVG original). 429/503 and
 maxlag answers are retried after Retry-After (with backoff). Every response is cached in
-pipeline/work/cache/wikimedia. A refusal by the network proxy stops the run.
+pipeline/work/cache/wikimedia. A refusal by the network proxy, or a Wikimedia answer that our requests
+do not comply with its robot policy (https://w.wiki/4wJS, which asks for contact details in the
+User-Agent), stops the run; it is not worked around.
 
 Usage:
   python3 -I pipeline/logos_commons.py match          # SPARQL + matching -> work/commons_match.json
-  python3 -I pipeline/logos_commons.py build          # licences, files, data/logos.json
+  python3 -I pipeline/logos_commons.py build [--budget SECONDS] [--cache-only]   # licences, files, data/logos.json
+                                                     # (resumable: every response is cached)
   python3 -I pipeline/logos_commons.py report         # coverage / licence / ambiguous summary
   python3 -I pipeline/logos_commons.py sheet OUT.html [--sample N] [--seed S]
 """
@@ -84,7 +87,7 @@ COMMONS_API = "https://commons.wikimedia.org/w/api.php"
 UPLOAD = "upload.wikimedia.org"
 REQUEST_GAP = 1.1
 MAX_SVG_ORIGINAL = 400_000
-THUMB_WIDTH = 256
+THUMB_WIDTH = 250
 
 COLLEGE_LEVELS = ("NCAA D-I FBS", "NCAA D-I FCS", "NCAA D-II", "NCAA D-III", "NAIA", "NJCAA/JUCO", "NCAA D-I")
 LEVEL_ORDER = {lv: i for i, lv in enumerate(COLLEGE_LEVELS)}
@@ -95,6 +98,14 @@ TRADEMARK_NOTE = ("School logos are trademarks of their schools. A free copyrigh
 
 class ProxyBlocked(RuntimeError):
     pass
+
+
+class PolicyRefused(RuntimeError):
+    """Wikimedia answered that our requests do not comply with its robot policy: stop, don't work around it."""
+
+
+# --cache-only: answer from pipeline/work/cache/wikimedia only, no network request
+CACHE_ONLY = False
 
 
 # --------------------------------------------------------------------------- polite client
@@ -118,6 +129,8 @@ def http_get(url: str, params: dict | None = None, *, binary: bool = False, atte
         m = json.loads(meta_p.read_text())
         return m["status"], body_p.read_bytes() if body_p.exists() else b"", m
     host = urlparse(url).netloc
+    if CACHE_ONLY:
+        return 0, b"", {"type": "", "final_url": url, "url": url, "not_fetched": True}
     backoff = 5.0
     for attempt in range(attempts):
         wait = REQUEST_GAP - (time.time() - _last)
@@ -140,6 +153,9 @@ def http_get(url: str, params: dict | None = None, *, binary: bool = False, atte
         retry_after = r.headers.get("Retry-After")
         lag = r.headers.get("X-Database-Lag")
         is_maxlag = r.status_code == 200 and b'"code":"maxlag"' in r.content[:400]
+        if r.status_code == 429 and b"robot policy" in r.content:
+            m = re.search(rb"Your request does not comply[^<(]*", r.content)
+            raise PolicyRefused(f"{host}: HTTP 429: {(m.group(0) if m else r.content[:200]).decode(errors='replace').strip()}")
         if r.status_code in (429, 503) or is_maxlag:
             try:
                 ra = float(retry_after) if retry_after else backoff
@@ -534,7 +550,7 @@ def commons_info(titles: list[str]) -> dict[str, dict]:
     for i in range(0, len(titles), 50):
         chunk = titles[i:i + 50]
         params = {"action": "query", "format": "json", "formatversion": "2", "maxlag": "5",
-                  "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata", "iiurlwidth": str(THUMB_WIDTH),
+                  "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata", "iiurlwidth": "256",  # (thumburl is not used: see upload_urls)
                   "iiextmetadatafilter": "License|LicenseShortName|LicenseUrl|Artist|Credit|UsageTerms|"
                                          "AttributionRequired|NonFree|Categories|Restrictions|ImageDescription|DateTimeOriginal",
                   "titles": "|".join(chunk), "redirects": "1"}
@@ -581,25 +597,40 @@ def file_names_school(title: str, info: dict, org: dict, item: dict) -> bool:
     return bool(hay & want)
 
 
-def upload_url(info: dict) -> str | None:
-    """The file to fetch from upload.wikimedia.org: the SVG original when small, else the thumbnail."""
+def thumb_path(orig_path: str, width: int) -> str | None:
+    """/wikipedia/commons/a/ab/Name.svg -> /wikipedia/commons/thumb/a/ab/Name.svg/250px-Name.svg.png"""
+    m = re.match(r"^/wikipedia/commons/([0-9a-f])/([0-9a-f]{2})/([^/]+)$", orig_path)
+    if not m:
+        return None
+    name = m.group(3)
+    suffix = ".png" if name.lower().endswith(".svg") else ""
+    return f"/wikipedia/commons/thumb/{m.group(1)}/{m.group(2)}/{name}/{width}px-{name}{suffix}"
+
+
+def upload_urls(info: dict) -> list[str]:
+    """Files to try on upload.wikimedia.org, in order: the SVG original when small; else a thumbnail at
+    the standard 250 px width (the size Wikipedia pages already use, so it is usually cached and costs
+    the servers nothing); the original only when it is itself small."""
     mime = info.get("mime") or ""
-    url = info.get("url") or ""
+    p = urlparse(info.get("url") or "")
+    if p.netloc != UPLOAD or not p.path:
+        return []
+    orig = f"https://{UPLOAD}{p.path}"
+    out: list[str] = []
     if mime == "image/svg+xml" and (info.get("size") or 0) <= MAX_SVG_ORIGINAL:
-        u = url
-    elif info.get("thumburl") and (info.get("width") or 0) > THUMB_WIDTH:
-        u = info["thumburl"]
-    else:
-        u = url
-    if not u:
-        return None
-    p = urlparse(u)
-    path = p.path
-    host = p.netloc
-    if host not in (UPLOAD, "thumb.wikimedia.org"):
-        return None
-    # thumbnails are requested from upload.wikimedia.org (same path); no tracking query
-    return f"https://{UPLOAD}{path}"
+        out.append(orig)
+    width = info.get("width") or 0
+    tp = thumb_path(p.path, THUMB_WIDTH)
+    if tp and width > THUMB_WIDTH:
+        out.append(f"https://{UPLOAD}{tp}")
+    if mime != "image/svg+xml" and (width <= THUMB_WIDTH or (info.get("size") or 0) <= 300_000) and orig not in out:
+        out.append(orig)
+    return out
+
+
+def upload_url(info: dict) -> str | None:
+    u = upload_urls(info)
+    return u[0] if u else None
 
 
 def process(body: bytes, mime: str) -> tuple[str, bytes, str, dict] | None:
@@ -617,7 +648,7 @@ def now() -> str:
     return dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
 
 
-def cmd_build() -> None:
+def cmd_build(budget: float | None = None) -> None:
     if not MATCH.exists():
         cmd_match()
     m = json.loads(MATCH.read_text())
@@ -633,9 +664,16 @@ def cmd_build() -> None:
     titles = sorted({t for r in todo for c in r["chain"] for t in c["logos"]})
     print(f"{len(todo)} orgs to fill, {len(titles)} candidate files", flush=True)
     meta = commons_info(titles)
-    log: dict = {}
-    for r in todo:
+    log: dict = json.loads(BUILD_LOG.read_text()) if BUILD_LOG.exists() else {}
+    started = time.time()
+    for n, r in enumerate(todo):
         oid = r["org_id"]
+        if n and n % 10 == 0:
+            save_manifest(manifest, log)
+            print(f"  {n}/{len(todo)} orgs, {sum(1 for v in log.values() if v['result'] == 'ok')} logos", flush=True)
+        if budget and time.time() - started > budget:
+            print(f"  time budget reached after {n} orgs; run build again to continue (downloads are cached)", flush=True)
+            break
         org = orgs[oid]
         tried = []
         chosen = None
@@ -662,16 +700,19 @@ def cmd_build() -> None:
                 if not fam:
                     tried.append([c["kind"], t, "licence: " + lic_reason])
                     continue
-                url = upload_url(info)
-                if not url:
+                urls = upload_urls(info)
+                if not urls:
                     tried.append([c["kind"], t, "no upload url"])
                     continue
-                status, body, hdr = http_get(url, binary=True)
+                status, body, hdr, url = 0, b"", {}, urls[0]
+                for url in urls:
+                    status, body, hdr = http_get(url, binary=True)
+                    if status == 200:
+                        break
                 if status != 200:
-                    tried.append([c["kind"], t, f"download {status}"])
+                    tried.append([c["kind"], t, "download not fetched (cache-only run)" if status == 0 else f"download {status}"])
                     continue
-                mime = info.get("mime") if url == f"https://{UPLOAD}{urlparse(info.get('url') or '').path}" else \
-                    (hdr.get("type") or "").split(";")[0]
+                mime = (hdr.get("type") or "").split(";")[0] or (info.get("mime") if "/thumb/" not in url else "image/png")
                 res = process(body, mime or "")
                 if not res:
                     tried.append([c["kind"], t, "image check failed (too wide/small, photo, bad svg)"])
@@ -719,6 +760,11 @@ def cmd_build() -> None:
             manifest.pop(oid)
             for ext_ in ("svg", "webp"):
                 (OUT_DIR / f"{oid}.{ext_}").unlink(missing_ok=True)
+    save_manifest(manifest, log)
+    cmd_report()
+
+
+def save_manifest(manifest: dict, log: dict) -> None:
     for r in manifest.values():
         r.setdefault("source", "school_site")  # rows from pipeline/logos.py
     rows = sorted(manifest.values(), key=lambda x: x["org_id"])
@@ -728,7 +774,6 @@ def cmd_build() -> None:
     for p in OUT_DIR.iterdir():
         if p.name not in keep:
             p.unlink()
-    cmd_report()
 
 
 # --------------------------------------------------------------------------- report / sheet
@@ -772,6 +817,35 @@ def cmd_report() -> None:
         bl = json.loads(BUILD_LOG.read_text())
         reasons = Counter(t[2].split(":")[0] for v in bl.values() if v["result"] != "ok" for t in v["tried"])
         print("rejections (files):", reasons)
+    write_status()
+
+
+STATUS = DATA / "logos_commons_status.json"
+
+
+def write_status() -> None:
+    """data/logos_commons_status.json: per org, what matching and the build found (for review and resuming):
+    matched items, ambiguous and name-only candidates (never used), unmatched orgs, and for each matched
+    org the file tried and why it was or was not used."""
+    if not MATCH.exists():
+        return
+    mm = json.loads(MATCH.read_text())["matches"]
+    bl = json.loads(BUILD_LOG.read_text()) if BUILD_LOG.exists() else {}
+    out = []
+    for oid, r in mm.items():
+        row = {"org_id": oid, "name": r["name"], "level": r["level"], "in_registry": r["in_registry"], "result": r["result"]}
+        for k in ("program", "football", "institution"):
+            x = r[k]
+            if x["status"] == "matched":
+                row[k] = {"qid": x["qid"], "label": x["label"], "evidence": x["evidence"]}
+            elif x["status"] == "ambiguous":
+                row[k] = {"ambiguous": x["candidates"]}
+            elif x.get("name_only"):
+                row[k] = {"name_only_not_used": x["name_only"]}
+        if oid in bl:
+            row["build"] = {"result": bl[oid]["result"], "tried": bl[oid]["tried"]}
+        out.append(row)
+    STATUS.write_text(json.dumps({"generated_at": now(), "orgs": out}, indent=1, ensure_ascii=False) + "\n")
 
 
 def cmd_sheet(out: str, sample: int | None, seed: int, only_source: str = "wikimedia_commons") -> None:
@@ -812,11 +886,13 @@ def cmd_sheet(out: str, sample: int | None, seed: int, only_source: str = "wikim
 
 def main(argv: list[str]) -> int:
     cmd = argv[1] if len(argv) > 1 else "report"
+    global CACHE_ONLY
+    CACHE_ONLY = "--cache-only" in argv
     try:
         if cmd == "match":
             cmd_match()
         elif cmd == "build":
-            cmd_build()
+            cmd_build(float(argv[argv.index("--budget") + 1]) if "--budget" in argv else None)
         elif cmd == "report":
             cmd_report()
         elif cmd == "sheet":
@@ -826,7 +902,7 @@ def main(argv: list[str]) -> int:
         else:
             print(__doc__)
             return 2
-    except ProxyBlocked as e:
+    except (ProxyBlocked, PolicyRefused) as e:
         print(f"STOPPED: {e}", file=sys.stderr)
         return 3
     return 0

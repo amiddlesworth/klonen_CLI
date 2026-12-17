@@ -151,18 +151,18 @@ def test_file_name_rules():
     assert C.file_names_school("File:Mark.svg", {"extmetadata": ext(Categories="Rowan Profs|Logos")}, ROWAN, {"label": "x"})
 
 
-def test_upload_url():
+def test_upload_urls():
     svg = {"mime": "image/svg+xml", "size": 5000, "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/X.svg?utm_source=x",
            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/X.svg/330px-X.svg.png", "width": 800}
-    assert C.upload_url(svg) == "https://upload.wikimedia.org/wikipedia/commons/a/ab/X.svg"
+    assert C.upload_urls(svg) == ["https://upload.wikimedia.org/wikipedia/commons/a/ab/X.svg",
+                                  "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/X.svg/250px-X.svg.png"]
     big_svg = dict(svg, size=2_000_000)
-    assert C.upload_url(big_svg) == "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/X.svg/330px-X.svg.png"
-    png = {"mime": "image/png", "size": 90000, "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Y.png",
-           "thumburl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Y.png/330px-Y.png", "width": 2000}
-    assert C.upload_url(png).endswith("/330px-Y.png")
-    small = dict(png, width=200)
-    assert C.upload_url(small) == "https://upload.wikimedia.org/wikipedia/commons/c/cd/Y.png"
-    assert C.upload_url(dict(png, url="https://evil.example/Y.png", width=10)) is None
+    assert C.upload_urls(big_svg) == ["https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/X.svg/250px-X.svg.png"]
+    png = {"mime": "image/png", "size": 900000, "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Y.png", "width": 2000}
+    assert C.upload_urls(png) == ["https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Y.png/250px-Y.png"]
+    small = dict(png, width=200, size=20000)
+    assert C.upload_urls(small) == ["https://upload.wikimedia.org/wikipedia/commons/c/cd/Y.png"]
+    assert C.upload_urls(dict(png, url="https://evil.example/Y.png")) == []
 
 
 class FakeResp:
@@ -209,6 +209,22 @@ def test_proxy_refusal_stops():
                 assert "upload.wikimedia.org" in str(e)
         finally:
             C.requests.get, C.WM_CACHE = orig_get, orig_cache
+
+
+def test_robot_policy_refusal_stops():
+    orig_get, orig_cache, orig_gap = C.requests.get, C.WM_CACHE, C.REQUEST_GAP
+    with tempfile.TemporaryDirectory() as d:
+        try:
+            C.WM_CACHE, C.REQUEST_GAP = Path(d), 0
+            body = b"<p>Error: 429, Your request does not comply with our robot policy, https://w.wiki/4wJS. Please contact</p>"
+            C.requests.get = lambda *a, **k: FakeResp(429, body, {"Retry-After": "10"})
+            try:
+                C.http_get("https://upload.wikimedia.org/x.png")
+                assert False, "should stop"
+            except C.PolicyRefused as e:
+                assert "upload.wikimedia.org" in str(e) and "robot policy" in str(e)
+        finally:
+            C.requests.get, C.WM_CACHE, C.REQUEST_GAP = orig_get, orig_cache, orig_gap
 
 
 if __name__ == "__main__":
