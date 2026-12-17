@@ -8,11 +8,14 @@ import { Pagination } from "@/components/ui/Pagination";
 import { JobCard } from "@/components/jobs/JobCard";
 import { JobDetailBody } from "@/components/jobs/JobDetailBody";
 import { JobFilters } from "@/components/jobs/JobFilters";
+import { parseRecQuery } from "@/components/jobs/recommended/params";
+import { RecommendedOpenings } from "@/components/jobs/recommended/RecommendedOpenings";
 import { hasFilters, jobsHref, parseJobsQuery, roleGroupLabel } from "@/components/jobs/labels";
 import { proofFor } from "@/components/jobs/ProgramPeople";
 import { isJobOwner, viewerContext } from "@/components/jobs/viewer";
 import { BRAND } from "@/lib/brand";
 import { getJobDetail, getJobFacets, getListingPipelineId, getNetworkProofs, getProgramNetwork, searchJobs, type JobsFilter } from "@/lib/queries/jobsx";
+import { getRecommendedOpenings } from "@/lib/queries/recommend";
 import { getSession } from "@/lib/session";
 
 type PageProps = { searchParams: Promise<Record<string, string | string[] | undefined>> };
@@ -36,7 +39,9 @@ function plural(n: number, one: string, many: string) {
  * shows a job the list doesn't contain. Below lg it is the list only and each job opens its page.
  */
 export default async function JobsPage({ searchParams }: PageProps) {
-  const query = parseJobsQuery(await searchParams);
+  const sp = await searchParams;
+  const query = parseJobsQuery(sp);
+  const recQuery = parseRecQuery(sp);
   const filter: JobsFilter = { roles: query.roles, states: query.states, conferences: query.conferences, q: query.q };
   const [result, facets, session] = await Promise.all([searchJobs(filter, query.page), getJobFacets(filter, roleGroupLabel), getSession().catch(() => null)]);
 
@@ -46,10 +51,12 @@ export default async function JobsPage({ searchParams }: PageProps) {
   const { viewerPersonId, viewerOrgId } = viewerContext(session);
   const selectedOwner = !!selected && isJobOwner(session, selected);
   // Network proof for the coach viewer: one query for this page's programs (rows and the pane).
-  const [network, proofs, pipelineListId] = await Promise.all([
+  // Recommended openings: the signed-in coach's own, never anyone else's (a recommendation implies looking).
+  const [network, proofs, pipelineListId, recs] = await Promise.all([
     selected ? getProgramNetwork(selected.org.id, { viewerPersonId }) : Promise.resolve(null),
     viewerPersonId ? getNetworkProofs(viewerPersonId, result.jobs.map((j) => j.org.id)) : Promise.resolve(null),
     selected && selectedOwner && session ? getListingPipelineId(session.user.id, selected) : Promise.resolve(null),
+    viewerPersonId ? getRecommendedOpenings(viewerPersonId).catch(() => null) : Promise.resolve(null),
   ]);
   const proofOf = (org: { id: string; shortName: string }) => proofFor(proofs?.get(org.id) ?? null, org.shortName, { ownProgram: !!viewerPersonId && viewerOrgId === org.id });
 
@@ -90,6 +97,8 @@ export default async function JobsPage({ searchParams }: PageProps) {
         {/* With no results, the empty state below carries the one "Clear filters" (§8.0). */}
         <JobFilters query={query} facets={facets} showClear={result.total > 0} />
       </Card>
+
+      {recs && <RecommendedOpenings recs={recs} query={recQuery} base={jobsHref(query)} subject={{ kind: "you" }} allJobsHref="#jobs-results-title" />}
 
       {result.total === 0 ? (
         <Card padding="main" aria-label="Job results">

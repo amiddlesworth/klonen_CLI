@@ -25,6 +25,8 @@ const ROUTES = [
   { name: 'landing', path: '/', roles: ['out'] },
   { name: 'feed', path: '/feed', roles: ['coach', 'employer'] },
   { name: 'profile', path: '/in/pat-ruley' },
+  { name: 'demo-openings', path: '/demo/openings' },
+  { name: 'jobs-recs-all', path: '/jobs?recs=all&fit=up', roles: ['coach'] },
   { name: 'profile-demo', path: '/in/justin-leatherman' },
   { name: 'profile-big', path: '/in/allen-gaudet' },
   { name: 'tree', path: '/in/allen-gaudet/tree' },

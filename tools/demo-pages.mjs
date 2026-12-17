@@ -20,6 +20,8 @@ const core = [
   { path: '/feed', as: 'coach' }, { path: '/feed?filter=jobs', as: 'coach' }, { path: '/feed?filter=moves', as: 'coach' },
   { path: '/jobs' }, ...[1,2,3,4,5,6,7,8,9].map((i) => ({ path: `/jobs/${i}` })),
   { path: '/about' }, { path: '/claim/pat-ruley' },
+  // Recommended openings: the labelled preview for the example profile, and the coach demo's own section.
+  { path: '/demo/openings' }, { path: '/jobs', as: 'coach', file: 'coach--jobs.html' },
   // Coach demo session views (viewing as the demo coach account).
   { path: '/programs/rowan', as: 'coach', file: 'coach--programs--rowan.html' },
   { path: '/in/pat-ruley', as: 'coach', file: 'coach--in--pat-ruley.html' },

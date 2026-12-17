@@ -358,7 +358,9 @@ export function scoreOpening(coach: CoachProfile, job: JobInput, ctx: ScoreConte
   const stretch = climb >= 4 ? 0.65 : climb === 3 ? 0.8 : 1;
   const score = Math.round(100 * stretch * (Object.keys(WEIGHTS) as ReasonKind[]).reduce((s, k) => s + WEIGHTS[k] * parts[k], 0));
   const reasons = [fit.reason, level.reason, title.reason, ...pay.reasons, net.reason].filter((r): r is Reason => !!r);
-  const shown = fit.score >= SHOW_MIN.fit && score >= SHOW_MIN.score;
+  // Three rungs down (a head coach to a position coach), or two without a level step up, is not a recommendation.
+  const tooFarDown = title.step !== null && (title.step <= -3 || (title.step <= -2 && (level.step ?? 0) <= 0));
+  const shown = fit.score >= SHOW_MIN.fit && score >= SHOW_MIN.score && !tooFarDown;
   return {
     jobId: job.id,
     score,

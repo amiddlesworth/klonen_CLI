@@ -234,6 +234,9 @@ describe("title ladder", () => {
     expect(oc.shown).toBe(false);
     expect(head.score).toBeGreaterThan(dc.score);
     expect(head.reasons[0].text).toBe("Head coach opening · your current role");
+    // A head coach is not sent position coach or quality control jobs, however well the side matches.
+    expect(scoreOpening(hc, job(4, "Linebackers Coach", FBS))!.shown).toBe(false);
+    expect(scoreOpening(hc, job(5, "Defensive Quality Control", FBS))!.shown).toBe(false);
   });
 });
 

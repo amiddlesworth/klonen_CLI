@@ -14,6 +14,7 @@ import { MeMenuStats, MiniProfile, Shortcuts, shortcutsFor } from "@/components/
 import { MOVE_HIDE_KIND, MoveCard } from "@/components/feed/MoveCard";
 import { PeopleYouMayKnow } from "@/components/feed/PeopleYouMayKnow";
 import { TransactionsDigest } from "@/components/feed/TransactionsDigest";
+import { FeedRecommended } from "@/components/jobs/recommended/FeedRecommended";
 import { ThreeColumnLayout } from "@/components/shell/Layouts";
 import { MeMenuSummary } from "@/components/shell/MeMenuSummary";
 import { getViewer } from "@/components/shell/viewer";
@@ -40,6 +41,7 @@ import {
   type MoveFilterKind,
 } from "@/lib/queries/feedx";
 import { getScopeMenu } from "@/lib/queries/feedScope";
+import { getRecommendedOpenings } from "@/lib/queries/recommend";
 import { getSession, type Session } from "@/lib/session";
 
 type SearchParams = Promise<Record<string, string | string[] | undefined>>;
@@ -119,7 +121,9 @@ type FeedViewProps = { session: NonNullable<Session>; filter: FeedFilter; page: 
 /** The feed with its rails: everything here loads behind the skeleton. */
 async function FeedView({ session, filter, page, kind, scope }: FeedViewProps) {
   const viewer = await getFeedViewer(session);
-  const [feed, shellViewer, tracker, pymk, stats, followed, openJobs, scopeMenu] = await Promise.all([
+  // Recommended openings: the signed-in coach's own, on the first page of Home and Jobs only.
+  const recPersonId = session.user.kind === "coach" && session.person && page === 1 && (filter === "all" || filter === "jobs") ? session.person.id : null;
+  const [feed, shellViewer, tracker, pymk, stats, followed, openJobs, scopeMenu, recs] = await Promise.all([
     getFeedPage(viewer, filter, page, kind, scope),
     getViewer(session),
     getCarouselTracker(viewer, scope),
@@ -128,6 +132,7 @@ async function FeedView({ session, filter, page, kind, scope }: FeedViewProps) {
     getFollowedPrograms(session.user.id),
     getFeedJobs(viewer),
     getScopeMenu(scope, { level: viewer.org?.level ?? null, conferenceAbbr: viewer.org?.conferenceAbbr ?? null }, filter, kind),
+    recPersonId ? getRecommendedOpenings(recPersonId).catch(() => null) : Promise.resolve(null),
   ]);
 
   const status = shellViewer.availability ? availabilityStatus(shellViewer.availability.open, shellViewer.availability.audience, shellViewer.orgShortName) : null;
@@ -200,6 +205,7 @@ async function FeedView({ session, filter, page, kind, scope }: FeedViewProps) {
       {page > 1 && <FeedPageNote page={page} totalPages={feed.totalPages} topHref={feedHref(filter, 1, kind, scope)} />}
       {page === 1 && filter === "all" && !empty && <PhoneTrackerSummary tracker={tracker} scope={scope} />}
       {trackerView && <CarouselTracker tracker={tracker} scope={scope} idPrefix="top-" className="md:hidden" />}
+      {recs && <FeedRecommended recs={recs} />}
 
       {empty ? (
         <Card padding="main">

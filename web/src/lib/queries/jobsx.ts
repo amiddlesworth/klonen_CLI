@@ -205,6 +205,23 @@ export async function searchJobs(f: JobsFilter, page = 1): Promise<{ jobs: JobLi
   return { jobs: rows, total, demos: totals?.demos ?? 0, page: p, totalPages };
 }
 
+/** An open job with its official posting link: what recommended openings score (lib/queries/recommend.ts). */
+export type OpenJob = JobListItem & { sourceUrl: string | null };
+
+/**
+ * Every open job this browser may see, in the list order, with the posting link. Recommended openings
+ * score all of them; the cap only bounds the work if postings grow far past today's handful.
+ */
+export async function getOpenJobs(cap = 500): Promise<OpenJob[]> {
+  return db
+    .select({ ...listCols, sourceUrl: jobs.sourceUrl })
+    .from(jobs)
+    .innerJoin(organizations, eq(organizations.id, jobs.orgId))
+    .where(and(jobOpenNow, await visibleJobs()))
+    .orderBy(...listOrder)
+    .limit(cap);
+}
+
 export type FacetOption = { value: string; label: string; count: number };
 export type JobFacets = { roles: FacetOption[]; states: FacetOption[]; conferences: FacetOption[] };
 
