@@ -133,9 +133,10 @@ Fixes from the audit have shipped, along with the long-bio re-extraction.
 
 - **Who hires:** a head coach job shows its **hiring manager**, the athletic director; an assistant job shows the head coach, with the AD under "Also involved". Each has a profile and your way in. Example: Southeastern Louisiana's head coach job (/jobs/9) names Jay Artigues, Director of Athletics.
 - **Coverage:** ADs at 458 of 883 programs (D-II 142/161, D-III 164/244, NAIA 56/96, FCS 55/128, FBS 31/138, JUCO 10/116), from each school's own staff directory. The NCAA, NAIA, NJCAA and CCCAA directories block automated access, so they were skipped, and so were sites that had already blocked us. Football sport administrators: 38 programs.
-- **Connections:** 6,915 AD and coach overlaps at the same school, plus 72 "AD when hired" links. 71 of those are inferred from dates in the AD's own bio, and one is quoted (Norfolk State hiring Michael Vick). Recommended openings now rank a link to the hiring manager above other links.
+- **Connections:** 9,638 AD and coach overlaps at the same school, plus 221 "AD when hired" links. 220 of those are inferred from dates (the AD's start year from the AD's own bio, before the head coach's first season), and one is quoted (Norfolk State hiring Michael Vick). Recommended openings now rank a link to the hiring manager above other links.
+- **AD careers:** extracted from 476 AD bios at 455 programs: 3,100 stints (1,731 administration jobs, 783 roles in other sports, 412 playing stints, 174 football coaching or staff jobs). 375 ADs have a dated start in the current job. 57 ADs coached football, and their coaching years add 213 coaching-tree links. Other sports' coaching shows on profiles under its sport and never counts as football.
 - **Rowan:** Shawn Tucker, Director of Athletics since spring 2025 (the bio says so). Rowan's program page shows Tucker, and Tucker's profile lists the Rowan staff. Pat Ruley started in 2024, before Tucker, so the link is "worked alongside", not "AD when hired".
-- **Your call:** AD career histories are bundled but not extracted (455 programs). The run command is in docs/STATUS.md. Employer accounts are described as belonging to the AD's office; no real person is marked claimed.
+- Employer accounts are described as belonging to the AD's office; no real person is marked claimed.
 
 ## How to run things
 
