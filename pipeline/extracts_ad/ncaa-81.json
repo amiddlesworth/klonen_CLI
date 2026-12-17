@@ -1,0 +1,124 @@
+[
+ {
+  "name": "Bill Smith",
+  "program_id": "ncaa-81",
+  "current_title": "Vice President Athletics & Recreation",
+  "bio_url": "https://bryantbulldogs.com/staff-directory/bill-smith/419",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Colgate University",
+  "stints": [
+   {
+    "org": "Colgate University",
+    "level": "NCAA D-I FCS",
+    "role": "player",
+    "sport": "football",
+    "start_year": 1985,
+    "end_year": 1988,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Participated in football and lacrosse at Colgate from 1985 to 1989"
+   },
+   {
+    "org": "Colgate University",
+    "level": "NCAA D-I FCS",
+    "role": "player",
+    "sport": "lacrosse",
+    "start_year": 1985,
+    "end_year": 1989,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Participated in football and lacrosse at Colgate from 1985 to 1989"
+   },
+   {
+    "org": "Wagner College",
+    "level": "unknown",
+    "role": "Assistant Football Coach",
+    "sport": "football",
+    "start_year": 1990,
+    "end_year": 1992,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Football Coach at Wagner College, 1990-92"
+   },
+   {
+    "org": "Wagner College",
+    "level": "unknown",
+    "role": "Student-Athlete Advisor / Compliance Coordinator",
+    "sport": "athletics administration",
+    "start_year": 1995,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Student-Athlete Advisor / Compliance Coordinator at Wagner College, 1995-97"
+   },
+   {
+    "org": "Patriot League",
+    "level": "other",
+    "role": "Executive Director of Compliance and Championships",
+    "sport": "athletics administration",
+    "start_year": 1997,
+    "end_year": 1998,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Executive Director of Compliance and Championships at Patriot League, 1997-98"
+   },
+   {
+    "org": "Iowa State University",
+    "level": "NCAA D-I FBS",
+    "role": "Compliance Director",
+    "sport": "athletics administration",
+    "start_year": 1998,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Compliance Director at Iowa State, 1998-2002"
+   },
+   {
+    "org": "Iowa State University",
+    "level": "NCAA D-I FBS",
+    "role": "Associate Athletic Director",
+    "sport": "athletics administration",
+    "start_year": 2002,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Associate Athletic Director at Iowa State, 2002-05"
+   },
+   {
+    "org": "Iowa State University",
+    "level": "NCAA D-I FBS",
+    "role": "Senior Associate Athletic Director",
+    "sport": "athletics administration",
+    "start_year": 2005,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Senior Associate Athletic Director at Iowa State, 2005 to May 2006"
+   },
+   {
+    "org": "Bryant University",
+    "level": "NCAA D-I FCS",
+    "role": "Director of Athletics",
+    "sport": "athletics administration",
+    "start_year": 2006,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Smith was named Director of Athletics at Bryant University on April 10, 2006."
+   },
+   {
+    "org": "Bryant University",
+    "level": "NCAA D-I FCS",
+    "role": "Vice President Athletics & Recreation",
+    "sport": "athletics administration",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In November of 2022 Smith was promoted to Vice President Athletics & Recreation."
+   }
+  ],
+  "notes": "Football seasons at Colgate 1985-88 derived (fall years). Wagner level not stated. Bryant was Division II until 2008-09 transition. Law degree Quinnipiac 1995 (non-athletics)."
+ }
+]

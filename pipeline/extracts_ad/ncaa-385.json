@@ -1,0 +1,69 @@
+[
+ {
+  "name": "Joe Bergin",
+  "program_id": "ncaa-385",
+  "current_title": "Director of Athletics and Recreation/Head Men's Soccer Coach",
+  "bio_url": "https://pioneers.marietta.edu/staff-directory/joe-bergin/109",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Marietta College",
+  "stints": [
+   {
+    "org": "Marietta College",
+    "level": "NCAA D-III",
+    "role": "Director of Athletics and Recreation",
+    "sport": "athletics administration",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Director of Athletics and Recreation/Head Men's Soccer Coach"
+   },
+   {
+    "org": "Marietta College",
+    "level": "NCAA D-III",
+    "role": "Head Men's Soccer Coach",
+    "sport": "soccer",
+    "start_year": 2013,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "begins his fourteenth season as the head men’s soccer coach at Marietta College in 2026."
+   },
+   {
+    "org": "Agnes Scott College",
+    "level": "NCAA D-III",
+    "role": "Head Women's Soccer Coach",
+    "sport": "soccer",
+    "start_year": 2003,
+    "end_year": 2012,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "spent 10 years as the head women's coach at Agnes Scott College in Georgia"
+   },
+   {
+    "org": "United Soccer Leagues (San Fernando Valley Golden Eagles, Chico Rooks, Stanislaus County Cruisers)",
+    "level": "pro/semi-pro",
+    "role": "Goalkeeper",
+    "sport": "soccer",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Bergin played for three different teams (San Fernando Valley Golden Eagles, Chico Rooks and Stanislaus County Cruisers) over eight years"
+   },
+   {
+    "org": "Marietta College",
+    "level": "NCAA D-III",
+    "role": "Goalkeeper",
+    "sport": "soccer",
+    "start_year": 1982,
+    "end_year": 1985,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "he played keeper for the Pioneers from 1982-85."
+   }
+  ],
+  "notes": "AD role appears only in header title; bio text does not describe it. Marietta coaching start 2013 confirmed by record table; Agnes Scott 2003-2012 from table. 23 years as Account Executive at 3M (non-sports); also teaches business courses at Marietta."
+ }
+]

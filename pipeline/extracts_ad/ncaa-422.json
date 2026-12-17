@@ -1,0 +1,47 @@
+[
+ {
+  "name": "Fred Watson",
+  "program_id": "ncaa-422",
+  "current_title": "Vice President of Intercollegiate Athletics",
+  "bio_url": "https://milesgoldenbears.com/staff-directory/fred-watson/128",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Benedict College",
+  "stints": [
+   {
+    "org": "Miles College",
+    "level": "NCAA D-II",
+    "role": "Director of Athletics",
+    "sport": "athletics administration",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Fred Watson serves as the Director of Athletics at Miles"
+   },
+   {
+    "org": "Miles College",
+    "level": "NCAA D-II",
+    "role": "head men's basketball coach",
+    "sport": "basketball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "is also in his fifth season as head men’s basketball coach"
+   },
+   {
+    "org": "Benedict College",
+    "level": "NCAA D-II",
+    "role": "coach",
+    "sport": "basketball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Watson spent 16 seasons as coach at his alma mater, Benedict College"
+   }
+  ],
+  "notes": "Header title is Vice President of Intercollegiate Athletics; bio says Director of Athletics. Miles start year not explicit (fifth season as head coach). Co-founder of Black Coaches United (not counted as stint)."
+ }
+]

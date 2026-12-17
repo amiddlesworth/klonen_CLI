@@ -1,0 +1,113 @@
+[
+ {
+  "name": "John Cohen",
+  "program_id": "ncaa-37",
+  "current_title": "Athletics Director",
+  "bio_url": "https://auburntigers.com/staff/john-cohen",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Mississippi State University",
+  "stints": [
+   {
+    "org": "Auburn University",
+    "level": "NCAA D-I FBS",
+    "role": "athletics director",
+    "sport": "athletics administration",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "was named the 16th athletics director at Auburn University on Oct. 31, 2022."
+   },
+   {
+    "org": "Mississippi State University",
+    "level": "NCAA D-I FBS",
+    "role": "athletics director",
+    "sport": "athletics administration",
+    "start_year": 2016,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he was named MSU’s athletics director on November 4, 2016"
+   },
+   {
+    "org": "Mississippi State University",
+    "level": "NCAA D-I FBS",
+    "role": "associate athletic director",
+    "sport": "athletics administration",
+    "start_year": 2016,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "in 2016 when he was named associate athletic director in addition to head baseball coach"
+   },
+   {
+    "org": "Mississippi State University",
+    "level": "NCAA D-I FBS",
+    "role": "head baseball coach",
+    "sport": "baseball",
+    "start_year": 2008,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "After beginning his stint as the head baseball coach at MSU in July 2008"
+   },
+   {
+    "org": "University of Kentucky",
+    "level": "NCAA D-I FBS",
+    "role": "head coach",
+    "sport": "baseball",
+    "start_year": 2004,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "head coaching stops at Northwestern State (1998-2001) and Kentucky (2004-08)"
+   },
+   {
+    "org": "University of Florida",
+    "level": "NCAA D-I FBS",
+    "role": "assistant coach",
+    "sport": "baseball",
+    "start_year": 2002,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "assistant coaching stops at Missouri (1992-97) and Florida (2002-03)"
+   },
+   {
+    "org": "Northwestern State University",
+    "level": "NCAA D-I FCS",
+    "role": "head coach",
+    "sport": "baseball",
+    "start_year": 1998,
+    "end_year": 2001,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "head coaching stops at Northwestern State (1998-2001)"
+   },
+   {
+    "org": "University of Missouri",
+    "level": "NCAA D-I FBS",
+    "role": "assistant coach",
+    "sport": "baseball",
+    "start_year": 1992,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "assistant coaching stops at Missouri (1992-97)"
+   },
+   {
+    "org": "Mississippi State University",
+    "level": "NCAA D-I FBS",
+    "role": "player",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Cohen’s career in college athletics began as a baseball player at Mississippi State"
+   }
+  ],
+  "notes": "MSU AD end year 2022 inferred from Auburn hire Oct 2022. Member of MSU's 1989 SEC Champion and 1990 College World Series teams as player. Master's in sports management from Missouri."
+ }
+]

@@ -1,0 +1,36 @@
+[
+ {
+  "name": "John F. Davis",
+  "program_id": "ncaa-228",
+  "current_title": "Vice President & Director of Athletics",
+  "bio_url": "https://famuathletics.com/staff-directory/john-f-davis/422",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Florida State University",
+  "stints": [
+   {
+    "org": "Florida A&M University",
+    "level": "NCAA D-I FCS",
+    "role": "Vice President and Director of Athletics",
+    "sport": "athletics administration",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "John F. Davis is the Vice President and Director of Athletics at Florida A&M University"
+   },
+   {
+    "org": "Florida State University",
+    "level": "NCAA D-I FBS",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A former Division I student-athlete at Florida State University under legendary head coach Bobby Bowden"
+   }
+  ],
+  "notes": "Non-sports career excluded: Secretary of the Florida Lottery (five years, most recent), Executive Vice President of the Orlando Regional Chamber, President of the African American Chamber of Commerce of Central Florida. Sport at FSU inferred as football from playing under Bobby Bowden; years not stated. Start year at FAMU not stated. Board service (Valencia College trustees vice chair, etc.) not recorded as stints."
+ }
+]

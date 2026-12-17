@@ -1,0 +1,80 @@
+[
+ {
+  "name": "Kristin St. Hilaire",
+  "program_id": "ncaa-733",
+  "current_title": "Director of Athletics and Physical Education",
+  "bio_url": "https://uticapioneers.com/staff-directory/kristin-st-hilaire/19",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Massachusetts",
+  "stints": [
+   {
+    "org": "Cicero-North Syracuse High School",
+    "level": "high school",
+    "role": "player",
+    "sport": "basketball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "four-year letter winner in both basketball and lacrosse at Cicero-North Syracuse High School"
+   },
+   {
+    "org": "Cicero-North Syracuse High School",
+    "level": "high school",
+    "role": "player",
+    "sport": "lacrosse",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "four-year letter winner in both basketball and lacrosse at Cicero-North Syracuse High School"
+   },
+   {
+    "org": "University of Massachusetts",
+    "level": "NCAA D-I FCS",
+    "role": "player",
+    "sport": "women's lacrosse",
+    "start_year": 2002,
+    "end_year": 2005,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "From 2002-2005, the Syracuse, N.Y. native played Division I lacrosse at the University of Massachusetts."
+   },
+   {
+    "org": "Ithaca College",
+    "level": "NCAA D-III",
+    "role": "assistant coach",
+    "sport": "women's lacrosse",
+    "start_year": 2006,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "two seasons as assistant coach at Ithaca College (2006-2007)"
+   },
+   {
+    "org": "Utica University",
+    "level": "NCAA D-III",
+    "role": "head coach",
+    "sport": "women's lacrosse",
+    "start_year": 2008,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In her first season with the Pioneers, she guided Utica to a 9-8 overall record"
+   },
+   {
+    "org": "Utica University",
+    "level": "NCAA D-III",
+    "role": "Director of Athletics and Physical Education",
+    "sport": "athletics administration",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Director of Athletics and Physical Education"
+   }
+  ],
+  "notes": "AD role only in BIO header; bio text is a lacrosse coaching bio. First Utica season 2008 inferred from 'closed out the 2008 season' in first-season paragraph. UMass football was FCS during her playing years. Master's from Utica College 2015."
+ }
+]

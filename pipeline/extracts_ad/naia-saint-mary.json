@@ -1,0 +1,69 @@
+[
+ {
+  "name": "Rob Miller",
+  "program_id": "naia-saint-mary",
+  "current_title": "VP of Athletics",
+  "bio_url": "https://gospires.com/staff-directory/rob-miller/137",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Emporia State University",
+  "stints": [
+   {
+    "org": "University of Saint Mary",
+    "level": "NAIA",
+    "role": "VP of Athletics",
+    "sport": "athletics administration",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "VP of Athletics"
+   },
+   {
+    "org": "University of Saint Mary",
+    "level": "NAIA",
+    "role": "head coach",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "head coach of the University of Saint Mary baseball program before stepping down after the 2020 season."
+   },
+   {
+    "org": "Missouri Western State College",
+    "level": "NCAA D-II",
+    "role": "assistant head coach/pitching coach",
+    "sport": "baseball",
+    "start_year": 1998,
+    "end_year": 2000,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "in 1998 as the assistant head coach/pitching coach at Missouri Western State College in St Joseph, Mo."
+   },
+   {
+    "org": "Leavenworth High School",
+    "level": "high school",
+    "role": "head coach",
+    "sport": "unknown",
+    "start_year": 1993,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He then moved to Leavenworth to become the head coach at Leavenworth High School in 1993."
+   },
+   {
+    "org": "American Legion (Garnett)",
+    "level": "other",
+    "role": "coach",
+    "sport": "baseball",
+    "start_year": 1986,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Rob Miller began coaching in 1986 with the American Legion program in Garnett."
+   }
+  ],
+  "notes": "Bio is an old baseball-coach bio; VP of Athletics role from header only, no start year. USM start year not stated (first winning season 2004). Missouri Western: three seasons from 1998 (end derived). Leavenworth: five seasons from 1993 (end derived); sport not stated. American Legion program assumed baseball. Emporia State graduate 1990."
+ }
+]

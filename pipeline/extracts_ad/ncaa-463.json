@@ -1,0 +1,69 @@
+[
+ {
+  "name": "Troy Dannen",
+  "program_id": "ncaa-463",
+  "current_title": "Athletic Director",
+  "bio_url": "https://huskers.com/staff/troy-dannen",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Northern Iowa",
+  "stints": [
+   {
+    "org": "Iowa Girls High School Athletic Union",
+    "level": "other",
+    "role": "Executive Director",
+    "sport": "athletics administration",
+    "start_year": 2001,
+    "end_year": 2008,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Dannen served as the Iowa Girls High School Athletic Union’s Executive Director for seven years"
+   },
+   {
+    "org": "University of Northern Iowa",
+    "level": "NCAA D-I FCS",
+    "role": "Director of Athletics",
+    "sport": "athletics administration",
+    "start_year": 2008,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Director of Athletics at the University of Northern Iowa (UNI) from 2008 to 2015"
+   },
+   {
+    "org": "Tulane University",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Athletics",
+    "sport": "athletics administration",
+    "start_year": 2015,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "after eight successful years as Director of Athletics at Tulane University"
+   },
+   {
+    "org": "University of Washington",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Athletics",
+    "sport": "athletics administration",
+    "start_year": 2023,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He took over in Seattle in the fall of 2023"
+   },
+   {
+    "org": "University of Nebraska-Lincoln",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Athletics",
+    "sport": "athletics administration",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Since arriving in March of 2024"
+   }
+  ],
+  "notes": "Graduated from UNI in 1989 (communications). On CFP Selection Committee and multiple NCAA committees. IGHSAU and Tulane start years derived arithmetically."
+ }
+]

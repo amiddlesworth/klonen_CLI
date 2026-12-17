@@ -1,0 +1,91 @@
+[
+ {
+  "name": "Bill Neale",
+  "program_id": "naia-kansas-wesleyan",
+  "current_title": "Head Baseball Coach | Co-Interim Athletic Director",
+  "bio_url": "https://kwucoyotes.com/staff-directory/bill-neale/118",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Bacone College",
+  "stints": [
+   {
+    "org": "Ontario Blue Jays",
+    "level": "other",
+    "role": "player",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "The Collingwood, Ontario, Canada native played for the Ontario Blue Jays, an elite traveling team"
+   },
+   {
+    "org": "Bacone College",
+    "level": "NAIA",
+    "role": "player",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Neale was a three-time First Team All-Conference selection while playing four seasons at Bacone."
+   },
+   {
+    "org": "Bacone College",
+    "level": "NAIA",
+    "role": "assistant coach",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He also spent four years as an assistant coach at Bacone"
+   },
+   {
+    "org": "Bacone College",
+    "level": "NAIA",
+    "role": "head coach",
+    "sport": "baseball",
+    "start_year": 2010,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Neale was head coach at Bacone College in Muskogee, Oklahoma, leading the Warriors to a 24-27 record in one season."
+   },
+   {
+    "org": "Northwestern Oklahoma State University",
+    "level": "NCAA D-II",
+    "role": "assistant coach (pitchers and catchers)",
+    "sport": "baseball",
+    "start_year": 2012,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Neale spent the last three seasons as an assistant coach at NCAA Division II Northwestern Oklahoma State University"
+   },
+   {
+    "org": "Kansas Wesleyan University",
+    "level": "NAIA",
+    "role": "head baseball coach",
+    "sport": "baseball",
+    "start_year": 2014,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Bill Neale has been the head baseball coach at Kansas Wesleyan since July, 2014."
+   },
+   {
+    "org": "Kansas Wesleyan University",
+    "level": "NAIA",
+    "role": "Co-Interim Athletic Director",
+    "sport": "athletics administration",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Co-Interim Athletic Director"
+   }
+  ],
+  "notes": "Co-Interim AD role only in header. Northwestern Oklahoma State years derived from 'last three seasons' before July 2014 (bio also says 'In four seasons'). Bacone head coach year from record table (BAC 2010). Bacone level NAIA inferred from NAIA record mention while playing there. Master's from Northeastern State University."
+ }
+]

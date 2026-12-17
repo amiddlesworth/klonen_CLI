@@ -1,0 +1,69 @@
+[
+ {
+  "name": "Matt Johnson",
+  "program_id": "ncaa-1226",
+  "current_title": "Director of Athletics",
+  "bio_url": "https://morriscougars.com/staff-directory/matt-johnson/13",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Minnesota Morris",
+  "stints": [
+   {
+    "org": "University of Minnesota Morris",
+    "level": "NCAA D-III",
+    "role": "director of intercollegiate athletics",
+    "sport": "athletics administration",
+    "start_year": 2020,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "announced Matthew Johnson '03 as the director of intercollegiate athletics on Jan. 7, 2020"
+   },
+   {
+    "org": "University of Minnesota Morris",
+    "level": "NCAA D-III",
+    "role": "interim director",
+    "sport": "athletics administration",
+    "start_year": 2018,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Johnson had been serving as interim director since August 2018"
+   },
+   {
+    "org": "University of Minnesota Morris",
+    "level": "NCAA D-III",
+    "role": "assistant and associate athletic director",
+    "sport": "athletics administration",
+    "start_year": 2011,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Johnson served as an assistant and associate athletic director for seven years"
+   },
+   {
+    "org": "University of Minnesota Morris",
+    "level": "NCAA D-III",
+    "role": "variety of coaching roles, including offensive coordinator and co-head coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Johnson held a variety of coaching roles with the Cougar football program for 15 seasons"
+   },
+   {
+    "org": "University of Minnesota Morris",
+    "level": "NCAA D-III",
+    "role": "offensive lineman (four-year starter, two-year captain)",
+    "sport": "football",
+    "start_year": 2000,
+    "end_year": 2003,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Johnson was a four-year starter (2000-03) and two-year captain (2002-03) for the football program"
+   }
+  ],
+  "notes": "Assistant/associate AD start year derived from seven years before 2018 interim appointment. Football coaching years (15 seasons) not dated. Also Sports Studies and Athletics academic discipline coordinator since 2012 (academic role, not a stint). Master's from University of Minnesota Duluth."
+ }
+]

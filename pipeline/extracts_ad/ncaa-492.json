@@ -1,0 +1,80 @@
+[
+ {
+  "name": "Jim Miller",
+  "program_id": "ncaa-492",
+  "current_title": "Senior Director of Athletics",
+  "bio_url": "https://northcentralcardinals.com/staff-directory/jim-miller/1",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "North Central College",
+  "stints": [
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "athletic director",
+    "sport": "athletics administration",
+    "start_year": 2005,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jim Miller '86 was named athletic director in May 2005"
+   },
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "head wrestling coach",
+    "sport": "wrestling",
+    "start_year": 1989,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He served as the head wrestling coach from 1989-2005"
+   },
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "assistant wrestling coach",
+    "sport": "wrestling",
+    "start_year": 1987,
+    "end_year": 1989,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He served as the assistant wrestling coach from 1987-89."
+   },
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "assistant football coach",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "as an assistant football coach for 16 years"
+   },
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "player (captain)",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Miller, who was a captain in both football and wrestling as a student"
+   },
+   {
+    "org": "North Central College",
+    "level": "NCAA D-III",
+    "role": "player (captain)",
+    "sport": "wrestling",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Miller, who was a captain in both football and wrestling as a student"
+   }
+  ],
+  "notes": "Non-sports: Union Carbide sales representative (1 year); admission counselor; associate director of admission and athletic recruiting (1992); health/PE instructor (1993) and associate professor (2002). Graduated North Central 1986; M.S. Northern Illinois 1995."
+ }
+]

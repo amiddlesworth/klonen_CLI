@@ -1,0 +1,47 @@
+[
+ {
+  "name": "Phil Miller",
+  "program_id": "ncaa-21",
+  "current_title": "Director of Athletics",
+  "bio_url": "https://almascots.com/staff-directory/dr-phil-miller/424",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Edinboro University",
+  "stints": [
+   {
+    "org": "Alma College",
+    "level": "NCAA D-III",
+    "role": "Director of Athletics",
+    "sport": "athletics administration",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joined the Scots on October 15, 2025, following a national search"
+   },
+   {
+    "org": "Franklin and Marshall College",
+    "level": "NCAA D-III",
+    "role": "Associate Director of Athletics for Operations and Facilities",
+    "sport": "athletics administration",
+    "start_year": 2023,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Associate Director of Athletics for Operations and Facilities at Franklin and Marshall College"
+   },
+   {
+    "org": "Rosemont College",
+    "level": "NCAA D-III",
+    "role": "athletic director",
+    "sport": "athletics administration",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Miller previously served as athletic director at Rosemont College (PA)"
+   }
+  ],
+  "notes": "F&M since 2023; end derived from Alma start. Master's IUP 2012 and Slippery Rock 2015; doctorate East Stroudsburg 2020."
+ }
+]

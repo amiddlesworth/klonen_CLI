@@ -1,0 +1,58 @@
+[
+ {
+  "name": "Marc Bauer",
+  "program_id": "ncaa-1156",
+  "current_title": "Athletic Director",
+  "bio_url": "https://lopers.com/staff-directory/marc-bauer/32",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Nebraska at Omaha",
+  "stints": [
+   {
+    "org": "University of Nebraska at Kearney",
+    "level": "NCAA D-II",
+    "role": "Athletic Director",
+    "sport": "athletics administration",
+    "start_year": 2019,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Marc Bauer was named Nebraska-Kearney's eighth Athletic Director in the Modern Era on April 23, 2019."
+   },
+   {
+    "org": "University of Nebraska at Kearney",
+    "level": "NCAA D-II",
+    "role": "interim athletic director",
+    "sport": "athletics administration",
+    "start_year": 2018,
+    "end_year": 2019,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Bauer served as interim athletic director since April 2018."
+   },
+   {
+    "org": "University of Nebraska at Kearney",
+    "level": "NCAA D-II",
+    "role": "head wrestling coach (led program)",
+    "sport": "wrestling",
+    "start_year": 2000,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Bauer led the UNK wrestling program from 2000 to 2016"
+   },
+   {
+    "org": "University of Nebraska at Omaha",
+    "level": "NCAA D-II",
+    "role": "player (three-time Division II All-American)",
+    "sport": "wrestling",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A three-time Division II All-American at the University of Nebraska at Omaha"
+   }
+  ],
+  "notes": "Non-athletics jobs omitted: Kearney Public Schools teacher; assistant professor, UNK Kinesiology and Sport Sciences (2016-2018). Degrees from UNO and UNK; doctorate in progress at Creighton."
+ }
+]

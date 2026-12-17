@@ -1,0 +1,69 @@
+[
+ {
+  "name": "Jeff Morgan",
+  "program_id": "ncaa-1116",
+  "current_title": "Athletic Director",
+  "bio_url": "https://hardingsports.com/staff-directory/jeff-morgan/124",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "West Texas A&M University",
+  "stints": [
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "athletic director",
+    "sport": "athletics administration",
+    "start_year": 2018,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He assumed the role on Aug. 1, 2018, taking over for Greg Harnden."
+   },
+   {
+    "org": "Harding University",
+    "level": "NCAA D-II",
+    "role": "head men's basketball coach",
+    "sport": "basketball",
+    "start_year": 1993,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Morgan served as the Bisons’ head men's basketball coach for 30 seasons, retiring following the 2022-23 campaign."
+   },
+   {
+    "org": "West Texas A&M University",
+    "level": "NCAA D-II",
+    "role": "head coach",
+    "sport": "basketball",
+    "start_year": 1992,
+    "end_year": 1992,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Morgan was the head coach at West Texas A&M for the 1992-93 season"
+   },
+   {
+    "org": "West Texas A&M University",
+    "level": "NCAA D-II",
+    "role": "player",
+    "sport": "basketball",
+    "start_year": 1987,
+    "end_year": 1988,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He played his final two years at West Texas A&M, earning Lone Star Conference Defensive Player of the Year honors."
+   },
+   {
+    "org": "York College",
+    "level": "unknown",
+    "role": "player",
+    "sport": "basketball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Morgan began his collegiate playing career at York College, where he set the school record for assists."
+   }
+  ],
+  "notes": "Harding coaching start derived from 30 seasons ending 2022-23 (overlapped with AD role 2018-2023). WTAMU playing years derived from final two years before 1989 graduation. Master's from West Texas A&M (1992)."
+ }
+]

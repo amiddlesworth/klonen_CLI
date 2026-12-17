@@ -1,0 +1,102 @@
+[
+ {
+  "name": "Mary Ann Meltzer",
+  "program_id": "naia-lawrence-technological",
+  "current_title": "Director of Athletics",
+  "bio_url": "https://ltuathletics.com/staff-directory/mary-ann-meltzer/207",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Maryland",
+  "stints": [
+   {
+    "org": "Lawrence Technological University",
+    "level": "NAIA",
+    "role": "director of athletics",
+    "sport": "athletics administration",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Meltzer was tabbed the new Lawrence Tech director of athletics on June 12, 2023"
+   },
+   {
+    "org": "Lawrence Technological University",
+    "level": "NAIA",
+    "role": "Assistant Athletics Director and Senior Woman Administrator",
+    "sport": "athletics administration",
+    "start_year": 2019,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "In 2019, Meltzer was promoted to Assistant Athletics Director and Senior Woman Administrator"
+   },
+   {
+    "org": "Lawrence Technological University",
+    "level": "NAIA",
+    "role": "women's lacrosse head coach",
+    "sport": "women's lacrosse",
+    "start_year": 2015,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Meltzer was named the Lawrence Tech women’s lacrosse head coach in 2015"
+   },
+   {
+    "org": "Olivet College",
+    "level": "NCAA D-III",
+    "role": "coach",
+    "sport": "women's lacrosse",
+    "start_year": 2012,
+    "end_year": 2015,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Before taking over at LTU, Meltzer coached for three years at Olivet College (NCAA Division III)"
+   },
+   {
+    "org": "University of Detroit Mercy",
+    "level": "unknown",
+    "role": "women's lacrosse head coach",
+    "sport": "women's lacrosse",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "when she started the University of Detroit Mercy women’s lacrosse program"
+   },
+   {
+    "org": "University of Michigan (club team)",
+    "level": "other",
+    "role": "head coach",
+    "sport": "women's lacrosse",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "head coach of the University of Michigan’s highly successful women’s lacrosse club team for five years"
+   },
+   {
+    "org": "University of Maryland",
+    "level": "NCAA D-I FBS",
+    "role": "player",
+    "sport": "women's lacrosse",
+    "start_year": null,
+    "end_year": 1990,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Meltzer was the National Offensive Player of the Year as a senior in 1990"
+   },
+   {
+    "org": "US Lacrosse National Squad",
+    "level": "other",
+    "role": "National Squad member",
+    "sport": "women's lacrosse",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "She also spent five years as a US Lacrosse National Squad member"
+   }
+  ],
+  "notes": "Olivet years derived from three years before 2015. Detroit Mercy is NCAA D-I without football; level left unknown."
+ }
+]

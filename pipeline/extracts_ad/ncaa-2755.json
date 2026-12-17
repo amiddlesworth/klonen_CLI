@@ -1,0 +1,91 @@
+[
+ {
+  "name": "Clark Sheehy",
+  "program_id": "ncaa-2755",
+  "current_title": "Vice President of Intercollegiate Athletics",
+  "bio_url": "https://www.sbubearcats.com/staff-directory/clark-sheehy/155",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "John Brown University",
+  "stints": [
+   {
+    "org": "Southwest Baptist University",
+    "level": "NCAA D-II",
+    "role": "Director of Athletics",
+    "sport": "athletics administration",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Clark Sheehy is heading into his 4th year (2025-26) as Director of Athletics at SBU."
+   },
+   {
+    "org": "Southwest Baptist University",
+    "level": "NCAA D-II",
+    "role": "Head Coach",
+    "sport": "men's basketball",
+    "start_year": 2014,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Head Coach SBU 2014-2023"
+   },
+   {
+    "org": "John Brown University",
+    "level": "NAIA",
+    "role": "Head Coach",
+    "sport": "men's basketball",
+    "start_year": 2007,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Head Coach John Brown 2007-2014"
+   },
+   {
+    "org": "John Brown University",
+    "level": "NAIA",
+    "role": "Assistant Athletic Director for External Relations",
+    "sport": "athletics administration",
+    "start_year": 2007,
+    "end_year": 2014,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "2007-2014 (John Brown University) -Athletic Department Leadership Task Force"
+   },
+   {
+    "org": "Fresno Pacific University",
+    "level": "unknown",
+    "role": "Head Coach",
+    "sport": "men's basketball",
+    "start_year": 2005,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Head Coach Fresno Pacific 2005-2007"
+   },
+   {
+    "org": "Texas State University",
+    "level": "NCAA D-I FCS",
+    "role": "Assistant Coach",
+    "sport": "men's basketball",
+    "start_year": 2000,
+    "end_year": 2005,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Coach Texas State University (2000-2005)"
+   },
+   {
+    "org": "John Brown University",
+    "level": "NAIA",
+    "role": "player",
+    "sport": "men's basketball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Played 4 years at John Brown University"
+   }
+  ],
+  "notes": "Current title is Vice President of Intercollegiate Athletics; bio calls the role Director of Athletics (4th year in 2025-26 -> start 2022). Sport is basketball (NABC awards); gender inferred as men's. Fresno Pacific level left unknown (changed affiliation). Texas State level as of 2000-05 (I-AA). Missouri Basketball Coaches Association board not a stint."
+ }
+]

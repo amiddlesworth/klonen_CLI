@@ -1,0 +1,102 @@
+[
+ {
+  "name": "Rob Kearney",
+  "program_id": "ncaa-22",
+  "current_title": "Director of Athletics",
+  "bio_url": "https://aicyellowjackets.com/staff-directory/rob-kearney/496",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Springfield College",
+  "stints": [
+   {
+    "org": "American International College",
+    "level": "NCAA D-II",
+    "role": "director of athletics",
+    "sport": "athletics administration",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "to the position of director of athletics effective July 7, 2025"
+   },
+   {
+    "org": "American International College",
+    "level": "NCAA D-II",
+    "role": "Assistant Athletic Director for Sports Medicine and Performance",
+    "sport": "athletics administration",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Assistant Athletic Director for Sports Medicine and Performance"
+   },
+   {
+    "org": "Springfield Central High School",
+    "level": "high school",
+    "role": "athletic trainer",
+    "sport": "sports medicine",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Kearney served as an athletic trainer at Springfield Central High School"
+   },
+   {
+    "org": "University of Massachusetts-Amherst",
+    "level": "other",
+    "role": "head athletic trainer for the men's club ice hockey program",
+    "sport": "ice hockey (club)",
+    "start_year": 2014,
+    "end_year": 2024,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "head athletic trainer for the men's club ice hockey program at the University of Massachusetts-Amherst from 2014-2024"
+   },
+   {
+    "org": "Williston Northampton School",
+    "level": "high school",
+    "role": "not stated",
+    "sport": "unknown",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "including the Williston Northampton School, Deerfield Academy, and Palmer Public Schools"
+   },
+   {
+    "org": "Deerfield Academy",
+    "level": "high school",
+    "role": "not stated",
+    "sport": "unknown",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "including the Williston Northampton School, Deerfield Academy, and Palmer Public Schools"
+   },
+   {
+    "org": "Palmer Public Schools",
+    "level": "high school",
+    "role": "not stated",
+    "sport": "unknown",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "including the Williston Northampton School, Deerfield Academy, and Palmer Public Schools"
+   },
+   {
+    "org": "professional strongman competition",
+    "level": "pro/semi-pro",
+    "role": "competitor",
+    "sport": "strongman",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Kearney's record includes a fifteen-year career of professional competition"
+   }
+  ],
+  "notes": "Arrived at AIC August 2024. Excluded: co-owner of CrossFit Iron Legacy (business). UMass role was with a club team (level other)."
+ }
+]

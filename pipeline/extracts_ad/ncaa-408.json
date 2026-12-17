@@ -1,0 +1,80 @@
+[
+ {
+  "name": "Joe Spano",
+  "program_id": "ncaa-408",
+  "current_title": "Director of Athletics",
+  "bio_url": "https://hurstathletics.com/staff-directory/joe-spano/11",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Lewis University",
+  "stints": [
+   {
+    "org": "Mercyhurst University",
+    "level": "NCAA D-I FCS",
+    "role": "Director of Athletics",
+    "sport": "athletics administration",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "his first full year as the Director of Athletics"
+   },
+   {
+    "org": "Mercyhurst University",
+    "level": "NCAA D-II",
+    "role": "head baseball coach",
+    "sport": "baseball",
+    "start_year": 1998,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Spano came to Mercyhurst in January of 1998 after former head coach Joe Jordano was hired"
+   },
+   {
+    "org": "Lewis University",
+    "level": "NCAA D-II",
+    "role": "player",
+    "sport": "baseball",
+    "start_year": 1996,
+    "end_year": 1997,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "His Lewis University teams went a combined 77-36 in two years, made the NCAA Regional playoffs in 1996"
+   },
+   {
+    "org": "Boston University",
+    "level": "other",
+    "role": "player",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He played for two years at Division I Boston University"
+   },
+   {
+    "org": "Atlantic Collegiate Baseball League",
+    "level": "other",
+    "role": "player",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Spano spent three summers in the Atlantic Collegiate Baseball League"
+   },
+   {
+    "org": "DuBois County Dragons (Independent Heartland League)",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "he played one season with the DuBois County Dragons of the Independent Heartland League"
+   }
+  ],
+  "notes": "Bio says 25th year overall at Mercyhurst and first full year as AD; AD start year not stated. Head baseball coach for 24 seasons; record table covers 2000-2023 although he arrived January 1998 (inconsistency in source). Coaching stint level is NCAA D-II (program was Division II then); Mercyhurst now D-I. Boston University baseball is D-I without football, level other. Master's certificate (2000) and MS (2012) from Mercyhurst."
+ }
+]

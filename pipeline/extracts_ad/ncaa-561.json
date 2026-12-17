@@ -1,0 +1,69 @@
+[
+ {
+  "name": "Josh Rabe",
+  "program_id": "ncaa-561",
+  "current_title": "Athletic Director",
+  "bio_url": "https://quhawks.com/staff-directory/josh-rabe/10",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Quincy University",
+  "stints": [
+   {
+    "org": "Quincy University",
+    "level": "NCAA D-II",
+    "role": "athletic director",
+    "sport": "athletics administration",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Josh Rabe enters his first year as Quincy University's athletic director"
+   },
+   {
+    "org": "Quincy University",
+    "level": "NCAA D-II",
+    "role": "head coach",
+    "sport": "baseball",
+    "start_year": 2011,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In his first season with the Hawks, Rabe led the 2011 squad"
+   },
+   {
+    "org": "Saint Joseph's College",
+    "level": "NCAA D-II",
+    "role": "recruiting coordinator and hitting coach",
+    "sport": "baseball",
+    "start_year": 2009,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Rabe spent two seasons with Saint Joseph's, serving as the program's recruiting coordinator and hitting coach."
+   },
+   {
+    "org": "Minnesota Twins organization",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "baseball",
+    "start_year": 2000,
+    "end_year": 2008,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Rabe played professionally for nine seasons before retiring in 2008"
+   },
+   {
+    "org": "Quincy University",
+    "level": "NCAA D-II",
+    "role": "player",
+    "sport": "baseball",
+    "start_year": 1998,
+    "end_year": 2000,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "Rabe was a member of the Hawk program from 1998-2000"
+   }
+  ],
+  "notes": "AD start year 2021 derived from end of 11th season as head coach (2011-2021 record table). Pro start 2000 derived from nine seasons ending 2008 (drafted after junior season); reached MLB with Twins in 2006. Saint Joseph's years derived (joined after 2008 retirement, two seasons). Bachelor's and master's from Quincy."
+ }
+]

@@ -1,0 +1,69 @@
+[
+ {
+  "name": "Jon Hart",
+  "program_id": "ncaa-30128",
+  "current_title": "Director of Intercollegiate Athletics",
+  "bio_url": "https://usfcougars.com/staff-directory/jon-hart/349",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Dakota Wesleyan University",
+  "stints": [
+   {
+    "org": "University of Sioux Falls",
+    "level": "NCAA D-II",
+    "role": "Director of Intercollegiate Athletics",
+    "sport": "athletics administration",
+    "start_year": 2024,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "joining the Cougars as just the sixth individual to hold the position in program history in January 2024"
+   },
+   {
+    "org": "Dakota Wesleyan University",
+    "level": "NAIA",
+    "role": "Director of Athletics",
+    "sport": "athletics administration",
+    "start_year": 2016,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Director of Athletics at Dakota Wesleyan University from 2016-23"
+   },
+   {
+    "org": "Dakota Wesleyan University",
+    "level": "NAIA",
+    "role": "Associate Athletic Director",
+    "sport": "athletics administration",
+    "start_year": 2012,
+    "end_year": 2016,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Hart served four years as Associate Athletic Director"
+   },
+   {
+    "org": "Dakota Wesleyan University",
+    "level": "NAIA",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Hart played football and baseball at Dakota Wesleyan"
+   },
+   {
+    "org": "Dakota Wesleyan University",
+    "level": "NAIA",
+    "role": "player",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Hart played football and baseball at Dakota Wesleyan"
+   }
+  ],
+  "notes": "Associate AD years derived from four years before becoming AD in 2016. Bachelor's 2011, master's 2012."
+ }
+]

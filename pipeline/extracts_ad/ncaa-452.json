@@ -1,0 +1,47 @@
+[
+ {
+  "name": "Mike Parnell",
+  "program_id": "ncaa-452",
+  "current_title": "Director of Athletics",
+  "bio_url": "https://athletics.mountunion.edu/staff-directory/mike-parnell/250",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Mount Union",
+  "stints": [
+   {
+    "org": "University of Mount Union",
+    "level": "NCAA D-III",
+    "role": "Director of Athletics",
+    "sport": "athletics administration",
+    "start_year": 2022,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Mike Parnell was formally appointed as the Director of Athletics at the University of Mount Union on September 26, 2022."
+   },
+   {
+    "org": "University of Mount Union",
+    "level": "NCAA D-III",
+    "role": "interim Director of Athletics",
+    "sport": "athletics administration",
+    "start_year": 2020,
+    "end_year": 2022,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He had been serving as the interim Director of Athletics since May 2020."
+   },
+   {
+    "org": "University of Mount Union",
+    "level": "NCAA D-III",
+    "role": "four-year letterman",
+    "sport": "football",
+    "start_year": null,
+    "end_year": 1982,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He was a four-year letterman for the Mount Union football team."
+   }
+  ],
+  "notes": "1983 Mount Union graduate; playing end year derived from graduation. 36-year business career (Goodyear, Alcoa, Bemis North America) excluded as non-sports. Served three years on Mount Union Board of Trustees. MBA from University of Akron."
+ }
+]

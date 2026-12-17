@@ -1,0 +1,69 @@
+[
+ {
+  "name": "Bob King",
+  "program_id": "ncaa-715",
+  "current_title": "Associate Vice President-Athletics/Director of Athletics",
+  "bio_url": "https://trinitytigers.com/staff-directory/bob-king/153",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Millsaps College",
+  "stints": [
+   {
+    "org": "Trinity University",
+    "level": "NCAA D-III",
+    "role": "Associate Vice President-Athletics/Director of Athletics",
+    "sport": "athletics administration",
+    "start_year": 1993,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Since taking the reins in 1993, King has led Trinity teams to five NCAA Division III Championships"
+   },
+   {
+    "org": "Millsaps College",
+    "level": "NCAA D-III",
+    "role": "Athletics Director",
+    "sport": "athletics administration",
+    "start_year": 1989,
+    "end_year": 1993,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "King served as Athletics Director at his alma mater, Millsaps College in Mississippi"
+   },
+   {
+    "org": "University of Virginia",
+    "level": "NCAA D-I FBS",
+    "role": "intern",
+    "sport": "athletics administration",
+    "start_year": 1984,
+    "end_year": 1984,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He also interned at the University of Virginia Athletics Department in 1984"
+   },
+   {
+    "org": "Millsaps College",
+    "level": "NCAA D-III",
+    "role": "cornerback",
+    "sport": "football",
+    "start_year": 1973,
+    "end_year": 1976,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "he was a four-year letterwinner in baseball and football, starting at cornerback for the 1975 team"
+   },
+   {
+    "org": "Millsaps College",
+    "level": "NCAA D-III",
+    "role": "letterwinner",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "he was a four-year letterwinner in baseball and football"
+   }
+  ],
+  "notes": "Millsaps AD years derived from 'four years' before 1993. Football playing years derived from four-year letterwinner and 1977 graduation. Master's from Idaho State (1983)."
+ }
+]

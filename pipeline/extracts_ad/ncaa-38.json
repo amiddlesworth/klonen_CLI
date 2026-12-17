@@ -1,0 +1,113 @@
+[
+ {
+  "name": "Amy Cooper",
+  "program_id": "ncaa-38",
+  "current_title": "Athletic Director",
+  "bio_url": "https://athletics.augsburg.edu/staff-directory/amy-cooper/610",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Howard University",
+  "stints": [
+   {
+    "org": "Augsburg University",
+    "level": "NCAA D-III",
+    "role": "athletic director",
+    "sport": "athletics administration",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Amy Cooper will begin her duties as Augsburg University’s athletic director on June 1, 2025."
+   },
+   {
+    "org": "University of St. Thomas (Minnesota)",
+    "level": "NCAA D-I FCS",
+    "role": "senior associate athletics director",
+    "sport": "athletics administration",
+    "start_year": null,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Cooper has most recently served as senior associate athletics director at the University of St. Thomas"
+   },
+   {
+    "org": "Howard University",
+    "level": "NCAA D-I FCS",
+    "role": "associate athletic director of administration",
+    "sport": "athletics administration",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "She previously served as associate athletic director of administration at Howard University"
+   },
+   {
+    "org": "Trinity Washington University",
+    "level": "NCAA D-III",
+    "role": "director of athletics",
+    "sport": "athletics administration",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "director of athletics at Trinity Washington University"
+   },
+   {
+    "org": "South Carolina State University",
+    "level": "NCAA D-I FCS",
+    "role": "coaching role",
+    "sport": "unknown",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "in coaching roles at South Carolina State University, Southwest Minnesota State University, and Prairie View A&M University"
+   },
+   {
+    "org": "Southwest Minnesota State University",
+    "level": "NCAA D-II",
+    "role": "coaching role",
+    "sport": "unknown",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "in coaching roles at South Carolina State University, Southwest Minnesota State University, and Prairie View A&M University"
+   },
+   {
+    "org": "Prairie View A&M University",
+    "level": "NCAA D-I FCS",
+    "role": "coaching role",
+    "sport": "unknown",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "in coaching roles at South Carolina State University, Southwest Minnesota State University, and Prairie View A&M University"
+   },
+   {
+    "org": "Howard University",
+    "level": "NCAA D-I FCS",
+    "role": "player",
+    "sport": "women's soccer",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "As an undergraduate, she played for Howard University, the only HBCU with a women’s soccer team"
+   },
+   {
+    "org": "Washburn High School",
+    "level": "high school",
+    "role": "student-athlete",
+    "sport": "soccer, track and field, basketball, swimming and diving",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A standout student-athlete and Athena Award winner at Washburn, she competed in soccer, track and field, basketball"
+   }
+  ],
+  "notes": "Sport of coaching roles not stated. M.Ed. from Prairie View A&M. St. Thomas end year inferred from Augsburg start."
+ }
+]

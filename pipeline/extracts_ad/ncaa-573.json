@@ -1,0 +1,36 @@
+[
+ {
+  "name": "Jim Duncan",
+  "program_id": "ncaa-573",
+  "current_title": "Director of Athletics",
+  "bio_url": "https://rhodeslynx.com/staff-directory/jim-duncan/1270",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "University of Kansas",
+  "stints": [
+   {
+    "org": "Rhodes College",
+    "level": "NCAA D-III",
+    "role": "Director of Athletics",
+    "sport": "athletics administration",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Jim Duncan begins his 18th year at Rhodes College, including his sixth as Director of Athletics."
+   },
+   {
+    "org": "Rhodes College",
+    "level": "NCAA D-III",
+    "role": "Senior Director of Athletic Giving",
+    "sport": "athletics administration",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "most recently as Senior Director of Athletic Giving at Rhodes."
+   }
+  ],
+  "notes": "18th year at Rhodes, sixth as AD, but no anchor year given for 'begins', so years left null (bio references 2026, which would imply ~2009 start at Rhodes and ~2021 as AD). Earlier roles in Rhodes development division not itemized."
+ }
+]

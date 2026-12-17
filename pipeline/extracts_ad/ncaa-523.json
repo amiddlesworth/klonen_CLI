@@ -1,0 +1,158 @@
+[
+ {
+  "name": "Camden Wood Selig",
+  "program_id": "ncaa-523",
+  "current_title": "Athletic Director",
+  "bio_url": "https://odusports.com/staff/camden-wood-selig",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Washington and Lee University",
+  "stints": [
+   {
+    "org": "Old Dominion University",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Athletics",
+    "sport": "athletics administration",
+    "start_year": 2010,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "invested in Intercollegiate athletic facilities since his arrival in 2010"
+   },
+   {
+    "org": "Western Kentucky University",
+    "level": "NCAA D-I FBS",
+    "role": "Director of Athletics",
+    "sport": "athletics administration",
+    "start_year": 1999,
+    "end_year": 2010,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Selig spent 11 years directing the Western Kentucky University Hilltopper athletic program"
+   },
+   {
+    "org": "University of Virginia",
+    "level": "NCAA D-I FBS",
+    "role": "Senior Associate Athletic Director",
+    "sport": "athletics administration",
+    "start_year": 1988,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Senior Associate Athletic Director at the University of Virginia from 1988-1999"
+   },
+   {
+    "org": "Virginia Commonwealth University",
+    "level": "unknown",
+    "role": "Director of Ticketing; Assistant to the Athletic Director",
+    "sport": "athletics administration",
+    "start_year": 1985,
+    "end_year": 1988,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Director of Ticketing at VCU, where he served from 1985-1988, finishing his stint as Assistant to the Athletic Director"
+   }
+  ],
+  "notes": "WKU years derived (11 years ending 2010, following UVA through 1999). Committee roles (NCAA Women's Basketball Committee etc.) not stints. Degrees: BA Washington and Lee, MA Ohio University, doctorate University of Virginia."
+ },
+ {
+  "name": "Bruce Stewart",
+  "program_id": "ncaa-523",
+  "current_title": "Deputy Athletic Director and Chief Operating Officer",
+  "bio_url": "https://odusports.com/staff/bruce-stewart",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Morehouse College",
+  "stints": [
+   {
+    "org": "Old Dominion University",
+    "level": "NCAA D-I FBS",
+    "role": "Deputy Athletic Director and Chief Operating Officer",
+    "sport": "athletics administration",
+    "start_year": 2011,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "A veteran in the industry he enters his 16th year with the university"
+   },
+   {
+    "org": "Coastal Carolina University",
+    "level": "NCAA D-I FBS",
+    "role": "Senior Associate Athletics Director",
+    "sport": "athletics administration",
+    "start_year": null,
+    "end_year": 2011,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "a nine-year stint at Coastal Carolina University, in which he served as the Senior Associate Athletics Director"
+   },
+   {
+    "org": "Coastal Carolina University",
+    "level": "NCAA D-I FBS",
+    "role": "Associate Athletic Director of Finance",
+    "sport": "athletics administration",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Prior to his promotion, he was the Associate Athletic Director of Finance"
+   },
+   {
+    "org": "Coastal Carolina University",
+    "level": "NCAA D-I FBS",
+    "role": "Assistant Athletic Director for Internal Operations",
+    "sport": "athletics administration",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "as the Assistant Athletic Director for Internal Operations"
+   },
+   {
+    "org": "Coastal Carolina University",
+    "level": "NCAA D-I FBS",
+    "role": "director of basketball operations",
+    "sport": "basketball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He started his career in intercolloegiate athletics as the director of basketball operations"
+   },
+   {
+    "org": "Columbus Academy",
+    "level": "high school",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He was a three-sport standout in high school at the Columbus Academy, competing in football"
+   },
+   {
+    "org": "Columbus Academy",
+    "level": "high school",
+    "role": "player",
+    "sport": "basketball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He was a three-sport standout in high school at the Columbus Academy, competing in football, basketball and track"
+   },
+   {
+    "org": "Columbus Academy",
+    "level": "high school",
+    "role": "player",
+    "sport": "track",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He was a three-sport standout in high school at the Columbus Academy, competing in football, basketball and track"
+   }
+  ],
+  "notes": "ODU start derived from 16th year in 2026-27 (2011); Coastal Carolina nine years ending at ODU arrival. Director of basketball operations org inferred as Coastal Carolina (first career job, within 'first four years at Coastal Carolina' context). Non-sports: adjunct professor, Wall College of Business. JD/MA Ohio State."
+ }
+]

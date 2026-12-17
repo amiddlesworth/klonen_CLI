@@ -1,0 +1,80 @@
+[
+ {
+  "name": "Steve Cook",
+  "program_id": "ncaa-150",
+  "current_title": "Director of Athletics & Recreation / Head Baseball Coach",
+  "bio_url": "https://kohawkathletics.com/staff-directory/steve-cook/109",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Allegheny College",
+  "stints": [
+   {
+    "org": "Coe College",
+    "level": "NCAA D-III",
+    "role": "Director of Athletics and Recreation",
+    "sport": "athletics administration",
+    "start_year": 2020,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "he was named Director of Athletics and Recreation in January of 2020"
+   },
+   {
+    "org": "Coe College",
+    "level": "NCAA D-III",
+    "role": "head coach",
+    "sport": "baseball",
+    "start_year": 1997,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "as an assistant baseball coach, moving to the head coach position the following year"
+   },
+   {
+    "org": "Coe College",
+    "level": "NCAA D-III",
+    "role": "assistant baseball coach",
+    "sport": "baseball",
+    "start_year": 1996,
+    "end_year": 1997,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Cook first came to Coe in 1996 as an assistant baseball coach"
+   },
+   {
+    "org": "Allegheny College",
+    "level": "NCAA D-III",
+    "role": "infielder",
+    "sport": "baseball",
+    "start_year": 1990,
+    "end_year": 1993,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "A four-year starter in the infield, Cook was an All-American in 1993"
+   },
+   {
+    "org": "Cedar Rapids Kernels",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "baseball",
+    "start_year": 1994,
+    "end_year": 1994,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "During the 1994 season, Cook and the Kernels won the Midwest League championship"
+   },
+   {
+    "org": "Minor League Baseball",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "He spent three years playing in the minor leagues, including a stop with the Cedar Rapids Kernels"
+   }
+  ],
+  "notes": "Allegheny graduate 1993; playing years derived from four-year starter. Year-by-year table shows head coaching from 1997 through 2026."
+ }
+]

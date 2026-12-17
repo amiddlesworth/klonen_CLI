@@ -386,5 +386,35 @@
   "none": 2198
  },
  "people_with_bio_excerpt": 3434,
- "current_season": 2026
+ "current_season": 2026,
+ "athletic_directors": {
+  "programs_with_ad": 458,
+  "programs_with_football_administrator": 38,
+  "admin_people": 481,
+  "tenures_added": 3100,
+  "edges_admin_worked_alongside": 9638,
+  "edges_hired_by": 221,
+  "edges_hired_by_stated_in_bio": 1,
+  "edges_coaching_from_ad_bios": 213,
+  "orgs_created": 536,
+  "new_athletic_director": 457,
+  "new_football_administrator": 19,
+  "linked_athletic_director": 5,
+  "linked_rule:same_program_current_staff": 5,
+  "not_linked:possible_same_person_elsewhere": 15,
+  "people_with_extract": 476,
+  "history_stints_coaching": 1394,
+  "history_stints_admin": 1250,
+  "years_explicit_downgraded": 218,
+  "history_stint_org_unresolved": 31,
+  "borrowed_evidence_dropped": 0,
+  "history_rows_already_on_record": 24,
+  "open_role_no_longer_held": 170,
+  "open_rows_held_per_evidence": 1,
+  "concurrent_role_named_by_title": 24,
+  "undated_duplicates_dropped": 1,
+  "ad_start_year_from_bio_sentence": 2,
+  "stated_hire_unmatched": 1,
+  "stated_hire": 1
+ }
 }

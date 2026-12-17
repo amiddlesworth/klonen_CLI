@@ -1,0 +1,58 @@
+[
+ {
+  "name": "Willis Pooler",
+  "program_id": "naia-lindsey-wilson",
+  "current_title": "Athletic Director",
+  "bio_url": "https://lindseyathletics.com/staff-directory/willis-pooler/151",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Lindsey Wilson College",
+  "stints": [
+   {
+    "org": "Lindsey Wilson University",
+    "level": "NAIA",
+    "role": "director of athletics",
+    "sport": "athletics administration",
+    "start_year": 2003,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Since Pooler took over the reins of the department in 2003"
+   },
+   {
+    "org": "Lindsey Wilson College",
+    "level": "NAIA",
+    "role": "head coach (led program), women's soccer",
+    "sport": "soccer",
+    "start_year": 2000,
+    "end_year": 2002,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Prior to becoming director of athletics, Pooler led the Lindsey Wilson women's soccer program for three seasons."
+   },
+   {
+    "org": "Lindsey Wilson College",
+    "level": "NAIA",
+    "role": "assistant coach, men's soccer",
+    "sport": "soccer",
+    "start_year": 1995,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Pooler spent five seasons as an assistant coach for the Lindsey Wilson men's soccer team"
+   },
+   {
+    "org": "Lindsey Wilson College",
+    "level": "NAIA",
+    "role": "player, midfielder (captain 1992)",
+    "sport": "soccer",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He was captain of the Blue Raider soccer team in 1992"
+   }
+  ],
+  "notes": "Women's soccer start 2000 explicit, end derived from three seasons; men's soccer assistant years derived from five seasons before 2000. Played three seasons, two-time All-KIAC midfielder. 1993 graduate; MBA Western Kentucky 2002."
+ }
+]

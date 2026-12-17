@@ -1,0 +1,80 @@
+[
+ {
+  "name": "Rich Warren",
+  "program_id": "ncaa-577",
+  "current_title": "Vice President / Director of Athletics",
+  "bio_url": "https://riponredhawks.com/staff-directory/rich-warren/1323",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Bethel University",
+  "stints": [
+   {
+    "org": "Ripon College",
+    "level": "NCAA D-III",
+    "role": "Vice President and Director of Athletics",
+    "sport": "athletics administration",
+    "start_year": 2026,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Rich Warren was announced as Vice President and Director of Athletics for Ripon College in May 2026"
+   },
+   {
+    "org": "Hanover College",
+    "level": "NCAA D-III",
+    "role": "Associate Vice President for Athletics",
+    "sport": "athletics administration",
+    "start_year": null,
+    "end_year": 2026,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Warren joins Ripon College from Hanover College, where he served as Associate Vice President for Athletics"
+   },
+   {
+    "org": "University of Hartford",
+    "level": "unknown",
+    "role": "assistant and head coach",
+    "sport": "track and field",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "a Division I assistant and head coach at the University of Hartford"
+   },
+   {
+    "org": "The Ohio State University",
+    "level": "NCAA D-I FBS",
+    "role": "volunteer assistant",
+    "sport": "track and field",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "a volunteer assistant at The Ohio State University"
+   },
+   {
+    "org": "unspecified high school",
+    "level": "high school",
+    "role": "track and field coach",
+    "sport": "track and field",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "stops as a high school track and field coach"
+   },
+   {
+    "org": "Bethel University",
+    "level": "unknown",
+    "role": "high jumper",
+    "sport": "track and field",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "A three-time national champion in the high jump at Bethel University"
+   }
+  ],
+  "notes": "Which Bethel University is not specified. Order and years of coaching stops not stated; sport at Hartford/Ohio State assumed track and field from context of the sentence. Also gained experience in admissions and advancement (non-athletics, excluded). NCAA DIII Track & Field and Cross Country Rules Committee service; NCAA Pathways Program."
+ }
+]

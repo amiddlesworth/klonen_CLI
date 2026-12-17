@@ -1,0 +1,69 @@
+[
+ {
+  "name": "Jim Curry",
+  "program_id": "ncaa-199",
+  "current_title": "Director of Athletics",
+  "bio_url": "https://lionathletics.com/staff-directory/jim-curry/1409",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Dickinson College",
+  "stints": [
+   {
+    "org": "East Texas A&M University",
+    "level": "NCAA D-I FCS",
+    "role": "director of athletics",
+    "sport": "athletics administration",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "announced the hiring of Jim Curry as the university's newest director of athletics in March 2023."
+   },
+   {
+    "org": "Florida State University",
+    "level": "NCAA D-I FBS",
+    "role": "senior associate athletics director",
+    "sport": "athletics administration",
+    "start_year": 2016,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Curry was FSU's senior associate athletics director from 2016 to 2023."
+   },
+   {
+    "org": "Coastal Carolina University",
+    "level": "unknown",
+    "role": "athletics staff",
+    "sport": "athletics administration",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Before his stint at FSU, Curry worked at Coastal Carolina University and the University of Maryland"
+   },
+   {
+    "org": "University of Maryland",
+    "level": "NCAA D-I FBS",
+    "role": "athletics staff",
+    "sport": "athletics administration",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Before his stint at FSU, Curry worked at Coastal Carolina University and the University of Maryland"
+   },
+   {
+    "org": "Dickinson College",
+    "level": "NCAA D-III",
+    "role": "football player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Dickinson College, where he played football and served as a student athletic trainer."
+   }
+  ],
+  "notes": "More than a decade at FSU (earlier FSU roles before 2016 not named). Roles at Coastal Carolina and Maryland not stated; Coastal level unknown since dates unknown (FCS then FBS). Master's from Pennsylvania Western University, California; MBA from Florida State."
+ }
+]

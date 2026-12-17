@@ -1,0 +1,47 @@
+[
+ {
+  "name": "Albert Jones",
+  "program_id": "ncaa-360",
+  "current_title": "Director of Athletics",
+  "bio_url": "https://www.lockhavenathletics.com/staff-directory/albert-jones/353",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Lock Haven University",
+  "stints": [
+   {
+    "org": "Lock Haven University",
+    "level": "NCAA D-II",
+    "role": "Director of Athletics",
+    "sport": "athletics administration",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Albert Jones ’99 was named the director of athletics at Lock Haven on May 15, 2025."
+   },
+   {
+    "org": "Lock Haven University",
+    "level": "NCAA D-II",
+    "role": "Interim Director of Athletics",
+    "sport": "athletics administration",
+    "start_year": 2024,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jones began his tenure as interim director of athletics on August 31, 2024"
+   },
+   {
+    "org": "Lock Haven University",
+    "level": "NCAA D-II",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Jones, a former standout on the Lock Haven football team"
+   }
+  ],
+  "notes": "Non-athletics jobs omitted: Commonwealth University chief diversity, equity and inclusion officer (2021-2024); human resources manager, West Pharmaceutical Services; Lock Haven director of human and cultural diversity, assistant to the president for social equity (2003), associate director of human resources (2008-2013). Athletics volunteer and Hall of Fame Committee member. BA 1999 Lock Haven; master's University of Phoenix 2003."
+ }
+]

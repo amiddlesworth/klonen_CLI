@@ -1,0 +1,80 @@
+[
+ {
+  "name": "Brian Mann",
+  "program_id": "ncaa-786",
+  "current_title": "Director of Athletics",
+  "bio_url": "https://tribeathletics.com/staff-directory/brian-mann/2383",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Dartmouth College",
+  "stints": [
+   {
+    "org": "Dartmouth College",
+    "level": "NCAA D-I FCS",
+    "role": "quarterback",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Dartmouth, where he played quarterback and still holds the single season passing record"
+   },
+   {
+    "org": "L.A. Avengers (Arena Football League)",
+    "level": "pro/semi-pro",
+    "role": "player",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Mann played professional football for the L.A. Avengers of the Arena Football League"
+   },
+   {
+    "org": "Dartmouth College",
+    "level": "NCAA D-I FCS",
+    "role": "director of football operations",
+    "sport": "football",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Mann got his start in athletics at Dartmouth College, his alma mater, where he served as director of football operations"
+   },
+   {
+    "org": "Rice University",
+    "level": "NCAA D-I FBS",
+    "role": "chief development officer and senior associate athletics director",
+    "sport": "athletics administration",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Mann was chief development officer and senior associate athletics director at Rice"
+   },
+   {
+    "org": "University of California, Berkeley",
+    "level": "NCAA D-I FBS",
+    "role": "chief development officer/senior associate athletics director",
+    "sport": "athletics administration",
+    "start_year": null,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "As chief development officer/senior associate athletics director at UC Berkeley"
+   },
+   {
+    "org": "William & Mary",
+    "level": "NCAA D-I FCS",
+    "role": "Director of Athletics",
+    "sport": "athletics administration",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "He was named the university's AD on June 23, 2021, and began his tenure at W&M on Aug. 9, 2021."
+   }
+  ],
+  "notes": "Berkeley end year inferred from W&M start in 2021. Has private sector experience (unspecified)."
+ }
+]

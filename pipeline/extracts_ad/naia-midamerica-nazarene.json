@@ -1,0 +1,69 @@
+[
+ {
+  "name": "Ryan Thompson",
+  "program_id": "naia-midamerica-nazarene",
+  "current_title": "Director of Athletics",
+  "bio_url": "https://mnusports.com/staff-directory/ryan-thompson/8",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Bethel College (IN)",
+  "stints": [
+   {
+    "org": "MidAmerica Nazarene University",
+    "level": "NAIA",
+    "role": "Director of Athletics",
+    "sport": "athletics administration",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Ryan Thompson named Director of Athletics in July of 2025."
+   },
+   {
+    "org": "MidAmerica Nazarene University",
+    "level": "NAIA",
+    "role": "head coach",
+    "sport": "baseball",
+    "start_year": 2007,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Coach Thompson started coaching at MNU in the spring of 2007"
+   },
+   {
+    "org": "United States Air Force Academy",
+    "level": "NCAA D-I FBS",
+    "role": "pitching coach and recruiting coordinator",
+    "sport": "baseball",
+    "start_year": 2004,
+    "end_year": 2006,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Thompson spent three seasons as the pitching coach and recruiting coordinator at the Air Force Academy"
+   },
+   {
+    "org": "Bethel College (IN)",
+    "level": "NAIA",
+    "role": "pitching coach",
+    "sport": "baseball",
+    "start_year": 2001,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Thompson served as the pitching coach at Bethel College (IN) for three years"
+   },
+   {
+    "org": "Bethel College (IN)",
+    "level": "NAIA",
+    "role": "pitcher",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": 2000,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Thompson graduated from Bethel in 2000 where he was an All-Conference, All Region, and All-America right-handed pitcher"
+   }
+  ],
+  "notes": "Years for Air Force and Bethel coaching derived by counting back from spring 2007 start at MNU. Also teaches in MNU Department of Health and Exercise Science (non-athletics). Unclear whether he still coaches baseball."
+ }
+]

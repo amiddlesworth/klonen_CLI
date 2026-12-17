@@ -1,0 +1,80 @@
+[
+ {
+  "name": "Jeff Curtis",
+  "program_id": "ncaa-510",
+  "current_title": "Athletic Director",
+  "bio_url": "https://gonorthwood.com/staff-directory/jeff-curtis/238",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Alma College",
+  "stints": [
+   {
+    "org": "Northwood University",
+    "level": "NCAA D-II",
+    "role": "Athletic Director",
+    "sport": "athletics administration",
+    "start_year": 2021,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Jeff Curtis was named Athletic Director in the summer of 2021"
+   },
+   {
+    "org": "Northwood University",
+    "level": "NCAA D-II",
+    "role": "Assistant Athletic Director for Alumni Relations",
+    "sport": "athletics administration",
+    "start_year": 2017,
+    "end_year": 2021,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "In the summer of 2017, he earned the title of Assistant Athletic Director for Alumni Relations"
+   },
+   {
+    "org": "Northwood University",
+    "level": "NCAA D-II",
+    "role": "head coach, women's basketball",
+    "sport": "basketball",
+    "start_year": 2004,
+    "end_year": 2020,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "the last 17 of which were as head coach of the women's basketball program"
+   },
+   {
+    "org": "Northwood University",
+    "level": "NCAA D-II",
+    "role": "top assistant, men's basketball",
+    "sport": "basketball",
+    "start_year": 2000,
+    "end_year": 2003,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Curtis had been the top assistant with the Northwood men’s basketball program the previous four seasons"
+   },
+   {
+    "org": "Alma College",
+    "level": "NCAA D-III",
+    "role": "assistant varsity and head junior varsity coach",
+    "sport": "basketball",
+    "start_year": 1998,
+    "end_year": 1999,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "he was assistant varsity and head junior varsity coach"
+   },
+   {
+    "org": "Alma College",
+    "level": "NCAA D-III",
+    "role": "player (team captain)",
+    "sport": "basketball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "As a player for the Scots, he served as team captain in both his junior and senior seasons"
+   }
+  ],
+  "notes": "Women's basketball head coach years derived: 2007-08 was his fourth season (start 2004-05) and he coached through 2020-21. Men's assistant years derived from 21 years on staff before 2021. Alma coaching years derived from 1998 graduation and 'two seasons upon graduation'; sport assumed basketball from context. Master's in Sports Administration from Central Michigan."
+ }
+]

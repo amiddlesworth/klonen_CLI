@@ -1,0 +1,80 @@
+[
+ {
+  "name": "John Tharp",
+  "program_id": "ncaa-280",
+  "current_title": "Director of Athletics",
+  "bio_url": "https://hillsdalechargers.com/staff-directory/john-tharp/34",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Beloit College",
+  "stints": [
+   {
+    "org": "Hillsdale College",
+    "level": "NCAA D-II",
+    "role": "Director of Athletics",
+    "sport": "athletics administration",
+    "start_year": 2023,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "On July 1, Tharp officially steeped into the role of Director of Athletics at Hillsdale College"
+   },
+   {
+    "org": "Hillsdale College",
+    "level": "NCAA D-II",
+    "role": "head coach of the men's basketball team",
+    "sport": "basketball",
+    "start_year": 2007,
+    "end_year": 2023,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Tharp served as the head coach of the men's basketball team at Hillsdale College for 16 years"
+   },
+   {
+    "org": "Lawrence University",
+    "level": "NCAA D-III",
+    "role": "head coach",
+    "sport": "basketball",
+    "start_year": 1994,
+    "end_year": 2007,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Tharp came to Hillsdale after a very successful 13-year stint as the head coach at Lawrence University"
+   },
+   {
+    "org": "Beloit College",
+    "level": "NCAA D-III",
+    "role": "assistant coach",
+    "sport": "basketball",
+    "start_year": 1991,
+    "end_year": 1994,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "He spent three seasons as an assistant coach at Beloit (Wisc.) College before taking over the Lawrence program."
+   },
+   {
+    "org": "Beloit College",
+    "level": "NCAA D-III",
+    "role": "player",
+    "sport": "basketball",
+    "start_year": null,
+    "end_year": 1991,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "He earned his bachelor's degree in history in 1991 at Beloit, where he was also a two-time all-conference player"
+   },
+   {
+    "org": "Sheboygan North High School",
+    "level": "high school",
+    "role": "player",
+    "sport": "basketball",
+    "start_year": null,
+    "end_year": 1986,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "Tharp played at Sheboygan North High School in Wisconsin, leading the Golden Raiders to the 1986 WIAA Class A state championship"
+   }
+  ],
+  "notes": "Hillsdale coaching 2007-2023 derived from 16 years ending 2023; Lawrence hired prior to 1994-95 season for 13 seasons (1994-2007); Beloit assistant three seasons before 1994. Holds a master's degree in education."
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "name": "Glenn Smith",
+  "program_id": "ncaa-373",
+  "current_title": "Director of Athletics",
+  "bio_url": "https://lycomingathletics.com/staff-directory/glenn-smith/181",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "Lycoming College",
+  "stints": [
+   {
+    "org": "Lycoming College",
+    "level": "NCAA D-III",
+    "role": "Director of Athletics",
+    "sport": "athletics administration",
+    "start_year": 2025,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "is in his second year as Lycoming College's Director of Athletics in 2026-27"
+   },
+   {
+    "org": "Lycoming College",
+    "level": "NCAA D-III",
+    "role": "directed athletics development and the Warrior Club",
+    "sport": "athletics administration",
+    "start_year": 2014,
+    "end_year": 2025,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Smith directed athletics development and the Warrior Club from 2014-25"
+   },
+   {
+    "org": "Lycoming College",
+    "level": "NCAA D-III",
+    "role": "Assistant Director of Athletics",
+    "sport": "athletics administration",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Smith also served as Assistant Director of Athletics and Assistant Director of Major Gifts"
+   },
+   {
+    "org": "Lycoming College",
+    "level": "NCAA D-III",
+    "role": "quarterback and team captain",
+    "sport": "football",
+    "start_year": 2003,
+    "end_year": 2006,
+    "as_player": true,
+    "years_explicit": true,
+    "evidence": "he was also a quarterback and team captain on the football team from 2003-06"
+   }
+  ],
+  "notes": "Non-sports jobs excluded: Director of Strategic Philanthropy at First Community Foundation Partnership of Pennsylvania; major gifts and admissions roles at Lycoming. MBA Liberty."
+ }
+]

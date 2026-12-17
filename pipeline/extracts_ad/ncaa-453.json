@@ -1,0 +1,80 @@
+[
+ {
+  "name": "Lynn Tubman",
+  "program_id": "ncaa-453",
+  "current_title": "Executive Director of Athletics",
+  "bio_url": "https://muhlenbergsports.com/staff-directory/lynn-tubman/170",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "DeSales University",
+  "stints": [
+   {
+    "org": "Muhlenberg College",
+    "level": "NCAA D-III",
+    "role": "athletic director",
+    "sport": "athletics administration",
+    "start_year": 2018,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "Appointed in 2018 as the first permanent female athletic director in college history"
+   },
+   {
+    "org": "Chestnut Hill College",
+    "level": "NCAA D-II",
+    "role": "Athletic Director",
+    "sport": "athletics administration",
+    "start_year": 2009,
+    "end_year": 2018,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Tubman spent nine years as Athletic Director at Chestnut Hill College (NCAA DII)"
+   },
+   {
+    "org": "Drexel University",
+    "level": "unknown",
+    "role": "leadership role",
+    "sport": "athletics administration",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "following leadership roles at Drexel University, Philadelphia University, and La Roche College"
+   },
+   {
+    "org": "Philadelphia University",
+    "level": "NCAA D-II",
+    "role": "leadership role",
+    "sport": "athletics administration",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "following leadership roles at Drexel University, Philadelphia University, and La Roche College"
+   },
+   {
+    "org": "La Roche College",
+    "level": "NCAA D-III",
+    "role": "leadership role",
+    "sport": "athletics administration",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "following leadership roles at Drexel University, Philadelphia University, and La Roche College"
+   },
+   {
+    "org": "DeSales University",
+    "level": "NCAA D-III",
+    "role": "player (three-time All-American)",
+    "sport": "women's basketball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "DeSales University \u2014 where she was a three-time basketball All-American and remains the all-time leading scorer"
+   }
+  ],
+  "notes": "Chestnut Hill years derived from nine years prior to 2018. Master's from Lehigh."
+ }
+]

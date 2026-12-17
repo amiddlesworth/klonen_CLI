@@ -1,0 +1,58 @@
+[
+ {
+  "name": "Jason Doviak",
+  "program_id": "ncaa-30170",
+  "current_title": "Director of Athletics",
+  "bio_url": "https://alfredstateathletics.com/staff-directory/jason-doviak/99",
+  "exclude": false,
+  "bio_quality": "full",
+  "alma_mater": "SUNY Cortland",
+  "stints": [
+   {
+    "org": "Alfred State College",
+    "level": "NCAA D-III",
+    "role": "Director of Athletics",
+    "sport": "athletics administration",
+    "start_year": 2017,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": true,
+    "evidence": "leading the Pioneer Athletic Department after being hired in April 2017"
+   },
+   {
+    "org": "Salem State University",
+    "level": "NCAA D-III",
+    "role": "Senior Associate Director of Athletics & Recreation",
+    "sport": "athletics administration",
+    "start_year": 2005,
+    "end_year": 2017,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "spending 12 years at Salem State University, a NCAA Division III Member in MA, as the Senior Associate Director"
+   },
+   {
+    "org": "College of St. Rose",
+    "level": "NCAA D-II",
+    "role": "athletics business administrator",
+    "sport": "athletics administration",
+    "start_year": null,
+    "end_year": null,
+    "as_player": false,
+    "years_explicit": false,
+    "evidence": "Doviak served as the athletics business administrator at the College of St. Rose"
+   },
+   {
+    "org": "SUNY Cortland",
+    "level": "NCAA D-III",
+    "role": "player",
+    "sport": "baseball",
+    "start_year": null,
+    "end_year": null,
+    "as_player": true,
+    "years_explicit": false,
+    "evidence": "While at Cortland, Doviak was a member of the baseball team"
+   }
+  ],
+  "notes": "Salem State years derived (12 years before 2017). MBA from College of St. Rose. NCAA committee service not counted as stints."
+ }
+]
