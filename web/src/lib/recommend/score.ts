@@ -103,8 +103,8 @@ function stintSeasons(s: Pick<StintInput, "startYear" | "endYear" | "isCurrent">
 /**
  * The sides a title shows coordinator experience on. Only coordinator phrases count, each with its own side:
  * offensive or defensive coordinator (co- and assistant included, and OC/DC), pass or run game coordinator
- * (offense unless the phrase or the title's positions say defense), special teams coordinator, and recruiting
- * coordinator (the sides the title coaches). Video, academic, strength, camp, equipment, scout team and
+ * (offense unless the phrase or the title's positions say defense) and special teams coordinator. Recruiting
+ * coordinator runs recruiting, not a unit, so it does not count; nor do video, academic, strength, camp, equipment, scout team and
  * quality control coordinators are staff work, not coordinator history. JV roles never count.
  */
 export function coordinatorSides(title: string, c: TitleClass): FieldSide[] {
@@ -116,7 +116,6 @@ export function coordinatorSides(title: string, c: TitleClass): FieldSide[] {
   const defensivePositions = c.groups.some((g) => g === "dl" || g === "lb" || g === "db") && !c.groups.some((g) => ["qb", "rb", "wr", "te", "ol"].includes(g));
   for (const m of lower.matchAll(/(defensive\s+)?(pass(ing)?|run(ning)?)[- ]game coordinator/g)) out.add(m[1] || defensivePositions ? "defense" : "offense");
   if (/special teams coordinator|\bSTC\b/i.test(title)) out.add("special_teams");
-  if (/recruiting coordinator/.test(lower)) for (const f of c.sides) if (f !== "staff") out.add(f);
   return FIELD_SIDES.filter((f) => out.has(f));
 }
 

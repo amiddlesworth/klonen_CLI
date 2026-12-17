@@ -314,7 +314,7 @@ describe("coordinator history", () => {
     expect(sides("Defensive Pass Game Coordinator / Safeties")).toEqual(["defense"]);
     expect(sides("Pass Game Coordinator / Cornerbacks")).toEqual(["defense"]);
     expect(sides("Passing Game Coordinator / Wide Receivers")).toEqual(["offense"]);
-    expect(sides("Recruiting Coordinator / Linebackers")).toEqual(["defense"]);
+    expect(sides("Recruiting Coordinator / Linebackers")).toEqual([]);
     expect(sides("Special Teams Coordinator / Running Backs")).toEqual(["special_teams"]);
     expect(sides("Defensive Coordinator / Special Teams")).toEqual(["defense"]);
   });
@@ -347,8 +347,10 @@ describe("good fit for a coordinator opening, below coordinator", () => {
     expect(fresh.shown).toBe(true);
     expect(fresh.good).toBe(false);
     expect(fresh.reasons.map((r) => r.text)).toContain("No coordinator role on defense in your record yet");
-    const withRc = scoreOpening(dbCoach(2025, D3, [stint("Recruiting Coordinator / Safeties", D3, 2022, 2024)]), job(1, "Defensive Coordinator", D2))!;
-    expect(withRc.good).toBe(true);
+    const withRc = scoreOpening(dbCoach(2025, D3, [stint("Defensive Pass Game Coordinator / Safeties", D3, 2022, 2024)]), job(1, "Defensive Coordinator", D2))!;
+    const recruitingOnly = scoreOpening(dbCoach(2025, D3, [stint("Recruiting Coordinator / Safeties", D3, 2022, 2024)]), job(1, "Defensive Coordinator", D2))!;
+    expect(recruitingOnly.good).toBe(false);
+    expect(recruitingOnly.reasons.map((r) => r.text)).toContain("No coordinator role on defense in your record yet");
     expect(withRc.reasons.map((r) => r.text).join(" ")).not.toMatch(/No coordinator role/);
   });
   it("does not count coordinator history from the other side", () => {
