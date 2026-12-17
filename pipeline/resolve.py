@@ -2820,6 +2820,10 @@ def main(extract_dir: Path, out_dir: Path | None = None, salary_file: Path | Non
         "people_with_bio_excerpt": sum(1 for p in people if p["bioExcerpt"]),
         "current_season": CURRENT_SEASON,
     }
+    # athletic directors and football sport administrators from the athletics staff directories (ad_merge.py):
+    # adds their people, tenures, program_admins.json and the administration edges to the files just written
+    import ad_merge
+    stats["athletic_directors"] = ad_merge.merge(out_dir)
     (out_dir / "stats.json").write_text(json.dumps(stats, indent=1))
     print(json.dumps(stats, indent=1))
     return stats

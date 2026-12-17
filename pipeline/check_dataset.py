@@ -2,6 +2,11 @@
 
 Checks data/{organizations,people,tenures,tree_edges,stats}.json, independently of
 resolve.py's internals:
+  - athletics administration (ad_merge.py): administration stints are sport 'athletics'; an
+    administrator added from a directory has one current administration stint, a coach the
+    directory also lists keeps the coaching stint as current; edges with context 'administration'
+    (worked_alongside, hired_by) only over seasons both stints cover, one per administrator, coach
+    and org, and hired_by only when an AD-titled stint started before the head coach's first season
   - every staffed program has exactly one current varsity head coach, or is listed in
     stats.json head_coach_exceptions with a reason
   - no self edges; no duplicate person names within a program
@@ -52,6 +57,9 @@ DEMO_PERSON = ("p-justin-leatherman", "justin-leatherman", "ncaa-2751")
 ANNOTATION_IN_ROLE = re.compile(
     r"\([^()]*\b(?:bio|per bio|not stated|not specified|unspecified|implied|implying|likely|presumably|"
     r"current title|header title|per title)\b[^()]*\)|^(?:role|position|title) not stated$", re.I)
+# The head of athletics (athletic_directors.is_ad_title is the full rule; this is the check's coarse version)
+AD_TITLE = re.compile(r"director\s+of\s+(?:intercollegiate\s+)?athletics|athletics?\s+director|\bAD\b|vice\s+(?:president|chancellor)|"
+                      r"chief\s+athletics?\s+officer|executive\s+director", re.I)
 # Roles that name no job: they are roleGroup 'other'
 PLACEHOLDER = re.compile(
     r"^(?:(?:football|coaching|team|program)\s+)*(?:coach(?:ing)?|staff(?:\s+member)?|member|role|position|unspecified|"
@@ -164,9 +172,13 @@ def main() -> int:
             fail(f"no stint after {season}", (t["personId"], t["orgId"], s, e))
         if t["isCurrent"]:
             current[t["personId"]].append(t)
-        if t.get("sport", "football") != "football" and t["roleGroup"] not in ("other", "player"):
+        if t["roleGroup"] == "administration" and (t.get("sport") != "athletics" or t["asPlayer"]):
+            fail("administration stints are sport athletics and not playing", (t["personId"], t["role"], t.get("sport")))
+        if t.get("sport", "football") != "football" and t["roleGroup"] not in ("other", "player", "administration"):
             fail("non-football stints carry no football role group", (t["personId"], t["role"], t["sport"], t["roleGroup"]))
         role = t["role"]
+        if t["roleGroup"] == "administration" and t.get("sport") == "athletics":
+            continue  # the title exactly as the athletics directory publishes it ("Dr. Howard Gillis (1967) Director of Athletics")
         if re.search(r"\b(19|20)\d{2}\b", role) or re.search(r"\(\s*\d+\s*(years?|seasons?)\s*\)", role, re.I):
             fail("roles carry no years or season counts", role)
         if re.search(r"[/|]\s*coach\.?\s*$", role, re.I) or ";" in re.sub(r"\([^()]*\)", "", role):
@@ -185,6 +197,10 @@ def main() -> int:
             fail("football-staff support work is sport football", (t["personId"], role, sport))
     for p in people:
         cs = current.get(p["id"], [])
+        if p["roleGroup"] != "administration":
+            # a coach the athletics directory also lists as AD or football administrator: the coaching stint is the
+            # person's current stint; the administration job is shown from program_admins
+            cs = [t for t in cs if t["roleGroup"] != "administration"]
         if len(cs) != 1:
             fail("exactly one current stint per person", (p["id"], len(cs)))
             continue
@@ -193,7 +209,7 @@ def main() -> int:
             fail("current stint is at the person's current org", p["id"])
         if c["roleGroup"] != p["roleGroup"]:
             fail("person roleGroup equals the current stint's", (p["id"], p["roleGroup"], c["roleGroup"]))
-        if c.get("sport", "football") != "football":
+        if c.get("sport", "football") != "football" and p["roleGroup"] != "administration":
             fail("current stint is a football stint", p["id"])
 
     # ---------------------------------------------------------------- end years against the source
@@ -284,7 +300,8 @@ def main() -> int:
     exceptions = {x["programId"]: x for x in stats.get("head_coach_exceptions", [])}
     staffed = defaultdict(list)
     for p in people:
-        staffed[p["currentOrgId"]].append(p)
+        if p["roleGroup"] != "administration":  # an AD from the athletics directory doesn't make a program staffed
+            staffed[p["currentOrgId"]].append(p)
     one_hc = 0
     for prog, ppl in staffed.items():
         hcs = [p for p in ppl if p["roleGroup"] == "head_coach"]
@@ -307,8 +324,42 @@ def main() -> int:
             seasons[t["orgId"]][t["personId"]][0 if t["roleGroup"] == "head_coach" else 1] |= set(range(sp[0], sp[1] + 1))
     pair_years = defaultdict(lambda: defaultdict(set))  # (org, unordered pair) -> kind -> years
     key_rows = defaultdict(list)
+    admin_seasons = defaultdict(lambda: defaultdict(set))  # org -> person -> administration seasons
+    admin_starts = defaultdict(lambda: defaultdict(set))  # org -> person -> start years of AD-titled stints
+    for t in tenures:
+        if t["roleGroup"] == "administration":
+            sp = span(t, season)
+            if sp:
+                admin_seasons[t["orgId"]][t["personId"]] |= set(range(sp[0], sp[1] + 1))
+                if t["startYear"] is not None and AD_TITLE.search(t["role"]):
+                    admin_starts[t["orgId"]][t["personId"]].add(t["startYear"])
+    hc_starts = defaultdict(set)  # (org, person) -> head coaching start years
+    for t in tenures:
+        if t["roleGroup"] == "head_coach" and not t["asPlayer"] and t["startYear"] is not None:
+            hc_starts[(t["orgId"], t["personId"])].add(t["startYear"])
+    admin_pairs = Counter()
     for e in edges:
         a, b, oid, lo, hi = e["mentorId"], e["menteeId"], e["orgId"], e["startYear"], e["endYear"]
+        if e.get("context") == "administration":
+            # administrator (mentorId) and football coach (menteeId) at one school in the same seasons (ad_merge.py)
+            years = set(range(lo, hi + 1)) if lo is not None and hi is not None and hi >= lo else set()
+            if not years:
+                fail("administration edges have a valid year range", e)
+                continue
+            if not years <= admin_seasons[oid][a] or not years <= (seasons[oid][b][0] | seasons[oid][b][1]):
+                fail("administration edges only over overlapping seasons", e)
+            if e["kind"] == "hired_by" and e.get("basis") == "stated_in_bio":
+                if not e.get("evidence") or not e.get("sourceUrl"):
+                    fail("a stated hire carries its evidence and bio", e)
+            elif e["kind"] == "hired_by":
+                if e.get("basis") != "inferred_from_dates":
+                    fail("hired_by is inferred from dates or stated in a bio", e)
+                if lo not in hc_starts[(oid, b)] or not any(s0 < lo for s0 in admin_starts[oid][a]):
+                    fail("hired_by only when an AD-titled stint started before the head coach's first season", e)
+            elif e["kind"] != "worked_alongside":
+                fail("administration edge kind is known", e)
+            admin_pairs[(a, b, oid)] += 1
+            continue
         if a == b:
             fail("no self edges", e)
             continue
@@ -340,6 +391,9 @@ def main() -> int:
             fail("one row per contiguous interval (no overlapping rows)", e)
         pair_years[pair][e["kind"]] |= years
         key_rows[(e["kind"], a, b, oid)].append((lo, hi))
+    for k, n in admin_pairs.items():
+        if n > 1:
+            fail("one administration edge per administrator, coach and org", k)
     for pair, kinds in pair_years.items():
         if kinds["worked_under"] & kinds["worked_alongside"]:
             fail("never both edge kinds for one pair, org and season", pair)
@@ -410,9 +464,11 @@ def main() -> int:
                 fail("NCAA football levels come from ncaa_mfb.json", (o["id"], o["level"], want))
 
     # ---------------------------------------------------------------- report
-    kinds = Counter(e["kind"] for e in edges)
+    kinds = Counter(e["kind"] for e in edges if e.get("context") != "administration")
+    admin_kinds = Counter(e["kind"] for e in edges if e.get("context") == "administration")
     print(f"organizations {len(orgs)}  people {len(people)}  tenures {len(tenures)}  edges {len(edges)} "
-          f"(worked_under {kinds['worked_under']}, worked_alongside {kinds['worked_alongside']})")
+          f"(worked_under {kinds['worked_under']}, worked_alongside {kinds['worked_alongside']}; administration: "
+          f"worked_alongside {admin_kinds['worked_alongside']}, hired_by {admin_kinds['hired_by']})")
     print(f"staffed programs {len(staffed)}: {one_hc} with exactly one current head coach, "
           f"{len(exceptions)} documented exceptions: " + "; ".join(f"{k} ({v['reason']})" for k, v in exceptions.items()))
     print(f"non-football tenures {sum(1 for t in tenures if t.get('sport', 'football') != 'football')}, "
@@ -461,4 +517,6 @@ def main() -> int:
 
 
 if __name__ == "__main__":
+    if "--data" in sys.argv[1:]:  # check another copy of the files (a trial merge)
+        DATA = Path(sys.argv[sys.argv.index("--data") + 1])
     sys.exit(main())
