@@ -57,6 +57,7 @@ import datetime as dt
 import hashlib
 import html as htmllib
 import json
+import os
 import random
 import re
 import sys
@@ -80,7 +81,10 @@ OUT_DIR = L.OUT_DIR
 MANIFEST = L.MANIFEST
 EXCLUDE = Path(__file__).resolve().parent / "logos_commons_exclude.json"
 
-UA = "coach-network-logo-fetch/0.1 (private research prototype)"
+# Wikimedia's robot policy wants contact details in the User-Agent; they come from the
+# environment so no address is committed to the repo.
+_CONTACT = os.environ.get("LOGO_FETCH_CONTACT", "").strip()
+UA = f"coach-network-logo-fetch/0.1 (private research prototype; {_CONTACT})" if _CONTACT else "coach-network-logo-fetch/0.1 (private research prototype)"
 HEADERS = {"User-Agent": UA, "Api-User-Agent": UA}
 SPARQL = "https://query.wikidata.org/sparql"
 COMMONS_API = "https://commons.wikimedia.org/w/api.php"
