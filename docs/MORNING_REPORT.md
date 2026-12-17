@@ -129,6 +129,14 @@ Fixes from the audit have shipped, along with the long-bio re-extraction.
 - **"Good fit" is now stricter:** a coordinator job is a good fit for a position coach only with coordinator history on that side (pass/run game and recruiting coordinator count) or 5+ seasons on that side and no level step up; a head coach job needs a 2+ season coordinator stint; staff jobs match the exact kind (equipment, S&C, video, recruiting, operations) done in the last 4 seasons, and on-field coaches never see them. Good fits fell from 3,585 to 1,882 coaches (Midwestern State OC 2,007 -> 1,125, Memphis equipment 716 -> 93).
 - **What's thin:** only 9 real postings, 4 of them generic "Assistant Football Coach", none a defensive position job. Most good fits come from one D-II offensive coordinator posting and one FCS head coach posting. More postings fix this: the Workday retry (up to 36 schools) and more public job boards.
 
+## Athletic directors (new): the hiring managers
+
+- **Who hires:** a head coach job shows its **hiring manager**, the athletic director; an assistant job shows the head coach, with the AD under "Also involved". Each has a profile and your way in. Example: Southeastern Louisiana's head coach job (/jobs/9) names Jay Artigues, Director of Athletics.
+- **Coverage:** ADs at 458 of 883 programs (D-II 142/161, D-III 164/244, NAIA 56/96, FCS 55/128, FBS 31/138, JUCO 10/116), from each school's own staff directory. The NCAA, NAIA, NJCAA and CCCAA directories block automated access, so they were skipped, and so were sites that had already blocked us. Football sport administrators: 38 programs.
+- **Connections:** 6,915 AD and coach overlaps at the same school, plus 72 "AD when hired" links. 71 of those are inferred from dates in the AD's own bio, and one is quoted (Norfolk State hiring Michael Vick). Recommended openings now rank a link to the hiring manager above other links.
+- **Rowan:** Shawn Tucker, Director of Athletics since spring 2025 (the bio says so). Rowan's program page shows Tucker, and Tucker's profile lists the Rowan staff. Pat Ruley started in 2024, before Tucker, so the link is "worked alongside", not "AD when hired".
+- **Your call:** AD career histories are bundled but not extracted (455 programs). The run command is in docs/STATUS.md. Employer accounts are described as belonging to the AD's office; no real person is marked claimed.
+
 ## How to run things
 
 ```sh
