@@ -42,6 +42,9 @@ const nextConfig: NextConfig = {
   // .next folder that a running `next dev` rewrites (a shared .next made `next start` return 500)
   distDir: process.env.NEXT_DIST_DIR || ".next",
   devIndicators: false,
+  // Program logo uploads (lib/actions/programLogo.ts) send a file of up to 1 MB through a server action;
+  // the default 1 MB body limit would refuse a file right at the limit once the form fields are added.
+  experimental: { serverActions: { bodySizeLimit: "2mb" } },
   poweredByHeader: false,
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];

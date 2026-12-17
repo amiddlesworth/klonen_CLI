@@ -6,6 +6,7 @@ import { ALUMNI_PAGE_SIZE } from "@/components/program/AlumniList";
 import { AlumniTab } from "@/components/program/AlumniTab";
 import { FollowButton } from "@/components/program/FollowButton";
 import { JobsTab } from "@/components/program/JobsTab";
+import { LogoUploadButton } from "@/components/program/LogoUploadButton";
 import { LightOrgPage } from "@/components/program/LightOrgPage";
 import { ProgramHeader } from "@/components/program/ProgramHeader";
 import { ProgramJsonLd } from "@/components/program/ProgramJsonLd";
@@ -42,6 +43,7 @@ import {
   type ProgramCounts,
   type ProgramOrg,
 } from "@/lib/queries/program";
+import { canManageProgramLogo, getPublicProgramLogo, getScopedProgramLogo } from "@/lib/queries/programLogo";
 import { getStaffHistory } from "@/lib/queries/staffHistory";
 import { getSession } from "@/lib/session";
 import { SITE_URL } from "@/lib/site";
@@ -154,6 +156,11 @@ export default async function ProgramPage({ params, searchParams }: PageProps) {
   const isOwnEmployer = isOwnProgram && isEmployer;
   const isOwnCoach = isOwnProgram && !isEmployer;
   const headCoaches = staff.find((u) => u.unit === "head")?.people ?? [];
+  // The program's own account may upload its logo; a demo upload shows only in this browser (lib/actions/programLogo.ts).
+  const canEditLogo = canManageProgramLogo(session?.user, org.id);
+  const scopedLogo = canEditLogo && session?.user.isDemo ? await getScopedProgramLogo(org.id) : null;
+  const hasPublicUpload = canEditLogo && !session?.user.isDemo && !!(await getPublicProgramLogo(org.id));
+  const headerOrg = scopedLogo ? { ...org, logoUrl: scopedLogo.url, logoTile: scopedLogo.tile } : org;
   const staffRead = counts.staff > 0;
 
   const stats: Stat[] = [
@@ -222,13 +229,25 @@ export default async function ProgramPage({ params, searchParams }: PageProps) {
     <TwoColumnLayout railLabel={`More about ${org.shortName}`} rail={rail}>
       <ProgramJsonLd org={org} url={`${origin}${tabHref(org.slug, "staff")}`} origin={origin} headCoaches={headCoaches} />
       <ProgramHeader
-        org={org}
+        org={headerOrg}
         stats={stats}
         tabs={tabs}
         context={isOwnProgram ? "your program" : undefined}
         actions={
           <>
             {actions}
+            {canEditLogo && (
+              <LogoUploadButton
+                orgId={org.id}
+                shortName={org.shortName}
+                name={org.name}
+                logoUrl={headerOrg.logoUrl}
+                logoTile={headerOrg.logoTile}
+                hasUpload={!!scopedLogo || hasPublicUpload}
+                demo={!!session?.user.isDemo}
+                className="max-md:flex-1"
+              />
+            )}
             <ProgramMoreMenu path={tabHref(org.slug, "staff")} name={org.shortName} />
           </>
         }
