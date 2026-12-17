@@ -5,8 +5,8 @@ resolve.py's internals:
   - athletics administration (ad_merge.py): administration stints are sport 'athletics'; an
     administrator added from a directory has one current administration stint, a coach the
     directory also lists keeps the coaching stint as current; edges with context 'administration'
-    (worked_alongside, hired_by) only over seasons both stints cover, one per administrator, coach
-    and org, and hired_by only when an AD-titled stint started before the head coach's first season
+    (worked_alongside, hired_by) only over seasons both stints cover, never overlapping for one
+    administrator, coach and org, and hired_by only when an AD-titled stint started before the head coach's first season
   - every staffed program has exactly one current varsity head coach, or is listed in
     stats.json head_coach_exceptions with a reason
   - no self edges; no duplicate person names within a program
@@ -337,7 +337,7 @@ def main() -> int:
     for t in tenures:
         if t["roleGroup"] == "head_coach" and not t["asPlayer"] and t["startYear"] is not None:
             hc_starts[(t["orgId"], t["personId"])].add(t["startYear"])
-    admin_pairs = Counter()
+    admin_pairs: dict[tuple, set] = defaultdict(set)
     for e in edges:
         a, b, oid, lo, hi = e["mentorId"], e["menteeId"], e["orgId"], e["startYear"], e["endYear"]
         if e.get("context") == "administration":
@@ -358,7 +358,10 @@ def main() -> int:
                     fail("hired_by only when an AD-titled stint started before the head coach's first season", e)
             elif e["kind"] != "worked_alongside":
                 fail("administration edge kind is known", e)
-            admin_pairs[(a, b, oid)] += 1
+            k = (a, b, oid)
+            if admin_pairs[k] & years:
+                fail("administration edges of one pair and org do not overlap", e)
+            admin_pairs[k] |= years
             continue
         if a == b:
             fail("no self edges", e)
@@ -391,9 +394,6 @@ def main() -> int:
             fail("one row per contiguous interval (no overlapping rows)", e)
         pair_years[pair][e["kind"]] |= years
         key_rows[(e["kind"], a, b, oid)].append((lo, hi))
-    for k, n in admin_pairs.items():
-        if n > 1:
-            fail("one administration edge per administrator, coach and org", k)
     for pair, kinds in pair_years.items():
         if kinds["worked_under"] & kinds["worked_alongside"]:
             fail("never both edge kinds for one pair, org and season", pair)

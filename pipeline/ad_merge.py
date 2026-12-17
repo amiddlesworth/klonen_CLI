@@ -22,7 +22,7 @@ Tenures added
 Edges (tree_edges.json; every row added here carries "context": "administration" or, for coaching runs
 built from AD bios, "addedBy": "athletic_directors"):
   - worked_alongside: an administration stint and a football coaching stint at the same org overlap
-    (seasons by resolve.span; an undated stint never forms an edge).
+    (seasons by resolve.span; an undated stint never forms an edge); one row per contiguous run of shared seasons.
   - hired_by: the AD (an AD-titled stint with a known start year, from an extract or a sentence in the AD's own
     bio) started before the season a head coach's stint there started and was still AD then. Inferred from overlapping dates, never a stated fact ("basis": "inferred_from_dates");
     the app labels it "AD when hired". It replaces worked_alongside for that pair and org. A hire the AD's own
@@ -98,6 +98,14 @@ def _names_program(sentence: str, names: list[str]) -> bool:
     return not _OTHER_SCHOOL.search(sentence)
 
 
+def _bio_body(text: str, person: str) -> str:
+    """The bio text, with a name heading joined to the sentence it begins ("Shawn Tucker\nwas named ...")."""
+    body = text.split("\n---\n", 1)[-1]
+    if person:
+        body = re.sub(r"^\s*" + re.escape(person) + r"\s*\n", person + " ", body, count=1)
+    return body
+
+
 def _start_ok(sent: str, m: re.Match, interim_now: bool) -> bool:
     """The matched job is the head of athletics (not "Deputy"/"Associate"/"assistant principal and", not an award
     "Athletic Director of the Year"), and an interim start counts only for an AD who is still interim."""
@@ -116,7 +124,7 @@ def stated_ad_start(text: str, names: list[str], person: str = "", interim_now: 
     season as Director of Athletics in 2026-27" (2026 - 15, not stated outright). Only a clause that names this school
     or no school counts, so an earlier AD job elsewhere ("was named athletic director at Ripon College in 2015") never does.
     None when the bio says nothing of the kind."""
-    body = text.split("\n---\n", 1)[-1]
+    body = _bio_body(text, person)
     last = (person.split() or [""])[-1].lower()
     for sent in re.split(r"(?<=[.!?])\s+|\n+", body)[:40]:
         # about the bio's own subject: the surname, or a sentence that starts with a pronoun
@@ -154,7 +162,7 @@ _STATED_HIRE = [
 def stated_hires(text: str, person: str) -> list[tuple[str, str]]:
     """(name, evidence) for each head football coach the AD's own bio says the AD hired. The sentence has to be about
     the AD (the AD's surname, or a pronoun at its start), so "X was named head football coach" in a bio never counts."""
-    body = text.split("\n---\n", 1)[-1]
+    body = _bio_body(text, person)
     last = (person.split() or [""])[-1].lower()
     out = []
     for sent in re.split(r"(?<=[.!?])\s+|\n+", body):
@@ -299,12 +307,26 @@ def _years(start, end, current: bool) -> tuple[int, int] | None:
     return R.span({"startYear": start, "endYear": end, "isCurrent": current})
 
 
+def _runs(years: set[int]) -> list[tuple[int, int]]:
+    """Contiguous runs of seasons: {2016, 2020, 2021} -> [(2016, 2016), (2020, 2021)]."""
+    out: list[tuple[int, int]] = []
+    for y in sorted(years):
+        if out and y == out[-1][1] + 1:
+            out[-1] = (out[-1][0], y)
+        else:
+            out.append((y, y))
+    return out
+
+
 def build_admin_edges(tenures: list[dict], admin_person_ids: set[str]) -> list[dict]:
-    """worked_alongside / hired_by between administration stints and football coaching stints (see docstring)."""
+    """worked_alongside / hired_by between administration stints and football coaching stints (see docstring).
+    worked_alongside: one row per contiguous run of shared seasons. hired_by: one row over the head coaching
+    stint's shared seasons, in place of every worked_alongside row for that pair and org."""
     by_org: dict[str, list[dict]] = defaultdict(list)
     for t in tenures:
         by_org[t["orgId"]].append(t)
-    out: dict[tuple, dict] = {}
+    shared: dict[tuple, set[int]] = defaultdict(set)
+    hired: dict[tuple, dict] = {}
     for oid, rows in by_org.items():
         admins = [t for t in rows if t["roleGroup"] == "administration" and t["personId"] in admin_person_ids]
         if not admins:
@@ -325,22 +347,26 @@ def build_admin_edges(tenures: list[dict], admin_person_ids: set[str]) -> list[d
                 lo, hi = max(sa[0], sc[0]), min(sa[1], sc[1])
                 if lo > hi:
                     continue
+                key = (a["personId"], c["personId"], oid)
+                shared[key] |= set(range(lo, hi + 1))
                 # strictly earlier: an AD named in the same year as the head coach's first season may have started
                 # after the hire (a December hire for next season), so that pair stays worked_alongside
-                hired = (is_ad and c["roleGroup"] == "head_coach" and a.get("startYear") is not None
-                         and c.get("startYear") is not None and a["startYear"] < c["startYear"] <= sa[1])
-                key = (a["personId"], c["personId"], oid)
-                prev = out.get(key)
-                if hired:
-                    e = {"kind": "hired_by", "mentorId": a["personId"], "menteeId": c["personId"], "orgId": oid,
-                         "startYear": c["startYear"], "endYear": hi, "context": "administration", "basis": "inferred_from_dates"}
-                    if not prev or prev["kind"] != "hired_by" or c["startYear"] > prev["startYear"]:
-                        out[key] = e
-                elif not prev or prev["kind"] == "worked_alongside":
-                    lo2, hi2 = (min(lo, prev["startYear"]), max(hi, prev["endYear"])) if prev else (lo, hi)
-                    out[key] = {"kind": "worked_alongside", "mentorId": a["personId"], "menteeId": c["personId"], "orgId": oid,
-                                "startYear": lo2, "endYear": hi2, "context": "administration"}
-    return sorted(out.values(), key=lambda e: (e["orgId"], e["mentorId"], e["menteeId"]))
+                if (is_ad and c["roleGroup"] == "head_coach" and a.get("startYear") is not None
+                        and c.get("startYear") is not None and a["startYear"] < c["startYear"] <= sa[1]):
+                    prev = hired.get(key)
+                    if not prev or c["startYear"] > prev["startYear"]:
+                        hired[key] = {"kind": "hired_by", "mentorId": a["personId"], "menteeId": c["personId"], "orgId": oid,
+                                      "startYear": c["startYear"], "endYear": hi, "context": "administration",
+                                      "basis": "inferred_from_dates"}
+    out = []
+    for key, years in shared.items():
+        if key in hired:
+            out.append(hired[key])
+            continue
+        for lo, hi in _runs(years):
+            out.append({"kind": "worked_alongside", "mentorId": key[0], "menteeId": key[1], "orgId": key[2],
+                        "startYear": lo, "endYear": hi, "context": "administration"})
+    return sorted(out, key=lambda e: (e["orgId"], e["mentorId"], e["menteeId"], e["startYear"]))
 
 
 def merge(data_dir: Path = DATA, ad_file: Path | None = None, extract_dir: Path | None = None) -> dict:
@@ -518,7 +544,10 @@ def merge(data_dir: Path = DATA, ad_file: Path | None = None, extract_dir: Path 
     for t in tenures:
         if t["roleGroup"] == "head_coach" and not t["asPlayer"] and t.get("sport", "football") == "football":
             hc_by_org[t["orgId"]].append(t)
-    edge_at = {(e["mentorId"], e["menteeId"], e["orgId"]): i for i, e in enumerate(admin_edges)}
+    edge_at: dict[tuple, list[int]] = defaultdict(list)
+    for i, e in enumerate(admin_edges):
+        edge_at[(e["mentorId"], e["menteeId"], e["orgId"])].append(i)
+    drop: set[int] = set()
     for t in new_tenures:
         b = bios.get(t.get("_bio") or "")
         if not b or not A.is_ad_title(t["role"]) or not (ROOT / b["file"]).exists():
@@ -532,13 +561,17 @@ def merge(data_dir: Path = DATA, ad_file: Path | None = None, extract_dir: Path 
                 stats["stated_hire_unmatched"] += 1
                 continue
             cid = cands.pop()
-            i = edge_at.get((t["personId"], cid, t["orgId"]))
-            if i is None:
+            idx = edge_at.get((t["personId"], cid, t["orgId"])) or []
+            if not idx:
                 stats["stated_hire_no_overlap"] += 1
                 continue  # no seasons in common on record: nothing to draw
-            e = admin_edges[i]
-            admin_edges[i] = dict(e, kind="hired_by", basis="stated_in_bio", evidence=ev, sourceUrl=t["_bio"])
+            # the latest run of shared seasons carries the stated hire; any earlier runs go
+            idx = sorted(idx, key=lambda i: admin_edges[i]["startYear"])
+            e = admin_edges[idx[-1]]
+            admin_edges[idx[-1]] = dict(e, kind="hired_by", basis="stated_in_bio", evidence=ev, sourceUrl=t["_bio"])
+            drop |= set(idx[:-1])
             stats["stated_hire"] += 1
+    admin_edges = [e for i, e in enumerate(admin_edges) if i not in drop]
     # coaching runs from AD bios (a former coach's assistant years): the coaching tree rule, AD people only
     coach_orgs = {t["orgId"] for t in history if t["roleGroup"] not in ("administration",) and t["sport"] == "football"}
     known_orgs = {o["id"] for o in orgs if o.get("inRegistry") or o.get("kind") == "college"}

@@ -265,6 +265,7 @@ def test_stated_ad_start():
     names = ["Rowan", "Rowan University", "Profs"]
     cases = [
         ("Pat Doe was named Director of Athletics at Rowan University on July 1, 2019.", (2019, True)),
+        ("Pat Doe\nwas named Rowan University's director of athletics in the Spring of 2025 and began in June.", (2025, True)),
         ("Doe has served as Rowan's Director of Athletics since May of 2016.", (2016, True)),
         ("Pat Doe enters a 10th year as Director of Athletics in 2026-27.", (2017, False)),
         ("Before Rowan, Doe was named athletic director at Ripon College in 2015.", None),  # another school

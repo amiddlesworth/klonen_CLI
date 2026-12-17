@@ -193,24 +193,33 @@ def football_admin_title(title: str | None) -> bool:
 
 
 _BIO_FB_ADMIN = [
-    re.compile(r"\b(?:serves?|serving|acts?|works?)\s+as\s+(?:the\s+)?(?:primary\s+)?sport\s+(?:administrator|supervisor)\s+(?:for|of)\s+(?:the\s+)?(?:[A-Z][\w.'&]*\s+)?football\b", re.I),
-    re.compile(r"\bsport\s+(?:administrator|supervisor)\s+(?:for|of)\s+(?:the\s+)?(?:[A-Z][\w.'&]*\s+)?football\b", re.I),
-    re.compile(r"\bfootball(?:'s)?\s+sport\s+(?:administrator|supervisor)\b", re.I),
+    re.compile(r"\b(?:serves?|serving|is)\s+as\s+(?:the\s+)?(?:primary\s+)?sport\s+(?:administrator|supervisor)\s+(?:for|of|to)\s+(?:the\s+)?(?:[A-Z][\w.'&’]*\s+)?football\b", re.I),
+    re.compile(r"\b(?:is|as)\s+(?:the\s+)?(?:primary\s+)?sport\s+(?:administrator|supervisor)\s+(?:for|of|to)\s+(?:the\s+)?(?:[A-Z][\w.'&’]*\s+)?football\b", re.I),
+    re.compile(r"\bfootball(?:'s|’s)?\s+sport\s+(?:administrator|supervisor)\b", re.I),
     re.compile(r"\bsports?\s+(?:supervised|oversight|supervision|administered|administration)\s*:\s*[^\n]{0,80}\bfootball\b", re.I),
 ]
+# a sentence about another time or another job: "previously served as", "In that role, she served", "Prior to joining"
+_BIO_NOT_NOW = re.compile(r"\b(?:served|worked|acted|was|were|provided|oversaw|managed|handled|held|spent|previously|prior|before|formerly|former|while\s+at|secondary|"
+                          r"until|from\s+(?:19|20)\d{2})\b", re.I)
 
 
-def bio_states_football_admin(text: str) -> str | None:
-    """The sentence of a staff bio that states the person is football's sport administrator, or None.
-    Only explicit wording counts ("serves as the sport administrator for football", "Sport Oversight: Football");
-    "oversees the football budget" or a mention of football elsewhere does not."""
-    for rx in _BIO_FB_ADMIN:
-        m = rx.search(text or "")
-        if m:
-            s = max(text.rfind("\n", 0, m.start()), text.rfind(". ", 0, m.start()))
-            e_candidates = [i for i in (text.find("\n", m.end()), text.find(". ", m.end())) if i != -1]
-            e = min(e_candidates) if e_candidates else len(text)
-            return re.sub(r"\s+", " ", text[s + 1:e + 1]).strip()[:300]
+def bio_states_football_admin(text: str, person: str = "") -> str | None:
+    """The sentence of the person's own staff bio that states the person is now football's sport administrator, or
+    None. Only explicit present-tense wording counts ("serves as the sport administrator for football", "Sport
+    Oversight: Football"); a past role ("served as the sport administrator for football at Georgetown"), a secondary
+    sport administrator, another person's sentence ("Short serves as ..." in someone else's bio) and "oversees the
+    football budget" do not."""
+    body = (text or "").split("\n---\n", 1)[-1]
+    last = (person.split() or [""])[-1].lower()
+    for sent in re.split(r"(?<=[.!?])\s+|\n+", body):
+        if not any(rx.search(sent) for rx in _BIO_FB_ADMIN):
+            continue
+        if _BIO_NOT_NOW.search(sent):
+            continue
+        if last and last not in sent.lower() and not re.match(r"\s*(?:he|she|they|in\s+(?:addition|this|that|the)\b|additionally|also)", sent, re.I) \
+                and not re.match(r"\s*sports?\s+(?:supervised|oversight|supervision)", sent, re.I):
+            continue
+        return re.sub(r"\s+", " ", sent).strip()[:300]
     return None
 
 
@@ -550,21 +559,25 @@ def fetch_bios(rows: list[dict]) -> list[dict]:
     with cf.ThreadPoolExecutor(max_workers=24) as ex:
         index = list(ex.map(one, jobs))
     AD_BIOS_INDEX.write_text(json.dumps(index, indent=1))
-    # football sport administrator stated in a bio (the person's own staff bio says so)
+    bio_football_admins(rows, index)
+    return index
+
+
+def bio_football_admins(rows: list[dict], index: list[dict]) -> None:
+    """Football sport administrators the person's own staff bio names (replacing any found by an earlier run)."""
     by_url = {b["url"]: b for b in index if b["status"] == 200}
     for r in rows:
-        have = {f["name"].lower() for f in r.get("footballAdministrators") or []}
+        r["footballAdministrators"] = [f for f in r.get("footballAdministrators") or [] if f.get("statedBy") != "bio"]
+        have = {f["name"].lower() for f in r["footballAdministrators"]}
         for e in (r.get("topAdministrators") or []) + (r.get("athleticDirectors") or []):
             b = by_url.get(e.get("url"))
             if not b or e["name"].lower() in have:
                 continue
-            text = (ROOT / b["file"]).read_text().split("\n---\n", 1)[-1]
-            said = bio_states_football_admin(text)
+            said = bio_states_football_admin((ROOT / b["file"]).read_text(), e["name"])
             if said:
                 have.add(e["name"].lower())
-                r.setdefault("footballAdministrators", []).append(dict(e, statedBy="bio", evidence=said))
+                r["footballAdministrators"].append(dict(e, statedBy="bio", evidence=said))
     OUT.write_text(json.dumps(rows, indent=1, ensure_ascii=False) + "\n")
-    return index
 
 
 # ------------------------------------------------------------------ report
@@ -601,7 +614,9 @@ if __name__ == "__main__":
     if cmd == "crawl":
         print_report(crawl_all(only))
     elif cmd == "reparse":
-        print_report(reparse_cached(_load(OUT, [])))
+        rows = reparse_cached(_load(OUT, []))
+        bio_football_admins(rows, _load(AD_BIOS_INDEX, []))
+        print_report(rows)
     elif cmd == "bios":
         idx = fetch_bios(_load(OUT, []))
         print(f"bios: {sum(1 for b in idx if b['status'] == 200)}/{len(idx)} fetched; by role {dict(Counter(b['role'] for b in idx if b['status'] == 200))}")

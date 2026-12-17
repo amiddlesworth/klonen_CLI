@@ -2822,6 +2822,7 @@ def main(extract_dir: Path, out_dir: Path | None = None, salary_file: Path | Non
     }
     # athletic directors and football sport administrators from the athletics staff directories (ad_merge.py):
     # adds their people, tenures, program_admins.json and the administration edges to the files just written
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
     import ad_merge
     stats["athletic_directors"] = ad_merge.merge(out_dir)
     (out_dir / "stats.json").write_text(json.dumps(stats, indent=1))
