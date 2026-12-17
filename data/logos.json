@@ -6,7 +6,8 @@
   "image_url": "https://www.contracosta.edu/wp-content/uploads/2026/08/CCCLogoStacked_Blue-OL-no-White-Fill_WEB-1-scaled.png",
   "fetched_at": "2026-12-16T21:11:32+00:00",
   "kind": "webp",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "juco-laney",
@@ -15,7 +16,8 @@
   "image_url": "https://laney.edu/hubfs/2024-website-laney/logos/Laney-College-full-color-logo-landscape.svg",
   "fetched_at": "2026-12-16T21:03:44+00:00",
   "kind": "svg",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "juco-merced",
@@ -24,7 +26,34 @@
   "image_url": "https://www.mccd.edu/wp-content/themes/primary/frontend/static-html/favicons/apple-touch-icon.png?v=1.0.0",
   "fetched_at": "2026-12-16T21:11:32+00:00",
   "kind": "webp",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
+ },
+ {
+  "org_id": "ncaa-107",
+  "file": "/logos/ncaa-107.svg",
+  "source": "wikimedia_commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:California_Golden_Bears_logo.svg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/California_Golden_Bears_logo.svg",
+  "fetched_at": "2026-12-17T18:42:16+00:00",
+  "kind": "svg",
+  "tile": "light",
+  "commons_file": "File:California Golden Bears logo.svg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:California_Golden_Bears_logo.svg",
+  "wikidata_item": "Q2918860",
+  "wikidata_label": "California Golden Bears",
+  "wikidata_kind": "athletic_program",
+  "license": "public_domain",
+  "license_short": "Public domain",
+  "license_url": null,
+  "pd_kind": "PD textlogo",
+  "artist": "University of California, Berkeley",
+  "credit": "( Original text: Cal website ) [1]",
+  "usage_terms": "Public domain",
+  "attribution_required": false,
+  "restrictions": "trademarked",
+  "trademark_note": "School logos are trademarks of their schools. A free copyright licence or public-domain status on Wikimedia Commons does not grant trademark rights.",
+  "attribution": "California logo: “California Golden Bears logo.svg”, public domain (PD textlogo), via Wikimedia Commons."
  },
  {
   "org_id": "ncaa-110",
@@ -33,7 +62,8 @@
   "image_url": "https://uclabruins.com/imgproxy/cLwxfHfUxEhZS-uCkwoV42mcWE15BN2RimwqWzBVs5E/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3VjbGFicnVpbnMtY29tLXByb2QvMjAyNi8wNy8xNy9reklPeDBtTDZvZjJFZnE5NXljS0xCR29JYjNEQll0dGZuS1U3Wk5iLnBuZw.png",
   "fetched_at": "2026-12-16T21:07:15+00:00",
   "kind": "webp",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-1111",
@@ -42,7 +72,8 @@
   "image_url": "https://www.greenville.edu/images/logo.svg",
   "fetched_at": "2026-12-16T21:08:21+00:00",
   "kind": "svg",
-  "tile": "dark"
+  "tile": "dark",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-128",
@@ -51,7 +82,8 @@
   "image_url": "https://ucfknights.com/imgproxy/sMsfldr8MPE0gFJHHF7N2OL3R8W1TNIzpZPT_zITss0/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3VjZmtuaWdodHMtY29tLXByb2QvMjAyMy8wNy8xOS9RWjIxcXNiUnFoSjNIQTdSUWZROVJQNzAzZU9NMndJbTRyTGU1T1dxLnBuZw.png",
   "fetched_at": "2026-12-16T21:07:17+00:00",
   "kind": "webp",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-140",
@@ -60,7 +92,8 @@
   "image_url": "https://gobearcats.com/imgproxy/2aEpJFYciAKfqaKrTPSokUL4laP-HBuMBMHiEkDFSJI/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2dvYmVhcmNhdHMtY29tLXByb2QvMjAyNS8wNi8yNC9PTTdFWVpoM3ZTeEhwTXhDRkM3eW42TWJISTRqcHRXdEcwaU5QdUwyLnBuZw.png",
   "fetched_at": "2026-12-16T21:07:26+00:00",
   "kind": "webp",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-1461",
@@ -69,7 +102,8 @@
   "image_url": "https://wordpress.wilmington.edu/wp-content/uploads/2022/03/cropped-wilmington-logo.png",
   "fetched_at": "2026-12-16T21:11:26+00:00",
   "kind": "webp",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-147",
@@ -78,7 +112,8 @@
   "image_url": "https://clemsontigers.com/imgproxy/scFlfsc7PqhpZN-KYiu_SHruiC6ZiyNX5Z4aPzcYrYs/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2NsZW1zb250aWdlcnMtY29tLzIwMjUvMDEvVGlnZXJQYXdfT3JhbmdlX0xvZ28ucG5n.png",
   "fetched_at": "2026-12-16T21:07:26+00:00",
   "kind": "webp",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-192",
@@ -87,7 +122,8 @@
   "image_url": "https://www.dbq.edu/media/ud2020-global/img/ud-logo-sm.svg",
   "fetched_at": "2026-12-16T21:03:40+00:00",
   "kind": "svg",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-255",
@@ -96,7 +132,8 @@
   "image_url": "https://ramblinwreck.com/imgproxy/7HCCeLWEVyImTqAPLtC5Ot1h-CwdEgTKVmfUfM-4EZ0/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDI2LzA5LzEyL21Fb3lwMDJSS0FPNW1UNm5nMmJqa2V1UzZyNlppcXc0cWRVT2NkUWcucG5n.png",
   "fetched_at": "2026-12-16T21:08:16+00:00",
   "kind": "webp",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-30063",
@@ -105,7 +142,8 @@
   "image_url": "https://www.setonhill.edu/assets/images/system/header-logo.png",
   "fetched_at": "2026-12-16T21:10:30+00:00",
   "kind": "webp",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-31",
@@ -114,7 +152,8 @@
   "image_url": "https://arkansasrazorbacks.com/imgproxy/CIr6ckBoPg8ralnvXvKQELPPRijps3bwFaMu4YCr9RQ/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2Fya2Fuc2FzcmF6b3JiYWNrcy1jb20tcHJvZC8yMDIxLzEwL0Fya2Fuc2FzLUxvZ28ucG5n.png",
   "fetched_at": "2026-12-16T21:06:34+00:00",
   "kind": "webp",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-312",
@@ -123,7 +162,8 @@
   "image_url": "https://hawkeyesports.com/imgproxy/lqIqR-KX-uiWAl2iptdTd_w4XZt92_RhaVI7wm5Rmjw/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2hhd2tleWVzcG9ydHMtcHJvZC8yMDIxLzAyL2NmNTQwOTkwLWxvZ28tZTE3MjI4NzU3NTYxNzgucG5n.png",
   "fetched_at": "2026-12-16T21:08:33+00:00",
   "kind": "webp",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-334",
@@ -132,7 +172,8 @@
   "image_url": "https://storage.googleapis.com/ukathletics-com/2022/02/6f64212e-kentucky_wildcats_logo_white.svg",
   "fetched_at": "2026-12-16T21:08:38+00:00",
   "kind": "svg",
-  "tile": "dark"
+  "tile": "dark",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-365",
@@ -141,7 +182,8 @@
   "image_url": "https://storage.googleapis.com/lsusports-net-prod/2026/05/28/R4k9mFdByD6cJ8rfWJSbfklVz0emk5mmCldk8Uwl.svg",
   "fetched_at": "2026-12-16T21:08:42+00:00",
   "kind": "svg",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-37",
@@ -150,7 +192,8 @@
   "image_url": "https://auburntigers.com/imgproxy/lpTFv7s_4pupCzXkD5NCjIP8ZVvWSdfykjIsw13Ez1s/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2F1YnVybi1wcm9kLzIwMjQvMDIvMDcvaGtXdXV5U1dZS0plTXVGRE5xNEE1TFd1bnluU002NllFS2RxOGZhTi5wbmc.png",
   "fetched_at": "2026-12-16T21:03:38+00:00",
   "kind": "webp",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-463",
@@ -159,7 +202,8 @@
   "image_url": "https://huskers.com/imgproxy/ZiJjtEqnKPA1myTuNSKlu9ZwOxzMNJsiQimqg6svKs0/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2h1c2tlcnMtY29tLXByb2QvMjAyMy8wNi8yNy9xVkd3OVJidUZIQmxSTDU2VFBvZHBTMWhWNU5sVGlIVGt2Tk44RURlLnBuZw.png",
   "fetched_at": "2026-12-16T21:09:35+00:00",
   "kind": "webp",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-473",
@@ -168,7 +212,8 @@
   "image_url": "https://golobos.com/imgproxy/oiQryQzCqsHDYIEmPi6Z8nA7gOo86t_SFWdumo6uDAA/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2dvbG9ib3MtcHJvZC8yMDI1LzA4LzA0L1I2UEM5RTB4QWF3TmNkM3ltcTR4ZlVEUFlkMDIyRldwc0MyTms3UnoucG5n.png",
   "fetched_at": "2026-12-16T21:09:44+00:00",
   "kind": "webp",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-509",
@@ -177,7 +222,8 @@
   "image_url": "https://nusports.com/imgproxy/-T8ZOEaPM7_rdEAW8QsQyJgEvRCHk2xtTzY_cZFCN0c/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL251c3BvcnRzLWNvbS1wcm9kLzIwMjYvMDUvMTIvcmhpeEtDTVBsQWt6bFpZSkdtQkFQRjA4bTNjbmszRzF3TWMxYjBNWC5wbmc.png",
   "fetched_at": "2026-12-16T21:09:44+00:00",
   "kind": "webp",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-513",
@@ -186,7 +232,8 @@
   "image_url": "https://fightingirish.com/imgproxy/S6ZtZVKe3gvwwosuWfODJ0anhTC639cBBhFspkN669o/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2ZpZ2h0aW5naXJpc2gtY29tLzE5OTkvMTAvU2NyZWVuc2hvdC0yMDI1LTA5LTE4LTEyMTIyNi5wbmc.png",
   "fetched_at": "2026-12-16T21:03:42+00:00",
   "kind": "webp",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-523",
@@ -195,7 +242,8 @@
   "image_url": "https://storage.googleapis.com/odu-prod/2024/01/30/xBMoWvyPpGkoxusU6xBjvHqaFyudEUBSwhiZF7w1.svg",
   "fetched_at": "2026-12-16T21:09:55+00:00",
   "kind": "svg",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-539",
@@ -204,7 +252,8 @@
   "image_url": "https://storage.googleapis.com/gopsusports-prod/2023/08/15/MaYw6tVe6WNWpZjbTGrzurdyDQA8ROKGMCGwyYjb.svg",
   "fetched_at": "2026-12-16T21:09:55+00:00",
   "kind": "svg",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-559",
@@ -213,7 +262,8 @@
   "image_url": "https://purduesports.com/imgproxy/ugwgu05fPafvE83n5CF6L7Yb7_IKZLY7yIn_xw9Rp_0/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3B1cmR1ZXNwb3J0cy1jb20tcHJvZC8yMDI1LzA1LzE2LzZ1YmMwajA0cnI5TDlTbjlhOHliTUZOY2pGMEFLeDZyTlRMeGFwOEEud2VicA.webp",
   "fetched_at": "2026-12-16T21:09:59+00:00",
   "kind": "webp",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-563",
@@ -222,7 +272,8 @@
   "image_url": "https://radfordathletics.com:443/images/logos/site/site.png",
   "fetched_at": "2026-12-16T21:18:53+00:00",
   "kind": "webp",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-581",
@@ -231,7 +282,8 @@
   "image_url": "https://www.rochester.edu/assets/images/brand/logos/primary_horizontal_navy.svg",
   "fetched_at": "2026-12-16T21:10:08+00:00",
   "kind": "svg",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-585",
@@ -240,7 +292,8 @@
   "image_url": "https://www.rose-hulman.edu/apple-icon-144x144.png",
   "fetched_at": "2026-12-16T21:10:10+00:00",
   "kind": "webp",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-590",
@@ -249,7 +302,8 @@
   "image_url": "https://sacredheartpioneers.com/images/logos/site/site.png",
   "fetched_at": "2026-12-16T21:18:58+00:00",
   "kind": "webp",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-610",
@@ -258,7 +312,8 @@
   "image_url": "https://smcgaels.com:443/images/logos/site/site.png",
   "fetched_at": "2026-12-16T21:19:17+00:00",
   "kind": "webp",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-626",
@@ -267,7 +322,8 @@
   "image_url": "https://goaztecs.com/imgproxy/Agj2i_4soC_-Ok_v2lX0oX42TXj00UfX8Lm_ATYLilc/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3Nkc3UtcHJvZC8yMDI0LzA2LzIxLzdhU2VvdHZFR2FIWElUc21QS2U0STc4TFJjTXR0ZFFwdW5ZY2tCMjMucG5n.png",
   "fetched_at": "2026-12-16T21:10:25+00:00",
   "kind": "webp",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-630",
@@ -276,7 +332,8 @@
   "image_url": "https://sjsuspartans.com/imgproxy/U6ZrqOI0LerWRh_fv4b5gD8-wh-CNjZipg5SA51_GHA/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3Nhbi1qb3NlLXN0YXRlLXByb2QvMjAyMy8wNi8yNi9RdnBFU1Bac29TMFpLd3NaMFJIcG9TeWNhRTRZRVNGT2xzWEdWNXl4LnBuZw.png",
   "fetched_at": "2026-12-16T21:10:25+00:00",
   "kind": "webp",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-648",
@@ -285,7 +342,8 @@
   "image_url": "https://storage.googleapis.com/gamecocksonline-com/2022/06/e1edefb7-main_logo.png",
   "fetched_at": "2026-12-16T21:10:39+00:00",
   "kind": "webp",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-673",
@@ -294,7 +352,8 @@
   "image_url": "https://springfield.edu/sites/default/files/icons/android-icon-192x192.png",
   "fetched_at": "2026-12-16T21:10:39+00:00",
   "kind": "webp",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-674",
@@ -303,7 +362,8 @@
   "image_url": "https://gostanford.com/imgproxy/mLh1IDhoVvE7FvxYyA9-mm7H4xsBfZav1GpqubfSK0E/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3N0YW5mb3JkLXByb2QvMjAyNC8wMy8yMC9hVXJvSkRQeEVBQzFBRE53M3M2YjBRQWNlcmd2WW9EOXRabHVsZHRrLnBuZw.png",
   "fetched_at": "2026-12-16T21:10:48+00:00",
   "kind": "webp",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-697",
@@ -312,7 +372,8 @@
   "image_url": "https://12thman.com/imgproxy/6IspY0Y1Ugi4R0toaeRdPgx5RliwAe8sSVCE0eRAW2A/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tLzEydGhtYW4tY29tLXByb2QvMjAyNi8wNi8yNi9rd3lCN2JzUkM3M2dPY0E0VU5MeXFrNm5wWWRVMnRTWVpidUtBN2pGLnBuZw.png",
   "fetched_at": "2026-12-16T21:10:51+00:00",
   "kind": "webp",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-706",
@@ -321,7 +382,8 @@
   "image_url": "https://storage.googleapis.com/goutsa-prod/2023/08/08/TAyJWXCYzLzs8iqahUISDpVbdwrLlCA7NLXCYCKV.svg",
   "fetched_at": "2026-12-16T21:11:01+00:00",
   "kind": "svg",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-736",
@@ -330,7 +392,8 @@
   "image_url": "https://vucommodores.com/imgproxy/DGX-CboW85TwSv2cxTld1thqY_UAVghlj6zJSve1KYg/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3Z1Y29tbW9kb3Jlcy1wcm9kLzIwMjYvMDcvMjkvbW1lRk9HNXhSbG1VSk1Idlp4WmhNT09GTlBmY3dVM2gydDZZRmNmMS5wbmc.png",
   "fetched_at": "2026-12-16T21:11:01+00:00",
   "kind": "webp",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-740",
@@ -339,7 +402,8 @@
   "image_url": "https://vcuathletics.com/images/logos/site/site.png",
   "fetched_at": "2026-12-16T21:19:48+00:00",
   "kind": "webp",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-742",
@@ -348,7 +412,8 @@
   "image_url": "https://hokiesports.com/imgproxy/FNEpBtpXKou1WseMU5HcoTNNJvWe5iTuBEEd8W-gmXU/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3ZpcmdpbmlhdGVjaC1wcm9kLzIwMjQvMDMvMTkvS1EzUnNZS2RoMEZUdEp4R1dnR3ROcG5SamgwRDlkMVJuNklOMGY5Qy5wbmc.png",
   "fetched_at": "2026-12-16T21:11:10+00:00",
   "kind": "webp",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-746",
@@ -357,7 +422,8 @@
   "image_url": "https://virginiasports.com/imgproxy/5DhgCEZUkMe6niTNt3D9Qa1MY7F86yJ9jNyxt-A57OM/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3Zpcmdpbmlhc3BvcnRzLWNvbS1wcm9kLzIwMjUvMTAvMDYvV1RsOEVkdzNLV3g5RnpIczVNOHhiOG5BZzhoNnE1ODVMZ3Y0bGI0Wi5wbmc.png",
   "fetched_at": "2026-12-16T21:11:10+00:00",
   "kind": "webp",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-754",
@@ -366,7 +432,8 @@
   "image_url": "https://wsucougars.com/imgproxy/LzLTuMP5cwHKFuDLyC7HQTr4UkdA1E1At6M5vn8hS0w/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3dzdWNvdWdhcnMtY29tLXByb2QvMjAyNi8wNi8xMi9IVkNBVHVuUXJFWFE5NjlHeW9admtjQVc1MUZTbnY1NTF0azBTQXZTLnBuZw.png",
   "fetched_at": "2026-12-16T21:11:10+00:00",
   "kind": "webp",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-756",
@@ -375,7 +442,8 @@
   "image_url": "https://gohuskies.com/images/logos/site/site.png",
   "fetched_at": "2026-12-16T21:11:10+00:00",
   "kind": "webp",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-77",
@@ -384,7 +452,8 @@
   "image_url": "https://byucougars.com/imgproxy/1SbBTcndR1Ukz3g3SapGtVF8EBCDHeaFd_PSYselmFI/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2J5dWNvdWdhcnMtcHJvZC8yMDIzLzA3LzI2L0pNWFZPYTZaallob2dWUWN6djBibFU0MkJZbHNpYWxnWmgwMW8weXYucG5n.png",
   "fetched_at": "2026-12-16T21:07:14+00:00",
   "kind": "webp",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  },
  {
   "org_id": "ncaa-773",
@@ -393,6 +462,7 @@
   "image_url": "https://www.mcdaniel.edu/themes/custom/newcity/logo.svg",
   "fetched_at": "2026-12-16T21:09:18+00:00",
   "kind": "svg",
-  "tile": "light"
+  "tile": "light",
+  "source": "school_site"
  }
 ]
