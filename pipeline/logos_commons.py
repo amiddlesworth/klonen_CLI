@@ -89,7 +89,7 @@ HEADERS = {"User-Agent": UA, "Api-User-Agent": UA}
 SPARQL = "https://query.wikidata.org/sparql"
 COMMONS_API = "https://commons.wikimedia.org/w/api.php"
 UPLOAD = "upload.wikimedia.org"
-REQUEST_GAP = 1.1
+REQUEST_GAP = float(os.environ.get("LOGO_FETCH_GAP", "1.1"))  # seconds between requests; raise it if Wikimedia asks us to slow down
 MAX_SVG_ORIGINAL = 400_000
 THUMB_WIDTH = 250
 
