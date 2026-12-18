@@ -8,6 +8,7 @@ NC/ND, GFDL-only and missing licences rejected), file-name checks, thumbnail URL
 the attribution line, and that the polite client honours Retry-After and caches.
 """
 import json
+import re
 import sys
 import tempfile
 import traceback
@@ -186,7 +187,10 @@ def test_retry_after_and_cache():
             assert st == 200 and json.loads(body) == {"ok": 1}
             assert sleeps[0] == 7 and len(calls) == 3, sleeps
             assert all(h["User-Agent"] == C.UA for h in calls)
-            assert "@" not in C.UA
+            # The contact comes only from the environment, never from the source file.
+            assert "@" not in C.UA or C._CONTACT and C._CONTACT in C.UA
+            src = (Path(C.__file__)).read_text()
+            assert not re.search(r"[\w.+-]+@[\w-]+\.[\w.]+", src), "no address committed in logos_commons.py"
             st2, body2, _ = C.http_get("https://commons.wikimedia.org/w/api.php", {"a": 1})  # from the cache
             assert st2 == 200 and body2 == body and len(calls) == 3
         finally:
