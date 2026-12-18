@@ -822356,13 +822356,14 @@
   "context": "administration"
  },
  {
-  "kind": "worked_alongside",
+  "kind": "hired_by",
   "mentorId": "p-suzanne-sanregret",
   "menteeId": "p-dan-mettlach",
   "orgId": "ncaa-417",
-  "startYear": 2017,
+  "startYear": 2023,
   "endYear": 2026,
-  "context": "administration"
+  "context": "administration",
+  "basis": "inferred_from_dates"
  },
  {
   "kind": "worked_alongside",

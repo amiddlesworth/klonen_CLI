@@ -409,23 +409,34 @@ def test_linked_coach_keeps_one_current_stint():
 def test_hired_by_gate_uses_check_title_test():
     import check_dataset as CD
     errors = []
-    for t in ("Director of Athletics", "Vice President and Director of Athletics", "Athletic Director/Head Baseball Coach"):
+    for t in ("Director of Athletics", "Vice President and Director of Athletics", "Athletic Director/Head Baseball Coach",
+              "VP for Athletics and Recreation", "VP of Athletics", "Vice President/Intercollegiate Athletics",
+              "VP for Intercollegiate Athletics", "Senior VP/Athletics"):
         if not M.ad_titled(t):
             errors.append(f"AD-titled: {t}")
-    for t in ("Associate Athletic Director", "VP for Athletics and Recreation", "Executive Director of Facilities"):
+    for t in ("Associate Athletic Director", "Executive Director of Facilities", "Associate VP for Athletics",
+              "Assistant VP of Athletics", "Deputy VP for Athletics", "Asst. VP Athletics", "VP for Student Affairs"):
         if M.ad_titled(t):
             errors.append(f"not AD-titled for the gate: {t}")
+    # the invariant's own coarse test: VP forms of the head of athletics, not associate/assistant/deputy VPs
+    for t in ("VP of Athletics", "VP for Athletics and Recreation", "VP/Intercollegiate Athletics", "Interim VP for Athletics"):
+        if not CD.AD_TITLE.search(t):
+            errors.append(f"check AD_TITLE accepts: {t}")
+    for t in ("Associate VP for Athletics", "Assistant VP of Athletics", "Deputy VP for Athletics", "Assoc. VP Athletics",
+              "VP for Student Affairs", "MVP Athletics Award"):
+        if CD.AD_TITLE.search(t):
+            errors.append(f"check AD_TITLE rejects: {t}")
     if any(M.ad_titled(t) and not CD.AD_TITLE.search(t) for t in AD_TITLES + NOT_AD_TITLES):
         errors.append("the gate never accepts a title the invariant rejects")
-    # an AD titled 'VP for Athletics' (is_ad_title, but not the check's test) since 2017, head coach since 2019
+    # an AD titled 'VP for Athletics' since 2017, head coach since 2019: the hire is inferred from dates
     ex = ad_extract([stint("Rowan", "Athletic director", 2017, sport="athletics administration")], title="VP for Athletics")
     with tempfile.TemporaryDirectory() as d:
         data, ad_file, exd = fixture(Path(d), ex, ad_title="VP for Athletics")
         M.merge(data, ad_file, exd)
         edges = [e for e in load(data, "tree_edges") if e.get("context") == "administration" and e["menteeId"] == "p-chris-hale"
                  and e["mentorId"] != "p-jo-park"]
-        if [e["kind"] for e in edges] != ["worked_alongside"]:
-            errors.append(f"no inferred hired_by without an AD title the check accepts: {edges}")
+        if [e["kind"] for e in edges] != ["hired_by"]:
+            errors.append(f"a 'VP for Athletics' AD gets an inferred hired_by: {edges}")
     return errors
 
 

@@ -60,7 +60,11 @@ ANNOTATION_IN_ROLE = re.compile(
     r"current title|header title|per title)\b[^()]*\)|^(?:role|position|title) not stated$", re.I)
 # The head of athletics (athletic_directors.is_ad_title is the full rule; this is the check's coarse version)
 AD_TITLE = re.compile(r"director\s+of\s+(?:intercollegiate\s+)?athletics|athletics?\s+director|\bAD\b|vice\s+(?:president|chancellor)|"
-                      r"chief\s+athletics?\s+officer|executive\s+director", re.I)
+                      r"chief\s+athletics?\s+officer|executive\s+director|"
+                      # "VP for Athletics", "VP of Intercollegiate Athletics", "Senior VP/Athletics"; not an associate,
+                      # assistant or deputy VP
+                      r"(?<!associate\s)(?<!assistant\s)(?<!asst\.\s)(?<!assoc\.\s)(?<!deputy\s)\bVP\b\s*(?:/|,|-|–|of|for)?\s*"
+                      r"(?:intercollegiate\s+)?athletics?\b", re.I)
 # Roles that name no job: they are roleGroup 'other'
 PLACEHOLDER = re.compile(
     r"^(?:(?:football|coaching|team|program)\s+)*(?:coach(?:ing)?|staff(?:\s+member)?|member|role|position|unspecified|"
