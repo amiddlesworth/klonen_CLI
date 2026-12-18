@@ -736,7 +736,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://chancellor.appstate.edu/cabinet/"
+    "sourceUrl": "https://chancellor.appstate.edu/cabinet/",
+    "startYear": 2015,
+    "startYearSourceUrl": "https://today.appstate.edu/2015/02/27/douglas-gillin",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "Posted Feb. 27, 2015 at 1 p.m. BOONE—Following a national search, Chancellor Sheri N. Everts has named Douglas Gillin director of athletics"
    }
   ],
   "footballAdministrators": [],
@@ -763,7 +767,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://president.arizona.edu/leadership-team"
+    "sourceUrl": "https://president.arizona.edu/leadership-team",
+    "startYear": 2024,
+    "startYearSourceUrl": "https://news.arizona.edu/press-release/media-advisory-university-arizona-appoints-desiree-reed-francois-director-athletics",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "19, 2024 University of Arizona appoints Desireé Reed-Francois as Director of Athletics"
    }
   ],
   "footballAdministrators": [],
@@ -1449,7 +1457,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://www.bsu.edu/about/administrativeoffices/president/presidentscabinet"
+    "sourceUrl": "https://www.bsu.edu/about/administrativeoffices/president/presidentscabinet",
+    "startYear": 2023,
+    "startYearSourceUrl": "https://www.bsu.edu/news/press-center/archives/2023/02/ball-state-university-hires-jeff-mitchell-as-new-athletics-director",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "February 3, 2023 Previous Next Geoffrey S. Mearns , president of Ball State University, has selected Jeff Mitchell as the Cardinals’ new director of athletics"
    }
   ],
   "footballAdministrators": [],
@@ -2070,7 +2082,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://www.bgsu.edu/president/cabinet.html"
+    "sourceUrl": "https://www.bgsu.edu/president/cabinet.html",
+    "startYear": 2022,
+    "startYearSourceUrl": "https://www.bgsu.edu/news/2022/10/bgsu-announces-derek-van-der-merwe-as-director-of-athletics.html",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "Bowling Green State University has announced Derek van der Merwe as its director of athletics"
    }
   ],
   "footballAdministrators": [],
@@ -2258,9 +2274,24 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Grace Calhoun",
+    "title": "Samuel M. Mencoff ‘78 Vice President for Athletics and Recreation",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://president.brown.edu/about/presidents-cabinet",
+    "startYear": 2021,
+    "startYearSourceUrl": "https://www.brown.edu/news/2021-03-05/calhoun",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "Calhoun, the current director of athletics and recreation at the University of Pennsylvania, will lead athletics at Brown University as vice president of athletics and recreation, beginning April 19, 2021"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://president.brown.edu/about/presidents-cabinet"
  },
  {
   "programId": "ncaa-81",
@@ -2325,9 +2356,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Tim Pavlechko",
+    "title": "Vice President, Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.bucknell.edu/meet-bucknell/bucknell-leadership/presidents-leadership-team-formerly-omg"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://www.bucknell.edu/meet-bucknell/bucknell-leadership/presidents-leadership-team-formerly-omg"
  },
  {
   "programId": "ncaa-84",
@@ -2434,9 +2476,24 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Carter Henderson",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://president.calpoly.edu/presidents-cabinet",
+    "startYear": 2025,
+    "startYearSourceUrl": "https://ucm.calpoly.edu/cal-poly-director-of-athletics",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "Cal Poly Names Carter Henderson as New Director of Athletics September 25, 2025"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://president.calpoly.edu/presidents-cabinet"
  },
  {
   "programId": "ncaa-96",
@@ -2480,7 +2537,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://www.csus.edu/president/meet-us/"
+    "sourceUrl": "https://www.csus.edu/president/meet-us/",
+    "startYear": 2017,
+    "startYearSourceUrl": "https://www.csus.edu/news/articles/2017/3/27/mark-orr-named-director-of-athletics.shtml",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "Mark Orr named Director of Athletics at Sac State"
    }
   ],
   "footballAdministrators": [],
@@ -2674,10 +2735,25 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Corey Jenkins",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_press_release",
+    "sourceUrl": "https://news.campbell.edu/articles/campbell-university-names-corey-jenkins-director-of-athletics/",
+    "startYear": 2026,
+    "startYearSourceUrl": "https://news.campbell.edu/articles/campbell-university-names-corey-jenkins-director-of-athletics/",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "Campbell University names Corey Jenkins Director of Athletics October 7, 2026"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://news.campbell.edu/articles/campbell-university-names-corey-jenkins-director-of-athletics/"
  },
  {
   "programId": "ncaa-117",
@@ -3022,10 +3098,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Thomas Pincince",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.ccsu.edu/person/thomas-pincince"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://www.ccsu.edu/person/thomas-pincince"
  },
  {
   "programId": "ncaa-128",
@@ -3693,9 +3780,24 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Art Chase",
+    "title": "athletic director",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_press_release",
+    "sourceUrl": "https://today.citadel.edu/the-citadel-names-art-chase-as-new-athletic-director/",
+    "startYear": 2025,
+    "startYearSourceUrl": "https://today.citadel.edu/the-citadel-names-art-chase-as-new-athletic-director/",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "The Citadel names Art Chase as new athletic director"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://today.citadel.edu/the-citadel-names-art-chase-as-new-athletic-director/"
  },
  {
   "programId": "ncaa-142",
@@ -3935,9 +4037,20 @@
     "status": "robots-unreachable"
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Yariv Amir",
+    "title": "Vice President and Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.colgate.edu/about/leadership/university-cabinet"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://www.colgate.edu/about/leadership/university-cabinet"
  },
  {
   "programId": "ncaa-157",
@@ -4227,7 +4340,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://uconn.edu/about-us/administration/"
+    "sourceUrl": "https://uconn.edu/about-us/administration/",
+    "startYear": 2016,
+    "startYearSourceUrl": "https://today.uconn.edu/2016/02/new-uconn-director-athletics-named/",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "February 29, 2016 | Combined Reports New UConn Director of Athletics Named David Benedict of Auburn University was formally introduced"
    }
   ],
   "footballAdministrators": [],
@@ -4349,9 +4466,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Mike Harrity",
+    "title": "Haldeman Family Director of Athletics and Recreation",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://president.dartmouth.edu/about/people/leadership-team"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://president.dartmouth.edu/about/people/leadership-team"
  },
  {
   "programId": "ncaa-30221",
@@ -4386,10 +4514,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Chris Clunie",
+    "title": "Vice President and Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.davidson.edu/about/college-leadership/senior-leadership"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://www.davidson.edu/about/college-leadership/senior-leadership"
  },
  {
   "programId": "ncaa-175",
@@ -4403,9 +4542,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Neil Sullivan",
+    "title": "Vice President and Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://udayton.edu/about/leadership/president/cabinet.php"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://udayton.edu/about/leadership/president/cabinet.php"
  },
  {
   "programId": "ncaa-30219",
@@ -4455,7 +4605,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_press_release",
-    "sourceUrl": "https://www.udel.edu/udaily/2026/january/jordan-skolnick-named-director-athletics-campus-recreation/"
+    "sourceUrl": "https://www.udel.edu/udaily/2026/january/jordan-skolnick-named-director-athletics-campus-recreation/",
+    "startYear": 2026,
+    "startYearSourceUrl": "https://www.udel.edu/udaily/2026/january/jordan-skolnick-named-director-athletics-campus-recreation/",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "Jordan Skolnick Named Director of Athletics and Campus Recreation"
    }
   ],
   "footballAdministrators": [],
@@ -4653,9 +4807,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Brian Hardin",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.drake.edu/president/presidents-council"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://www.drake.edu/president/presidents-council"
  },
  {
   "programId": "ncaa-192",
@@ -4713,7 +4878,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://www.duke.edu/leadership/"
+    "sourceUrl": "https://www.duke.edu/leadership/",
+    "startYear": 2021,
+    "startYearSourceUrl": "https://today.duke.edu/2021/05/nina-e-king-named-duke%E2%80%99s-vice-president-and-director-athletics",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "Nina E. King Named Duke’s Vice President and Director of Athletics"
    }
   ],
   "footballAdministrators": [],
@@ -4732,9 +4901,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "John Henderson",
+    "title": "Interim Athletic Director",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.duq.edu/about/leadership/index.php"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://www.duq.edu/about/leadership/index.php"
  },
  {
   "programId": "ncaa-196",
@@ -5281,9 +5461,24 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Jenn Strawley",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.elon.edu/u/directory/profile/jstrawley/",
+    "startYear": 2023,
+    "startYearSourceUrl": "https://www.elon.edu/u/news/2023/07/21/elon-university-welcomes-new-athletics-director-jennifer-strawley/",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "Elon University welcomes new Athletics Director Jennifer Strawley"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://www.elon.edu/u/directory/profile/jstrawley/"
  },
  {
   "programId": "ncaa-216",
@@ -5590,7 +5785,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://president.ufl.edu/cabinet/"
+    "sourceUrl": "https://president.ufl.edu/cabinet/",
+    "startYear": 2016,
+    "startYearSourceUrl": "https://administrativememo.ufl.edu/2016/09/florida-hires-scott-stricklin-as-athletic-director/",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "Florida Hires Scott Stricklin as Athletic Director September 27, 2016"
    }
   ],
   "footballAdministrators": [],
@@ -5680,7 +5879,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://president.fiu.edu/meet-our-team/university-officers/"
+    "sourceUrl": "https://president.fiu.edu/meet-our-team/university-officers/",
+    "startYear": 2021,
+    "startYearSourceUrl": "https://news.fiu.edu/2021/fiu-hires-new-athletic-director",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "FIU selects Scott Carr as new athletic director November 30, 2021"
    }
   ],
   "footballAdministrators": [],
@@ -5708,7 +5911,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://president.fsu.edu/staff/cabinet/"
+    "sourceUrl": "https://president.fsu.edu/staff/cabinet/",
+    "startYear": 2026,
+    "startYearSourceUrl": "https://news.fsu.edu/news/university-news/2026/11/09/florida-state-university-names-jeff-purinton-vice-president-and-director-of-athletics/",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "Published: November 9, 2026 | 10:39 am | SHARE: Two-time alumnus Jeff Purinton has been named Vice President and Director of Athletics"
    }
   ],
   "footballAdministrators": [],
@@ -5727,9 +5934,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Charles Guthrie",
+    "title": "Director of Intercollegiate Athletics and Recreation",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.fordham.edu/about/leadership-and-administration/administrative-offices/office-of-the-president/university-leadership/the-presidents-cabinet/"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://www.fordham.edu/about/leadership-and-administration/administrative-offices/office-of-the-president/university-leadership/the-presidents-cabinet/"
  },
  {
   "programId": "ncaa-9011",
@@ -6005,10 +6223,25 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Jason Donnelly",
+    "title": "Vice President for Intercollegiate Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.furman.edu/people/jason-donnelly/",
+    "startYear": 2019,
+    "startYearSourceUrl": "https://www.furman.edu/news/villanovas-jason-donnelly-named-athletics-director-at-furman/",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "Villanova’s Jason Donnelly named athletics director at Furman Last updated November 6, 2022 Published July 25, 2019"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://www.furman.edu/people/jason-donnelly/"
  },
  {
   "programId": "ncaa-245",
@@ -6074,9 +6307,24 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Brendan Michael Fahey",
+    "title": "VP for Athletics and Athletic Director",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_press_release",
+    "sourceUrl": "https://gardner-webb.edu/news/brendan-m-fahey-named-vp-of-athletics/",
+    "startYear": 2025,
+    "startYearSourceUrl": "https://gardner-webb.edu/news/brendan-m-fahey-named-vp-of-athletics/",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "Gardner-Webb Names Brendan Michael Fahey as VP for Athletics and Athletic Director By Office of University Communications On August 19, 2025"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://gardner-webb.edu/news/brendan-m-fahey-named-vp-of-athletics/"
  },
  {
   "programId": "ncaa-30084",
@@ -6916,7 +7164,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_press_release",
-    "sourceUrl": "https://www.hawaii.edu/news/2025/06/05/matt-elliott-uh-manoa-athletics-director/"
+    "sourceUrl": "https://www.hawaii.edu/news/2025/06/05/matt-elliott-uh-manoa-athletics-director/",
+    "startYear": 2025,
+    "startYearSourceUrl": "https://www.hawaii.edu/news/2025/06/05/matt-elliott-uh-manoa-athletics-director/",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "Matt Elliott selected as the next UH Mānoa athletics director"
    }
   ],
   "footballAdministrators": [],
@@ -7219,7 +7471,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://www.uh.edu/about/leadership/"
+    "sourceUrl": "https://www.uh.edu/about/leadership/",
+    "startYear": 2024,
+    "startYearSourceUrl": "https://uh.edu/news-events/stories/2024/august/08162024-new-athletic-director-eddie-nunez.php",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "August 17, 2024 — University and Campus Share this story Eddie Nuñez has been named Vice President for Intercollegiate Athletics"
    }
   ],
   "footballAdministrators": [],
@@ -7436,9 +7692,24 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Jeri Beggs",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_press_release",
+    "sourceUrl": "https://news.illinoisstate.edu/2025/04/athletics-briefs-beggs-named-director-of-athletics/",
+    "startYear": 2025,
+    "startYearSourceUrl": "https://news.illinoisstate.edu/2025/04/athletics-briefs-beggs-named-director-of-athletics/",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "Athletics briefs: Beggs named director of Athletics Author By Illinois State University staff April 1, 2025"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://news.illinoisstate.edu/2025/04/athletics-briefs-beggs-named-director-of-athletics/"
  },
  {
   "programId": "ncaa-300",
@@ -7624,7 +7895,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://www.iu.edu/about/leadership/index.html"
+    "sourceUrl": "https://www.iu.edu/about/leadership/index.html",
+    "startYear": 2020,
+    "startYearSourceUrl": "https://news.iu.edu/stories/2020/03/iub/releases/17-scott-dolson-new-director-of-intercollegiate-athletics.html",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "Mar 17, 2020 Scott Dolson BLOOMINGTON, Ind. – Indiana University President Michael A. McRobbie has appointed Scott Dolson"
    }
   ],
   "footballAdministrators": [],
@@ -7777,7 +8052,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://www.president.iastate.edu/leadership-and-committees"
+    "sourceUrl": "https://www.president.iastate.edu/leadership-and-committees",
+    "startYear": 2026,
+    "startYearSourceUrl": "https://www.news.iastate.edu/news/jared-benko-named-director-athletics",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "Jared Benko named director of athletics Benko brings more than 20 years of leadership experience in athletics October 16, 2026"
    }
   ],
   "footballAdministrators": [],
@@ -7869,7 +8148,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://www.jsu.edu/president/staff/greg-seitz.html"
+    "sourceUrl": "https://www.jsu.edu/president/staff/greg-seitz.html",
+    "startYear": 2016,
+    "startYearSourceUrl": "https://www.jsu.edu/news/articles/2016/02/greg-seitz-named-athletic-director-at-jsu.html",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "02/26/2016 Greg Seitz, JSU's new athletic director. JACKSONVILLE – Greg Seitz has been named as the Director of Athletics at Jacksonville State University"
    }
   ],
   "footballAdministrators": [],
@@ -7891,7 +8174,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://catalog.jmu.edu/about-university/"
+    "sourceUrl": "https://catalog.jmu.edu/about-university/",
+    "startYear": 2024,
+    "startYearSourceUrl": "https://www.jmu.edu/news/2024/04/18-matt-roan-new-ad.shtml",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "Matt Roan selected as director of athletics at James Madison"
    }
   ],
   "footballAdministrators": [],
@@ -8131,7 +8418,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://chancellor.ku.edu/university-cabinet"
+    "sourceUrl": "https://chancellor.ku.edu/university-cabinet",
+    "startYear": 2021,
+    "startYearSourceUrl": "https://news.ku.edu/news/article/2021/04/05/ku-announces-travis-goff-new-director-athletics",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "The University of Kansas has selected Travis Goff to serve as its next director of athletics"
    }
   ],
   "footballAdministrators": [],
@@ -8224,7 +8515,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://www.kennesaw.edu/president/cabinet.php"
+    "sourceUrl": "https://www.kennesaw.edu/president/cabinet.php",
+    "startYear": 2017,
+    "startYearSourceUrl": "https://www.kennesaw.edu/news/stories/2017/director_of_athletics.php",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "Kennesaw State University President Sam Olens announced Tuesday that Milton Overton has been named as the new director of athletics"
    }
   ],
   "footballAdministrators": [],
@@ -8251,7 +8546,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://www.kent.edu/leadership/director-athletics"
+    "sourceUrl": "https://www.kent.edu/leadership/director-athletics",
+    "startYear": 2021,
+    "startYearSourceUrl": "https://www.kent.edu/kent/news/kent-state-university-selects-randale-l-richmond-director-athletics",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "Richmond will be formally introduced as Kent State’s next director of athletics at an upcoming news conference. POSTED: Friday, April 9, 2021"
    }
   ],
   "footballAdministrators": [],
@@ -8933,10 +9232,25 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Jeremy L. Gibson",
+    "title": "Murray H. Goodman Dean of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_press_release",
+    "sourceUrl": "https://news.lehigh.edu/jeremy-l-gibson-appointed-new-murray-h-goodman-dean-of-athletics-at-lehigh-university",
+    "startYear": 2025,
+    "startYearSourceUrl": "https://news.lehigh.edu/jeremy-l-gibson-appointed-new-murray-h-goodman-dean-of-athletics-at-lehigh-university",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "Lehigh has announced the appointment of Jeremy L. Gibson as the next Murray H. Goodman Dean of Athletics, effective Jan. 31, 2025"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://news.lehigh.edu/jeremy-l-gibson-appointed-new-murray-h-goodman-dean-of-athletics-at-lehigh-university"
  },
  {
   "programId": "ncaa-1170",
@@ -9471,7 +9785,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://louisville.edu/president/leadership/executive-leadership-team"
+    "sourceUrl": "https://louisville.edu/president/leadership/executive-leadership-team",
+    "startYear": 2022,
+    "startYearSourceUrl": "https://news.louisville.edu/news/uofl-hires-josh-heird-lead-athletic-department",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "UofL hires Josh Heird to lead Athletic Department June 3, 2022"
    }
   ],
   "footballAdministrators": [],
@@ -9690,9 +10008,24 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Tim Murray",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.marist.edu/about/presidents-office/cabinet",
+    "startYear": 1995,
+    "startYearSourceUrl": "https://www.marist.edu/about/bio/tim-murray",
+    "startYearSource": "university_page",
+    "startYearEvidence": "Tim Murray has been the Director of Athletics at Marist since 1995"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://www.marist.edu/about/presidents-office/cabinet"
  },
  {
   "programId": "ncaa-478",
@@ -9747,7 +10080,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://www.marshall.edu/president/presidents-staff-and-cabinet/"
+    "sourceUrl": "https://www.marshall.edu/president/presidents-staff-and-cabinet/",
+    "startYear": 2025,
+    "startYearSourceUrl": "https://www.marshall.edu/president/profile/gerald-harrison/",
+    "startYearSource": "university_page",
+    "startYearEvidence": "Gerald Harrison was named the 23rd Director of Athletics at Marshall in July 2025"
    }
   ],
   "footballAdministrators": [],
@@ -10199,7 +10536,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://www.memphis.edu/president/governance/presidents-council.php"
+    "sourceUrl": "https://www.memphis.edu/president/governance/presidents-council.php",
+    "startYear": 2024,
+    "startYearSourceUrl": "https://www.memphis.edu/mediaroom/releases/2024/june/ed-scott-athletics-director.php",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "Ed Scott as its next Senior Vice President and Director of Intercollegiate Athletics, effective July 22, 2024"
    }
   ],
   "footballAdministrators": [],
@@ -10213,10 +10554,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Brian Gerrity",
+    "title": "Director, Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.mercer.edu/about-mercer/organizational-leadership/"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://www.mercer.edu/about-mercer/organizational-leadership/"
  },
  {
   "programId": "ncaa-408",
@@ -10435,7 +10787,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_press_release",
-    "sourceUrl": "https://msutoday.msu.edu/news/2026/08/dan-bartholomae-introduced-msu-ad"
+    "sourceUrl": "https://msutoday.msu.edu/news/2026/08/dan-bartholomae-introduced-msu-ad",
+    "startYear": 2026,
+    "startYearSourceUrl": "https://msutoday.msu.edu/news/2026/08/dan-bartholomae-introduced-msu-ad",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "Dan Bartholomae introduced as Michigan State"
    }
   ],
   "footballAdministrators": [],
@@ -10881,7 +11237,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://www.president.msstate.edu/directory/selmon"
+    "sourceUrl": "https://www.president.msstate.edu/directory/selmon",
+    "startYear": 2023,
+    "startYearSourceUrl": "https://www.president.msstate.edu/spotlights/2023/welcome-ad-selmon",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "Mississippi State University President Mark Keenum names Zac Selmon MSU Director of Athletics"
    }
   ],
   "footballAdministrators": [],
@@ -11012,7 +11372,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://www.missouristate.edu/President/UC/members.htm"
+    "sourceUrl": "https://www.missouristate.edu/President/UC/members.htm",
+    "startYear": 2024,
+    "startYearSourceUrl": "https://blogs.missouristate.edu/bearbulletin/2024/08/28/missouri-state-to-introduce-ransdell-as-new-ad/",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "Ransdell, who becomes MSU’s 11th athletic director"
    }
   ],
   "footballAdministrators": [],
@@ -11162,10 +11526,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Kent Haslam",
+    "title": "Director of Intercollegiate Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.umt.edu/president/about/executive-leadership/default.php"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://www.umt.edu/president/about/executive-leadership/default.php"
  },
  {
   "programId": "ncaa-440",
@@ -11461,10 +11836,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Nico Yantko",
+    "title": "Vice President - Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.murraystate.edu/about/administration/PresidentsOffice/presidents-cabinet.aspx"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://www.murraystate.edu/about/administration/PresidentsOffice/presidents-cabinet.aspx"
  },
  {
   "programId": "ncaa-455",
@@ -11956,7 +12342,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://nmsu.edu/about/leadership.html"
+    "sourceUrl": "https://nmsu.edu/about/leadership.html",
+    "startYear": 2025,
+    "startYearSourceUrl": "https://newsroom.nmsu.edu/news/nmsu-selects-university-of-tulsa-s-joe-fields-as-new-athletics-director/s/15582072-165b-4d23-81c5-4d4c7a5cd535",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "New Mexico State University has selected Joe Fields"
    }
   ],
   "footballAdministrators": [],
@@ -12158,10 +12548,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Louis Perkins",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.nccu.edu/leadership/office-chancellor/chancellors-cabinet-and-executive-leadership-team"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://www.nccu.edu/leadership/office-chancellor/chancellors-cabinet-and-executive-leadership-team"
  },
  {
   "programId": "ncaa-490",
@@ -12183,7 +12584,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://leadership.ncsu.edu/chancellors-cabinet/"
+    "sourceUrl": "https://leadership.ncsu.edu/chancellors-cabinet/",
+    "startYear": 2019,
+    "startYearSourceUrl": "https://news.ncsu.edu/2019/01/boo-corrigan-named-new-athletics-director/",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "NC State Names Boo Corrigan New Athletics Director January 30, 2019"
    }
   ],
   "footballAdministrators": [],
@@ -12547,9 +12952,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Darren Dunn",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.unco.edu/president/people/"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://www.unco.edu/president/people/"
  },
  {
   "programId": "ncaa-503",
@@ -13151,7 +13567,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://www.ohio.edu/president/presidents-cabinet"
+    "sourceUrl": "https://www.ohio.edu/president/presidents-cabinet",
+    "startYear": 2025,
+    "startYearSourceUrl": "https://www.ohio.edu/news/2025/09/slade-larscheid-appointed-director-athletics-ohio-university",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "September 8, 2025 Share: Veteran intercollegiate athletics administrator Slade Larscheid has been appointed the Director of Athletics at Ohio University"
    }
   ],
   "footballAdministrators": [],
@@ -13205,7 +13625,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://www.ou.edu/president/university-leadership"
+    "sourceUrl": "https://www.ou.edu/president/university-leadership",
+    "startYear": 2026,
+    "startYearSourceUrl": "https://www.ou.edu/news/articles/2026/january/ou-appoints-roger-denny-to-lead-new-era-of-ou-athletics",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "The University of Oklahoma today named Roger Denny as its 12th Vice President for Intercollegiate Athletics Programs and Director of Athletics"
    }
   ],
   "footballAdministrators": [],
@@ -13405,7 +13829,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://leadership.oregonstate.edu/president/university-cabinet"
+    "sourceUrl": "https://leadership.oregonstate.edu/president/university-cabinet",
+    "startYear": 2026,
+    "startYearSourceUrl": "https://news.oregonstate.edu/community-news/veteran-sports-business-leader-kevin-griffin-named-oregon-state-director",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "June 4, 2026 Veteran sports business leader Kevin Griffin named Oregon State director of intercollegiate athletics"
    }
   ],
   "footballAdministrators": [],
@@ -13692,7 +14120,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://www.chancellor.pitt.edu/leadership"
+    "sourceUrl": "https://www.chancellor.pitt.edu/leadership",
+    "startYear": 2024,
+    "startYearSourceUrl": "https://www.chancellor.pitt.edu/spotlights/allen-greene-named-pitts-director-athletics",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "Allen Greene Named Pitt’s Director of Athletics October 18, 2024"
    }
   ],
   "footballAdministrators": [],
@@ -14355,10 +14787,25 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Ron Moses",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_press_release",
+    "sourceUrl": "https://www.rmu.edu/about/news/rmu-names-ron-moses-director-athletics",
+    "startYear": 2026,
+    "startYearSourceUrl": "https://www.rmu.edu/about/news/rmu-names-ron-moses-director-athletics",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "Fri, July 24, 2026 RMU NAMES RON MOSES AS DIRECTOR OF ATHLETICS"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://www.rmu.edu/about/news/rmu-names-ron-moses-director-athletics"
  },
  {
   "programId": "ncaa-581",
@@ -14550,7 +14997,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://president.rutgers.edu/about-office/leadership-team/presidents-cabinet"
+    "sourceUrl": "https://president.rutgers.edu/about-office/leadership-team/presidents-cabinet",
+    "startYear": 2025,
+    "startYearSourceUrl": "https://www.rutgers.edu/news/rutgers-university-appoints-college-sports-veteran-keli-zinn-new-director-athletics",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "Rutgers University Appoints College Sports Veteran Keli Zinn as New Director of Athletics Date July 30, 2025"
    }
   ],
   "footballAdministrators": [],
@@ -14569,9 +15020,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Judy Ann Riccio",
+    "title": "Vice President and Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_press_release",
+    "sourceUrl": "https://www.sacredheart.edu/news-room/news-listing/judy-ann-riccio-named-vice-president-and-director-of-athletics/"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://www.sacredheart.edu/news-room/news-listing/judy-ann-riccio-named-vice-president-and-director-of-athletics/"
  },
  {
   "programId": "ncaa-591",
@@ -14761,9 +15223,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Martin Newton",
+    "title": "Vice President for Intercollegiate Athletics and Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.samford.edu/departments/president/leadership"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://www.samford.edu/departments/president/leadership"
  },
  {
   "programId": "ncaa-627",
@@ -14777,9 +15250,24 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Kimya Massey",
+    "title": "Executive Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.sandiego.edu/about/leadership/biography.php?profile_id=15709",
+    "startYear": 2024,
+    "startYearSourceUrl": "https://www.sandiego.edu/about/leadership/biography.php?profile_id=15709",
+    "startYearSource": "university_page",
+    "startYearEvidence": "Kimya Massey was appointed as the University of San Diego’s Associate Vice President and Executive Director of Athletics in February of 2024"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://www.sandiego.edu/about/leadership/biography.php?profile_id=15709"
  },
  {
   "programId": "ncaa-626",
@@ -15478,9 +15966,20 @@
     "status": 200
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Oliver \"Buddy\" Pough",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://scsu.edu/leadership/office-of-the-president/cabinet/index.php"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://scsu.edu/leadership/office-of-the-president/cabinet/index.php"
  },
  {
   "programId": "ncaa-650",
@@ -15550,10 +16049,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Justin Sell",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.sdstate.edu/office-president/university-leadership"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://www.sdstate.edu/office-president/university-leadership"
  },
  {
   "programId": "ncaa-651",
@@ -15695,7 +16205,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://www.usc.edu/we-are-usc/the-university/leadership/senior-administration/"
+    "sourceUrl": "https://www.usc.edu/we-are-usc/the-university/leadership/senior-administration/",
+    "startYear": 2023,
+    "startYearSourceUrl": "https://news.usc.edu/209454/jennifer-cohen-new-usc-athletic-director-washington/",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "August 21, 2023 USC News staff Jennifer Cohen was named USC’s new athletic director"
    }
   ],
   "footballAdministrators": [],
@@ -15767,7 +16281,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://www.smu.edu/aboutsmu/administration/office-of-the-president/direct-reports"
+    "sourceUrl": "https://www.smu.edu/aboutsmu/administration/office-of-the-president/direct-reports",
+    "startYear": 2025,
+    "startYearSourceUrl": "https://www.smu.edu/news/latest/damon-evans-named-director-of-athletics",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "March 21, 2025 Share Facebook X (formerly Twitter) Email LinkedIn DALLAS ( SMU ) – Damon Evans has been named SMU’s new director of Athletics"
    }
   ],
   "footballAdministrators": [],
@@ -16528,9 +17046,24 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Shawn Heilbron",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.stonybrook.edu/commcms/pres/governance/council.php",
+    "startYear": 2014,
+    "startYearSourceUrl": "https://news.stonybrook.edu/newsroom/press-release/general/2014-05-09-shawn-heilbron/",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "OREGON STATE’S SHAWN HEILBRON NAMED ATHLETIC DIRECTOR AT STONY BROOK UNIVERSITY STONY BROOK, NY, May 9, 2014"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://www.stonybrook.edu/commcms/pres/governance/council.php"
  },
  {
   "programId": "ncaa-1390",
@@ -16589,7 +17122,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://chancellor.syracuse.edu/university-leadership/chancellors-executive-team"
+    "sourceUrl": "https://chancellor.syracuse.edu/university-leadership/chancellors-executive-team",
+    "startYear": 2026,
+    "startYearSourceUrl": "https://chancellor.syracuse.edu/university-leadership/bryan-blair",
+    "startYearSource": "university_page",
+    "startYearEvidence": "Blair, one of college athletics’ most innovative rising leaders, was named Syracuse University’s Director of Athletics on March 12, 2026"
    }
   ],
   "footballAdministrators": [],
@@ -17037,7 +17574,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://president.utexas.edu/leadership-staff/"
+    "sourceUrl": "https://president.utexas.edu/leadership-staff/",
+    "startYear": 2017,
+    "startYearSourceUrl": "https://news.utexas.edu/2017/12/09/chris-del-conte-to-lead-texas-athletics/",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "December 9, 2017 AUSTIN, Texas — Chris Del Conte has been named vice president and athletics director at The University of Texas at Austin"
    }
   ],
   "footballAdministrators": [],
@@ -17059,7 +17600,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://www.utep.edu/about/leadership.html"
+    "sourceUrl": "https://www.utep.edu/about/leadership.html",
+    "startYear": 2017,
+    "startYearSourceUrl": "https://www.utep.edu/newsfeed/press-release-new-athletic-director-named-2017.html",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "Originally published November 21, 2017 By UTEP Athletics UTEP Athletics Jim Senter has been named UTEP’s new Director of Athletics"
    }
   ],
   "footballAdministrators": [],
@@ -17256,7 +17801,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://www.utoledo.edu/offices/president/cabinet/"
+    "sourceUrl": "https://www.utoledo.edu/offices/president/cabinet/",
+    "startYear": 2026,
+    "startYearSourceUrl": "https://news.utoledo.edu/index.php/04_23_2026/utoledo-names-tom-moreland-vp-and-director-of-athletics",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "UToledo Names Tom Moreland VP and Director of Athletics April 23, 2026"
    }
   ],
   "footballAdministrators": [],
@@ -17270,10 +17819,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Steven Eigenbrot",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://catalog.towson.edu/undergraduate/boards-senior-officers/senior-officers-university/"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://catalog.towson.edu/undergraduate/boards-senior-officers/senior-officers-university/"
  },
  {
   "programId": "ncaa-30037",
@@ -17473,7 +18033,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://tulane.edu/presidents-cabinet"
+    "sourceUrl": "https://tulane.edu/presidents-cabinet",
+    "startYear": 2023,
+    "startYearSourceUrl": "https://news.tulane.edu/news/tulane-university-names-david-harris-new-director-athletics",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "Tulane University names David Harris as new Director of Athletics November 21, 2023"
    }
   ],
   "footballAdministrators": [],
@@ -17501,7 +18065,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://utulsa.edu/about/leadership/president/executive-team/"
+    "sourceUrl": "https://utulsa.edu/about/leadership/president/executive-team/",
+    "startYear": 2024,
+    "startYearSourceUrl": "https://utulsa.edu/about/leadership/executive-staff/justin-moore/",
+    "startYearSource": "university_page",
+    "startYearEvidence": "Justin Moore was named vice president and director of athletics for The University of Tulsa in 2024"
    }
   ],
   "footballAdministrators": [],
@@ -17663,7 +18231,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_press_release",
-    "sourceUrl": "https://www.usna.edu/NewsCenter/2025/06/Michael_Kelly_Named_President_of_the_Naval_Academy_Athletic_Association_and_Director_of_Athletics_at_the_Naval_Academy.php"
+    "sourceUrl": "https://www.usna.edu/NewsCenter/2025/06/Michael_Kelly_Named_President_of_the_Naval_Academy_Athletic_Association_and_Director_of_Athletics_at_the_Naval_Academy.php",
+    "startYear": 2025,
+    "startYearSourceUrl": "https://www.usna.edu/NewsCenter/2025/06/Michael_Kelly_Named_President_of_the_Naval_Academy_Athletic_Association_and_Director_of_Athletics_at_the_Naval_Academy.php",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "Michael Kelly Named President of the Naval Academy Athletic Association and Director of Athletics"
    }
   ],
   "footballAdministrators": [],
@@ -17886,7 +18458,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://www.usu.edu/about/leadership/"
+    "sourceUrl": "https://www.usu.edu/about/leadership/",
+    "startYear": 2025,
+    "startYearSourceUrl": "https://www.usu.edu/today/story/cameron-walker-named-usu-vice-president-and-director-of-athletics",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "Walker will begin at Utah State on October 6, 2025"
    }
   ],
   "footballAdministrators": [],
@@ -18177,10 +18753,25 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Eric Roedl",
+    "title": "Vice President and Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.villanova.edu/university/leadership.html",
+    "startYear": 2024,
+    "startYearSourceUrl": "https://www.villanova.edu/university/media/press-releases/2024/vp-ad.html",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "(November 19, 2024) - Villanova University today announced that Eric Roedl has been appointed"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://www.villanova.edu/university/leadership.html"
  },
  {
   "programId": "ncaa-746",
@@ -18509,7 +19100,21 @@
     "status": 200
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Ariel “AP” Pesante",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_press_release",
+    "sourceUrl": "https://wagner.edu/newsroom/wagner-college-named-ariel-ap-pesante-next-director-athletics/",
+    "startYear": 2026,
+    "startYearSourceUrl": "https://wagner.edu/newsroom/wagner-college-named-ariel-ap-pesante-next-director-athletics/",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "Wagner College has named Ariel “AP” Pesante as its next Director of Athletics. - Next Article July 24, 2026"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [
    {
@@ -18525,7 +19130,8 @@
     "section": "Administration"
    }
   ],
-  "entries": 116
+  "entries": 116,
+  "universityPageUrl": "https://wagner.edu/newsroom/wagner-college-named-ariel-ap-pesante-next-director-athletics/"
  },
  {
   "programId": "ncaa-749",
@@ -18547,7 +19153,11 @@
     "section": null,
     "basis": "ad_title",
     "source": "university_page",
-    "sourceUrl": "https://about.wfu.edu/leadership/senior-officers/"
+    "sourceUrl": "https://about.wfu.edu/leadership/senior-officers/",
+    "startYear": 2019,
+    "startYearSourceUrl": "https://news.wfu.edu/2019/03/03/ron-wellman-to-retire-as-wake-forest-athletic-director-john-currie-named-ad/",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "Ron Wellman to retire as Wake Forest Athletic Director, John Currie named AD March 3, 2019"
    }
   ],
   "footballAdministrators": [],
@@ -20488,10 +21098,25 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Scott Kull",
+    "title": "Robert D. Atkins ’65 Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.wofford.edu/about/office-of-the-president/presidents-cabinet",
+    "startYear": 2024,
+    "startYearSourceUrl": "https://www.wofford.edu/about/news/news-archives/2024/new-director-of-athletics-announced",
+    "startYearSource": "university_press_release",
+    "startYearEvidence": "Wofford College President Nayef Samhat has announced that Scott Kull will be the college’s next director of athletics, effective April 1, 2024"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://www.wofford.edu/about/office-of-the-president/presidents-cabinet"
  },
  {
   "programId": "ncaa-807",
@@ -20599,9 +21224,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Vicky Chun",
+    "title": "Thomas A. Beckett Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_press_release",
+    "sourceUrl": "https://news.yale.edu/2026/07/15/chun-reappointed-yale-athletics-director"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://news.yale.edu/2026/07/15/chun-reappointed-yale-athletics-director"
  },
  {
   "programId": "ncaa-817",
@@ -20610,10 +21246,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Ron Strollo",
+    "title": "Vice President and Athletic Director",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://ysu.edu/university-administration"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://ysu.edu/university-administration"
  },
  {
   "programId": "naia-andrew",

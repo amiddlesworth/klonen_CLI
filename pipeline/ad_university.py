@@ -20,14 +20,26 @@ search restricted to the university's own domain (`urls <file>`, pipeline/ad_uni
 names pages; every fact comes from the page itself, fetched here). Either way only the university's own domain is
 fetched (other hosts of it, such as president.<domain>, included; never the athletics host).
 
+Start years: pages from a university's own domain that announce an AD hire (its news site, a press release) or state
+it on a leadership page ("was named the 23rd Director of Athletics at Marshall in July 2025") are fetched with `fetch`
+(crawl.fetch; a host that blocks goes into work/ad_university_blocked.json and is never asked again) and reviewed by
+hand into pipeline/ad_start_years.json: {programId, name as the page prints it, startYear, url, quote, kind, basis}.
+`apply` re-checks each (start_year_supported: the quote is on the page, names the AD, the name is the directory AD's
+name or a nickname of it, it says the job was taken; the year is in the quote, or with basis "published" it is the
+hire release's own year, i.e. the year the hire was announced) and sets startYear, startYearSourceUrl,
+startYearSource and startYearEvidence on the AD. ad_merge then dates the AD's current stint, which lets it infer
+hired_by edges to head coaches whose first season came later.
+
 Usage: python3 -I pipeline/ad_university.py crawl [--levels FBS,FCS] [--only id,...] [--cache-only]
        python3 -I pipeline/ad_university.py urls pipeline/ad_university_urls.json
+       python3 -I pipeline/ad_university.py fetch URL ...   (single pages, e.g. start-year announcements)
        python3 -I pipeline/ad_university.py apply      (cache only)
        python3 -I pipeline/ad_university.py report
 """
 from __future__ import annotations
 
 import concurrent.futures as cf
+import hashlib
 import json
 import re
 import sys
@@ -174,6 +186,18 @@ def press_release_year(url: str, html: str) -> int | None:
     return int(m.group(1)) if m else None
 
 
+def release_year(entry: dict, url: str, html: str) -> int | None:
+    """A reviewed release's year: press_release_year, else the date line the page prints (entry["published"], e.g.
+    "Fri, July 24, 2026", for a release without a date tag), when that line is on the page."""
+    y = press_release_year(url, html)
+    if y is None and entry.get("published"):
+        d = A._clean(entry["published"]).casefold()
+        m = re.search(r"\b(20\d{2})\b", d)
+        if m and d in page_text(html):
+            y = int(m.group(1))
+    return y
+
+
 def extract_press_release(html: str, url: str) -> list[dict]:
     """An official release announcing an AD hire: its headline names the person and the AD job ("Jordan Skolnick
     Named Director of Athletics and Campus Recreation", "Dan Bartholomae introduced as Michigan State's 22nd athletic
@@ -219,7 +243,63 @@ def fetch_on_domain(url: str, crawl, school_host: str, athletics_host: str) -> t
     return status, final, html
 
 
-def crawl_one(p: dict, crawl, urls: list | None = None) -> dict:
+def athletics_section(p: dict) -> tuple[str, str]:
+    """(host, path prefix) of the program's athletics site. A site on its own host ("gomocs.com") has the prefix "";
+    athletics kept under a path of the university's main site ("wofford.edu/athletics") has that path, so the rest of
+    the main site (its leadership pages, its news) can still be read while the athletics section never is."""
+    u = urlparse(p.get("athletics_url") or "")
+    host = u.netloc.lower().split(":")[0]
+    school_host = urlparse(p.get("school_url") or "").netloc.lower().split(":")[0]
+    path = u.path.rstrip("/").lower()
+    return host, (path if host.removeprefix("www.") == school_host.removeprefix("www.") else "")
+
+
+def in_athletics_section(url: str, section: tuple[str, str]) -> bool:
+    host, prefix = section
+    u = urlparse(url)
+    if u.netloc.lower().split(":")[0].removeprefix("www.") != host.removeprefix("www."):
+        return False
+    path = u.path.lower()
+    return not prefix or path == prefix or path.startswith(prefix + "/")
+
+
+BLOCK_LOG = A.WORK / "ad_university_blocked.json"  # {host: status} from `fetch` runs
+
+
+def _host(url: str) -> str:
+    return urlparse(url).netloc.lower().split(":")[0]
+
+
+def blocked_hosts(rows: list[dict], log: dict | None = None) -> set[str]:
+    """Hosts that answered 403/429, had an unreadable robots.txt or asked us to back off in any earlier run (the
+    'tried' log in work/ad_university.json, and the block log of `fetch` runs). They are not asked again."""
+    log = log if log is not None else A._load(BLOCK_LOG, {})
+    return {_host(t["url"]) for r in rows for t in r.get("tried") or [] if t.get("status") in STOP} | set(log)
+
+
+def fetch_pages(urls: list[str], crawl, blocked: set[str], log: dict) -> list[tuple]:
+    """Fetch single pages (start-year announcements) politely, skipping blocked hosts and recording new blocks in
+    `log` (host -> status) so that no later run asks them again. Returns (url, status) pairs."""
+    out = []
+    for u in urls:
+        h = _host(u)
+        if h in blocked and not is_cached(u, crawl):
+            out.append((u, "host_blocked_earlier"))
+            continue
+        status, _final, _html = crawl.fetch(u)
+        if status in STOP or status == "robots-disallowed":
+            if status in STOP:
+                blocked.add(h)
+                log[h] = status
+        out.append((u, status))
+    return out
+
+
+def is_cached(url: str, crawl) -> bool:
+    return (crawl.CACHE / f"{hashlib.sha1(url.encode()).hexdigest()}.json").exists()
+
+
+def crawl_one(p: dict, crawl, urls: list | None = None, blocked: set[str] | None = None) -> dict:
     row = {"programId": p["id"], "program": p["short_name"], "level": p["division"], "schoolUrl": p.get("school_url"),
            "status": None, "tried": [], "candidates": [], "pageUrl": None}
     base = (p.get("school_url") or "").rstrip("/")
@@ -227,11 +307,12 @@ def crawl_one(p: dict, crawl, urls: list | None = None) -> dict:
         row["status"] = "no_school_url"
         return row
     host = urlparse(base).netloc.lower()
-    athletics_host = urlparse(p.get("athletics_url") or "").netloc.lower()
-    if host == athletics_host:
+    section = athletics_section(p)
+    athletics_host = section[0] if not section[1] else ""
+    if in_athletics_section(base + "/", section) and section[1] == "":
         row["status"] = "school_url_is_athletics_site"
         return row
-    stopped: set[str] = set()
+    stopped: set[str] = set(blocked or ())
     domains = {_domain(host)}
     for entry in (urls if urls is not None else [base + path for path in PATHS]):
         url, kind = (entry["url"], entry.get("kind", "page")) if isinstance(entry, dict) else (entry, "page")
@@ -239,14 +320,18 @@ def crawl_one(p: dict, crawl, urls: list | None = None) -> dict:
         if _domain(uhost) not in domains:
             # the university's own home page may send us to its current domain (iub.edu -> iu.edu)
             st, fin, _ = crawl.fetch(base + "/")
-            if st == 200 and urlparse(fin).netloc.lower().split(":")[0] != athletics_host:
+            if st == 200 and not in_athletics_section(fin, section):
                 domains.add(_domain(urlparse(fin).netloc))
-        if _domain(uhost) not in domains or uhost.removeprefix("www.") == athletics_host.removeprefix("www."):
+        if _domain(uhost) not in domains or in_athletics_section(url, section):
             row["tried"].append({"url": url, "status": "not_university_domain"})
             continue
-        if uhost in stopped:
+        if uhost in stopped and not (blocked and uhost in blocked and is_cached(url, crawl)):
+            if blocked and uhost in blocked:  # a page read before the host blocked us stays readable from the cache
+                row["tried"].append({"url": url, "status": "host_blocked_earlier"})
             continue
         status, final, html = fetch_on_domain(url, crawl, uhost, athletics_host)
+        if status == 200 and in_athletics_section(final, section):
+            status, html = "redirected_to_athletics_site", ""
         row["tried"].append({"url": url, "status": status})
         if status in STOP:
             stopped.add(uhost)
@@ -261,8 +346,8 @@ def crawl_one(p: dict, crawl, urls: list | None = None) -> dict:
             row["candidates"], row["pageUrl"] = cands, final
             row["status"] = "found"
             return row
-    row["status"] = "blocked:" + str(row["tried"][-1]["status"]) if stopped and len(stopped) == len(
-        {urlparse(t["url"]).netloc for t in row["tried"]}) else "none_found"
+    asked = {urlparse(t["url"]).netloc.lower().split(":")[0] for t in row["tried"]}
+    row["status"] = "blocked:" + str(row["tried"][-1]["status"]) if asked and asked <= stopped else "none_found"
     return row
 
 
@@ -276,8 +361,9 @@ def crawl_all(levels: set[str], only: set[str] | None, url_map: dict[str, list[s
     todo = [p for p in registry if (only and p["id"] in only) or
             (not only and p["division"] in levels and p["id"] not in have)]
     prior = {r["programId"]: r for r in A._load(OUT, [])}
+    blocked = blocked_hosts(list(prior.values()))
     with cf.ThreadPoolExecutor(max_workers=24) as ex:
-        for r in ex.map(lambda p: crawl_one(p, crawl, (url_map or {}).get(p["id"])), todo):
+        for r in ex.map(lambda p: crawl_one(p, crawl, (url_map or {}).get(p["id"]), blocked), todo):
             prior[r["programId"]] = r
     rows = sorted(prior.values(), key=lambda r: (A.LEVEL_ORDER.index(r["level"]), r["program"]))
     OUT.write_text(json.dumps(rows, indent=1, ensure_ascii=False) + "\n")
@@ -310,16 +396,18 @@ def supported(entry: dict, html: str, url: str) -> str | None:
     if not any(abs(a - b) <= NEAR for a in ns for b in ts):
         return "name and title not together"
     if entry.get("kind") == "press_release":
-        y = press_release_year(url, html)
+        y = release_year(entry, url, html)
         if y is None or y < PRESS_RELEASE_MIN_YEAR:
             return f"press release from {y}"
     return None
 
 
-def apply(reviewed: list[dict] | None = None, ad_rows: list[dict] | None = None, write: bool = True) -> Counter:
+def apply(reviewed: list[dict] | None = None, ad_rows: list[dict] | None = None, write: bool = True,
+          start_years: list[dict] | None | bool = None) -> Counter:
     """Fold the reviewed university-page ADs (pipeline/ad_university_reviewed.json) into data/athletic_directors.json
     for programs whose athletics staff directory gave no AD. Each entry is checked against the cached page again
-    (cache only, no network): an entry the page does not support is skipped and counted."""
+    (cache only, no network): an entry the page does not support is skipped and counted. Then the reviewed start
+    years (pipeline/ad_start_years.json) are attached to the ADs they belong to (start_years=False skips that)."""
     import crawl
     crawl.CACHE_ONLY = True
     reviewed = reviewed if reviewed is not None else A._load(REVIEWED, [])
@@ -349,8 +437,93 @@ def apply(reviewed: list[dict] | None = None, ad_rows: list[dict] | None = None,
         tgt["athleticDirectors"] = [{"name": e["name"], "title": e["title"], "url": None, "section": None,
                                      "basis": "ad_title", "source": src, "sourceUrl": e["url"]}]
         stats[f"added:{tgt['level']}"] += 1
+    if start_years is not False:
+        stats.update(attach_start_years(ad_rows, start_years))
     if write:
         A.OUT.write_text(json.dumps(ad_rows, indent=1, ensure_ascii=False) + "\n")
+    return stats
+
+
+START_YEARS = ROOT / "ad_start_years.json"
+# What a start-year quote must say: the AD was hired, named, appointed or began the job
+_HIRE_WORD = re.compile(r"\b(?:nam(?:ed|es)|hire[sd]?|select(?:ed|s)|appoint(?:ed|s|ment)|assum(?:ed|es)|took over|taking over|"
+                        r"beg(?:an|in|ins|inning)|join(?:ed|s)|start(?:ed|s)|effective|introduc(?:ed|es)|announc(?:ed|es)|welcomes?|becomes|since)\b")
+
+
+def page_text_cased(html: str) -> str:
+    soup = BeautifulSoup(html, "html.parser")
+    for t in soup(["script", "style", "noscript"]):
+        t.decompose()
+    return re.sub(r"\s+", " ", soup.get_text(" ").replace("\xad", "")).strip()
+
+
+def start_year_supported(entry: dict, ad_name: str, html: str, url: str) -> str | None:
+    """None when the page supports the reviewed start year, else the reason it does not. The quote must be on the
+    page, name the AD (the name as the page prints it, which must be the directory's AD: the same name or a nickname
+    of it) and say the job was taken ("named", "appointed", "began", ...). The year must be in the quote (basis
+    "stated"), or, for the university's release announcing the hire (basis "published"), be the release's own year."""
+    import identity as I
+    txt, quote = page_text(html), A._clean(entry["quote"]).casefold()
+    name = A._clean(entry["name"])
+    if quote not in txt:
+        return "quote not on the page"
+    if I.name_kind(I.parse(name), I.parse(ad_name)) not in ("exact", "nickname"):
+        return f"page name {name!r} is not the AD {ad_name!r}"
+    if name.casefold() not in txt:
+        return "name not on the page"
+    if I.parse(name).last not in quote and name.split()[-1].casefold() not in quote:
+        return "quote does not name the AD"
+    if not _HIRE_WORD.search(quote):
+        return "quote does not say the job was taken"
+    y = int(entry["startYear"])
+    if entry.get("basis") == "published":
+        if release_year(entry, url, html) != y:
+            return f"release not published in {y}"
+    elif str(y) not in quote:
+        return f"{y} not in the quote"
+    return None
+
+
+def _cased_quote(html: str, quote: str) -> str:
+    """The quote as the page prints it (case kept), for the evidence shown on the site."""
+    cased = page_text_cased(html)
+    i = cased.casefold().find(quote.casefold())
+    return cased[i:i + len(quote)] if i >= 0 and len(cased) == len(cased.casefold()) else quote
+
+
+def attach_start_years(ad_rows: list[dict], entries: list[dict] | None = None) -> Counter:
+    """Start years of current ADs from the university's own announcement of the hire or a dated statement on its
+    leadership page (pipeline/ad_start_years.json, reviewed by hand). Each entry is checked against the cached page
+    again; a supported one sets startYear, startYearSourceUrl, startYearSource and startYearEvidence on the AD."""
+    import crawl
+    crawl.CACHE_ONLY = True
+    entries = entries if entries is not None else A._load(START_YEARS, [])
+    by_id = {r["programId"]: r for r in ad_rows}
+    for r in ad_rows:
+        for a in r["athleticDirectors"]:
+            for k in ("startYear", "startYearSourceUrl", "startYearSource", "startYearEvidence"):
+                a.pop(k, None)
+    stats: Counter = Counter()
+    for e in entries:
+        r = by_id.get(e["programId"])
+        ads = r["athleticDirectors"] if r else []
+        status, final, html = crawl.fetch(e["url"])
+        if status != 200:
+            stats["page_not_cached"] += 1
+            continue
+        why = "no current AD"
+        for a in ads:
+            why = start_year_supported(e, a["name"], html, final)
+            if why is None:
+                a["startYear"] = int(e["startYear"])
+                a["startYearSourceUrl"] = e["url"]
+                a["startYearSource"] = "university_page" if e.get("kind") == "page" else "university_press_release"
+                a["startYearEvidence"] = _cased_quote(html, A._clean(e["quote"]))
+                stats[f"start_year:{r['level']}"] += 1
+                break
+        if why:
+            stats[f"not_supported:{why.split(chr(39))[0].strip()}"] += 1
+            print(f"  start year skipped {e['programId']} {e['name']}: {why}", file=sys.stderr)
     return stats
 
 
@@ -377,5 +550,11 @@ if __name__ == "__main__":
         report(crawl_all(levels, only, json.loads(Path(args[1]).read_text())))
     elif cmd == "apply":
         print(dict(apply()))
+    elif cmd == "fetch":  # single pages (start-year announcements): python3 -I pipeline/ad_university.py fetch URL ...
+        import crawl as _c
+        log = A._load(BLOCK_LOG, {})
+        for u, st in fetch_pages(args[1:], _c, blocked_hosts(A._load(OUT, []), log), log):
+            print(st, u)
+        BLOCK_LOG.write_text(json.dumps(log, indent=1, sort_keys=True) + "\n")
     else:
         report(A._load(OUT, []))

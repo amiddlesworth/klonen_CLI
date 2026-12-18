@@ -6,7 +6,9 @@ Covers: splitting "Name Title" text, reading a leadership page (endowed titles a
 release headlines and the year cutoff, the page check behind `apply` (name and title together), `apply` itself on
 fixtures (only programs without a directory AD, unsupported entries skipped, rerunnable), staying on the university's
 own domain while crawling (a 403 stops that host, redirects to the athletics site or another domain are not used),
-and the source / URL a merged AD records.
+the source / URL a merged AD records, the hand-reviewed AD start years (quote on the page, the AD's own name, the year
+stated or the hire release's own year), the block log that keeps blocked hosts from being asked again, an athletics
+site kept under a path of the main host, and the hired_by edge a start year makes possible.
 """
 import sys
 import traceback
@@ -111,7 +113,7 @@ def test_apply():
                  "url": "https://news.c.edu/r", "kind": "press_release"},
                 {"programId": "d", "name": "Nobody Here", "title": "Director of Athletics",
                  "url": "https://www.a.edu/leadership", "kind": "page"}]
-    stats = _with_fake_fetch(pages, lambda: U.apply(reviewed, rows, write=False))
+    stats = _with_fake_fetch(pages, lambda: U.apply(reviewed, rows, write=False, start_years=False))
     by = {r["programId"]: r for r in rows}
     a = by["a"]["athleticDirectors"]
     if [(x["name"], x["source"], x["sourceUrl"]) for x in a] != [("Pat Example", "university_page", "https://www.a.edu/leadership")]:
@@ -125,7 +127,7 @@ def test_apply():
     if stats["added:NCAA D-I FBS"] != 1 or stats["added:NCAA D-I FCS"] != 1 or \
             stats["already_from_athletics_directory"] != 1 or stats["not_supported:name not on the page"] != 1:
         errs.append(f"stats {stats}")
-    again = _with_fake_fetch(pages, lambda: U.apply(reviewed[:1], rows, write=False))
+    again = _with_fake_fetch(pages, lambda: U.apply(reviewed[:1], rows, write=False, start_years=False))
     if by["c"]["athleticDirectors"] or by["c"].get("universityPageUrl") or again["added:NCAA D-I FBS"] != 1:
         errs.append("a rerun must drop what an earlier apply added and re-add only what is reviewed now")
     return errs
@@ -184,8 +186,128 @@ def test_merge_listing_source():
     return errs
 
 
+SY_RELEASE = """<html><head><meta property="article:published_time" content="2023-11-21T10:00:00Z"></head><body>
+<h1>Example University names Pat Q. Example as new director of athletics</h1>
+<p>November 21, 2023. Pat Q. Example will begin at Example University on January 3, 2024.</p></body></html>"""
+
+
+def test_start_year_supported():
+    errs = []
+    url = "https://news.x.edu/r"
+    stated = {"name": "Pat Q. Example", "startYear": 2024, "quote": "Example will begin at Example University on January 3, 2024",
+              "basis": "stated"}
+    if U.start_year_supported(stated, "Pat Example", SY_RELEASE, url) is not None:
+        errs.append("a stated year in the quote")
+    if U.start_year_supported(stated, "Jordan Example", SY_RELEASE, url) is None:
+        errs.append("a different first name is not the AD")
+    if U.start_year_supported(dict(stated, startYear=2023), "Pat Example", SY_RELEASE, url) is None:
+        errs.append("the year must be in the quote")
+    if U.start_year_supported(dict(stated, quote="Example will begin at Example University on March 1, 2024"),
+                              "Pat Example", SY_RELEASE, url) is None:
+        errs.append("the quote must be on the page")
+    if U.start_year_supported(dict(stated, quote="november 21, 2023."), "Pat Example", SY_RELEASE, url) is None:
+        errs.append("the quote must name the AD and say the job was taken")
+    pub = {"name": "Pat Q. Example", "startYear": 2023, "basis": "published",
+           "quote": "Example University names Pat Q. Example as new director of athletics"}
+    if U.start_year_supported(pub, "Pat Example", SY_RELEASE, url) is not None:
+        errs.append("a hire release's own year (basis published)")
+    if U.start_year_supported(dict(pub, startYear=2024), "Pat Example", SY_RELEASE, url) is None:
+        errs.append("basis published: the year must be the release's")
+    undated = SY_RELEASE.replace('<meta property="article:published_time" content="2023-11-21T10:00:00Z">', "")
+    if U.start_year_supported(pub, "Pat Example", undated, url) is None:
+        errs.append("basis published needs a release date")
+    if U.start_year_supported(dict(pub, published="November 21, 2023"), "Pat Example", undated, url) is not None:
+        errs.append("a printed release date on the page dates the release")
+    if U.start_year_supported(dict(pub, published="November 22, 2023"), "Pat Example", undated, url) is None:
+        errs.append("a printed release date must be on the page")
+    return errs
+
+
+def test_attach_start_years():
+    errs = []
+    url = "https://news.x.edu/r"
+    rows = [{"programId": "a", "level": "NCAA D-I FBS",
+             "athleticDirectors": [{"name": "Pat Example", "title": "Director of Athletics", "source": "university_page"}]},
+            {"programId": "b", "level": "NCAA D-I FCS", "athleticDirectors": [{"name": "Lee Other", "title": "Director of Athletics"}]}]
+    entries = [{"programId": "a", "name": "Pat Q. Example", "startYear": 2024, "url": url, "kind": "press_release", "basis": "stated",
+                "quote": "Example will begin at Example University on January 3, 2024"},
+               {"programId": "b", "name": "Pat Q. Example", "startYear": 2024, "url": url, "kind": "press_release", "basis": "stated",
+                "quote": "Example will begin at Example University on January 3, 2024"}]
+    stats = _with_fake_fetch({url: (200, url, SY_RELEASE)}, lambda: U.attach_start_years(rows, entries))
+    a, b = rows[0]["athleticDirectors"][0], rows[1]["athleticDirectors"][0]
+    if (a.get("startYear"), a.get("startYearSourceUrl"), a.get("startYearSource")) != (2024, url, "university_press_release") \
+            or a.get("startYearEvidence") != "Example will begin at Example University on January 3, 2024":
+        errs.append(f"a: {a}")
+    if "startYear" in b or stats["start_year:NCAA D-I FBS"] != 1:
+        errs.append(f"an entry for another program's AD must not attach: {b} {stats}")
+    _with_fake_fetch({}, lambda: U.attach_start_years(rows, []))
+    if "startYear" in rows[0]["athleticDirectors"][0]:
+        errs.append("a rerun drops start years no longer reviewed")
+    return errs
+
+
+def test_blocked_hosts_and_fetch_pages():
+    errs = []
+    rows = [{"tried": [{"url": "https://www.a.edu/x", "status": 403}, {"url": "https://www.b.edu/x", "status": 200}]}]
+    if U.blocked_hosts(rows, {"news.c.edu": "robots-unreachable"}) != {"www.a.edu", "news.c.edu"}:
+        errs.append("blocked hosts come from the crawl log and the fetch block log")
+
+    class FakeCrawl:
+        CACHE = Path("/nonexistent")
+
+        def __init__(self, pages):
+            self.pages, self.calls = pages, []
+
+        def fetch(self, url):
+            self.calls.append(url)
+            return self.pages.get(url, (404, url, ""))
+
+    fc = FakeCrawl({"https://news.d.edu/1": (403, "", ""), "https://news.e.edu/1": (200, "https://news.e.edu/1", "x")})
+    log, blocked = {}, {"www.a.edu"}
+    out = U.fetch_pages(["https://www.a.edu/r", "https://news.d.edu/1", "https://news.d.edu/2", "https://news.e.edu/1"],
+                        fc, blocked, log)
+    if [s for _, s in out] != ["host_blocked_earlier", 403, "host_blocked_earlier", 200]:
+        errs.append(f"fetch_pages statuses {out}")
+    if fc.calls != ["https://news.d.edu/1", "https://news.e.edu/1"] or log != {"news.d.edu": 403}:
+        errs.append(f"a host that blocks is not asked again and is logged: {fc.calls} {log}")
+    return errs
+
+
+def test_athletics_section_on_main_host():
+    errs = []
+    p = {"school_url": "https://www.wofford.edu", "athletics_url": "https://www.wofford.edu/athletics"}
+    sec = U.athletics_section(p)
+    if sec != ("www.wofford.edu", "/athletics"):
+        errs.append(f"section {sec}")
+    if not U.in_athletics_section("https://www.wofford.edu/athletics/staff", sec) or \
+            U.in_athletics_section("https://www.wofford.edu/about/cabinet", sec) or \
+            U.in_athletics_section("https://www.wofford.edu/athletics-history", sec):
+        errs.append("only the athletics path of the main host is the athletics site")
+    whole = U.athletics_section({"school_url": "https://www.x.edu", "athletics_url": "https://xathletics.com/"})
+    if whole != ("xathletics.com", "") or not U.in_athletics_section("https://xathletics.com/anything", whole):
+        errs.append("an athletics host is the athletics site throughout")
+    return errs
+
+
+def test_start_year_makes_hired_by():
+    errs = []
+    ad = {"personId": "ad", "orgId": "o", "role": "Director of Athletics", "roleGroup": "administration", "sport": "athletics",
+          "startYear": 2021, "endYear": None, "isCurrent": True, "asPlayer": False}
+    hc = {"personId": "hc", "orgId": "o", "role": "Head Coach", "roleGroup": "head_coach", "sport": "football",
+          "startYear": 2023, "endYear": None, "isCurrent": True, "asPlayer": False}
+    kinds = [e["kind"] for e in M.build_admin_edges([ad, hc], {"ad"})]
+    if kinds != ["hired_by"]:
+        errs.append(f"an AD whose start year precedes the head coach's first season: {kinds}")
+    kinds = [e["kind"] for e in M.build_admin_edges([dict(ad, startYear=None), hc], {"ad"})]
+    if "hired_by" in kinds:
+        errs.append(f"no start year, no hired_by: {kinds}")
+    return errs
+
+
 TESTS = [test_split_name_title, test_extract_ads, test_extract_press_release_and_year_cutoff, test_supported,
-         test_apply, test_domain_and_crawl_one_stays_on_university_domain, test_merge_listing_source]
+         test_apply, test_domain_and_crawl_one_stays_on_university_domain, test_merge_listing_source,
+         test_start_year_supported, test_attach_start_years, test_blocked_hosts_and_fetch_pages,
+         test_athletics_section_on_main_host, test_start_year_makes_hired_by]
 
 
 def test_all():

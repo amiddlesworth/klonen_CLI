@@ -535,10 +535,17 @@ def merge(data_dir: Path = DATA, ad_file: Path | None = None, extract_dir: Path 
                                                             for t in new_tenures):
                     continue
                 srcs = [{"type": listing_kind(e), "url": listing_url(r, e), "year": CURRENT_SEASON}] + list(e.get("payroll") or [])
+                # the start year from the university's own announcement of the hire (ad_university.attach_start_years)
+                sy = e.get("startYear") if kind == "athletic_director" else None
+                if sy is not None:
+                    if (e["startYearSource"], e["startYearSourceUrl"]) != (srcs[0]["type"], srcs[0]["url"]):
+                        srcs.append({"type": e["startYearSource"], "url": e["startYearSourceUrl"]})
+                    stats["ad_start_year_from_university"] += 1
                 new_tenures.append({"personId": pid, "orgId": r["programId"], "role": e["title"], "roleGroup": "administration",
-                                    "unit": None, "sport": "athletics", "startYear": None, "endYear": None, "isCurrent": True,
-                                    "asPlayer": False, "yearsExplicit": False, "evidence": e["title"], "sourceUrl": listing_url(r, e),
-                                    "verified": False, "sortOrder": 0, "sources": srcs, "addedBy": TAG, "_bio": e.get("url")})
+                                    "unit": None, "sport": "athletics", "startYear": sy, "endYear": None, "isCurrent": True,
+                                    "asPlayer": False, "yearsExplicit": sy is not None,
+                                    "evidence": e["startYearEvidence"] if sy is not None else e["title"], "sourceUrl": listing_url(r, e),
+                                    "verified": len(srcs) > 1, "sortOrder": 0, "sources": srcs, "addedBy": TAG, "_bio": e.get("url")})
                 # a linked person keeps the coaching record's role group and current stint: the AD job is shown from
                 # program_admins, and a former coach's coaching history stays as it was
 
