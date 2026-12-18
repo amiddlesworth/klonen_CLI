@@ -843001,7 +843001,7 @@
   "evidence": "2026-pres. Vice president and director of athletics, The University of Toledo",
   "sourceUrl": "https://utrockets.com/staff-directory/tom-moreland/626",
   "verified": false,
-  "sortOrder": 1,
+  "sortOrder": 2,
   "sources": [
    {
     "type": "bio",
@@ -843025,7 +843025,7 @@
   "evidence": "2023-26 Chief commercial officer, University of Illinois",
   "sourceUrl": "https://utrockets.com/staff-directory/tom-moreland/626",
   "verified": false,
-  "sortOrder": 2,
+  "sortOrder": 3,
   "sources": [
    {
     "type": "bio",
@@ -843049,7 +843049,7 @@
   "evidence": "director of development and premium services (2017)",
   "sourceUrl": "https://utrockets.com/staff-directory/tom-moreland/626",
   "verified": false,
-  "sortOrder": 3,
+  "sortOrder": 4,
   "sources": [
    {
     "type": "bio",
@@ -843073,7 +843073,7 @@
   "evidence": "2017-23 Senior associate athletics director – strategic initiatives/Chief Revenue Officer, Purdue University",
   "sourceUrl": "https://utrockets.com/staff-directory/tom-moreland/626",
   "verified": false,
-  "sortOrder": 4,
+  "sortOrder": 5,
   "sources": [
    {
     "type": "bio",
@@ -843097,7 +843097,7 @@
   "evidence": "2014-17 Director of development, University of Iowa",
   "sourceUrl": "https://utrockets.com/staff-directory/tom-moreland/626",
   "verified": false,
-  "sortOrder": 5,
+  "sortOrder": 6,
   "sources": [
    {
     "type": "bio",
@@ -843121,7 +843121,7 @@
   "evidence": "2012-14 Associate director of development, University of Iowa",
   "sourceUrl": "https://utrockets.com/staff-directory/tom-moreland/626",
   "verified": false,
-  "sortOrder": 6,
+  "sortOrder": 7,
   "sources": [
    {
     "type": "bio",
@@ -843145,7 +843145,7 @@
   "evidence": "2010-12 Assistant director of development, University of Iowa",
   "sourceUrl": "https://utrockets.com/staff-directory/tom-moreland/626",
   "verified": false,
-  "sortOrder": 7,
+  "sortOrder": 8,
   "sources": [
    {
     "type": "bio",
@@ -843169,7 +843169,7 @@
   "evidence": "2009-10 Director of baseball operations and external relations, Arizona State University",
   "sourceUrl": "https://utrockets.com/staff-directory/tom-moreland/626",
   "verified": false,
-  "sortOrder": 8,
+  "sortOrder": 9,
   "sources": [
    {
     "type": "bio",
@@ -843193,7 +843193,7 @@
   "evidence": "College Playing Experience: 2004-07 Baseball, Iowa",
   "sourceUrl": "https://utrockets.com/staff-directory/tom-moreland/626",
   "verified": false,
-  "sortOrder": 9,
+  "sortOrder": 10,
   "sources": [
    {
     "type": "bio",
@@ -1021740,6 +1021740,84 @@
   "corroboration": "multi_source"
  },
  {
+  "personId": "p-craig-rainey",
+  "orgId": "ncaa-4",
+  "role": "Athletic Director | Head NCAA Baseball Coach",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Athletic Director | Head NCAA Baseball Coach",
+  "sourceUrl": "https://adrianbulldogs.com/staff-directory",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_directory",
+    "url": "https://adrianbulldogs.com/staff-directory",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-andrew-t-goodrich",
+  "orgId": "ncaa-5",
+  "role": "Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Athletics",
+  "sourceUrl": "https://www.uakron.edu/president/leadership-team/",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.uakron.edu/president/leadership-team/",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-greg-byrne",
+  "orgId": "ncaa-8",
+  "role": "Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Athletics",
+  "sourceUrl": "https://president.ua.edu/leadership/",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://president.ua.edu/leadership/",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
   "personId": "p-paul-a-bryant",
   "orgId": "ncaa-6",
   "role": "Vice President & Director of Athletics",
@@ -1021798,6 +1021876,32 @@
   ],
   "addedBy": "athletic_directors",
   "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-andy-kennedy",
+  "orgId": "ncaa-9",
+  "role": "Interim Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Interim Director of Athletics",
+  "sourceUrl": "https://www.uab.edu/president/leadership/presidents-cabinet",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.uab.edu/president/leadership/presidents-cabinet",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
  },
  {
   "personId": "p-mark-benson",
@@ -1022246,6 +1022350,84 @@
   "corroboration": "multi_source"
  },
  {
+  "personId": "p-doug-gillin",
+  "orgId": "ncaa-27",
+  "role": "Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Athletics",
+  "sourceUrl": "https://chancellor.appstate.edu/cabinet/",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://chancellor.appstate.edu/cabinet/",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-desiree-reed-francois",
+  "orgId": "ncaa-29",
+  "role": "R. Ken Coit Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "R. Ken Coit Director of Athletics",
+  "sourceUrl": "https://president.arizona.edu/leadership-team",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://president.arizona.edu/leadership-team",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-chris-pezman",
+  "orgId": "ncaa-30",
+  "role": "Vice Chancellor for Intercollegiate Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Vice Chancellor for Intercollegiate Athletics",
+  "sourceUrl": "https://www.astate.edu/about/a-state-leadership/executive-cabinet.html",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.astate.edu/about/a-state-leadership/executive-cabinet.html",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
   "personId": "p-abby-davis",
   "orgId": "ncaa-947",
   "role": "Athletic Director",
@@ -1022622,6 +1022804,32 @@
   "corroboration": "multi_source"
  },
  {
+  "personId": "p-jordan-harmon",
+  "orgId": "ncaa-43",
+  "role": "Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Athletics",
+  "sourceUrl": "https://www.apsu.edu/president/senior-leadership",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.apsu.edu/president/senior-leadership",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
   "personId": "p-danny-miller",
   "orgId": "ncaa-44",
   "role": "Director of Athletics/Compliance",
@@ -1022712,6 +1022920,32 @@
   "corroboration": "multi_source"
  },
  {
+  "personId": "p-jeff-mitchell",
+  "orgId": "ncaa-47",
+  "role": "Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Athletics",
+  "sourceUrl": "https://www.bsu.edu/about/administrativeoffices/president/presidentscabinet",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.bsu.edu/about/administrativeoffices/president/presidentscabinet",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
   "personId": "p-chip-hester",
   "orgId": "ncaa-15646",
   "role": "Director of Athletics",
@@ -1022770,6 +1023004,32 @@
   ],
   "addedBy": "athletic_directors",
   "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-doug-mcnamee",
+  "orgId": "ncaa-51",
+  "role": "Vice President and Director of Intercollegiate Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Vice President and Director of Intercollegiate Athletics",
+  "sourceUrl": "https://leadership.web.baylor.edu/university-council",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://leadership.web.baylor.edu/university-council",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
  },
  {
   "personId": "p-scott-little",
@@ -1022922,6 +1023182,32 @@
   "corroboration": "multi_source"
  },
  {
+  "personId": "p-jen-windmiller",
+  "orgId": "ncaa-59",
+  "role": "Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Athletics",
+  "sourceUrl": "https://bethanybison.com/staff-directory",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_directory",
+    "url": "https://bethanybison.com/staff-directory",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
   "personId": "p-greg-peterson",
   "orgId": "ncaa-60",
   "role": "Director of Athletics",
@@ -1023034,6 +1023320,32 @@
   "corroboration": "single_source"
  },
  {
+  "personId": "p-jeramiah-dickey",
+  "orgId": "ncaa-66",
+  "role": "Executive Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Executive Director of Athletics",
+  "sourceUrl": "https://www.boisestate.edu/president/about/university-leadership/",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.boisestate.edu/president/about/university-leadership/",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
   "personId": "p-jolisa-williams",
   "orgId": "ncaa-70",
   "role": "Interim Vice President of Athletics & Recreation Sports Admin: Football, Men's Basketball",
@@ -1023062,6 +1023374,32 @@
   ],
   "addedBy": "athletic_directors",
   "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-derek-f-van-der-merwe",
+  "orgId": "ncaa-71",
+  "role": "Vice President for Athletics Strategy and Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Vice President for Athletics Strategy and Director of Athletics",
+  "sourceUrl": "https://www.bgsu.edu/president/cabinet.html",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.bgsu.edu/president/cabinet.html",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
  },
  {
   "personId": "p-curt-kendall",
@@ -1023240,6 +1023578,58 @@
   "corroboration": "multi_source"
  },
  {
+  "personId": "p-garrett-klassy",
+  "orgId": "ncaa-96",
+  "role": "Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Athletics",
+  "sourceUrl": "https://president.fresnostate.edu/administration/cabinet.html",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://president.fresnostate.edu/administration/cabinet.html",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-mark-orr",
+  "orgId": "ncaa-102",
+  "role": "Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Athletics",
+  "sourceUrl": "https://www.csus.edu/president/meet-us/",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.csus.edu/president/meet-us/",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
   "personId": "p-karen-hjerpe",
   "orgId": "ncaa-106",
   "role": "Athletic Director/Compliance Officer",
@@ -1023268,6 +1023658,32 @@
   ],
   "addedBy": "athletic_directors",
   "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-jim-knowlton",
+  "orgId": "ncaa-107",
+  "role": "Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Athletics",
+  "sourceUrl": "https://chancellor.berkeley.edu/people/jim-knowlton",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://chancellor.berkeley.edu/people/jim-knowlton",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
  },
  {
   "personId": "p-tim-harris",
@@ -1023622,6 +1024038,32 @@
   "corroboration": "multi_source"
  },
  {
+  "personId": "p-amy-folan",
+  "orgId": "ncaa-129",
+  "role": "Vice Pres/Dir of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Vice Pres/Dir of Athletics",
+  "sourceUrl": "https://www.cmich.edu/about/university-leadership/office-president/presidents-biography/presidents-cabinet",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.cmich.edu/about/university-leadership/office-president/presidents-biography/presidents-cabinet",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
   "personId": "p-matt-howdeshell",
   "orgId": "ncaa-130",
   "role": "Vice President/Intercollegiate Athletics",
@@ -1023750,6 +1024192,32 @@
   "corroboration": "public_record"
  },
  {
+  "personId": "p-brad-fields",
+  "orgId": "ncaa-132",
+  "role": "Director of Athletics and Recreation",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Athletics and Recreation",
+  "sourceUrl": "https://centrecolonels.com/staff-directory",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_directory",
+    "url": "https://centrecolonels.com/staff-directory",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
   "personId": "p-mannie-reinsch",
   "orgId": "ncaa-1012",
   "role": "Director of Athletics",
@@ -1023778,6 +1024246,32 @@
   ],
   "addedBy": "athletic_directors",
   "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-doug-aiken",
+  "orgId": "ncaa-134",
+  "role": "Interim Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Interim Director of Athletics",
+  "sourceUrl": "https://athletics.chapman.edu/staff-directory",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_directory",
+    "url": "https://athletics.chapman.edu/staff-directory",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
  },
  {
   "personId": "p-bren-stevens",
@@ -1024166,6 +1024660,32 @@
   "corroboration": "multi_source"
  },
  {
+  "personId": "p-fernando-lovo",
+  "orgId": "ncaa-157",
+  "role": "Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Athletics",
+  "sourceUrl": "https://www.colorado.edu/chancellor/leadership",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.colorado.edu/chancellor/leadership",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
   "personId": "p-rob-courtney",
   "orgId": "ncaa-11416",
   "role": "Director of Athletics",
@@ -1024254,6 +1024774,32 @@
   ],
   "addedBy": "athletic_directors",
   "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-brett-anderson",
+  "orgId": "ncaa-156",
+  "role": "Special Advisor to the President and Chancellor, Interim Athletics Director",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Special Advisor to the President and Chancellor, Interim Athletics Director",
+  "sourceUrl": "https://president.colostate.edu/cabinet/",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://president.colostate.edu/cabinet/",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
  },
  {
   "personId": "p-luke-duffy",
@@ -1024346,6 +1024892,32 @@
   "corroboration": "multi_source"
  },
  {
+  "personId": "p-david-benedict",
+  "orgId": "ncaa-164",
+  "role": "Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Athletics",
+  "sourceUrl": "https://uconn.edu/about-us/administration/",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://uconn.edu/about-us/administration/",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
   "personId": "p-jeff-meeker",
   "orgId": "ncaa-166",
   "role": "Director of Athletics/Head Volleyball Coach",
@@ -1024434,6 +1025006,32 @@
   ],
   "addedBy": "athletic_directors",
   "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-jordan-skolnick",
+  "orgId": "ncaa-180",
+  "role": "Director of Athletics and Campus Recreation",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Athletics and Campus Recreation",
+  "sourceUrl": "https://www.udel.edu/udaily/2026/january/jordan-skolnick-named-director-athletics-campus-recreation/",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_press_release",
+    "url": "https://www.udel.edu/udaily/2026/january/jordan-skolnick-named-director-athletics-campus-recreation/",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
  },
  {
   "personId": "p-tony-tucker-delaware-state-athletics",
@@ -1024614,6 +1025212,32 @@
   ],
   "addedBy": "athletic_directors",
   "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-nina-e-king",
+  "orgId": "ncaa-193",
+  "role": "Vice President and Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Vice President and Director of Athletics",
+  "sourceUrl": "https://www.duke.edu/leadership/",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.duke.edu/leadership/",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
  },
  {
   "personId": "p-matt-cole",
@@ -1025250,6 +1025874,32 @@
   "corroboration": "multi_source"
  },
  {
+  "personId": "p-cleive-adams",
+  "orgId": "ncaa-225",
+  "role": "Vice President for Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Vice President for Athletics",
+  "sourceUrl": "https://ferrumpanthers.com/staff-directory",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_directory",
+    "url": "https://ferrumpanthers.com/staff-directory",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
   "personId": "p-jim-givens",
   "orgId": "ncaa-1079",
   "role": "Athletic Director",
@@ -1025280,6 +1025930,32 @@
   "corroboration": "multi_source"
  },
  {
+  "personId": "p-scott-stricklin",
+  "orgId": "ncaa-235",
+  "role": "Director, UF Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director, UF Athletics",
+  "sourceUrl": "https://president.ufl.edu/cabinet/",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://president.ufl.edu/cabinet/",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
   "personId": "p-john-f-davis",
   "orgId": "ncaa-228",
   "role": "Vice President & Director of Athletics",
@@ -1025308,6 +1025984,84 @@
   ],
   "addedBy": "athletic_directors",
   "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-josh-mccowan",
+  "orgId": "ncaa-229",
+  "role": "Vice President and Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Vice President and Director of Athletics",
+  "sourceUrl": "https://www.fau.edu/about/board-of-trustees/",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.fau.edu/about/board-of-trustees/",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-scott-carr",
+  "orgId": "ncaa-231",
+  "role": "Athletic Director",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Athletic Director",
+  "sourceUrl": "https://president.fiu.edu/meet-our-team/university-officers/",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://president.fiu.edu/meet-our-team/university-officers/",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-jeff-purinton",
+  "orgId": "ncaa-234",
+  "role": "Vice President and Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Vice President and Director of Athletics",
+  "sourceUrl": "https://president.fsu.edu/staff/cabinet/",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://president.fsu.edu/staff/cabinet/",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
  },
  {
   "personId": "p-lisa-goddard-mcguirk",
@@ -1025578,6 +1026332,32 @@
   ],
   "addedBy": "athletic_directors",
   "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-joshua-g-brooks",
+  "orgId": "ncaa-257",
+  "role": "J. Reid Parker Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "J. Reid Parker Director of Athletics",
+  "sourceUrl": "https://president.uga.edu/office/cabinet/",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://president.uga.edu/office/cabinet/",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
  },
  {
   "personId": "p-ryan-alpert",
@@ -1025876,6 +1026656,32 @@
   "corroboration": "multi_source"
  },
  {
+  "personId": "p-anthony-d-henderson",
+  "orgId": "ncaa-270",
+  "role": "Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Athletics",
+  "sourceUrl": "https://home.hamptonu.edu/administration/",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://home.hamptonu.edu/administration/",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
   "personId": "p-mark-shook",
   "orgId": "ncaa-1115",
   "role": "Vice President for Athletics",
@@ -1025964,6 +1026770,32 @@
   ],
   "addedBy": "athletic_directors",
   "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-matt-elliott",
+  "orgId": "ncaa-277",
+  "role": "Athletics director",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Athletics director",
+  "sourceUrl": "https://www.hawaii.edu/news/2025/06/05/matt-elliott-uh-manoa-athletics-director/",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_press_release",
+    "url": "https://www.hawaii.edu/news/2025/06/05/matt-elliott-uh-manoa-athletics-director/",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
  },
  {
   "personId": "p-greg-cooper",
@@ -1026192,6 +1027024,32 @@
   "corroboration": "multi_source"
  },
  {
+  "personId": "p-kit-hughes",
+  "orgId": "ncaa-285",
+  "role": "Vice President for Intercollegiate Athletics, Athletics Director",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Vice President for Intercollegiate Athletics, Athletics Director",
+  "sourceUrl": "https://www.holycross.edu/about/leadership",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.holycross.edu/about/leadership",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
   "personId": "p-tim-schoonveld",
   "orgId": "ncaa-286",
   "role": "Director of Athletics",
@@ -1026220,6 +1027078,32 @@
   ],
   "addedBy": "athletic_directors",
   "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-eddie-nunez",
+  "orgId": "ncaa-288",
+  "role": "Vice President for Intercollegiate Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Vice President for Intercollegiate Athletics",
+  "sourceUrl": "https://www.uh.edu/about/leadership/",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.uh.edu/about/leadership/",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
  },
  {
   "personId": "p-stan-williamson",
@@ -1026310,6 +1027194,32 @@
   ],
   "addedBy": "athletic_directors",
   "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-terry-gawlik",
+  "orgId": "ncaa-295",
+  "role": "Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Athletics",
+  "sourceUrl": "https://www.uidaho.edu/about/leadership",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.uidaho.edu/about/leadership",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
  },
  {
   "personId": "p-pauline-thiros",
@@ -1026492,6 +1027402,82 @@
   "corroboration": "multi_source"
  },
  {
+  "personId": "p-scott-dolson",
+  "orgId": "ncaa-306",
+  "role": "Vice President; Director of Intercollegiate Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Vice President; Director of Intercollegiate Athletics",
+  "sourceUrl": "https://www.iu.edu/about/leadership/index.html",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.iu.edu/about/leadership/index.html",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-beth-goetz",
+  "orgId": "ncaa-312",
+  "role": "Henry B. and Patricia B. Tippie Director of Athletics Chair",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Henry B. and Patricia B. Tippie Director of Athletics Chair",
+  "sourceUrl": "https://hawkeyesports.com/staff-directory",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_directory",
+    "url": "https://hawkeyesports.com/staff-directory",
+    "year": 2026
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2026,
+    "sourceId": "ia-salary-book",
+    "title": "ATHLETICS DIRECTOR",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2025,
+    "sourceId": "ia-salary-book",
+    "title": "ATHLETICS DIRECTOR",
+    "yearBasis": "fiscal"
+   },
+   {
+    "type": "public_salary_record",
+    "url": "https://data.iowa.gov/catalog/dataset/1001",
+    "year": 2024,
+    "sourceId": "ia-salary-book",
+    "title": "ATHLETICS DIRECTOR",
+    "yearBasis": "fiscal"
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "public_record"
+ },
+ {
   "personId": "p-marcus-wilson",
   "orgId": "ncaa-312",
   "role": "Deputy Director of Athletics for Administration",
@@ -1026520,6 +1027506,32 @@
   ],
   "addedBy": "athletic_directors",
   "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-jared-benko",
+  "orgId": "ncaa-311",
+  "role": "Vice president and Jamie and Ellen Pollard Endowed Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Vice president and Jamie and Ellen Pollard Endowed Director of Athletics",
+  "sourceUrl": "https://www.president.iastate.edu/leadership-and-committees",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.president.iastate.edu/leadership-and-committees",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
  },
  {
   "personId": "p-aaron-bouyea",
@@ -1026580,6 +1027592,58 @@
   ],
   "addedBy": "athletic_directors",
   "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-greg-seitz",
+  "orgId": "ncaa-315",
+  "role": "Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Athletics",
+  "sourceUrl": "https://www.jsu.edu/president/staff/greg-seitz.html",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.jsu.edu/president/staff/greg-seitz.html",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-matt-roan",
+  "orgId": "ncaa-317",
+  "role": "Director of Intercollegiate Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Intercollegiate Athletics",
+  "sourceUrl": "https://catalog.jmu.edu/about-university/",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://catalog.jmu.edu/about-university/",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
  },
  {
   "personId": "p-brian-mistro",
@@ -1026732,6 +1027796,58 @@
   "corroboration": "multi_source"
  },
  {
+  "personId": "p-travis-goff",
+  "orgId": "ncaa-328",
+  "role": "Director of Athletics and Vice Chancellor",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Athletics and Vice Chancellor",
+  "sourceUrl": "https://chancellor.ku.edu/university-cabinet",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://chancellor.ku.edu/university-cabinet",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-gene-taylor",
+  "orgId": "ncaa-327",
+  "role": "Director, Intercollegiate Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director, Intercollegiate Athletics",
+  "sourceUrl": "https://www.k-state.edu/president/about/cabinet.html",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.k-state.edu/president/about/cabinet.html",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
   "personId": "p-kelly-williams",
   "orgId": "ncaa-329",
   "role": "Vice President of Athletics & Recreation",
@@ -1026760,6 +1027876,58 @@
   ],
   "addedBy": "athletic_directors",
   "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-milton-overton",
+  "orgId": "ncaa-1157",
+  "role": "Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Athletics",
+  "sourceUrl": "https://www.kennesaw.edu/president/cabinet.php",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.kennesaw.edu/president/cabinet.php",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-randale-richmond",
+  "orgId": "ncaa-331",
+  "role": "Vice President and Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Vice President and Director of Athletics",
+  "sourceUrl": "https://www.kent.edu/leadership/director-athletics",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.kent.edu/leadership/director-athletics",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
  },
  {
   "personId": "p-j-batt",
@@ -1027272,6 +1028440,32 @@
   "corroboration": "multi_source"
  },
  {
+  "personId": "p-ian-mccaw",
+  "orgId": "ncaa-355",
+  "role": "Vice President and Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Vice President and Director of Athletics",
+  "sourceUrl": "https://www.liberty.edu/about/executive-leadership/",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.liberty.edu/about/executive-leadership/",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
   "personId": "p-tim-abney",
   "orgId": "ncaa-356",
   "role": "Director of Athletics and Campus Recreation",
@@ -1027542,6 +1028736,32 @@
   "corroboration": "multi_source"
  },
  {
+  "personId": "p-trey-frazier",
+  "orgId": "ncaa-671",
+  "role": "Interim Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Interim Director of Athletics",
+  "sourceUrl": "https://louisiana.edu/president/governance/university-council",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://louisiana.edu/president/governance/university-council",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
   "personId": "p-sj-tuohy",
   "orgId": "ncaa-498",
   "role": "Director of Athletics",
@@ -1027570,6 +1028790,32 @@
   ],
   "addedBy": "athletic_directors",
   "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-josh-heird",
+  "orgId": "ncaa-367",
+  "role": "Vice President & Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Vice President & Director of Athletics",
+  "sourceUrl": "https://louisville.edu/president/leadership/executive-leadership-team",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://louisville.edu/president/leadership/executive-leadership-team",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
  },
  {
   "personId": "p-glenn-smith",
@@ -1027662,6 +1028908,32 @@
   "corroboration": "multi_source"
  },
  {
+  "personId": "p-jude-killy",
+  "orgId": "ncaa-380",
+  "role": "Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Athletics",
+  "sourceUrl": "https://umaine.edu/president/cabinet",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://umaine.edu/president/cabinet",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
   "personId": "p-joe-bergin",
   "orgId": "ncaa-385",
   "role": "Director of Athletics and Recreation/Head Men's Soccer Coach",
@@ -1027720,6 +1028992,32 @@
   ],
   "addedBy": "athletic_directors",
   "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-gerald-harrison",
+  "orgId": "ncaa-388",
+  "role": "Vice President and Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Vice President and Director of Athletics",
+  "sourceUrl": "https://www.marshall.edu/president/presidents-staff-and-cabinet/",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.marshall.edu/president/presidents-staff-and-cabinet/",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
  },
  {
   "personId": "p-hans-steinbrenner",
@@ -1027836,6 +1029134,32 @@
   ],
   "addedBy": "athletic_directors",
   "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-ryan-bamford",
+  "orgId": "ncaa-400",
+  "role": "Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Athletics",
+  "sourceUrl": "https://www.umass.edu/chancellor/about/leadership-team",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.umass.edu/chancellor/about/leadership-team",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
  },
  {
   "personId": "p-lori-hendricks",
@@ -1028012,6 +1029336,32 @@
   "corroboration": "multi_source"
  },
  {
+  "personId": "p-ed-scott",
+  "orgId": "ncaa-404",
+  "role": "Senior Vice President and Director of Intercollegiate Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Senior Vice President and Director of Intercollegiate Athletics",
+  "sourceUrl": "https://www.memphis.edu/president/governance/presidents-council.php",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.memphis.edu/president/governance/presidents-council.php",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
   "personId": "p-joe-spano",
   "orgId": "ncaa-408",
   "role": "Director of Athletics",
@@ -1028147,6 +1029497,32 @@
    {
     "type": "staff_directory",
     "url": "https://miamihurricanes.com/staff-directory",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-dan-bartholomae",
+  "orgId": "ncaa-416",
+  "role": "Vice President and Director of Intercollegiate Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Vice President and Director of Intercollegiate Athletics",
+  "sourceUrl": "https://msutoday.msu.edu/news/2026/08/dan-bartholomae-introduced-msu-ad",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_press_release",
+    "url": "https://msutoday.msu.edu/news/2026/08/dan-bartholomae-introduced-msu-ad",
     "year": 2026
    }
   ],
@@ -1028402,6 +1029778,32 @@
   "corroboration": "multi_source"
  },
  {
+  "personId": "p-mark-coyle",
+  "orgId": "ncaa-428",
+  "role": "Athletics Director, Twin Cities Campus",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Athletics Director, Twin Cities Campus",
+  "sourceUrl": "https://president.umn.edu/about/cabinet-direct-reports-and-advisors",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://president.umn.edu/about/cabinet-direct-reports-and-advisors",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
   "personId": "p-matt-johnson-minnesota-morris-athletics",
   "orgId": "ncaa-1226",
   "role": "Director of Athletics",
@@ -1028430,6 +1029832,32 @@
   ],
   "addedBy": "athletic_directors",
   "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-zac-selmon",
+  "orgId": "ncaa-430",
+  "role": "Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Athletics",
+  "sourceUrl": "https://www.president.msstate.edu/directory/selmon",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.president.msstate.edu/directory/selmon",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
  },
  {
   "personId": "p-alecia-shields-gadson",
@@ -1028522,6 +1029950,32 @@
   "corroboration": "multi_source"
  },
  {
+  "personId": "p-patrick-ransdell",
+  "orgId": "ncaa-669",
+  "role": "Director, Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director, Athletics",
+  "sourceUrl": "https://www.missouristate.edu/President/UC/members.htm",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.missouristate.edu/President/UC/members.htm",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
   "personId": "p-andy-carter",
   "orgId": "ncaa-9013",
   "role": "Director of Athletics",
@@ -1028550,6 +1030004,32 @@
   ],
   "addedBy": "athletic_directors",
   "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-roger-haynes",
+  "orgId": "ncaa-438",
+  "role": "Director of Athletics, Recreation and Fitness",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Athletics, Recreation and Fitness",
+  "sourceUrl": "https://monmouthscots.com/staff-directory",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_directory",
+    "url": "https://monmouthscots.com/staff-directory",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
  },
  {
   "personId": "p-jennifer-sansevero",
@@ -1028944,6 +1030424,58 @@
   "corroboration": "public_record"
  },
  {
+  "personId": "p-erick-harper",
+  "orgId": "ncaa-465",
+  "role": "Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Athletics",
+  "sourceUrl": "https://www.unlv.edu/president/cabinet",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.unlv.edu/president/cabinet",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-stephanie-rempe",
+  "orgId": "ncaa-466",
+  "role": "Athletic Director",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Athletic Director",
+  "sourceUrl": "https://www.unr.edu/president/university-leadership",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.unr.edu/president/university-leadership",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
   "personId": "p-heather-davis",
   "orgId": "ncaa-1255",
   "role": "Director of Athletics / Title IX Deputy",
@@ -1029154,6 +1030686,32 @@
   "corroboration": "multi_source"
  },
  {
+  "personId": "p-joe-fields",
+  "orgId": "ncaa-472",
+  "role": "Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Athletics",
+  "sourceUrl": "https://nmsu.edu/about/leadership.html",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://nmsu.edu/about/leadership.html",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
   "personId": "p-jonathan-terrell",
   "orgId": "ncaa-483",
   "role": "Vice President of Collegiate Athletics & Athletic Director",
@@ -1029304,6 +1030862,32 @@
   "corroboration": "multi_source"
  },
  {
+  "personId": "p-boo-corrigan",
+  "orgId": "ncaa-490",
+  "role": "McMurray Family Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "McMurray Family Director of Athletics",
+  "sourceUrl": "https://leadership.ncsu.edu/chancellors-cabinet/",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://leadership.ncsu.edu/chancellors-cabinet/",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
   "personId": "p-john-thompson",
   "orgId": "ncaa-491",
   "role": "Director of Athletics / Head Men's Basketball Coach",
@@ -1029332,6 +1030916,58 @@
   ],
   "addedBy": "athletic_directors",
   "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-steve-newmark",
+  "orgId": "ncaa-457",
+  "role": "Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Athletics",
+  "sourceUrl": "https://www.unc.edu/about/leadership/",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.unc.edu/about/leadership/",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-kevin-white",
+  "orgId": "ncaa-458",
+  "role": "Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Athletics",
+  "sourceUrl": "https://chancellor.charlotte.edu/leadership-at-unc-charlotte/chancellors-cabinet/",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://chancellor.charlotte.edu/leadership-at-unc-charlotte/chancellors-cabinet/",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
  },
  {
   "personId": "p-scott-byrd",
@@ -1029394,6 +1031030,58 @@
   "corroboration": "multi_source"
  },
  {
+  "personId": "p-bill-chaves",
+  "orgId": "ncaa-494",
+  "role": "Athletics Director",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Athletics Director",
+  "sourceUrl": "https://und.edu/about/administration",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://und.edu/about/administration",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-matt-larsen",
+  "orgId": "ncaa-493",
+  "role": "Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Athletics",
+  "sourceUrl": "https://www.ndsu.edu/president/about/cabinet",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.ndsu.edu/president/about/cabinet",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
   "personId": "p-will-lowrey",
   "orgId": "ncaa-9223",
   "role": "Athletic Director",
@@ -1029422,6 +1031110,32 @@
   ],
   "addedBy": "athletic_directors",
   "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-jared-mosley",
+  "orgId": "ncaa-497",
+  "role": "Vice President and Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Vice President and Director of Athletics",
+  "sourceUrl": "https://president.unt.edu/presidents-cabinet.html",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://president.unt.edu/presidents-cabinet.html",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
  },
  {
   "personId": "p-john-sisemore",
@@ -1029482,6 +1031196,58 @@
   ],
   "addedBy": "athletic_directors",
   "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-sean-frazier",
+  "orgId": "ncaa-503",
+  "role": "Vice President and Director of Athletics and Recreation",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Vice President and Director of Athletics and Recreation",
+  "sourceUrl": "https://www.niu.edu/president/about/senior-leadership.shtml",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.niu.edu/president/about/senior-leadership.shtml",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-megan-franklin",
+  "orgId": "ncaa-504",
+  "role": "Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Athletics",
+  "sourceUrl": "https://president.uni.edu/presidents-cabinet",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://president.uni.edu/presidents-cabinet",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
  },
  {
   "personId": "p-rick-comley",
@@ -1029754,6 +1031520,32 @@
   "corroboration": "multi_source"
  },
  {
+  "personId": "p-pete-bevacqua",
+  "orgId": "ncaa-513",
+  "role": "University Vice President & James E. Rohr Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "University Vice President & James E. Rohr Director of Athletics",
+  "sourceUrl": "https://fightingirish.com/staff-directory",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_directory",
+    "url": "https://fightingirish.com/staff-directory",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
   "personId": "p-natalie-winkelfoos",
   "orgId": "ncaa-515",
   "role": "Associate Vice President for Athletics Advancement and Delta Lodge Director of Athletics & Physical Education",
@@ -1029814,6 +1031606,58 @@
   "corroboration": "multi_source"
  },
  {
+  "personId": "p-ross-bjork",
+  "orgId": "ncaa-518",
+  "role": "Senior Vice President and Wolfe Foundation-Eugene Smith Endowed Athletics Director",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Senior Vice President and Wolfe Foundation-Eugene Smith Endowed Athletics Director",
+  "sourceUrl": "https://president.osu.edu/leadership-governance/presidents-cabinet",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://president.osu.edu/leadership-governance/presidents-cabinet",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-slade-larscheid",
+  "orgId": "ncaa-519",
+  "role": "Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Athletics",
+  "sourceUrl": "https://www.ohio.edu/president/presidents-cabinet",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.ohio.edu/president/presidents-cabinet",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
   "personId": "p-doug-zipp",
   "orgId": "ncaa-520",
   "role": "Athletics Director",
@@ -1029842,6 +1031686,32 @@
   ],
   "addedBy": "athletic_directors",
   "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-roger-denny",
+  "orgId": "ncaa-522",
+  "role": "Vice President for Intercollegiate Athletics Programs and Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Vice President for Intercollegiate Athletics Programs and Director of Athletics",
+  "sourceUrl": "https://www.ou.edu/president/university-leadership",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.ou.edu/president/university-leadership",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
  },
  {
   "personId": "p-robert-davenport",
@@ -1029932,6 +1031802,58 @@
   ],
   "addedBy": "athletic_directors",
   "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-rob-mullens",
+  "orgId": "ncaa-529",
+  "role": "Director of Intercollegiate Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Intercollegiate Athletics",
+  "sourceUrl": "https://president.uoregon.edu/executive-leadership",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://president.uoregon.edu/executive-leadership",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-kevin-griffin",
+  "orgId": "ncaa-528",
+  "role": "Vice President and Director, Intercollegiate Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Vice President and Director, Intercollegiate Athletics",
+  "sourceUrl": "https://leadership.oregonstate.edu/president/university-cabinet",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://leadership.oregonstate.edu/president/university-cabinet",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
  },
  {
   "personId": "p-greg-lott",
@@ -1030112,6 +1032034,32 @@
   ],
   "addedBy": "athletic_directors",
   "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-c-allen-greene",
+  "orgId": "ncaa-545",
+  "role": "Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Athletics",
+  "sourceUrl": "https://www.chancellor.pitt.edu/leadership",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.chancellor.pitt.edu/leadership",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
  },
  {
   "personId": "p-kim-bownes",
@@ -1030384,6 +1032332,32 @@
   "corroboration": "multi_source"
  },
  {
+  "personId": "p-jeff-burns",
+  "orgId": "ncaa-565",
+  "role": "Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Athletics",
+  "sourceUrl": "https://rmcathletics.com/staff-directory",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_directory",
+    "url": "https://rmcathletics.com/staff-directory",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
   "personId": "p-nikki-ayers",
   "orgId": "ncaa-567",
   "role": "Vice President for Intercollegiate Athletics",
@@ -1030442,6 +1032416,32 @@
   ],
   "addedBy": "athletic_directors",
   "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-pat-lyons-rhode-island-athletics",
+  "orgId": "ncaa-572",
+  "role": "Vice President and Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Vice President and Director of Athletics",
+  "sourceUrl": "https://web.uri.edu/president/senior-leadership/",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://web.uri.edu/president/senior-leadership/",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
  },
  {
   "personId": "p-jim-duncan",
@@ -1030650,6 +1032650,32 @@
   "corroboration": "multi_source"
  },
  {
+  "personId": "p-keli-zinn",
+  "orgId": "ncaa-587",
+  "role": "Director, Intercollegiate Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director, Intercollegiate Athletics",
+  "sourceUrl": "https://president.rutgers.edu/about-office/leadership-team/presidents-cabinet",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://president.rutgers.edu/about-office/leadership-team/presidents-cabinet",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
   "personId": "p-john-lewandowski",
   "orgId": "ncaa-591",
   "role": "Director of Athletics",
@@ -1030768,6 +1032794,32 @@
   ],
   "addedBy": "athletic_directors",
   "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-bobby-williams",
+  "orgId": "ncaa-624",
+  "role": "Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Athletics",
+  "sourceUrl": "https://catalog.shsu.edu/undergraduate/administrative-officers/",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://catalog.shsu.edu/undergraduate/administrative-officers/",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
  },
  {
   "personId": "p-john-david-wicker",
@@ -1031332,6 +1033384,32 @@
   "corroboration": "multi_source"
  },
  {
+  "personId": "p-jennifer-cohen",
+  "orgId": "ncaa-657",
+  "role": "Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Athletics",
+  "sourceUrl": "https://www.usc.edu/we-are-usc/the-university/leadership/senior-administration/",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.usc.edu/we-are-usc/the-university/leadership/senior-administration/",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
   "personId": "p-terrance-jones",
   "orgId": "ncaa-658",
   "role": "Director of Athletics & Recreation",
@@ -1031360,6 +1033438,32 @@
   ],
   "addedBy": "athletic_directors",
   "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-damon-evans",
+  "orgId": "ncaa-663",
+  "role": "Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Athletics",
+  "sourceUrl": "https://www.smu.edu/aboutsmu/administration/office-of-the-president/direct-reports",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.smu.edu/aboutsmu/administration/office-of-the-president/direct-reports",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
  },
  {
   "personId": "p-danny-thomason",
@@ -1031838,6 +1033942,84 @@
   "corroboration": "multi_source"
  },
  {
+  "personId": "p-phil-esten",
+  "orgId": "ncaa-620",
+  "role": "Vice President and Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Vice President and Director of Athletics",
+  "sourceUrl": "https://www.stthomas.edu/about/leadership",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.stthomas.edu/about/leadership",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-john-donahoe",
+  "orgId": "ncaa-674",
+  "role": "Jaquish & Kenninger Director and Chair of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Jaquish & Kenninger Director and Chair of Athletics",
+  "sourceUrl": "https://gostanford.com/staff-directory",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_directory",
+    "url": "https://gostanford.com/staff-directory",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-michael-mcbroom",
+  "orgId": "ncaa-676",
+  "role": "Vice President & Director for Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Vice President & Director for Athletics",
+  "sourceUrl": "https://www.sfasu.edu/about/university-leadership",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.sfasu.edu/about/university-leadership",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
   "personId": "p-jordan-hoover",
   "orgId": "ncaa-21852",
   "role": "Director of Athletics Sports Administrator: Football, Softball, Men's & Women's Lacrosse, Men's & Women's Basketball, Baseball, Field Hockey",
@@ -1031928,6 +1034110,32 @@
   "corroboration": "multi_source"
  },
  {
+  "personId": "p-bryan-blair",
+  "orgId": "ncaa-688",
+  "role": "Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Athletics",
+  "sourceUrl": "https://chancellor.syracuse.edu/university-leadership/chancellors-executive-team",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://chancellor.syracuse.edu/university-leadership/chancellors-executive-team",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
   "personId": "p-steve-uryasz",
   "orgId": "ncaa-1395",
   "role": "Vice President and Director of Athletics (Sport Admin: Football - 1, M. Basketball - 1)",
@@ -1031958,6 +1034166,32 @@
   "corroboration": "multi_source"
  },
  {
+  "personId": "p-arthur-johnson",
+  "orgId": "ncaa-690",
+  "role": "Vice President and Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Vice President and Director of Athletics",
+  "sourceUrl": "https://president.temple.edu/directory/arthur-johnson",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://president.temple.edu/directory/arthur-johnson",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
   "personId": "p-casey-fox",
   "orgId": "ncaa-692",
   "role": "Director of Athletics",
@@ -1031986,6 +1034220,32 @@
   ],
   "addedBy": "athletic_directors",
   "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-danny-white",
+  "orgId": "ncaa-694",
+  "role": "Vice Chancellor and Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Vice Chancellor and Director of Athletics",
+  "sourceUrl": "https://chancellor.utk.edu/about-the-chancellor/cabinet/",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://chancellor.utk.edu/about-the-chancellor/cabinet/",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
  },
  {
   "personId": "p-john-thornton",
@@ -1032046,6 +1034306,162 @@
   ],
   "addedBy": "athletic_directors",
   "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-mike-buddie",
+  "orgId": "ncaa-698",
+  "role": "Director of Intercollegiate Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Intercollegiate Athletics",
+  "sourceUrl": "https://www.tcu.edu/chancellor/the-office/chancellors-cabinet.php",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.tcu.edu/chancellor/the-office/chancellors-cabinet.php",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-bill-miller",
+  "orgId": "ncaa-1400",
+  "role": "Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Athletics",
+  "sourceUrl": "https://tlubulldogs.com/staff-directory",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_directory",
+    "url": "https://tlubulldogs.com/staff-directory",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-kirby-hocutt",
+  "orgId": "ncaa-700",
+  "role": "Athletic Director",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Athletic Director",
+  "sourceUrl": "https://www.ttu.edu/administration/president/leadership/",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.ttu.edu/administration/president/leadership/",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-chris-del-conte",
+  "orgId": "ncaa-703",
+  "role": "Vice President and Athletics Director",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Vice President and Athletics Director",
+  "sourceUrl": "https://president.utexas.edu/leadership-staff/",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://president.utexas.edu/leadership-staff/",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-jim-senter",
+  "orgId": "ncaa-704",
+  "role": "Vice President and Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Vice President and Director of Athletics",
+  "sourceUrl": "https://www.utep.edu/about/leadership.html",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.utep.edu/about/leadership.html",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-lisa-campos",
+  "orgId": "ncaa-706",
+  "role": "Vice President for Intercollegiate Athletics (Football, Women's Basketball)",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Vice President for Intercollegiate Athletics (Football, Women's Basketball)",
+  "sourceUrl": "https://goutsa.com/staff-directory",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_directory",
+    "url": "https://goutsa.com/staff-directory",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
  },
  {
   "personId": "p-isaac-collins",
@@ -1032138,6 +1034554,32 @@
   "corroboration": "multi_source"
  },
  {
+  "personId": "p-tom-moreland",
+  "orgId": "ncaa-709",
+  "role": "Vice President and Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Vice President and Director of Athletics",
+  "sourceUrl": "https://www.utoledo.edu/offices/president/cabinet/",
+  "verified": false,
+  "sortOrder": 1,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.utoledo.edu/offices/president/cabinet/",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
   "personId": "p-andy-rang",
   "orgId": "ncaa-30037",
   "role": "Athletic Director/Head Women's Basketball Coach",
@@ -1032224,6 +1034666,32 @@
   "corroboration": "single_source"
  },
  {
+  "personId": "p-kyle-george",
+  "orgId": "ncaa-716",
+  "role": "Athletics Director",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Athletics Director",
+  "sourceUrl": "https://www.troy.edu/about-us/leadership/",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.troy.edu/about-us/leadership/",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
   "personId": "p-signe-coombs",
   "orgId": "ncaa-499",
   "role": "Director of Athletics",
@@ -1032284,6 +1034752,58 @@
   "corroboration": "multi_source"
  },
  {
+  "personId": "p-david-harris",
+  "orgId": "ncaa-718",
+  "role": "Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Athletics",
+  "sourceUrl": "https://tulane.edu/presidents-cabinet",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://tulane.edu/presidents-cabinet",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-justin-moore-tulsa-athletics",
+  "orgId": "ncaa-719",
+  "role": "Vice President & Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Vice President & Director of Athletics",
+  "sourceUrl": "https://utulsa.edu/about/leadership/president/executive-team/",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://utulsa.edu/about/leadership/president/executive-team/",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
   "personId": "p-reginald-ruffin",
   "orgId": "ncaa-720",
   "role": "Vice President of Intercollegiate Athletics and Athletic Director",
@@ -1032312,6 +1034832,84 @@
   ],
   "addedBy": "athletic_directors",
   "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-jennifer-block",
+  "orgId": "ncaa-721",
+  "role": "Executive Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Executive Director of Athletics",
+  "sourceUrl": "https://www.usafa.edu/about/leadership/",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.usafa.edu/about/leadership/",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-michael-kelly",
+  "orgId": "ncaa-726",
+  "role": "President of the Naval Academy Athletic Association and Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "President of the Naval Academy Athletic Association and Director of Athletics",
+  "sourceUrl": "https://www.usna.edu/NewsCenter/2025/06/Michael_Kelly_Named_President_of_the_Naval_Academy_Athletic_Association_and_Director_of_Athletics_at_the_Naval_Academy.php",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_press_release",
+    "url": "https://www.usna.edu/NewsCenter/2025/06/Michael_Kelly_Named_President_of_the_Naval_Academy_Athletic_Association_and_Director_of_Athletics_at_the_Naval_Academy.php",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-jim-mclaughlin",
+  "orgId": "ncaa-727",
+  "role": "Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Athletics",
+  "sourceUrl": "https://unionathletics.com/staff-directory",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "staff_directory",
+    "url": "https://unionathletics.com/staff-directory",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
  },
  {
   "personId": "p-rick-hartzell",
@@ -1032423,6 +1035021,32 @@
    {
     "type": "staff_directory",
     "url": "https://utahutes.com/staff-directory",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
+ },
+ {
+  "personId": "p-cameron-walker",
+  "orgId": "ncaa-731",
+  "role": "Vice President and Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Vice President and Director of Athletics",
+  "sourceUrl": "https://www.usu.edu/about/leadership/",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.usu.edu/about/leadership/",
     "year": 2026
    }
   ],
@@ -1032872,6 +1035496,32 @@
   ],
   "addedBy": "athletic_directors",
   "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-john-currie",
+  "orgId": "ncaa-749",
+  "role": "Vice President & Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Vice President & Director of Athletics",
+  "sourceUrl": "https://about.wfu.edu/leadership/senior-officers/",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://about.wfu.edu/leadership/senior-officers/",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
  },
  {
   "personId": "p-christina-paone",
@@ -1033426,6 +1036076,32 @@
   ],
   "addedBy": "athletic_directors",
   "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-todd-stewart",
+  "orgId": "ncaa-772",
+  "role": "Athletic Director",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Athletic Director",
+  "sourceUrl": "https://www.wku.edu/admin/staff/index.php",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.wku.edu/admin/staff/index.php",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
  },
  {
   "personId": "p-alex-gary",
@@ -1034004,6 +1036680,32 @@
   ],
   "addedBy": "athletic_directors",
   "corroboration": "multi_source"
+ },
+ {
+  "personId": "p-shawn-eichorst",
+  "orgId": "ncaa-796",
+  "role": "Director of Athletics",
+  "roleGroup": "administration",
+  "unit": null,
+  "sport": "athletics",
+  "startYear": null,
+  "endYear": null,
+  "isCurrent": true,
+  "asPlayer": false,
+  "yearsExplicit": false,
+  "evidence": "Director of Athletics",
+  "sourceUrl": "https://www.wisc.edu/about/leadership/",
+  "verified": false,
+  "sortOrder": 0,
+  "sources": [
+   {
+    "type": "university_page",
+    "url": "https://www.wisc.edu/about/leadership/",
+    "year": 2026
+   }
+  ],
+  "addedBy": "athletic_directors",
+  "corroboration": "single_source"
  },
  {
   "personId": "p-sam-koenig",

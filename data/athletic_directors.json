@@ -48,7 +48,7 @@
   "programId": "ncaa-4",
   "program": "Adrian",
   "level": "NCAA D-III",
-  "status": "no_ad_listed",
+  "status": "ok",
   "directoryUrl": "https://adrianbulldogs.com/staff-directory",
   "tried": [
    {
@@ -56,10 +56,19 @@
     "status": 200
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Craig Rainey",
+    "title": "Athletic Director | Head NCAA Baseball Coach",
+    "url": "https://adrianbulldogs.com/staff-directory/craig-rainey-89/382",
+    "section": "Administration",
+    "basis": "ad_title",
+    "source": "staff_directory"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "entries": 122
+  "entries": 155
  },
  {
   "programId": "ncaa-5",
@@ -73,9 +82,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Andrew T. Goodrich",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.uakron.edu/president/leadership-team/"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://www.uakron.edu/president/leadership-team/"
  },
  {
   "programId": "ncaa-8",
@@ -84,10 +104,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Greg Byrne",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://president.ua.edu/leadership/"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://president.ua.edu/leadership/"
  },
  {
   "programId": "ncaa-6",
@@ -186,10 +217,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Andy Kennedy",
+    "title": "Interim Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.uab.edu/president/leadership/presidents-cabinet"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://www.uab.edu/president/leadership/presidents-cabinet"
  },
  {
   "programId": "ncaa-14",
@@ -360,7 +402,7 @@
   ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "entries": 70
+  "entries": 83
  },
  {
   "programId": "ncaa-17",
@@ -471,7 +513,7 @@
   ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "entries": 66
+  "entries": 74
  },
  {
   "programId": "ncaa-30240",
@@ -530,7 +572,7 @@
   ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "entries": 58
+  "entries": 82
  },
  {
   "programId": "ncaa-938",
@@ -622,7 +664,7 @@
     "section": "Administration"
    }
   ],
-  "entries": 102
+  "entries": 113
  },
  {
   "programId": "ncaa-939",
@@ -686,9 +728,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Doug Gillin",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://chancellor.appstate.edu/cabinet/"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://chancellor.appstate.edu/cabinet/"
  },
  {
   "programId": "ncaa-29",
@@ -702,9 +755,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Desireé Reed-Francois",
+    "title": "R. Ken Coit Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://president.arizona.edu/leadership-team"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://president.arizona.edu/leadership-team"
  },
  {
   "programId": "ncaa-28",
@@ -749,10 +813,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Chris Pezman",
+    "title": "Vice Chancellor for Intercollegiate Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.astate.edu/about/a-state-leadership/executive-cabinet.html"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://www.astate.edu/about/a-state-leadership/executive-cabinet.html"
  },
  {
   "programId": "ncaa-947",
@@ -1154,7 +1229,7 @@
   ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "entries": 97
+  "entries": 98
  },
  {
   "programId": "ncaa-41",
@@ -1240,10 +1315,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Jordan Harmon",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.apsu.edu/president/senior-leadership"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://www.apsu.edu/president/senior-leadership"
  },
  {
   "programId": "ncaa-44",
@@ -1341,7 +1427,7 @@
   ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "entries": 101
+  "entries": 137
  },
  {
   "programId": "ncaa-47",
@@ -1355,9 +1441,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Jeff Mitchell",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.bsu.edu/about/administrativeoffices/president/presidentscabinet"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://www.bsu.edu/about/administrativeoffices/president/presidentscabinet"
  },
  {
   "programId": "ncaa-15646",
@@ -1436,7 +1533,7 @@
     "section": "Administration"
    }
   ],
-  "entries": 79
+  "entries": 90
  },
  {
   "programId": "ncaa-51",
@@ -1450,9 +1547,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Doug McNamee",
+    "title": "Vice President and Director of Intercollegiate Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://leadership.web.baylor.edu/university-council"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://leadership.web.baylor.edu/university-council"
  },
  {
   "programId": "ncaa-30197",
@@ -1667,7 +1775,7 @@
   "programId": "ncaa-59",
   "program": "Bethany",
   "level": "NCAA D-III",
-  "status": "no_ad_listed",
+  "status": "ok",
   "directoryUrl": "https://bethanybison.com/staff-directory",
   "tried": [
    {
@@ -1675,10 +1783,19 @@
     "status": 200
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Jen Windmiller",
+    "title": "Director of Athletics",
+    "url": "https://bethanybison.com/staff-directory/jen-windmiller-23/124",
+    "section": "Administration",
+    "basis": "ad_title",
+    "source": "staff_directory"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "entries": 45
+  "entries": 56
  },
  {
   "programId": "ncaa-60",
@@ -1824,9 +1941,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Jeramiah Dickey",
+    "title": "Executive Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.boisestate.edu/president/about/university-leadership/"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://www.boisestate.edu/president/about/university-leadership/"
  },
  {
   "programId": "ncaa-67",
@@ -1934,9 +2062,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Derek F. van der Merwe",
+    "title": "Vice President for Athletics Strategy and Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.bgsu.edu/president/cabinet.html"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://www.bgsu.edu/president/cabinet.html"
  },
  {
   "programId": "ncaa-30094",
@@ -2311,9 +2450,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Garrett Klassy",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://president.fresnostate.edu/administration/cabinet.html"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://president.fresnostate.edu/administration/cabinet.html"
  },
  {
   "programId": "ncaa-102",
@@ -2322,10 +2472,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Mark Orr",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.csus.edu/president/meet-us/"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://www.csus.edu/president/meet-us/"
  },
  {
   "programId": "ncaa-106",
@@ -2360,10 +2521,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Jim Knowlton",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://chancellor.berkeley.edu/people/jim-knowlton"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://chancellor.berkeley.edu/people/jim-knowlton"
  },
  {
   "programId": "ncaa-108",
@@ -2951,9 +3123,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Amy Folan",
+    "title": "Vice Pres/Dir of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.cmich.edu/about/university-leadership/office-president/presidents-biography/presidents-cabinet"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://www.cmich.edu/about/university-leadership/office-president/presidents-biography/presidents-cabinet"
  },
  {
   "programId": "ncaa-130",
@@ -3118,7 +3301,7 @@
   "programId": "ncaa-132",
   "program": "Centre",
   "level": "NCAA D-III",
-  "status": "no_ad_listed",
+  "status": "ok",
   "directoryUrl": "https://centrecolonels.com/staff-directory",
   "tried": [
    {
@@ -3126,10 +3309,26 @@
     "status": 200
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Brad Fields",
+    "title": "Director of Athletics and Recreation",
+    "url": "https://centrecolonels.com/staff-directory/brad-fields-98/76",
+    "section": "Administration",
+    "basis": "ad_title",
+    "source": "staff_directory"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": [],
-  "entries": 54
+  "topAdministrators": [
+   {
+    "name": "Jeremy Carlson",
+    "title": "Deputy Director of Athletics",
+    "url": "https://centrecolonels.com/staff-directory/jeremy-carlson-15/73",
+    "section": "Administration"
+   }
+  ],
+  "entries": 73
  },
  {
   "programId": "ncaa-1012",
@@ -3161,7 +3360,7 @@
   "programId": "ncaa-134",
   "program": "Chapman",
   "level": "NCAA D-III",
-  "status": "no_ad_listed",
+  "status": "ok",
   "directoryUrl": "https://athletics.chapman.edu/staff-directory",
   "tried": [
    {
@@ -3169,10 +3368,19 @@
     "status": 200
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Doug Aiken",
+    "title": "Interim Director of Athletics",
+    "url": "https://athletics.chapman.edu/staff-directory/doug-aiken-99/133",
+    "section": "Administration",
+    "basis": "ad_title",
+    "source": "staff_directory"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "entries": 52
+  "entries": 69
  },
  {
   "programId": "ncaa-1013",
@@ -3738,10 +3946,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Fernando Lovo",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.colorado.edu/chancellor/leadership"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://www.colorado.edu/chancellor/leadership"
  },
  {
   "programId": "ncaa-11416",
@@ -3800,7 +4019,7 @@
   ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "entries": 93
+  "entries": 94
  },
  {
   "programId": "ncaa-2720",
@@ -3840,9 +4059,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Brett Anderson",
+    "title": "Special Advisor to the President and Chancellor, Interim Athletics Director",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://president.colostate.edu/cabinet/"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://president.colostate.edu/cabinet/"
  },
  {
   "programId": "ncaa-158",
@@ -3989,10 +4219,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "David Benedict",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://uconn.edu/about-us/administration/"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://uconn.edu/about-us/administration/"
  },
  {
   "programId": "ncaa-166",
@@ -4197,7 +4438,7 @@
     "section": "Sports Information"
    }
   ],
-  "entries": 46
+  "entries": 52
  },
  {
   "programId": "ncaa-180",
@@ -4206,10 +4447,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Jordan Skolnick",
+    "title": "Director of Athletics and Campus Recreation",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_press_release",
+    "sourceUrl": "https://www.udel.edu/udaily/2026/january/jordan-skolnick-named-director-athletics-campus-recreation/"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://www.udel.edu/udaily/2026/january/jordan-skolnick-named-director-athletics-campus-recreation/"
  },
  {
   "programId": "ncaa-178",
@@ -4453,9 +4705,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Nina E. King",
+    "title": "Vice President and Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.duke.edu/leadership/"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://www.duke.edu/leadership/"
  },
  {
   "programId": "ncaa-194",
@@ -5233,7 +5496,7 @@
   "programId": "ncaa-225",
   "program": "Ferrum",
   "level": "NCAA D-II",
-  "status": "no_ad_listed",
+  "status": "ok",
   "directoryUrl": "https://ferrumpanthers.com/staff-directory",
   "tried": [
    {
@@ -5241,7 +5504,16 @@
     "status": 200
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Cleive Adams",
+    "title": "Vice President for Athletics",
+    "url": "https://ferrumpanthers.com/staff-directory/cleive-adams-02/18",
+    "section": "Administration",
+    "basis": "ad_title",
+    "source": "staff_directory"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [
    {
@@ -5251,7 +5523,7 @@
     "section": "Administration"
    }
   ],
-  "entries": 49
+  "entries": 61
  },
  {
   "programId": "ncaa-1079",
@@ -5310,9 +5582,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Scott Stricklin",
+    "title": "Director, UF Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://president.ufl.edu/cabinet/"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://president.ufl.edu/cabinet/"
  },
  {
   "programId": "ncaa-228",
@@ -5366,10 +5649,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Josh McCowan",
+    "title": "Vice President and Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.fau.edu/about/board-of-trustees/"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://www.fau.edu/about/board-of-trustees/"
  },
  {
   "programId": "ncaa-231",
@@ -5378,10 +5672,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Scott Carr",
+    "title": "Athletic Director",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://president.fiu.edu/meet-our-team/university-officers/"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://president.fiu.edu/meet-our-team/university-officers/"
  },
  {
   "programId": "ncaa-234",
@@ -5395,9 +5700,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Jeff Purinton",
+    "title": "Vice President and Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://president.fsu.edu/staff/cabinet/"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://president.fsu.edu/staff/cabinet/"
  },
  {
   "programId": "ncaa-236",
@@ -5575,7 +5891,7 @@
    }
   ],
   "topAdministrators": [],
-  "entries": 84
+  "entries": 97
  },
  {
   "programId": "ncaa-2694",
@@ -5621,7 +5937,7 @@
   ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "entries": 80
+  "entries": 87
  },
  {
   "programId": "ncaa-241",
@@ -5852,9 +6168,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Joshua G. Brooks",
+    "title": "J. Reid Parker Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://president.uga.edu/office/cabinet/"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://president.uga.edu/office/cabinet/"
  },
  {
   "programId": "ncaa-255",
@@ -6409,7 +6736,7 @@
   ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "entries": 41
+  "entries": 47
  },
  {
   "programId": "ncaa-270",
@@ -6423,9 +6750,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Anthony D. Henderson",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://home.hamptonu.edu/administration/"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://home.hamptonu.edu/administration/"
  },
  {
   "programId": "ncaa-1115",
@@ -6570,9 +6908,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Matt Elliott",
+    "title": "Athletics director",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_press_release",
+    "sourceUrl": "https://www.hawaii.edu/news/2025/06/05/matt-elliott-uh-manoa-athletics-director/"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://www.hawaii.edu/news/2025/06/05/matt-elliott-uh-manoa-athletics-director/"
  },
  {
   "programId": "ncaa-278",
@@ -6668,7 +7017,7 @@
   ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "entries": 54
+  "entries": 80
  },
  {
   "programId": "ncaa-8398",
@@ -6796,9 +7145,15 @@
     "title": "Deputy Athletic Director/Senior Woman Administrator",
     "url": "https://hwsathletics.com/staff-directory/liz-dennison/407",
     "section": "Administration"
+   },
+   {
+    "name": "Sean Cunningham",
+    "title": "Associate Athletic Director for Scheduling and Event Management/ Deputy Title IX Coordinator",
+    "url": "https://hwsathletics.com/staff-directory/sean-cunningham-17/276",
+    "section": "Administration"
    }
   ],
-  "entries": 85
+  "entries": 100
  },
  {
   "programId": "ncaa-285",
@@ -6807,10 +7162,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Kit Hughes",
+    "title": "Vice President for Intercollegiate Athletics, Athletics Director",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.holycross.edu/about/leadership"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://www.holycross.edu/about/leadership"
  },
  {
   "programId": "ncaa-286",
@@ -6845,10 +7211,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Eddie Nuñez",
+    "title": "Vice President for Intercollegiate Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.uh.edu/about/leadership/"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://www.uh.edu/about/leadership/"
  },
  {
   "programId": "ncaa-287",
@@ -6957,7 +7334,7 @@
   ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "entries": 74
+  "entries": 94
  },
  {
   "programId": "ncaa-295",
@@ -6966,10 +7343,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Terry Gawlik",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.uidaho.edu/about/leadership"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://www.uidaho.edu/about/leadership"
  },
  {
   "programId": "ncaa-294",
@@ -7228,9 +7616,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Scott Dolson",
+    "title": "Vice President; Director of Intercollegiate Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.iu.edu/about/leadership/index.html"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://www.iu.edu/about/leadership/index.html"
  },
  {
   "programId": "ncaa-309",
@@ -7252,7 +7651,7 @@
   "programId": "ncaa-312",
   "program": "Iowa",
   "level": "NCAA D-I FBS",
-  "status": "no_ad_listed",
+  "status": "ok",
   "directoryUrl": "https://hawkeyesports.com/staff-directory",
   "tried": [
    {
@@ -7260,7 +7659,42 @@
     "status": 200
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Beth Goetz",
+    "title": "Henry B. and Patricia B. Tippie Director of Athletics Chair",
+    "url": "https://hawkeyesports.com/staff/beth-goetz",
+    "section": "Administration",
+    "basis": "ad_title",
+    "source": "staff_directory",
+    "payroll": [
+     {
+      "type": "public_salary_record",
+      "url": "https://data.iowa.gov/catalog/dataset/1001",
+      "year": 2026,
+      "sourceId": "ia-salary-book",
+      "title": "ATHLETICS DIRECTOR",
+      "yearBasis": "fiscal"
+     },
+     {
+      "type": "public_salary_record",
+      "url": "https://data.iowa.gov/catalog/dataset/1001",
+      "year": 2025,
+      "sourceId": "ia-salary-book",
+      "title": "ATHLETICS DIRECTOR",
+      "yearBasis": "fiscal"
+     },
+     {
+      "type": "public_salary_record",
+      "url": "https://data.iowa.gov/catalog/dataset/1001",
+      "year": 2024,
+      "sourceId": "ia-salary-book",
+      "title": "ATHLETICS DIRECTOR",
+      "yearBasis": "fiscal"
+     }
+    ]
+   }
+  ],
   "footballAdministrators": [
    {
     "name": "Marcus Wilson",
@@ -7335,9 +7769,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Jared Benko",
+    "title": "Vice president and Jamie and Ellen Pollard Endowed Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.president.iastate.edu/leadership-and-committees"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://www.president.iastate.edu/leadership-and-committees"
  },
  {
   "programId": "ncaa-313",
@@ -7416,9 +7861,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Greg Seitz",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.jsu.edu/president/staff/greg-seitz.html"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://www.jsu.edu/president/staff/greg-seitz.html"
  },
  {
   "programId": "ncaa-317",
@@ -7427,10 +7883,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Matt Roan",
+    "title": "Director of Intercollegiate Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://catalog.jmu.edu/about-university/"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://catalog.jmu.edu/about-university/"
  },
  {
   "programId": "ncaa-30267",
@@ -7656,9 +8123,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Travis Goff",
+    "title": "Director of Athletics and Vice Chancellor",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://chancellor.ku.edu/university-cabinet"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://chancellor.ku.edu/university-cabinet"
  },
  {
   "programId": "ncaa-327",
@@ -7672,9 +8150,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Gene Taylor",
+    "title": "Director, Intercollegiate Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.k-state.edu/president/about/cabinet.html"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://www.k-state.edu/president/about/cabinet.html"
  },
  {
   "programId": "ncaa-329",
@@ -7727,9 +8216,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Milton Overton",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.kennesaw.edu/president/cabinet.php"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://www.kennesaw.edu/president/cabinet.php"
  },
  {
   "programId": "ncaa-331",
@@ -7743,9 +8243,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Randale Richmond",
+    "title": "Vice President and Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.kent.edu/leadership/director-athletics"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://www.kent.edu/leadership/director-athletics"
  },
  {
   "programId": "ncaa-334",
@@ -7924,7 +8435,7 @@
   ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "entries": 39
+  "entries": 53
  },
  {
   "programId": "ncaa-336",
@@ -7986,7 +8497,7 @@
   ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "entries": 32
+  "entries": 37
  },
  {
   "programId": "ncaa-339",
@@ -8247,7 +8758,7 @@
     "section": "Administration"
    }
   ],
-  "entries": 87
+  "entries": 100
  },
  {
   "programId": "ncaa-1164",
@@ -8413,7 +8924,7 @@
   ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "entries": 87
+  "entries": 120
  },
  {
   "programId": "ncaa-352",
@@ -8500,9 +9011,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Ian McCaw",
+    "title": "Vice President and Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.liberty.edu/about/executive-leadership/"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://www.liberty.edu/about/executive-leadership/"
  },
  {
   "programId": "ncaa-356",
@@ -8881,9 +9403,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Trey Frazier",
+    "title": "Interim Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://louisiana.edu/president/governance/university-council"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://louisiana.edu/president/governance/university-council"
  },
  {
   "programId": "ncaa-498",
@@ -8930,9 +9463,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Josh Heird",
+    "title": "Vice President & Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://louisville.edu/president/leadership/executive-leadership-team"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://louisville.edu/president/leadership/executive-leadership-team"
  },
  {
   "programId": "ncaa-372",
@@ -9062,7 +9606,7 @@
   ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "entries": 84
+  "entries": 88
  },
  {
   "programId": "ncaa-380",
@@ -9076,9 +9620,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Jude Killy",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://umaine.edu/president/cabinet"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://umaine.edu/president/cabinet"
  },
  {
   "programId": "ncaa-1192",
@@ -9184,10 +9739,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Gerald Harrison",
+    "title": "Vice President and Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.marshall.edu/president/presidents-staff-and-cabinet/"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://www.marshall.edu/president/presidents-staff-and-cabinet/"
  },
  {
   "programId": "ncaa-8597",
@@ -9377,10 +9943,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Ryan Bamford",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.umass.edu/chancellor/about/leadership-team"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://www.umass.edu/chancellor/about/leadership-team"
  },
  {
   "programId": "ncaa-656",
@@ -9445,7 +10022,7 @@
     "section": "Sports Medicine"
    }
   ],
-  "entries": 82
+  "entries": 84
  },
  {
   "programId": "ncaa-773",
@@ -9614,9 +10191,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Ed Scott",
+    "title": "Senior Vice President and Director of Intercollegiate Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.memphis.edu/president/governance/presidents-council.php"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://www.memphis.edu/president/governance/presidents-council.php"
  },
  {
   "programId": "ncaa-406",
@@ -9732,7 +10320,7 @@
     "section": "Administration"
    }
   ],
-  "entries": 61
+  "entries": 66
  },
  {
   "programId": "ncaa-415",
@@ -9839,9 +10427,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Dan Bartholomae",
+    "title": "Vice President and Director of Intercollegiate Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_press_release",
+    "sourceUrl": "https://msutoday.msu.edu/news/2026/08/dan-bartholomae-introduced-msu-ad"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://msutoday.msu.edu/news/2026/08/dan-bartholomae-introduced-msu-ad"
  },
  {
   "programId": "ncaa-417",
@@ -10020,7 +10619,7 @@
   ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "entries": 61
+  "entries": 69
  },
  {
   "programId": "ncaa-426",
@@ -10175,10 +10774,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Mark Coyle",
+    "title": "Athletics Director, Twin Cities Campus",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://president.umn.edu/about/cabinet-direct-reports-and-advisors"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://president.umn.edu/about/cabinet-direct-reports-and-advisors"
  },
  {
   "programId": "ncaa-1226",
@@ -10263,9 +10873,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Zac Selmon",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.president.msstate.edu/directory/selmon"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://www.president.msstate.edu/directory/selmon"
  },
  {
   "programId": "ncaa-432",
@@ -10383,9 +11004,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Patrick Ransdell",
+    "title": "Director, Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.missouristate.edu/President/UC/members.htm"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://www.missouristate.edu/President/UC/members.htm"
  },
  {
   "programId": "ncaa-9013",
@@ -10436,7 +11068,7 @@
   "programId": "ncaa-438",
   "program": "Monmouth (IL)",
   "level": "NCAA D-III",
-  "status": "no_ad_listed",
+  "status": "ok",
   "directoryUrl": "https://monmouthscots.com/staff-directory",
   "tried": [
    {
@@ -10464,10 +11096,19 @@
     "status": 200
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Roger Haynes",
+    "title": "Director of Athletics, Recreation and Fitness",
+    "url": "https://monmouthscots.com/staff-directory/roger-haynes-82/1",
+    "section": "Administrative and Support Staff",
+    "basis": "ad_title",
+    "source": "staff_directory"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "entries": 21
+  "entries": 38
  },
  {
   "programId": "ncaa-439",
@@ -10759,7 +11400,7 @@
   "athleticDirectors": [],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "entries": 60
+  "entries": 72
  },
  {
   "programId": "ncaa-452",
@@ -11012,9 +11653,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Erick Harper",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.unlv.edu/president/cabinet"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://www.unlv.edu/president/cabinet"
  },
  {
   "programId": "ncaa-466",
@@ -11028,9 +11680,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Stephanie Rempe",
+    "title": "Athletic Director",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.unr.edu/president/university-leadership"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://www.unr.edu/president/university-leadership"
  },
  {
   "programId": "ncaa-1255",
@@ -11056,7 +11719,7 @@
   ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "entries": 56
+  "entries": 74
  },
  {
   "programId": "ncaa-467",
@@ -11159,7 +11822,7 @@
   ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "entries": 83
+  "entries": 110
  },
  {
   "programId": "ncaa-473",
@@ -11285,10 +11948,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Joe Fields",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://nmsu.edu/about/leadership.html"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://nmsu.edu/about/leadership.html"
  },
  {
   "programId": "ncaa-1257",
@@ -11383,7 +12057,7 @@
   ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "entries": 62
+  "entries": 80
  },
  {
   "programId": "ncaa-485",
@@ -11501,9 +12175,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Boo Corrigan",
+    "title": "McMurray Family Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://leadership.ncsu.edu/chancellors-cabinet/"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://leadership.ncsu.edu/chancellors-cabinet/"
  },
  {
   "programId": "ncaa-491",
@@ -11538,10 +12223,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Steve Newmark",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.unc.edu/about/leadership/"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://www.unc.edu/about/leadership/"
  },
  {
   "programId": "ncaa-458",
@@ -11550,10 +12246,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Kevin White",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://chancellor.charlotte.edu/leadership-at-unc-charlotte/chancellors-cabinet/"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://chancellor.charlotte.edu/leadership-at-unc-charlotte/chancellors-cabinet/"
  },
  {
   "programId": "ncaa-537",
@@ -11627,10 +12334,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Bill Chaves",
+    "title": "Athletics Director",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://und.edu/about/administration"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://und.edu/about/administration"
  },
  {
   "programId": "ncaa-493",
@@ -11644,9 +12362,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Matt Larsen",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.ndsu.edu/president/about/cabinet"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://www.ndsu.edu/president/about/cabinet"
  },
  {
   "programId": "ncaa-9223",
@@ -11700,10 +12429,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Jared Mosley",
+    "title": "Vice President and Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://president.unt.edu/presidents-cabinet.html"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://president.unt.edu/presidents-cabinet.html"
  },
  {
   "programId": "ncaa-12810",
@@ -11818,10 +12558,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Sean Frazier",
+    "title": "Vice President and Director of Athletics and Recreation",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.niu.edu/president/about/senior-leadership.shtml"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://www.niu.edu/president/about/senior-leadership.shtml"
  },
  {
   "programId": "ncaa-504",
@@ -11835,9 +12586,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Megan Franklin",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://president.uni.edu/presidents-cabinet"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://president.uni.edu/presidents-cabinet"
  },
  {
   "programId": "ncaa-506",
@@ -12205,7 +12967,7 @@
   "programId": "ncaa-513",
   "program": "Notre Dame",
   "level": "NCAA D-I FBS",
-  "status": "no_ad_listed",
+  "status": "ok",
   "directoryUrl": "https://fightingirish.com/staff-directory",
   "tried": [
    {
@@ -12213,7 +12975,16 @@
     "status": 200
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Pete Bevacqua",
+    "title": "University Vice President & James E. Rohr Director of Athletics",
+    "url": "https://fightingirish.com/staff/pete-bevacqua",
+    "section": "Administration",
+    "basis": "ad_title",
+    "source": "staff_directory"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [
    {
@@ -12265,7 +13036,7 @@
     "section": "Internal Initiatives and Strategy"
    }
   ],
-  "entries": 372
+  "entries": 373
  },
  {
   "programId": "ncaa-515",
@@ -12350,9 +13121,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Ross Bjork",
+    "title": "Senior Vice President and Wolfe Foundation-Eugene Smith Endowed Athletics Director",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://president.osu.edu/leadership-governance/presidents-cabinet"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://president.osu.edu/leadership-governance/presidents-cabinet"
  },
  {
   "programId": "ncaa-519",
@@ -12361,10 +13143,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Slade Larscheid",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.ohio.edu/president/presidents-cabinet"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://www.ohio.edu/president/presidents-cabinet"
  },
  {
   "programId": "ncaa-520",
@@ -12404,9 +13197,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Roger Denny",
+    "title": "Vice President for Intercollegiate Athletics Programs and Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.ou.edu/president/university-leadership"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://www.ou.edu/president/university-leadership"
  },
  {
   "programId": "ncaa-30202",
@@ -12565,10 +13369,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Rob Mullens",
+    "title": "Director of Intercollegiate Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://president.uoregon.edu/executive-leadership"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://president.uoregon.edu/executive-leadership"
  },
  {
   "programId": "ncaa-528",
@@ -12582,9 +13397,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Kevin Griffin",
+    "title": "Vice President and Director, Intercollegiate Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://leadership.oregonstate.edu/president/university-cabinet"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://leadership.oregonstate.edu/president/university-cabinet"
  },
  {
   "programId": "ncaa-531",
@@ -12669,7 +13495,7 @@
     "section": "Administration"
    }
   ],
-  "entries": 46
+  "entries": 58
  },
  {
   "programId": "ncaa-1297",
@@ -12858,10 +13684,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "C. Allen Greene",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.chancellor.pitt.edu/leadership"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://www.chancellor.pitt.edu/leadership"
  },
  {
   "programId": "ncaa-548",
@@ -13228,7 +14065,7 @@
   "programId": "ncaa-565",
   "program": "Randolph-Macon",
   "level": "NCAA D-III",
-  "status": "no_ad_listed",
+  "status": "ok",
   "directoryUrl": "https://rmcathletics.com/staff-directory",
   "tried": [
    {
@@ -13256,10 +14093,19 @@
     "status": 200
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Jeff Burns",
+    "title": "Director of Athletics",
+    "url": "https://rmcathletics.com/staff-directory/jeff-burns-87/144",
+    "section": "Administration",
+    "basis": "ad_title",
+    "source": "staff_directory"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "entries": 57
+  "entries": 70
  },
  {
   "programId": "ncaa-567",
@@ -13318,7 +14164,7 @@
   ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "entries": 92
+  "entries": 104
  },
  {
   "programId": "ncaa-572",
@@ -13327,10 +14173,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Pat Lyons",
+    "title": "Vice President and Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://web.uri.edu/president/senior-leadership/"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://web.uri.edu/president/senior-leadership/"
  },
  {
   "programId": "ncaa-573",
@@ -13489,7 +14346,7 @@
     "section": "Administration"
    }
   ],
-  "entries": 77
+  "entries": 88
  },
  {
   "programId": "ncaa-579",
@@ -13685,9 +14542,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Keli Zinn",
+    "title": "Director, Intercollegiate Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://president.rutgers.edu/about-office/leadership-team/presidents-cabinet"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://president.rutgers.edu/about-office/leadership-team/presidents-cabinet"
  },
  {
   "programId": "ncaa-590",
@@ -13856,7 +14724,7 @@
   ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "entries": 83
+  "entries": 100
  },
  {
   "programId": "ncaa-624",
@@ -13865,10 +14733,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Bobby Williams",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://catalog.shsu.edu/undergraduate/administrative-officers/"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://catalog.shsu.edu/undergraduate/administrative-officers/"
  },
  {
   "programId": "ncaa-625",
@@ -14255,7 +15134,7 @@
   ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "entries": 64
+  "entries": 90
  },
  {
   "programId": "ncaa-10870",
@@ -14808,9 +15687,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Jennifer Cohen",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.usc.edu/we-are-usc/the-university/leadership/senior-administration/"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://www.usc.edu/we-are-usc/the-university/leadership/senior-administration/"
  },
  {
   "programId": "ncaa-658",
@@ -14869,9 +15759,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Damon Evans",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.smu.edu/aboutsmu/administration/office-of-the-president/direct-reports"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://www.smu.edu/aboutsmu/administration/office-of-the-president/direct-reports"
  },
  {
   "programId": "ncaa-664",
@@ -15406,10 +16307,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Phil Esten",
+    "title": "Vice President and Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.stthomas.edu/about/leadership"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://www.stthomas.edu/about/leadership"
  },
  {
   "programId": "ncaa-30064",
@@ -15431,7 +16343,7 @@
   "programId": "ncaa-674",
   "program": "Stanford",
   "level": "NCAA D-I FBS",
-  "status": "no_ad_listed",
+  "status": "ok",
   "directoryUrl": "https://gostanford.com/staff-directory",
   "tried": [
    {
@@ -15439,7 +16351,16 @@
     "status": 200
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "John Donahoe",
+    "title": "Jaquish & Kenninger Director and Chair of Athletics",
+    "url": "https://gostanford.com/staff/john-donahoe",
+    "section": "Administration",
+    "basis": "ad_title",
+    "source": "staff_directory"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [
    {
@@ -15488,10 +16409,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Michael McBroom",
+    "title": "Vice President & Director for Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.sfasu.edu/about/university-leadership"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://www.sfasu.edu/about/university-leadership"
  },
  {
   "programId": "ncaa-678",
@@ -15549,7 +16481,7 @@
     "section": "Administration"
    }
   ],
-  "entries": 88
+  "entries": 90
  },
  {
   "programId": "ncaa-682",
@@ -15649,10 +16581,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Bryan Blair",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://chancellor.syracuse.edu/university-leadership/chancellors-executive-team"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://chancellor.syracuse.edu/university-leadership/chancellors-executive-team"
  },
  {
   "programId": "ncaa-1395",
@@ -15738,9 +16681,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Arthur Johnson",
+    "title": "Vice President and Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://president.temple.edu/directory/arthur-johnson"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://president.temple.edu/directory/arthur-johnson"
  },
  {
   "programId": "ncaa-691",
@@ -15803,10 +16757,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Danny White",
+    "title": "Vice Chancellor and Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://chancellor.utk.edu/about-the-chancellor/cabinet/"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://chancellor.utk.edu/about-the-chancellor/cabinet/"
  },
  {
   "programId": "ncaa-695",
@@ -15944,15 +16909,26 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Mike Buddie",
+    "title": "Director of Intercollegiate Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.tcu.edu/chancellor/the-office/chancellors-cabinet.php"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://www.tcu.edu/chancellor/the-office/chancellors-cabinet.php"
  },
  {
   "programId": "ncaa-1400",
   "program": "Texas Lutheran",
   "level": "NCAA D-III",
-  "status": "no_ad_listed",
+  "status": "ok",
   "directoryUrl": "https://tlubulldogs.com/staff-directory",
   "tried": [
    {
@@ -15960,10 +16936,19 @@
     "status": 200
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Bill Miller",
+    "title": "Director of Athletics",
+    "url": "https://tlubulldogs.com/staff-directory/bill-miller-77/125",
+    "section": "Administration",
+    "basis": "ad_title",
+    "source": "staff_directory"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "entries": 41
+  "entries": 59
  },
  {
   "programId": "ncaa-536",
@@ -16016,10 +17001,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Kirby Hocutt",
+    "title": "Athletic Director",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.ttu.edu/administration/president/leadership/"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://www.ttu.edu/administration/president/leadership/"
  },
  {
   "programId": "ncaa-703",
@@ -16033,9 +17029,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Chris Del Conte",
+    "title": "Vice President and Athletics Director",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://president.utexas.edu/leadership-staff/"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://president.utexas.edu/leadership-staff/"
  },
  {
   "programId": "ncaa-704",
@@ -16044,16 +17051,27 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Jim Senter",
+    "title": "Vice President and Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.utep.edu/about/leadership.html"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://www.utep.edu/about/leadership.html"
  },
  {
   "programId": "ncaa-706",
   "program": "UTSA",
   "level": "NCAA D-I FBS",
-  "status": "no_ad_listed",
+  "status": "ok",
   "directoryUrl": "https://goutsa.com/staff-directory",
   "tried": [
    {
@@ -16061,10 +17079,77 @@
     "status": 200
    }
   ],
-  "athleticDirectors": [],
-  "footballAdministrators": [],
-  "topAdministrators": [],
-  "entries": 181
+  "athleticDirectors": [
+   {
+    "name": "Lisa Campos",
+    "title": "Vice President for Intercollegiate Athletics (Football, Women's Basketball)",
+    "url": "https://goutsa.com/staff/lisa-campos",
+    "section": "Administration",
+    "basis": "ad_title",
+    "source": "staff_directory"
+   }
+  ],
+  "footballAdministrators": [
+   {
+    "name": "Lisa Campos",
+    "title": "Vice President for Intercollegiate Athletics (Football, Women's Basketball)",
+    "url": "https://goutsa.com/staff/lisa-campos",
+    "section": "Administration",
+    "statedBy": "directory_title",
+    "evidence": "Vice President for Intercollegiate Athletics (Football, Women's Basketball)"
+   }
+  ],
+  "topAdministrators": [
+   {
+    "name": "Kurt Pottkotter",
+    "title": "Senior Associate Vice President for Athletics Development",
+    "url": "https://goutsa.com/staff/kurt-pottkotter",
+    "section": "Administration"
+   },
+   {
+    "name": "Maria Ochoa Woods",
+    "title": "Executive Senior Associate Athletics Director/Administration (Baseball, Women's Basketball)",
+    "url": "https://goutsa.com/staff/maria-ochoa-woods",
+    "section": "Administration"
+   },
+   {
+    "name": "Christine Moeller",
+    "title": "Senior Associate Athletics Director/Student-Athlete Welfare & Senior Woman Administrator (Men's Basketball, Softball, Volleyball)",
+    "url": "https://goutsa.com/staff/christine-moeller",
+    "section": "Administration"
+   },
+   {
+    "name": "Jim Campbell",
+    "title": "Senior Associate Athletics Director/Compliance (Soccer, Cross Country/Track & Field)",
+    "url": "https://goutsa.com/staff/jim-campbell",
+    "section": "Administration"
+   },
+   {
+    "name": "Shanda Hayden",
+    "title": "Senior Associate Athletics Director/Student-Athlete Academic Services (Tennis)",
+    "url": "https://goutsa.com/staff/shanda-hayden",
+    "section": "Administration"
+   },
+   {
+    "name": "Brendan Hoffer",
+    "title": "Senior Associate Athletics Director/Development (Golf)",
+    "url": "https://goutsa.com/staff/brendan-hoffer",
+    "section": "Administration"
+   },
+   {
+    "name": "Ashley Poronsky",
+    "title": "Senior Associate Athletics Director/Development/Strategy",
+    "url": "https://goutsa.com/staff/ashley-poronsky",
+    "section": "Administration"
+   },
+   {
+    "name": "John Senter",
+    "title": "Senior Associate Athletics Director/Internal Operations (CFO)",
+    "url": "https://goutsa.com/staff/john-senter",
+    "section": "Administration"
+   }
+  ],
+  "entries": 175
  },
  {
   "programId": "ncaa-707",
@@ -16090,7 +17175,7 @@
   ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "entries": 54
+  "entries": 72
  },
  {
   "programId": "ncaa-1402",
@@ -16163,9 +17248,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Tom Moreland",
+    "title": "Vice President and Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.utoledo.edu/offices/president/cabinet/"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://www.utoledo.edu/offices/president/cabinet/"
  },
  {
   "programId": "ncaa-711",
@@ -16248,7 +17344,7 @@
     "section": "Administration"
    }
   ],
-  "entries": 130
+  "entries": 140
  },
  {
   "programId": "ncaa-715",
@@ -16288,9 +17384,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Kyle George",
+    "title": "Athletics Director",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.troy.edu/about-us/leadership/"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://www.troy.edu/about-us/leadership/"
  },
  {
   "programId": "ncaa-499",
@@ -16349,7 +17456,7 @@
     "section": "Administration"
    }
   ],
-  "entries": 124
+  "entries": 129
  },
  {
   "programId": "ncaa-718",
@@ -16358,10 +17465,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "David Harris",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://tulane.edu/presidents-cabinet"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://tulane.edu/presidents-cabinet"
  },
  {
   "programId": "ncaa-719",
@@ -16375,9 +17493,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Justin Moore",
+    "title": "Vice President & Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://utulsa.edu/about/leadership/president/executive-team/"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://utulsa.edu/about/leadership/president/executive-team/"
  },
  {
   "programId": "ncaa-12830",
@@ -16431,10 +17560,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Jennifer Block",
+    "title": "Executive Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.usafa.edu/about/leadership/"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://www.usafa.edu/about/leadership/"
  },
  {
   "programId": "ncaa-722",
@@ -16494,7 +17634,7 @@
     "section": "Administration"
    }
   ],
-  "entries": 53
+  "entries": 61
  },
  {
   "programId": "ncaa-725",
@@ -16515,16 +17655,27 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Michael Kelly",
+    "title": "President of the Naval Academy Athletic Association and Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_press_release",
+    "sourceUrl": "https://www.usna.edu/NewsCenter/2025/06/Michael_Kelly_Named_President_of_the_Naval_Academy_Athletic_Association_and_Director_of_Athletics_at_the_Naval_Academy.php"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://www.usna.edu/NewsCenter/2025/06/Michael_Kelly_Named_President_of_the_Naval_Academy_Athletic_Association_and_Director_of_Athletics_at_the_Naval_Academy.php"
  },
  {
   "programId": "ncaa-727",
   "program": "Union",
   "level": "NCAA D-III",
-  "status": "no_ad_listed",
+  "status": "ok",
   "directoryUrl": "https://unionathletics.com/staff-directory",
   "tried": [
    {
@@ -16532,7 +17683,16 @@
     "status": 200
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Jim McLaughlin",
+    "title": "Director of Athletics",
+    "url": "https://unionathletics.com/staff-directory/jim-mclaughlin-93/2",
+    "section": "Athletic Administration",
+    "basis": "ad_title",
+    "source": "staff_directory"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [
    {
@@ -16542,7 +17702,7 @@
     "section": "Athletic Administration"
    }
   ],
-  "entries": 86
+  "entries": 101
  },
  {
   "programId": "ncaa-728",
@@ -16601,7 +17761,7 @@
   ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "entries": 72
+  "entries": 102
  },
  {
   "programId": "ncaa-30088",
@@ -16718,10 +17878,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Cameron Walker",
+    "title": "Vice President and Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.usu.edu/about/leadership/"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://www.usu.edu/about/leadership/"
  },
  {
   "programId": "ncaa-30095",
@@ -17281,7 +18452,7 @@
     "section": "Senior Staff"
    }
   ],
-  "entries": 52
+  "entries": 65
  },
  {
   "programId": "ncaa-744",
@@ -17368,9 +18539,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "John Currie",
+    "title": "Vice President & Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://about.wfu.edu/leadership/senior-officers/"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://about.wfu.edu/leadership/senior-officers/"
  },
  {
   "programId": "ncaa-30141",
@@ -17560,7 +18742,7 @@
   ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "entries": 62
+  "entries": 74
  },
  {
   "programId": "ncaa-751",
@@ -18146,7 +19328,7 @@
   ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "entries": 45
+  "entries": 53
  },
  {
   "programId": "ncaa-768",
@@ -18286,9 +19468,20 @@
     "status": 403
    }
   ],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Todd Stewart",
+    "title": "Athletic Director",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.wku.edu/admin/staff/index.php"
+   }
+  ],
   "footballAdministrators": [],
-  "topAdministrators": []
+  "topAdministrators": [],
+  "universityPageUrl": "https://www.wku.edu/admin/staff/index.php"
  },
  {
   "programId": "ncaa-774",
@@ -18384,7 +19577,7 @@
     "section": "Administration"
    }
   ],
-  "entries": 82
+  "entries": 86
  },
  {
   "programId": "ncaa-1445",
@@ -18696,7 +19889,7 @@
   ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "entries": 84
+  "entries": 105
  },
  {
   "programId": "ncaa-785",
@@ -18792,7 +19985,7 @@
     "section": "Administration"
    }
   ],
-  "entries": 60
+  "entries": 62
  },
  {
   "programId": "ncaa-787",
@@ -19099,10 +20292,21 @@
   "status": "site_blocked_earlier",
   "directoryUrl": null,
   "tried": [],
-  "athleticDirectors": [],
+  "athleticDirectors": [
+   {
+    "name": "Shawn Eichorst",
+    "title": "Director of Athletics",
+    "url": null,
+    "section": null,
+    "basis": "ad_title",
+    "source": "university_page",
+    "sourceUrl": "https://www.wisc.edu/about/leadership/"
+   }
+  ],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "note": "the athletics site answered 403 to our football staff crawl; not contacted again"
+  "note": "the athletics site answered 403 to our football staff crawl; not contacted again",
+  "universityPageUrl": "https://www.wisc.edu/about/leadership/"
  },
  {
   "programId": "ncaa-798",
@@ -19357,7 +20561,7 @@
   "athleticDirectors": [],
   "footballAdministrators": [],
   "topAdministrators": [],
-  "entries": 66
+  "entries": 86
  },
  {
   "programId": "ncaa-809",

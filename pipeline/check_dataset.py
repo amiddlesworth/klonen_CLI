@@ -59,7 +59,7 @@ ANNOTATION_IN_ROLE = re.compile(
     r"\([^()]*\b(?:bio|per bio|not stated|not specified|unspecified|implied|implying|likely|presumably|"
     r"current title|header title|per title)\b[^()]*\)|^(?:role|position|title) not stated$", re.I)
 # The head of athletics (athletic_directors.is_ad_title is the full rule; this is the check's coarse version)
-AD_TITLE = re.compile(r"director\s+of\s+(?:intercollegiate\s+)?athletics|athletics?\s+director|\bAD\b|vice\s+(?:president|chancellor)|"
+AD_TITLE = re.compile(r"director\s+(?:and\s+chair\s+)?of\s+(?:intercollegiate\s+)?athletics|athletics?\s+director|\bAD\b|vice\s+(?:president|chancellor)|"
                       r"chief\s+athletics?\s+officer|executive\s+director|"
                       # "VP for Athletics", "VP of Intercollegiate Athletics", "Senior VP/Athletics"; not an associate,
                       # assistant or deputy VP

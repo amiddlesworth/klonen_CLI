@@ -188,6 +188,17 @@ def ad_titled(role: str | None) -> bool:
     return bool(role) and A.is_ad_title(role) and bool(CD.AD_TITLE.search(role))
 
 
+def listing_url(r: dict, e: dict) -> str | None:
+    """The page that lists the person in the job: the athletics staff directory, or for an AD taken from the
+    university's own pages (ad_university.py) that page or press release."""
+    return e.get("sourceUrl") or r.get("directoryUrl")
+
+
+def listing_kind(e: dict) -> str:
+    """The tenure source type: 'staff_directory' | 'university_page' | 'university_press_release'."""
+    return e["source"] if e.get("source") in ("university_page", "university_press_release") else "staff_directory"
+
+
 def same_admin_job(role: str, title: str) -> bool:
     """An extracted administration role is the job the directory lists now: the same rank (athletic director,
     deputy, senior associate, associate, assistant AD), or for other titles most of the role's words.
@@ -495,7 +506,7 @@ def merge(data_dir: Path = DATA, ad_file: Path | None = None, extract_dir: Path 
                   "roleGroup": "administration", "unit": None, "almaMater": (extracts.get(e.get("url")) or {}).get("alma_mater"),
                   "hometown": None, "about": None,
                   "bioExcerpt": R.bio_excerpt(bio_file, pn["firstName"], pn["lastName"]) if bio_file and bio_file.exists() else None,
-                  "bioQuality": bio_quality(b["chars"] if b else 0), "sourceUrl": e.get("url") or r["directoryUrl"],
+                  "bioQuality": bio_quality(b["chars"] if b else 0), "sourceUrl": e.get("url") or listing_url(r, e),
                   "claimed": False, "isDemo": False, "addedBy": TAG}
         people.append(person)
         person_by_id[person["id"]] = person
@@ -514,8 +525,8 @@ def merge(data_dir: Path = DATA, ad_file: Path | None = None, extract_dir: Path 
                 pid, linked = person_for(r, e, kind)
                 ad_person_ids.add(pid)
                 admins_out.append({"orgId": r["programId"], "personId": pid, "kind": kind, "title": e["title"],
-                                   "directoryUrl": r["directoryUrl"], "bioUrl": e.get("url"), "linkedToExistingPerson": linked,
-                                   "statedBy": e.get("statedBy") or "directory_title", "evidence": e.get("evidence") or e["title"],
+                                   "directoryUrl": listing_url(r, e), "bioUrl": e.get("url"), "linkedToExistingPerson": linked,
+                                   "statedBy": e.get("statedBy") or (e["source"] if listing_kind(e) != "staff_directory" else "directory_title"), "evidence": e.get("evidence") or e["title"],
                                    "basis": e.get("basis")})
                 if any(t["personId"] == pid and t["orgId"] == r["programId"] and t.get("addedBy") == TAG and t["role"] == e["title"]
                        for t in new_tenures):
@@ -523,10 +534,10 @@ def merge(data_dir: Path = DATA, ad_file: Path | None = None, extract_dir: Path 
                 if kind == "football_administrator" and any(t["personId"] == pid and t["orgId"] == r["programId"] and t.get("addedBy") == TAG
                                                             for t in new_tenures):
                     continue
-                srcs = [{"type": "staff_directory", "url": r["directoryUrl"], "year": CURRENT_SEASON}] + list(e.get("payroll") or [])
+                srcs = [{"type": listing_kind(e), "url": listing_url(r, e), "year": CURRENT_SEASON}] + list(e.get("payroll") or [])
                 new_tenures.append({"personId": pid, "orgId": r["programId"], "role": e["title"], "roleGroup": "administration",
                                     "unit": None, "sport": "athletics", "startYear": None, "endYear": None, "isCurrent": True,
-                                    "asPlayer": False, "yearsExplicit": False, "evidence": e["title"], "sourceUrl": r["directoryUrl"],
+                                    "asPlayer": False, "yearsExplicit": False, "evidence": e["title"], "sourceUrl": listing_url(r, e),
                                     "verified": False, "sortOrder": 0, "sources": srcs, "addedBy": TAG, "_bio": e.get("url")})
                 # a linked person keeps the coaching record's role group and current stint: the AD job is shown from
                 # program_admins, and a former coach's coaching history stays as it was

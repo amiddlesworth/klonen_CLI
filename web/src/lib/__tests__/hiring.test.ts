@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { hiringRoles, type HiringStaff } from "@/lib/hiring";
+import { adSourceKind, adSourcePhrase, hiringRoles, type HiringStaff } from "@/lib/hiring";
 
 const staff = (over: Partial<HiringStaff> = {}): HiringStaff => ({
   athleticDirectors: [{ personId: "p-ad", title: "Director of Athletics" }],
@@ -41,5 +41,18 @@ describe("hiringRoles", () => {
     const plan = hiringRoles("position_coach", staff({ athleticDirectors: [{ personId: "p-hc", title: "Athletic Director / Head Football Coach" }], footballAdministrators: [] }));
     expect(plan.manager?.personId).toBe("p-hc");
     expect(plan.also).toEqual([]);
+  });
+});
+
+describe("adSourcePhrase", () => {
+  it("names the page the AD listing comes from", () => {
+    expect(adSourceKind("directory_title")).toBe("staff_directory");
+    expect(adSourceKind(null)).toBe("staff_directory");
+    expect(adSourceKind("university_page")).toBe("university_page");
+    expect(adSourceKind("university_press_release")).toBe("university_press_release");
+    expect(adSourcePhrase("Georgia", { kind: "university_page", url: "https://www.uga.edu/x" })).toBe("Georgia's university leadership page");
+    expect(adSourcePhrase("Navy", { kind: "university_press_release", url: null })).toBe("an official Navy press release announcing the hire");
+    expect(adSourcePhrase("Alabama", { kind: "staff_directory", url: null })).toBe("Alabama's athletics staff directory");
+    expect(adSourcePhrase("Alabama", null)).toBe("Alabama's athletics staff directory");
   });
 });

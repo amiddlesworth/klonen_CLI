@@ -47,3 +47,19 @@ export function hiringRoles(jobRoleGroup: string | null | undefined, staff: Hiri
   const ordered = uniq([hcs[0], ...ads, ...fsas]);
   return { manager: ordered[0], also: ordered.slice(1) };
 }
+
+/** Where a program's athletic director listing comes from (program_admins.stated_by and directory_url). */
+export type AdminSource = { kind: "staff_directory" | "university_page" | "university_press_release"; url: string | null };
+
+/** program_admins.stated_by -> source kind: the university's own page or press release (pipeline/ad_university.py),
+ *  else the athletics staff directory. */
+export function adSourceKind(statedBy: string | null): AdminSource["kind"] {
+  return statedBy === "university_page" || statedBy === "university_press_release" ? statedBy : "staff_directory";
+}
+
+/** The footer's source phrase: "From {phrase}; not a claimed account." */
+export function adSourcePhrase(shortName: string, source: AdminSource | null): string {
+  if (source?.kind === "university_page") return `${shortName}'s university leadership page`;
+  if (source?.kind === "university_press_release") return `an official ${shortName} press release announcing the hire`;
+  return `${shortName}'s athletics staff directory`;
+}

@@ -143,7 +143,7 @@ export const tenures = pgTable(
     sources: jsonb("sources")
       .$type<
         {
-          type: "bio" | "staff_page" | "other_bio" | "public_salary_record" | "season_staff_page" | "staff_directory";
+          type: "bio" | "staff_page" | "other_bio" | "public_salary_record" | "season_staff_page" | "staff_directory" | "university_page" | "university_press_release";
           url: string | null;
           year?: number; // payroll year as published (see yearBasis) or the staff page's season
           season?: number; // payroll rows: the football season the pay year covers
@@ -487,6 +487,8 @@ export const programAdmins = pgTable(
     title: text("title").notNull(),
     directoryUrl: text("directory_url"),
     bioUrl: text("bio_url"),
+    /** AD: "directory_title" (athletics staff directory) | "university_page" | "university_press_release";
+     *  football administrator: "directory_title" | "bio". directoryUrl is the page that lists the person. */
     statedBy: text("stated_by"),
     evidence: text("evidence"),
   },

@@ -90,7 +90,8 @@ _AD_RE = re.compile(_AD_CORE, re.I)
 # "Interim Executive Athletic Director, Development": a function after a comma makes it that department's director
 _AD_AFTER_FUNCTION = re.compile(r"^\s*[,\-–:]\s*(?:development|communications?|operations|compliance|external|internal|business|"
                                 r"marketing|facilities|events?|revenue|finance|advancement|ticketing|media|fundraising)\b", re.I)
-_AD_AFTER_OK = re.compile(r"^(?:\s*$|\s*[/&,;(|:•\-–]|\s+(?:and|at|&)\b|\s+sports?\s+admin)", re.I)
+# "Henry B. and Patricia B. Tippie Director of Athletics Chair": an endowed chair's name ends with "Chair"
+_AD_AFTER_OK = re.compile(r"^(?:\s*$|\s*[/&,;(|:•\-–]|\s+(?:and|at|&)\b|\s+sports?\s+admin|\s+chair\s*$)", re.I)
 # modifiers that make it a lower or support job when they come before the AD phrase
 _SUB_RE = re.compile(r"\b(?:assistant|asst\.?|associate|assoc\.?|deputy|senior\s+associate|sr\.?\s+associate|executive\s+associate|"
                      r"executive\s+assistant|administrative\s+assistant|admin\.?\s+assistant|special\s+assistant|assistant\s+to|"
@@ -100,6 +101,12 @@ _SUB_RE = re.compile(r"\b(?:assistant|asst\.?|associate|assoc\.?|deputy|senior\s
 
 _VP_ATHLETICS = re.compile(r"^(?:(?:interim|acting)\s+)?(?:senior\s+)?(?:vice\s+president|vice\s+chancellor|vp)\s*(?:/|,|-|–|of|for)?\s*"
                            r"(?:intercollegiate\s+)?athletics?(?:\s*(?:&|and)\s*recreation)?$", re.I)
+
+
+# the inverted directory form "Director, Athletics", "Director, Intercollegiate Athletics", "Vice President, Athletic
+# Programs/Director, Intercollegiate Athletics" (nothing may follow: "Director, Athletics Communications" is another job)
+_DIRECTOR_COMMA_ATHLETICS = re.compile(r"(?:^|/\s*)(?:(?:interim|acting)\s+)?director,\s+(?:intercollegiate\s+)?athletics\s*$", re.I)
+_DIRECTOR_AND_CHAIR = re.compile(r"\bdirector\s+and\s+chair\s+of\s+(?:intercollegiate\s+)?athletics\s*$", re.I)
 
 
 def is_ad_title(title: str | None) -> bool:
@@ -113,6 +120,12 @@ def is_ad_title(title: str | None) -> bool:
         return False
     # "Vice President Athletics & Recreation", "Vice President/Intercollegiate Athletics" (the split below would cut it)
     if _VP_ATHLETICS.match(t):
+        return True
+    if _DIRECTOR_COMMA_ATHLETICS.search(t) and not _SUB_RE.search(t.split("/")[-1]):
+        return True
+    # a named (endowed) directorship: "Jaquish & Kenninger Director and Chair of Athletics" (the split below would cut it)
+    m = _DIRECTOR_AND_CHAIR.search(t)
+    if m and not _SUB_RE.search(t[:m.start()]) and not re.search(r"\b(?:to|for|of)\s+(?:the\s+)?$", t[:m.start()], re.I):
         return True
     t = re.sub(r"\s+", " ", re.sub(r"\([^()]*\)|\[[^\[\]]*\]", " ", t)).strip()  # a parenthetical lists sports or contacts
     for part in re.split(r"\s*(?:/|;|\||&|\band\b|,\s*(?=head|(?:interim\s+|acting\s+)?(?:director|dean|vice|athletics?\s+director|chief))|\s[-–]\s)\s*", t, flags=re.I):
@@ -252,15 +265,17 @@ def _clean(s: str | None) -> str:
 
 
 def plausible_name(name: str) -> bool:
-    n = re.sub(r"^(?:dr|mr|mrs|ms|coach)\.?\s+", "", _clean(name), flags=re.I)
+    n = re.sub(r"^(?:dr|mr|mrs|ms|coach)\.?\s+", "", tidy_name(name), flags=re.I)
     if re.match(r"^(?:full\s+)?bio\b|^(?:view|read|more)\b", n, re.I) or re.search(r"\bfor\b", n, re.I):
         return False
     return bool(n) and 2 <= len(n.split()) <= 5 and len(n) <= 45 and bool(_NAME_OK.match(n)) and not _NOT_PERSON.search(n)
 
 
 def tidy_name(name: str) -> str:
-    """'Dr. Samantha  Santos' -> 'Samantha Santos' (titles of address are not part of the name)."""
-    return re.sub(r"^(?:dr|mr|mrs|ms)\.?\s+", "", _clean(name), flags=re.I)
+    """'Dr. Samantha  Santos' -> 'Samantha Santos' (titles of address are not part of the name); an alumni class year
+    after the name is not part of it either ("Pete Bevacqua ʼ93" -> "Pete Bevacqua")."""
+    n = re.sub(r"^(?:dr|mr|mrs|ms)\.?\s+", "", _clean(name), flags=re.I)
+    return re.sub(r"\s+[’'ʼ‘`]\d{2}$", "", n)
 
 
 def _header_cols(table) -> tuple[int | None, int | None]:
@@ -316,9 +331,15 @@ def parse_directory(html: str, base: str) -> list[dict]:
             if title_i >= len(cells):
                 continue
             ncell = cells[name_i if name_i is not None and name_i < len(cells) else 0]
+            tcell = cells[title_i]
+            # rows that carry a photo cell the header has no column for (WMT): the cells' own classes say what they hold
+            by_cls = {k: next((c for c in cells if any(re.search(pat, x) for x in (c.get("class") or []))), None)
+                      for k, pat in (("name", r"__name$"), ("title", r"__(?:position|title)$"))}
+            if by_cls["name"] is not None and by_cls["title"] is not None:
+                ncell, tcell = by_cls["name"], by_cls["title"]
             a = ncell.find("a", href=True)
             name = _clean(a.get_text(" ")) if a and _clean(a.get_text(" ")) else _clean(ncell.get_text(" "))
-            add(name, cells[title_i].get_text(" "), a["href"] if a else None, section)
+            add(name, tcell.get_text(" "), a["href"] if a else None, section)
     if out:
         return out
     # Card layouts (SIDEARM "s-person-card", PrestoSports lists): a bio link whose text is the name, the title in

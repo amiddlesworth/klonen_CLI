@@ -5,10 +5,12 @@ import { Card, CardFooter, CardHeader } from "@/components/ui/Card";
 import { Chip } from "@/components/ui/Chip";
 import { TextLink } from "@/components/ui/TextLink";
 import { getReach } from "@/lib/queries/connections";
+import { adSourcePhrase } from "@/lib/hiring";
 import { getProgramAdmins, type HiringPerson } from "@/lib/queries/hiring";
 
 /**
- * Rail: who runs athletics at the program, from the school's own staff directory (pipeline/athletic_directors.py):
+ * Rail: who runs athletics at the program, from the school's own staff directory (pipeline/athletic_directors.py) or,
+ * when that site could not be read, the university's own leadership page or hire announcement (ad_university.py):
  * the athletic director (hires the head coach, approves assistant hires) and, only when a page names one, the
  * football sport administrator. Titles exactly as the school publishes them. A coach viewer sees their degree
  * to each (real links only). Nothing shows when the directory could not be read.
@@ -58,8 +60,15 @@ export async function AthleticsAdminCard({ orgId, shortName, viewerId }: { orgId
       </ul>
       <CardFooter>
         <p className="text-caption text-fg-3">
-          The athletic director hires the head coach and approves assistant hires. From {shortName}&apos;s athletics staff directory;
-          not a claimed account. The AD&apos;s office is who would hold {shortName}&apos;s employer account.
+          The athletic director hires the head coach and approves assistant hires. From{" "}
+          {admins.adSource?.url ? (
+            <a href={admins.adSource.url} rel="noopener noreferrer" target="_blank" className="underline underline-offset-2 hover:text-fg-2">
+              {adSourcePhrase(shortName, admins.adSource)}
+            </a>
+          ) : (
+            adSourcePhrase(shortName, admins.adSource)
+          )}
+          ; not a claimed account. The AD&apos;s office is who would hold {shortName}&apos;s employer account.
         </p>
         {viewerId && (
           <TextLink href="/jobs" arrow target24 className="mt-1 text-small">

@@ -30,6 +30,10 @@ AD_TITLES = [
     "Associate Vice Provost for Student Affairs, Director of Athletics & Recreation",
     "Director of Athletics Sport Administrator: Football, Softball", "Director of Athletics (Sport Admin for FB)",
     "Chief Operating Officer and Director of Athletics", "Director of Intercollegiate Athletics",
+    "Henry B. and Patricia B. Tippie Director of Athletics Chair", "Jaquish & Kenninger Director and Chair of Athletics",
+    "University Vice President & James E. Rohr Director of Athletics",
+    "Vice President for Intercollegiate Athletics (Football, Men's Basketball)",
+    "Director, Athletics", "Director, Intercollegiate Athletics", "Vice President, Athletic Programs/Director, Intercollegiate Athletics",
 ]
 NOT_AD_TITLES = [
     "Deputy Director of Athletics", "Senior Associate Director of Athletics/Development", "Associate Athletic Director",
@@ -42,6 +46,9 @@ NOT_AD_TITLES = [
     "Senior Woman Administrator / Director of Athletic & Alumni Relations",
     "Associate Athletics Director for Communications (Media Contact for FB, Director of Athletics, Website)",
     "Associate Vice President/Intercollegiate Athletics & Senior Woman Administrator",
+    "Special Advisor to the Director and Chair of Athletics", "Associate Director and Chair of Athletics",
+    "Director of Athletics Chair Fund Development",
+    "Director, Athletics Communications", "Associate Director, Athletics", "Assistant Director, Intercollegiate Athletics",
 ]
 
 
@@ -112,6 +119,34 @@ def test_parse_directory():
     A.classify_entries(row, es)
     if [f["name"] for f in row["footballAdministrators"]] != ["Sam Roe"]:
         errors.append(f"football administrator from the directory title: {row['footballAdministrators']}")
+    return errors
+
+
+WMT_DIRECTORY = """<table>
+<tr><th>Name</th><th>Title</th><th>Phone</th><th>Email</th></tr>
+<tr><td class="staff-directory-table-cell staff-directory-table-department__title">Administration</td></tr>
+<tr><td class="staff-directory-table-cell staff-directory-table-member-position__photo"></td>
+ <td class="staff-directory-table-cell staff-directory-table-member-position__name"><a href="/staff/pat-doe">Pat Doe ʼ93</a></td>
+ <td class="staff-directory-table-cell staff-directory-table-member-position__position">Vice President for Intercollegiate Athletics</td>
+ <td class="staff-directory-table-cell staff-directory-table-member-position__phone">(555) 555-5555</td>
+ <td class="staff-directory-table-cell staff-directory-table-member-position__email">pd@example.edu</td></tr>
+<tr><td class="staff-directory-table-cell staff-directory-table-member-position__photo"></td>
+ <td class="staff-directory-table-cell staff-directory-table-member-position__name"><a href="/staff/sam-roe">Sam Roe</a></td>
+ <td class="staff-directory-table-cell staff-directory-table-member-position__position">Deputy Athletics Director</td>
+ <td></td><td></td></tr>
+</table>"""
+
+
+def test_parse_directory_photo_cell_and_class_year():
+    es = A.parse_directory(WMT_DIRECTORY, "https://example.edu/staff-directory")
+    got = [(e["name"], e["title"], e["section"]) for e in es]
+    want = [("Pat Doe", "Vice President for Intercollegiate Athletics", "Administration"),
+            ("Sam Roe", "Deputy Athletics Director", "Administration")]
+    errors = [] if got == want else [f"photo-cell rows read by cell class, class year dropped: {got}"]
+    if [a["name"] for a in A.pick_ads(es)] != ["Pat Doe"]:
+        errors.append("the VP for intercollegiate athletics is the AD")
+    if A.tidy_name("Pete Smith '93") != "Pete Smith" or A.tidy_name("Pete Smith") != "Pete Smith":
+        errors.append("class year suffix")
     return errors
 
 
@@ -440,7 +475,7 @@ def test_hired_by_gate_uses_check_title_test():
     return errors
 
 
-TESTS = [test_stated_hires, test_stated_ad_start, test_ad_titles, test_football_admin_titles, test_bio_states_football_admin, test_parse_directory, test_payroll,
+TESTS = [test_stated_hires, test_stated_ad_start, test_ad_titles, test_football_admin_titles, test_bio_states_football_admin, test_parse_directory, test_parse_directory_photo_cell_and_class_year, test_payroll,
          test_merge_linking, test_merge_edges_and_rerun, test_is_admin_role, test_history_normalised_like_coach_extracts,
          test_concurrent_role_named_by_title, test_linked_coach_keeps_one_current_stint, test_hired_by_gate_uses_check_title_test]
 

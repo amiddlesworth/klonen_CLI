@@ -4,7 +4,7 @@ import { and, eq, inArray, or } from "drizzle-orm";
 import { db } from "@/db";
 import { adminEdges, organizations, people, programAdmins } from "@/db/schema";
 import type { Degree, PersonView, RouteView } from "@/components/connections/types";
-import { hiringRoles, type HiringRole, type HiringStaff } from "@/lib/hiring";
+import { adSourceKind, hiringRoles, type AdminSource, type HiringRole, type HiringStaff } from "@/lib/hiring";
 import { fetchPersonViews, getReach, routeViews } from "./connections";
 
 /*
@@ -105,10 +105,19 @@ export async function getHiringTeam(orgId: string, roleGroup: string | null, vie
   return (await getHiringTeams([{ key: "one", orgId, roleGroup }], viewerId)).get("one") ?? { manager: null, also: [] };
 }
 
-/** The athletic director(s) and football administrator(s) of one program (program page). */
-export async function getProgramAdmins(orgId: string): Promise<{ athleticDirectors: HiringPerson[]; footballAdministrators: HiringPerson[] }> {
+/** The athletic director(s) and football administrator(s) of one program (program page), and where the AD is listed. */
+export async function getProgramAdmins(
+  orgId: string,
+): Promise<{ athleticDirectors: HiringPerson[]; footballAdministrators: HiringPerson[]; adSource: AdminSource | null }> {
   const staff = (await getHiringStaff([orgId])).get(orgId);
-  if (!staff) return { athleticDirectors: [], footballAdministrators: [] };
+  if (!staff) return { athleticDirectors: [], footballAdministrators: [], adSource: null };
+  const src = await db
+    .select({ statedBy: programAdmins.statedBy, url: programAdmins.directoryUrl })
+    .from(programAdmins)
+    .where(and(eq(programAdmins.orgId, orgId), eq(programAdmins.kind, "athletic_director")))
+    .limit(1)
+    .catch(() => []);
+  const adSource: AdminSource | null = src[0] ? { kind: adSourceKind(src[0].statedBy), url: src[0].url } : null;
   const views = await fetchPersonViews([...staff.athleticDirectors, ...staff.footballAdministrators].map((a) => a.personId));
   const view = (a: { personId: string; title: string | null }, role: HiringRole): HiringPerson | null => {
     const v = views.get(a.personId);
@@ -120,6 +129,7 @@ export async function getProgramAdmins(orgId: string): Promise<{ athleticDirecto
   return {
     athleticDirectors: staff.athleticDirectors.map((a) => view(a, "athletic_director")).filter((x): x is HiringPerson => !!x),
     footballAdministrators: staff.footballAdministrators.map((a) => view(a, "football_administrator")).filter((x): x is HiringPerson => !!x),
+    adSource,
   };
 }
 
