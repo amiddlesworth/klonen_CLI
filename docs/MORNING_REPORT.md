@@ -48,13 +48,16 @@ The gap counts come from the crawl log. A few programs were merged or dropped la
 - Only 161 stints are also named in **another coach's** bio.
 - Most past history is still self-reported by the school. The payroll records are the real cross-check.
 
-### Jobs: real listings only
+### Jobs: real listings only (updated 2026-12-18)
 
-- **9 real football postings** from public colleges: Southeastern Louisiana (head coach), Hinds, Navarro, Midwestern State, Eastern Washington (2), Idaho, Maine Maritime and Memphis. Each shows the facts and links to the official posting. All 28 sample listings are gone.
-- **Coverage is 86 of 233 allowed schools (37%).** We found 395 public schools. 162 were excluded on purpose: 97 PeopleAdmin sites whose robots.txt disallows listings, and NEOGOV, whose terms forbid scraping.
-- Of the 147 allowed schools not covered:
-  - 79 weren't read. Most hit bot challenges, including 36 on Workday (probably set off by the first parallel run).
-  - 68 use JavaScript-only systems we have no connector for, such as PeopleSoft, Cornerstone and ADP.
+- **13 real football postings** from 12 public colleges (was 9): Southeastern Louisiana (head coach), Midwestern State and Navarro (offensive coordinators), Western Kentucky (Senior Director, Football Staff), Memphis (equipment), Eastern Washington (assistant coach and athletic performance), Idaho, Fort Hays State, Northeastern Oklahoma A&M, Hinds and Maine Maritime (assistant coaches), and a Navarro football intern. Each shows the facts and links to the official posting. Expired postings are dropped.
+- **Per-school status:** `data/jobs_sources.json` lists all 451 public schools with their job system, what was read, what was found and what blocked us.
+- **Coverage is 114 schools**, up from 86: FBS 46, D-II 24, FCS 19, JUCO 16, D-III 6, NAIA 3. 56 schools missing from the plan were looked up (Michigan State, Kentucky, Maryland, Penn State, Rowan, Cal Poly, WVU and others), and job sites' own sitemaps are now read for football postings.
+- **Why not more:** most public schools are out of reach under our rules:
+  - 106 PeopleAdmin sites disallow all crawlers but named search engines in robots.txt; 70 NEOGOV schools' terms forbid scraping.
+  - 56 schools answered with bot challenges or 403s today: 40 Workday tenants (Ohio State, Texas, LSU, Penn State, Texas A&M, Arizona State ...), 8 Interview Exchange and 8 PageUp sites (Rowan among them).
+  - 82 run JavaScript-only systems (PeopleSoft, Cornerstone, ADP, Paycom, iCIMS) or have no findable job system.
+- **Decision for you:** Cornerstone schools (15, incl. Arizona, UNM, Southern Miss, Louisiana) could be read through the search the career page itself uses, with the guest token the page carries. That was not done in this session. Your call.
 
 ### App
 
@@ -79,7 +82,7 @@ Fixes from the audit have shipped, along with the long-bio re-extraction.
 
 ## Still open, and decisions for you
 
-1. **Workday jobs:** retry on another day with one shared rate budget. That should add up to 36 schools.
+1. **Workday jobs:** still challenged on 40 tenants today (2026-12-18). Rerun `python3 -I pipeline/jobs.py` on a later day; Nevada, Northern Iowa, Toledo and Plymouth State had football postings up but were only seen after they had challenged us, so they were not used.
 2. **Archived staff pages:** web.archive.org resets the connection from this machine. The live season roster pages, which you approved, covered most of this need. Wayback can wait.
 3. **AFCA leads:** worth buying mainly for junior colleges, where we reach only 10 of 116. Ask AFCA:
    - Can we display the data, or only use it for outreach?
@@ -127,11 +130,11 @@ Fixes from the audit have shipped, along with the long-bio re-extraction.
 - **What:** each signed-in coach sees open jobs that fit their record on /jobs (and the top one or two on their home feed), with plain reasons: side of ball and position group, level step (e.g. "Step up: D-III → FCS"), title step, listed pay or public payroll for a similar role there, and people they have worked with on that staff. Only the coach sees it; nothing appears on profiles. Demo preview for Pat Ruley's public record: /demo/openings (labelled Demo, with made-up Sample postings in their own section).
 - **How it scores:** fit 40%, level 25%, title 20%, pay 5%, network 10%; details in docs/STATUS.md.
 - **"Good fit" is now stricter:** a coordinator job is a good fit for a position coach only with coordinator history on that side (pass/run game and recruiting coordinator count) or 5+ seasons on that side and no level step up; a head coach job needs a 2+ season coordinator stint; staff jobs match the exact kind (equipment, S&C, video, recruiting, operations) done in the last 4 seasons, and on-field coaches never see them. Good fits fell from 3,585 to 1,882 coaches (Midwestern State OC 2,007 -> 1,125, Memphis equipment 716 -> 93).
-- **What's thin:** only 9 real postings, 4 of them generic "Assistant Football Coach", none a defensive position job. Most good fits come from one D-II offensive coordinator posting and one FCS head coach posting. More postings fix this: the Workday retry (up to 36 schools) and more public job boards.
+- **Still thin:** 13 real postings, 6 of them generic "Assistant Football Coach", none a defensive position job. 2,230 of 7,274 coaches now have a good fit (was 1,821); most come from the Midwestern State OC (1,068), Southeastern Louisiana head coach (748) and the new Western Kentucky football staff job (432). More postings need the blocked job sites to let us in (see Jobs above).
 
 ## Athletic directors (new): the hiring managers
 
-- **Who hires:** a head coach job shows its **hiring manager**, the athletic director; an assistant job shows the head coach, with the AD under "Also involved". Each has a profile and your way in. Example: Southeastern Louisiana's head coach job (/jobs/9) names Jay Artigues, Director of Athletics.
+- **Who hires:** a head coach job shows its **hiring manager**, the athletic director; an assistant job shows the head coach, with the AD under "Also involved". Each has a profile and your way in. Example: Southeastern Louisiana's head coach job (/jobs/11) names Jay Artigues, Director of Athletics.
 - **Coverage:** ADs at 458 of 883 programs (D-II 142/161, D-III 164/244, NAIA 56/96, FCS 55/128, FBS 31/138, JUCO 10/116), from each school's own staff directory. The NCAA, NAIA, NJCAA and CCCAA directories block automated access, so they were skipped, and so were sites that had already blocked us. Football sport administrators: 38 programs.
 - **Connections:** 9,638 AD and coach overlaps at the same school, plus 221 "AD when hired" links. 220 of those are inferred from dates (the AD's start year from the AD's own bio, before the head coach's first season), and one is quoted (Norfolk State hiring Michael Vick). Recommended openings now rank a link to the hiring manager above other links.
 - **AD careers:** extracted from 476 AD bios at 455 programs: 3,100 stints (1,731 administration jobs, 783 roles in other sports, 412 playing stints, 174 football coaching or staff jobs). 375 ADs have a dated start in the current job. 57 ADs coached football, and their coaching years add 213 coaching-tree links. Other sports' coaching shows on profiles under its sport and never counts as football.
