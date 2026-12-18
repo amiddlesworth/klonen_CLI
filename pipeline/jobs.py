@@ -60,6 +60,9 @@ JOBS_WORK = ROOT / "work" / "jobs"
 CACHE_DIR = JOBS_WORK / "cache"
 OUT = REPO / "data" / "jobs_public.json"
 COVERAGE = JOBS_WORK / "coverage.json"
+STATUS_OUT = REPO / "data" / "jobs_sources.json"  # per-school status (tracked)
+# Federal service academies hire through USAJOBS, which is out of scope.
+SERVICE_ACADEMIES = {"ncaa-721", "ncaa-722", "ncaa-724", "ncaa-725", "ncaa-726"}
 
 sys.path.insert(0, str(ROOT))
 from crawl import BOT_TOKEN, UA, retry_after_seconds  # noqa: E402  (shared identity and Retry-After parsing)
@@ -85,12 +88,17 @@ class Robots:
         rules: list[tuple[bool, str]] = []
         delay: float | None = None
         last_was_agent = False
+        self.sitemaps: list[str] = []
         for raw in text.splitlines():
             line = raw.split("#", 1)[0].strip()
             if ":" not in line:
                 continue
             key, val = (x.strip() for x in line.split(":", 1))
             key = key.lower().lstrip("﻿")
+            if key == "sitemap":  # not part of any group (RFC 9309 2.2.4)
+                if val.startswith("http"):
+                    self.sitemaps.append(val)
+                continue
             if key == "user-agent":
                 if not last_was_agent and agents:
                     groups.append((agents, rules, delay))
@@ -163,6 +171,7 @@ _host_locks: dict[str, threading.Lock] = {}
 _host_last: dict[str, float] = {}
 _host_next: dict[str, float] = {}
 _host_blocked: dict[str, str] = {}
+_host_blocked_at: dict[str, float] = {}  # epoch seconds of the host's first block today
 _robots: dict[str, object] = {}
 _meta_lock = threading.Lock()
 _session = requests.Session()
@@ -261,13 +270,13 @@ def _robots_for(scheme: str, host: str):
             cache.write_text(json.dumps({"status": 404, "url": r.url, "text": ""}))
         elif is_challenge(r.status_code, r.text, r.headers):
             rp = "unreachable"
-            _host_blocked[host] = "blocked-challenge"
+            _block(host, "blocked-challenge")
         elif r.status_code == 429 or r.status_code >= 500:
             _back_off(key, r, 0)
             rp = "unreachable"
         elif r.status_code in (401, 403):
             rp = "unreachable"
-            _host_blocked[host] = f"blocked-{r.status_code}"
+            _block(host, f"blocked-{r.status_code}")
         else:  # other 4xx: unavailable, no restrictions (RFC 9309 2.3.1.3)
             rp = None
             cache.write_text(json.dumps({"status": r.status_code, "url": r.url, "text": ""}))
@@ -275,19 +284,49 @@ def _robots_for(scheme: str, host: str):
     return rp
 
 
+def _block(host: str, reason: str) -> None:
+    """Mark a host blocked for the rest of the day (first block time kept)."""
+    _host_blocked.setdefault(host, reason)
+    _host_blocked_at.setdefault(host, time.time())
+
+
 def _blocked_file() -> Path:
     return JOBS_WORK / f"blocked_hosts_{TODAY.isoformat()}.json"
 
 
+def _blocked_times_file() -> Path:
+    return JOBS_WORK / f"blocked_hosts_{TODAY.isoformat()}.times.json"
+
+
 def load_blocked() -> None:
     """Hosts that blocked us earlier today stay blocked for the day: a rerun does not knock again."""
-    f = _blocked_file()
+    f, t = _blocked_file(), _blocked_times_file()
     if f.exists():
-        _host_blocked.update(json.loads(f.read_text()))
+        for h, why in json.loads(f.read_text()).items():
+            _host_blocked.setdefault(h, why)
+    if t.exists():
+        for h, at in json.loads(t.read_text()).items():
+            _host_blocked_at.setdefault(h, at)
 
 
 def save_blocked() -> None:
-    _blocked_file().write_text(json.dumps(dict(sorted(_host_blocked.items())), indent=1))
+    """Merge this run's blocks into the day's files (never drop a block another run recorded today)."""
+    f, t = _blocked_file(), _blocked_times_file()
+    merged = json.loads(f.read_text()) if f.exists() else {}
+    for h, why in _host_blocked.items():
+        merged.setdefault(h, why)
+    f.write_text(json.dumps(dict(sorted(merged.items())), indent=1))
+    times = json.loads(t.read_text()) if t.exists() else {}
+    for h, at in _host_blocked_at.items():
+        times[h] = min(at, times.get(h, at))
+    t.write_text(json.dumps(dict(sorted(times.items())), indent=1))
+
+
+def cached_before_block(host: str, cache: Path) -> bool:
+    """A response cached before the host first blocked us today was read fairly and may be reused;
+    one cached after it (a later run that knocked again) may not. No recorded time: not reusable."""
+    at = _host_blocked_at.get(host)
+    return at is not None and cache.exists() and cache.stat().st_mtime <= at
 
 
 def _cache_path(method: str, url: str, body) -> Path:
@@ -298,8 +337,12 @@ def _cache_path(method: str, url: str, body) -> Path:
 
 
 def fetch(url: str, *, method: str = "GET", body=None, accept: str | None = None, extra_headers: dict | None = None) -> Resp:
-    """Polite request. Successful responses are cached for the day so reruns do not refetch."""
+    """Polite request. Successful responses are cached for the day so reruns do not refetch. A host
+    that blocked us today is refused, from the cache too, unless the response was cached before the
+    block: what a host served after blocking us (to a rerun that knocked again) is not used."""
     cache = _cache_path(method, url, body)
+    if _host(url) in _host_blocked and not cached_before_block(_host(url), cache):
+        return Resp(_host_blocked[_host(url)], url)
     if cache.exists():
         c = json.loads(cache.read_text())
         return Resp(c["status"], c["url"], c["text"])
@@ -343,17 +386,17 @@ def fetch(url: str, *, method: str = "GET", body=None, accept: str | None = None
                 _back_off(key, None, attempt)
                 continue
             if is_challenge(r.status_code, r.text, r.headers):
-                _host_blocked[host] = "blocked-challenge"
+                _block(host, "blocked-challenge")
                 return Resp("blocked-challenge", r.url)
             if r.status_code in (401, 403):
-                _host_blocked[host] = f"blocked-{r.status_code}"
+                _block(host, f"blocked-{r.status_code}")
                 return Resp(f"blocked-{r.status_code}", r.url)
             out = Resp(r.status_code, r.url, r.text)
             if r.status_code == 429 or r.status_code >= 500:
                 _back_off(key, r, attempt)
                 continue
             if _host(r.url) != host and re.search(r"login|signin|sso|auth", r.url, re.I):
-                _host_blocked[host] = "blocked-login"
+                _block(host, "blocked-login")
                 return Resp("blocked-login", r.url)
             break
     if out.status == 200:
@@ -466,7 +509,7 @@ ROLE_RULES: list[tuple[str, re.Pattern]] = [
     ("football_operations", re.compile(
         r"operations|\bops\b|general manager|chief of staff|director of football|football director|equipment|video|"
         r"player (development|engagement|welfare)|administrative (assistant|coordinator)|football (administrator|administration)|"
-        r"creative|on-campus|director, football|football,? director", re.I)),
+        r"creative|on-campus|director, football|football,? director|\binterns?(hip)?\b", re.I)),
     ("assistant_coach", re.compile(
         r"coach|\bassistant\b(?!.*(professor|director|dean|registrar))|\bcoordinator\b|position coach|\bcoaching\b", re.I)),
 ]
@@ -652,6 +695,20 @@ def generated_valid_through(raw) -> bool:
     return True
 
 
+def jsonld_location(js: dict) -> str | None:
+    """'City, Region' from a JSON-LD JobPosting's first jobLocation."""
+    loc = js.get("jobLocation")
+    if isinstance(loc, list):
+        loc = loc[0] if loc else None
+    if not isinstance(loc, dict):
+        return None
+    a = loc.get("address")
+    if not isinstance(a, dict):
+        return None
+    parts = [a.get("addressLocality"), a.get("addressRegion")]
+    return ", ".join(str(x).strip() for x in parts if x and str(x).strip()) or None
+
+
 def detail_facts(html: str) -> dict:
     """Facts from a posting's detail page: JSON-LD JobPosting first, then labelled text. No description text kept."""
     out: dict = {}
@@ -659,6 +716,8 @@ def detail_facts(html: str) -> dict:
     text = BeautifulSoup(html, "html.parser").get_text(" ", strip=True)
     if js:
         j = js[0]
+        out["title"] = _clean(j.get("title"))
+        out["location"] = jsonld_location(j)
         out["posted_at"] = parse_date(j.get("datePosted"))
         if not generated_valid_through(j.get("validThrough")):
             out["closes_at"] = parse_date(j.get("validThrough"))
@@ -1048,6 +1107,30 @@ def collect_taleo(school: dict) -> ConnectorResult:
                            listing_html=r.text, listing_base=r.url)
 
 
+def tbe_feed_url(listing_url: str) -> str | None:
+    """Taleo Business Edition job feed for a career website: .../ats/servlet/Rss?org=<ORG>&cws=<N>."""
+    u = urlparse(listing_url)
+    q = parse_qs(u.query)
+    m = re.match(r"(/[a-z0-9]+)/ats/", u.path)
+    if "tbe.taleo.net" not in u.netloc or not m or not q.get("org") or not q.get("cws"):
+        return None
+    return f"https://{u.netloc}{m.group(1)}/ats/servlet/Rss?org={q['org'][0]}&cws={q['cws'][0]}"
+
+
+def collect_tbe(school: dict) -> ConnectorResult:
+    feed = tbe_feed_url(school["listing_url"])
+    if not feed:
+        return ConnectorResult("unsupported-url")
+    f = fetch(feed, accept="application/rss+xml")
+    if not f.ok:
+        return ConnectorResult(str(f.status))
+    rows = parse_rss(f.text)
+    for r in rows:
+        if r.get("source_url") and not r.get("posting_id"):
+            r["posting_id"] = (parse_qs(urlparse(r["source_url"]).query).get("rid") or [None])[0]
+    return ConnectorResult("ok", rows, listed=len(rows), note="Taleo Business job feed (RSS)")
+
+
 def collect_rss(school: dict) -> ConnectorResult:
     feed = school.get("rss_url") or school.get("feed_url")
     r = fetch(school["listing_url"])
@@ -1111,6 +1194,160 @@ def enrich_html(p: dict, school: dict) -> dict:
     return p
 
 
+# --- BambooHR (public careers list JSON) ---
+
+def bamboohr_base(listing_url: str) -> str | None:
+    u = urlparse(listing_url)
+    return f"https://{u.netloc}" if u.netloc.endswith(".bamboohr.com") else None
+
+
+def parse_bamboohr_list(data: dict, base: str) -> list[dict]:
+    out = []
+    for r in data.get("result") or []:
+        loc = r.get("location") or {}
+        where = ", ".join(x for x in (loc.get("city"), loc.get("state")) if x) or None
+        out.append(posting(
+            title=r.get("jobOpeningName"), unit=r.get("departmentLabel"), employment_type=r.get("employmentStatusLabel"),
+            location=where, posting_id=str(r["id"]) if r.get("id") is not None else None,
+            source_url=f"{base}/careers/{r['id']}" if r.get("id") is not None else None,
+        ))
+    return out
+
+
+def collect_bamboohr(school: dict) -> ConnectorResult:
+    base = bamboohr_base(school["listing_url"])
+    if not base:
+        return ConnectorResult("unsupported-url")
+    r = fetch(f"{base}/careers/list", accept="application/json")
+    if not r.ok:
+        return ConnectorResult(str(r.status))
+    rows = parse_bamboohr_list(r.json(), base)
+    return ConnectorResult("ok", rows, listed=len(rows), note="careers list JSON")
+
+
+def enrich_bamboohr(p: dict, school: dict) -> dict:
+    base = bamboohr_base(school["listing_url"])
+    if not base or not p.get("posting_id"):
+        return p
+    r = fetch(f"{base}/careers/{p['posting_id']}/detail", accept="application/json")
+    if r.ok:
+        try:
+            j = (r.json().get("result") or {}).get("jobOpening") or {}
+        except (ValueError, AttributeError):
+            return p
+        p["posted_at"] = p.get("posted_at") or parse_date(j.get("datePosted"))
+        lo, hi, unit = salary_from_text(BeautifulSoup(j.get("description") or "", "html.parser").get_text(" ", strip=True))
+        if lo is not None and p.get("salary_min") is None:
+            p.update(salary_min=lo, salary_max=hi, salary_unit=unit)
+    return p
+
+
+# --- sitemaps published in a job site's robots.txt (a supplementary pass) ---
+# List pages show one page of results at a time (some sites challenge deeper pages) and some sites are
+# JavaScript-only, but many job hosts publish every open posting in a sitemap for crawlers. Posting URLs
+# carry the title as a slug, so only the football-looking ones are fetched.
+
+JOB_HOST_RX = re.compile(r"^(www\.)?(jobs|careers|employment|explore\.jobs|hrjobs|jobslist)\.[a-z0-9.-]+\.edu$", re.I)
+SITEMAP_SKIP_RX = re.compile(r"page|search|categor|blog|news|landing|location|department|team", re.I)
+MAX_SITEMAP_FILES = 12
+
+
+def sitemap_host_ok(host: str) -> bool:
+    """Job hosts of a school (jobs.x.edu, careers.x.edu, ...). Workday/Oracle/Taleo tenants are read by
+    their search APIs instead, and a school's main site map is the whole web site."""
+    return bool(JOB_HOST_RX.match(host or ""))
+
+
+def sitemap_locs(xml: str) -> tuple[list[str], list[str]]:
+    """(child sitemaps, page URLs) from a sitemap index or url set."""
+    locs = [htmllib.unescape(x).strip() for x in re.findall(r"<loc>\s*([^<]+?)\s*</loc>", xml)]
+    if re.search(r"<sitemapindex", xml[:2000], re.I):
+        return locs, []
+    return [], locs
+
+
+def slug_text(url: str) -> str:
+    path = urlparse(url).path
+    return re.sub(r"[-_/+]+", " ", re.sub(r"%[0-9A-Fa-f]{2}", " ", path)).strip()
+
+
+def slug_is_football(url: str) -> bool:
+    t = slug_text(url)
+    if not (FOOTBALL_RX.search(t) or FOOTBALL_ONLY_RX.search(t)):
+        return False
+    return not re.search(r"flag football|women s|womens", t, re.I)
+
+
+def slug_matches_city(url: str, city: str | None) -> bool:
+    if not city:
+        return False
+    c = re.sub(r"[^a-z0-9]+", " ", city.lower()).strip()
+    return f" {c} " in f" {slug_text(url).lower()} "
+
+
+def sitemap_urls(host: str) -> tuple[str, list[str]]:
+    """('ok'|reason, posting-like URLs) from the sitemaps the host's robots.txt lists."""
+    probe = fetch(f"https://{host}/robots.txt")
+    if not probe.ok:
+        return str(probe.status), []
+    rp = Robots(probe.text)
+    if not rp.sitemaps:
+        return "no-sitemap", []
+    queue, seen, urls, files = list(rp.sitemaps[:4]), set(), [], 0
+    while queue and files < MAX_SITEMAP_FILES:
+        sm = queue.pop(0)
+        if sm in seen or _host(sm) != host:
+            continue
+        seen.add(sm)
+        r = fetch(sm, accept="application/xml")
+        files += 1
+        if not r.ok:
+            continue
+        kids, locs = sitemap_locs(r.text)
+        queue += [k for k in kids if not SITEMAP_SKIP_RX.search(urlparse(k).path.rsplit("/", 1)[-1])]
+        urls += locs
+    return "ok", urls
+
+
+def strip_req_suffix(title: str | None) -> tuple[str | None, str | None]:
+    """'ASSISTANT FOOTBALL COACH NS9795' -> ('ASSISTANT FOOTBALL COACH', 'NS9795')."""
+    if not title:
+        return title, None
+    m = re.search(r"\s*[-(]?\s*\b([A-Z]{1,4}-?\d{4,}|\d{5,})\)?\s*$", title)
+    if m and m.start() > 5:
+        return title[: m.start()].strip(" -"), m.group(1)
+    return title, None
+
+
+def collect_sitemap_postings(school: dict, host_schools: list[dict]) -> tuple[str, list[dict]]:
+    """Football postings for a school from its job host's sitemap. On a host shared by several schools
+    (a system job site), a URL goes to the school whose city is in its slug or posting location."""
+    host = _host(school.get("listing_url") or "")
+    if not sitemap_host_ok(host):
+        return "not-a-job-host", []
+    status, urls = sitemap_urls(host)
+    if status != "ok":
+        return status, []
+    shared = len(host_schools) > 1
+    out = []
+    for u in dict.fromkeys(urls):
+        if not slug_is_football(u):
+            continue
+        r = fetch(u)
+        if not r.ok:
+            continue
+        facts = detail_facts(r.text)
+        title, pid = strip_req_suffix(facts.pop("title", None))
+        if not title:
+            continue
+        city = (school.get("city") or "").lower()
+        if shared and not (slug_matches_city(u, city) or (city and city in (facts.get("location") or "").lower())):
+            continue
+        out.append(posting(title=title, posting_id=pid, source_url=r.url, **{k: v for k, v in facts.items() if k in (
+            "location", "employment_type", "salary_min", "salary_max", "salary_unit", "posted_at", "closes_at")}))
+    return "ok", out
+
+
 CONNECTORS = {
     "workday": (collect_workday, enrich_workday),
     "pageup": (collect_pageup, enrich_html),
@@ -1118,6 +1355,8 @@ CONNECTORS = {
     "taleo": (collect_taleo, enrich_html),
     "rss": (collect_rss, enrich_html),
     "html_links": (collect_html_links, enrich_html),
+    "bamboohr": (collect_bamboohr, enrich_bamboohr),
+    "taleo_business": (collect_tbe, enrich_html),
 }
 
 # ---------------------------------------------------------------------------
@@ -1170,6 +1409,10 @@ def connector_for(platform: str, row: dict) -> str | None:
         return platform if url else None
     if platform == "avature":
         return "rss" if row.get("rss_url") else None
+    if platform == "taleo_business" and tbe_feed_url(row.get("listing_url") or ""):
+        return "taleo_business"
+    if platform == "bamboohr":
+        return "bamboohr" if ".bamboohr.com" in url else None
     # PeopleSoft fluid candidate gateways, Cornerstone, iCIMS (Jibe), Paycom, ADP and UKG are JavaScript apps
     # with no public feed, so only plain list pages get the generic connector.
     if platform in HTML_LIST_PLATFORMS:
@@ -1189,6 +1432,10 @@ NO_CONNECTOR_REASON = {
     "interviewexchange": "Interview Exchange: robots/403 block or JavaScript listing",
     "avature": "Avature site without a confirmed feed URL",
     "unknown": "no job platform identified (blocked site or no employment link)",
+    "phenom": "Phenom career site is rendered by JavaScript (its sitemap is read instead)",
+    "kenexa_brassring": "BrassRing career site is a JavaScript app",
+    "oracle_selectminds": "SelectMinds list has no keyword feed and its sitemap lists no postings",
+    "ellucian": "Ellucian applicant site is a JavaScript app",
 }
 
 
@@ -1226,9 +1473,29 @@ def load_plan() -> list[dict]:
 # run
 
 
+KEEP_UPPER = {"QB", "QBS", "RB", "WR", "TE", "OL", "DL", "LB", "DB", "ST", "GA", "QC", "S&C", "II", "III", "IV", "NCAA", "FBS", "FCS", "A&M"}
+SMALL_WORDS = {"of", "and", "for", "the", "in", "at", "to", "a", "an", "or", "with"}
+
+
+def tidy_title(t: str | None) -> str | None:
+    """A title posted in capitals ('ASSISTANT FOOTBALL COACH') in title case; mixed case is left alone."""
+    if not t or not t.isupper():
+        return t
+    words = t.split()
+    out = []
+    for i, w in enumerate(words):
+        if w in KEEP_UPPER:
+            out.append(w)
+        elif i and w.lower() in SMALL_WORDS:
+            out.append(w.lower())
+        else:
+            out.append("-".join(x[:1].upper() + x[1:].lower() for x in w.split("-")))
+    return " ".join(out)
+
+
 def finalize(p: dict, school: dict, group: str, fetched_at: str) -> dict:
     return {
-        "org_id": school["id"], "title": p.get("title"), "role_group": group, "unit": p.get("unit"),
+        "org_id": school["id"], "title": tidy_title(p.get("title")), "role_group": group, "unit": p.get("unit"),
         "employment_type": p.get("employment_type"), "location": p.get("location"),
         "salary_min": p.get("salary_min"), "salary_max": p.get("salary_max"), "salary_unit": p.get("salary_unit"),
         "posted_at": p.get("posted_at"), "closes_at": p.get("closes_at"), "posting_id": p.get("posting_id"),
@@ -1236,28 +1503,61 @@ def finalize(p: dict, school: dict, group: str, fetched_at: str) -> dict:
     }
 
 
+HOST_SCHOOLS: dict[str, list[dict]] = {}  # listing host -> plan rows on it (set by main)
+
+
+def norm_url(u: str | None) -> str:
+    if not u:
+        return ""
+    x = urlparse(u)
+    return f"{x.netloc.lower()}{x.path.rstrip('/').lower()}"
+
+
+def is_expired(p: dict, today: dt.date | None = None) -> bool:
+    """A posting whose stated closing date has passed. Postings without one stay (open until filled)."""
+    c = p.get("closes_at")
+    return bool(c) and c < (today or TODAY).isoformat()
+
+
 def run_school(school: dict) -> tuple[dict, list[dict]]:
-    cov = {k: school[k] for k in ("id", "platform", "platform_label", "listing_url", "robots_ok", "terms_ok")}
+    cov = {k: school.get(k) for k in ("id", "platform", "platform_label", "listing_url", "robots_ok", "terms_ok")}
     if school["robots_ok"] is False:
         return cov | {"status": "skipped", "reason": "robots.txt disallows the listing (discovery)"}, []
     if school["platform"] in VENDOR_TERMS_FORBID:
         return cov | {"status": "skipped", "reason": VENDOR_TERMS_FORBID[school["platform"]]}, []
     if school["terms_ok"] is False:
         return cov | {"status": "skipped", "reason": "terms of use forbid automated access (discovery)"}, []
-    conn = connector_for(school["platform"], school)
-    if not conn or not school.get("listing_url"):
-        reason = NO_CONNECTOR_REASON.get(school["platform"], f"no connector for platform '{school['platform']}'")
-        return cov | {"status": "no-connector", "reason": reason}, []
-    cov["connector"] = conn
-    collect, enrich = CONNECTORS[conn]
-    try:
-        res = collect(school)
-    except (ValueError, KeyError, TypeError) as e:  # unexpected payload shape
-        return cov | {"status": "error", "reason": f"parse error: {type(e).__name__}: {e}"}, []
-    if res.status != "ok":
-        return cov | {"status": "not-read", "reason": res.status + (f" ({res.note})" if res.note else "")}, []
+    conn = connector_for(school["platform"], school) if school.get("listing_url") else None
+    postings, listed, notes = [], 0, []
+    listing_html = listing_base = None
+    fail_status, fail_reason = None, None
+    if conn:
+        cov["connector"] = conn
+        collect, _ = CONNECTORS[conn]
+        try:
+            res = collect(school)
+        except (ValueError, KeyError, TypeError) as e:  # unexpected payload shape
+            res = ConnectorResult(f"parse error: {type(e).__name__}: {e}")
+        if res.status == "ok":
+            postings, listed = res.postings, res.listed
+            notes.append(res.note)
+            listing_html, listing_base = res.listing_html, res.listing_base
+        else:
+            fail_status = "error" if res.status.startswith("parse error") else "not-read"
+            fail_reason = res.status + (f" ({res.note})" if res.note else "")
+    else:
+        fail_status = "no-connector"
+        fail_reason = NO_CONNECTOR_REASON.get(school["platform"], f"no connector for platform '{school['platform']}'")
+    sm_status, sm_posts = "not-a-job-host", []
+    host = _host(school.get("listing_url") or "")
+    if host and sitemap_host_ok(host):
+        sm_status, sm_posts = collect_sitemap_postings(school, HOST_SCHOOLS.get(host, [school]))
+        cov["sitemap"] = sm_status
+        if sm_status == "ok":
+            notes.append(f"sitemap: {len(sm_posts)} football-looking posting URL(s)")
+    if fail_status and sm_status != "ok":
+        return cov | {"status": fail_status, "reason": fail_reason}, []
     # terms of use linked from the listing page (API connectors fetch the page the user would visit)
-    listing_html, listing_base = res.listing_html, res.listing_base
     if listing_html is None:
         lr = fetch(school["listing_url"])
         listing_html, listing_base = (lr.text, lr.url) if lr.ok else ("", school["listing_url"])
@@ -1266,20 +1566,29 @@ def run_school(school: dict) -> tuple[dict, list[dict]]:
     if verdict == "forbids":
         return cov | {"status": "skipped", "reason": f"terms of use forbid automated access: {evidence}"}, []
     fetched_at = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
-    out = []
-    seen = set()
-    for p in res.postings:
+    out, seen, expired = [], set(), 0
+    enrich = CONNECTORS[conn][1] if conn else (lambda p, s: p)
+    for p, from_sitemap in [(x, False) for x in postings] + [(x, True) for x in sm_posts]:
         g = role_group(p.get("title") or "", p.get("unit"))
         if not g:
             continue
-        p = enrich(dict(p), school)
-        g = role_group(p.get("title") or "", p.get("unit")) or g
-        key = p.get("posting_id") or p.get("source_url")
-        if key in seen:
+        if not from_sitemap:
+            p = enrich(dict(p), school)
+            g = role_group(p.get("title") or "", p.get("unit")) or g
+        keys = {k for k in (p.get("posting_id") and f"id:{p['posting_id']}", norm_url(p.get("source_url"))) if k}
+        if keys & seen:
             continue
-        seen.add(key)
+        seen |= keys
+        if is_expired(p):
+            expired += 1
+            continue
         out.append(finalize(p, school, g, fetched_at))
-    return cov | {"status": "covered", "listed": res.listed, "football_postings": len(out), "note": res.note}, out
+    extra = {"listed": listed, "football_postings": len(out), "note": "; ".join(n for n in notes if n)}
+    if expired:
+        extra["expired_dropped"] = expired
+    if fail_status:
+        extra["connector_status"] = f"{fail_status}: {fail_reason}"
+    return cov | {"status": "covered"} | extra, out
 
 
 def attach_orgs(jobs: list[dict], registry: list[dict] | None = None, orgs=None) -> list[dict]:
@@ -1313,11 +1622,27 @@ def main(argv: list[str]) -> None:
     if "--only" in argv:
         only = set(argv[argv.index("--only") + 1].split(","))
     load_blocked()
-    plan = load_plan()
+    registry = json.loads((ROOT / "work" / "registry.json").read_text())
+    reg = {r["id"]: r for r in registry}
+    plan = []
+    excluded = []
+    for s in load_plan():
+        s["city"] = reg.get(s["id"], {}).get("city")
+        if s["id"] in SERVICE_ACADEMIES:
+            excluded.append({k: s.get(k) for k in ("id", "platform", "platform_label", "listing_url")} | {
+                "status": "excluded", "reason": "federal service academy (USAJOBS is out of scope)"})
+        else:
+            plan.append(s)
+    HOST_SCHOOLS.clear()
+    for s in plan:
+        h = _host(s.get("listing_url") or "")
+        if h:
+            HOST_SCHOOLS.setdefault(h, []).append(s)
     if only:
         plan = [s for s in plan if s["id"] in only]
-    registry_ids = {r["id"] for r in json.loads((ROOT / "work" / "registry.json").read_text())}
-    coverage, jobs = [], []
+        excluded = []
+    registry_ids = set(reg)
+    coverage, jobs = list(excluded), []
     with cf.ThreadPoolExecutor(max_workers=12) as ex:
         futs = {ex.submit(run_school, s): s for s in plan}
         for i, fut in enumerate(cf.as_completed(futs), 1):
@@ -1333,14 +1658,67 @@ def main(argv: list[str]) -> None:
                   f"{('jobs=' + str(len(js))) if js else ''}", flush=True)
     save_blocked()
     coverage.sort(key=lambda c: c["id"])
-    jobs = attach_orgs(jobs)
+    if not only and OUT.exists():
+        kept = carry_forward(json.loads(OUT.read_text()), coverage)
+        if kept:
+            print(f"carried forward {len(kept)} posting(s) from schools that could not be read today")
+        jobs += kept
+    jobs = attach_orgs(jobs, registry)
     jobs.sort(key=lambda j: (j["program_id"], j["title"] or ""))
     COVERAGE.write_text(json.dumps(coverage, indent=1))
     if not only:
         OUT.write_text(json.dumps(jobs, indent=1))
+        STATUS_OUT.write_text(json.dumps(school_status(coverage, jobs, reg), indent=1) + "\n")
     else:
         (JOBS_WORK / "jobs_only.json").write_text(json.dumps(jobs, indent=1))
     summarize(coverage, jobs)
+
+
+# Temporary failures: a posting read on an earlier day from one of these schools is kept while its
+# stated closing date is still ahead. Nothing is retried or worked around; the earlier read stands.
+TEMPORARY_FAILURE_RX = re.compile(r"blocked-challenge|blocked-4\d\d|host-backoff|robots-unreachable|error|^\d{3}\b")
+
+
+def carry_forward(previous: list[dict], coverage: list[dict], today: dt.date | None = None) -> list[dict]:
+    """Earlier postings of schools that were not read this run (bot challenge, outage), kept only when
+    they state a closing date that has not passed. Open-until-filled postings are not carried: we
+    cannot tell they are still open."""
+    today = today or TODAY
+    by_id = {c["id"]: c for c in coverage}
+    out = []
+    for j in previous:
+        c = by_id.get(j.get("program_id") or j.get("org_id"))
+        if not c or c["status"] == "covered" or not TEMPORARY_FAILURE_RX.search(c.get("reason") or ""):
+            continue
+        if not j.get("closes_at") or j["closes_at"] < today.isoformat():
+            continue
+        keep = {k: v for k, v in j.items() if k not in ("org_id", "org_name", "org_short_name", "org_state", "org_level")}
+        keep["org_id"] = keep.get("program_id")
+        out.append(keep)
+    return out
+
+
+def school_status(coverage: list[dict], jobs: list[dict], reg: dict) -> list[dict]:
+    """The per-school status file: which job system each public school uses, what was read, what
+    was found and anything that stopped us (robots.txt, terms, bot challenges, JavaScript-only sites)."""
+    n = {}
+    for j in jobs:
+        n[j["program_id"]] = n.get(j["program_id"], 0) + 1
+    out = []
+    for c in coverage:
+        r = reg.get(c["id"], {})
+        row = {
+            "id": c["id"], "school": r.get("name"), "level": r.get("division"), "state": r.get("state"),
+            "system": c.get("platform"), "listing_url": c.get("listing_url"), "status": c["status"],
+            "football_postings": n.get(c["id"], 0), "checked_on": TODAY.isoformat(),
+        }
+        if c.get("reason"):
+            row["reason"] = re.sub(r"\s+", " ", c["reason"])[:300]
+        for k in ("connector", "listed", "sitemap", "terms_scan", "note", "connector_status", "expired_dropped"):
+            if c.get(k) not in (None, ""):
+                row[k] = c[k]
+        out.append(row)
+    return out
 
 
 def summarize(coverage: list[dict], jobs: list[dict]) -> None:

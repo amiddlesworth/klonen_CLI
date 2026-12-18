@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { cleanLocation, employmentType, pay, toAggregatedJobs, unitFromTitle, type AggregatedPosting } from "./aggregated-jobs";
 
@@ -91,6 +92,22 @@ describe("aggregated jobs", () => {
     expect(cleanLocation("Memphis, TN, United States")).toBe("Memphis, TN");
     expect(cleanLocation("Raymond, MS")).toBe("Raymond, MS");
     expect(cleanLocation(null)).toBeNull();
+  });
+
+  it("maps every real posting in data/jobs_public.json: facts and an official link only", () => {
+    const postings = JSON.parse(readFileSync(new URL("../../data/jobs_public.json", import.meta.url), "utf8")) as (AggregatedPosting & Record<string, unknown>)[];
+    expect(postings.length).toBeGreaterThan(0);
+    const allowed = new Set(Object.keys(base));
+    for (const p of postings) {
+      expect(Object.keys(p).filter((k) => !allowed.has(k))).toEqual([]); // no description or other copied text
+      expect(p.source_url).toMatch(/^https?:\/\//);
+      expect(p.program_id).toBeTruthy();
+    }
+    const known = postings.map((p) => ({ id: (p.org_id ?? p.program_id) as string, slug: String(p.program_id), name: p.org_name ?? "", shortName: p.org_short_name ?? "", kind: "college" as const }));
+    const { jobs, skipped } = toAggregatedJobs(postings, known);
+    expect(skipped).toEqual([]);
+    expect(jobs).toHaveLength(postings.length);
+    for (const j of jobs) expect(j.source === "aggregated" && j.isDemo === false && j.description === "").toBe(true);
   });
 
   it("sets the football unit only from the title", () => {

@@ -289,6 +289,158 @@ def test_attach_orgs_maps_program_ids():
     assert J.attach_orgs(rows, reg, FakeOrgs()) == rows  # idempotent
 
 
+def test_robots_keeps_sitemaps():
+    r = J.Robots("Sitemap: https://jobs.x.edu/sitemap.xml\nUser-agent: *\nDisallow: /api/\nSitemap: https://jobs.x.edu/s2.xml\n")
+    assert r.sitemaps == ["https://jobs.x.edu/sitemap.xml", "https://jobs.x.edu/s2.xml"]
+    assert not r.allows("https://jobs.x.edu/api/jobs") and r.allows("https://jobs.x.edu/jobs/a")
+
+
+def test_sitemap_helpers():
+    idx = '<?xml version="1.0"?><sitemapindex><sitemap><loc>https://jobs.x.edu/sitemaps/jobs_1.xml</loc></sitemap></sitemapindex>'
+    assert J.sitemap_locs(idx) == (["https://jobs.x.edu/sitemaps/jobs_1.xml"], [])
+    us = "<urlset><url><loc> https://jobs.x.edu/jobs/a-b?x=1&amp;y=2 </loc></url></urlset>"
+    assert J.sitemap_locs(us) == ([], ["https://jobs.x.edu/jobs/a-b?x=1&y=2"])
+    assert J.sitemap_host_ok("jobs.okstate.edu") and J.sitemap_host_ok("careers.uidaho.edu")
+    assert J.sitemap_host_ok("www.employment.mtu.edu") and J.sitemap_host_ok("explore.jobs.ufl.edu")
+    assert not J.sitemap_host_ok("www.jobs.virginia.gov") and not J.sitemap_host_ok("msutexas.edu")
+    assert not J.sitemap_host_ok("hindscc.wd1.myworkdayjobs.com")
+    assert J.slug_is_football("https://jobs.okstate.edu/jobs/assistant-football-coach-ns9795-miami-oklahoma-united-states")
+    assert J.slug_is_football("https://x.edu/jobs/linebackers-coach-moscow-idaho")
+    assert not J.slug_is_football("https://x.edu/jobs/assistant-women-s-volleyball-coach-moscow-idaho")
+    assert not J.slug_is_football("https://x.edu/jobs/head-coach-archery-warner-oklahoma")
+    u = "https://jobs.okstate.edu/jobs/assistant-football-coach-ns9795-miami-oklahoma-united-states"
+    assert J.slug_matches_city(u, "Miami") and not J.slug_matches_city(u, "Stillwater") and not J.slug_matches_city(u, None)
+    assert J.strip_req_suffix("ASSISTANT FOOTBALL COACH NS9795") == ("ASSISTANT FOOTBALL COACH", "NS9795")
+    assert J.strip_req_suffix("Head Football Coach") == ("Head Football Coach", None)
+    assert J.strip_req_suffix("Head Coach 2027") == ("Head Coach 2027", None)
+
+
+def test_sitemap_postings_attribute_shared_hosts_by_city():
+    pages = {
+        "https://jobs.sys.edu/robots.txt": "User-agent: *\nDisallow: /api/\nSitemap: https://jobs.sys.edu/sitemap.xml\n",
+        "https://jobs.sys.edu/sitemap.xml": "<urlset>" + "".join(f"<url><loc>https://jobs.sys.edu/jobs/{s}</loc></url>" for s in (
+            "assistant-football-coach-ns9795-miami-oklahoma-united-states", "head-football-coach-langston-oklahoma-united-states",
+            "accountant-stillwater-oklahoma-united-states")) + "</urlset>",
+        "https://jobs.sys.edu/jobs/assistant-football-coach-ns9795-miami-oklahoma-united-states":
+            '<script type="application/ld+json">{"@type":"JobPosting","title":"ASSISTANT FOOTBALL COACH NS9795",'
+            '"datePosted":"2026-11-11T23:47:34Z","validThrough":"2027-03-17T22:28:24Z","employmentType":"FULL_TIME",'
+            '"jobLocation":[{"@type":"Place","address":{"addressLocality":"Miami","addressRegion":"Oklahoma"}}]}</script>',
+        "https://jobs.sys.edu/jobs/head-football-coach-langston-oklahoma-united-states":
+            '<script type="application/ld+json">{"@type":"JobPosting","title":"Head Football Coach"}</script>',
+    }
+    fetched = []
+
+    def fake_fetch(url, **kw):
+        fetched.append(url)
+        return J.Resp(200, url, pages[url]) if url in pages else J.Resp(404, url)
+    real = J.fetch
+    J.fetch = fake_fetch
+    try:
+        neo = {"id": "juco-neo", "listing_url": "https://jobs.sys.edu/neo-home", "city": "Miami"}
+        osu = {"id": "ncaa-osu", "listing_url": "https://jobs.sys.edu/jobs/search", "city": "Stillwater"}
+        status, rows = J.collect_sitemap_postings(neo, [neo, osu])
+        assert status == "ok" and len(rows) == 1
+        r = rows[0]
+        assert r["title"] == "ASSISTANT FOOTBALL COACH" and r["posting_id"] == "NS9795"
+        assert r["location"] == "Miami, Oklahoma" and r["posted_at"] == "2026-11-11" and r["closes_at"] is None
+        assert not any("accountant" in u for u in fetched)  # only football-looking slugs are fetched
+        assert J.collect_sitemap_postings(osu, [neo, osu]) == ("ok", [])
+        single = {"id": "x", "listing_url": "https://jobs.sys.edu/", "city": "Elsewhere"}
+        assert len(J.collect_sitemap_postings(single, [single])[1]) == 2  # one school on the host: no city test
+        assert J.collect_sitemap_postings({"id": "y", "listing_url": "https://www.sys.edu/hr"}, []) == ("not-a-job-host", [])
+    finally:
+        J.fetch = real
+
+
+def test_bamboohr_parser():
+    data = {"result": [{"id": "37", "jobOpeningName": "Assistant Football Coach", "departmentLabel": "Athletics",
+                        "employmentStatusLabel": "Full-Time", "location": {"city": "Ada", "state": "Oklahoma"}}]}
+    rows = J.parse_bamboohr_list(data, "https://ecokedu.bamboohr.com")
+    assert rows[0]["title"] == "Assistant Football Coach" and rows[0]["location"] == "Ada, Oklahoma"
+    assert rows[0]["source_url"] == "https://ecokedu.bamboohr.com/careers/37" and rows[0]["posting_id"] == "37"
+    assert J.bamboohr_base("https://ecokedu.bamboohr.com/careers") == "https://ecokedu.bamboohr.com"
+    assert J.bamboohr_base("https://example.edu/careers") is None
+    assert J.connector_for("bamboohr", {"listing_url": "https://ecokedu.bamboohr.com/careers"}) == "bamboohr"
+
+
+def test_taleo_business_feed_url():
+    u = "https://phe.tbe.taleo.net/phe02/ats/careers/v2/jobSearch?act=redirectCwsV2&cws=40&org=ARKASTAT2"
+    assert J.tbe_feed_url(u) == "https://phe.tbe.taleo.net/phe02/ats/servlet/Rss?org=ARKASTAT2&cws=40"
+    assert J.tbe_feed_url("https://uab.taleo.net/careersection/ext/jobsearch.ftl") is None
+    assert J.connector_for("taleo_business", {"listing_url": u}) == "taleo_business"
+
+
+def test_tidy_title():
+    assert J.tidy_title("ASSISTANT FOOTBALL COACH") == "Assistant Football Coach"
+    assert J.tidy_title("DIRECTOR OF FOOTBALL OPERATIONS") == "Director of Football Operations"
+    assert J.tidy_title("ASSISTANT COACH - QB") == "Assistant Coach - QB"
+    assert J.tidy_title("Assistant Football Coach - Offensive Line") == "Assistant Football Coach - Offensive Line"
+    assert J.tidy_title(None) is None
+
+
+def test_football_intern_is_operations():
+    assert J.role_group("Football Intern") == "football_operations"
+    assert J.role_group("Student Campus Safety Intern") is None
+    assert J.role_group("Hourly Pooled - Football Video Student Assistant") is None
+
+
+def test_expired_postings_and_carry_forward():
+    today = dt.date(2026, 12, 18)
+    assert J.is_expired({"closes_at": "2026-12-17"}, today)
+    assert not J.is_expired({"closes_at": "2026-12-18"}, today) and not J.is_expired({"closes_at": None}, today)
+    prev = [
+        {"org_id": "ncaa-1", "program_id": "ncaa-1", "title": "A", "closes_at": "2026-12-25", "org_name": "One"},
+        {"org_id": "ncaa-1", "program_id": "ncaa-1", "title": "B", "closes_at": None},
+        {"org_id": "ncaa-1", "program_id": "ncaa-1", "title": "C", "closes_at": "2026-12-01"},
+        {"org_id": "ncaa-2", "program_id": "ncaa-2", "title": "D", "closes_at": "2026-12-25"},
+        {"org_id": "ncaa-3", "program_id": "ncaa-3", "title": "E", "closes_at": "2026-12-25"},
+    ]
+    cov = [{"id": "ncaa-1", "status": "not-read", "reason": "blocked-challenge"},
+           {"id": "ncaa-2", "status": "covered"},
+           {"id": "ncaa-3", "status": "skipped", "reason": "robots.txt disallows the listing (discovery)"}]
+    kept = J.carry_forward(prev, cov, today)
+    assert [k["title"] for k in kept] == ["A"]  # open-until-filled, expired, re-read and now-disallowed schools are not carried
+    assert kept[0]["org_id"] == "ncaa-1" and "org_name" not in kept[0]
+
+
+def test_school_status_rows():
+    cov = [{"id": "ncaa-1", "platform": "pageup", "listing_url": "https://jobs.x.edu", "status": "covered", "listed": 30,
+            "sitemap": "ok", "note": "1 listing page(s)"},
+           {"id": "ncaa-2", "platform": "workday", "listing_url": "https://x.wd1.myworkdayjobs.com/X", "status": "not-read",
+            "reason": "blocked-challenge"}]
+    reg = {"ncaa-1": {"name": "One U", "division": "NCAA D-II", "state": "TX"}}
+    rows = J.school_status(cov, [{"program_id": "ncaa-1"}, {"program_id": "ncaa-1"}], reg)
+    assert rows[0]["school"] == "One U" and rows[0]["football_postings"] == 2 and rows[0]["system"] == "pageup"
+    assert rows[0]["sitemap"] == "ok" and "reason" not in rows[0]
+    assert rows[1]["reason"] == "blocked-challenge" and rows[1]["football_postings"] == 0 and rows[1]["school"] is None
+
+
+def test_detail_facts_title_and_location():
+    html = ('<script type="application/ld+json">{"@type":"JobPosting","title":"Assistant Football Coach",'
+            '"jobLocation":{"address":{"addressLocality":"Moscow","addressRegion":"Idaho"}}}</script>')
+    d = J.detail_facts(html)
+    assert d["title"] == "Assistant Football Coach" and d["location"] == "Moscow, Idaho"
+
+
+def test_blocked_hosts_refuse_responses_cached_after_the_block():
+    import os
+    import tempfile
+    with tempfile.TemporaryDirectory() as d:
+        before, after = Path(d) / "a.json", Path(d) / "b.json"
+        before.write_text("{}")
+        after.write_text("{}")
+        os.utime(before, (1000, 1000))
+        os.utime(after, (3000, 3000))
+        J._host_blocked_at["blocked.example.edu"] = 2000.0
+        try:
+            assert J.cached_before_block("blocked.example.edu", before)
+            assert not J.cached_before_block("blocked.example.edu", after)
+            assert not J.cached_before_block("other.example.edu", before)  # no recorded time: not reusable
+            assert not J.cached_before_block("blocked.example.edu", Path(d) / "missing.json")
+        finally:
+            del J._host_blocked_at["blocked.example.edu"]
+
+
 def main() -> int:
     tests = [(k, v) for k, v in globals().items() if k.startswith("test_") and callable(v)]
     failed = 0
