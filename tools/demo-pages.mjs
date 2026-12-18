@@ -29,6 +29,8 @@ const core = [
   { path: '/network', as: 'coach' }, { path: '/in/justin-leatherman/tree', as: 'coach' },
   { path: '/messaging', as: 'coach' }, { path: '/notifications', as: 'coach' }, { path: '/settings/availability', as: 'coach' },
   { path: '/in/justin-leatherman/edit', as: 'coach' }, { path: '/in/mike-elko/tree' }, { path: '/in/andrew-kirkland/tree' },
+  // Hiring-manager intro paths that resolve for the demo coach (two-step routes to George Fox's head coach).
+  { path: '/programs/george-fox', as: 'coach', file: 'coach--programs--george-fox.html' },
   { path: '/employers/pipeline', as: 'employer' },
 ];
 // Pages whose /in/ and /programs/ links we follow (one level).
