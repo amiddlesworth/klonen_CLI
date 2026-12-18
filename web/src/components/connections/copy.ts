@@ -50,11 +50,31 @@ export function hopYearsWords(hop: HopView): string {
   return hop.years.label;
 }
 
-/** A hop in one sentence for screen readers: "Ian Falconer and you, Pacific (OR), 2024–2026, 3 seasons, Ian was head coach". */
+/** Where and when two people overlapped: "Pacific (OR), 2024–2026, 3 seasons". */
+export function whereWhen(hop: HopView): string {
+  return `${hop.org.name}, ${hopYearsWords(hop)}`;
+}
+
+/** A hop in one sentence for screen readers: "Ian Falconer and you: Pacific (OR), 2024–2026, 3 seasons, Ian was head coach". */
 export function hopSentence(hop: HopView, a: PersonView, b: PersonView, viewerId: string | null): string {
   const pair = `${a.id === viewerId ? "You" : a.name} and ${b.id === viewerId ? "you" : b.name}`;
   const more = hop.moreRuns > 0 ? `, and ${hop.moreRuns} more ${hop.moreRuns === 1 ? "overlap" : "overlaps"}` : "";
-  return `${pair}: ${hop.org.name}, ${hopYearsWords(hop)}, ${hopRelation(hop, a, b, viewerId)}${more}`;
+  return `${pair}: ${whereWhen(hop)}, ${hopRelation(hop, a, b, viewerId)}${more}`;
+}
+
+/** How long a route is, in words: "Direct", "2 steps", "4 steps". */
+export function stepsWords(route: RouteView): string {
+  const n = route.hops.length;
+  return n <= 1 ? "Direct" : `${n} steps`;
+}
+
+/**
+ * A route's heading in an introduction list: "Direct, no introduction needed", "2 steps, through Ian
+ * Falconer", "3 steps, through Ian Falconer and Kit Taura".
+ */
+export function pathHeading(route: RouteView): string {
+  const through = throughWords(route);
+  return through ? `${stepsWords(route)}, ${through}` : "Direct, no introduction needed";
 }
 
 /** "through Ian Falconer and Kit Taura" (the people between), or "" for a direct link. */

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ChevronRight } from "lucide-react";
-import { WayInCard } from "@/components/connections/WayInCard";
+import { HiringPathsCard } from "@/components/connections/HiringPathsCard";
 import { CurrentProgramCard } from "@/components/data/CurrentProgramCard";
 import { TwoColumnLayout } from "@/components/shell/Layouts";
 import { Icon } from "@/components/ui/Icon";
@@ -14,7 +14,7 @@ import { LISTING_LABEL, listingKind } from "@/components/jobs/labels";
 import { isJobOwner, viewerContext } from "@/components/jobs/viewer";
 import { BRAND } from "@/lib/brand";
 import { getJobDetail, getListingPipelineId, getNetworkProof, getProgramCounts, getProgramNetwork, getSimilarJobs } from "@/lib/queries/jobsx";
-import { getHiringTeam } from "@/lib/queries/hiring";
+import { getHiringPaths, getHiringTeam } from "@/lib/queries/hiring";
 import { getSession } from "@/lib/session";
 
 type PageProps = { params: Promise<{ id: string }> };
@@ -51,13 +51,18 @@ export default async function JobPage({ params }: PageProps) {
   const { viewerPersonId, viewerOrgId } = viewerContext(session);
   const ownProgram = !!viewerPersonId && viewerOrgId === job.org.id;
   const owner = isJobOwner(session, job);
-  const [network, counts, similar, proof, pipelineListId, team] = await Promise.all([
+  // A coach on another staff gets the introduction paths; the program's own staff, athletic directors and
+  // the owner see who hires (the compact card); visitors see who hires and the coach demo invitation.
+  const coachViewer = session?.user.kind === "coach" && session.person && !ownProgram ? session.person : null;
+  const paths = !session || coachViewer;
+  const [network, counts, similar, proof, pipelineListId, team, hiringPaths] = await Promise.all([
     getProgramNetwork(job.org.id, { viewerPersonId }),
     getProgramCounts(job.org.id),
     getSimilarJobs(job, 3),
     viewerPersonId ? getNetworkProof(viewerPersonId, job.org.id) : Promise.resolve(null),
     owner && session ? getListingPipelineId(session.user.id, job) : Promise.resolve(null),
-    getHiringTeam(job.org.id, job.roleGroup, viewerPersonId),
+    paths ? Promise.resolve(null) : getHiringTeam(job.org.id, job.roleGroup, viewerPersonId),
+    paths ? getHiringPaths(job.org.id, job.roleGroup, coachViewer?.id ?? null) : Promise.resolve(null),
   ]);
   return (
     <TwoColumnLayout
@@ -82,7 +87,6 @@ export default async function JobPage({ params }: PageProps) {
       }
       rail={
         <>
-          <WayInCard org={job.org} session={session} context="job" />
           <CurrentProgramCard org={job.org} counts={counts} title="Program" />
           <SimilarJobs jobs={similar} roleGroup={job.roleGroup} />
         </>
@@ -96,7 +100,18 @@ export default async function JobPage({ params }: PageProps) {
         owner={owner}
         employer={session?.user.kind === "employer"}
         pipelineListId={pipelineListId}
-        hiring={{ team, viewerId: viewerPersonId }}
+        hiring={team ? { team, viewerId: viewerPersonId } : null}
+        hiringCard={
+          hiringPaths ? (
+            <HiringPathsCard
+              data={hiringPaths}
+              org={job.org}
+              viewer={coachViewer ? { id: coachViewer.id, slug: coachViewer.slug } : null}
+              context="job"
+              roleGroup={job.roleGroup}
+            />
+          ) : undefined
+        }
       />
     </TwoColumnLayout>
   );

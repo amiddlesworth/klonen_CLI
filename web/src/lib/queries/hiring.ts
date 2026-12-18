@@ -3,9 +3,11 @@ import { cache } from "react";
 import { and, eq, inArray, or } from "drizzle-orm";
 import { db } from "@/db";
 import { adminEdges, organizations, people, programAdmins } from "@/db/schema";
-import type { Degree, PersonView, RouteView } from "@/components/connections/types";
-import { adSourceKind, hiringRoles, type AdminSource, type HiringRole, type HiringStaff } from "@/lib/hiring";
-import { fetchPersonViews, getReach, routeViews } from "./connections";
+import type { Path } from "@/components/connections/graph";
+import { introPaths, nearestRoute, pathOrder } from "@/components/connections/intro";
+import type { Degree, PersonView, RouteView, WayIn } from "@/components/connections/types";
+import { HIRING_ROLE_LABEL, adSourceKind, hiringRoles, type AdminSource, type HiringRole, type HiringStaff } from "@/lib/hiring";
+import { fetchPersonViews, getFarReach, getReach, getWayIn, routeViews } from "./connections";
 
 /*
  * Who hires for an opening (lib/hiring.ts has the rule): the athletic director for a head coach job, the
@@ -186,4 +188,160 @@ export async function getAdminLinks(personId: string, limit = 12): Promise<{ row
       a.other.name.localeCompare(b.other.name),
   );
   return { rows: out.slice(0, limit), total: out.length };
+}
+
+// ---------------------------------------------------------------------------------------------------
+// Your way to the hiring manager (job and program pages)
+
+/** One person who hires (or is involved), with the viewer's introduction paths to them. */
+export type IntroTarget = {
+  person: PersonView;
+  role: HiringRole;
+  title: string | null;
+  /** The viewer's degree to them (1–3), or null beyond three steps. */
+  degree: Degree | null;
+  /** Up to three routes of at most three steps, strongest first (components/connections/intro.ts). */
+  paths: RouteView[];
+  /** Beyond three steps: the shortest route there is (4–6 steps), so the card can say how far and through whom. */
+  nearest: RouteView | null;
+};
+
+/** Someone at the school the viewer has shared a staff (or athletics department) with: the best overlap. */
+export type KnownPerson = { person: PersonView; label: string | null; route: RouteView };
+
+export type HiringPaths = {
+  manager: IntroTarget | null;
+  also: IntroTarget[];
+  /** Other people at the school (staff and athletics administrators, not the people above) the viewer has a
+   *  direct link with: administrators and the head coach first, then the strongest link. */
+  known: KnownPerson[];
+  /** The viewer's other ways in at the school (lib/queries/connections.ts getWayIn): staff within three steps,
+   *  or people who coached there before, and the viewer's own ties. Only when the hiring manager is out of reach. */
+  wayIn: WayIn | null;
+  /** When no one at the school is within three steps: the nearest people there (4–6 steps), not the people above. */
+  nearest: { person: PersonView; label: string | null; route: RouteView }[];
+};
+
+/** People at a program: its current staff (not demo) and its athletics administrators, with a label for admins. */
+async function schoolPeople(orgId: string): Promise<{ id: string; label: string | null; roleGroup: string | null }[]> {
+  const [staff, admins] = await Promise.all([
+    db
+      .select({ id: people.id, roleGroup: people.roleGroup })
+      .from(people)
+      .where(and(eq(people.currentOrgId, orgId), eq(people.isDemo, false))),
+    db
+      .select({ id: programAdmins.personId, kind: programAdmins.kind })
+      .from(programAdmins)
+      .where(eq(programAdmins.orgId, orgId))
+      .catch(() => []),
+  ]);
+  const out = new Map<string, { id: string; label: string | null; roleGroup: string | null }>();
+  for (const s of staff) out.set(s.id, { id: s.id, label: s.roleGroup === "head_coach" ? HIRING_ROLE_LABEL.head_coach : null, roleGroup: s.roleGroup });
+  for (const a of admins) if (!out.has(a.id)) out.set(a.id, { id: a.id, label: HIRING_ROLE_LABEL[a.kind], roleGroup: "administration" });
+  return [...out.values()];
+}
+
+const KNOWN_RANK: Record<string, number> = { administration: 0, head_coach: 1, coordinator: 2, position_coach: 3, ga_analyst: 4, support: 5 };
+
+/**
+ * "Your way to the hiring manager" for one opening (roleGroup: the job's; null on a program page, where the
+ * head coach hires the staff and the athletic director is also involved): who hires, up to three introduction
+ * paths to the hiring manager and the best one to each other person involved, every step a real overlap with
+ * where and when; the people at the school the viewer already shares a staff with; and, when the hiring
+ * manager is beyond three steps, the shortest route there is plus the viewer's other ways in at the school.
+ * One reach (cached per viewer) and one person/route query for everything.
+ */
+export async function getHiringPaths(orgId: string, roleGroup: string | null, viewerId: string | null): Promise<HiringPaths> {
+  const staff = (await getHiringStaff([orgId])).get(orgId);
+  const plan = hiringRoles(roleGroup, staff);
+  const refs = [plan.manager, ...plan.also].filter((x): x is NonNullable<typeof x> => !!x);
+  if (!viewerId) {
+    const views = await fetchPersonViews(refs.map((r) => r.personId));
+    const target = (r: (typeof refs)[number] | null): IntroTarget | null => {
+      const v = r && views.get(r.personId);
+      if (!r || !v || v.isDemo) return null;
+      const { isDemo, ...person } = v;
+      void isDemo;
+      return { person, role: r.role, title: r.title ?? person.title, degree: null, paths: [], nearest: null };
+    };
+    return { manager: target(plan.manager), also: plan.also.map(target).filter((x): x is IntroTarget => !!x), known: [], wayIn: null, nearest: [] };
+  }
+
+  const [{ graph, reach }, school] = await Promise.all([getReach(viewerId), schoolPeople(orgId)]);
+  const isRef = (id: string) => refs.some((r) => r.personId === id);
+  const pathsTo = new Map<string, Path[]>();
+  refs.forEach((r, i) => {
+    if (r.personId === viewerId) return;
+    // Three routes to the hiring manager, the best one to each other person involved.
+    const found = introPaths(graph, reach, r.personId, { max: i === 0 && plan.manager ? 3 : 1 });
+    if (found.length) pathsTo.set(r.personId, found);
+  });
+  // People at the school the viewer is linked with directly: administrators and the head coach first.
+  const known = school
+    .filter((s) => s.id !== viewerId && reach.dist.get(s.id) === 1 && !isRef(s.id))
+    .map((s) => ({ ...s, path: introPaths(graph, reach, s.id, { max: 1 })[0] }))
+    .filter((s) => !!s.path)
+    .sort((a, b) => (KNOWN_RANK[a.roleGroup ?? ""] ?? 6) - (KNOWN_RANK[b.roleGroup ?? ""] ?? 6) || b.path.strength - a.path.strength || a.id.localeCompare(b.id));
+  const managerReached = !!plan.manager && pathsTo.has(plan.manager.personId);
+  const anyoneReached = school.some((s) => s.id !== viewerId && reach.dist.has(s.id));
+  // Beyond three steps: the shortest route there is (cached wide reach), for the people involved and, when no
+  // one at the school is within three steps, the nearest few others there.
+  const far = refs.some((r) => r.personId !== viewerId && !pathsTo.has(r.personId)) || !anyoneReached ? await getFarReach(viewerId) : null;
+  const nearestTo = new Map<string, Path>();
+  for (const r of refs) {
+    const near = far && !pathsTo.has(r.personId) ? nearestRoute(far, r.personId) : null;
+    if (near) nearestTo.set(r.personId, near);
+  }
+  const nearestOthers =
+    far && !anyoneReached
+      ? school
+          .filter((s) => s.id !== viewerId && !isRef(s.id))
+          .map((s) => ({ ...s, path: nearestRoute(far, s.id) }))
+          .filter((s): s is typeof s & { path: Path } => !!s.path)
+          .sort((a, b) => pathOrder(a.path, b.path) || (KNOWN_RANK[a.roleGroup ?? ""] ?? 6) - (KNOWN_RANK[b.roleGroup ?? ""] ?? 6))
+          .slice(0, 3)
+      : [];
+  const [views, wayIn] = await Promise.all([
+    routeViews([...[...pathsTo.values()].flat(), ...nearestTo.values(), ...known.map((k) => k.path), ...nearestOthers.map((n) => n.path)], refs.map((r) => r.personId)),
+    // Other ways in at the school only matter when the hiring manager is out of reach (same arguments as the
+    // program page's rail card, so the two share one request-cached result).
+    managerReached ? Promise.resolve(null) : getWayIn(viewerId, orgId),
+  ]);
+  const key = (nodes: string[]) => nodes.join(">");
+  const byKey = new Map(views.map((v) => [key(v.people.map((p) => p.id)), v]));
+  const routes = (ps: Path[] | undefined) => (ps ?? []).map((p) => byKey.get(key(p.nodes))).filter((r): r is RouteView => !!r);
+  const people = await fetchPersonViews(refs.map((r) => r.personId));
+  const target = (r: (typeof refs)[number] | null): IntroTarget | null => {
+    const v = r && people.get(r.personId);
+    if (!r || !v || v.isDemo) return null;
+    const { isDemo, ...person } = v;
+    void isDemo;
+    const paths = routes(pathsTo.get(r.personId));
+    const near = nearestTo.get(r.personId);
+    return {
+      person,
+      role: r.role,
+      title: r.title ?? person.title,
+      degree: (reach.dist.get(r.personId) as Degree | undefined) ?? null,
+      paths,
+      nearest: near ? (byKey.get(key(near.nodes)) ?? null) : null,
+    };
+  };
+  return {
+    manager: target(plan.manager),
+    also: plan.also.map(target).filter((x): x is IntroTarget => !!x),
+    known: known
+      .map((k) => {
+        const route = byKey.get(key(k.path.nodes));
+        return route ? { person: route.people[route.people.length - 1], label: k.label, route } : null;
+      })
+      .filter((x): x is KnownPerson => !!x),
+    wayIn,
+    nearest: nearestOthers
+      .map((n) => {
+        const route = byKey.get(key(n.path.nodes));
+        return route ? { person: route.people[route.people.length - 1], label: n.label, route } : null;
+      })
+      .filter((x): x is HiringPaths["nearest"][number] => !!x),
+  };
 }

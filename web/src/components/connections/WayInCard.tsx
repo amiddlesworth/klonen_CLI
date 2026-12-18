@@ -26,8 +26,8 @@ const SHOWN = 3;
 type WayInCardProps = {
   org: { id: string; slug: string; shortName: string };
   session: Session;
-  /** Words for where the card sits ("staff" on a program page, "this job's staff" on a job page). */
-  context?: "program" | "job";
+  /** Visitors (signed out) get an invitation to try the coach demo, unless the page already shows one. */
+  visitorPrompt?: boolean;
 };
 
 /**
@@ -41,6 +41,7 @@ type WayInCardProps = {
  */
 export function WayInCard(props: WayInCardProps) {
   const { session } = props;
+  if (!session && props.visitorPrompt === false) return null;
   if (session?.user.kind === "employer") return null;
   if (session && !session.person) return null;
   if (session?.person?.currentOrgId === props.org.id) return null;
@@ -76,7 +77,7 @@ async function WayInBody({ org, session }: WayInCardProps) {
     );
   }
   const viewer = session.person;
-  // Same arguments as WayInSummary, so the two share one request-cached result.
+  // Same arguments as getHiringPaths (lib/queries/hiring.ts), so the two share one request-cached result.
   const way = await getWayIn(viewer.id, org.id);
   const reached = way.byDegree[1] + way.byDegree[2] + way.byDegree[3];
   const shown = way.targets.slice(0, SHOWN);
@@ -189,7 +190,7 @@ async function WayInBody({ org, session }: WayInCardProps) {
 }
 
 /** "You played at George Fox 2014", "You coached at Springfield 2012–2013": the viewer's own tie, apart from staff links. */
-function TieLine({ tie, org }: { tie: WayInTie; org: string }) {
+export function TieLine({ tie, org }: { tie: WayInTie; org: string }) {
   return (
     <li>
       <ContextLine icon={tie.kind === "played" ? GraduationCap : Building2} className="text-small text-fg-1">
@@ -215,7 +216,7 @@ function CompactList({ targets }: { targets: (WayInTarget | FormerTarget)[] }) {
             <DegreeChip degree={t.degree} />
             {"there" in t && (
               <span className="block text-caption text-fg-3">
-                Coached there <RangeText view={t.there} className="font-normal text-fg-3" />
+                On the staff there <RangeText view={t.there} className="font-normal text-fg-3" />
               </span>
             )}
             <span className="block text-caption text-fg-3">
@@ -263,7 +264,7 @@ function DegreeCounts({ byDegree }: { byDegree: Record<Degree, number> }) {
   );
 }
 
-function TargetRow({ target: t, viewerId }: { target: WayInTarget | FormerTarget; viewerId: string }) {
+export function TargetRow({ target: t, viewerId }: { target: WayInTarget | FormerTarget; viewerId: string }) {
   const best = t.routes[0];
   const ask = askLine(best);
   const alt = t.routes[1] && t.routes[1].people[1]?.id !== best.people[1]?.id ? t.routes[1] : null;
@@ -281,7 +282,7 @@ function TargetRow({ target: t, viewerId }: { target: WayInTarget | FormerTarget
           {"there" in t ? (
             <>
               <p className="text-caption text-fg-2">
-                Coached there <RangeText view={t.there} className="font-normal text-fg-2" />
+                On the staff there <RangeText view={t.there} className="font-normal text-fg-2" />
               </p>
               {t.person.title && t.person.title !== t.person.name && (
                 <p className="truncate text-caption text-fg-3">

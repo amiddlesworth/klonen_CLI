@@ -44,6 +44,7 @@ const ROUTES = [
   { name: 'ad-profile', path: '/in/shawn-tucker' },
   { name: 'ad-hired-by', path: '/in/phil-kleckler' },
   { name: 'job-head-coach', path: '/jobs/9' },
+  { name: 'job-hiring-paths', path: '/jobs/11' },
   { name: 'search-ads', path: '/search?type=people&role=athletic_director' },
   { name: 'network', path: '/network', roles: ['coach', 'employer'] },
   { name: 'claim', path: '/claim/justin-leatherman' },

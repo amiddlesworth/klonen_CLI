@@ -30,8 +30,10 @@ type JobDetailBodyProps = {
    *   dividers, scrolling on its own while the list scrolls.
    */
   frame: "page" | "pane";
-  /** Who hires for this opening and the viewer's way in to them (lib/queries/hiring.ts). */
+  /** Who hires for this opening and the viewer's way in to them (lib/queries/hiring.ts): the pane's compact card. */
   hiring?: { team: HiringTeam; viewerId: string | null } | null;
+  /** The page's "Your way to the hiring manager" card (connections/HiringPathsCard), in place of the compact one. */
+  hiringCard?: ReactNode;
 };
 
 /** One description section's heading and blocks; a section with no blocks never reaches here. */
@@ -61,7 +63,7 @@ function NoDescription({ shortName }: { shortName: string }) {
  * read from a school's careers site has no description here, only the facts in the header and the
  * link to the official posting (JobNotes), so it skips the description sections.
  */
-export function JobDetailBody({ job, network, proof, owner, employer, pipelineListId, frame, hiring }: JobDetailBodyProps) {
+export function JobDetailBody({ job, network, proof, owner, employer, pipelineListId, frame, hiring, hiringCard }: JobDetailBodyProps) {
   const pane = frame === "pane";
   const factsOnly = isAggregatedJob(job);
   const parsed = jobSections(job.description);
@@ -129,7 +131,7 @@ export function JobDetailBody({ job, network, proof, owner, employer, pipelineLi
       <Card padding="none" aria-labelledby={titleId} className="overflow-hidden">
         {header}
       </Card>
-      {hiring && <HiringManagerCard team={hiring.team} roleGroup={job.roleGroup} orgShortName={job.org.shortName} viewerId={hiring.viewerId} />}
+      {hiringCard ?? (hiring && <HiringManagerCard team={hiring.team} roleGroup={job.roleGroup} orgShortName={job.org.shortName} viewerId={hiring.viewerId} />)}
       {factsOnly ? null : sections.length === 0 ? (
         <Card padding="main" aria-labelledby={`${prefix}-section-empty`}>
           <CardHeader id={`${prefix}-section-empty`} title="About the role" />

@@ -37,17 +37,18 @@ import type {
   YearsView,
 } from "@/components/connections/types";
 import { hopRelation } from "@/components/connections/copy";
+import { farReach } from "@/components/connections/intro";
 import type { NetHop, NetNode, NetOrg, NetSide, NetworkData } from "@/components/tree/network/types";
 import type { NetworkOptions } from "@/components/tree/network/url";
 
 /*
  * Connections between coaches over the tree edges (worked under / worked alongside, both directions) and
- * playing ties (one played at a program while the other was its head coach), up to three steps: "Your way in" on program and job pages, "How you're connected" on profiles and the
+ * playing ties (one played at a program while the other was its head coach), up to three steps: "Your way in" and "Your way to the hiring manager" (lib/queries/hiring.ts) on program and job pages, "How you're connected" on profiles and the
  * network explorer at /in/[slug]/tree?view=network.
  *
- * Speed: the whole edge list is small (one row per overlap), so it is read once into memory and kept for
- * ten minutes (and re-read sooner when the table's size or newest row changes, checked at most once a
- * minute). Each viewer's reach (everyone within three steps and their best paths) is computed once per
+ * Speed: the whole edge list is small (one row per overlap), so it is read once into memory and kept while
+ * the tables are unchanged (their size and newest row, checked at most once a minute; re-read when they
+ * change). Each viewer's reach (everyone within three steps and their best paths) is computed once per
  * graph and kept in a small LRU, so a 60-person FBS staff costs one map lookup per staff member.
  *
  * Hidden stints: a stint a coach hides on their profile (coach_stints.hidden) forms no links. Hides by a
@@ -187,9 +188,12 @@ async function getBase(): Promise<Base> {
     if (base) {
       const now = Date.now();
       if (now - base.at < TTL_MS && now - base.checkedAt < CHECK_MS) return base;
-      if (now - base.at < TTL_MS) {
-        base.checkedAt = now;
-        if ((await edgeVersion()) === base.version) return base;
+      base.checkedAt = now;
+      // Unchanged tables: keep the edges (and the graphs and reaches built on them) for another TTL, so
+      // a page never pays the full reload just because ten minutes went by.
+      if ((await edgeVersion()) === base.version) {
+        if (now - base.at >= TTL_MS) base.at = now;
+        return base;
       }
     }
   }
@@ -316,6 +320,22 @@ export async function getReach(personId: string, filter: GraphFilter = NO_FILTER
     lruSet(store.reaches, key, reach);
   }
   return { graph, reach };
+}
+
+/**
+ * Everyone within six steps of a person, one strongest shortest route each (intro.ts farReach), cached per
+ * graph like getReach: "nearest" routes for people beyond the three-step network.
+ */
+export async function getFarReach(personId: string): Promise<Reach> {
+  const graph = await getGraph();
+  const [base, hidden] = await Promise.all([getBase(), hiddenStints()]);
+  const key = `far|${base.version}|h${hidden.key}|${personId}`;
+  let far = lruGet(store.reaches, key);
+  if (!far) {
+    far = farReach(graph, personId);
+    lruSet(store.reaches, key, far);
+  }
+  return far;
 }
 
 // ---------------------------------------------------------------------------------------------------

@@ -141,6 +141,14 @@ Fixes from the audit have shipped, along with the long-bio re-extraction.
 - **Rowan:** Shawn Tucker, Director of Athletics since spring 2025 (the bio says so). Rowan's program page shows Tucker, and Tucker's profile lists the Rowan staff. Pat Ruley started in 2024, before Tucker, so the link is "worked alongside", not "AD when hired".
 - Employer accounts are described as belonging to the AD's office; no real person is marked claimed.
 
+## Your way to the hiring manager (new)
+
+- **What it does:** on every job page and program page, a signed-in coach sees who hires (the athletic director for a head coach job; the head coach for other jobs, with the AD also involved) and up to three introduction paths to them, up to three steps. Every step says where and when the two people worked together (program and overlapping seasons) and how ("Spencer was head coach", "Jay was AD when Frank was hired"). Direct links come first, then 2-step, then 3-step routes; longer, more recent and head-coach links rank above brief overlaps.
+- **Also shown:** the people at that school you have already shared a staff with. With no path, it says so plainly, gives the shortest route there is (4–6 steps) and lists the nearest people you can reach at the school.
+- **Demo coach:** no one at SE Louisiana or Rowan is within three steps of Justin Leatherman, so /jobs/11 and /programs/rowan show the "no path" state: Jay Artigues (SE Louisiana AD) is 4 steps away and Pat Ruley 5. /programs/george-fox shows three 2-step paths to the head coach.
+- **Speed:** about 60–70 ms per page once the server is warm.
+- Visitors see who hires and a "Try the coach demo" button. Screens: design/screens/hiring-paths/.
+
 ## How to run things
 
 ```sh
