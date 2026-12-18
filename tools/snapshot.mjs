@@ -57,6 +57,27 @@ async function ctxFor(as) {
 }
 
 let cssPromise = null;
+const images = new Map();
+async function saveImage(src) {
+  if (!images.has(src)) {
+    images.set(src, (async () => {
+      const res = await fetch(new URL(src.replace(/&amp;/g, '&'), base));
+      if (!res.ok) return src;
+      const ext = (res.headers.get('content-type') || '').includes('svg') ? 'svg' : (src.match(/\.(svg|webp|png|jpe?g)$/)?.[1] ?? 'webp');
+      const name = 'logos/' + src.replace(/^\/(logos|api\/program-logo)\//, '').replace(/\.[a-z]+$/, '').replace(/[^a-zA-Z0-9_-]/g, '_') + '.' + ext;
+      mkdirSync(join(out, 'logos'), { recursive: true });
+      writeFileSync(join(out, name), Buffer.from(await res.arrayBuffer()));
+      return name;
+    })());
+  }
+  return images.get(src);
+}
+async function replaceAsync(str, re, fn) {
+  const parts = await Promise.all([...str.matchAll(re)].map((m) => fn(...m)));
+  let k = 0;
+  return str.replace(re, () => parts[k++]);
+}
+
 async function snapOne(p, i) {
   const page = await (await ctxFor(p.as)).newPage();
   const res = await page.goto(new URL(p.path, base).toString(), { waitUntil: 'networkidle' });
@@ -79,6 +100,8 @@ async function snapOne(p, i) {
     return `href="${target ? target + hash : 'not-in-demo.html'}"`;
   });
   html = html.replace(/<form([^>]*)>/g, '<form$1 onsubmit="return false">');
+  // School logos: copy each referenced image next to the pages and point at it relatively.
+  html = await replaceAsync(html, /src="(\/(?:logos|api\/program-logo)\/[^"]+)"/g, async (_m, src) => `src="${await saveImage(src)}"`);
   writeFileSync(join(out, fileFor(p.path, i)), html);
   process.stdout.write(`${i + 1}/${pages.length} ${p.path} -> ${fileFor(p.path, i)} (${res?.status()})\n`);
 }
@@ -102,4 +125,4 @@ writeFileSync(
 <a href="index.html">Back to the demo</a></div></body></html>`,
 );
 await browser.close();
-console.log('done:', pages.length, 'pages');
+console.log('done:', pages.length, 'pages,', images.size, 'images');
